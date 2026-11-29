@@ -20,7 +20,7 @@
     ],
     "full_name": "Énay, Raymond",
     "works_count": 117,
-    "cited_by_count": 1901,
+    "cited_by_count": 1906,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 24,
@@ -369,7 +369,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000584,
+        "value": 0.0000583,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -709,7 +709,7 @@
         "year": 2018,
         "works_count": 4,
         "oa_works_count": 1,
-        "cited_by_count": 73
+        "cited_by_count": 75
       },
       {
         "year": 2019,
@@ -777,7 +777,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5084630459",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5084630459",
-    "updated_date": "2026-11-27T10:00:31",
+    "updated_date": "2026-11-28T10:16:11",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -15452,13 +15452,13 @@
         "value_usd": 539
       },
       "apc_paid": null,
-      "fwci": 5.9065,
+      "fwci": 5.8862,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 96,
+      "cited_by_count": 97,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96627756,
+        "value": 0.96623377,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -16449,7 +16449,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2017-07-14T00:00:00"
     },
     {
@@ -16659,13 +16659,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 0.8346,
+      "fwci": 0.8322,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 45,
+      "cited_by_count": 46,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66996997,
+        "value": 0.66786895,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16959,7 +16959,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -23313,13 +23313,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6543,
+      "fwci": 0.6525,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 12,
+      "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62974939,
+        "value": 0.6287797,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23578,6 +23578,10 @@
           "cited_by_count": 1
         },
         {
+          "year": 2018,
+          "cited_by_count": 1
+        },
+        {
           "year": 2015,
           "cited_by_count": 1
         },
@@ -23586,7 +23590,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -37034,13 +37038,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8746,
+      "fwci": 0.8733,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 18,
+      "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68829728,
+        "value": 0.68767351,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -37349,6 +37353,10 @@
           "cited_by_count": 1
         },
         {
+          "year": 2018,
+          "cited_by_count": 1
+        },
+        {
           "year": 2015,
           "cited_by_count": 1
         },
@@ -37357,7 +37365,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -39414,8 +39422,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Life below water",
-          "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -56325,8 +56333,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Life below water",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -58541,8 +58549,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Life on land",
-          "score": 0.4390000104904175,
-          "id": "https://metadata.un.org/sdg/15"
+          "id": "https://metadata.un.org/sdg/15",
+          "score": 0.4390000104904175
         }
       ],
       "study_designs": [],
@@ -58756,13 +58764,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.2885,
+      "fwci": 0.2873,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.4157581,
+        "value": 0.41393383,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -60672,7 +60680,7 @@
       "fwci": 0,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 8,
+      "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0,
@@ -61023,7 +61031,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2017-02-03T00:00:00"
     },
     {
@@ -64886,8 +64894,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.4399999976158142,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
@@ -65515,8 +65523,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Life below water",
-          "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -75580,8 +75588,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.685699999332428,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],

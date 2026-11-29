@@ -12,7 +12,7 @@
     ],
     "full_name": "Kanfar, Rayan",
     "works_count": 7,
-    "cited_by_count": 178,
+    "cited_by_count": 179,
     "summary_stats": {
       "2yr_mean_citedness": 6,
       "h_index": 5,
@@ -318,7 +318,7 @@
         "year": 2026,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 63
+        "cited_by_count": 64
       }
     ],
     "display_name_alternatives": [
@@ -328,7 +328,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5071165005",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5071165005",
-    "updated_date": "2026-11-26T10:23:11",
+    "updated_date": "2026-11-28T10:16:11",
     "created_date": "2020-02-07T00:00:00"
   },
   "works": [
@@ -974,8 +974,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.685699999332428,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -988,8 +988,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4402326942.pdf",
@@ -1736,8 +1736,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3003329782.pdf",
@@ -2835,13 +2835,13 @@
         "currency": "USD",
         "value_usd": 3640
       },
-      "fwci": 5.4698,
+      "fwci": 5.8351,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 14,
+      "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96391665,
+        "value": 0.96772554,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -3293,8 +3293,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4417279471.pdf",
@@ -4057,10 +4057,10 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 14
+          "cited_by_count": 15
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2025-12-12T00:00:00"
     },
     {
@@ -4395,13 +4395,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.5014,
+      "fwci": 3.4667,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93093309,
+        "value": 0.93005524,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -4652,8 +4652,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 25,
@@ -5629,8 +5629,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 39,
@@ -6174,8 +6174,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 17,
@@ -7146,8 +7146,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 10,

@@ -19,11 +19,11 @@
     ],
     "full_name": "Dave L. Cantrell",
     "works_count": 40,
-    "cited_by_count": 1541,
+    "cited_by_count": 1545,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 21,
-      "i10_index": 26
+      "i10_index": 27
     },
     "ids": {
       "openalex": "https://openalex.org/A5039734802",
@@ -263,7 +263,7 @@
       {
         "id": "https://openalex.org/T12344",
         "display_name": "Silicon Effects in Agriculture",
-        "value": 0.0000293,
+        "value": 0.0000292,
         "subfield": {
           "id": "https://openalex.org/subfields/1110",
           "display_name": "Plant Science"
@@ -469,7 +469,7 @@
         "year": 2020,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 138
+        "cited_by_count": 141
       },
       {
         "year": 2021,
@@ -487,7 +487,7 @@
         "year": 2023,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 94
+        "cited_by_count": 95
       },
       {
         "year": 2024,
@@ -522,7 +522,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5039734802",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5039734802",
-    "updated_date": "2026-11-27T10:00:31",
+    "updated_date": "2026-11-28T10:16:11",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -685,13 +685,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1671,
+      "fwci": 1.1674,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 286,
+      "cited_by_count": 287,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74549749,
+        "value": 0.74557261,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1589,7 +1589,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 21
+          "cited_by_count": 22
         },
         {
           "year": 2019,
@@ -1624,7 +1624,7 @@
           "cited_by_count": 11
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2020-04-10T00:00:00"
     },
     {
@@ -1958,13 +1958,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 9.197,
+      "fwci": 9.1836,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 139,
+      "cited_by_count": 140,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97506585,
+        "value": 0.97487261,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -3032,7 +3032,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2019,
@@ -3067,7 +3067,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -14920,8 +14920,8 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14",
           "score": 1
         }
       ],
@@ -17999,13 +17999,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.695,
+      "fwci": 2.694,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 69,
+      "cited_by_count": 70,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87924883,
+        "value": 0.87906103,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19516,7 +19516,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2019,
@@ -19547,7 +19547,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2019-05-16T00:00:00"
     },
     {
@@ -22453,8 +22453,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13",
           "score": 0.685699999332428
         }
       ],
@@ -31355,13 +31355,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9974,
+      "fwci": 0.9942,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 9,
+      "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73254269,
+        "value": 0.73168646,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32178,7 +32178,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2022,
@@ -32197,7 +32197,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2017-12-04T00:00:00"
     },
     {
@@ -36307,8 +36307,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651
         }
       ],
@@ -40469,8 +40469,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14",
           "score": 1
         }
       ],
@@ -43544,8 +43544,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762
         }
       ],

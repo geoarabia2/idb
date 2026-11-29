@@ -21,7 +21,7 @@
     ],
     "full_name": "Abdulkader M. Abed",
     "works_count": 63,
-    "cited_by_count": 1816,
+    "cited_by_count": 1819,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 26,
@@ -608,7 +608,7 @@
         "year": 2023,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 113
+        "cited_by_count": 115
       },
       {
         "year": 2024,
@@ -645,7 +645,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5102809672",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5102809672",
-    "updated_date": "2026-11-27T10:00:31",
+    "updated_date": "2026-11-28T10:16:11",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -3066,13 +3066,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 1.2263,
+      "fwci": 1.2245,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 102,
+      "cited_by_count": 103,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80193152,
+        "value": 0.80126516,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3532,7 +3532,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4324,9 +4324,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "score": 0.46149998903274536
+          "score": 0.46149998903274536,
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -13192,9 +13192,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "score": 0.5351999998092651
+          "score": 0.5351999998092651,
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -15302,9 +15302,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation",
-          "score": 0.8999999761581421
+          "score": 0.8999999761581421,
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -18899,9 +18899,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
-          "score": 1
+          "score": 1,
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -20629,14 +20629,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation",
-          "score": 0.965499997138977
+          "score": 0.965499997138977,
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "id": "https://metadata.un.org/sdg/12",
           "display_name": "Responsible consumption and production",
-          "score": 0.7811999917030334
+          "score": 0.7811999917030334,
+          "id": "https://metadata.un.org/sdg/12"
         }
       ],
       "study_designs": [],
@@ -26377,9 +26377,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation",
-          "score": 0.965499997138977
+          "score": 0.965499997138977,
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -32409,9 +32409,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation",
-          "score": 0.6618000268936157
+          "score": 0.6618000268936157,
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -38151,18 +38151,18 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 0.5,
+      "fwci": 0.4994,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 5,
+      "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.57120357,
+        "value": 0.57090336,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 87,
+        "min": 86,
         "max": 94
       },
       "biblio": {
@@ -38539,6 +38539,10 @@
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2016450534",
       "counts_by_year": [
         {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
           "year": 2022,
           "cited_by_count": 2
         },
@@ -38555,7 +38559,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -42406,1036 +42410,6 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
-      "id": "https://openalex.org/W2114217998",
-      "doi": null,
-      "title": "Modeling of Groundwater Recharge by Rainwater Harvesting-Wadi Bayer (Case Study)",
-      "display_name": "Modeling of Groundwater Recharge by Rainwater Harvesting-Wadi Bayer (Case Study)",
-      "alternate_titles": [],
-      "publication_year": 2011,
-      "publication_date": "2011-01-01",
-      "ids": {
-        "openalex": "https://openalex.org/W2114217998",
-        "mag": "2114217998"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "mag:2114217998",
-        "doi": null,
-        "is_oa": false,
-        "landing_page_url": "https://www.iiste.org/Journals/index.php/JJCE/article/download/17947/18324",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S988777817",
-          "display_name": "Jordan Journal of Civil Engineering",
-          "issn_l": "1993-0461",
-          "issn": [
-            "1993-0461",
-            "2225-157X"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-c",
-            "poland-40",
-            "russia-white-list-3"
-          ],
-          "host_organization": "https://openalex.org/P4310319221",
-          "host_organization_name": "Jordan University of Science and Technology",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319221"
-          ],
-          "host_organization_lineage_names": [
-            "Jordan University of Science and Technology"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": null,
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": "Jordan Journal of Civil Engineering",
-        "raw_type": null
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2114217998"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5020887721",
-            "display_name": "B. Alawneh",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "B. Alawneh",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5111914368",
-            "display_name": "Alexander Alsalihi",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Adnan H. Al-Salihi",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5039782566",
-            "display_name": "Omar A. Rimawi",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Omar Rimawi",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5102809672",
-            "display_name": "Abdulkader M. Abed",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-7843-4218",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-7843-4218"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdulkader M. Abed",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 0,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 2,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 86,
-        "max": 93
-      },
-      "biblio": {
-        "volume": "5",
-        "issue": "2",
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T12543",
-        "display_name": "Groundwater and Watershed Analysis",
-        "score": 0.7734000086784363,
-        "subfield": {
-          "id": "https://openalex.org/subfields/2305",
-          "display_name": "Environmental Engineering"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T12543",
-          "display_name": "Groundwater and Watershed Analysis",
-          "score": 0.7734000086784363,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2305",
-            "display_name": "Environmental Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10894",
-          "display_name": "Groundwater flow and contamination studies",
-          "score": 0.06939999759197235,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2305",
-            "display_name": "Environmental Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11119",
-          "display_name": "Urban Stormwater Management Solutions",
-          "score": 0.04019999876618385,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2305",
-            "display_name": "Environmental Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/groundwater-recharge",
-          "display_name": "groundwater recharge",
-          "score": 0.9950000047683716
-        },
-        {
-          "id": "https://openalex.org/keywords/rainwater-harvesting",
-          "display_name": "rainwater harvesting",
-          "score": 0.9980000257492065
-        },
-        {
-          "id": "https://openalex.org/keywords/water-scarcity",
-          "display_name": "water scarcity",
-          "score": 0.5879999995231628
-        },
-        {
-          "id": "https://openalex.org/keywords/surface-runoff-estimation",
-          "display_name": "surface runoff estimation",
-          "score": 0.8190000057220459
-        },
-        {
-          "id": "https://openalex.org/keywords/hec-hms",
-          "display_name": "HEC-HMS",
-          "score": 0.921999990940094
-        },
-        {
-          "id": "https://openalex.org/keywords/shallow-wells",
-          "display_name": "shallow wells",
-          "score": 0.6010000109672546
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C200965112",
-          "wikidata": "https://www.wikidata.org/wiki/Q187971",
-          "display_name": "Wadi",
-          "level": 2,
-          "score": 0.9141427874565125
-        },
-        {
-          "id": "https://openalex.org/C174091901",
-          "wikidata": "https://www.wikidata.org/wiki/Q2670986",
-          "display_name": "Groundwater recharge",
-          "level": 4,
-          "score": 0.8391700983047485
-        },
-        {
-          "id": "https://openalex.org/C83419821",
-          "wikidata": "https://www.wikidata.org/wiki/Q2137507",
-          "display_name": "Rainwater harvesting",
-          "level": 2,
-          "score": 0.7284742593765259
-        },
-        {
-          "id": "https://openalex.org/C76886044",
-          "wikidata": "https://www.wikidata.org/wiki/Q2883300",
-          "display_name": "Hydrology (agriculture)",
-          "level": 2,
-          "score": 0.7024688720703125
-        },
-        {
-          "id": "https://openalex.org/C76177295",
-          "wikidata": "https://www.wikidata.org/wiki/Q161598",
-          "display_name": "Groundwater",
-          "level": 2,
-          "score": 0.6897247433662415
-        },
-        {
-          "id": "https://openalex.org/C50477045",
-          "wikidata": "https://www.wikidata.org/wiki/Q1444790",
-          "display_name": "Surface runoff",
-          "level": 2,
-          "score": 0.6744373440742493
-        },
-        {
-          "id": "https://openalex.org/C75622301",
-          "wikidata": "https://www.wikidata.org/wiki/Q208791",
-          "display_name": "Aquifer",
-          "level": 3,
-          "score": 0.587289571762085
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.5847218632698059
-        },
-        {
-          "id": "https://openalex.org/C39769621",
-          "wikidata": "https://www.wikidata.org/wiki/Q3342272",
-          "display_name": "Water table",
-          "level": 3,
-          "score": 0.4466950595378876
-        },
-        {
-          "id": "https://openalex.org/C150560799",
-          "wikidata": "https://www.wikidata.org/wiki/Q502102",
-          "display_name": "Borehole",
-          "level": 2,
-          "score": 0.4387046694755554
-        },
-        {
-          "id": "https://openalex.org/C187606762",
-          "wikidata": "https://www.wikidata.org/wiki/Q2670986",
-          "display_name": "Depression-focused recharge",
-          "level": 5,
-          "score": 0.4106028079986572
-        },
-        {
-          "id": "https://openalex.org/C39432304",
-          "wikidata": "https://www.wikidata.org/wiki/Q188847",
-          "display_name": "Environmental science",
-          "level": 0,
-          "score": 0.35368606448173523
-        },
-        {
-          "id": "https://openalex.org/C187320778",
-          "wikidata": "https://www.wikidata.org/wiki/Q1349130",
-          "display_name": "Geotechnical engineering",
-          "level": 1,
-          "score": 0.08849412202835083
-        },
-        {
-          "id": "https://openalex.org/C205649164",
-          "wikidata": "https://www.wikidata.org/wiki/Q1071",
-          "display_name": "Geography",
-          "level": 0,
-          "score": 0.08830052614212036
-        },
-        {
-          "id": "https://openalex.org/C166957645",
-          "wikidata": "https://www.wikidata.org/wiki/Q23498",
-          "display_name": "Archaeology",
-          "level": 1,
-          "score": 0.08380579948425293
-        },
-        {
-          "id": "https://openalex.org/C18903297",
-          "wikidata": "https://www.wikidata.org/wiki/Q7150",
-          "display_name": "Ecology",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C86803240",
-          "wikidata": "https://www.wikidata.org/wiki/Q420",
-          "display_name": "Biology",
-          "level": 0,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 2,
-      "locations": [
-        {
-          "id": "mag:2114217998",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://www.iiste.org/Journals/index.php/JJCE/article/download/17947/18324",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S988777817",
-            "display_name": "Jordan Journal of Civil Engineering",
-            "issn_l": "1993-0461",
-            "issn": [
-              "1993-0461",
-              "2225-157X"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-c",
-              "poland-40",
-              "russia-white-list-3"
-            ],
-            "host_organization": "https://openalex.org/P4310319221",
-            "host_organization_name": "Jordan University of Science and Technology",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310319221"
-            ],
-            "host_organization_lineage_names": [
-              "Jordan University of Science and Technology"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": null,
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "Jordan Journal of Civil Engineering",
-          "raw_type": null
-        },
-        {
-          "id": "pmh:oai:CiteSeerX.psu:10.1.1.869.1272",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.869.1272",
-          "pdf_url": null,
-          "source": null,
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "http://www.iiste.org/Journals/index.php/JJCE/article/download/17947/18324/",
-          "raw_type": "text"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 1
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 16,
-      "referenced_works": [
-        "https://openalex.org/W1966454963",
-        "https://openalex.org/W1987622236",
-        "https://openalex.org/W1996312446",
-        "https://openalex.org/W2004684925",
-        "https://openalex.org/W2012723923",
-        "https://openalex.org/W2014932477",
-        "https://openalex.org/W2044083010",
-        "https://openalex.org/W2045075378",
-        "https://openalex.org/W2055978027",
-        "https://openalex.org/W2057183495",
-        "https://openalex.org/W2081909329",
-        "https://openalex.org/W2085177402",
-        "https://openalex.org/W2092180552",
-        "https://openalex.org/W2128287173",
-        "https://openalex.org/W2168279828",
-        "https://openalex.org/W2172257744"
-      ],
-      "related_works": [
-        "https://openalex.org/W1969930456",
-        "https://openalex.org/W2432879523",
-        "https://openalex.org/W2898528593",
-        "https://openalex.org/W148965186",
-        "https://openalex.org/W4307941906",
-        "https://openalex.org/W3162127736",
-        "https://openalex.org/W4200418470",
-        "https://openalex.org/W165473383",
-        "https://openalex.org/W2142911285",
-        "https://openalex.org/W6903864151"
-      ],
-      "abstract_inverted_index": {
-        "2": [
-          192
-        ],
-        "Wadi": [
-          0,
-          82,
-          145
-        ],
-        "Bayer": [
-          1
-        ],
-        "is": [
-          2,
-          17,
-          31,
-          71,
-          93,
-          201
-        ],
-        "one": [
-          3,
-          32
-        ],
-        "of": [
-          4,
-          21,
-          33,
-          37,
-          81,
-          87,
-          107,
-          114,
-          122,
-          128,
-          140,
-          144,
-          189,
-          198
-        ],
-        "Jordan's": [
-          5
-        ],
-        "desertic": [
-          6
-        ],
-        "areas": [
-          7
-        ],
-        "with": [
-          8
-        ],
-        "very": [
-          9
-        ],
-        "low": [
-          10
-        ],
-        "precipitation": [
-          11
-        ],
-        "and": [
-          12,
-          47,
-          65,
-          158,
-          174
-        ],
-        "limited": [
-          13,
-          85,
-          97
-        ],
-        "water": [
-          14,
-          24,
-          39
-        ],
-        "resources.": [
-          15
-        ],
-        "It": [
-          16
-        ],
-        "a": [
-          18,
-          112,
-          120
-        ],
-        "typical": [
-          19
-        ],
-        "example": [
-          20
-        ],
-        "the": [
-          22,
-          34,
-          55,
-          60,
-          79,
-          88,
-          91,
-          96,
-          101,
-          105,
-          126,
-          129,
-          141,
-          149,
-          168,
-          178,
-          184,
-          190,
-          196,
-          199,
-          213
-        ],
-        "Jordanian": [
-          23
-        ],
-        "scarcity": [
-          25,
-          40
-        ],
-        "chronic": [
-          26
-        ],
-        "condition.": [
-          27
-        ],
-        "Groundwater": [
-          28
-        ],
-        "recharging": [
-          29,
-          115
-        ],
-        "strategy": [
-          30
-        ],
-        "long-term": [
-          35
-        ],
-        "solutions": [
-          36
-        ],
-        "such": [
-          38
-        ],
-        "problem": [
-          41
-        ],
-        "due": [
-          42
-        ],
-        "to": [
-          43,
-          95,
-          125,
-          166
-        ],
-        "harsh": [
-          44
-        ],
-        "climatic": [
-          45
-        ],
-        "conditions": [
-          46
-        ],
-        "high": [
-          48
-        ],
-        "evaporation": [
-          49
-        ],
-        "rate.": [
-          50
-        ],
-        "The": [
-          51,
-          69,
-          84,
-          171,
-          187,
-          204
-        ],
-        "groundwater": [
-          52,
-          70,
-          89
-        ],
-        "resources": [
-          53
-        ],
-        "in": [
-          54,
-          78,
-          90,
-          164,
-          183,
-          212,
-          223
-        ],
-        "area": [
-          56,
-          92,
-          134,
-          143
-        ],
-        "are": [
-          57,
-          177
-        ],
-        "utilized": [
-          58
-        ],
-        "by": [
-          59,
-          137
-        ],
-        "Bedoins": [
-          61
-        ],
-        "for": [
-          62,
-          210
-        ],
-        "their": [
-          63
-        ],
-        "domestic": [
-          64
-        ],
-        "cattles": [
-          66
-        ],
-        "'": [
-          67
-        ],
-        "uses.": [
-          68
-        ],
-        "abstracted": [
-          72
-        ],
-        "through": [
-          73,
-          100,
-          215
-        ],
-        "three": [
-          74
-        ],
-        "shallow": [
-          75
-        ],
-        "wells": [
-          76
-        ],
-        "drilled": [
-          77,
-          222
-        ],
-        "course": [
-          80
-        ],
-        "Bayer.": [
-          83
-        ],
-        "amount": [
-          86
-        ],
-        "attributed": [
-          94
-        ],
-        "natural": [
-          98
-        ],
-        "recharge": [
-          99
-        ],
-        "wadi": [
-          102
-        ],
-        "bed": [
-          103
-        ],
-        "during": [
-          104
-        ],
-        "occurrence": [
-          106
-        ],
-        "floods.": [
-          108
-        ],
-        "In": [
-          109
-        ],
-        "this": [
-          110
-        ],
-        "study,": [
-          111
-        ],
-        "location": [
-          113
-        ],
-        "dike": [
-          116
-        ],
-        "was": [
-          117,
-          135,
-          208
-        ],
-        "proposed": [
-          118
-        ],
-        "at": [
-          119
-        ],
-        "distance": [
-          121
-        ],
-        "150-200": [
-          123
-        ],
-        "m": [
-          124
-        ],
-        "south-west": [
-          127
-        ],
-        "existing": [
-          130
-        ],
-        "wells,": [
-          131
-        ],
-        "its": [
-          132
-        ],
-        "reservoir": [
-          133
-        ],
-        "estimated": [
-          136
-        ],
-        "0.0285": [
-          138
-        ],
-        "%": [
-          139
-        ],
-        "catchment": [
-          142
-        ],
-        "Bayer,": [
-          146
-        ],
-        "which": [
-          147,
-          194
-        ],
-        "reflects": [
-          148
-        ],
-        "rare": [
-          150
-        ],
-        "runoff": [
-          151
-        ],
-        "occurrence.": [
-          152
-        ],
-        "A": [
-          153
-        ],
-        "home-made": [
-          154
-        ],
-        "spread": [
-          155
-        ],
-        "sheet": [
-          156
-        ],
-        "model": [
-          157,
-          161
-        ],
-        "an": [
-          159
-        ],
-        "HEC-HMS": [
-          160
-        ],
-        "were": [
-          162,
-          221
-        ],
-        "used": [
-          163
-        ],
-        "order": [
-          165
-        ],
-        "estimate": [
-          167
-        ],
-        "surface": [
-          169
-        ],
-        "runoff.": [
-          170
-        ],
-        "alluvium": [
-          172
-        ],
-        "deposits": [
-          173
-        ],
-        "Rijam": [
-          175
-        ],
-        "formation": [
-          176
-        ],
-        "only": [
-          179
-        ],
-        "rock": [
-          180
-        ],
-        "unit": [
-          181
-        ],
-        "groupings": [
-          182
-        ],
-        "study": [
-          185
-        ],
-        "area.": [
-          186
-        ],
-        "permeability": [
-          188,
-          211
-        ],
-        "topmost": [
-          191
-        ],
-        "meters,": [
-          193
-        ],
-        "form": [
-          195
-        ],
-        "floor": [
-          197
-        ],
-        "reservoir,": [
-          200
-        ],
-        "11.82*10-2": [
-          202
-        ],
-        "cm/sec.": [
-          203
-        ],
-        "top": [
-          205
-        ],
-        "soil": [
-          206
-        ],
-        "column": [
-          207
-        ],
-        "tested": [
-          209
-        ],
-        "lab": [
-          214
-        ],
-        "test": [
-          216
-        ],
-        "pit": [
-          217
-        ],
-        "excavation.": [
-          218
-        ],
-        "Seven": [
-          219
-        ],
-        "boreholes": [
-          220
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2114217998",
-      "counts_by_year": [
-        {
-          "year": 2023,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W2300271227",
       "doi": null,
       "title": "Hydrocarbon Prospectivity of Al-Sirhan Basin, Southeast Jordan",
@@ -43562,13 +42536,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.572,
+      "fwci": 0.5709,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70543184,
+        "value": 0.70543824,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -44771,7 +43745,1041 @@
           "cited_by_count": 1
         },
         {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
           "year": 2013,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-28T09:27:14.034486",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2114217998",
+      "doi": null,
+      "title": "Modeling of Groundwater Recharge by Rainwater Harvesting-Wadi Bayer (Case Study)",
+      "display_name": "Modeling of Groundwater Recharge by Rainwater Harvesting-Wadi Bayer (Case Study)",
+      "alternate_titles": [],
+      "publication_year": 2011,
+      "publication_date": "2011-01-01",
+      "ids": {
+        "openalex": "https://openalex.org/W2114217998",
+        "mag": "2114217998"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "mag:2114217998",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "https://www.iiste.org/Journals/index.php/JJCE/article/download/17947/18324",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S988777817",
+          "display_name": "Jordan Journal of Civil Engineering",
+          "issn_l": "1993-0461",
+          "issn": [
+            "1993-0461",
+            "2225-157X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "poland-40",
+            "russia-white-list-3"
+          ],
+          "host_organization": "https://openalex.org/P4310319221",
+          "host_organization_name": "Jordan University of Science and Technology",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319221"
+          ],
+          "host_organization_lineage_names": [
+            "Jordan University of Science and Technology"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "Jordan Journal of Civil Engineering",
+        "raw_type": null
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2114217998"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5020887721",
+            "display_name": "B. Alawneh",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "B. Alawneh",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5111914368",
+            "display_name": "Alexander Alsalihi",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Adnan H. Al-Salihi",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5039782566",
+            "display_name": "Omar A. Rimawi",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Omar Rimawi",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5102809672",
+            "display_name": "Abdulkader M. Abed",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7843-4218",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7843-4218"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdulkader M. Abed",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 2,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 86,
+        "max": 93
+      },
+      "biblio": {
+        "volume": "5",
+        "issue": "2",
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T12543",
+        "display_name": "Groundwater and Watershed Analysis",
+        "score": 0.7734000086784363,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2305",
+          "display_name": "Environmental Engineering"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T12543",
+          "display_name": "Groundwater and Watershed Analysis",
+          "score": 0.7734000086784363,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2305",
+            "display_name": "Environmental Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10894",
+          "display_name": "Groundwater flow and contamination studies",
+          "score": 0.06939999759197235,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2305",
+            "display_name": "Environmental Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11119",
+          "display_name": "Urban Stormwater Management Solutions",
+          "score": 0.04019999876618385,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2305",
+            "display_name": "Environmental Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/groundwater-recharge",
+          "display_name": "groundwater recharge",
+          "score": 0.9950000047683716
+        },
+        {
+          "id": "https://openalex.org/keywords/rainwater-harvesting",
+          "display_name": "rainwater harvesting",
+          "score": 0.9980000257492065
+        },
+        {
+          "id": "https://openalex.org/keywords/water-scarcity",
+          "display_name": "water scarcity",
+          "score": 0.5879999995231628
+        },
+        {
+          "id": "https://openalex.org/keywords/surface-runoff-estimation",
+          "display_name": "surface runoff estimation",
+          "score": 0.8190000057220459
+        },
+        {
+          "id": "https://openalex.org/keywords/hec-hms",
+          "display_name": "HEC-HMS",
+          "score": 0.921999990940094
+        },
+        {
+          "id": "https://openalex.org/keywords/shallow-wells",
+          "display_name": "shallow wells",
+          "score": 0.6010000109672546
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C200965112",
+          "wikidata": "https://www.wikidata.org/wiki/Q187971",
+          "display_name": "Wadi",
+          "level": 2,
+          "score": 0.9141427874565125
+        },
+        {
+          "id": "https://openalex.org/C174091901",
+          "wikidata": "https://www.wikidata.org/wiki/Q2670986",
+          "display_name": "Groundwater recharge",
+          "level": 4,
+          "score": 0.8391700983047485
+        },
+        {
+          "id": "https://openalex.org/C83419821",
+          "wikidata": "https://www.wikidata.org/wiki/Q2137507",
+          "display_name": "Rainwater harvesting",
+          "level": 2,
+          "score": 0.7284742593765259
+        },
+        {
+          "id": "https://openalex.org/C76886044",
+          "wikidata": "https://www.wikidata.org/wiki/Q2883300",
+          "display_name": "Hydrology (agriculture)",
+          "level": 2,
+          "score": 0.7024688720703125
+        },
+        {
+          "id": "https://openalex.org/C76177295",
+          "wikidata": "https://www.wikidata.org/wiki/Q161598",
+          "display_name": "Groundwater",
+          "level": 2,
+          "score": 0.6897247433662415
+        },
+        {
+          "id": "https://openalex.org/C50477045",
+          "wikidata": "https://www.wikidata.org/wiki/Q1444790",
+          "display_name": "Surface runoff",
+          "level": 2,
+          "score": 0.6744373440742493
+        },
+        {
+          "id": "https://openalex.org/C75622301",
+          "wikidata": "https://www.wikidata.org/wiki/Q208791",
+          "display_name": "Aquifer",
+          "level": 3,
+          "score": 0.587289571762085
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.5847218632698059
+        },
+        {
+          "id": "https://openalex.org/C39769621",
+          "wikidata": "https://www.wikidata.org/wiki/Q3342272",
+          "display_name": "Water table",
+          "level": 3,
+          "score": 0.4466950595378876
+        },
+        {
+          "id": "https://openalex.org/C150560799",
+          "wikidata": "https://www.wikidata.org/wiki/Q502102",
+          "display_name": "Borehole",
+          "level": 2,
+          "score": 0.4387046694755554
+        },
+        {
+          "id": "https://openalex.org/C187606762",
+          "wikidata": "https://www.wikidata.org/wiki/Q2670986",
+          "display_name": "Depression-focused recharge",
+          "level": 5,
+          "score": 0.4106028079986572
+        },
+        {
+          "id": "https://openalex.org/C39432304",
+          "wikidata": "https://www.wikidata.org/wiki/Q188847",
+          "display_name": "Environmental science",
+          "level": 0,
+          "score": 0.35368606448173523
+        },
+        {
+          "id": "https://openalex.org/C187320778",
+          "wikidata": "https://www.wikidata.org/wiki/Q1349130",
+          "display_name": "Geotechnical engineering",
+          "level": 1,
+          "score": 0.08849412202835083
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.08830052614212036
+        },
+        {
+          "id": "https://openalex.org/C166957645",
+          "wikidata": "https://www.wikidata.org/wiki/Q23498",
+          "display_name": "Archaeology",
+          "level": 1,
+          "score": 0.08380579948425293
+        },
+        {
+          "id": "https://openalex.org/C18903297",
+          "wikidata": "https://www.wikidata.org/wiki/Q7150",
+          "display_name": "Ecology",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C86803240",
+          "wikidata": "https://www.wikidata.org/wiki/Q420",
+          "display_name": "Biology",
+          "level": 0,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "mag:2114217998",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://www.iiste.org/Journals/index.php/JJCE/article/download/17947/18324",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S988777817",
+            "display_name": "Jordan Journal of Civil Engineering",
+            "issn_l": "1993-0461",
+            "issn": [
+              "1993-0461",
+              "2225-157X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-c",
+              "poland-40",
+              "russia-white-list-3"
+            ],
+            "host_organization": "https://openalex.org/P4310319221",
+            "host_organization_name": "Jordan University of Science and Technology",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319221"
+            ],
+            "host_organization_lineage_names": [
+              "Jordan University of Science and Technology"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "Jordan Journal of Civil Engineering",
+          "raw_type": null
+        },
+        {
+          "id": "pmh:oai:CiteSeerX.psu:10.1.1.869.1272",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.869.1272",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "http://www.iiste.org/Journals/index.php/JJCE/article/download/17947/18324/",
+          "raw_type": "text"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "display_name": "Clean water and sanitation",
+          "score": 1,
+          "id": "https://metadata.un.org/sdg/6"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 16,
+      "referenced_works": [
+        "https://openalex.org/W1966454963",
+        "https://openalex.org/W1987622236",
+        "https://openalex.org/W1996312446",
+        "https://openalex.org/W2004684925",
+        "https://openalex.org/W2012723923",
+        "https://openalex.org/W2014932477",
+        "https://openalex.org/W2044083010",
+        "https://openalex.org/W2045075378",
+        "https://openalex.org/W2055978027",
+        "https://openalex.org/W2057183495",
+        "https://openalex.org/W2081909329",
+        "https://openalex.org/W2085177402",
+        "https://openalex.org/W2092180552",
+        "https://openalex.org/W2128287173",
+        "https://openalex.org/W2168279828",
+        "https://openalex.org/W2172257744"
+      ],
+      "related_works": [
+        "https://openalex.org/W1969930456",
+        "https://openalex.org/W2432879523",
+        "https://openalex.org/W2898528593",
+        "https://openalex.org/W148965186",
+        "https://openalex.org/W4307941906",
+        "https://openalex.org/W3162127736",
+        "https://openalex.org/W4200418470",
+        "https://openalex.org/W165473383",
+        "https://openalex.org/W2142911285",
+        "https://openalex.org/W6903864151"
+      ],
+      "abstract_inverted_index": {
+        "2": [
+          192
+        ],
+        "Wadi": [
+          0,
+          82,
+          145
+        ],
+        "Bayer": [
+          1
+        ],
+        "is": [
+          2,
+          17,
+          31,
+          71,
+          93,
+          201
+        ],
+        "one": [
+          3,
+          32
+        ],
+        "of": [
+          4,
+          21,
+          33,
+          37,
+          81,
+          87,
+          107,
+          114,
+          122,
+          128,
+          140,
+          144,
+          189,
+          198
+        ],
+        "Jordan's": [
+          5
+        ],
+        "desertic": [
+          6
+        ],
+        "areas": [
+          7
+        ],
+        "with": [
+          8
+        ],
+        "very": [
+          9
+        ],
+        "low": [
+          10
+        ],
+        "precipitation": [
+          11
+        ],
+        "and": [
+          12,
+          47,
+          65,
+          158,
+          174
+        ],
+        "limited": [
+          13,
+          85,
+          97
+        ],
+        "water": [
+          14,
+          24,
+          39
+        ],
+        "resources.": [
+          15
+        ],
+        "It": [
+          16
+        ],
+        "a": [
+          18,
+          112,
+          120
+        ],
+        "typical": [
+          19
+        ],
+        "example": [
+          20
+        ],
+        "the": [
+          22,
+          34,
+          55,
+          60,
+          79,
+          88,
+          91,
+          96,
+          101,
+          105,
+          126,
+          129,
+          141,
+          149,
+          168,
+          178,
+          184,
+          190,
+          196,
+          199,
+          213
+        ],
+        "Jordanian": [
+          23
+        ],
+        "scarcity": [
+          25,
+          40
+        ],
+        "chronic": [
+          26
+        ],
+        "condition.": [
+          27
+        ],
+        "Groundwater": [
+          28
+        ],
+        "recharging": [
+          29,
+          115
+        ],
+        "strategy": [
+          30
+        ],
+        "long-term": [
+          35
+        ],
+        "solutions": [
+          36
+        ],
+        "such": [
+          38
+        ],
+        "problem": [
+          41
+        ],
+        "due": [
+          42
+        ],
+        "to": [
+          43,
+          95,
+          125,
+          166
+        ],
+        "harsh": [
+          44
+        ],
+        "climatic": [
+          45
+        ],
+        "conditions": [
+          46
+        ],
+        "high": [
+          48
+        ],
+        "evaporation": [
+          49
+        ],
+        "rate.": [
+          50
+        ],
+        "The": [
+          51,
+          69,
+          84,
+          171,
+          187,
+          204
+        ],
+        "groundwater": [
+          52,
+          70,
+          89
+        ],
+        "resources": [
+          53
+        ],
+        "in": [
+          54,
+          78,
+          90,
+          164,
+          183,
+          212,
+          223
+        ],
+        "area": [
+          56,
+          92,
+          134,
+          143
+        ],
+        "are": [
+          57,
+          177
+        ],
+        "utilized": [
+          58
+        ],
+        "by": [
+          59,
+          137
+        ],
+        "Bedoins": [
+          61
+        ],
+        "for": [
+          62,
+          210
+        ],
+        "their": [
+          63
+        ],
+        "domestic": [
+          64
+        ],
+        "cattles": [
+          66
+        ],
+        "'": [
+          67
+        ],
+        "uses.": [
+          68
+        ],
+        "abstracted": [
+          72
+        ],
+        "through": [
+          73,
+          100,
+          215
+        ],
+        "three": [
+          74
+        ],
+        "shallow": [
+          75
+        ],
+        "wells": [
+          76
+        ],
+        "drilled": [
+          77,
+          222
+        ],
+        "course": [
+          80
+        ],
+        "Bayer.": [
+          83
+        ],
+        "amount": [
+          86
+        ],
+        "attributed": [
+          94
+        ],
+        "natural": [
+          98
+        ],
+        "recharge": [
+          99
+        ],
+        "wadi": [
+          102
+        ],
+        "bed": [
+          103
+        ],
+        "during": [
+          104
+        ],
+        "occurrence": [
+          106
+        ],
+        "floods.": [
+          108
+        ],
+        "In": [
+          109
+        ],
+        "this": [
+          110
+        ],
+        "study,": [
+          111
+        ],
+        "location": [
+          113
+        ],
+        "dike": [
+          116
+        ],
+        "was": [
+          117,
+          135,
+          208
+        ],
+        "proposed": [
+          118
+        ],
+        "at": [
+          119
+        ],
+        "distance": [
+          121
+        ],
+        "150-200": [
+          123
+        ],
+        "m": [
+          124
+        ],
+        "south-west": [
+          127
+        ],
+        "existing": [
+          130
+        ],
+        "wells,": [
+          131
+        ],
+        "its": [
+          132
+        ],
+        "reservoir": [
+          133
+        ],
+        "estimated": [
+          136
+        ],
+        "0.0285": [
+          138
+        ],
+        "%": [
+          139
+        ],
+        "catchment": [
+          142
+        ],
+        "Bayer,": [
+          146
+        ],
+        "which": [
+          147,
+          194
+        ],
+        "reflects": [
+          148
+        ],
+        "rare": [
+          150
+        ],
+        "runoff": [
+          151
+        ],
+        "occurrence.": [
+          152
+        ],
+        "A": [
+          153
+        ],
+        "home-made": [
+          154
+        ],
+        "spread": [
+          155
+        ],
+        "sheet": [
+          156
+        ],
+        "model": [
+          157,
+          161
+        ],
+        "an": [
+          159
+        ],
+        "HEC-HMS": [
+          160
+        ],
+        "were": [
+          162,
+          221
+        ],
+        "used": [
+          163
+        ],
+        "order": [
+          165
+        ],
+        "estimate": [
+          167
+        ],
+        "surface": [
+          169
+        ],
+        "runoff.": [
+          170
+        ],
+        "alluvium": [
+          172
+        ],
+        "deposits": [
+          173
+        ],
+        "Rijam": [
+          175
+        ],
+        "formation": [
+          176
+        ],
+        "only": [
+          179
+        ],
+        "rock": [
+          180
+        ],
+        "unit": [
+          181
+        ],
+        "groupings": [
+          182
+        ],
+        "study": [
+          185
+        ],
+        "area.": [
+          186
+        ],
+        "permeability": [
+          188,
+          211
+        ],
+        "topmost": [
+          191
+        ],
+        "meters,": [
+          193
+        ],
+        "form": [
+          195
+        ],
+        "floor": [
+          197
+        ],
+        "reservoir,": [
+          200
+        ],
+        "11.82*10-2": [
+          202
+        ],
+        "cm/sec.": [
+          203
+        ],
+        "top": [
+          205
+        ],
+        "soil": [
+          206
+        ],
+        "column": [
+          207
+        ],
+        "tested": [
+          209
+        ],
+        "lab": [
+          214
+        ],
+        "test": [
+          216
+        ],
+        "pit": [
+          217
+        ],
+        "excavation.": [
+          218
+        ],
+        "Seven": [
+          219
+        ],
+        "boreholes": [
+          220
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2114217998",
+      "counts_by_year": [
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
           "cited_by_count": 1
         }
       ],

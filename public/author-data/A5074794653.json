@@ -24,7 +24,7 @@
     ],
     "full_name": "Abdulkader M. Alafifi",
     "works_count": 77,
-    "cited_by_count": 2267,
+    "cited_by_count": 2272,
     "summary_stats": {
       "2yr_mean_citedness": 9.9,
       "h_index": 18,
@@ -211,7 +211,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0002057,
+        "value": 0.0002056,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -245,7 +245,7 @@
       {
         "id": "https://openalex.org/T13205",
         "display_name": "Geological and Geophysical Studies Worldwide",
-        "value": 0.0000912,
+        "value": 0.0000911,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -433,7 +433,7 @@
         "year": 2019,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 75
+        "cited_by_count": 77
       },
       {
         "year": 2020,
@@ -451,13 +451,13 @@
         "year": 2022,
         "works_count": 10,
         "oa_works_count": 8,
-        "cited_by_count": 96
+        "cited_by_count": 97
       },
       {
         "year": 2023,
         "works_count": 10,
         "oa_works_count": 9,
-        "cited_by_count": 184
+        "cited_by_count": 185
       },
       {
         "year": 2024,
@@ -475,7 +475,7 @@
         "year": 2026,
         "works_count": 5,
         "oa_works_count": 5,
-        "cited_by_count": 396
+        "cited_by_count": 397
       }
     ],
     "display_name_alternatives": [
@@ -497,7 +497,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5074794653",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5074794653",
-    "updated_date": "2026-11-27T10:00:31",
+    "updated_date": "2026-11-28T10:16:11",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -714,10 +714,10 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.9775,
+      "fwci": 7.9739,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 603,
+      "cited_by_count": 604,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0.97190498,
@@ -1983,7 +1983,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 33
+          "cited_by_count": 34
         },
         {
           "year": 2022,
@@ -2030,7 +2030,7 @@
           "cited_by_count": 23
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -2195,13 +2195,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.3417,
+      "fwci": 2.3326,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 249,
+      "cited_by_count": 250,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86199262,
+        "value": 0.86100315,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2953,7 +2953,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 22
+          "cited_by_count": 23
         },
         {
           "year": 2018,
@@ -2984,7 +2984,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5359,19 +5359,19 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         },
         {
+          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
-          "score": 0.833299994468689,
-          "display_name": "Responsible consumption and production"
+          "score": 0.833299994468689
         },
         {
+          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.6773999929428101,
-          "display_name": "Industry, innovation and infrastructure"
+          "score": 0.6773999929428101
         }
       ],
       "study_designs": [],
@@ -6487,13 +6487,13 @@
         "value_usd": 3250
       },
       "apc_paid": null,
-      "fwci": 8.4028,
+      "fwci": 8.4517,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 122,
+      "cited_by_count": 123,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99106424,
+        "value": 0.99113516,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -6839,14 +6839,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.9853000044822693,
-          "display_name": "Affordable and clean energy"
+          "score": 0.9853000044822693
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -6945,7 +6945,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 43
+          "cited_by_count": 44
         },
         {
           "year": 2025,
@@ -6960,7 +6960,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2023-06-20T00:00:00"
     },
     {
@@ -7607,13 +7607,13 @@
         "currency": "USD",
         "value_usd": 4540
       },
-      "fwci": 7.8759,
+      "fwci": 7.8333,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 114,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98935111,
+        "value": 0.98925474,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7684,16 +7684,16 @@
           }
         },
         {
-          "id": "https://openalex.org/T13923",
-          "display_name": "Nuclear and radioactivity studies",
+          "id": "https://openalex.org/T11007",
+          "display_name": "Hybrid Renewable Energy Systems",
           "score": 0,
           "subfield": {
-            "id": "https://openalex.org/subfields/2213",
-            "display_name": "Safety, Risk, Reliability and Quality"
+            "id": "https://openalex.org/subfields/2102",
+            "display_name": "Energy Engineering and Power Technology"
           },
           "field": {
-            "id": "https://openalex.org/fields/22",
-            "display_name": "Engineering"
+            "id": "https://openalex.org/fields/21",
+            "display_name": "Energy"
           },
           "domain": {
             "id": "https://openalex.org/domains/3",
@@ -7705,57 +7705,52 @@
         {
           "id": "https://openalex.org/keywords/geological-co2-storage",
           "display_name": "CO2 geological storage",
-          "score": 0.9229999780654907
+          "score": 0.9340000152587891
         },
         {
           "id": "https://openalex.org/keywords/carbon-capture-and-storage",
           "display_name": "carbon capture and storage",
-          "score": 0.9369999766349792
+          "score": 0.9200000166893005
         },
         {
           "id": "https://openalex.org/keywords/storage-capacity-assessment",
           "display_name": "storage capacity assessment",
-          "score": 0.7269999980926514
+          "score": 0.7139999866485596
         },
         {
           "id": "https://openalex.org/keywords/deep-saline-aquifers",
           "display_name": "deep saline aquifers",
-          "score": 0.9670000076293945
+          "score": 0.9679999947547913
         },
         {
           "id": "https://openalex.org/keywords/depleted-oil-and-gas-reservoirs",
           "display_name": "depleted oil and gas reservoirs",
-          "score": 0.9919999837875366
+          "score": 0.9909999966621399
         },
         {
           "id": "https://openalex.org/keywords/sedimentary-basins",
           "display_name": "sedimentary basins",
-          "score": 0.8209999799728394
+          "score": 0.8050000071525574
         },
         {
           "id": "https://openalex.org/keywords/effective-storage-capacity",
           "display_name": "effective storage capacity",
-          "score": 0.765999972820282
+          "score": 0.7580000162124634
         },
         {
-          "id": "https://openalex.org/keywords/uncertainty-analysis",
-          "display_name": "uncertainty analysis",
-          "score": 0.5450000166893005
-        },
-        {
-          "id": "https://openalex.org/keywords/monte-carlo-simulation",
-          "display_name": "Monte Carlo simulation",
-          "score": 0.9049999713897705
+          "id": "https://openalex.org/keywords/monte-carlo-uncertainty-analysis",
+          "display_name": "Monte Carlo uncertainty analysis",
+          "score": 0.5820000171661377
         },
         {
           "id": "https://openalex.org/keywords/saudi-arabia",
           "display_name": "Saudi Arabia",
-          "score": 0.5929999947547913
+          "score": 0.625
         },
         {
           "id": "https://openalex.org/keywords/net-zero-carbon-emissions",
           "display_name": "net-zero carbon emissions",
-          "score": 0.6819999814033508
+          "score": 0.6629999876022339
         }
       ],
       "concepts": [
@@ -7969,14 +7964,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         },
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.8485000133514404,
-          "display_name": "Affordable and clean energy"
+          "score": 0.8485000133514404
         }
       ],
       "study_designs": [],
@@ -8999,7 +8994,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2023-08-11T00:00:00"
     },
     {
@@ -11927,14 +11922,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         },
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         }
       ],
       "study_designs": [],
@@ -13826,9 +13821,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142,
-          "display_name": "Climate action"
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
@@ -15424,24 +15419,24 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         },
         {
+          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.7207000255584717,
-          "display_name": "Industry, innovation and infrastructure"
+          "score": 0.7207000255584717
         },
         {
+          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
-          "score": 0.5925999879837036,
-          "display_name": "Responsible consumption and production"
+          "score": 0.5925999879837036
         },
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy"
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -16446,13 +16441,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.6344,
+      "fwci": 2.6242,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 169,
+      "cited_by_count": 170,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88228782,
+        "value": 0.88191745,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -17319,7 +17314,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2018,
@@ -17350,7 +17345,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -25939,9 +25934,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927,
-          "display_name": "Climate action"
+          "score": 0.821399986743927
         }
       ],
       "study_designs": [],
@@ -28101,14 +28096,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy"
+          "score": 0.5690000057220459
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -29431,13 +29426,13 @@
         "currency": "USD",
         "value_usd": 2690
       },
-      "fwci": 4.6884,
+      "fwci": 4.6681,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95358292,
+        "value": 0.95332486,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -29865,9 +29860,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142,
-          "display_name": "Climate action"
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
@@ -31108,14 +31103,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.9853000044822693,
-          "display_name": "Affordable and clean energy"
+          "score": 0.9853000044822693
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.685699999332428,
-          "display_name": "Climate action"
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],
@@ -35811,9 +35806,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -37002,19 +36997,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 1,
-          "display_name": "Affordable and clean energy"
+          "score": 1
         },
         {
+          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
-          "score": 1,
-          "display_name": "Industry, innovation and infrastructure"
+          "score": 1
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -38642,19 +38637,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         },
         {
+          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
-          "score": 0.5925999879837036,
-          "display_name": "Responsible consumption and production"
+          "score": 0.5925999879837036
         },
         {
+          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.5378999710083008,
-          "display_name": "Industry, innovation and infrastructure"
+          "score": 0.5378999710083008
         }
       ],
       "study_designs": [],
@@ -40823,17 +40818,17 @@
         "value_usd": 3490
       },
       "apc_paid": {
-        "value": 3490,
-        "currency": "USD",
-        "value_usd": 3490
+        "value": 4118,
+        "currency": "EUR",
+        "value_usd": 4653
       },
-      "fwci": 1.3143,
+      "fwci": 1.3084,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.737987,
+        "value": 0.73711995,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -41655,9 +41650,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -42322,7 +42317,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2025-04-05T00:00:00"
     },
     {
@@ -42630,13 +42625,13 @@
         "currency": "USD",
         "value_usd": 3490
       },
-      "fwci": 1.2648,
+      "fwci": 1.2581,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72311297,
+        "value": 0.7215959,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -43052,9 +43047,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -43936,13 +43931,13 @@
         "currency": "USD",
         "value_usd": 3170
       },
-      "fwci": 3.1205,
+      "fwci": 3.0874,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89510404,
+        "value": 0.89409764,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -44505,24 +44500,24 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
-          "score": 1,
-          "display_name": "Industry, innovation and infrastructure"
+          "score": 1
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         },
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.878000020980835,
-          "display_name": "Affordable and clean energy"
+          "score": 0.878000020980835
         },
         {
+          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
-          "score": 0.6000000238418579,
-          "display_name": "Responsible consumption and production"
+          "score": 0.6000000238418579
         }
       ],
       "study_designs": [],
@@ -46783,13 +46778,13 @@
         "value_usd": 3350
       },
       "apc_paid": null,
-      "fwci": 5.7455,
+      "fwci": 5.665,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94525248,
+        "value": 0.94404506,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -49220,14 +49215,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.875,
-          "display_name": "Affordable and clean energy"
+          "score": 0.875
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -53343,9 +53338,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927,
-          "display_name": "Climate action"
+          "score": 0.821399986743927
         }
       ],
       "study_designs": [],
@@ -53977,14 +53972,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "score": 0.9786999821662903
         },
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy"
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -57055,14 +57050,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         },
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy"
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -59035,14 +59030,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         },
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.4000000059604645,
-          "display_name": "Affordable and clean energy"
+          "score": 0.4000000059604645
         }
       ],
       "study_designs": [],
@@ -61018,14 +61013,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         },
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75,
-          "display_name": "Affordable and clean energy"
+          "score": 0.75
         }
       ],
       "study_designs": [],
@@ -62087,14 +62082,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         },
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75,
-          "display_name": "Affordable and clean energy"
+          "score": 0.75
         }
       ],
       "study_designs": [],
@@ -63261,14 +63256,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -63985,9 +63980,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142,
-          "display_name": "Climate action"
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
@@ -64618,14 +64613,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.9853000044822693,
-          "display_name": "Affordable and clean energy"
+          "score": 0.9853000044822693
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.685699999332428,
-          "display_name": "Climate action"
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],
@@ -66554,9 +66549,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -67652,9 +67647,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -68119,9 +68114,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -68168,6 +68163,1156 @@
       ],
       "updated_date": "2026-11-21T10:27:49.728292",
       "created_date": "2021-09-27T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W172805368",
+      "doi": "https://doi.org/10.3133/ofr90315",
+      "title": "Geology of the Mahd Adh Dhahab District, Kingdom of Saudi Arabia",
+      "display_name": "Geology of the Mahd Adh Dhahab District, Kingdom of Saudi Arabia",
+      "alternate_titles": [],
+      "publication_year": 1990,
+      "publication_date": "1990-01-01",
+      "ids": {
+        "openalex": "https://openalex.org/W172805368",
+        "doi": "https://doi.org/10.3133/ofr90315",
+        "mag": "172805368"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.3133/ofr90315",
+        "doi": "https://doi.org/10.3133/ofr90315",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3133/ofr90315",
+        "pdf_url": "https://pubs.usgs.gov/of/1990/0315/report.pdf",
+        "source": {
+          "id": "https://openalex.org/S4210194219",
+          "display_name": "Antarctica A Keystone in a Changing World",
+          "issn_l": "0196-1497",
+          "issn": [
+            "0196-1497",
+            "2331-1258",
+            "2332-4899"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [
+            "poland-20",
+            "russia-white-list-4"
+          ],
+          "host_organization": "https://openalex.org/P4310316088",
+          "host_organization_name": "United States Department of the Interior",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310316088"
+          ],
+          "host_organization_lineage_names": [
+            "United States Department of the Interior"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Open-File Report",
+        "raw_type": "report-component"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W172805368"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "report",
+      "is_traditional": false,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://pubs.usgs.gov/of/1990/0315/report.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5074794653",
+            "display_name": "Abdulkader M. Afifi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3193-4792",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3193-4792"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "A.M. Afifi",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5074794653"
+      ],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": null,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 6,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": null,
+      "cited_by_percentile_year": null,
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10001",
+        "display_name": "Geological and Geochemical Analysis",
+        "score": 0.7792999744415283,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1906",
+          "display_name": "Geochemistry and Petrology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10001",
+          "display_name": "Geological and Geochemical Analysis",
+          "score": 0.7792999744415283,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0.11829999834299088,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13177",
+          "display_name": "Geological and Geophysical Studies",
+          "score": 0.08590000122785568,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/volcanic-stratigraphy",
+          "display_name": "volcanic stratigraphy",
+          "score": 0.847000002861023
+        },
+        {
+          "id": "https://openalex.org/keywords/subvolcanic-intrusions",
+          "display_name": "subvolcanic intrusions",
+          "score": 0.6890000104904175
+        },
+        {
+          "id": "https://openalex.org/keywords/ignimbrites",
+          "display_name": "ignimbrites",
+          "score": 0.8999999761581421
+        },
+        {
+          "id": "https://openalex.org/keywords/pyroclastic-rocks",
+          "display_name": "pyroclastic rocks",
+          "score": 0.7979999780654907
+        },
+        {
+          "id": "https://openalex.org/keywords/hydrothermal-alteration",
+          "display_name": "hydrothermal alteration",
+          "score": 0.7900000214576721
+        },
+        {
+          "id": "https://openalex.org/keywords/albitization",
+          "display_name": "albitization",
+          "score": 0.8650000095367432
+        },
+        {
+          "id": "https://openalex.org/keywords/microcline",
+          "display_name": "microcline",
+          "score": 0.5270000100135803
+        },
+        {
+          "id": "https://openalex.org/keywords/magmatic-differentiation",
+          "display_name": "magma differentiation",
+          "score": 0.5139999985694885
+        },
+        {
+          "id": "https://openalex.org/keywords/geological-history",
+          "display_name": "geological history",
+          "score": 0.5329999923706055
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8342154622077942
+        },
+        {
+          "id": "https://openalex.org/C193429443",
+          "wikidata": "https://www.wikidata.org/wiki/Q847257",
+          "display_name": "Felsic",
+          "level": 3,
+          "score": 0.7704536318778992
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.7189976572990417
+        },
+        {
+          "id": "https://openalex.org/C25822816",
+          "wikidata": "https://www.wikidata.org/wiki/Q190727",
+          "display_name": "Rhyolite",
+          "level": 4,
+          "score": 0.5807639956474304
+        },
+        {
+          "id": "https://openalex.org/C95869378",
+          "wikidata": "https://www.wikidata.org/wiki/Q512121",
+          "display_name": "Pyroclastic rock",
+          "level": 3,
+          "score": 0.49055737257003784
+        },
+        {
+          "id": "https://openalex.org/C112764850",
+          "wikidata": "https://www.wikidata.org/wiki/Q380971",
+          "display_name": "Metamorphism",
+          "level": 2,
+          "score": 0.4758607745170593
+        },
+        {
+          "id": "https://openalex.org/C161509811",
+          "wikidata": "https://www.wikidata.org/wiki/Q43338",
+          "display_name": "Basalt",
+          "level": 2,
+          "score": 0.4661223888397217
+        },
+        {
+          "id": "https://openalex.org/C192241223",
+          "wikidata": "https://www.wikidata.org/wiki/Q108689",
+          "display_name": "Volcanic rock",
+          "level": 3,
+          "score": 0.3775821328163147
+        },
+        {
+          "id": "https://openalex.org/C167284885",
+          "wikidata": "https://www.wikidata.org/wiki/Q764372",
+          "display_name": "Mafic",
+          "level": 2,
+          "score": 0.3404652774333954
+        },
+        {
+          "id": "https://openalex.org/C120806208",
+          "wikidata": "https://www.wikidata.org/wiki/Q8072",
+          "display_name": "Volcano",
+          "level": 2,
+          "score": 0.13434568047523499
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.3133/ofr90315",
+          "doi": "https://doi.org/10.3133/ofr90315",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3133/ofr90315",
+          "pdf_url": "https://pubs.usgs.gov/of/1990/0315/report.pdf",
+          "source": {
+            "id": "https://openalex.org/S4210194219",
+            "display_name": "Antarctica A Keystone in a Changing World",
+            "issn_l": "0196-1497",
+            "issn": [
+              "0196-1497",
+              "2331-1258",
+              "2332-4899"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [
+              "poland-20",
+              "russia-white-list-4"
+            ],
+            "host_organization": "https://openalex.org/P4310316088",
+            "host_organization_name": "United States Department of the Interior",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310316088"
+            ],
+            "host_organization_lineage_names": [
+              "United States Department of the Interior"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Open-File Report",
+          "raw_type": "report-component"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.3133/ofr90315",
+        "doi": "https://doi.org/10.3133/ofr90315",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3133/ofr90315",
+        "pdf_url": "https://pubs.usgs.gov/of/1990/0315/report.pdf",
+        "source": {
+          "id": "https://openalex.org/S4210194219",
+          "display_name": "Antarctica A Keystone in a Changing World",
+          "issn_l": "0196-1497",
+          "issn": [
+            "0196-1497",
+            "2331-1258",
+            "2332-4899"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [
+            "poland-20",
+            "russia-white-list-4"
+          ],
+          "host_organization": "https://openalex.org/P4310316088",
+          "host_organization_name": "United States Department of the Interior",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310316088"
+          ],
+          "host_organization_lineage_names": [
+            "United States Department of the Interior"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Open-File Report",
+        "raw_type": "report-component"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320332183",
+          "display_name": "U.S. Geological Survey",
+          "ror": "https://ror.org/035a68863"
+        }
+      ],
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W172805368.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W172805368.grobid-xml"
+      },
+      "referenced_works_count": 25,
+      "referenced_works": [
+        "https://openalex.org/W4771767",
+        "https://openalex.org/W19916986",
+        "https://openalex.org/W100730447",
+        "https://openalex.org/W104105587",
+        "https://openalex.org/W159236770",
+        "https://openalex.org/W188968803",
+        "https://openalex.org/W855175335",
+        "https://openalex.org/W1551948338",
+        "https://openalex.org/W1963900954",
+        "https://openalex.org/W1964225065",
+        "https://openalex.org/W1976028235",
+        "https://openalex.org/W1996476664",
+        "https://openalex.org/W2001963246",
+        "https://openalex.org/W2020417629",
+        "https://openalex.org/W2021987309",
+        "https://openalex.org/W2033708340",
+        "https://openalex.org/W2095633464",
+        "https://openalex.org/W2096995891",
+        "https://openalex.org/W2105071102",
+        "https://openalex.org/W2325019720",
+        "https://openalex.org/W2530033237",
+        "https://openalex.org/W2583580176",
+        "https://openalex.org/W2756349493",
+        "https://openalex.org/W3103064985",
+        "https://openalex.org/W4254338054"
+      ],
+      "related_works": [
+        "https://openalex.org/W2328828540",
+        "https://openalex.org/W2065449204",
+        "https://openalex.org/W124351050",
+        "https://openalex.org/W368438504",
+        "https://openalex.org/W2968025284",
+        "https://openalex.org/W1497334854",
+        "https://openalex.org/W4233353646",
+        "https://openalex.org/W1964049928",
+        "https://openalex.org/W2364103746",
+        "https://openalex.org/W2910443237"
+      ],
+      "abstract_inverted_index": {
+        "2": [
+          3
+        ],
+        "200": [
+          1
+        ],
+        "Approximately": [
+          0
+        ],
+        "km": [
+          2,
+          214
+        ],
+        "around": [
+          4
+        ],
+        "the": [
+          5,
+          19,
+          36,
+          75,
+          92,
+          129,
+          138,
+          144,
+          157,
+          162,
+          184,
+          188,
+          204,
+          219,
+          224,
+          231,
+          297,
+          307
+        ],
+        "Mahd": [
+          6,
+          23,
+          102,
+          121,
+          174,
+          189,
+          205,
+          225,
+          232
+        ],
+        "adh": [
+          7,
+          175
+        ],
+        "Dhahab": [
+          8,
+          176
+        ],
+        "mine": [
+          9
+        ],
+        "were": [
+          10,
+          115,
+          251
+        ],
+        "mapped": [
+          11
+        ],
+        "at": [
+          12,
+          173
+        ],
+        "1:18,000": [
+          13
+        ],
+        "scale,": [
+          14
+        ],
+        "with": [
+          15,
+          86,
+          296
+        ],
+        "emphasis": [
+          16
+        ],
+        "on": [
+          17
+        ],
+        "establishing": [
+          18
+        ],
+        "volcanic": [
+          20
+        ],
+        "stratigraphy.": [
+          21
+        ],
+        "The": [
+          22,
+          48,
+          68,
+          101,
+          120,
+          193,
+          246,
+          288
+        ],
+        "Group,": [
+          24
+        ],
+        "which": [
+          25,
+          42,
+          78,
+          95,
+          114,
+          278
+        ],
+        "rests": [
+          26
+        ],
+        "over": [
+          27
+        ],
+        "a": [
+          28,
+          53,
+          58
+        ],
+        "basement": [
+          29,
+          220
+        ],
+        "of": [
+          30,
+          81,
+          98,
+          113,
+          128,
+          137,
+          143,
+          147,
+          156,
+          161,
+          203,
+          215,
+          218,
+          260,
+          300,
+          310
+        ],
+        "metamorphosed": [
+          31
+        ],
+        "tonalite,": [
+          32
+        ],
+        "is": [
+          33,
+          50,
+          72,
+          180
+        ],
+        "divided": [
+          34,
+          51,
+          73
+        ],
+        "into": [
+          35,
+          52,
+          74
+        ],
+        "Lahuf": [
+          37,
+          49
+        ],
+        "formation": [
+          38,
+          71
+        ],
+        "and": [
+          39,
+          63,
+          89,
+          91,
+          108,
+          132,
+          151,
+          177,
+          190,
+          206,
+          209,
+          239,
+          248,
+          262,
+          302
+        ],
+        "Tuwal": [
+          40,
+          70
+        ],
+        "formation,": [
+          41
+        ],
+        "are": [
+          43,
+          294
+        ],
+        "separated": [
+          44
+        ],
+        "by": [
+          45,
+          126
+        ],
+        "an": [
+          46,
+          64
+        ],
+        "unconformity.": [
+          47
+        ],
+        "lower": [
+          54
+        ],
+        "felsic": [
+          55,
+          60,
+          83
+        ],
+        "pyroclastic": [
+          56,
+          84
+        ],
+        "member,": [
+          57,
+          62,
+          77,
+          94
+        ],
+        "middle": [
+          59
+        ],
+        "tuff": [
+          61
+        ],
+        "upper": [
+          65
+        ],
+        "mafic": [
+          66
+        ],
+        "member.": [
+          67
+        ],
+        "overlying": [
+          69,
+          139
+        ],
+        "Mine": [
+          76
+        ],
+        "consists": [
+          79,
+          96
+        ],
+        "predominantly": [
+          80,
+          97
+        ],
+        "subaqueous": [
+          82
+        ],
+        "rocks": [
+          85,
+          127,
+          160,
+          286
+        ],
+        "minor": [
+          87
+        ],
+        "dolostone": [
+          88
+        ],
+        "chert,": [
+          90
+        ],
+        "Ghuwayshat": [
+          93
+        ],
+        "subaerial": [
+          99
+        ],
+        "ignimbrites.": [
+          100
+        ],
+        "Group": [
+          103,
+          122,
+          233
+        ],
+        "also": [
+          104,
+          263
+        ],
+        "contains": [
+          105
+        ],
+        "numerous": [
+          106
+        ],
+        "basaltic": [
+          107,
+          238
+        ],
+        "rhyolitic": [
+          109
+        ],
+        "subvolcanic": [
+          110
+        ],
+        "intrusions,": [
+          111
+        ],
+        "some": [
+          112
+        ],
+        "extruded": [
+          116
+        ],
+        "as": [
+          117
+        ],
+        "lava": [
+          118,
+          153
+        ],
+        "flows.": [
+          119,
+          154
+        ],
+        "was": [
+          123,
+          199,
+          234
+        ],
+        "folded,": [
+          124
+        ],
+        "intruded": [
+          125
+        ],
+        "Ramram": [
+          130
+        ],
+        "cauldron,": [
+          131
+        ],
+        "eroded": [
+          133
+        ],
+        "prior": [
+          134
+        ],
+        "to": [
+          135,
+          183,
+          223,
+          305
+        ],
+        "deposition": [
+          136,
+          202
+        ],
+        "Ghamr": [
+          140,
+          163,
+          191,
+          207
+        ],
+        "group.": [
+          141
+        ],
+        "Remnants": [
+          142
+        ],
+        "latter": [
+          145
+        ],
+        "consist": [
+          146
+        ],
+        "fanglomerate,": [
+          148
+        ],
+        "volcaniclastic": [
+          149
+        ],
+        "sediments,": [
+          150
+        ],
+        "dacitic": [
+          152
+        ],
+        "Burial": [
+          155
+        ],
+        "region": [
+          158
+        ],
+        "under": [
+          159
+        ],
+        "group": [
+          164
+        ],
+        "probably": [
+          165,
+          181
+        ],
+        "accounts": [
+          166,
+          210
+        ],
+        "for": [
+          167,
+          211
+        ],
+        "prehnite-pumpelleyite": [
+          168
+        ],
+        "facies": [
+          169
+        ],
+        "metamorphism.": [
+          170
+        ],
+        "Vein": [
+          171
+        ],
+        "mineralization": [
+          172
+        ],
+        "other": [
+          178
+        ],
+        "occurrences": [
+          179
+        ],
+        "unrelated": [
+          182
+        ],
+        "magmatism": [
+          185
+        ],
+        "that": [
+          186,
+          230,
+          242
+        ],
+        "produced": [
+          187,
+          235
+        ],
+        "groups.": [
+          192
+        ],
+        "Wadi": [
+          194
+        ],
+        "Sayilah-Wadi": [
+          195
+        ],
+        "Ghadayrah": [
+          196
+        ],
+        "fault": [
+          197
+        ],
+        "system": [
+          198
+        ],
+        "active": [
+          200
+        ],
+        "during": [
+          201,
+          254,
+          264
+        ],
+        "groups": [
+          208
+        ],
+        "about": [
+          212
+        ],
+        "2.6": [
+          213
+        ],
+        "cumulate": [
+          216
+        ],
+        "uplift": [
+          217
+        ],
+        "block": [
+          221
+        ],
+        "relative": [
+          222
+        ],
+        "basin.": [
+          226
+        ],
+        "Major-element": [
+          227
+        ],
+        "data": [
+          228,
+          291,
+          299
+        ],
+        "show": [
+          229
+        ],
+        "from": [
+          236,
+          284
+        ],
+        "separate": [
+          237
+        ],
+        "dacitic-rhyolitic": [
+          240
+        ],
+        "magmas": [
+          241
+        ],
+        "overlapped": [
+          243
+        ],
+        "without": [
+          244
+        ],
+        "mixing.": [
+          245
+        ],
+        "alkalis": [
+          247
+        ],
+        "alkaline-earth": [
+          249
+        ],
+        "elements": [
+          250
+        ],
+        "particularly": [
+          252
+        ],
+        "mobile": [
+          253
+        ],
+        "metamorphism": [
+          255
+        ],
+        "(which": [
+          256,
+          267
+        ],
+        "caused": [
+          257
+        ],
+        "widespread": [
+          258
+        ],
+        "albitization": [
+          259
+        ],
+        "feldspars)": [
+          261
+        ],
+        "hydrothermal": [
+          265
+        ],
+        "alteration": [
+          266
+        ],
+        "added": [
+          268
+        ],
+        "secondary": [
+          269
+        ],
+        "microcline).": [
+          270
+        ],
+        "This": [
+          271
+        ],
+        "mobility": [
+          272
+        ],
+        "adversely": [
+          273
+        ],
+        "affected": [
+          274
+        ],
+        "rubidium-strontium": [
+          275
+        ],
+        "whole-rock": [
+          276,
+          280
+        ],
+        "systematics,": [
+          277
+        ],
+        "makes": [
+          279
+        ],
+        "isochron": [
+          281
+        ],
+        "dates": [
+          282
+        ],
+        "obtained": [
+          283
+        ],
+        "these": [
+          285
+        ],
+        "questionable.": [
+          287
+        ],
+        "new": [
+          289
+        ],
+        "geological": [
+          290
+        ],
+        "presented": [
+          292
+        ],
+        "here": [
+          293
+        ],
+        "combined": [
+          295
+        ],
+        "geochronologic": [
+          298
+        ],
+        "Calvez": [
+          301
+        ],
+        "Kemp": [
+          303
+        ],
+        "(1982)": [
+          304
+        ],
+        "re-interpret": [
+          306
+        ],
+        "geologic": [
+          308
+        ],
+        "history": [
+          309
+        ],
+        "this": [
+          311
+        ],
+        "area.": [
+          312
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W172805368",
+      "counts_by_year": [
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-28T09:27:14.034486",
+      "created_date": "2016-06-24T00:00:00"
     },
     {
       "id": "https://openalex.org/W159236770",
@@ -69622,1152 +70767,6 @@
       "counts_by_year": [
         {
           "year": 2020,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W172805368",
-      "doi": "https://doi.org/10.3133/ofr90315",
-      "title": "Geology of the Mahd Adh Dhahab District, Kingdom of Saudi Arabia",
-      "display_name": "Geology of the Mahd Adh Dhahab District, Kingdom of Saudi Arabia",
-      "alternate_titles": [],
-      "publication_year": 1990,
-      "publication_date": "1990-01-01",
-      "ids": {
-        "openalex": "https://openalex.org/W172805368",
-        "doi": "https://doi.org/10.3133/ofr90315",
-        "mag": "172805368"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.3133/ofr90315",
-        "doi": "https://doi.org/10.3133/ofr90315",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.3133/ofr90315",
-        "pdf_url": "https://pubs.usgs.gov/of/1990/0315/report.pdf",
-        "source": {
-          "id": "https://openalex.org/S4210194219",
-          "display_name": "Antarctica A Keystone in a Changing World",
-          "issn_l": "0196-1497",
-          "issn": [
-            "0196-1497",
-            "2331-1258",
-            "2332-4899"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "listed_in": [
-            "poland-20",
-            "russia-white-list-4"
-          ],
-          "host_organization": "https://openalex.org/P4310316088",
-          "host_organization_name": "United States Department of the Interior",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310316088"
-          ],
-          "host_organization_lineage_names": [
-            "United States Department of the Interior"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Open-File Report",
-        "raw_type": "report-component"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W172805368"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "report",
-      "is_traditional": false,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "bronze",
-        "oa_url": "https://pubs.usgs.gov/of/1990/0315/report.pdf",
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5074794653",
-            "display_name": "Abdulkader M. Afifi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-3193-4792",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-3193-4792"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "A.M. Afifi",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5074794653"
-      ],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": null,
-      "is_authors_truncated": false,
-      "has_fulltext": true,
-      "cited_by_count": 5,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": null,
-      "cited_by_percentile_year": null,
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10001",
-        "display_name": "Geological and Geochemical Analysis",
-        "score": 0.7792999744415283,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1906",
-          "display_name": "Geochemistry and Petrology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10001",
-          "display_name": "Geological and Geochemical Analysis",
-          "score": 0.7792999744415283,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0.11829999834299088,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13177",
-          "display_name": "Geological and Geophysical Studies",
-          "score": 0.08590000122785568,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/volcanic-stratigraphy",
-          "display_name": "volcanic stratigraphy",
-          "score": 0.847000002861023
-        },
-        {
-          "id": "https://openalex.org/keywords/subvolcanic-intrusions",
-          "display_name": "subvolcanic intrusions",
-          "score": 0.6890000104904175
-        },
-        {
-          "id": "https://openalex.org/keywords/ignimbrites",
-          "display_name": "ignimbrites",
-          "score": 0.8999999761581421
-        },
-        {
-          "id": "https://openalex.org/keywords/pyroclastic-rocks",
-          "display_name": "pyroclastic rocks",
-          "score": 0.7979999780654907
-        },
-        {
-          "id": "https://openalex.org/keywords/hydrothermal-alteration",
-          "display_name": "hydrothermal alteration",
-          "score": 0.7900000214576721
-        },
-        {
-          "id": "https://openalex.org/keywords/albitization",
-          "display_name": "albitization",
-          "score": 0.8650000095367432
-        },
-        {
-          "id": "https://openalex.org/keywords/microcline",
-          "display_name": "microcline",
-          "score": 0.5270000100135803
-        },
-        {
-          "id": "https://openalex.org/keywords/magmatic-differentiation",
-          "display_name": "magma differentiation",
-          "score": 0.5139999985694885
-        },
-        {
-          "id": "https://openalex.org/keywords/geological-history",
-          "display_name": "geological history",
-          "score": 0.5329999923706055
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8342154622077942
-        },
-        {
-          "id": "https://openalex.org/C193429443",
-          "wikidata": "https://www.wikidata.org/wiki/Q847257",
-          "display_name": "Felsic",
-          "level": 3,
-          "score": 0.7704536318778992
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.7189976572990417
-        },
-        {
-          "id": "https://openalex.org/C25822816",
-          "wikidata": "https://www.wikidata.org/wiki/Q190727",
-          "display_name": "Rhyolite",
-          "level": 4,
-          "score": 0.5807639956474304
-        },
-        {
-          "id": "https://openalex.org/C95869378",
-          "wikidata": "https://www.wikidata.org/wiki/Q512121",
-          "display_name": "Pyroclastic rock",
-          "level": 3,
-          "score": 0.49055737257003784
-        },
-        {
-          "id": "https://openalex.org/C112764850",
-          "wikidata": "https://www.wikidata.org/wiki/Q380971",
-          "display_name": "Metamorphism",
-          "level": 2,
-          "score": 0.4758607745170593
-        },
-        {
-          "id": "https://openalex.org/C161509811",
-          "wikidata": "https://www.wikidata.org/wiki/Q43338",
-          "display_name": "Basalt",
-          "level": 2,
-          "score": 0.4661223888397217
-        },
-        {
-          "id": "https://openalex.org/C192241223",
-          "wikidata": "https://www.wikidata.org/wiki/Q108689",
-          "display_name": "Volcanic rock",
-          "level": 3,
-          "score": 0.3775821328163147
-        },
-        {
-          "id": "https://openalex.org/C167284885",
-          "wikidata": "https://www.wikidata.org/wiki/Q764372",
-          "display_name": "Mafic",
-          "level": 2,
-          "score": 0.3404652774333954
-        },
-        {
-          "id": "https://openalex.org/C120806208",
-          "wikidata": "https://www.wikidata.org/wiki/Q8072",
-          "display_name": "Volcano",
-          "level": 2,
-          "score": 0.13434568047523499
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.3133/ofr90315",
-          "doi": "https://doi.org/10.3133/ofr90315",
-          "is_oa": true,
-          "landing_page_url": "https://doi.org/10.3133/ofr90315",
-          "pdf_url": "https://pubs.usgs.gov/of/1990/0315/report.pdf",
-          "source": {
-            "id": "https://openalex.org/S4210194219",
-            "display_name": "Antarctica A Keystone in a Changing World",
-            "issn_l": "0196-1497",
-            "issn": [
-              "0196-1497",
-              "2331-1258",
-              "2332-4899"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [
-              "poland-20",
-              "russia-white-list-4"
-            ],
-            "host_organization": "https://openalex.org/P4310316088",
-            "host_organization_name": "United States Department of the Interior",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310316088"
-            ],
-            "host_organization_lineage_names": [
-              "United States Department of the Interior"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Open-File Report",
-          "raw_type": "report-component"
-        }
-      ],
-      "best_oa_location": {
-        "id": "doi:10.3133/ofr90315",
-        "doi": "https://doi.org/10.3133/ofr90315",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.3133/ofr90315",
-        "pdf_url": "https://pubs.usgs.gov/of/1990/0315/report.pdf",
-        "source": {
-          "id": "https://openalex.org/S4210194219",
-          "display_name": "Antarctica A Keystone in a Changing World",
-          "issn_l": "0196-1497",
-          "issn": [
-            "0196-1497",
-            "2331-1258",
-            "2332-4899"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "listed_in": [
-            "poland-20",
-            "russia-white-list-4"
-          ],
-          "host_organization": "https://openalex.org/P4310316088",
-          "host_organization_name": "United States Department of the Interior",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310316088"
-          ],
-          "host_organization_lineage_names": [
-            "United States Department of the Interior"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Open-File Report",
-        "raw_type": "report-component"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320332183",
-          "display_name": "U.S. Geological Survey",
-          "ror": "https://ror.org/035a68863"
-        }
-      ],
-      "has_content": {
-        "pdf": true,
-        "grobid_xml": true
-      },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W172805368.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W172805368.grobid-xml"
-      },
-      "referenced_works_count": 25,
-      "referenced_works": [
-        "https://openalex.org/W4771767",
-        "https://openalex.org/W19916986",
-        "https://openalex.org/W100730447",
-        "https://openalex.org/W104105587",
-        "https://openalex.org/W159236770",
-        "https://openalex.org/W188968803",
-        "https://openalex.org/W855175335",
-        "https://openalex.org/W1551948338",
-        "https://openalex.org/W1963900954",
-        "https://openalex.org/W1964225065",
-        "https://openalex.org/W1976028235",
-        "https://openalex.org/W1996476664",
-        "https://openalex.org/W2001963246",
-        "https://openalex.org/W2020417629",
-        "https://openalex.org/W2021987309",
-        "https://openalex.org/W2033708340",
-        "https://openalex.org/W2095633464",
-        "https://openalex.org/W2096995891",
-        "https://openalex.org/W2105071102",
-        "https://openalex.org/W2325019720",
-        "https://openalex.org/W2530033237",
-        "https://openalex.org/W2583580176",
-        "https://openalex.org/W2756349493",
-        "https://openalex.org/W3103064985",
-        "https://openalex.org/W4254338054"
-      ],
-      "related_works": [
-        "https://openalex.org/W2328828540",
-        "https://openalex.org/W2065449204",
-        "https://openalex.org/W124351050",
-        "https://openalex.org/W368438504",
-        "https://openalex.org/W2968025284",
-        "https://openalex.org/W1497334854",
-        "https://openalex.org/W4233353646",
-        "https://openalex.org/W1964049928",
-        "https://openalex.org/W2364103746",
-        "https://openalex.org/W2910443237"
-      ],
-      "abstract_inverted_index": {
-        "2": [
-          3
-        ],
-        "200": [
-          1
-        ],
-        "Approximately": [
-          0
-        ],
-        "km": [
-          2,
-          214
-        ],
-        "around": [
-          4
-        ],
-        "the": [
-          5,
-          19,
-          36,
-          75,
-          92,
-          129,
-          138,
-          144,
-          157,
-          162,
-          184,
-          188,
-          204,
-          219,
-          224,
-          231,
-          297,
-          307
-        ],
-        "Mahd": [
-          6,
-          23,
-          102,
-          121,
-          174,
-          189,
-          205,
-          225,
-          232
-        ],
-        "adh": [
-          7,
-          175
-        ],
-        "Dhahab": [
-          8,
-          176
-        ],
-        "mine": [
-          9
-        ],
-        "were": [
-          10,
-          115,
-          251
-        ],
-        "mapped": [
-          11
-        ],
-        "at": [
-          12,
-          173
-        ],
-        "1:18,000": [
-          13
-        ],
-        "scale,": [
-          14
-        ],
-        "with": [
-          15,
-          86,
-          296
-        ],
-        "emphasis": [
-          16
-        ],
-        "on": [
-          17
-        ],
-        "establishing": [
-          18
-        ],
-        "volcanic": [
-          20
-        ],
-        "stratigraphy.": [
-          21
-        ],
-        "The": [
-          22,
-          48,
-          68,
-          101,
-          120,
-          193,
-          246,
-          288
-        ],
-        "Group,": [
-          24
-        ],
-        "which": [
-          25,
-          42,
-          78,
-          95,
-          114,
-          278
-        ],
-        "rests": [
-          26
-        ],
-        "over": [
-          27
-        ],
-        "a": [
-          28,
-          53,
-          58
-        ],
-        "basement": [
-          29,
-          220
-        ],
-        "of": [
-          30,
-          81,
-          98,
-          113,
-          128,
-          137,
-          143,
-          147,
-          156,
-          161,
-          203,
-          215,
-          218,
-          260,
-          300,
-          310
-        ],
-        "metamorphosed": [
-          31
-        ],
-        "tonalite,": [
-          32
-        ],
-        "is": [
-          33,
-          50,
-          72,
-          180
-        ],
-        "divided": [
-          34,
-          51,
-          73
-        ],
-        "into": [
-          35,
-          52,
-          74
-        ],
-        "Lahuf": [
-          37,
-          49
-        ],
-        "formation": [
-          38,
-          71
-        ],
-        "and": [
-          39,
-          63,
-          89,
-          91,
-          108,
-          132,
-          151,
-          177,
-          190,
-          206,
-          209,
-          239,
-          248,
-          262,
-          302
-        ],
-        "Tuwal": [
-          40,
-          70
-        ],
-        "formation,": [
-          41
-        ],
-        "are": [
-          43,
-          294
-        ],
-        "separated": [
-          44
-        ],
-        "by": [
-          45,
-          126
-        ],
-        "an": [
-          46,
-          64
-        ],
-        "unconformity.": [
-          47
-        ],
-        "lower": [
-          54
-        ],
-        "felsic": [
-          55,
-          60,
-          83
-        ],
-        "pyroclastic": [
-          56,
-          84
-        ],
-        "member,": [
-          57,
-          62,
-          77,
-          94
-        ],
-        "middle": [
-          59
-        ],
-        "tuff": [
-          61
-        ],
-        "upper": [
-          65
-        ],
-        "mafic": [
-          66
-        ],
-        "member.": [
-          67
-        ],
-        "overlying": [
-          69,
-          139
-        ],
-        "Mine": [
-          76
-        ],
-        "consists": [
-          79,
-          96
-        ],
-        "predominantly": [
-          80,
-          97
-        ],
-        "subaqueous": [
-          82
-        ],
-        "rocks": [
-          85,
-          127,
-          160,
-          286
-        ],
-        "minor": [
-          87
-        ],
-        "dolostone": [
-          88
-        ],
-        "chert,": [
-          90
-        ],
-        "Ghuwayshat": [
-          93
-        ],
-        "subaerial": [
-          99
-        ],
-        "ignimbrites.": [
-          100
-        ],
-        "Group": [
-          103,
-          122,
-          233
-        ],
-        "also": [
-          104,
-          263
-        ],
-        "contains": [
-          105
-        ],
-        "numerous": [
-          106
-        ],
-        "basaltic": [
-          107,
-          238
-        ],
-        "rhyolitic": [
-          109
-        ],
-        "subvolcanic": [
-          110
-        ],
-        "intrusions,": [
-          111
-        ],
-        "some": [
-          112
-        ],
-        "extruded": [
-          116
-        ],
-        "as": [
-          117
-        ],
-        "lava": [
-          118,
-          153
-        ],
-        "flows.": [
-          119,
-          154
-        ],
-        "was": [
-          123,
-          199,
-          234
-        ],
-        "folded,": [
-          124
-        ],
-        "intruded": [
-          125
-        ],
-        "Ramram": [
-          130
-        ],
-        "cauldron,": [
-          131
-        ],
-        "eroded": [
-          133
-        ],
-        "prior": [
-          134
-        ],
-        "to": [
-          135,
-          183,
-          223,
-          305
-        ],
-        "deposition": [
-          136,
-          202
-        ],
-        "Ghamr": [
-          140,
-          163,
-          191,
-          207
-        ],
-        "group.": [
-          141
-        ],
-        "Remnants": [
-          142
-        ],
-        "latter": [
-          145
-        ],
-        "consist": [
-          146
-        ],
-        "fanglomerate,": [
-          148
-        ],
-        "volcaniclastic": [
-          149
-        ],
-        "sediments,": [
-          150
-        ],
-        "dacitic": [
-          152
-        ],
-        "Burial": [
-          155
-        ],
-        "region": [
-          158
-        ],
-        "under": [
-          159
-        ],
-        "group": [
-          164
-        ],
-        "probably": [
-          165,
-          181
-        ],
-        "accounts": [
-          166,
-          210
-        ],
-        "for": [
-          167,
-          211
-        ],
-        "prehnite-pumpelleyite": [
-          168
-        ],
-        "facies": [
-          169
-        ],
-        "metamorphism.": [
-          170
-        ],
-        "Vein": [
-          171
-        ],
-        "mineralization": [
-          172
-        ],
-        "other": [
-          178
-        ],
-        "occurrences": [
-          179
-        ],
-        "unrelated": [
-          182
-        ],
-        "magmatism": [
-          185
-        ],
-        "that": [
-          186,
-          230,
-          242
-        ],
-        "produced": [
-          187,
-          235
-        ],
-        "groups.": [
-          192
-        ],
-        "Wadi": [
-          194
-        ],
-        "Sayilah-Wadi": [
-          195
-        ],
-        "Ghadayrah": [
-          196
-        ],
-        "fault": [
-          197
-        ],
-        "system": [
-          198
-        ],
-        "active": [
-          200
-        ],
-        "during": [
-          201,
-          254,
-          264
-        ],
-        "groups": [
-          208
-        ],
-        "about": [
-          212
-        ],
-        "2.6": [
-          213
-        ],
-        "cumulate": [
-          216
-        ],
-        "uplift": [
-          217
-        ],
-        "block": [
-          221
-        ],
-        "relative": [
-          222
-        ],
-        "basin.": [
-          226
-        ],
-        "Major-element": [
-          227
-        ],
-        "data": [
-          228,
-          291,
-          299
-        ],
-        "show": [
-          229
-        ],
-        "from": [
-          236,
-          284
-        ],
-        "separate": [
-          237
-        ],
-        "dacitic-rhyolitic": [
-          240
-        ],
-        "magmas": [
-          241
-        ],
-        "overlapped": [
-          243
-        ],
-        "without": [
-          244
-        ],
-        "mixing.": [
-          245
-        ],
-        "alkalis": [
-          247
-        ],
-        "alkaline-earth": [
-          249
-        ],
-        "elements": [
-          250
-        ],
-        "particularly": [
-          252
-        ],
-        "mobile": [
-          253
-        ],
-        "metamorphism": [
-          255
-        ],
-        "(which": [
-          256,
-          267
-        ],
-        "caused": [
-          257
-        ],
-        "widespread": [
-          258
-        ],
-        "albitization": [
-          259
-        ],
-        "feldspars)": [
-          261
-        ],
-        "hydrothermal": [
-          265
-        ],
-        "alteration": [
-          266
-        ],
-        "added": [
-          268
-        ],
-        "secondary": [
-          269
-        ],
-        "microcline).": [
-          270
-        ],
-        "This": [
-          271
-        ],
-        "mobility": [
-          272
-        ],
-        "adversely": [
-          273
-        ],
-        "affected": [
-          274
-        ],
-        "rubidium-strontium": [
-          275
-        ],
-        "whole-rock": [
-          276,
-          280
-        ],
-        "systematics,": [
-          277
-        ],
-        "makes": [
-          279
-        ],
-        "isochron": [
-          281
-        ],
-        "dates": [
-          282
-        ],
-        "obtained": [
-          283
-        ],
-        "these": [
-          285
-        ],
-        "questionable.": [
-          287
-        ],
-        "new": [
-          289
-        ],
-        "geological": [
-          290
-        ],
-        "presented": [
-          292
-        ],
-        "here": [
-          293
-        ],
-        "combined": [
-          295
-        ],
-        "geochronologic": [
-          298
-        ],
-        "Calvez": [
-          301
-        ],
-        "Kemp": [
-          303
-        ],
-        "(1982)": [
-          304
-        ],
-        "re-interpret": [
-          306
-        ],
-        "geologic": [
-          308
-        ],
-        "history": [
-          309
-        ],
-        "this": [
-          311
-        ],
-        "area.": [
-          312
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W172805368",
-      "counts_by_year": [
-        {
-          "year": 2020,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2013,
           "cited_by_count": 1
         }
       ],
@@ -74594,9 +74593,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -75806,14 +75805,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         },
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75,
-          "display_name": "Affordable and clean energy"
+          "score": 0.75
         }
       ],
       "study_designs": [],
@@ -91696,9 +91695,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -93539,9 +93538,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         }
       ],
       "study_designs": [],

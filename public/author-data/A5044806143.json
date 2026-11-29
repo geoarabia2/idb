@@ -35,7 +35,7 @@
     ],
     "full_name": "Mohamed A. K. El‐Ghali",
     "works_count": 96,
-    "cited_by_count": 1619,
+    "cited_by_count": 1624,
     "summary_stats": {
       "2yr_mean_citedness": 2.225806451612903,
       "h_index": 22,
@@ -302,7 +302,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0000396,
+        "value": 0.0000395,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -450,7 +450,7 @@
         "year": 2021,
         "works_count": 5,
         "oa_works_count": 1,
-        "cited_by_count": 125
+        "cited_by_count": 128
       },
       {
         "year": 2022,
@@ -474,13 +474,13 @@
         "year": 2025,
         "works_count": 13,
         "oa_works_count": 5,
-        "cited_by_count": 217
+        "cited_by_count": 218
       },
       {
         "year": 2026,
         "works_count": 5,
         "oa_works_count": 5,
-        "cited_by_count": 130
+        "cited_by_count": 131
       }
     ],
     "display_name_alternatives": [
@@ -513,7 +513,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5044806143",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5044806143",
-    "updated_date": "2026-11-27T10:00:31",
+    "updated_date": "2026-11-28T10:16:11",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -7010,13 +7010,13 @@
         "value_usd": 3540
       },
       "apc_paid": null,
-      "fwci": 1.3026,
+      "fwci": 1.2988,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 65,
+      "cited_by_count": 66,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.76441006,
+        "value": 0.76351665,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -7826,7 +7826,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 7
+          "cited_by_count": 8
         },
         {
           "year": 2025,
@@ -7885,7 +7885,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -8218,13 +8218,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 1.1759,
+      "fwci": 1.1723,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 49,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75808451,
+        "value": 0.75747321,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8518,10 +8518,10 @@
             "is_in_doaj": false,
             "is_core": false,
             "listed_in": [],
-            "host_organization": "https://openalex.org/I4210103840",
-            "host_organization_name": "Nakuru County Council",
+            "host_organization": "https://openalex.org/I118564535",
+            "host_organization_name": "University of Bern",
             "host_organization_lineage": [
-              "https://openalex.org/I4210103840"
+              "https://openalex.org/I118564535"
             ],
             "host_organization_lineage_names": [],
             "type": "repository"
@@ -8702,7 +8702,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -10091,13 +10091,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.521,
+      "fwci": 0.5195,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 40,
+      "cited_by_count": 41,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63775629,
+        "value": 0.63702556,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10729,7 +10729,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2024,
@@ -10776,7 +10776,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -14729,8 +14729,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Life below water",
-          "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -19087,13 +19087,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 1.1665,
+      "fwci": 1.1636,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 42,
+      "cited_by_count": 43,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.76707761,
+        "value": 0.76678124,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19497,7 +19497,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2020,
@@ -19528,7 +19528,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -19870,13 +19870,13 @@
         "value_usd": 3400
       },
       "apc_paid": null,
-      "fwci": 0.8163,
+      "fwci": 0.8138,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 39,
+      "cited_by_count": 40,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74561894,
+        "value": 0.74538332,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21110,7 +21110,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2020,
@@ -21133,7 +21133,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -24665,7 +24665,8 @@
             "type": null,
             "orcid": "https://orcid.org/0000-0002-4614-796X",
             "observed_orcids": [
-              "https://orcid.org/0000-0002-4614-796X"
+              "https://orcid.org/0000-0002-4614-796X",
+              "https://orcid.org/0009-0002-9364-6590"
             ]
           },
           "acted_on_behalf_of": [],
@@ -24764,13 +24765,13 @@
         "currency": "USD",
         "value_usd": 1600
       },
-      "fwci": 3.3339,
+      "fwci": 3.3173,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 17,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92292543,
+        "value": 0.92226402,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -25792,7 +25793,7 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2024-04-29T00:00:00"
     },
     {
@@ -40042,8 +40043,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -40863,13 +40864,13 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1
         },
         {
           "display_name": "Responsible consumption and production",
-          "score": 0.6000000238418579,
-          "id": "https://metadata.un.org/sdg/12"
+          "id": "https://metadata.un.org/sdg/12",
+          "score": 0.6000000238418579
         }
       ],
       "study_designs": [],
@@ -41217,18 +41218,18 @@
         "value_usd": 3570
       },
       "apc_paid": null,
-      "fwci": 0.392,
+      "fwci": 0.3908,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 21,
+      "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.60135211,
+        "value": 0.60045121,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 87,
+        "min": 86,
         "max": 96
       },
       "biblio": {
@@ -41561,6 +41562,10 @@
           "cited_by_count": 2
         },
         {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
           "year": 2019,
           "cited_by_count": 3
         },
@@ -41585,7 +41590,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -43516,13 +43521,13 @@
         "value_usd": 3700
       },
       "apc_paid": null,
-      "fwci": 0.243,
+      "fwci": 0.2422,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.35507346,
+        "value": 0.35378267,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -49307,13 +49312,13 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 1.6923,
+      "fwci": 1.6728,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77888143,
+        "value": 0.77654432,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -51325,8 +51330,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -54562,13 +54567,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.6813,
+      "fwci": 1.6728,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77745949,
+        "value": 0.77654432,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -57147,13 +57152,13 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 1.573,
+      "fwci": 1.556,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78694216,
+        "value": 0.78449809,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -57911,13 +57916,13 @@
         "value_usd": 3330
       },
       "apc_paid": null,
-      "fwci": 1.2692,
+      "fwci": 1.2546,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70881432,
+        "value": 0.70626679,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -63074,13 +63079,13 @@
         "currency": "CHF",
         "value_usd": 2172
       },
-      "fwci": 2.606,
+      "fwci": 2.591,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85115647,
+        "value": 0.85044598,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -63599,18 +63604,18 @@
       "sustainable_development_goals": [
         {
           "display_name": "Clean water and sanitation",
-          "score": 0.6618000268936157,
-          "id": "https://metadata.un.org/sdg/6"
+          "id": "https://metadata.un.org/sdg/6",
+          "score": 0.6618000268936157
         },
         {
           "display_name": "Climate action",
-          "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         },
         {
           "display_name": "Sustainable cities and communities",
-          "score": 0.5142999887466431,
-          "id": "https://metadata.un.org/sdg/11"
+          "id": "https://metadata.un.org/sdg/11",
+          "score": 0.5142999887466431
         }
       ],
       "study_designs": [],
@@ -69701,13 +69706,13 @@
         "currency": "USD",
         "value_usd": 2690
       },
-      "fwci": 1.8831,
+      "fwci": 1.8743,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74498306,
+        "value": 0.7446629,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -75174,8 +75179,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Clean water and sanitation",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/6"
+          "id": "https://metadata.un.org/sdg/6",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -76539,8 +76544,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Life below water",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -77868,7 +77873,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W173315559",
       "counts_by_year": [],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -82038,8 +82043,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -83957,8 +83962,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -86075,8 +86080,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.821399986743927,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.821399986743927
         }
       ],
       "study_designs": [],
@@ -88386,8 +88391,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -90784,13 +90789,13 @@
       "sustainable_development_goals": [
         {
           "display_name": "Responsible consumption and production",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/12"
+          "id": "https://metadata.un.org/sdg/12",
+          "score": 1
         },
         {
           "display_name": "Climate action",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -92340,13 +92345,13 @@
       "sustainable_development_goals": [
         {
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.7207000255584717,
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "score": 0.7207000255584717
         },
         {
           "display_name": "Sustainable cities and communities",
-          "score": 0.5142999887466431,
-          "id": "https://metadata.un.org/sdg/11"
+          "id": "https://metadata.un.org/sdg/11",
+          "score": 0.5142999887466431
         }
       ],
       "study_designs": [],

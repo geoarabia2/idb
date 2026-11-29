@@ -21,7 +21,7 @@
     ],
     "full_name": "Johnson, Peter Roland Andrew",
     "works_count": 64,
-    "cited_by_count": 6124,
+    "cited_by_count": 6134,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 31,
@@ -303,7 +303,7 @@
       {
         "id": "https://openalex.org/T12157",
         "display_name": "Geochemistry and Geologic Mapping",
-        "value": 0.0000469,
+        "value": 0.0000468,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -522,7 +522,7 @@
         "year": 2018,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 329
+        "cited_by_count": 330
       },
       {
         "year": 2019,
@@ -534,7 +534,7 @@
         "year": 2020,
         "works_count": 3,
         "oa_works_count": 1,
-        "cited_by_count": 482
+        "cited_by_count": 484
       },
       {
         "year": 2021,
@@ -546,7 +546,7 @@
         "year": 2022,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 444
+        "cited_by_count": 448
       },
       {
         "year": 2023,
@@ -558,7 +558,7 @@
         "year": 2024,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 468
+        "cited_by_count": 470
       },
       {
         "year": 2025,
@@ -570,7 +570,7 @@
         "year": 2026,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 545
+        "cited_by_count": 546
       }
     ],
     "display_name_alternatives": [
@@ -589,7 +589,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5103098706",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5103098706",
-    "updated_date": "2026-11-27T10:00:31",
+    "updated_date": "2026-11-28T10:16:11",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1023,13 +1023,13 @@
         "value_usd": 3370
       },
       "apc_paid": null,
-      "fwci": 20.8279,
+      "fwci": 20.7907,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 877,
+      "cited_by_count": 879,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99868074,
+        "value": 0.99868053,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -1481,8 +1481,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 283,
@@ -1788,7 +1788,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 95
+          "cited_by_count": 96
         },
         {
           "year": 2025,
@@ -1812,7 +1812,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 62
+          "cited_by_count": 63
         },
         {
           "year": 2019,
@@ -1847,7 +1847,7 @@
           "cited_by_count": 16
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -3115,8 +3115,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 293,
@@ -4400,10 +4400,10 @@
         "value_usd": 5120
       },
       "apc_paid": null,
-      "fwci": 41.7593,
+      "fwci": 41.6764,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 774,
+      "cited_by_count": 776,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 1,
@@ -4807,8 +4807,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 183,
@@ -5022,7 +5022,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 69
+          "cited_by_count": 70
         },
         {
           "year": 2023,
@@ -5038,7 +5038,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 57
+          "cited_by_count": 58
         },
         {
           "year": 2019,
@@ -5073,7 +5073,7 @@
           "cited_by_count": 16
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5521,8 +5521,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 151,
@@ -6685,8 +6685,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 75,
@@ -7464,8 +7464,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 59,
@@ -8312,8 +8312,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2150913154.pdf",
@@ -9566,8 +9566,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 23,
@@ -10094,8 +10094,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2064300797.pdf",
@@ -11569,8 +11569,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 192,
@@ -12367,8 +12367,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 45,
@@ -13288,13 +13288,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 10.0384,
+      "fwci": 9.9954,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 95,
+      "cited_by_count": 96,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98605732,
+        "value": 0.98603569,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -13620,8 +13620,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 105,
@@ -13757,7 +13757,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 11
+          "cited_by_count": 12
         },
         {
           "year": 2023,
@@ -13784,7 +13784,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2018-12-11T00:00:00"
     },
     {
@@ -14385,8 +14385,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 144,
@@ -15565,8 +15565,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 192,
@@ -16248,8 +16248,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 37,
@@ -17083,8 +17083,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 79,
@@ -18033,13 +18033,13 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 2.9084,
+      "fwci": 2.8977,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 108,
+      "cited_by_count": 109,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90643529,
+        "value": 0.90577508,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -18320,8 +18320,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -18458,7 +18458,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 7
+          "cited_by_count": 8
         },
         {
           "year": 2017,
@@ -18477,7 +18477,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -18948,8 +18948,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -19384,13 +19384,13 @@
         "value_usd": 3890
       },
       "apc_paid": null,
-      "fwci": 3.3868,
+      "fwci": 3.3769,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 98,
+      "cited_by_count": 99,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90468085,
+        "value": 0.9041828,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -19691,8 +19691,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -19779,7 +19779,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 5
+          "cited_by_count": 6
         },
         {
           "year": 2021,
@@ -19822,7 +19822,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -20474,8 +20474,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 67,
@@ -21152,8 +21152,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -21796,8 +21796,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 44,
@@ -22646,8 +22646,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 77,
@@ -23496,8 +23496,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 66,
@@ -24075,8 +24075,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 43,
@@ -24686,8 +24686,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 54,
@@ -25781,13 +25781,13 @@
         "value_usd": 3720
       },
       "apc_paid": null,
-      "fwci": 1.0265,
+      "fwci": 1.0227,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 47,
+      "cited_by_count": 48,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69660159,
+        "value": 0.69561442,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -26142,8 +26142,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 29,
@@ -26631,7 +26631,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 5
+          "cited_by_count": 6
         },
         {
           "year": 2021,
@@ -26662,7 +26662,1004 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-28T09:27:14.034486",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2181689138",
+      "doi": null,
+      "title": "MARINE VERSUS NON-MARINE ENVIRONMENTS FOR THE JIBALAH GROUP, NW ARABIAN SHIELD: A SEDIMENTOLOGIC AND GEOCHEMICAL SURVEY AND REPORT OF POSSIBLE METAZOA IN THE DHAIQA FORMATION",
+      "display_name": "MARINE VERSUS NON-MARINE ENVIRONMENTS FOR THE JIBALAH GROUP, NW ARABIAN SHIELD: A SEDIMENTOLOGIC AND GEOCHEMICAL SURVEY AND REPORT OF POSSIBLE METAZOA IN THE DHAIQA FORMATION",
+      "alternate_titles": [],
+      "publication_year": 2008,
+      "publication_date": "2008-01-01",
+      "ids": {
+        "openalex": "https://openalex.org/W2181689138",
+        "mag": "2181689138"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "mag:2181689138",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "https://www.utd.edu/~rjstern/pdfs/Daiqa08.pdf",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210185304",
+          "display_name": "Arabian Journal for Science and Engineering",
+          "issn_l": "1319-8025",
+          "issn": [
+            "1319-8025",
+            "2191-4281",
+            "2193-567X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "jufo-1",
+            "norway-1",
+            "poland-40",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "Arabian Journal for Science and Engineering",
+        "raw_type": null
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2181689138"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5033610162",
+            "display_name": "Nathan R. Miller",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1677-5594",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1677-5594"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nathan Miller",
+          "raw_affiliation_strings": [
+            "University of Texas at Austin"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Texas at Austin",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5103098706",
+            "display_name": "Peter R. Johnson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4697-3882",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4697-3882"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Peter R. Johnson",
+          "raw_affiliation_strings": [
+            "JV Associates"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "JV Associates",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5035240990",
+            "display_name": "Robert J. Stern",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8083-4632",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8083-4632"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162577319",
+              "display_name": "The University of Texas at Dallas",
+              "ror": "https://ror.org/049emcs32",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162577319"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Robert J. Stern",
+          "raw_affiliation_strings": [
+            "University of Texas at Dallas"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Texas at Dallas",
+              "institution_ids": [
+                "https://openalex.org/I162577319"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 2,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": {
+        "value": 3490,
+        "currency": "USD",
+        "value_usd": 3490
+      },
+      "apc_paid": null,
+      "fwci": 1.1299,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 39,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.73909816,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 87,
+        "max": 98
+      },
+      "biblio": {
+        "volume": "33",
+        "issue": null,
+        "first_page": "55",
+        "last_page": "77"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "score": 0.7163000106811523,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.7163000106811523,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11740",
+          "display_name": "Geochemistry and Elemental Analysis",
+          "score": 0.2175000011920929,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.039799999445676804,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/sedimentology",
+          "display_name": "sedimentology",
+          "score": 0.8240000009536743
+        },
+        {
+          "id": "https://openalex.org/keywords/geochemistry",
+          "display_name": "geochemistry",
+          "score": 0.9380000233650208
+        },
+        {
+          "id": "https://openalex.org/keywords/animals",
+          "display_name": "animals",
+          "score": 0.6420000195503235
+        },
+        {
+          "id": "https://openalex.org/keywords/paleoenvironmental-reconstruction",
+          "display_name": "paleoenvironmental reconstruction",
+          "score": 0.5789999961853027
+        },
+        {
+          "id": "https://openalex.org/keywords/carbonate-geochemistry",
+          "display_name": "carbonate geochemistry",
+          "score": 0.46399998664855957
+        },
+        {
+          "id": "https://openalex.org/keywords/paleoecology",
+          "display_name": "paleoecology",
+          "score": 0.4339999854564667
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C2781311116",
+          "wikidata": "https://www.wikidata.org/wiki/Q83306",
+          "display_name": "Group (periodic table)",
+          "level": 2,
+          "score": 0.736448347568512
+        },
+        {
+          "id": "https://openalex.org/C138081364",
+          "wikidata": "https://www.wikidata.org/wiki/Q852013",
+          "display_name": "Shield",
+          "level": 2,
+          "score": 0.7102667093276978
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.5745973587036133
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.4820162057876587
+        },
+        {
+          "id": "https://openalex.org/C111368507",
+          "wikidata": "https://www.wikidata.org/wiki/Q43518",
+          "display_name": "Oceanography",
+          "level": 1,
+          "score": 0.36060428619384766
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.3398049473762512
+        },
+        {
+          "id": "https://openalex.org/C185592680",
+          "wikidata": "https://www.wikidata.org/wiki/Q2329",
+          "display_name": "Chemistry",
+          "level": 0,
+          "score": 0.17646169662475586
+        },
+        {
+          "id": "https://openalex.org/C178790620",
+          "wikidata": "https://www.wikidata.org/wiki/Q11351",
+          "display_name": "Organic chemistry",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "mag:2181689138",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://www.utd.edu/~rjstern/pdfs/Daiqa08.pdf",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4210185304",
+            "display_name": "Arabian Journal for Science and Engineering",
+            "issn_l": "1319-8025",
+            "issn": [
+              "1319-8025",
+              "2191-4281",
+              "2193-567X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "jufo-1",
+              "norway-1",
+              "poland-40",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310319900",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319900",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Science+Business Media",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "Arabian Journal for Science and Engineering",
+          "raw_type": null
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 35,
+      "referenced_works": [
+        "https://openalex.org/W72841687",
+        "https://openalex.org/W128493259",
+        "https://openalex.org/W1563822779",
+        "https://openalex.org/W1748889466",
+        "https://openalex.org/W1951509774",
+        "https://openalex.org/W1969920122",
+        "https://openalex.org/W1972857233",
+        "https://openalex.org/W1974648701",
+        "https://openalex.org/W1993585594",
+        "https://openalex.org/W1994160943",
+        "https://openalex.org/W2000342288",
+        "https://openalex.org/W2014885374",
+        "https://openalex.org/W2017935781",
+        "https://openalex.org/W2052895954",
+        "https://openalex.org/W2057208829",
+        "https://openalex.org/W2065471838",
+        "https://openalex.org/W2075619059",
+        "https://openalex.org/W2081624627",
+        "https://openalex.org/W2092008995",
+        "https://openalex.org/W2096395977",
+        "https://openalex.org/W2100634462",
+        "https://openalex.org/W2102516422",
+        "https://openalex.org/W2108844550",
+        "https://openalex.org/W2129821895",
+        "https://openalex.org/W2130284970",
+        "https://openalex.org/W2138922135",
+        "https://openalex.org/W2142759530",
+        "https://openalex.org/W2145604970",
+        "https://openalex.org/W2164336439",
+        "https://openalex.org/W2164351497",
+        "https://openalex.org/W2318086599",
+        "https://openalex.org/W3007915037",
+        "https://openalex.org/W3011617905",
+        "https://openalex.org/W3094394634",
+        "https://openalex.org/W4251800954"
+      ],
+      "related_works": [
+        "https://openalex.org/W1529428827",
+        "https://openalex.org/W2333855990",
+        "https://openalex.org/W4389327678",
+        "https://openalex.org/W583458471",
+        "https://openalex.org/W2072844805",
+        "https://openalex.org/W2792161090",
+        "https://openalex.org/W6888909609",
+        "https://openalex.org/W7019129892",
+        "https://openalex.org/W7061722941",
+        "https://openalex.org/W2472840722"
+      ],
+      "abstract_inverted_index": {
+        "يبو": [
+          0
+        ],
+        "نلا": [
+          1
+        ],
+        "عرد": [
+          2
+        ],
+        "لا": [
+          3,
+          143
+        ],
+        "خيرا": [
+          4
+        ],
+        "ت": [
+          5,
+          11
+        ],
+        "نمض": [
+          6
+        ],
+        "تي": [
+          7
+        ],
+        "لكش": [
+          8
+        ],
+        "تو": [
+          9
+        ],
+        "مداص": [
+          10
+        ],
+        "ع": [
+          12
+        ],
+        "م،قيبمزوم": [
+          13
+        ],
+        "طي": [
+          14
+        ],
+        "حم": [
+          15
+        ],
+        "قلاغإ": [
+          16
+        ],
+        "رخأ": [
+          17,
+          156
+        ],
+        "تملا": [
+          18
+        ],
+        "يربما": [
+          19
+        ],
+        "كلا": [
+          20
+        ],
+        "ل": [
+          21
+        ],
+        "بق": [
+          22
+        ],
+        "ا": [
+          23,
+          102,
+          110
+        ],
+        "م": [
+          24
+        ],
+        "رصعل": [
+          25
+        ],
+        "ي": [
+          26
+        ],
+        "برعلا": [
+          27
+        ],
+        "يبونجلا": [
+          28
+        ],
+        "يلامشلا": [
+          29
+        ],
+        "هاجتلإا": [
+          30
+        ],
+        "تاذ": [
+          31,
+          136
+        ],
+        "بيآارتلا": [
+          32
+        ],
+        ")": [
+          33,
+          58,
+          157
+        ],
+        "هتيبان": [
+          34
+        ],
+        "ةأشن": [
+          35,
+          60
+        ],
+        "–": [
+          36,
+          39,
+          62
+        ],
+        "٦٤٠": [
+          38,
+          65
+        ],
+        "٦٨٠": [
+          40
+        ],
+        "ةنس": [
+          41,
+          66
+        ],
+        "نويلم": [
+          42,
+          67
+        ],
+        "(": [
+          43,
+          164
+        ],
+        "برغ": [
+          44
+        ],
+        "لامش": [
+          45
+        ],
+        "هاجتا": [
+          46
+        ],
+        "وذ": [
+          47
+        ],
+        "صقو": [
+          48
+        ],
+        "ددمتب": [
+          49
+        ],
+        "ةقوحلم": [
+          50
+        ],
+        "،": [
+          51,
+          166
+        ],
+        "ةفيسخ": [
+          52
+        ],
+        "فصن": [
+          53
+        ],
+        "ماظنل": [
+          54
+        ],
+        "ضاوحأ": [
+          55
+        ],
+        "دادتما": [
+          56
+        ],
+        "لكشيل": [
+          57
+        ],
+        "دجن": [
+          59
+        ],
+        "نم": [
+          63
+        ],
+        "لقأ": [
+          64
+        ],
+        ".(": [
+          68
+        ],
+        "ةعونتملا": [
+          69
+        ],
+        "نراكيدلإا": [
+          70
+        ],
+        "ةبقح": [
+          71
+        ],
+        "روخص": [
+          72
+        ],
+        "تلأم": [
+          73
+        ],
+        "ةلحض": [
+          74
+        ],
+        "ة": [
+          75,
+          77,
+          79,
+          96,
+          128,
+          130,
+          151
+        ],
+        "يرحبو": [
+          76
+        ],
+        "يجيلخو": [
+          78
+        ],
+        "يريحب": [
+          80
+        ],
+        "تائيب": [
+          81
+        ],
+        "يف": [
+          82,
+          100,
+          108,
+          121
+        ],
+        "ةفيثآ": [
+          83
+        ],
+        "ةيريج": [
+          84
+        ],
+        "بساور": [
+          85,
+          115
+        ],
+        "ةنمضتم": [
+          86
+        ],
+        "،ضاوحلأا": [
+          87
+        ],
+        "هذه": [
+          88,
+          120
+        ],
+        "ةلبجلا": [
+          89
+        ],
+        "ةعومجمل": [
+          90
+        ],
+        ".": [
+          91,
+          123,
+          171
+        ],
+        "فلاخ": [
+          92
+        ],
+        "كا": [
+          93
+        ],
+        "نهو": [
+          94
+        ],
+        "فحو": [
+          95
+        ],
+        "يرحب": [
+          97
+        ],
+        "تا": [
+          98
+        ],
+        "نيوكت": [
+          99
+        ],
+        "تبسرت": [
+          101,
+          109
+        ],
+        "هنأ": [
+          103
+        ],
+        "وأ": [
+          104
+        ],
+        "ضاوحلأا": [
+          105,
+          119
+        ],
+        "هذ": [
+          106
+        ],
+        "ه": [
+          107
+        ],
+        "مإف": [
+          111
+        ],
+        "لماكلاب": [
+          112
+        ],
+        "ةلبج": [
+          113,
+          137
+        ],
+        "ةعومجم": [
+          114,
+          138
+        ],
+        "عمجت": [
+          116
+        ],
+        "لوح": [
+          117
+        ],
+        "تظ": [
+          118
+        ],
+        "ايلحم": [
+          122
+        ],
+        "ى": [
+          124
+        ],
+        "لع": [
+          125
+        ],
+        "ىو": [
+          126
+        ],
+        "تحت": [
+          127
+        ],
+        "ينيراكيدلإا": [
+          129
+        ],
+        "بقحلا": [
+          131
+        ],
+        "نأ": [
+          132
+        ],
+        "ثيح": [
+          133
+        ],
+        "زيمم": [
+          134
+        ],
+        "مامتهإ": [
+          135
+        ],
+        "بيسرت": [
+          139
+        ],
+        "ةعيبط": [
+          140
+        ],
+        "ربتعتو": [
+          141
+        ],
+        "بلاس": [
+          142
+        ],
+        "نو": [
+          144
+        ],
+        "بركلل": [
+          145
+        ],
+        "يرحبلا": [
+          146
+        ],
+        "خيرأ": [
+          147
+        ],
+        "تلا": [
+          148
+        ],
+        "لحارم": [
+          149,
+          155
+        ],
+        "مظعأو": [
+          150
+        ],
+        "يديلجلا": [
+          152
+        ],
+        "نينيجو": [
+          153
+        ],
+        "يركلا": [
+          154
+        ],
+        "C": [
+          158
+        ],
+        "carb": [
+          159
+        ],
+        "δ": [
+          160
+        ],
+        ":": [
+          161
+        ],
+        "مروش": [
+          162
+        ],
+        "ةذاش": [
+          163
+        ],
+        "لوأو": [
+          165
+        ],
+        "ايلاخلا": [
+          167
+        ],
+        "ةددعتم": [
+          168
+        ],
+        "تاناويحلل": [
+          169
+        ],
+        "روهظ": [
+          170
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2181689138",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -27309,8 +28306,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 76,
@@ -28106,1003 +29103,6 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2017-11-10T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2181689138",
-      "doi": null,
-      "title": "MARINE VERSUS NON-MARINE ENVIRONMENTS FOR THE JIBALAH GROUP, NW ARABIAN SHIELD: A SEDIMENTOLOGIC AND GEOCHEMICAL SURVEY AND REPORT OF POSSIBLE METAZOA IN THE DHAIQA FORMATION",
-      "display_name": "MARINE VERSUS NON-MARINE ENVIRONMENTS FOR THE JIBALAH GROUP, NW ARABIAN SHIELD: A SEDIMENTOLOGIC AND GEOCHEMICAL SURVEY AND REPORT OF POSSIBLE METAZOA IN THE DHAIQA FORMATION",
-      "alternate_titles": [],
-      "publication_year": 2008,
-      "publication_date": "2008-01-01",
-      "ids": {
-        "openalex": "https://openalex.org/W2181689138",
-        "mag": "2181689138"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "mag:2181689138",
-        "doi": null,
-        "is_oa": false,
-        "landing_page_url": "https://www.utd.edu/~rjstern/pdfs/Daiqa08.pdf",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4210185304",
-          "display_name": "Arabian Journal for Science and Engineering",
-          "issn_l": "1319-8025",
-          "issn": [
-            "1319-8025",
-            "2191-4281",
-            "2193-567X"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "jufo-1",
-            "norway-1",
-            "poland-40",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310319900",
-          "host_organization_name": "Springer Science+Business Media",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319900",
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Springer Science+Business Media",
-            "Springer Nature"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": null,
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": "Arabian Journal for Science and Engineering",
-        "raw_type": null
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2181689138"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5033610162",
-            "display_name": "Nathan R. Miller",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-1677-5594",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-1677-5594"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I86519309",
-              "display_name": "The University of Texas at Austin",
-              "ror": "https://ror.org/00hj54h04",
-              "country_code": "US",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I86519309"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Nathan Miller",
-          "raw_affiliation_strings": [
-            "University of Texas at Austin"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "University of Texas at Austin",
-              "institution_ids": [
-                "https://openalex.org/I86519309"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5103098706",
-            "display_name": "Peter R. Johnson",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4697-3882",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4697-3882"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Peter R. Johnson",
-          "raw_affiliation_strings": [
-            "JV Associates"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "JV Associates",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5035240990",
-            "display_name": "Robert J. Stern",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-8083-4632",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-8083-4632"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I162577319",
-              "display_name": "The University of Texas at Dallas",
-              "ror": "https://ror.org/049emcs32",
-              "country_code": "US",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I162577319"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Robert J. Stern",
-          "raw_affiliation_strings": [
-            "University of Texas at Dallas"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "University of Texas at Dallas",
-              "institution_ids": [
-                "https://openalex.org/I162577319"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 2,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": {
-        "value": 3490,
-        "currency": "USD",
-        "value_usd": 3490
-      },
-      "apc_paid": null,
-      "fwci": 1.1328,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 38,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.73920297,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 86,
-        "max": 98
-      },
-      "biblio": {
-        "volume": "33",
-        "issue": null,
-        "first_page": "55",
-        "last_page": "77"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10109",
-        "display_name": "Paleontology and Stratigraphy of Fossils",
-        "score": 0.7163000106811523,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1911",
-          "display_name": "Paleontology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.7163000106811523,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11740",
-          "display_name": "Geochemistry and Elemental Analysis",
-          "score": 0.2175000011920929,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.039799999445676804,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/sedimentology",
-          "display_name": "sedimentology",
-          "score": 0.8240000009536743
-        },
-        {
-          "id": "https://openalex.org/keywords/geochemistry",
-          "display_name": "geochemistry",
-          "score": 0.9380000233650208
-        },
-        {
-          "id": "https://openalex.org/keywords/animals",
-          "display_name": "animals",
-          "score": 0.6420000195503235
-        },
-        {
-          "id": "https://openalex.org/keywords/paleoenvironmental-reconstruction",
-          "display_name": "paleoenvironmental reconstruction",
-          "score": 0.5789999961853027
-        },
-        {
-          "id": "https://openalex.org/keywords/carbonate-geochemistry",
-          "display_name": "carbonate geochemistry",
-          "score": 0.46399998664855957
-        },
-        {
-          "id": "https://openalex.org/keywords/paleoecology",
-          "display_name": "paleoecology",
-          "score": 0.4339999854564667
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C2781311116",
-          "wikidata": "https://www.wikidata.org/wiki/Q83306",
-          "display_name": "Group (periodic table)",
-          "level": 2,
-          "score": 0.736448347568512
-        },
-        {
-          "id": "https://openalex.org/C138081364",
-          "wikidata": "https://www.wikidata.org/wiki/Q852013",
-          "display_name": "Shield",
-          "level": 2,
-          "score": 0.7102667093276978
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.5745973587036133
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.4820162057876587
-        },
-        {
-          "id": "https://openalex.org/C111368507",
-          "wikidata": "https://www.wikidata.org/wiki/Q43518",
-          "display_name": "Oceanography",
-          "level": 1,
-          "score": 0.36060428619384766
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.3398049473762512
-        },
-        {
-          "id": "https://openalex.org/C185592680",
-          "wikidata": "https://www.wikidata.org/wiki/Q2329",
-          "display_name": "Chemistry",
-          "level": 0,
-          "score": 0.17646169662475586
-        },
-        {
-          "id": "https://openalex.org/C178790620",
-          "wikidata": "https://www.wikidata.org/wiki/Q11351",
-          "display_name": "Organic chemistry",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "mag:2181689138",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://www.utd.edu/~rjstern/pdfs/Daiqa08.pdf",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4210185304",
-            "display_name": "Arabian Journal for Science and Engineering",
-            "issn_l": "1319-8025",
-            "issn": [
-              "1319-8025",
-              "2191-4281",
-              "2193-567X"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "cwts-core",
-              "jufo-1",
-              "norway-1",
-              "poland-40",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310319900",
-            "host_organization_name": "Springer Science+Business Media",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310319900",
-              "https://openalex.org/P4310319965"
-            ],
-            "host_organization_lineage_names": [
-              "Springer Science+Business Media",
-              "Springer Nature"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": null,
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "Arabian Journal for Science and Engineering",
-          "raw_type": null
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 35,
-      "referenced_works": [
-        "https://openalex.org/W72841687",
-        "https://openalex.org/W128493259",
-        "https://openalex.org/W1563822779",
-        "https://openalex.org/W1748889466",
-        "https://openalex.org/W1951509774",
-        "https://openalex.org/W1969920122",
-        "https://openalex.org/W1972857233",
-        "https://openalex.org/W1974648701",
-        "https://openalex.org/W1993585594",
-        "https://openalex.org/W1994160943",
-        "https://openalex.org/W2000342288",
-        "https://openalex.org/W2014885374",
-        "https://openalex.org/W2017935781",
-        "https://openalex.org/W2052895954",
-        "https://openalex.org/W2057208829",
-        "https://openalex.org/W2065471838",
-        "https://openalex.org/W2075619059",
-        "https://openalex.org/W2081624627",
-        "https://openalex.org/W2092008995",
-        "https://openalex.org/W2096395977",
-        "https://openalex.org/W2100634462",
-        "https://openalex.org/W2102516422",
-        "https://openalex.org/W2108844550",
-        "https://openalex.org/W2129821895",
-        "https://openalex.org/W2130284970",
-        "https://openalex.org/W2138922135",
-        "https://openalex.org/W2142759530",
-        "https://openalex.org/W2145604970",
-        "https://openalex.org/W2164336439",
-        "https://openalex.org/W2164351497",
-        "https://openalex.org/W2318086599",
-        "https://openalex.org/W3007915037",
-        "https://openalex.org/W3011617905",
-        "https://openalex.org/W3094394634",
-        "https://openalex.org/W4251800954"
-      ],
-      "related_works": [
-        "https://openalex.org/W1529428827",
-        "https://openalex.org/W2333855990",
-        "https://openalex.org/W4389327678",
-        "https://openalex.org/W583458471",
-        "https://openalex.org/W2072844805",
-        "https://openalex.org/W2792161090",
-        "https://openalex.org/W6888909609",
-        "https://openalex.org/W7019129892",
-        "https://openalex.org/W7061722941",
-        "https://openalex.org/W2472840722"
-      ],
-      "abstract_inverted_index": {
-        "يبو": [
-          0
-        ],
-        "نلا": [
-          1
-        ],
-        "عرد": [
-          2
-        ],
-        "لا": [
-          3,
-          143
-        ],
-        "خيرا": [
-          4
-        ],
-        "ت": [
-          5,
-          11
-        ],
-        "نمض": [
-          6
-        ],
-        "تي": [
-          7
-        ],
-        "لكش": [
-          8
-        ],
-        "تو": [
-          9
-        ],
-        "مداص": [
-          10
-        ],
-        "ع": [
-          12
-        ],
-        "م،قيبمزوم": [
-          13
-        ],
-        "طي": [
-          14
-        ],
-        "حم": [
-          15
-        ],
-        "قلاغإ": [
-          16
-        ],
-        "رخأ": [
-          17,
-          156
-        ],
-        "تملا": [
-          18
-        ],
-        "يربما": [
-          19
-        ],
-        "كلا": [
-          20
-        ],
-        "ل": [
-          21
-        ],
-        "بق": [
-          22
-        ],
-        "ا": [
-          23,
-          102,
-          110
-        ],
-        "م": [
-          24
-        ],
-        "رصعل": [
-          25
-        ],
-        "ي": [
-          26
-        ],
-        "برعلا": [
-          27
-        ],
-        "يبونجلا": [
-          28
-        ],
-        "يلامشلا": [
-          29
-        ],
-        "هاجتلإا": [
-          30
-        ],
-        "تاذ": [
-          31,
-          136
-        ],
-        "بيآارتلا": [
-          32
-        ],
-        ")": [
-          33,
-          58,
-          157
-        ],
-        "هتيبان": [
-          34
-        ],
-        "ةأشن": [
-          35,
-          60
-        ],
-        "–": [
-          36,
-          39,
-          62
-        ],
-        "٦٤٠": [
-          38,
-          65
-        ],
-        "٦٨٠": [
-          40
-        ],
-        "ةنس": [
-          41,
-          66
-        ],
-        "نويلم": [
-          42,
-          67
-        ],
-        "(": [
-          43,
-          164
-        ],
-        "برغ": [
-          44
-        ],
-        "لامش": [
-          45
-        ],
-        "هاجتا": [
-          46
-        ],
-        "وذ": [
-          47
-        ],
-        "صقو": [
-          48
-        ],
-        "ددمتب": [
-          49
-        ],
-        "ةقوحلم": [
-          50
-        ],
-        "،": [
-          51,
-          166
-        ],
-        "ةفيسخ": [
-          52
-        ],
-        "فصن": [
-          53
-        ],
-        "ماظنل": [
-          54
-        ],
-        "ضاوحأ": [
-          55
-        ],
-        "دادتما": [
-          56
-        ],
-        "لكشيل": [
-          57
-        ],
-        "دجن": [
-          59
-        ],
-        "نم": [
-          63
-        ],
-        "لقأ": [
-          64
-        ],
-        ".(": [
-          68
-        ],
-        "ةعونتملا": [
-          69
-        ],
-        "نراكيدلإا": [
-          70
-        ],
-        "ةبقح": [
-          71
-        ],
-        "روخص": [
-          72
-        ],
-        "تلأم": [
-          73
-        ],
-        "ةلحض": [
-          74
-        ],
-        "ة": [
-          75,
-          77,
-          79,
-          96,
-          128,
-          130,
-          151
-        ],
-        "يرحبو": [
-          76
-        ],
-        "يجيلخو": [
-          78
-        ],
-        "يريحب": [
-          80
-        ],
-        "تائيب": [
-          81
-        ],
-        "يف": [
-          82,
-          100,
-          108,
-          121
-        ],
-        "ةفيثآ": [
-          83
-        ],
-        "ةيريج": [
-          84
-        ],
-        "بساور": [
-          85,
-          115
-        ],
-        "ةنمضتم": [
-          86
-        ],
-        "،ضاوحلأا": [
-          87
-        ],
-        "هذه": [
-          88,
-          120
-        ],
-        "ةلبجلا": [
-          89
-        ],
-        "ةعومجمل": [
-          90
-        ],
-        ".": [
-          91,
-          123,
-          171
-        ],
-        "فلاخ": [
-          92
-        ],
-        "كا": [
-          93
-        ],
-        "نهو": [
-          94
-        ],
-        "فحو": [
-          95
-        ],
-        "يرحب": [
-          97
-        ],
-        "تا": [
-          98
-        ],
-        "نيوكت": [
-          99
-        ],
-        "تبسرت": [
-          101,
-          109
-        ],
-        "هنأ": [
-          103
-        ],
-        "وأ": [
-          104
-        ],
-        "ضاوحلأا": [
-          105,
-          119
-        ],
-        "هذ": [
-          106
-        ],
-        "ه": [
-          107
-        ],
-        "مإف": [
-          111
-        ],
-        "لماكلاب": [
-          112
-        ],
-        "ةلبج": [
-          113,
-          137
-        ],
-        "ةعومجم": [
-          114,
-          138
-        ],
-        "عمجت": [
-          116
-        ],
-        "لوح": [
-          117
-        ],
-        "تظ": [
-          118
-        ],
-        "ايلحم": [
-          122
-        ],
-        "ى": [
-          124
-        ],
-        "لع": [
-          125
-        ],
-        "ىو": [
-          126
-        ],
-        "تحت": [
-          127
-        ],
-        "ينيراكيدلإا": [
-          129
-        ],
-        "بقحلا": [
-          131
-        ],
-        "نأ": [
-          132
-        ],
-        "ثيح": [
-          133
-        ],
-        "زيمم": [
-          134
-        ],
-        "مامتهإ": [
-          135
-        ],
-        "بيسرت": [
-          139
-        ],
-        "ةعيبط": [
-          140
-        ],
-        "ربتعتو": [
-          141
-        ],
-        "بلاس": [
-          142
-        ],
-        "نو": [
-          144
-        ],
-        "بركلل": [
-          145
-        ],
-        "يرحبلا": [
-          146
-        ],
-        "خيرأ": [
-          147
-        ],
-        "تلا": [
-          148
-        ],
-        "لحارم": [
-          149,
-          155
-        ],
-        "مظعأو": [
-          150
-        ],
-        "يديلجلا": [
-          152
-        ],
-        "نينيجو": [
-          153
-        ],
-        "يركلا": [
-          154
-        ],
-        "C": [
-          158
-        ],
-        "carb": [
-          159
-        ],
-        "δ": [
-          160
-        ],
-        ":": [
-          161
-        ],
-        "مروش": [
-          162
-        ],
-        "ةذاش": [
-          163
-        ],
-        "لوأو": [
-          165
-        ],
-        "ايلاخلا": [
-          167
-        ],
-        "ةددعتم": [
-          168
-        ],
-        "تاناويحلل": [
-          169
-        ],
-        "روهظ": [
-          170
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2181689138",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 7
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2012,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-26T09:34:50.682384",
-      "created_date": "2016-06-24T00:00:00"
     },
     {
       "id": "https://openalex.org/W3014422248",
@@ -30444,8 +30444,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3014422248.pdf",
@@ -31314,8 +31314,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 74,
@@ -32477,8 +32477,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 41,
@@ -32949,8 +32949,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -33524,8 +33524,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -34131,13 +34131,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4842,
+      "fwci": 0.4825,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 13,
+      "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.53121836,
+        "value": 0.52956081,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -34374,8 +34374,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 39,
@@ -35377,6 +35377,10 @@
           "cited_by_count": 1
         },
         {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
           "year": 2021,
           "cited_by_count": 1
         },
@@ -35397,7 +35401,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -35960,8 +35964,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2121511827.pdf",
@@ -37236,8 +37240,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -38753,13 +38757,13 @@
         "currency": "USD",
         "value_usd": 5120
       },
-      "fwci": 3.8303,
+      "fwci": 3.7767,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88767062,
+        "value": 0.88660787,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -39134,8 +39138,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 121,
@@ -40201,8 +40205,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -40692,8 +40696,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -41437,13 +41441,13 @@
         "value_usd": 2020
       },
       "apc_paid": null,
-      "fwci": 3.557,
+      "fwci": 3.5185,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87417615,
+        "value": 0.87387387,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -41704,8 +41708,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -42356,8 +42360,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -43375,8 +43379,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 11,
@@ -43926,8 +43930,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -44814,8 +44818,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -45234,8 +45238,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -45791,8 +45795,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W194073010.pdf",
@@ -47062,8 +47066,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -48156,8 +48160,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -48584,8 +48588,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -49085,8 +49089,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -49854,8 +49858,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W94473743.pdf",
@@ -51111,8 +51115,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W154232170.pdf",
@@ -51982,8 +51986,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -52544,8 +52548,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2259552435.pdf",
@@ -53816,8 +53820,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -54254,8 +54258,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -54777,8 +54781,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -56423,8 +56427,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -57617,8 +57621,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

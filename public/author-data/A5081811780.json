@@ -20,7 +20,7 @@
     ],
     "full_name": "Moujahed I. Al-Husseini",
     "works_count": 86,
-    "cited_by_count": 3084,
+    "cited_by_count": 3087,
     "summary_stats": {
       "2yr_mean_citedness": 2.5,
       "h_index": 28,
@@ -504,13 +504,13 @@
         "year": 2021,
         "works_count": 2,
         "oa_works_count": 1,
-        "cited_by_count": 193
+        "cited_by_count": 194
       },
       {
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 196
+        "cited_by_count": 197
       },
       {
         "year": 2023,
@@ -552,7 +552,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5081811780",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5081811780",
-    "updated_date": "2026-11-27T10:00:31",
+    "updated_date": "2026-11-28T10:16:11",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -966,8 +966,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 26,
@@ -2143,8 +2143,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 23,
@@ -3067,13 +3067,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 18.333,
+      "fwci": 18.9453,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 234,
+      "cited_by_count": 235,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99435437,
+        "value": 0.99449993,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -3395,8 +3395,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2948813096.pdf",
@@ -4307,7 +4307,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2019-06-14T00:00:00"
     },
     {
@@ -4911,8 +4911,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3006915709.pdf",
@@ -5880,10 +5880,10 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 40.5363,
+      "fwci": 40.4141,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 187,
+      "cited_by_count": 188,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 1,
@@ -6177,8 +6177,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 120,
@@ -7109,7 +7109,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 13
+          "cited_by_count": 14
         },
         {
           "year": 2020,
@@ -7148,7 +7148,7 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -7570,8 +7570,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -8888,9 +8888,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.685699999332428,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],
@@ -8908,8 +8908,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 54,
@@ -9719,8 +9719,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -11162,8 +11162,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 53,
@@ -12853,8 +12853,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 38,
@@ -14544,8 +14544,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3093533935.pdf",
@@ -15793,17 +15793,17 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.685699999332428,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 122,
@@ -17005,17 +17005,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 78,
@@ -17554,8 +17554,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -18050,8 +18050,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 37,
@@ -19058,8 +19058,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -20282,8 +20282,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 18,
@@ -21819,8 +21819,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -22213,8 +22213,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 53,
@@ -23858,8 +23858,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 13,
@@ -25238,8 +25238,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 41,
@@ -26751,8 +26751,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -28308,8 +28308,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 23,
@@ -29875,8 +29875,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2946023000.pdf",
@@ -31566,17 +31566,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 121,
@@ -32177,8 +32177,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3004523161.pdf",
@@ -33655,8 +33655,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2951871263.pdf",
@@ -34652,13 +34652,13 @@
         "currency": "USD",
         "value_usd": 3700
       },
-      "fwci": 2.3595,
+      "fwci": 2.334,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86357863,
+        "value": 0.86209233,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -34952,8 +34952,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 54,
@@ -35901,8 +35901,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -36929,17 +36929,17 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.46149998903274536,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.46149998903274536
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2922003475.pdf",
@@ -37417,13 +37417,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.128,
+      "fwci": 1.1258,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 28,
+      "cited_by_count": 29,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72833249,
+        "value": 0.72787162,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -37770,8 +37770,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2998820729.pdf",
@@ -38682,7 +38682,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2021,
@@ -38721,7 +38721,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2020-01-23T00:00:00"
     },
     {
@@ -39205,8 +39205,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2972289394.pdf",
@@ -40679,8 +40679,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2967258048.pdf",
@@ -42020,8 +42020,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2202216454.pdf",
@@ -43449,8 +43449,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 122,
@@ -44480,8 +44480,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4393192528.pdf",
@@ -45417,8 +45417,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 94,
@@ -45953,8 +45953,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 10,
@@ -46512,8 +46512,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -47005,8 +47005,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2782942463.pdf",
@@ -48261,8 +48261,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 17,
@@ -49063,13 +49063,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.4939,
+      "fwci": 3.4908,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 23,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8994035,
+        "value": 0.89921148,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -49336,8 +49336,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2990369555.pdf",
@@ -49394,7 +49394,7 @@
       ],
       "abstract_inverted_index": {
         "405": [
-          27
+          28
         ],
         "An": [
           0
@@ -49404,619 +49404,640 @@
         ],
         "glacio-eustatic": [
           2,
-          110
+          114
         ],
         "model": [
           3,
-          65,
-          152,
-          178,
-          201
+          67,
+          157,
+          184,
+          208
         ],
         "predicts": [
           4
         ],
         "that": [
           5,
-          24
+          25
         ],
         "the": [
           6,
-          54,
-          64,
-          67,
-          71,
-          76,
-          99,
-          147,
-          174,
-          200,
-          205,
-          208,
-          255
+          56,
+          66,
+          69,
+          73,
+          79,
+          103,
+          152,
+          180,
+          207,
+          213,
+          216,
+          264
         ],
         "depositional": [
           7,
-          22,
-          191
+          23,
+          198
         ],
         "durations": [
           8
         ],
         "of": [
           9,
-          53,
-          70,
-          103,
-          207,
-          219
+          55,
+          72,
+          107,
+          215,
+          227
         ],
         "transgressiveregressive": [
           10
         ],
         "sequences": [
           11,
-          19,
-          256
+          20,
+          265
         ],
         "manifest": [
           12
         ],
         "a": [
           13,
-          171
+          177
         ],
         "periodic": [
           14
         ],
-        "hierarchy.Model": [
+        "hierarchy.": [
           15
         ],
-        "fourth-,": [
+        "Model": [
           16
         ],
+        "fourth-,": [
+          17
+        ],
         "third-and": [
-          17,
-          187
+          18,
+          194
         ],
         "second-order": [
-          18,
-          177
-        ],
-        "have": [
-          20,
-          129
-        ],
-        "discrete": [
-          21
-        ],
-        "periods": [
-          23
-        ],
-        "range": [
-          25
-        ],
-        "from": [
-          26,
-          164
-        ],
-        "thousand": [
-          28
-        ],
-        "years": [
-          29,
-          34
-        ],
-        "(Ky)": [
-          30
-        ],
-        "to": [
-          31,
-          66,
-          128,
-          155,
-          173,
-          230,
-          245,
-          251
-        ],
-        "14.58": [
-          32,
-          132
-        ],
-        "million": [
-          33
-        ],
-        "(My)": [
-          35
-        ],
-        "(Figure": [
-          36,
-          179
-        ],
-        "1;": [
-          37
-        ],
-        "Matthews": [
-          38
-        ],
-        "and": [
-          39,
-          43,
-          47,
-          82,
-          87,
-          90,
-          109,
-          115,
-          157,
-          196,
-          223,
-          253,
-          257
-        ],
-        "Frohlich,": [
-          40,
-          116
-        ],
-        "1998,": [
-          41
-        ],
-        "2002;Immenhauser": [
-          42
-        ],
-        "Matthews,": [
-          44,
-          48
-        ],
-        "2004;": [
-          45
-        ],
-        "Al-Husseini": [
-          46
-        ],
-        "2005a).This": [
-          49
-        ],
-        "note": [
-          50,
-          74,
-          182
-        ],
-        "is": [
-          51,
-          95
-        ],
-        "part": [
-          52
-        ],
-        "ongoing": [
-          55
-        ],
-        "Arabian": [
-          56,
-          72,
-          92,
-          190,
-          209
-        ],
-        "Orbital": [
-          57
-        ],
-        "Stratigraphy": [
-          58
-        ],
-        "(AROS)": [
-          59
-        ],
-        "program": [
-          60
-        ],
-        "aimed": [
-          61
-        ],
-        "at": [
-          62,
-          135
-        ],
-        "correlating": [
-          63
-        ],
-        "sequence": [
-          68,
-          123
-        ],
-        "stratigraphy": [
-          69
-        ],
-        "Plate.This": [
-          73
-        ],
-        "accompanies": [
-          75
-        ],
-        "enclosed": [
-          77
-        ],
-        "Jurassic-Cretaceous": [
-          78
-        ],
-        "Chart": [
-          79
-        ],
-        "(AROS-JK": [
-          80
-        ],
-        "Chart)": [
-          81
-        ],
-        "focuses": [
-          83
-        ],
-        "on": [
-          84,
-          97,
-          146
-        ],
-        "recently": [
-          85
-        ],
-        "documented": [
-          86
-        ],
-        "dated": [
-          88
-        ],
-        "Jurassic": [
-          89,
-          156
-        ],
-        "Cretaceous": [
-          91,
-          158
-        ],
-        "sequences.The": [
-          93
-        ],
-        "framework": [
-          94,
-          202
-        ],
-        "based": [
-          96
-        ],
-        "tuning": [
-          98
-        ],
-        "LA04": [
-          100
-        ],
-        "orbital-forcing": [
-          101
-        ],
-        "computation": [
-          102
-        ],
-        "Laskar": [
-          104
-        ],
-        "et": [
-          105,
-          167,
-          215
-        ],
-        "al.": [
-          106
-        ],
-        "(": [
-          107
-        ],
-        "2004)": [
-          108
-        ],
-        "parametric": [
-          111
-        ],
-        "forward": [
-          112
-        ],
-        "modeling": [
-          113
-        ],
-        "(Matthews": [
-          114
-        ],
-        "2002,": [
-          117
-        ],
-        "p.": [
-          118
-        ],
-        "515)": [
-          119
-        ],
-        "by": [
-          120
-        ],
-        "R.K.": [
-          121
-        ],
-        "Matthews.Second-order": [
-          122
-        ],
-        "boundaries": [
-          124
-        ],
-        "are": [
-          125,
-          226,
-          260
-        ],
-        "here": [
-          126
-        ],
-        "predicted": [
-          127
-        ],
-        "occurred": [
-          130
-        ],
-        "every": [
-          131
-        ],
-        "My,": [
-          133
-        ],
-        "starting": [
-          134
-        ],
-        "either": [
-          136
-        ],
-        "11.3": [
-          137
-        ],
-        "±": [
-          138,
-          142
-        ],
-        "0.3": [
-          139,
-          143
-        ],
-        "or": [
-          140
-        ],
-        "16.1": [
-          141,
-          175
-        ],
-        "Ma,": [
-          144
-        ],
-        "depending": [
-          145
-        ],
-        "choice": [
-          148
-        ],
-        "among": [
-          149
-        ],
-        "geologically": [
-          150
-        ],
-        "reasonable": [
-          151
-        ],
-        "parameters.The": [
-          153
-        ],
-        "correlation": [
-          154,
-          172
-        ],
-        "regional": [
-          159
-        ],
-        "unconformities-hiatuses,": [
-          160
-        ],
-        "with": [
-          161
-        ],
-        "ages": [
-          162
-        ],
-        "estimated": [
-          163
-        ],
-        "GTS": [
-          165
-        ],
-        "2004(Gradstein": [
-          166
-        ],
-        "al.,": [
-          168,
-          216
-        ],
-        "2004),": [
-          169
-        ],
-        "supported": [
-          170
-        ],
-        "Ma": [
-          176
-        ],
-        "2).In": [
-          180
-        ],
-        "this": [
-          181
-        ],
-        "we": [
+          19,
           183
         ],
-        "position": [
-          184
+        "have": [
+          21,
+          134
         ],
-        "representative": [
+        "discrete": [
+          22
+        ],
+        "periods": [
+          24
+        ],
+        "range": [
+          26
+        ],
+        "from": [
+          27,
+          170
+        ],
+        "thousand": [
+          29
+        ],
+        "years": [
+          30,
+          35
+        ],
+        "(Ky)": [
+          31
+        ],
+        "to": [
+          32,
+          68,
+          133,
+          161,
+          179,
+          238,
+          253,
+          260
+        ],
+        "14.58": [
+          33,
+          137
+        ],
+        "million": [
+          34
+        ],
+        "(My)": [
+          36
+        ],
+        "(Figure": [
+          37,
           185
         ],
-        "second-,": [
-          186
+        "1;": [
+          38
         ],
-        "possible": [
-          188
+        "Matthews": [
+          39
         ],
-        "fourth-order": [
+        "and": [
+          40,
+          44,
+          48,
+          85,
+          90,
+          93,
+          113,
+          119,
+          163,
+          203,
+          231,
+          262,
+          266
+        ],
+        "Frohlich,": [
+          41,
+          120
+        ],
+        "1998,": [
+          42
+        ],
+        "2002;Immenhauser": [
+          43
+        ],
+        "Matthews,": [
+          45,
+          49
+        ],
+        "2004;": [
+          46
+        ],
+        "Al-Husseini": [
+          47
+        ],
+        "2005a).": [
+          50
+        ],
+        "This": [
+          51,
+          76
+        ],
+        "note": [
+          52,
+          77,
           189
         ],
-        "sequences,": [
-          192,
-          221
+        "is": [
+          53,
+          99
         ],
-        "maximum": [
-          193,
-          211
+        "part": [
+          54
         ],
-        "flooding": [
-          194,
-          212
+        "ongoing": [
+          57
         ],
-        "surfaces": [
-          195,
-          213,
-          222
-        ],
-        "time-marker": [
+        "Arabian": [
+          58,
+          74,
+          95,
           197,
-          224
-        ],
-        "units": [
-          198,
-          225,
-          259
-        ],
-        "in": [
-          199,
-          262
-        ],
-        "(AROS": [
-          203
-        ],
-        "JK-Chart).With": [
-          204
-        ],
-        "exception": [
-          206
-        ],
-        "Plate": [
-          210
-        ],
-        "(Sharland": [
-          214
-        ],
-        "2001)": [
           217
         ],
-        "most": [
-          218
+        "Orbital": [
+          59
         ],
-        "these": [
-          220
+        "Stratigraphy": [
+          60
         ],
-        "only": [
-          227
+        "(AROS)": [
+          61
         ],
-        "defined": [
-          228
+        "program": [
+          62
         ],
-        "locally": [
+        "aimed": [
+          63
+        ],
+        "at": [
+          64,
+          140
+        ],
+        "correlating": [
+          65
+        ],
+        "sequence": [
+          70,
+          128
+        ],
+        "stratigraphy": [
+          71
+        ],
+        "Plate.": [
+          75
+        ],
+        "accompanies": [
+          78
+        ],
+        "enclosed": [
+          80
+        ],
+        "Jurassic-Cretaceous": [
+          81
+        ],
+        "Chart": [
+          82
+        ],
+        "(AROS-JK": [
+          83
+        ],
+        "Chart)": [
+          84
+        ],
+        "focuses": [
+          86
+        ],
+        "on": [
+          87,
+          101,
+          151
+        ],
+        "recently": [
+          88
+        ],
+        "documented": [
+          89
+        ],
+        "dated": [
+          91
+        ],
+        "Jurassic": [
+          92,
+          162
+        ],
+        "Cretaceous": [
+          94,
+          164
+        ],
+        "sequences.": [
+          96
+        ],
+        "The": [
+          97,
+          159,
+          256
+        ],
+        "framework": [
+          98,
+          209
+        ],
+        "based": [
+          100
+        ],
+        "tuning": [
+          102
+        ],
+        "LA04": [
+          104
+        ],
+        "orbital-forcing": [
+          105
+        ],
+        "computation": [
+          106
+        ],
+        "Laskar": [
+          108
+        ],
+        "et": [
+          109,
+          173,
+          223
+        ],
+        "al.": [
+          110
+        ],
+        "(": [
+          111
+        ],
+        "2004)": [
+          112
+        ],
+        "parametric": [
+          115
+        ],
+        "forward": [
+          116
+        ],
+        "modeling": [
+          117
+        ],
+        "(Matthews": [
+          118
+        ],
+        "2002,": [
+          121
+        ],
+        "p.": [
+          122
+        ],
+        "515)": [
+          123
+        ],
+        "by": [
+          124
+        ],
+        "R.K.": [
+          125
+        ],
+        "Matthews.": [
+          126
+        ],
+        "Second-order": [
+          127
+        ],
+        "boundaries": [
+          129
+        ],
+        "are": [
+          130,
+          234,
+          269
+        ],
+        "here": [
+          131
+        ],
+        "predicted": [
+          132
+        ],
+        "occurred": [
+          135
+        ],
+        "every": [
+          136
+        ],
+        "My,": [
+          138
+        ],
+        "starting": [
+          139
+        ],
+        "either": [
+          141
+        ],
+        "11.3": [
+          142
+        ],
+        "±": [
+          143,
+          147
+        ],
+        "0.3": [
+          144,
+          148
+        ],
+        "or": [
+          145
+        ],
+        "16.1": [
+          146,
+          181
+        ],
+        "Ma,": [
+          149
+        ],
+        "depending": [
+          150
+        ],
+        "choice": [
+          153
+        ],
+        "among": [
+          154
+        ],
+        "geologically": [
+          155
+        ],
+        "reasonable": [
+          156
+        ],
+        "parameters.": [
+          158
+        ],
+        "correlation": [
+          160,
+          178
+        ],
+        "regional": [
+          165
+        ],
+        "unconformities-hiatuses,": [
+          166
+        ],
+        "with": [
+          167
+        ],
+        "ages": [
+          168
+        ],
+        "estimated": [
+          169
+        ],
+        "GTS": [
+          171
+        ],
+        "2004(Gradstein": [
+          172
+        ],
+        "al.,": [
+          174,
+          224
+        ],
+        "2004),": [
+          175
+        ],
+        "supported": [
+          176
+        ],
+        "Ma": [
+          182
+        ],
+        "2).": [
+          186
+        ],
+        "In": [
+          187
+        ],
+        "this": [
+          188
+        ],
+        "we": [
+          190
+        ],
+        "position": [
+          191
+        ],
+        "representative": [
+          192
+        ],
+        "second-,": [
+          193
+        ],
+        "possible": [
+          195
+        ],
+        "fourth-order": [
+          196
+        ],
+        "sequences,": [
+          199,
           229
         ],
-        "semi-regionally": [
-          231
+        "maximum": [
+          200,
+          219
         ],
-        "(e.g.outcrop,": [
+        "flooding": [
+          201,
+          220
+        ],
+        "surfaces": [
+          202,
+          221,
+          230
+        ],
+        "time-marker": [
+          204,
           232
         ],
-        "concession,": [
-          233
+        "units": [
+          205,
+          233,
+          268
         ],
-        "petroleum": [
-          234
+        "in": [
+          206,
+          271
         ],
-        "field,": [
+        "(AROS": [
+          210
+        ],
+        "JK-Chart).": [
+          211
+        ],
+        "With": [
+          212
+        ],
+        "exception": [
+          214
+        ],
+        "Plate": [
+          218
+        ],
+        "(Sharland": [
+          222
+        ],
+        "2001)": [
+          225
+        ],
+        "most": [
+          226
+        ],
+        "these": [
+          228
+        ],
+        "only": [
           235
         ],
-        "etc.);": [
+        "defined": [
           236
         ],
-        "their": [
+        "locally": [
           237
         ],
-        "extent": [
-          238
-        ],
-        "(or": [
+        "semi-regionally": [
           239
         ],
-        "lack": [
+        "(e.g.outcrop,": [
           240
         ],
-        "of)": [
+        "concession,": [
           241
         ],
-        "across": [
+        "petroleum": [
           242
         ],
-        "Arabia": [
+        "field,": [
           243
         ],
-        "remains": [
+        "etc.);": [
           244
         ],
-        "be": [
+        "their": [
+          245
+        ],
+        "extent": [
           246
         ],
-        "evaluated.The": [
+        "(or": [
           247
         ],
-        "bibliographic": [
+        "lack": [
           248
         ],
-        "references": [
+        "of)": [
           249
         ],
-        "used": [
+        "across": [
           250
         ],
-        "date": [
+        "Arabia": [
+          251
+        ],
+        "remains": [
           252
         ],
-        "correlate": [
+        "be": [
           254
         ],
-        "time-rock": [
+        "evaluated.": [
+          255
+        ],
+        "bibliographic": [
+          257
+        ],
+        "references": [
           258
         ],
-        "listed": [
+        "used": [
+          259
+        ],
+        "date": [
           261
         ],
-        "descending": [
+        "correlate": [
           263
         ],
+        "time-rock": [
+          267
+        ],
+        "listed": [
+          270
+        ],
+        "descending": [
+          272
+        ],
         "stratigraphic": [
-          264
+          273
         ],
         "age": [
-          265
+          274
         ],
         "below.": [
-          266
+          275
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2990369555",
@@ -50050,7 +50071,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2019-12-05T00:00:00"
     },
     {
@@ -50538,8 +50559,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -51294,8 +51315,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2150065718.pdf",
@@ -52375,8 +52396,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2574973601.pdf",
@@ -54125,8 +54146,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -55684,8 +55705,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 68,
@@ -56713,8 +56734,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -57165,8 +57186,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3094434653.pdf",
@@ -57677,8 +57698,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2970361768.pdf",
@@ -58460,8 +58481,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2964097576.pdf",
@@ -59490,8 +59511,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3011458131.pdf",
@@ -60923,8 +60944,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3083121467.pdf",
@@ -62322,8 +62343,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3123020830.pdf",
@@ -63821,8 +63842,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 79,
@@ -65091,8 +65112,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2955710534.pdf",
@@ -66844,8 +66865,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -67246,8 +67267,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -67778,8 +67799,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2968475188.pdf",
@@ -68713,8 +68734,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3012103603.pdf",
@@ -68897,13 +68918,13 @@
         "currency": "USD",
         "value_usd": 2100
       },
-      "fwci": 0.7865,
+      "fwci": 0.778,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63925819,
+        "value": 0.63769589,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -69287,8 +69308,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 44,
@@ -70315,8 +70336,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2952036994.pdf",
@@ -70711,8 +70732,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3128531337.pdf",
@@ -71124,8 +71145,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2967961194.pdf",
@@ -71630,8 +71651,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -72573,8 +72594,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -72974,8 +72995,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -73135,8 +73156,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

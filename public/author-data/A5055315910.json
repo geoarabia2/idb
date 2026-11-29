@@ -972,8 +972,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2944267028.pdf",
@@ -2409,8 +2409,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -3026,8 +3026,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 49,
@@ -4223,13 +4223,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7552,
+      "fwci": 0.7532,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 61,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64800741,
+        "value": 0.64724439,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4567,8 +4567,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -4615,7 +4615,7 @@
       ],
       "abstract_inverted_index": {
         "36": [
-          232
+          233
         ],
         "The": [
           0,
@@ -4623,7 +4623,8 @@
           77,
           91,
           122,
-          186
+          186,
+          227
         ],
         "Jurassic": [
           1,
@@ -4660,8 +4661,8 @@
           193,
           204,
           219,
-          256,
-          279
+          257,
+          280
         ],
         "seven": [
           8
@@ -4691,17 +4692,17 @@
           201,
           205,
           214,
-          244,
-          257,
-          265,
-          296,
-          300
+          245,
+          258,
+          266,
+          297,
+          301
         ],
         "Shaqra": [
           12,
           195,
-          227,
-          301
+          228,
+          302
         ],
         "Group,of": [
           13
@@ -4709,7 +4710,7 @@
         "which": [
           14,
           54,
-          243
+          244
         ],
         "most": [
           15
@@ -4731,9 +4732,9 @@
           173,
           216,
           223,
-          234,
-          269,
-          284
+          235,
+          270,
+          285
         ],
         "some": [
           19
@@ -4788,8 +4789,8 @@
         "within": [
           38,
           128,
-          242,
-          299
+          243,
+          300
         ],
         "world’s": [
           40
@@ -4802,7 +4803,7 @@
         ],
         "at": [
           43,
-          230
+          231
         ],
         "Ghawar.": [
           44
@@ -4837,8 +4838,8 @@
           108,
           208,
           210,
-          236,
-          249
+          237,
+          250
         ],
         "Toarcian.": [
           60
@@ -4892,7 +4893,7 @@
           189,
           200,
           212,
-          276
+          277
         ],
         "Bathonian": [
           75
@@ -4904,12 +4905,12 @@
         "Tuwaiq": [
           78,
           101,
-          267
+          268
         ],
         "Mountain": [
           79,
           102,
-          268
+          269
         ],
         "Callovian": [
           82
@@ -4932,7 +4933,7 @@
         ],
         "Hanifa": [
           92,
-          270
+          271
         ],
         "Oxfordian": [
           95
@@ -4949,7 +4950,7 @@
         "a": [
           105,
           153,
-          237
+          238
         ],
         "minor": [
           106
@@ -5066,7 +5067,7 @@
         "that": [
           166,
           177,
-          272
+          273
         ],
         "subdivide": [
           167
@@ -5118,7 +5119,7 @@
         ],
         "Group": [
           196,
-          228
+          229
         ],
         "provides": [
           197
@@ -5162,144 +5163,144 @@
         "source": [
           225
         ],
-        "rocks.The": [
+        "rocks.": [
           226
         ],
         "spans": [
-          229
+          230
         ],
         "least": [
-          231
+          232
         ],
         "Ma,": [
-          233
+          234
         ],
         "qualifies": [
-          235
+          236
         ],
         "second": [
-          238
+          239
         ],
         "order": [
-          239,
-          251
+          240,
+          252
         ],
         "depositional": [
-          240,
-          258,
-          289
+          241,
+          259,
+          290
         ],
         "sequence,": [
-          241
+          242
         ],
         "formations": [
-          245,
-          271
+          246,
+          272
         ],
         "can": [
-          246,
-          273
-        ],
-        "be": [
           247,
           274
         ],
-        "considered": [
-          248
-        ],
-        "third": [
-          250
-        ],
-        "sequences.": [
-          252
-        ],
-        "Better": [
-          253
-        ],
-        "chronostratigraphic": [
-          254
-        ],
-        "constraint": [
-          255
-        ],
-        "sequences": [
-          259
-        ],
-        "reveals": [
-          260
-        ],
-        "elevated": [
-          261
-        ],
-        "subsidence": [
-          262
-        ],
-        "rates": [
-          263
-        ],
-        "for": [
-          264
-        ],
-        "Dhruma,": [
-          266
-        ],
-        "related": [
+        "be": [
+          248,
           275
         ],
-        "established": [
-          277
+        "considered": [
+          249
         ],
-        "episodes": [
+        "third": [
+          251
+        ],
+        "sequences.": [
+          253
+        ],
+        "Better": [
+          254
+        ],
+        "chronostratigraphic": [
+          255
+        ],
+        "constraint": [
+          256
+        ],
+        "sequences": [
+          260
+        ],
+        "reveals": [
+          261
+        ],
+        "elevated": [
+          262
+        ],
+        "subsidence": [
+          263
+        ],
+        "rates": [
+          264
+        ],
+        "for": [
+          265
+        ],
+        "Dhruma,": [
+          267
+        ],
+        "related": [
+          276
+        ],
+        "established": [
           278
         ],
-        "global": [
-          280
+        "episodes": [
+          279
         ],
-        "plate": [
+        "global": [
           281
         ],
-        "readjustment.": [
+        "plate": [
           282
         ],
-        "Tectonoeustatic": [
+        "readjustment.": [
           283
         ],
-        "possibly": [
-          285
+        "Tectonoeustatic": [
+          284
         ],
-        "glacioeustatic": [
+        "possibly": [
           286
         ],
-        "controls": [
+        "glacioeustatic": [
           287
         ],
+        "controls": [
+          288
+        ],
         "on": [
-          288,
-          295
+          289,
+          296
         ],
         "cyclicity": [
-          290
-        ],
-        "probably": [
           291
         ],
-        "exerted": [
+        "probably": [
           292
         ],
-        "an": [
+        "exerted": [
           293
         ],
-        "influence": [
+        "an": [
           294
         ],
-        "major": [
-          297
+        "influence": [
+          295
         ],
-        "unconformities": [
+        "major": [
           298
         ],
+        "unconformities": [
+          299
+        ],
         "Group.": [
-          302
+          303
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1565182374",
@@ -5365,7 +5366,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-28T09:27:14.034486",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5837,8 +5838,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -7042,9 +7043,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.7560999989509583,
           "display_name": "Life below water",
-          "score": 0.7560999989509583
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -7057,8 +7058,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 83,
@@ -8326,8 +8327,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 56,
@@ -10161,14 +10162,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
+          "score": 1,
           "display_name": "Life below water",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/14"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.685699999332428,
           "display_name": "Climate action",
-          "score": 0.685699999332428
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -10196,8 +10197,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 120,
@@ -10785,8 +10786,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2984433358.pdf",
@@ -11622,9 +11623,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762,
           "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -11647,8 +11648,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1531273367.pdf",
@@ -13329,8 +13330,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -14310,8 +14311,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 86,
@@ -15335,17 +15336,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762,
           "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -15852,9 +15853,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762,
           "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -15867,8 +15868,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 32,
@@ -16381,8 +16382,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -17397,8 +17398,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -18524,8 +18525,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2106561307.pdf",
@@ -19222,17 +19223,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762,
           "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -20416,8 +20417,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -21195,17 +21196,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
+          "score": 1,
           "display_name": "Life below water",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -21700,8 +21701,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -22480,8 +22481,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -23459,8 +23460,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -24425,8 +24426,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -25229,8 +25230,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -25606,8 +25607,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

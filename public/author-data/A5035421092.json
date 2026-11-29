@@ -810,13 +810,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 2.7527,
+      "fwci": 2.7231,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8879668,
+        "value": 0.88682762,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11355,13 +11355,13 @@
         "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.3932,
+      "fwci": 0.389,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.48530782,
+        "value": 0.4832698,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12066,13 +12066,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 17.6667,
+      "fwci": 17.9048,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95416667,
+        "value": 0.9547763,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -12464,9 +12464,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Industry, innovation and infrastructure",
           "score": 0.428600013256073,
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -13821,13 +13821,13 @@
         "value_usd": 3350
       },
       "apc_paid": null,
-      "fwci": 1.9152,
+      "fwci": 1.8883,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72984262,
+        "value": 0.72645075,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
