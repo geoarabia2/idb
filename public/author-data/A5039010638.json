@@ -229,7 +229,7 @@
       {
         "id": "https://openalex.org/T12456",
         "display_name": "Geotourism and Geoheritage Conservation",
-        "value": 0.0001034,
+        "value": 0.0001032,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -246,7 +246,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000759,
+        "value": 0.0000758,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -263,7 +263,7 @@
       {
         "id": "https://openalex.org/T10635",
         "display_name": "Hydraulic Fracturing and Reservoir Analysis",
-        "value": 0.0000462,
+        "value": 0.0000461,
         "subfield": {
           "id": "https://openalex.org/subfields/2103",
           "display_name": "Fuel Technology"
@@ -278,12 +278,12 @@
         }
       },
       {
-        "id": "https://openalex.org/T12577",
-        "display_name": "Geography and Environmental Studies",
-        "value": 0.0000317,
+        "id": "https://openalex.org/T11302",
+        "display_name": "CO2 Sequestration and Geologic Interactions",
+        "value": 0.0000316,
         "subfield": {
-          "id": "https://openalex.org/subfields/2312",
-          "display_name": "Water Science and Technology"
+          "id": "https://openalex.org/subfields/2305",
+          "display_name": "Environmental Engineering"
         },
         "field": {
           "id": "https://openalex.org/fields/23",
@@ -295,12 +295,12 @@
         }
       },
       {
-        "id": "https://openalex.org/T11302",
-        "display_name": "CO2 Sequestration and Geologic Interactions",
+        "id": "https://openalex.org/T12577",
+        "display_name": "Geography and Environmental Studies",
         "value": 0.0000316,
         "subfield": {
-          "id": "https://openalex.org/subfields/2305",
-          "display_name": "Environmental Engineering"
+          "id": "https://openalex.org/subfields/2312",
+          "display_name": "Water Science and Technology"
         },
         "field": {
           "id": "https://openalex.org/fields/23",
@@ -455,7 +455,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5039010638",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5039010638",
-    "updated_date": "2026-11-28T10:16:11",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -5144,13 +5144,13 @@
             "russia-white-list-2",
             "vabb-shw"
           ],
-          "host_organization": "https://openalex.org/P4310316053",
-          "host_organization_name": "ASM International",
+          "host_organization": "https://openalex.org/P4310321320",
+          "host_organization_name": "American Society of Mechanical Engineers",
           "host_organization_lineage": [
-            "https://openalex.org/P4310316053"
+            "https://openalex.org/P4310321320"
           ],
           "host_organization_lineage_names": [
-            "ASM International"
+            "American Society of Mechanical Engineers"
           ],
           "type": "journal"
         },
@@ -5450,13 +5450,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1455,
+      "fwci": 2.1425,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 41,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85439516,
+        "value": 0.85414871,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5817,13 +5817,13 @@
               "russia-white-list-2",
               "vabb-shw"
             ],
-            "host_organization": "https://openalex.org/P4310316053",
-            "host_organization_name": "ASM International",
+            "host_organization": "https://openalex.org/P4310321320",
+            "host_organization_name": "American Society of Mechanical Engineers",
             "host_organization_lineage": [
-              "https://openalex.org/P4310316053"
+              "https://openalex.org/P4310321320"
             ],
             "host_organization_lineage_names": [
-              "ASM International"
+              "American Society of Mechanical Engineers"
             ],
             "type": "journal"
           },
@@ -6408,7 +6408,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-04-01T00:00:00"
     },
     {
@@ -6707,13 +6707,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 12.8878,
+      "fwci": 13.1068,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9921928,
+        "value": 0.99233078,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -6996,14 +6996,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy"
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -12540,9 +12540,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land",
           "score": 0.7605999708175659,
-          "display_name": "Life on land"
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],
@@ -16249,9 +16249,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land",
           "score": 0.4390000104904175,
-          "display_name": "Life on land"
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],
@@ -20088,9 +20088,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -23432,9 +23432,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land",
           "score": 0.8125,
-          "display_name": "Life on land"
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],
@@ -24198,9 +24198,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land",
           "score": 0.4390000104904175,
-          "display_name": "Life on land"
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],
@@ -25816,9 +25816,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land",
           "score": 0.8518999814987183,
-          "display_name": "Life on land"
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],
@@ -27965,9 +27965,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1,
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -31351,9 +31351,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -31926,13 +31926,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.148,
+      "fwci": 2.1845,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85471826,
+        "value": 0.85728576,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32283,9 +32283,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.75,
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -33719,13 +33719,14 @@
       ],
       "abstract_inverted_index": {
         "0": [
-          170
+          171
         ],
         "The": [
           0,
           35,
           70,
-          163
+          139,
+          164
         ],
         "Campanaian": [
           1
@@ -33741,20 +33742,20 @@
           4,
           62,
           116,
-          200
+          201
         ],
         "Chalk": [
           5,
           63,
           117,
-          201
+          202
         ],
         "of": [
           6,
           40,
           47,
           114,
-          194
+          195
         ],
         "Gabal": [
           7
@@ -33794,8 +33795,8 @@
           115,
           119,
           130,
-          155,
-          198
+          156,
+          199
         ],
         "lower": [
           15,
@@ -33810,7 +33811,7 @@
           37,
           80,
           125,
-          212
+          213
         ],
         "upper": [
           19
@@ -33854,7 +33855,7 @@
           90,
           110,
           133,
-          159
+          160
         ],
         "planktonic": [
           32
@@ -33915,7 +33916,7 @@
         "Campanian": [
           58,
           96,
-          161
+          162
         ],
         "indicating": [
           59,
@@ -33926,7 +33927,7 @@
         ],
         "was": [
           64,
-          141
+          142
         ],
         "deposited": [
           65
@@ -33959,7 +33960,7 @@
         ],
         "between": [
           77,
-          169
+          170
         ],
         "Velasco-type": [
           78
@@ -33983,9 +33984,9 @@
         "to": [
           97,
           135,
-          154,
-          171,
-          206
+          155,
+          172,
+          207
         ],
         "slope": [
           99
@@ -34007,7 +34008,7 @@
         ],
         "study": [
           120,
-          139
+          140
         ],
         "area.": [
           121
@@ -34042,175 +34043,175 @@
         "zenima": [
           137
         ],
-        "member.The": [
+        "member.": [
           138
         ],
         "area": [
-          140
+          141
         ],
         "affected": [
-          142
+          143
         ],
         "by": [
-          143,
-          178
-        ],
-        "both": [
-          144
-        ],
-        "sea": [
-          145
-        ],
-        "level": [
-          146
-        ],
-        "fluctuations": [
-          147
-        ],
-        "as": [
-          148,
-          150,
-          184,
-          186
-        ],
-        "well": [
-          149,
-          185
-        ],
-        "tectonic": [
-          151
-        ],
-        "instability": [
-          152
-        ],
-        "due": [
-          153
-        ],
-        "Syrian": [
-          156
-        ],
-        "arc": [
-          157
-        ],
-        "system": [
-          158
-        ],
-        "Middle": [
-          160
-        ],
-        "upward.": [
-          162
-        ],
-        "total": [
-          164
-        ],
-        "organic": [
-          165
-        ],
-        "carbon": [
-          166
-        ],
-        "(TOC)": [
-          167
-        ],
-        "ranges": [
-          168
-        ],
-        "3.8": [
-          172
-        ],
-        "%.": [
-          173
-        ],
-        "This": [
-          174
-        ],
-        "variation": [
-          175
-        ],
-        "is": [
-          176
-        ],
-        "controlled": [
-          177
-        ],
-        "lithology,": [
+          144,
           179
         ],
-        "faunal": [
-          180
+        "both": [
+          145
         ],
-        "content,": [
-          181
+        "sea": [
+          146
         ],
-        "sedimentation": [
-          182
+        "level": [
+          147
         ],
-        "rate": [
-          183
+        "fluctuations": [
+          148
         ],
-        "depositional": [
+        "as": [
+          149,
+          151,
+          185,
           187
         ],
-        "environmental": [
+        "well": [
+          150,
+          186
+        ],
+        "tectonic": [
+          152
+        ],
+        "instability": [
+          153
+        ],
+        "due": [
+          154
+        ],
+        "Syrian": [
+          157
+        ],
+        "arc": [
+          158
+        ],
+        "system": [
+          159
+        ],
+        "Middle": [
+          161
+        ],
+        "upward.": [
+          163
+        ],
+        "total": [
+          165
+        ],
+        "organic": [
+          166
+        ],
+        "carbon": [
+          167
+        ],
+        "(TOC)": [
+          168
+        ],
+        "ranges": [
+          169
+        ],
+        "3.8": [
+          173
+        ],
+        "%.": [
+          174
+        ],
+        "This": [
+          175
+        ],
+        "variation": [
+          176
+        ],
+        "is": [
+          177
+        ],
+        "controlled": [
+          178
+        ],
+        "lithology,": [
+          180
+        ],
+        "faunal": [
+          181
+        ],
+        "content,": [
+          182
+        ],
+        "sedimentation": [
+          183
+        ],
+        "rate": [
+          184
+        ],
+        "depositional": [
           188
         ],
-        "conditions.": [
+        "environmental": [
           189
         ],
-        "There": [
+        "conditions.": [
           190
         ],
-        "are": [
+        "There": [
           191
         ],
-        "three": [
+        "are": [
           192
         ],
-        "intervals": [
+        "three": [
           193
         ],
-        "maximum": [
-          195
+        "intervals": [
+          194
         ],
-        "TOC": [
+        "maximum": [
           196
         ],
-        "within": [
+        "TOC": [
           197
         ],
+        "within": [
+          198
+        ],
         "studied": [
-          199
+          200
         ],
         "which": [
-          202
-        ],
-        "indicates": [
           203
         ],
-        "a": [
+        "indicates": [
           204
         ],
-        "fair": [
+        "a": [
           205
         ],
-        "good": [
-          207
+        "fair": [
+          206
         ],
-        "source": [
+        "good": [
           208
         ],
-        "rock": [
+        "source": [
           209
         ],
-        "(CF2,": [
+        "rock": [
           210
         ],
-        "CF5+CF6": [
+        "(CF2,": [
           211
         ],
+        "CF5+CF6": [
+          212
+        ],
         "CF12).": [
-          213
+          214
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2961227834",
@@ -34228,7 +34229,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-07-23T00:00:00"
     },
     {
@@ -35782,13 +35783,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.661,
+      "fwci": 1.6847,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80231297,
+        "value": 0.80498221,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -38078,13 +38079,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.277,
+      "fwci": 0.2765,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.41084372,
+        "value": 0.40983607,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -38413,9 +38414,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water",
           "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -38449,7 +38450,7 @@
         ],
         "study": [
           1,
-          253
+          254
         ],
         "investigates": [
           2
@@ -38466,15 +38467,15 @@
           105,
           130,
           144,
-          157,
-          166,
-          187,
-          193,
-          201,
-          240,
-          244,
-          252,
-          260
+          158,
+          167,
+          188,
+          194,
+          202,
+          241,
+          245,
+          253,
+          261
         ],
         "imprints": [
           4
@@ -38489,11 +38490,11 @@
           129,
           135,
           147,
-          156,
-          168,
-          189,
-          203,
-          246
+          157,
+          169,
+          190,
+          204,
+          247
         ],
         "early": [
           6
@@ -38514,7 +38515,7 @@
         ],
         "on": [
           11,
-          259
+          260
         ],
         "biostratigraphy": [
           12
@@ -38522,24 +38523,24 @@
         "and": [
           13,
           133,
-          159,
-          215,
-          233,
-          255
+          160,
+          216,
+          234,
+          256
         ],
         "paleoenvironmental": [
           14
         ],
         "conditions": [
           15,
-          183
+          184
         ],
         "at": [
           16,
           74,
           84,
-          192,
-          256
+          193,
+          257
         ],
         "Gebel": [
           17
@@ -38551,7 +38552,7 @@
           19,
           94,
           108,
-          251
+          252
         ],
         "North": [
           20
@@ -38576,7 +38577,7 @@
         ],
         "planktic": [
           30,
-          160
+          161
         ],
         "biozones": [
           31
@@ -38591,11 +38592,11 @@
           34,
           65,
           143,
-          200
+          201
         ],
         "Early": [
           35,
-          248
+          249
         ],
         "Danian": [
           36
@@ -38604,9 +38605,9 @@
           37,
           67,
           150,
-          206,
-          225,
-          237
+          207,
+          226,
+          238
         ],
         "Ypresian,": [
           38
@@ -38630,9 +38631,9 @@
         "Zone": [
           46,
           151,
-          163,
-          204,
-          207
+          164,
+          205,
+          208
         ],
         "PO.": [
           47
@@ -38663,11 +38664,11 @@
         ],
         "have": [
           58,
-          222
+          223
         ],
         "been": [
           59,
-          223
+          224
         ],
         "recognized,": [
           60
@@ -38689,19 +38690,19 @@
         ],
         "is": [
           69,
-          210,
-          229
+          211,
+          230
         ],
         "bounded": [
           70
         ],
         "by": [
           71,
-          212
+          213
         ],
         "shallowing": [
           72,
-          232
+          233
         ],
         "phases": [
           73
@@ -38736,13 +38737,13 @@
         "with": [
           89,
           126,
-          186
+          187
         ],
         "a": [
           90,
           122,
           127,
-          176
+          177
         ],
         "minor": [
           91
@@ -38786,26 +38787,26 @@
         ],
         "this": [
           109,
-          172
+          173
         ],
         "cycle": [
           110,
           117,
           141,
-          198
+          199
         ],
         "occurred": [
           111
         ],
         "within": [
           112,
-          162,
-          171
+          163,
+          172
         ],
         "oligotrophic": [
           113,
           136,
-          182
+          183
         ],
         "conditions.": [
           114,
@@ -38814,8 +38815,8 @@
         "The": [
           115,
           138,
-          180,
-          196
+          181,
+          197
         ],
         "second": [
           116
@@ -38840,8 +38841,8 @@
         ],
         "benthic": [
           131,
-          158,
-          218
+          159,
+          219
         ],
         "return": [
           134
@@ -38854,7 +38855,7 @@
         ],
         "extends": [
           142,
-          199
+          200
         ],
         "Subzone": [
           148
@@ -38862,182 +38863,185 @@
         "P3b": [
           149
         ],
-        "P5.Carbonate": [
+        "P5.": [
           152
         ],
-        "dissolution": [
+        "Carbonate": [
           153
         ],
-        "obliterated": [
+        "dissolution": [
           154
         ],
-        "most": [
+        "obliterated": [
           155
         ],
+        "most": [
+          156
+        ],
         "forms": [
-          161
+          162
         ],
         "P5,": [
-          164
-        ],
-        "but": [
           165
         ],
+        "but": [
+          166
+        ],
         "occurrence": [
-          167
+          168
         ],
         "Kolchidina": [
-          169
-        ],
-        "paleocenica": [
           170
         ],
+        "paleocenica": [
+          171
+        ],
         "interval": [
-          173
+          174
         ],
         "may": [
-          174,
-          221
+          175,
+          222
         ],
         "suggest": [
-          175
+          176
         ],
         "shallow": [
-          177
-        ],
-        "marine": [
           178
         ],
-        "environment.": [
+        "marine": [
           179
         ],
+        "environment.": [
+          180
+        ],
         "Paleocene": [
-          181
+          182
         ],
         "ended": [
-          184
-        ],
-        "abruptly": [
           185
         ],
+        "abruptly": [
+          186
+        ],
         "extinction": [
-          188
+          189
         ],
         "Angulogavelinella": [
-          190
-        ],
-        "avnimelechi": [
           191
         ],
-        "P/E": [
-          194
+        "avnimelechi": [
+          192
         ],
-        "boundary.": [
+        "P/E": [
           195
         ],
+        "boundary.": [
+          196
+        ],
         "last": [
-          197
+          198
         ],
         "base": [
-          202
+          203
         ],
         "E1": [
-          205
+          206
         ],
         "E5.": [
-          208
+          209
         ],
         "It": [
-          209,
-          228
+          210,
+          229
         ],
         "characterized": [
-          211
+          212
         ],
         "high": [
-          213
-        ],
-        "%P": [
           214
         ],
-        "very": [
-          216
+        "%P": [
+          215
         ],
-        "low": [
+        "very": [
           217
         ],
-        "diversity,": [
-          219
+        "low": [
+          218
         ],
-        "which": [
+        "diversity,": [
           220
         ],
+        "which": [
+          221
+        ],
         "due": [
-          224,
-          236
+          225,
+          237
         ],
         "environmental": [
-          226
-        ],
-        "stress.": [
           227
         ],
-        "concluded": [
-          230
+        "stress.": [
+          228
         ],
-        "that": [
+        "concluded": [
           231
         ],
-        "surface": [
-          234
+        "that": [
+          232
         ],
-        "eutrophication": [
+        "surface": [
           235
         ],
-        "upwelling": [
-          238
+        "eutrophication": [
+          236
         ],
-        "are": [
+        "upwelling": [
           239
         ],
-        "main": [
-          241
+        "are": [
+          240
         ],
-        "factors": [
+        "main": [
           242
         ],
-        "controlling": [
+        "factors": [
           243
         ],
+        "controlling": [
+          244
+        ],
         "development": [
-          245
+          246
         ],
         "diagnostic": [
-          247
+          248
         ],
         "Eocene": [
-          249
-        ],
-        "assemblages": [
           250
         ],
+        "assemblages": [
+          251
+        ],
         "area": [
-          254
+          255
         ],
         "other": [
-          257
-        ],
-        "sites": [
           258
         ],
-        "southern": [
-          261
+        "sites": [
+          259
         ],
-        "Tethys": [
+        "southern": [
           262
         ],
-        "margin.": [
+        "Tethys": [
           263
+        ],
+        "margin.": [
+          264
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4288852600",
@@ -39059,7 +39063,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-15T12:55:33.944570",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2022-07-30T00:00:00"
     },
     {
@@ -44525,13 +44529,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.0386,
+      "fwci": 4.1103,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87261146,
+        "value": 0.87578027,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -46026,14 +46030,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water",
           "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "id": "https://metadata.un.org/sdg/14"
         },
         {
-          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land",
           "score": 0.4390000104904175,
-          "display_name": "Life on land"
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],
@@ -50343,14 +50347,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/11",
+          "display_name": "Sustainable cities and communities",
           "score": 0.47999998927116394,
-          "display_name": "Sustainable cities and communities"
+          "id": "https://metadata.un.org/sdg/11"
         },
         {
-          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land",
           "score": 0.4390000104904175,
-          "display_name": "Life on land"
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],
@@ -52943,9 +52947,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -53793,15 +53797,13 @@
             "poland-70",
             "russia-white-list-2"
           ],
-          "host_organization": "https://openalex.org/P4310319900",
-          "host_organization_name": "Springer Science+Business Media",
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
           "host_organization_lineage": [
-            "https://openalex.org/P4310319900",
-            "https://openalex.org/P4310319965"
+            "https://openalex.org/P4310320595"
           ],
           "host_organization_lineage_names": [
-            "Springer Science+Business Media",
-            "Springer Nature"
+            "Wiley"
           ],
           "type": "journal"
         },
@@ -54507,15 +54509,13 @@
               "poland-70",
               "russia-white-list-2"
             ],
-            "host_organization": "https://openalex.org/P4310319900",
-            "host_organization_name": "Springer Science+Business Media",
+            "host_organization": "https://openalex.org/P4310320595",
+            "host_organization_name": "Wiley",
             "host_organization_lineage": [
-              "https://openalex.org/P4310319900",
-              "https://openalex.org/P4310319965"
+              "https://openalex.org/P4310320595"
             ],
             "host_organization_lineage_names": [
-              "Springer Science+Business Media",
-              "Springer Nature"
+              "Wiley"
             ],
             "type": "journal"
           },
@@ -54553,15 +54553,13 @@
             "poland-70",
             "russia-white-list-2"
           ],
-          "host_organization": "https://openalex.org/P4310319900",
-          "host_organization_name": "Springer Science+Business Media",
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
           "host_organization_lineage": [
-            "https://openalex.org/P4310319900",
-            "https://openalex.org/P4310319965"
+            "https://openalex.org/P4310320595"
           ],
           "host_organization_lineage_names": [
-            "Springer Science+Business Media",
-            "Springer Nature"
+            "Wiley"
           ],
           "type": "journal"
         },
@@ -54575,14 +54573,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land",
           "score": 0.9599999785423279,
-          "display_name": "Life on land"
+          "id": "https://metadata.un.org/sdg/15"
         },
         {
-          "id": "https://metadata.un.org/sdg/2",
+          "display_name": "Zero hunger",
           "score": 0.40450000762939453,
-          "display_name": "Zero hunger"
+          "id": "https://metadata.un.org/sdg/2"
         }
       ],
       "study_designs": [],
@@ -55343,7 +55341,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7204596775",
       "counts_by_year": [],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2026-08-29T00:00:00"
     },
     {
@@ -56045,9 +56043,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land",
           "score": 0.8518999814987183,
-          "display_name": "Life on land"
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],
@@ -57483,19 +57481,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1,
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water",
           "score": 1,
-          "display_name": "Life below water"
+          "id": "https://metadata.un.org/sdg/14"
         },
         {
-          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land",
           "score": 0.7605999708175659,
-          "display_name": "Life on land"
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],

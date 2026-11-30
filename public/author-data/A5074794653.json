@@ -24,7 +24,7 @@
     ],
     "full_name": "Abdulkader M. Alafifi",
     "works_count": 77,
-    "cited_by_count": 2272,
+    "cited_by_count": 2275,
     "summary_stats": {
       "2yr_mean_citedness": 9.9,
       "h_index": 18,
@@ -211,7 +211,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0002056,
+        "value": 0.0002054,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -228,7 +228,7 @@
       {
         "id": "https://openalex.org/T10967",
         "display_name": "Carbon Dioxide Capture Technologies",
-        "value": 0.000094,
+        "value": 0.0000939,
         "subfield": {
           "id": "https://openalex.org/subfields/1506",
           "display_name": "Filtration and Separation"
@@ -245,7 +245,7 @@
       {
         "id": "https://openalex.org/T13205",
         "display_name": "Geological and Geophysical Studies Worldwide",
-        "value": 0.0000911,
+        "value": 0.0000909,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -262,7 +262,7 @@
       {
         "id": "https://openalex.org/T13067",
         "display_name": "Geological Modeling and Analysis",
-        "value": 0.0000509,
+        "value": 0.0000508,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -279,7 +279,7 @@
       {
         "id": "https://openalex.org/T13177",
         "display_name": "Geological and Geophysical Studies",
-        "value": 0.000049,
+        "value": 0.0000489,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -415,7 +415,7 @@
         "year": 2016,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 59
+        "cited_by_count": 60
       },
       {
         "year": 2017,
@@ -457,13 +457,13 @@
         "year": 2023,
         "works_count": 10,
         "oa_works_count": 9,
-        "cited_by_count": 185
+        "cited_by_count": 186
       },
       {
         "year": 2024,
         "works_count": 10,
         "oa_works_count": 7,
-        "cited_by_count": 295
+        "cited_by_count": 296
       },
       {
         "year": 2025,
@@ -497,7 +497,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5074794653",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5074794653",
-    "updated_date": "2026-11-28T10:16:11",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -714,13 +714,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.9739,
+      "fwci": 7.9527,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 604,
+      "cited_by_count": 605,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97190498,
+        "value": 0.97165714,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2011,7 +2011,7 @@
         },
         {
           "year": 2016,
-          "cited_by_count": 27
+          "cited_by_count": 28
         },
         {
           "year": 2015,
@@ -2030,7 +2030,7 @@
           "cited_by_count": 23
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -5359,18 +5359,18 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         },
         {
-          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
+          "display_name": "Responsible consumption and production",
           "score": 0.833299994468689
         },
         {
-          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure",
           "score": 0.6773999929428101
         }
       ],
@@ -6839,13 +6839,13 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.9853000044822693
         },
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.5351999998092651
         }
       ],
@@ -7964,13 +7964,13 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         },
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.8485000133514404
         }
       ],
@@ -11375,13 +11375,13 @@
         "currency": "USD",
         "value_usd": 2190
       },
-      "fwci": 2.4751,
+      "fwci": 2.4775,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 56,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8933901,
+        "value": 0.89362404,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11473,42 +11473,42 @@
         {
           "id": "https://openalex.org/keywords/solubility-trapping",
           "display_name": "solubility trapping",
-          "score": 0.9269999861717224
+          "score": 0.9229999780654907
         },
         {
           "id": "https://openalex.org/keywords/subsurface-carbon-storage",
           "display_name": "subsurface carbon storage",
-          "score": 0.7850000262260437
+          "score": 0.7919999957084656
         },
         {
           "id": "https://openalex.org/keywords/unconfined-aquifer",
           "display_name": "unconfined aquifer",
-          "score": 0.8700000047683716
+          "score": 0.9589999914169312
         },
         {
           "id": "https://openalex.org/keywords/co2-leakage",
           "display_name": "CO2 leakage",
-          "score": 0.9599999785423279
+          "score": 0.9580000042915344
         },
         {
           "id": "https://openalex.org/keywords/formation-water-salinity",
           "display_name": "formation water salinity",
-          "score": 0.9380000233650208
+          "score": 0.9359999895095825
         },
         {
           "id": "https://openalex.org/keywords/geochemical-modeling",
           "display_name": "geochemical modeling",
-          "score": 0.722000002861023
+          "score": 0.746999979019165
         },
         {
           "id": "https://openalex.org/keywords/toughreact",
           "display_name": "TOUGHREACT",
-          "score": 0.9190000295639038
+          "score": 0.9139999747276306
         },
         {
-          "id": "https://openalex.org/keywords/geological-co2-storage",
-          "display_name": "CO2 geological storage",
-          "score": 0.578000009059906
+          "id": "https://openalex.org/keywords/co2-sequestration",
+          "display_name": "CO2 sequestration",
+          "score": 0.6039999723434448
         }
       ],
       "concepts": [
@@ -11922,13 +11922,13 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         },
         {
-          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
+          "display_name": "Clean water and sanitation",
           "score": 0.6618000268936157
         }
       ],
@@ -12619,7 +12619,7 @@
           "cited_by_count": 7
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2022-11-30T00:00:00"
     },
     {
@@ -13821,8 +13821,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.4399999976158142
         }
       ],
@@ -15419,23 +15419,23 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         },
         {
-          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure",
           "score": 0.7207000255584717
         },
         {
-          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
+          "display_name": "Responsible consumption and production",
           "score": 0.5925999879837036
         },
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459
         }
       ],
@@ -17541,13 +17541,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.8502,
+      "fwci": 2.8436,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 79,
+      "cited_by_count": 80,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89593512,
+        "value": 0.89584758,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18941,7 +18941,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 15
+          "cited_by_count": 16
         },
         {
           "year": 2022,
@@ -18980,7 +18980,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -25542,13 +25542,13 @@
         "currency": "USD",
         "value_usd": 4100
       },
-      "fwci": 3.0504,
+      "fwci": 3.0127,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91597385,
+        "value": 0.914801,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -25934,8 +25934,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.821399986743927
         }
       ],
@@ -27692,13 +27692,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.6552,
+      "fwci": 2.6361,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89479916,
+        "value": 0.89386401,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -28096,13 +28096,13 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459
         },
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.5351999998092651
         }
       ],
@@ -29860,8 +29860,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.4399999976158142
         }
       ],
@@ -31103,13 +31103,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.9853000044822693
         },
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.685699999332428
         }
       ],
@@ -35386,13 +35386,13 @@
         "currency": "USD",
         "value_usd": 2000
       },
-      "fwci": 0.9533,
+      "fwci": 0.9415,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66170597,
+        "value": 0.65878939,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -35806,8 +35806,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         }
       ],
@@ -36997,18 +36997,18 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 1
         },
         {
-          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure",
           "score": 1
         },
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         }
       ],
@@ -38637,18 +38637,18 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         },
         {
-          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
+          "display_name": "Responsible consumption and production",
           "score": 0.5925999879837036
         },
         {
-          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure",
           "score": 0.5378999710083008
         }
       ],
@@ -41650,8 +41650,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.9786999821662903
         }
       ],
@@ -43047,8 +43047,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.5351999998092651
         }
       ],
@@ -44500,23 +44500,23 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure",
           "score": 1
         },
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         },
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.878000020980835
         },
         {
-          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
+          "display_name": "Responsible consumption and production",
           "score": 0.6000000238418579
         }
       ],
@@ -48907,18 +48907,18 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1188,
+      "fwci": 2.6464,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83675251,
+        "value": 0.8832244,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 89,
+        "min": 86,
         "max": 96
       },
       "biblio": {
@@ -49215,13 +49215,13 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.875
         },
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.5351999998092651
         }
       ],
@@ -49755,9 +49755,13 @@
         {
           "year": 2025,
           "cited_by_count": 3
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2024-04-06T00:00:00"
     },
     {
@@ -53338,8 +53342,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.821399986743927
         }
       ],
@@ -53972,13 +53976,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.9786999821662903
         },
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459
         }
       ],
@@ -57050,13 +57054,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         },
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459
         }
       ],
@@ -59030,13 +59034,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         },
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.4000000059604645
         }
       ],
@@ -61013,13 +61017,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         },
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.75
         }
       ],
@@ -62082,13 +62086,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         },
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.75
         }
       ],
@@ -63256,13 +63260,13 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
+          "display_name": "Clean water and sanitation",
           "score": 0.6618000268936157
         },
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.5351999998092651
         }
       ],
@@ -63980,8 +63984,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.4399999976158142
         }
       ],
@@ -64613,13 +64617,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.9853000044822693
         },
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.685699999332428
         }
       ],
@@ -66549,8 +66553,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         }
       ],
@@ -67647,8 +67651,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water",
           "score": 0.5769000053405762
         }
       ],
@@ -68114,8 +68118,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         }
       ],
@@ -74593,8 +74597,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.5351999998092651
         }
       ],
@@ -75805,13 +75809,13 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         },
         {
-          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
           "score": 0.75
         }
       ],
@@ -91695,8 +91699,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.9786999821662903
         }
       ],
@@ -93538,8 +93542,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
+          "display_name": "Clean water and sanitation",
           "score": 0.6618000268936157
         }
       ],

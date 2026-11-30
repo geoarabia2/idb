@@ -14,7 +14,7 @@
     ],
     "full_name": "Khalid A. Al‐Ramadan",
     "works_count": 5,
-    "cited_by_count": 191,
+    "cited_by_count": 194,
     "summary_stats": {
       "2yr_mean_citedness": 4,
       "h_index": 4,
@@ -255,7 +255,7 @@
       {
         "id": "https://openalex.org/T11609",
         "display_name": "Geophysical Methods and Applications",
-        "value": 0.000005,
+        "value": 0.0000049,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -349,7 +349,7 @@
         "year": 2018,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 10
+        "cited_by_count": 11
       },
       {
         "year": 2019,
@@ -379,7 +379,7 @@
         "year": 2023,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 14
+        "cited_by_count": 16
       },
       {
         "year": 2024,
@@ -411,7 +411,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5104094821",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5104094821",
-    "updated_date": "2026-11-26T10:23:11",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -733,13 +733,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.436,
+      "fwci": 3.4302,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 147,
+      "cited_by_count": 149,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89891741,
+        "value": 0.89845555,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1067,8 +1067,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -1624,7 +1624,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2022,
@@ -1644,7 +1644,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2017,
@@ -1671,7 +1671,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -1839,7 +1839,7 @@
       "fwci": 0,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 21,
+      "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0,
@@ -2150,8 +2150,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2067784425.pdf",
@@ -2207,524 +2207,527 @@
         "*/": [
           5
         ],
-        "table.MsoNormalTable": [
+        "table.": [
           6
         ],
-        "{mso-style-name:Standardowy;": [
+        "MsoNormalTable": [
           7
         ],
-        "mso-tstyle-rowband-size:0;": [
+        "{mso-style-name:Standardowy;": [
           8
         ],
-        "mso-tstyle-colband-size:0;": [
+        "mso-tstyle-rowband-size:0;": [
           9
         ],
-        "mso-style-noshow:yes;": [
+        "mso-tstyle-colband-size:0;": [
           10
         ],
-        "mso-style-priority:99;": [
+        "mso-style-noshow:yes;": [
           11
         ],
-        "mso-style-qformat:yes;": [
+        "mso-style-priority:99;": [
           12
         ],
-        "mso-style-parent:\"\";": [
+        "mso-style-qformat:yes;": [
           13
         ],
-        "mso-padding-alt:0cm": [
+        "mso-style-parent:\"\";": [
           14
         ],
-        "5.4pt": [
+        "mso-padding-alt:0cm": [
           15
         ],
-        "0cm": [
+        "5.4pt": [
           16
         ],
-        "5.4pt;": [
+        "0cm": [
           17
         ],
-        "mso-para-margin:0cm;": [
+        "5.4pt;": [
           18
         ],
-        "mso-para-margin-bottom:.0001pt;": [
+        "mso-para-margin:0cm;": [
           19
         ],
-        "mso-pagination:widow-orphan;": [
+        "mso-para-margin-bottom:.0001pt;": [
           20
         ],
-        "font-size:11.0pt;": [
+        "mso-pagination:widow-orphan;": [
           21
         ],
-        "font-family:\"Calibri\",\"sans-serif\";": [
+        "font-size:11.0pt;": [
           22
         ],
-        "mso-ascii-font-family:Calibri;": [
+        "font-family:\"Calibri\",\"sans-serif\";": [
           23
         ],
-        "mso-ascii-theme-font:minor-latin;": [
+        "mso-ascii-font-family:Calibri;": [
           24
         ],
-        "mso-fareast-font-family:\"Times": [
+        "mso-ascii-theme-font:minor-latin;": [
           25
         ],
-        "New": [
-          26,
-          32
+        "mso-fareast-font-family:\"Times": [
+          26
         ],
-        "Roman\";": [
+        "New": [
           27,
           33
         ],
-        "mso-fareast-theme-font:minor-fareast;": [
-          28
-        ],
-        "mso-hansi-font-family:Calibri;": [
-          29
-        ],
-        "mso-hansi-theme-font:minor-latin;": [
-          30
-        ],
-        "mso-bidi-font-family:\"Times": [
-          31
-        ],
-        "mso-bidi-theme-font:minor-bidi;}": [
+        "Roman\";": [
+          28,
           34
         ],
-        "Turbidite": [
+        "mso-fareast-theme-font:minor-fareast;": [
+          29
+        ],
+        "mso-hansi-font-family:Calibri;": [
+          30
+        ],
+        "mso-hansi-theme-font:minor-latin;": [
+          31
+        ],
+        "mso-bidi-font-family:\"Times": [
+          32
+        ],
+        "mso-bidi-theme-font:minor-bidi;}": [
           35
         ],
+        "Turbidite": [
+          36
+        ],
         "sandstones": [
-          36,
-          65,
-          83,
-          178
+          37,
+          66,
+          84,
+          179
         ],
         "deposited": [
-          37
+          38
         ],
         "in": [
-          38,
-          70,
-          93,
-          110,
-          122,
-          176
-        ],
-        "rift": [
-          39
-        ],
-        "settings": [
-          40
-        ],
-        "are": [
-          41,
-          99,
-          119,
-          127
-        ],
-        "currently": [
-          42
-        ],
-        "among": [
-          43
-        ],
-        "the": [
-          44,
-          51,
+          39,
           71,
-          85,
-          90,
           94,
           111,
           123,
-          177,
-          180,
-          193,
-          210
+          177
+        ],
+        "rift": [
+          40
+        ],
+        "settings": [
+          41
+        ],
+        "are": [
+          42,
+          100,
+          120,
+          128
+        ],
+        "currently": [
+          43
+        ],
+        "among": [
+          44
+        ],
+        "the": [
+          45,
+          52,
+          72,
+          86,
+          91,
+          95,
+          112,
+          124,
+          178,
+          181,
+          194,
+          211
         ],
         "main": [
-          45,
-          173
+          46,
+          174
         ],
         "targets": [
-          46
+          47
         ],
         "of": [
-          47,
-          53,
-          55,
-          63,
-          80,
-          84,
-          89,
-          104,
-          136,
-          149,
-          159,
-          182,
-          190,
-          195,
-          212,
-          224
+          48,
+          54,
+          56,
+          64,
+          81,
+          85,
+          90,
+          105,
+          137,
+          150,
+          160,
+          183,
+          191,
+          196,
+          213,
+          225
         ],
         "hydrocarbon": [
-          48
-        ],
-        "exploration.": [
           49
         ],
-        "However,": [
+        "exploration.": [
           50
         ],
+        "However,": [
+          51
+        ],
         "impact": [
-          52
+          53
         ],
         "style": [
-          54
+          55
         ],
         "sedimentation,": [
-          56
-        ],
-        "cyclicity": [
           57
         ],
+        "cyclicity": [
+          58
+        ],
         "and": [
-          58,
-          77,
-          113,
-          143,
-          154,
-          170,
-          185,
-          198
+          59,
+          78,
+          114,
+          144,
+          155,
+          171,
+          186,
+          199
         ],
         "diagenesis": [
-          59
+          60
         ],
         "on": [
-          60,
-          102
+          61,
+          103
         ],
         "reservoir": [
-          61,
-          201
-        ],
-        "quality": [
           62,
           202
         ],
+        "quality": [
+          63,
+          203
+        ],
         "such": [
-          64
+          65
         ],
         "is": [
-          66,
-          203,
-          219
-        ],
-        "relatively": [
-          67
-        ],
-        "poorly": [
-          68
-        ],
-        "explored": [
-          69
-        ],
-        "literature.": [
-          72
-        ],
-        "The": [
-          73,
-          172,
-          200
-        ],
-        "sedimentology,": [
-          74
-        ],
-        "stratigraphic": [
-          75
-        ],
-        "architecture,": [
-          76
-        ],
-        "diagenetic": [
-          78,
-          174
-        ],
-        "alterations": [
-          79
-        ],
-        "deep": [
-          81,
-          215
-        ],
-        "marine": [
-          82
-        ],
-        "Mocene": [
-          86
-        ],
-        "Nutaysh": [
-          87
-        ],
-        "member": [
-          88
-        ],
-        "Burqan": [
-          91
-        ],
-        "Formation": [
-          92
-        ],
-        "Midyan": [
-          95
-        ],
-        "area": [
-          96
-        ],
-        "(Saudi": [
-          97
-        ],
-        "Arabia)": [
-          98
-        ],
-        "described": [
-          100
-        ],
-        "based": [
-          101
-        ],
-        "number": [
-          103
-        ],
-        "measured": [
-          105,
-          124
-        ],
-        "sedimentologic": [
-          106
-        ],
-        "sections,": [
-          107
-        ],
-        "lithofacies": [
-          108,
-          117
-        ],
-        "identification": [
-          109
-        ],
-        "field": [
-          112
-        ],
-        "laboratory": [
-          114
-        ],
-        "studies.": [
-          115
-        ],
-        "Three": [
-          116
-        ],
-        "types": [
-          118
-        ],
-        "here": [
-          120
-        ],
-        "identified": [
-          121
-        ],
-        "sections.": [
-          125
-        ],
-        "These": [
-          126
-        ],
-        "from": [
-          128
-        ],
-        "bottom": [
-          129
-        ],
-        "to": [
-          130,
-          138,
-          162,
-          205,
-          214,
-          221
-        ],
-        "top:": [
-          131
-        ],
-        "(1)": [
-          132
-        ],
-        "“Lithofacies": [
-          133,
-          146,
-          156
-        ],
-        "A”": [
-          134
-        ],
-        "consisting": [
-          135,
-          148,
-          158
-        ],
-        "massive": [
-          137
-        ],
-        "thickly-bedded,": [
-          139
-        ],
-        "coarse-to-very": [
-          140
-        ],
-        "coarse-grained": [
-          141
-        ],
-        "sandstone": [
-          142
-        ],
-        "conglomerates;": [
-          144
-        ],
-        "(2)": [
-          145
-        ],
-        "B”": [
-          147
-        ],
-        "well-bedded,": [
-          150
-        ],
-        "coarse-to-medium-grained,": [
-          151
-        ],
-        "well-sorted": [
-          152
-        ],
-        "sandstone,": [
-          153,
-          166
-        ],
-        "(3)": [
-          155
-        ],
-        "C”": [
-          157
-        ],
-        "thin-bedded,": [
-          160
-        ],
-        "fine": [
-          161
-        ],
-        "very": [
-          163
-        ],
-        "fine-grained,": [
-          164
-        ],
-        "current-rippled": [
-          165
-        ],
-        "bioturbated": [
-          167
-        ],
-        "shaley": [
-          168
-        ],
-        "siltstone": [
-          169
-        ],
-        "marl.": [
-          171
-        ],
-        "processes": [
-          175
-        ],
-        "include": [
-          179,
-          192
-        ],
-        "formation": [
-          181,
-          194,
-          223
-        ],
-        "grain-coating": [
-          183
-        ],
-        "smectite": [
-          184,
-          213
-        ],
-        "rhombic": [
-          186
-        ],
-        "dolomite.": [
-          187
-        ],
-        "Small": [
-          188
-        ],
-        "amounts": [
-          189
-        ],
-        "cements": [
-          191
-        ],
-        "authigenic": [
-          196
-        ],
-        "kaolinite": [
-          197
-        ],
-        "calcite.": [
-          199
-        ],
-        "anticipated": [
-          204
-        ],
-        "have": [
-          206
-        ],
-        "been": [
-          207
-        ],
-        "preserved": [
-          208
-        ],
-        "under": [
-          209
-        ],
-        "transformation": [
-          211
-        ],
-        "burial": [
-          216
-        ],
-        "illite,": [
-          217
-        ],
-        "which": [
-          218
-        ],
-        "believed": [
+          67,
+          204,
           220
         ],
-        "prevent": [
+        "relatively": [
+          68
+        ],
+        "poorly": [
+          69
+        ],
+        "explored": [
+          70
+        ],
+        "literature.": [
+          73
+        ],
+        "The": [
+          74,
+          173,
+          201
+        ],
+        "sedimentology,": [
+          75
+        ],
+        "stratigraphic": [
+          76
+        ],
+        "architecture,": [
+          77
+        ],
+        "diagenetic": [
+          79,
+          175
+        ],
+        "alterations": [
+          80
+        ],
+        "deep": [
+          82,
+          216
+        ],
+        "marine": [
+          83
+        ],
+        "Mocene": [
+          87
+        ],
+        "Nutaysh": [
+          88
+        ],
+        "member": [
+          89
+        ],
+        "Burqan": [
+          92
+        ],
+        "Formation": [
+          93
+        ],
+        "Midyan": [
+          96
+        ],
+        "area": [
+          97
+        ],
+        "(Saudi": [
+          98
+        ],
+        "Arabia)": [
+          99
+        ],
+        "described": [
+          101
+        ],
+        "based": [
+          102
+        ],
+        "number": [
+          104
+        ],
+        "measured": [
+          106,
+          125
+        ],
+        "sedimentologic": [
+          107
+        ],
+        "sections,": [
+          108
+        ],
+        "lithofacies": [
+          109,
+          118
+        ],
+        "identification": [
+          110
+        ],
+        "field": [
+          113
+        ],
+        "laboratory": [
+          115
+        ],
+        "studies.": [
+          116
+        ],
+        "Three": [
+          117
+        ],
+        "types": [
+          119
+        ],
+        "here": [
+          121
+        ],
+        "identified": [
+          122
+        ],
+        "sections.": [
+          126
+        ],
+        "These": [
+          127
+        ],
+        "from": [
+          129
+        ],
+        "bottom": [
+          130
+        ],
+        "to": [
+          131,
+          139,
+          163,
+          206,
+          215,
           222
         ],
+        "top:": [
+          132
+        ],
+        "(1)": [
+          133
+        ],
+        "“Lithofacies": [
+          134,
+          147,
+          157
+        ],
+        "A”": [
+          135
+        ],
+        "consisting": [
+          136,
+          149,
+          159
+        ],
+        "massive": [
+          138
+        ],
+        "thickly-bedded,": [
+          140
+        ],
+        "coarse-to-very": [
+          141
+        ],
+        "coarse-grained": [
+          142
+        ],
+        "sandstone": [
+          143
+        ],
+        "conglomerates;": [
+          145
+        ],
+        "(2)": [
+          146
+        ],
+        "B”": [
+          148
+        ],
+        "well-bedded,": [
+          151
+        ],
+        "coarse-to-medium-grained,": [
+          152
+        ],
+        "well-sorted": [
+          153
+        ],
+        "sandstone,": [
+          154,
+          167
+        ],
+        "(3)": [
+          156
+        ],
+        "C”": [
+          158
+        ],
+        "thin-bedded,": [
+          161
+        ],
+        "fine": [
+          162
+        ],
+        "very": [
+          164
+        ],
+        "fine-grained,": [
+          165
+        ],
+        "current-rippled": [
+          166
+        ],
+        "bioturbated": [
+          168
+        ],
+        "shaley": [
+          169
+        ],
+        "siltstone": [
+          170
+        ],
+        "marl.": [
+          172
+        ],
+        "processes": [
+          176
+        ],
+        "include": [
+          180,
+          193
+        ],
+        "formation": [
+          182,
+          195,
+          224
+        ],
+        "grain-coating": [
+          184
+        ],
+        "smectite": [
+          185,
+          214
+        ],
+        "rhombic": [
+          187
+        ],
+        "dolomite.": [
+          188
+        ],
+        "Small": [
+          189
+        ],
+        "amounts": [
+          190
+        ],
+        "cements": [
+          192
+        ],
+        "authigenic": [
+          197
+        ],
+        "kaolinite": [
+          198
+        ],
+        "calcite.": [
+          200
+        ],
+        "anticipated": [
+          205
+        ],
+        "have": [
+          207
+        ],
+        "been": [
+          208
+        ],
+        "preserved": [
+          209
+        ],
+        "under": [
+          210
+        ],
+        "transformation": [
+          212
+        ],
+        "burial": [
+          217
+        ],
+        "illite,": [
+          218
+        ],
+        "which": [
+          219
+        ],
+        "believed": [
+          221
+        ],
+        "prevent": [
+          223
+        ],
         "quartz": [
-          225
+          226
         ],
         "cements.": [
-          226
+          227
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2067784425",
@@ -2743,7 +2746,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2022,
@@ -2766,7 +2769,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -3653,8 +3656,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3128211510.pdf",
@@ -5086,8 +5089,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4401646659.pdf",
@@ -6252,8 +6255,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

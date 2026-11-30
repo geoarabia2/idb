@@ -71,6 +71,9 @@ https://openalex.org/W2767607556,https://openalex.org/T13193,Geological Studies 
 https://openalex.org/W4214854209,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4214854209,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W4214854209,https://openalex.org/T11740,Geochemistry and Elemental Analysis
+https://openalex.org/W4283757143,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
+https://openalex.org/W4283757143,https://openalex.org/T10271,Seismic Imaging and Inversion Techniques
+https://openalex.org/W4283757143,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W4401533487,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4401533487,https://openalex.org/T10271,Seismic Imaging and Inversion Techniques
 https://openalex.org/W4401533487,https://openalex.org/T10491,Enhanced Oil Recovery Techniques
@@ -80,9 +83,6 @@ https://openalex.org/W4409106236,https://openalex.org/T11740,Geochemistry and El
 https://openalex.org/W4412493990,https://openalex.org/T10036,Advanced Neural Network Applications
 https://openalex.org/W4412493990,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W4412493990,https://openalex.org/T12157,Geochemistry and Geologic Mapping
-https://openalex.org/W4283757143,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
-https://openalex.org/W4283757143,https://openalex.org/T10271,Seismic Imaging and Inversion Techniques
-https://openalex.org/W4283757143,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W4391850643,https://openalex.org/T11740,Geochemistry and Elemental Analysis
 https://openalex.org/W4391850643,https://openalex.org/T12157,Geochemistry and Geologic Mapping
 https://openalex.org/W4391850643,https://openalex.org/T10965,Geological formations and processes
@@ -230,15 +230,15 @@ https://openalex.org/W4401029303,https://openalex.org/T13193,Geological Studies 
 https://openalex.org/W4309609812,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4309609812,https://openalex.org/T13177,Geological and Geophysical Studies
 https://openalex.org/W4309609812,https://openalex.org/T11740,Geochemistry and Elemental Analysis
+https://openalex.org/W4293379780,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
+https://openalex.org/W4293379780,https://openalex.org/T11740,Geochemistry and Elemental Analysis
+https://openalex.org/W4293379780,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W7125487795,https://openalex.org/T11302,CO2 Sequestration and Geologic Interactions
 https://openalex.org/W7125487795,https://openalex.org/T10811,Hydrogen Storage and Materials
 https://openalex.org/W7125487795,https://openalex.org/T10736,Hydrogen embrittlement and corrosion behaviors in metals
 https://openalex.org/W2783424239,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W2783424239,https://openalex.org/T10955,Paleontology and Evolutionary Biology
 https://openalex.org/W2783424239,https://openalex.org/T11354,Evolution and Paleontology Studies
-https://openalex.org/W4293379780,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
-https://openalex.org/W4293379780,https://openalex.org/T11740,Geochemistry and Elemental Analysis
-https://openalex.org/W4293379780,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4392889256,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W4392889256,https://openalex.org/T10955,Paleontology and Evolutionary Biology
 https://openalex.org/W4392889256,https://openalex.org/T10965,Geological formations and processes
@@ -290,12 +290,12 @@ https://openalex.org/W2097248634,https://openalex.org/T10109,Paleontology and St
 https://openalex.org/W2124157627,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2124157627,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2124157627,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
-https://openalex.org/W1567684566,https://openalex.org/T10965,Geological formations and processes
-https://openalex.org/W1567684566,https://openalex.org/T13193,Geological Studies and Exploration
-https://openalex.org/W1567684566,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W1983420365,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W1983420365,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W1983420365,https://openalex.org/T13177,Geological and Geophysical Studies
+https://openalex.org/W1567684566,https://openalex.org/T10965,Geological formations and processes
+https://openalex.org/W1567684566,https://openalex.org/T13193,Geological Studies and Exploration
+https://openalex.org/W1567684566,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2063269370,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2063269370,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W2063269370,https://openalex.org/T11740,Geochemistry and Elemental Analysis
@@ -308,9 +308,6 @@ https://openalex.org/W1891640327,https://openalex.org/T13177,Geological and Geop
 https://openalex.org/W2152190278,https://openalex.org/T10647,Coastal and Marine Dynamics
 https://openalex.org/W2152190278,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2152190278,https://openalex.org/T12383,Aeolian processes and effects
-https://openalex.org/W2146733514,https://openalex.org/T10965,Geological formations and processes
-https://openalex.org/W2146733514,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
-https://openalex.org/W2146733514,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W1971687534,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W1971687534,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W1971687534,https://openalex.org/T13177,Geological and Geophysical Studies
@@ -338,6 +335,9 @@ https://openalex.org/W2966439994,https://openalex.org/T14047,Marine and environm
 https://openalex.org/W1997401669,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W1997401669,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W1997401669,https://openalex.org/T13193,Geological Studies and Exploration
+https://openalex.org/W2146733514,https://openalex.org/T10965,Geological formations and processes
+https://openalex.org/W2146733514,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
+https://openalex.org/W2146733514,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W2131575334,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2131575334,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W2131575334,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
@@ -359,12 +359,12 @@ https://openalex.org/W2026593100,https://openalex.org/T13193,Geological Studies 
 https://openalex.org/W2165170802,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2165170802,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2165170802,https://openalex.org/T13193,Geological Studies and Exploration
-https://openalex.org/W2126685221,https://openalex.org/T13193,Geological Studies and Exploration
-https://openalex.org/W2126685221,https://openalex.org/T13177,Geological and Geophysical Studies
-https://openalex.org/W2126685221,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2129303537,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W2129303537,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2129303537,https://openalex.org/T13177,Geological and Geophysical Studies
+https://openalex.org/W2126685221,https://openalex.org/T13193,Geological Studies and Exploration
+https://openalex.org/W2126685221,https://openalex.org/T13177,Geological and Geophysical Studies
+https://openalex.org/W2126685221,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W1583101918,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W1583101918,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W1583101918,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
@@ -860,9 +860,6 @@ https://openalex.org/W4308862435,https://openalex.org/T13177,Geological and Geop
 https://openalex.org/W4407964081,https://openalex.org/T13442,Geochemistry and Geochronology of Asian Mineral Deposits
 https://openalex.org/W4407964081,https://openalex.org/T10001,Geological and Geochemical Analysis
 https://openalex.org/W4407964081,https://openalex.org/T12157,Geochemistry and Geologic Mapping
-https://openalex.org/W4294678214,https://openalex.org/T10001,Geological and Geochemical Analysis
-https://openalex.org/W4294678214,https://openalex.org/T11740,Geochemistry and Elemental Analysis
-https://openalex.org/W4294678214,https://openalex.org/T13177,Geological and Geophysical Studies
 https://openalex.org/W4402468508,https://openalex.org/T13442,Geochemistry and Geochronology of Asian Mineral Deposits
 https://openalex.org/W4402468508,https://openalex.org/T10001,Geological and Geochemical Analysis
 https://openalex.org/W4402468508,https://openalex.org/T12157,Geochemistry and Geologic Mapping
@@ -908,6 +905,9 @@ https://openalex.org/W4220693745,https://openalex.org/T13442,Geochemistry and Ge
 https://openalex.org/W2585301417,https://openalex.org/T13177,Geological and Geophysical Studies
 https://openalex.org/W2585301417,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2585301417,https://openalex.org/T10017,Geology and Paleoclimatology Research
+https://openalex.org/W4294678214,https://openalex.org/T10001,Geological and Geochemical Analysis
+https://openalex.org/W4294678214,https://openalex.org/T11740,Geochemistry and Elemental Analysis
+https://openalex.org/W4294678214,https://openalex.org/T13177,Geological and Geophysical Studies
 https://openalex.org/W4386140262,https://openalex.org/T10001,Geological and Geochemical Analysis
 https://openalex.org/W4386140262,https://openalex.org/T13442,Geochemistry and Geochronology of Asian Mineral Deposits
 https://openalex.org/W4386140262,https://openalex.org/T13177,Geological and Geophysical Studies
@@ -1529,6 +1529,9 @@ https://openalex.org/W3207939391,https://openalex.org/T13193,Geological Studies 
 https://openalex.org/W4388776587,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W4388776587,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W4388776587,https://openalex.org/T10955,Paleontology and Evolutionary Biology
+https://openalex.org/W4375845990,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
+https://openalex.org/W4375845990,https://openalex.org/T10955,Paleontology and Evolutionary Biology
+https://openalex.org/W4375845990,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2005854624,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W2005854624,https://openalex.org/T10955,Paleontology and Evolutionary Biology
 https://openalex.org/W2005854624,https://openalex.org/T13193,Geological Studies and Exploration
@@ -1562,9 +1565,6 @@ https://openalex.org/W4288809012,https://openalex.org/T11354,Evolution and Paleo
 https://openalex.org/W2948844888,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2948844888,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W2948844888,https://openalex.org/T13177,Geological and Geophysical Studies
-https://openalex.org/W4375845990,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
-https://openalex.org/W4375845990,https://openalex.org/T10955,Paleontology and Evolutionary Biology
-https://openalex.org/W4375845990,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W4404321961,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W4404321961,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W4404321961,https://openalex.org/T10955,Paleontology and Evolutionary Biology
@@ -1826,15 +1826,12 @@ https://openalex.org/W4402642246,https://openalex.org/T12247,Microbial Applicati
 https://openalex.org/W4408588305,https://openalex.org/T11740,Geochemistry and Elemental Analysis
 https://openalex.org/W4408588305,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4408588305,https://openalex.org/T11852,Clay minerals and soil interactions
-https://openalex.org/W4200076748,https://openalex.org/T11326,Stock Market Forecasting Methods
-https://openalex.org/W4200076748,https://openalex.org/T11918,Forecasting Techniques and Applications
-https://openalex.org/W4200076748,https://openalex.org/T11052,Energy Load and Power Forecasting
 https://openalex.org/W4417503339,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4417503339,https://openalex.org/T11740,Geochemistry and Elemental Analysis
 https://openalex.org/W4417503339,https://openalex.org/T11852,Clay minerals and soil interactions
 https://openalex.org/W4400654836,https://openalex.org/T11302,CO2 Sequestration and Geologic Interactions
-https://openalex.org/W4400654836,https://openalex.org/T10967,Carbon Dioxide Capture Technologies
 https://openalex.org/W4400654836,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
+https://openalex.org/W4400654836,https://openalex.org/T10967,Carbon Dioxide Capture Technologies
 https://openalex.org/W4414459744,https://openalex.org/T11740,Geochemistry and Elemental Analysis
 https://openalex.org/W4414459744,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4414459744,https://openalex.org/T11302,CO2 Sequestration and Geologic Interactions
@@ -1856,6 +1853,9 @@ https://openalex.org/W3169349913,https://openalex.org/T12218,Coal and Its By-pro
 https://openalex.org/W2972228046,https://openalex.org/T11740,Geochemistry and Elemental Analysis
 https://openalex.org/W2972228046,https://openalex.org/T10001,Geological and Geochemical Analysis
 https://openalex.org/W2972228046,https://openalex.org/T10965,Geological formations and processes
+https://openalex.org/W4200076748,https://openalex.org/T11326,Stock Market Forecasting Methods
+https://openalex.org/W4200076748,https://openalex.org/T11918,Forecasting Techniques and Applications
+https://openalex.org/W4200076748,https://openalex.org/T11052,Energy Load and Power Forecasting
 https://openalex.org/W2969650240,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2969650240,https://openalex.org/T10577,Hydrology and Sediment Transport Processes
 https://openalex.org/W2969650240,https://openalex.org/T13193,Geological Studies and Exploration
@@ -2132,9 +2132,6 @@ https://openalex.org/W4386959758,https://openalex.org/T11007,Hybrid Renewable En
 https://openalex.org/W4292342220,https://openalex.org/T10033,Concrete and Cement Materials Research
 https://openalex.org/W4292342220,https://openalex.org/T11847,Recycled Aggregate Concrete Performance
 https://openalex.org/W4292342220,https://openalex.org/T12152,Concrete Properties and Behavior
-https://openalex.org/W3035028305,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
-https://openalex.org/W3035028305,https://openalex.org/T10965,Geological formations and processes
-https://openalex.org/W3035028305,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W3083162868,https://openalex.org/T10635,Hydraulic Fracturing and Reservoir Analysis
 https://openalex.org/W3083162868,https://openalex.org/T10491,Enhanced Oil Recovery Techniques
 https://openalex.org/W3083162868,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
@@ -2180,6 +2177,9 @@ https://openalex.org/W4387363867,https://openalex.org/T10635,Hydraulic Fracturin
 https://openalex.org/W7128485140,https://openalex.org/T10033,Concrete and Cement Materials Research
 https://openalex.org/W7128485140,https://openalex.org/T11850,Concrete Corrosion and Durability
 https://openalex.org/W7128485140,https://openalex.org/T12152,Concrete Properties and Behavior
+https://openalex.org/W3035028305,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
+https://openalex.org/W3035028305,https://openalex.org/T10965,Geological formations and processes
+https://openalex.org/W3035028305,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W3025937655,https://openalex.org/T12120,Air Quality Monitoring and Forecasting
 https://openalex.org/W3025937655,https://openalex.org/T11490,Hydrological Forecasting Using AI
 https://openalex.org/W3025937655,https://openalex.org/T10190,Air Quality and Health Impacts
@@ -2246,12 +2246,12 @@ https://openalex.org/W4293032551,https://openalex.org/T14047,Marine and environm
 https://openalex.org/W4307058636,https://openalex.org/T10033,Concrete and Cement Materials Research
 https://openalex.org/W4307058636,https://openalex.org/T11847,Recycled Aggregate Concrete Performance
 https://openalex.org/W4307058636,https://openalex.org/T13140,Materials Engineering and Processing
-https://openalex.org/W4221113986,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
-https://openalex.org/W4221113986,https://openalex.org/T11740,Geochemistry and Elemental Analysis
-https://openalex.org/W4221113986,https://openalex.org/T10017,Geology and Paleoclimatology Research
 https://openalex.org/W2897398670,https://openalex.org/T10161,Rock Mechanics and Modeling
 https://openalex.org/W2897398670,https://openalex.org/T11740,Geochemistry and Elemental Analysis
 https://openalex.org/W2897398670,https://openalex.org/T12157,Geochemistry and Geologic Mapping
+https://openalex.org/W4221113986,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
+https://openalex.org/W4221113986,https://openalex.org/T11740,Geochemistry and Elemental Analysis
+https://openalex.org/W4221113986,https://openalex.org/T10017,Geology and Paleoclimatology Research
 https://openalex.org/W2968559006,https://openalex.org/T10161,Rock Mechanics and Modeling
 https://openalex.org/W2968559006,https://openalex.org/T13619,Geotechnical and Geomechanical Engineering
 https://openalex.org/W2968559006,https://openalex.org/T10635,Hydraulic Fracturing and Reservoir Analysis
@@ -2297,12 +2297,12 @@ https://openalex.org/W4409425286,https://openalex.org/T10017,Geology and Paleocl
 https://openalex.org/W2035684804,https://openalex.org/T10032,Marine Plankton and Biogeochemistry
 https://openalex.org/W2035684804,https://openalex.org/T10236,Aquatic Ecosystems and Phytoplankton Dynamics
 https://openalex.org/W2035684804,https://openalex.org/T11985,Marine Toxins and Detection Methods
-https://openalex.org/W4379280029,https://openalex.org/T10635,Hydraulic Fracturing and Reservoir Analysis
-https://openalex.org/W4379280029,https://openalex.org/T10161,Rock Mechanics and Modeling
-https://openalex.org/W4379280029,https://openalex.org/T10491,Enhanced Oil Recovery Techniques
 https://openalex.org/W4285076404,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W4285076404,https://openalex.org/T10017,Geology and Paleoclimatology Research
 https://openalex.org/W4285076404,https://openalex.org/T14047,Marine and environmental studies
+https://openalex.org/W4379280029,https://openalex.org/T10635,Hydraulic Fracturing and Reservoir Analysis
+https://openalex.org/W4379280029,https://openalex.org/T10161,Rock Mechanics and Modeling
+https://openalex.org/W4379280029,https://openalex.org/T10491,Enhanced Oil Recovery Techniques
 https://openalex.org/W3184337242,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W3184337242,https://openalex.org/T12157,Geochemistry and Geologic Mapping
 https://openalex.org/W3184337242,https://openalex.org/T11740,Geochemistry and Elemental Analysis
@@ -2564,6 +2564,9 @@ https://openalex.org/W2886143425,https://openalex.org/T10965,Geological formatio
 https://openalex.org/W2592077334,https://openalex.org/T13177,Geological and Geophysical Studies
 https://openalex.org/W2592077334,https://openalex.org/T13067,Geological Modeling and Analysis
 https://openalex.org/W2592077334,https://openalex.org/T13193,Geological Studies and Exploration
+https://openalex.org/W2558487545,https://openalex.org/T11740,Geochemistry and Elemental Analysis
+https://openalex.org/W2558487545,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
+https://openalex.org/W2558487545,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2619558735,https://openalex.org/T10271,Seismic Imaging and Inversion Techniques
 https://openalex.org/W2619558735,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2619558735,https://openalex.org/T13193,Geological Studies and Exploration
@@ -2588,9 +2591,6 @@ https://openalex.org/W4297990441,https://openalex.org/T13193,Geological Studies 
 https://openalex.org/W2549671587,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W2549671587,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2549671587,https://openalex.org/T11740,Geochemistry and Elemental Analysis
-https://openalex.org/W2558487545,https://openalex.org/T11740,Geochemistry and Elemental Analysis
-https://openalex.org/W2558487545,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
-https://openalex.org/W2558487545,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2588317326,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W2588317326,https://openalex.org/T11740,Geochemistry and Elemental Analysis
 https://openalex.org/W2588317326,https://openalex.org/T10965,Geological formations and processes
@@ -2642,6 +2642,9 @@ https://openalex.org/W2776261119,https://openalex.org/T10001,Geological and Geoc
 https://openalex.org/W1983299774,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W1983299774,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W1983299774,https://openalex.org/T13193,Geological Studies and Exploration
+https://openalex.org/W2056642996,https://openalex.org/T13067,Geological Modeling and Analysis
+https://openalex.org/W2056642996,https://openalex.org/T10965,Geological formations and processes
+https://openalex.org/W2056642996,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2472217501,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2472217501,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2472217501,https://openalex.org/T11740,Geochemistry and Elemental Analysis
@@ -2654,9 +2657,6 @@ https://openalex.org/W3128658973,https://openalex.org/T12157,Geochemistry and Ge
 https://openalex.org/W1966832314,https://openalex.org/T11302,CO2 Sequestration and Geologic Interactions
 https://openalex.org/W1966832314,https://openalex.org/T10161,Rock Mechanics and Modeling
 https://openalex.org/W1966832314,https://openalex.org/T10491,Enhanced Oil Recovery Techniques
-https://openalex.org/W2056642996,https://openalex.org/T13067,Geological Modeling and Analysis
-https://openalex.org/W2056642996,https://openalex.org/T10965,Geological formations and processes
-https://openalex.org/W2056642996,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2970417606,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2970417606,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2970417606,https://openalex.org/T13193,Geological Studies and Exploration
@@ -2702,6 +2702,9 @@ https://openalex.org/W3044093469,https://openalex.org/T11740,Geochemistry and El
 https://openalex.org/W3133254179,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W3133254179,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W3133254179,https://openalex.org/T13067,Geological Modeling and Analysis
+https://openalex.org/W3133493371,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
+https://openalex.org/W3133493371,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
+https://openalex.org/W3133493371,https://openalex.org/T11740,Geochemistry and Elemental Analysis
 https://openalex.org/W4312321874,https://openalex.org/T13067,Geological Modeling and Analysis
 https://openalex.org/W4312321874,https://openalex.org/T10894,Groundwater flow and contamination studies
 https://openalex.org/W4312321874,https://openalex.org/T10965,Geological formations and processes
@@ -2831,9 +2834,6 @@ https://openalex.org/W3112828405,https://openalex.org/T13193,Geological Studies 
 https://openalex.org/W3123821561,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W3123821561,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W3123821561,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
-https://openalex.org/W3133493371,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
-https://openalex.org/W3133493371,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
-https://openalex.org/W3133493371,https://openalex.org/T11740,Geochemistry and Elemental Analysis
 https://openalex.org/W3139149249,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W3139149249,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W3139149249,https://openalex.org/T13067,Geological Modeling and Analysis
@@ -5408,12 +5408,12 @@ https://openalex.org/W2005211478,https://openalex.org/T10399,Hydrocarbon explora
 https://openalex.org/W2121734016,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W2121734016,https://openalex.org/T10955,Paleontology and Evolutionary Biology
 https://openalex.org/W2121734016,https://openalex.org/T11354,Evolution and Paleontology Studies
-https://openalex.org/W2156641583,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
-https://openalex.org/W2156641583,https://openalex.org/T10001,Geological and Geochemical Analysis
-https://openalex.org/W2156641583,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W2069450063,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W2069450063,https://openalex.org/T11354,Evolution and Paleontology Studies
 https://openalex.org/W2069450063,https://openalex.org/T10017,Geology and Paleoclimatology Research
+https://openalex.org/W2156641583,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
+https://openalex.org/W2156641583,https://openalex.org/T10001,Geological and Geochemical Analysis
+https://openalex.org/W2156641583,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W3082615075,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W3082615075,https://openalex.org/T13102,Soil and Environmental Studies
 https://openalex.org/W3082615075,https://openalex.org/T10965,Geological formations and processes
@@ -6107,12 +6107,12 @@ https://openalex.org/W184749996,https://openalex.org/T12615,Climate Change and G
 https://openalex.org/W2765693573,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2765693573,https://openalex.org/T11588,Atmospheric and Environmental Gas Dynamics
 https://openalex.org/W2765693573,https://openalex.org/T14224,"Oil, Gas, and Environmental Issues"
-https://openalex.org/W2498120460,https://openalex.org/T12639,Global Energy and Sustainability Research
-https://openalex.org/W2498120460,https://openalex.org/T10471,Climate Change Policy and Economics
-https://openalex.org/W2498120460,https://openalex.org/T10438,"Energy, Environment, Economic Growth"
 https://openalex.org/W4409638495,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W4409638495,https://openalex.org/T11354,Evolution and Paleontology Studies
 https://openalex.org/W4409638495,https://openalex.org/T10965,Geological formations and processes
+https://openalex.org/W2498120460,https://openalex.org/T12639,Global Energy and Sustainability Research
+https://openalex.org/W2498120460,https://openalex.org/T10471,Climate Change Policy and Economics
+https://openalex.org/W2498120460,https://openalex.org/T10438,"Energy, Environment, Economic Growth"
 https://openalex.org/W4413683841,https://openalex.org/T10102,scientometrics and bibliometrics research
 https://openalex.org/W4413683841,https://openalex.org/T14185,"Research, Science, and Academia"
 https://openalex.org/W4413683841,https://openalex.org/T12639,Global Energy and Sustainability Research
@@ -6335,36 +6335,36 @@ https://openalex.org/W3154509136,https://openalex.org/T11801,Reservoir Engineeri
 https://openalex.org/W4383894627,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4383894627,https://openalex.org/T13067,Geological Modeling and Analysis
 https://openalex.org/W4383894627,https://openalex.org/T10491,Enhanced Oil Recovery Techniques
-https://openalex.org/W4399566052,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
-https://openalex.org/W4399566052,https://openalex.org/T11801,Reservoir Engineering and Simulation Methods
-https://openalex.org/W4399566052,https://openalex.org/T13067,Geological Modeling and Analysis
 https://openalex.org/W4364378426,https://openalex.org/T13067,Geological Modeling and Analysis
 https://openalex.org/W4364378426,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4364378426,https://openalex.org/T10965,Geological formations and processes
-https://openalex.org/W3040899053,https://openalex.org/T10965,Geological formations and processes
-https://openalex.org/W3040899053,https://openalex.org/T10017,Geology and Paleoclimatology Research
-https://openalex.org/W3040899053,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
+https://openalex.org/W4399566052,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
+https://openalex.org/W4399566052,https://openalex.org/T11801,Reservoir Engineering and Simulation Methods
+https://openalex.org/W4399566052,https://openalex.org/T13067,Geological Modeling and Analysis
 https://openalex.org/W3085505323,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W3085505323,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W3085505323,https://openalex.org/T13067,Geological Modeling and Analysis
-https://openalex.org/W3096928982,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
-https://openalex.org/W3096928982,https://openalex.org/T10001,Geological and Geochemical Analysis
-https://openalex.org/W3096928982,https://openalex.org/T10017,Geology and Paleoclimatology Research
+https://openalex.org/W3040899053,https://openalex.org/T10965,Geological formations and processes
+https://openalex.org/W3040899053,https://openalex.org/T10017,Geology and Paleoclimatology Research
+https://openalex.org/W3040899053,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W4319767824,https://openalex.org/T13067,Geological Modeling and Analysis
 https://openalex.org/W4319767824,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4319767824,https://openalex.org/T11801,Reservoir Engineering and Simulation Methods
+https://openalex.org/W3096928982,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
+https://openalex.org/W3096928982,https://openalex.org/T10001,Geological and Geochemical Analysis
+https://openalex.org/W3096928982,https://openalex.org/T10017,Geology and Paleoclimatology Research
 https://openalex.org/W4391326907,https://openalex.org/T10894,Groundwater flow and contamination studies
 https://openalex.org/W4391326907,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4391326907,https://openalex.org/T10965,Geological formations and processes
+https://openalex.org/W4213059437,https://openalex.org/T10965,Geological formations and processes
+https://openalex.org/W4213059437,https://openalex.org/T13067,Geological Modeling and Analysis
+https://openalex.org/W4213059437,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4383341156,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4383341156,https://openalex.org/T13067,Geological Modeling and Analysis
 https://openalex.org/W4383341156,https://openalex.org/T10491,Enhanced Oil Recovery Techniques
 https://openalex.org/W4404489554,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4404489554,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W4404489554,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
-https://openalex.org/W4213059437,https://openalex.org/T10965,Geological formations and processes
-https://openalex.org/W4213059437,https://openalex.org/T13067,Geological Modeling and Analysis
-https://openalex.org/W4213059437,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4410991051,https://openalex.org/T10572,Geophysical and Geoelectrical Methods
 https://openalex.org/W4410991051,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4410991051,https://openalex.org/T10491,Enhanced Oil Recovery Techniques
@@ -8999,12 +8999,12 @@ https://openalex.org/W1620496676,https://openalex.org/T10955,Paleontology and Ev
 https://openalex.org/W2013446430,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2013446430,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W2013446430,https://openalex.org/T13193,Geological Studies and Exploration
-https://openalex.org/W2938243655,https://openalex.org/T10965,Geological formations and processes
-https://openalex.org/W2938243655,https://openalex.org/T13193,Geological Studies and Exploration
-https://openalex.org/W2938243655,https://openalex.org/T13177,Geological and Geophysical Studies
 https://openalex.org/W2048410163,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2048410163,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W2048410163,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
+https://openalex.org/W2938243655,https://openalex.org/T10965,Geological formations and processes
+https://openalex.org/W2938243655,https://openalex.org/T13193,Geological Studies and Exploration
+https://openalex.org/W2938243655,https://openalex.org/T13177,Geological and Geophysical Studies
 https://openalex.org/W2773138833,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2773138833,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2773138833,https://openalex.org/T13193,Geological Studies and Exploration
@@ -9146,12 +9146,12 @@ https://openalex.org/W7126246412,https://openalex.org/T10892,Drilling and Well E
 https://openalex.org/W7117782240,https://openalex.org/T11512,Anomaly Detection Techniques and Applications
 https://openalex.org/W7117782240,https://openalex.org/T12157,Geochemistry and Geologic Mapping
 https://openalex.org/W7117782240,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
-https://openalex.org/W3123231680,https://openalex.org/T10001,Geological and Geochemical Analysis
-https://openalex.org/W3123231680,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
-https://openalex.org/W3123231680,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W1821990314,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W1821990314,https://openalex.org/T13177,Geological and Geophysical Studies
 https://openalex.org/W1821990314,https://openalex.org/T13193,Geological Studies and Exploration
+https://openalex.org/W3123231680,https://openalex.org/T10001,Geological and Geochemical Analysis
+https://openalex.org/W3123231680,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
+https://openalex.org/W3123231680,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W2562655431,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2562655431,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2562655431,https://openalex.org/T13193,Geological Studies and Exploration
@@ -9185,6 +9185,9 @@ https://openalex.org/W4387107976,https://openalex.org/T12157,Geochemistry and Ge
 https://openalex.org/W4395956767,https://openalex.org/T12535,Machine Learning and Data Classification
 https://openalex.org/W4395956767,https://openalex.org/T11948,Machine Learning in Materials Science
 https://openalex.org/W4395956767,https://openalex.org/T12157,Geochemistry and Geologic Mapping
+https://openalex.org/W4309038815,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
+https://openalex.org/W4309038815,https://openalex.org/T10017,Geology and Paleoclimatology Research
+https://openalex.org/W4309038815,https://openalex.org/T11278,Calcium Carbonate Crystallization and Inhibition
 https://openalex.org/W4408145121,https://openalex.org/T10036,Advanced Neural Network Applications
 https://openalex.org/W4408145121,https://openalex.org/T10271,Seismic Imaging and Inversion Techniques
 https://openalex.org/W4408145121,https://openalex.org/T10689,Remote-Sensing Image Classification
@@ -9209,9 +9212,6 @@ https://openalex.org/W3184478478,https://openalex.org/T13193,Geological Studies 
 https://openalex.org/W4281768127,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W4281768127,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W4281768127,https://openalex.org/T11740,Geochemistry and Elemental Analysis
-https://openalex.org/W4309038815,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
-https://openalex.org/W4309038815,https://openalex.org/T10017,Geology and Paleoclimatology Research
-https://openalex.org/W4309038815,https://openalex.org/T11278,Calcium Carbonate Crystallization and Inhibition
 https://openalex.org/W4399651515,https://openalex.org/T10001,Geological and Geochemical Analysis
 https://openalex.org/W4399651515,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W4399651515,https://openalex.org/T13193,Geological Studies and Exploration
@@ -9549,8 +9549,8 @@ https://openalex.org/W4378649681,https://openalex.org/T12383,Aeolian processes a
 https://openalex.org/W4378649681,https://openalex.org/T13890,Remote Sensing and Land Use
 https://openalex.org/W4378649681,https://openalex.org/T13203,Environmental Changes in China
 https://openalex.org/W4406405554,https://openalex.org/T10779,Coastal wetland ecosystem dynamics
-https://openalex.org/W4406405554,https://openalex.org/T10032,Marine Plankton and Biogeochemistry
 https://openalex.org/W4406405554,https://openalex.org/T10643,Marine and coastal plant biology
+https://openalex.org/W4406405554,https://openalex.org/T10032,Marine Plankton and Biogeochemistry
 https://openalex.org/W7114916553,https://openalex.org/T11002,Indoor Air Quality and Microbial Exposure
 https://openalex.org/W7114916553,https://openalex.org/T12120,Air Quality Monitoring and Forecasting
 https://openalex.org/W7114916553,https://openalex.org/T10121,Building Energy and Comfort Optimization
@@ -10160,12 +10160,12 @@ https://openalex.org/W2104962054,https://openalex.org/T13177,Geological and Geop
 https://openalex.org/W2147400866,https://openalex.org/T13177,Geological and Geophysical Studies
 https://openalex.org/W2147400866,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W2147400866,https://openalex.org/T10965,Geological formations and processes
-https://openalex.org/W2031815022,https://openalex.org/T13177,Geological and Geophysical Studies
-https://openalex.org/W2031815022,https://openalex.org/T13205,Geological and Geophysical Studies Worldwide
-https://openalex.org/W2031815022,https://openalex.org/T10110,earthquake and tectonic studies
 https://openalex.org/W1973778260,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W1973778260,https://openalex.org/T13177,Geological and Geophysical Studies
 https://openalex.org/W1973778260,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
+https://openalex.org/W2031815022,https://openalex.org/T13177,Geological and Geophysical Studies
+https://openalex.org/W2031815022,https://openalex.org/T13205,Geological and Geophysical Studies Worldwide
+https://openalex.org/W2031815022,https://openalex.org/T10110,earthquake and tectonic studies
 https://openalex.org/W2129205371,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
 https://openalex.org/W2129205371,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W2129205371,https://openalex.org/T12639,Global Energy and Sustainability Research
@@ -10772,12 +10772,12 @@ https://openalex.org/W2998820729,https://openalex.org/T13193,Geological Studies 
 https://openalex.org/W2972289394,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W2972289394,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2972289394,https://openalex.org/T10017,Geology and Paleoclimatology Research
-https://openalex.org/W2967258048,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
-https://openalex.org/W2967258048,https://openalex.org/T10965,Geological formations and processes
-https://openalex.org/W2967258048,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W2202216454,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2202216454,https://openalex.org/T13177,Geological and Geophysical Studies
 https://openalex.org/W2202216454,https://openalex.org/T13193,Geological Studies and Exploration
+https://openalex.org/W2967258048,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
+https://openalex.org/W2967258048,https://openalex.org/T10965,Geological formations and processes
+https://openalex.org/W2967258048,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W3096033924,https://openalex.org/T10017,Geology and Paleoclimatology Research
 https://openalex.org/W3096033924,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W3096033924,https://openalex.org/T10965,Geological formations and processes
@@ -11798,6 +11798,9 @@ https://openalex.org/W1494618508,https://openalex.org/T10017,Geology and Paleocl
 https://openalex.org/W1991443707,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W1991443707,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W1991443707,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
+https://openalex.org/W3022763138,https://openalex.org/T10965,Geological formations and processes
+https://openalex.org/W3022763138,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
+https://openalex.org/W3022763138,https://openalex.org/T12383,Aeolian processes and effects
 https://openalex.org/W2792359833,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2792359833,https://openalex.org/T10109,Paleontology and Stratigraphy of Fossils
 https://openalex.org/W2792359833,https://openalex.org/T13193,Geological Studies and Exploration
@@ -11807,9 +11810,6 @@ https://openalex.org/W3095044980,https://openalex.org/T13193,Geological Studies 
 https://openalex.org/W1600919588,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W1600919588,https://openalex.org/T13193,Geological Studies and Exploration
 https://openalex.org/W1600919588,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
-https://openalex.org/W3022763138,https://openalex.org/T10965,Geological formations and processes
-https://openalex.org/W3022763138,https://openalex.org/T10399,Hydrocarbon exploration and reservoir analysis
-https://openalex.org/W3022763138,https://openalex.org/T12383,Aeolian processes and effects
 https://openalex.org/W2008841467,https://openalex.org/T10965,Geological formations and processes
 https://openalex.org/W2008841467,https://openalex.org/T11740,Geochemistry and Elemental Analysis
 https://openalex.org/W2008841467,https://openalex.org/T13193,Geological Studies and Exploration

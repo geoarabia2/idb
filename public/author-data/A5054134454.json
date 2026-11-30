@@ -16,7 +16,7 @@
     ],
     "full_name": "Sa’id A. Al-Hajri",
     "works_count": 33,
-    "cited_by_count": 1337,
+    "cited_by_count": 1338,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 16,
@@ -346,7 +346,7 @@
         "year": 2016,
         "works_count": 2,
         "oa_works_count": 2,
-        "cited_by_count": 67
+        "cited_by_count": 68
       },
       {
         "year": 2017,
@@ -422,7 +422,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5054134454",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5054134454",
-    "updated_date": "2026-11-28T10:16:11",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -639,13 +639,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.9739,
+      "fwci": 7.9527,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 604,
+      "cited_by_count": 605,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97190498,
+        "value": 0.97165714,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1936,7 +1936,7 @@
         },
         {
           "year": 2016,
-          "cited_by_count": 27
+          "cited_by_count": 28
         },
         {
           "year": 2015,
@@ -1955,7 +1955,7 @@
           "cited_by_count": 23
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -15888,8 +15888,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
           "display_name": "Life below water",
+          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14"
         }
       ],

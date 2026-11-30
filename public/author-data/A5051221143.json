@@ -1179,8 +1179,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2400592313.pdf",
@@ -2278,8 +2278,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -2711,13 +2711,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.6499,
+      "fwci": 1.6473,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 44,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80115671,
+        "value": 0.80110155,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3052,8 +3052,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W176213037.pdf",
@@ -3118,21 +3118,22 @@
       ],
       "abstract_inverted_index": {
         "El": [
-          0
+          0,
+          67
         ],
         "flysch": [
           1
         ],
         "Numidiense": [
           2,
-          97
+          98
         ],
         "es": [
           3
         ],
         "una": [
           4,
-          106
+          107
         ],
         "formación": [
           5,
@@ -3149,12 +3150,12 @@
           48,
           56,
           64,
-          68,
-          78,
-          88,
-          105,
-          128,
-          132
+          69,
+          79,
+          89,
+          106,
+          129,
+          133
         ],
         "gran": [
           8
@@ -3165,9 +3166,9 @@
         "y": [
           10,
           52,
-          72,
-          81,
-          98
+          73,
+          82,
+          99
         ],
         "edad": [
           12
@@ -3187,16 +3188,16 @@
         "en": [
           17,
           46,
-          93,
-          111
+          94,
+          112
         ],
         "el": [
           18,
-          100
+          101
         ],
         "norte": [
           19,
-          127
+          128
         ],
         "Túnez.": [
           21
@@ -3209,13 +3210,13 @@
         ],
         "del": [
           24,
-          96,
-          126
+          97,
+          127
         ],
         "contacto": [
           25,
           49,
-          90
+          91
         ],
         "basal": [
           26
@@ -3225,7 +3226,7 @@
         ],
         "ha": [
           30,
-          83
+          84
         ],
         "suscitado": [
           31
@@ -3256,7 +3257,7 @@
         ],
         "las": [
           40,
-          115
+          116
         ],
         "unidades": [
           41,
@@ -3271,7 +3272,7 @@
         "se": [
           44,
           54,
-          119
+          120
         ],
         "apoyan": [
           45
@@ -3311,142 +3312,142 @@
         ],
         "tipo": [
           65,
-          79
+          80
         ],
-        "\"downlap\").El": [
+        "\"downlap\").": [
           66
         ],
         "levantamiento": [
-          67
+          68
         ],
         "cortes": [
-          69
-        ],
-        "litológicos": [
           70
         ],
-        "detallados": [
+        "litológicos": [
           71
         ],
-        "su": [
-          73
+        "detallados": [
+          72
         ],
-        "datación,": [
+        "su": [
           74
         ],
-        "combinado": [
+        "datación,": [
           75
         ],
-        "con": [
+        "combinado": [
           76
         ],
-        "datos": [
+        "con": [
           77
         ],
+        "datos": [
+          78
+        ],
         "geodinámico": [
-          80
+          81
         ],
         "petrogenético,": [
-          82
+          83
         ],
         "permitido": [
-          84
-        ],
-        "confirmar": [
           85
         ],
+        "confirmar": [
+          86
+        ],
         "la": [
-          86,
-          94,
-          103
-        ],
-        "ausencia": [
-          87
-        ],
-        "un": [
-          89
-        ],
-        "tectónico": [
-          91
-        ],
-        "tangencial": [
-          92
-        ],
-        "base": [
-          95
-        ],
-        "por": [
-          99,
-          130
-        ],
-        "contrario,": [
-          101
-        ],
-        "establecer": [
-          102
-        ],
-        "existencia": [
+          87,
+          95,
           104
         ],
-        "significativa": [
-          107
+        "ausencia": [
+          88
         ],
-        "tectónica": [
-          108
+        "un": [
+          90
         ],
-        "terciaria": [
-          109
+        "tectónico": [
+          92
         ],
-        "desarrollada": [
-          110
+        "tangencial": [
+          93
         ],
-        "varias": [
-          112
+        "base": [
+          96
         ],
-        "fases.": [
-          113
-        ],
-        "Asi,": [
-          114
-        ],
-        "series": [
-          116
-        ],
-        "siliciclásticas": [
-          117
-        ],
-        "Numidienses": [
-          118
-        ],
-        "ven": [
-          120
-        ],
-        "afectadas,": [
-          121
-        ],
-        "como": [
-          122
-        ],
-        "otras": [
-          123
-        ],
-        "formaciones": [
-          124
-        ],
-        "terciarias": [
-          125
-        ],
-        "Túnez,": [
-          129
-        ],
-        "cabalgamientos": [
+        "por": [
+          100,
           131
         ],
+        "contrario,": [
+          102
+        ],
+        "establecer": [
+          103
+        ],
+        "existencia": [
+          105
+        ],
+        "significativa": [
+          108
+        ],
+        "tectónica": [
+          109
+        ],
+        "terciaria": [
+          110
+        ],
+        "desarrollada": [
+          111
+        ],
+        "varias": [
+          113
+        ],
+        "fases.": [
+          114
+        ],
+        "Asi,": [
+          115
+        ],
+        "series": [
+          117
+        ],
+        "siliciclásticas": [
+          118
+        ],
+        "Numidienses": [
+          119
+        ],
+        "ven": [
+          121
+        ],
+        "afectadas,": [
+          122
+        ],
+        "como": [
+          123
+        ],
+        "otras": [
+          124
+        ],
+        "formaciones": [
+          125
+        ],
+        "terciarias": [
+          126
+        ],
+        "Túnez,": [
+          130
+        ],
+        "cabalgamientos": [
+          132
+        ],
         "vergencia": [
-          133
+          134
         ],
         "SE.": [
-          134
+          135
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W176213037",
@@ -3512,7 +3513,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4100,8 +4101,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -4999,8 +5000,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1966461395.pdf",
@@ -5935,19 +5936,19 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 1,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12"
+          "id": "https://metadata.un.org/sdg/12",
+          "score": 1
         },
         {
-          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6"
+          "id": "https://metadata.un.org/sdg/6",
+          "score": 0.6618000268936157
         },
         {
-          "score": 0.4943999946117401,
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "score": 0.4943999946117401
         }
       ],
       "study_designs": [],
@@ -5975,8 +5976,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4403532362.pdf",
@@ -7103,8 +7104,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -8128,8 +8129,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 46,
@@ -9221,8 +9222,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 38,
@@ -9938,8 +9939,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 44,
@@ -10364,8 +10365,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -11065,8 +11066,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -11891,8 +11892,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -12954,8 +12955,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4385952766.pdf",
@@ -14115,8 +14116,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -14867,8 +14868,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3140554541.pdf",
@@ -15881,8 +15882,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 40,
@@ -16601,8 +16602,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4386418130.pdf",
@@ -17362,8 +17363,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -18075,8 +18076,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7124470295.pdf",
@@ -19301,17 +19302,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.7811999917030334,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12"
+          "id": "https://metadata.un.org/sdg/12",
+          "score": 0.7811999917030334
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 22,
@@ -19951,8 +19952,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -20455,8 +20456,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

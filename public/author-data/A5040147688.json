@@ -25,7 +25,7 @@
     ],
     "full_name": "Michael  Henry Stephenson",
     "works_count": 150,
-    "cited_by_count": 3270,
+    "cited_by_count": 3276,
     "summary_stats": {
       "2yr_mean_citedness": 2.2,
       "h_index": 33,
@@ -300,7 +300,7 @@
       {
         "id": "https://openalex.org/T13811",
         "display_name": "Earth Systems and Cosmic Evolution",
-        "value": 0.0001364,
+        "value": 0.0001363,
         "subfield": {
           "id": "https://openalex.org/subfields/2306",
           "display_name": "Global and Planetary Change"
@@ -317,7 +317,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0001295,
+        "value": 0.0001294,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -334,7 +334,7 @@
       {
         "id": "https://openalex.org/T13870",
         "display_name": "Environmental and Ecological Studies",
-        "value": 0.0001276,
+        "value": 0.000127,
         "subfield": {
           "id": "https://openalex.org/subfields/2105",
           "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -368,7 +368,7 @@
       {
         "id": "https://openalex.org/T12218",
         "display_name": "Coal and Its By-products",
-        "value": 0.0000927,
+        "value": 0.0000925,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -540,7 +540,7 @@
         "year": 2018,
         "works_count": 15,
         "oa_works_count": 5,
-        "cited_by_count": 160
+        "cited_by_count": 161
       },
       {
         "year": 2019,
@@ -552,7 +552,7 @@
         "year": 2020,
         "works_count": 3,
         "oa_works_count": 3,
-        "cited_by_count": 226
+        "cited_by_count": 227
       },
       {
         "year": 2021,
@@ -564,13 +564,13 @@
         "year": 2022,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 305
+        "cited_by_count": 306
       },
       {
         "year": 2023,
         "works_count": 6,
         "oa_works_count": 5,
-        "cited_by_count": 279
+        "cited_by_count": 280
       },
       {
         "year": 2024,
@@ -582,13 +582,13 @@
         "year": 2025,
         "works_count": 7,
         "oa_works_count": 4,
-        "cited_by_count": 361
+        "cited_by_count": 362
       },
       {
         "year": 2026,
         "works_count": 6,
         "oa_works_count": 4,
-        "cited_by_count": 362
+        "cited_by_count": 363
       }
     ],
     "display_name_alternatives": [
@@ -611,7 +611,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5040147688",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5040147688",
-    "updated_date": "2026-11-28T10:16:11",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -883,13 +883,13 @@
         "currency": "USD",
         "value_usd": 3750
       },
-      "fwci": 18.4952,
+      "fwci": 18.4652,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 353,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99834538,
+        "value": 0.99834897,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -1272,7 +1272,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/526553/1/raman_spect.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/526553/1/raman_spect.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/526553/1/raman_spect.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -1303,7 +1303,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://researchspace.bathspa.ac.uk/14049/1/14049.pdf",
-          "pdf_url": "http://researchspace.bathspa.ac.uk/14049/1/14049.pdf",
+          "pdf_url": "https://researchspace.bathspa.ac.uk/14049/1/14049.pdf",
           "source": {
             "id": "https://openalex.org/S4406922899",
             "display_name": "Research Space",
@@ -1434,8 +1434,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2969676768.pdf",
@@ -2192,7 +2192,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-08-29T00:00:00"
     },
     {
@@ -3584,8 +3584,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3132519602.pdf",
@@ -4359,13 +4359,13 @@
         "currency": "USD",
         "value_usd": 4090
       },
-      "fwci": 10.3351,
+      "fwci": 10.3344,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 131,
+      "cited_by_count": 132,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99216662,
+        "value": 0.99219109,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -4674,7 +4674,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/521140/1/1-s2.0-S0166516218301034-main.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/521140/1/1-s2.0-S0166516218301034-main.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/521140/1/1-s2.0-S0166516218301034-main.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -4705,7 +4705,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://researchspace.bathspa.ac.uk/14052/1/14052.pdf",
-          "pdf_url": "http://researchspace.bathspa.ac.uk/14052/1/14052.pdf",
+          "pdf_url": "https://researchspace.bathspa.ac.uk/14052/1/14052.pdf",
           "source": {
             "id": "https://openalex.org/S4406922899",
             "display_name": "Research Space",
@@ -4909,8 +4909,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2793424403.pdf",
@@ -5504,7 +5504,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 16
+          "cited_by_count": 17
         },
         {
           "year": 2021,
@@ -5523,7 +5523,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2018-03-29T00:00:00"
     },
     {
@@ -6312,8 +6312,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -7489,8 +7489,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 19,
@@ -8262,13 +8262,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.4432,
+      "fwci": 7.4154,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 116,
+      "cited_by_count": 117,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97932189,
+        "value": 0.97890331,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8533,8 +8533,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 75,
@@ -9467,7 +9467,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2017,
@@ -9486,7 +9486,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -10047,13 +10047,13 @@
         "currency": "USD",
         "value_usd": 4670
       },
-      "fwci": 2.5414,
+      "fwci": 2.534,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 115,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8952888,
+        "value": 0.89464343,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10364,7 +10364,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/19896/1/Kender_et_al_2012_paper_submission.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/19896/1/Kender_et_al_2012_paper_submission.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/19896/1/Kender_et_al_2012_paper_submission.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -10511,8 +10511,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2148258822.pdf",
@@ -11344,7 +11344,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11812,13 +11812,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.9407,
+      "fwci": 3.9319,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 100,
+      "cited_by_count": 101,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93728063,
+        "value": 0.93675527,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -12068,8 +12068,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 88,
@@ -13218,7 +13218,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 8
+          "cited_by_count": 9
         },
         {
           "year": 2019,
@@ -13253,7 +13253,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -13603,13 +13603,13 @@
         "value_usd": 6990
       },
       "apc_paid": null,
-      "fwci": 3.0972,
+      "fwci": 3.0936,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 91,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91785359,
+        "value": 0.91775608,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -13914,7 +13914,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://www.vliz.be/imisdocs/publications/263745.pdf",
-          "pdf_url": "http://www.vliz.be/imisdocs/publications/263745.pdf",
+          "pdf_url": "https://www.vliz.be/imisdocs/publications/263745.pdf",
           "source": {
             "id": "https://openalex.org/S4377196427",
             "display_name": "Flanders Marine Institute (Flanders Marine Institute)",
@@ -14143,8 +14143,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2002716893.pdf",
@@ -14280,7 +14280,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -14550,13 +14550,13 @@
         "currency": "USD",
         "value_usd": 2750
       },
-      "fwci": 7.6647,
+      "fwci": 7.6523,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 80,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98293129,
+        "value": 0.98270768,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -14876,7 +14876,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/522643/1/1-s2.0-S0166516218309935-main.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/522643/1/1-s2.0-S0166516218309935-main.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/522643/1/1-s2.0-S0166516218309935-main.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -14907,7 +14907,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://researchspace.bathspa.ac.uk/14051/1/14051.pdf",
-          "pdf_url": "http://researchspace.bathspa.ac.uk/14051/1/14051.pdf",
+          "pdf_url": "https://researchspace.bathspa.ac.uk/14051/1/14051.pdf",
           "source": {
             "id": "https://openalex.org/S4406922899",
             "display_name": "Research Space",
@@ -15042,8 +15042,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2909098680.pdf",
@@ -15436,7 +15436,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-01-25T00:00:00"
     },
     {
@@ -16052,13 +16052,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 3.1837,
+      "fwci": 3.1728,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 74,
+      "cited_by_count": 75,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92043938,
+        "value": 0.92004933,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -16381,7 +16381,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/512787/1/1-s2.0-S0031018216000304-main.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/512787/1/1-s2.0-S0031018216000304-main.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/512787/1/1-s2.0-S0031018216000304-main.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -16536,8 +16536,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 103,
@@ -16667,7 +16667,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2024,
@@ -16706,7 +16706,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -16855,13 +16855,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.7833,
+      "fwci": 2.7713,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 70,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90256257,
+        "value": 0.90218848,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -17066,7 +17066,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/516139/1/321.full.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/516139/1/321.full.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/516139/1/321.full.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -17154,8 +17154,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2560194642.pdf",
@@ -17709,7 +17709,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-12-16T00:00:00"
     },
     {
@@ -18707,8 +18707,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 92,
@@ -19923,13 +19923,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.355,
+      "fwci": 2.3486,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 68,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86651245,
+        "value": 0.86596256,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20267,7 +20267,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/525361/1/petgeo2019-084.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/525361/1/petgeo2019-084.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/525361/1/petgeo2019-084.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -20401,8 +20401,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2958787718.pdf",
@@ -20937,7 +20937,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-07-23T00:00:00"
     },
     {
@@ -21814,8 +21814,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 74,
@@ -22746,13 +22746,13 @@
         "currency": "USD",
         "value_usd": 2780
       },
-      "fwci": 9.3834,
+      "fwci": 9.3534,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 54,
+      "cited_by_count": 55,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97326618,
+        "value": 0.97293117,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -23111,7 +23111,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/512129/1/Stephenson-2016-Energy_Science_%26_Engineering.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/512129/1/Stephenson-2016-Energy_Science_%26_Engineering.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/512129/1/Stephenson-2016-Energy_Science_%26_Engineering.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -23231,8 +23231,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2159968487.pdf",
@@ -23823,7 +23823,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 7
+          "cited_by_count": 8
         },
         {
           "year": 2022,
@@ -23854,7 +23854,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -24247,13 +24247,13 @@
         "currency": "USD",
         "value_usd": 3440
       },
-      "fwci": 3.3844,
+      "fwci": 3.3802,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 47,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91087886,
+        "value": 0.91099725,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -24537,7 +24537,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/517371/1/1-s2.0-S0264817217302404-main.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/517371/1/1-s2.0-S0264817217302404-main.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/517371/1/1-s2.0-S0264817217302404-main.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -24732,8 +24732,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2730765521.pdf",
@@ -25782,7 +25782,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2017-07-14T00:00:00"
     },
     {
@@ -26102,13 +26102,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1311,
+      "fwci": 1.1291,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 21,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81566477,
+        "value": 0.81515135,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -26343,7 +26343,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/529516/1/IUGS043-04-12.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/529516/1/IUGS043-04-12.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/529516/1/IUGS043-04-12.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -26450,8 +26450,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3028672756.pdf",
@@ -26932,7 +26932,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2020-06-05T00:00:00"
     },
     {
@@ -28274,13 +28274,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.872,
+      "fwci": 2.8569,
       "is_authors_truncated": false,
-      "has_fulltext": false,
+      "has_fulltext": true,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91782595,
+        "value": 0.91717891,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -28556,9 +28556,9 @@
         {
           "id": "pmh:oai:nora.nerc.ac.uk:538377",
           "doi": null,
-          "is_oa": false,
+          "is_oa": true,
           "landing_page_url": "https://nora.nerc.ac.uk/id/eprint/538377/",
-          "pdf_url": null,
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/538377/1/IUGS047-01-147.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -28576,10 +28576,10 @@
             "host_organization_lineage_names": [],
             "type": "repository"
           },
-          "license": null,
-          "license_id": null,
-          "version": "acceptedVersion",
-          "is_accepted": true,
+          "license": "cc-by-nc",
+          "license_id": "https://openalex.org/licenses/cc-by-nc",
+          "version": "submittedVersion",
+          "is_accepted": false,
           "is_published": false,
           "raw_source_name": null,
           "raw_type": "Publication - Article"
@@ -28724,12 +28724,93 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": true,
+        "pdf": true
       },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4388163951.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W4388163951.grobid-xml"
+      },
+      "referenced_works_count": 77,
+      "referenced_works": [
+        "https://openalex.org/W61770422",
+        "https://openalex.org/W62072001",
+        "https://openalex.org/W118446276",
+        "https://openalex.org/W125583642",
+        "https://openalex.org/W287194770",
+        "https://openalex.org/W782621578",
+        "https://openalex.org/W1500133287",
+        "https://openalex.org/W1964120618",
+        "https://openalex.org/W1966990309",
+        "https://openalex.org/W1981316911",
+        "https://openalex.org/W1985513757",
+        "https://openalex.org/W1987564142",
+        "https://openalex.org/W1991491867",
+        "https://openalex.org/W1997853880",
+        "https://openalex.org/W1998138507",
+        "https://openalex.org/W2009661689",
+        "https://openalex.org/W2013839205",
+        "https://openalex.org/W2018472520",
+        "https://openalex.org/W2024839054",
+        "https://openalex.org/W2029085819",
+        "https://openalex.org/W2039176231",
+        "https://openalex.org/W2043883993",
+        "https://openalex.org/W2060896582",
+        "https://openalex.org/W2064322540",
+        "https://openalex.org/W2066029447",
+        "https://openalex.org/W2068093892",
+        "https://openalex.org/W2069628154",
+        "https://openalex.org/W2074737248",
+        "https://openalex.org/W2075929412",
+        "https://openalex.org/W2087074952",
+        "https://openalex.org/W2087877261",
+        "https://openalex.org/W2094300326",
+        "https://openalex.org/W2100593302",
+        "https://openalex.org/W2103296666",
+        "https://openalex.org/W2128747112",
+        "https://openalex.org/W2134417241",
+        "https://openalex.org/W2169078581",
+        "https://openalex.org/W2247039398",
+        "https://openalex.org/W2363798996",
+        "https://openalex.org/W2411184176",
+        "https://openalex.org/W2413616359",
+        "https://openalex.org/W2427819560",
+        "https://openalex.org/W2440611711",
+        "https://openalex.org/W2503647972",
+        "https://openalex.org/W2528488995",
+        "https://openalex.org/W2559800174",
+        "https://openalex.org/W2559995820",
+        "https://openalex.org/W2560008886",
+        "https://openalex.org/W2605672205",
+        "https://openalex.org/W2754470184",
+        "https://openalex.org/W2765174227",
+        "https://openalex.org/W2770786820",
+        "https://openalex.org/W2795348564",
+        "https://openalex.org/W2796293437",
+        "https://openalex.org/W2798080436",
+        "https://openalex.org/W2884297219",
+        "https://openalex.org/W2889496375",
+        "https://openalex.org/W2899623167",
+        "https://openalex.org/W2930849715",
+        "https://openalex.org/W2947098314",
+        "https://openalex.org/W2999219571",
+        "https://openalex.org/W3005365712",
+        "https://openalex.org/W3007562421",
+        "https://openalex.org/W3008755957",
+        "https://openalex.org/W3020889291",
+        "https://openalex.org/W3092794507",
+        "https://openalex.org/W3119421590",
+        "https://openalex.org/W3162387770",
+        "https://openalex.org/W3197223602",
+        "https://openalex.org/W3203604981",
+        "https://openalex.org/W3204447400",
+        "https://openalex.org/W4210970482",
+        "https://openalex.org/W4282946679",
+        "https://openalex.org/W4283261121",
+        "https://openalex.org/W4307630024",
+        "https://openalex.org/W4390644275",
+        "https://openalex.org/W7037955652"
+      ],
       "related_works": [
         "https://openalex.org/W2418360987",
         "https://openalex.org/W62072001",
@@ -29239,7 +29320,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2023-11-02T00:00:00"
     },
     {
@@ -29706,8 +29787,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -30822,8 +30903,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 18,
@@ -32679,8 +32760,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -32867,7 +32948,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/9892/1/Palynostratigraphic_correlation_of_the_Sardhai_Formation_%28Permian%29_of_Pakistan.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/9892/1/Palynostratigraphic_correlation_of_the_Sardhai_Formation_%28Permian%29_of_Pakistan.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -33042,13 +33123,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 1.036,
+      "fwci": 1.0347,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 43,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71509232,
+        "value": 0.71478766,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -33307,7 +33388,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/9892/1/Palynostratigraphic_correlation_of_the_Sardhai_Formation_%28Permian%29_of_Pakistan.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/9892/1/Palynostratigraphic_correlation_of_the_Sardhai_Formation_%28Permian%29_of_Pakistan.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/9892/1/Palynostratigraphic_correlation_of_the_Sardhai_Formation_%28Permian%29_of_Pakistan.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -33339,7 +33420,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/9892/1/Palynostratigraphic_correlation_of_the_Sardhai_Formation_%28Permian%29_of_Pakistan.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/9892/1/Palynostratigraphic_correlation_of_the_Sardhai_Formation_%28Permian%29_of_Pakistan.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/9892/1/Palynostratigraphic_correlation_of_the_Sardhai_Formation_%28Permian%29_of_Pakistan.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -33391,8 +33472,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 25,
@@ -33495,7 +33576,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -33569,7 +33650,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/4843/1/stephenson-modified.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/4843/1/stephenson-modified.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -33777,13 +33858,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0768,
+      "fwci": 2.0708,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 42,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86061168,
+        "value": 0.86046512,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -34014,7 +34095,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/4843/1/stephenson-modified.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/4843/1/stephenson-modified.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/4843/1/stephenson-modified.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -34077,7 +34158,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/4843/1/stephenson-modified.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/4843/1/stephenson-modified.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/4843/1/stephenson-modified.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -34128,8 +34209,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 56,
@@ -34711,7 +34792,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -35051,13 +35132,13 @@
         "currency": "USD",
         "value_usd": 3700
       },
-      "fwci": 2.8274,
+      "fwci": 2.8082,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 42,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89537668,
+        "value": 0.89464467,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -35368,7 +35449,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/525373/1/Emmings_et_al-2020-Sedimentology.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/525373/1/Emmings_et_al-2020-Sedimentology.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/525373/1/Emmings_et_al-2020-Sedimentology.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -35510,8 +35591,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 150,
@@ -36432,7 +36513,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-07-12T00:00:00"
     },
     {
@@ -38237,8 +38318,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 50,
@@ -38872,8 +38953,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 47,
@@ -40689,8 +40770,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 43,
@@ -41371,13 +41452,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.4422,
+      "fwci": 1.4411,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 33,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78422619,
+        "value": 0.78381193,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -41578,7 +41659,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/521969/1/10706-31867-1-SM.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/521969/1/10706-31867-1-SM.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/521969/1/10706-31867-1-SM.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -41718,8 +41799,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2903365142.pdf",
@@ -42246,7 +42327,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2018-12-11T00:00:00"
     },
     {
@@ -42966,13 +43047,13 @@
         "value_usd": 3250
       },
       "apc_paid": null,
-      "fwci": 1.9348,
+      "fwci": 1.9354,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 29,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84262485,
+        "value": 0.84201364,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -43262,7 +43343,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/523846/1/Giga%20text.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/523846/1/Giga%20text.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/523846/1/Giga%20text.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -43557,8 +43638,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2949181946.pdf",
@@ -44309,7 +44390,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-06-27T00:00:00"
     },
     {
@@ -44385,7 +44466,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/512135/1/K%C3%B6nitzer.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/512135/1/K%C3%B6nitzer.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -44655,13 +44736,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 1.6327,
+      "fwci": 1.6258,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 28,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82895227,
+        "value": 0.82862471,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -45002,7 +45083,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/512135/1/K%C3%B6nitzer.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/512135/1/K%C3%B6nitzer.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/512135/1/K%C3%B6nitzer.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -45034,7 +45115,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/512135/1/K%C3%B6nitzer.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/512135/1/K%C3%B6nitzer.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/512135/1/K%C3%B6nitzer.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -45091,8 +45172,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 65,
@@ -45223,7 +45304,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -45815,8 +45896,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 22,
@@ -46784,13 +46865,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5809,
+      "fwci": 1.5786,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79737081,
+        "value": 0.79713208,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -47090,7 +47171,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/529514/1/IUGS043-04-04.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/529514/1/IUGS043-04-04.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/529514/1/IUGS043-04-04.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -47192,8 +47273,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3029362192.pdf",
@@ -47788,7 +47869,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2020-06-05T00:00:00"
     },
     {
@@ -48212,13 +48293,13 @@
         "currency": "USD",
         "value_usd": 3550
       },
-      "fwci": 1.5926,
+      "fwci": 1.5907,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 25,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80408551,
+        "value": 0.80406111,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -48553,7 +48634,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/518897/1/1-s2.0-S0009254117305132-main.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/518897/1/1-s2.0-S0009254117305132-main.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/518897/1/1-s2.0-S0009254117305132-main.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -48718,8 +48799,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2759881585.pdf",
@@ -49571,7 +49652,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2017-10-06T00:00:00"
     },
     {
@@ -49593,7 +49674,7 @@
         "doi": "https://doi.org/10.1029/2012gc004094",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1029/2012gc004094",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/19897/1/2012GC004094.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/19897/1/2012GC004094.pdf",
         "source": {
           "id": "https://openalex.org/S14326618",
           "display_name": "Geochemistry Geophysics Geosystems",
@@ -49647,7 +49728,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "bronze",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/19897/1/2012GC004094.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/19897/1/2012GC004094.pdf",
         "any_repository_has_fulltext": false
       },
       "authorships": [
@@ -49875,13 +49956,13 @@
         "value_usd": 3000
       },
       "apc_paid": null,
-      "fwci": 1.1676,
+      "fwci": 1.1637,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 24,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8106702,
+        "value": 0.81078601,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -50154,7 +50235,7 @@
           "doi": "https://doi.org/10.1029/2012gc004094",
           "is_oa": true,
           "landing_page_url": "https://doi.org/10.1029/2012gc004094",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/19897/1/2012GC004094.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/19897/1/2012GC004094.pdf",
           "source": {
             "id": "https://openalex.org/S14326618",
             "display_name": "Geochemistry Geophysics Geosystems",
@@ -50199,7 +50280,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/19897/1/2012GC004094.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/19897/1/2012GC004094.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/19897/1/2012GC004094.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -50231,7 +50312,7 @@
         "doi": "https://doi.org/10.1029/2012gc004094",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1029/2012gc004094",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/19897/1/2012GC004094.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/19897/1/2012GC004094.pdf",
         "source": {
           "id": "https://openalex.org/S14326618",
           "display_name": "Geochemistry Geophysics Geosystems",
@@ -50307,8 +50388,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1501302398.pdf",
@@ -51047,7 +51128,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -51579,13 +51660,13 @@
         "currency": "USD",
         "value_usd": 3050
       },
-      "fwci": 1.382,
+      "fwci": 1.3824,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 24,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75958188,
+        "value": 0.75990135,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -51934,7 +52015,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/526119/1/1-s2.0-S0031018219307527-main.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/526119/1/1-s2.0-S0031018219307527-main.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/526119/1/1-s2.0-S0031018219307527-main.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -52090,8 +52171,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2987182603.pdf",
@@ -53158,7 +53239,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-11-22T00:00:00"
     },
     {
@@ -53549,13 +53630,13 @@
         "value_usd": 3330
       },
       "apc_paid": null,
-      "fwci": 0.5132,
+      "fwci": 0.5106,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 21,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.54678236,
+        "value": 0.54552034,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -53840,7 +53921,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/503946/1/Abstract.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/503946/1/Abstract.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/503946/1/Abstract.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -53911,8 +53992,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 78,
@@ -54056,7 +54137,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -54124,7 +54205,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/4580/1/Stephenson_JGS_deglac.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/4580/1/Stephenson_JGS_deglac.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -54259,13 +54340,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6768,
+      "fwci": 0.6734,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66332916,
+        "value": 0.66082603,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -54640,7 +54721,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/4580/1/Stephenson_JGS_deglac.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/4580/1/Stephenson_JGS_deglac.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/4580/1/Stephenson_JGS_deglac.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -54672,7 +54753,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/4580/1/Stephenson_JGS_deglac.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/4580/1/Stephenson_JGS_deglac.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/4580/1/Stephenson_JGS_deglac.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -54703,8 +54784,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 97,
@@ -55533,7 +55614,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -55648,13 +55729,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5976,
+      "fwci": 2.5642,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88365817,
+        "value": 0.88252063,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -55945,8 +56026,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 46,
@@ -56894,8 +56975,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 28,
@@ -57723,8 +57804,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1571958385.pdf",
@@ -59512,8 +59593,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 45,
@@ -59733,13 +59814,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5967,
+      "fwci": 1.5932,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 44,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81039461,
+        "value": 0.81000962,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -60007,8 +60088,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2169713986.pdf",
@@ -60035,20 +60116,20 @@
       ],
       "abstract_inverted_index": {
         "2": [
-          101
+          104
         ],
         "4": [
-          31
+          32
         ],
         "5": [
-          64,
-          125
+          66,
+          129
         ],
         "6": [
-          66,
-          93,
-          133,
-          206
+          68,
+          96,
+          137,
+          212
         ],
         "2003": [
           13
@@ -60065,25 +60146,25 @@
         "and": [
           3,
           26,
-          33,
-          39,
-          48,
-          54,
-          65,
-          92,
-          111,
-          135,
-          181,
-          184,
-          205
+          34,
+          40,
+          49,
+          55,
+          67,
+          95,
+          115,
+          139,
+          186,
+          189,
+          211
         ],
         "Middle": [
           4,
-          49
+          50
         ],
         "Permian": [
           5,
-          50
+          51
         ],
         "palynological": [
           6,
@@ -60100,32 +60181,32 @@
         ],
         "for": [
           10,
-          202
+          208
         ],
         "Arabia": [
           11,
-          29
+          30
         ],
         "in": [
           12,
           22,
           24,
-          43,
-          71,
-          80,
-          99,
-          115,
-          144,
-          151,
-          215
+          44,
+          73,
+          82,
+          102,
+          119,
+          148,
+          156,
+          221
         ],
         "(Stephenson": [
           14
         ],
         "et": [
           15,
-          104,
-          217
+          107,
+          223
         ],
         "al.,": [
           16
@@ -60135,414 +60216,430 @@
         ],
         "following": [
           18,
-          155
+          160
         ],
         "extensive": [
           19
         ],
         "work": [
           21,
-          107
+          111
         ],
         "sequences": [
           23,
-          51
+          52
         ],
         "Oman": [
           25,
-          53,
-          117
+          54,
+          121
         ],
         "Saudi": [
           27,
-          55
-        ],
-        "Arabia.Oman-Saudi": [
-          28
-        ],
-        "Palynozone": [
-          30
-        ],
-        "(OSPZ4),": [
-          32
-        ],
-        "the": [
-          34,
-          44,
-          58,
-          75,
-          88,
-          109,
-          120,
-          128,
-          154,
-          157,
-          164,
-          167,
-          185,
-          192,
-          195,
-          203,
-          210,
-          225,
-          236
-        ],
-        "succeeding": [
-          35
-        ],
-        "two": [
-          36
-        ],
-        "biozones": [
-          37,
-          76,
-          207
-        ],
-        "OSPZ5": [
-          38,
-          91,
-          131,
-          143,
-          160,
-          204
-        ],
-        "6,": [
-          40
-        ],
-        "were": [
-          41,
-          67,
-          74,
-          94
-        ],
-        "established": [
-          42
-        ],
-        "sporadically": [
-          45
-        ],
-        "palyniferous": [
-          46
-        ],
-        "Lower": [
-          47
-        ],
-        "of": [
-          52,
-          90,
-          102,
-          148,
-          159,
-          166,
-          172,
-          187,
-          194,
-          199,
-          228,
-          231
-        ],
-        "Arabia.In": [
           56
         ],
-        "2003,": [
+        "Arabia.": [
+          28,
           57
         ],
-        "exact": [
-          59
+        "Oman-Saudi": [
+          29
         ],
-        "stratigraphic": [
+        "Palynozone": [
+          31
+        ],
+        "(OSPZ4),": [
+          33
+        ],
+        "the": [
+          35,
+          45,
           60,
-          146
-        ],
-        "relationships": [
-          61
-        ],
-        "between": [
-          62
-        ],
-        "OSPZ4,": [
-          63
-        ],
-        "not": [
-          68
-        ],
-        "clear": [
-          69
-        ],
-        "because": [
-          70
-        ],
-        "no": [
-          72
-        ],
-        "section": [
-          73
-        ],
-        "seen": [
-          77
-        ],
-        "to": [
-          78,
+          77,
+          91,
+          113,
           124,
-          132
+          132,
+          159,
+          162,
+          169,
+          172,
+          190,
+          197,
+          200,
+          209,
+          216,
+          231,
+          242
         ],
-        "be": [
-          79
+        "succeeding": [
+          36
         ],
-        "contact": [
-          81
+        "two": [
+          37
         ],
-        "with": [
-          82
+        "biozones": [
+          38,
+          78,
+          213
         ],
-        "one": [
-          83
+        "OSPZ5": [
+          39,
+          94,
+          135,
+          147,
+          165,
+          210
         ],
-        "another.To": [
-          84
+        "6,": [
+          41
         ],
-        "express": [
-          85
-        ],
-        "this": [
-          86
-        ],
-        "uncertainty,": [
-          87
-        ],
-        "bases": [
-          89
-        ],
-        "represented": [
-          95
-        ],
-        "by": [
-          96
-        ],
-        "dashed": [
+        "were": [
+          42,
+          69,
+          76,
           97
         ],
-        "lines": [
+        "established": [
+          43
+        ],
+        "sporadically": [
+          46
+        ],
+        "palyniferous": [
+          47
+        ],
+        "Lower": [
+          48
+        ],
+        "of": [
+          53,
+          93,
+          105,
+          153,
+          164,
+          171,
+          177,
+          192,
+          199,
+          204,
+          234,
+          237
+        ],
+        "In": [
+          58
+        ],
+        "2003,": [
+          59
+        ],
+        "exact": [
+          61
+        ],
+        "stratigraphic": [
+          62,
+          151
+        ],
+        "relationships": [
+          63
+        ],
+        "between": [
+          64
+        ],
+        "OSPZ4,": [
+          65
+        ],
+        "not": [
+          70
+        ],
+        "clear": [
+          71
+        ],
+        "because": [
+          72
+        ],
+        "no": [
+          74
+        ],
+        "section": [
+          75
+        ],
+        "seen": [
+          79
+        ],
+        "to": [
+          80,
+          128,
+          136
+        ],
+        "be": [
+          81
+        ],
+        "contact": [
+          83
+        ],
+        "with": [
+          84
+        ],
+        "one": [
+          85
+        ],
+        "another.": [
+          86
+        ],
+        "To": [
+          87
+        ],
+        "express": [
+          88
+        ],
+        "this": [
+          89
+        ],
+        "uncertainty,": [
+          90
+        ],
+        "bases": [
+          92
+        ],
+        "represented": [
           98
         ],
-        "figure": [
+        "by": [
+          99
+        ],
+        "dashed": [
           100
         ],
+        "lines": [
+          101
+        ],
+        "figure": [
+          103
+        ],
         "Stephenson": [
-          103,
-          216
+          106,
+          222
         ],
         "al.": [
-          105,
-          218
+          108,
+          224
         ],
-        "(2003).New": [
-          106
+        "(2003).": [
+          109
         ],
-        "on": [
-          108
-        ],
-        "upper": [
+        "New": [
           110
         ],
-        "middle": [
+        "on": [
           112
         ],
-        "Gharif": [
-          113
-        ],
-        "members": [
+        "upper": [
           114
         ],
-        "Barik-36,": [
+        "middle": [
           116
         ],
-        "indicates:": [
+        "Gharif": [
+          117
+        ],
+        "members": [
           118
         ],
+        "Barik-36,": [
+          120
+        ],
+        "indicates:": [
+          122
+        ],
         "(1)": [
-          119
-        ],
-        "transition": [
-          121,
-          129
-        ],
-        "from": [
-          122,
-          130
-        ],
-        "OSPZ4": [
           123
         ],
-        "assemblages;": [
+        "transition": [
+          125,
+          133
+        ],
+        "from": [
           126,
           134
         ],
-        "(2)": [
+        "OSPZ4": [
           127
         ],
+        "assemblages;": [
+          130,
+          138
+        ],
+        "(2)": [
+          131
+        ],
         "(3)": [
-          136
+          140
         ],
         "clearly": [
-          137
-        ],
-        "that": [
-          138,
-          224
-        ],
-        "OSPZ6": [
-          139,
-          188,
-          229
-        ],
-        "is": [
-          140,
-          161,
-          189,
-          222,
-          230
-        ],
-        "stratigraphically": [
           141
         ],
-        "above": [
-          142
+        "that": [
+          142,
+          230
         ],
-        "Oman.The": [
-          145
-        ],
-        "distribution": [
-          147
-        ],
-        "key": [
-          149
-        ],
-        "taxa": [
-          150
-        ],
-        "Barik-36": [
-          152
-        ],
-        "allows": [
-          153
-        ],
-        "definitions:": [
-          156
-        ],
-        "base": [
-          158,
-          186
-        ],
-        "defined": [
-          162,
-          190
-        ],
-        "as": [
-          163,
-          191,
-          212
-        ],
-        "horizon": [
-          165,
-          193
-        ],
-        "combined": [
-          168
-        ],
-        "first": [
-          169,
-          196
-        ],
-        "uphole": [
-          170,
-          197
-        ],
-        "appearance": [
-          171,
-          198
-        ],
-        "Distriatites": [
-          173,
-          175
-        ],
-        "sp.A,": [
-          174
-        ],
-        "insolitus,": [
-          176
-        ],
-        "Indotriradites": [
-          177
-        ],
-        "sp.C,": [
-          178
-        ],
-        "Playfordiaspora": [
-          179
-        ],
-        "cancellosa": [
-          180
-        ],
-        "Thymospora": [
-          182
-        ],
-        "opaqua,": [
-          183
-        ],
-        "?Florinites": [
-          200
-        ],
-        "balmei.Ages": [
-          201
-        ],
-        "remain": [
-          208
-        ],
-        "substantially": [
-          209
-        ],
-        "same": [
-          211
-        ],
-        "indicated": [
-          213
-        ],
-        "originally": [
-          214
-        ],
-        "(2003),": [
-          219
-        ],
-        "though": [
-          220
-        ],
-        "it": [
-          221
-        ],
-        "probable": [
-          223
-        ],
-        "lower": [
-          226
-        ],
-        "part": [
-          227
-        ],
-        "Wordian": [
-          232
-        ],
-        "age,": [
-          233
-        ],
-        "extending": [
-          234
-        ],
-        "into": [
+        "OSPZ6": [
+          143,
+          193,
           235
         ],
+        "is": [
+          144,
+          166,
+          194,
+          228,
+          236
+        ],
+        "stratigraphically": [
+          145
+        ],
+        "above": [
+          146
+        ],
+        "Oman.": [
+          149
+        ],
+        "The": [
+          150
+        ],
+        "distribution": [
+          152
+        ],
+        "key": [
+          154
+        ],
+        "taxa": [
+          155
+        ],
+        "Barik-36": [
+          157
+        ],
+        "allows": [
+          158
+        ],
+        "definitions:": [
+          161
+        ],
+        "base": [
+          163,
+          191
+        ],
+        "defined": [
+          167,
+          195
+        ],
+        "as": [
+          168,
+          196,
+          218
+        ],
+        "horizon": [
+          170,
+          198
+        ],
+        "combined": [
+          173
+        ],
+        "first": [
+          174,
+          201
+        ],
+        "uphole": [
+          175,
+          202
+        ],
+        "appearance": [
+          176,
+          203
+        ],
+        "Distriatites": [
+          178,
+          180
+        ],
+        "sp.A,": [
+          179
+        ],
+        "insolitus,": [
+          181
+        ],
+        "Indotriradites": [
+          182
+        ],
+        "sp.C,": [
+          183
+        ],
+        "Playfordiaspora": [
+          184
+        ],
+        "cancellosa": [
+          185
+        ],
+        "Thymospora": [
+          187
+        ],
+        "opaqua,": [
+          188
+        ],
+        "?Florinites": [
+          205
+        ],
+        "balmei.": [
+          206
+        ],
+        "Ages": [
+          207
+        ],
+        "remain": [
+          214
+        ],
+        "substantially": [
+          215
+        ],
+        "same": [
+          217
+        ],
+        "indicated": [
+          219
+        ],
+        "originally": [
+          220
+        ],
+        "(2003),": [
+          225
+        ],
+        "though": [
+          226
+        ],
+        "it": [
+          227
+        ],
+        "probable": [
+          229
+        ],
+        "lower": [
+          232
+        ],
+        "part": [
+          233
+        ],
+        "Wordian": [
+          238
+        ],
+        "age,": [
+          239
+        ],
+        "extending": [
+          240
+        ],
+        "into": [
+          241
+        ],
         "Capitanian.": [
-          237
+          243
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2169713986",
@@ -60600,7 +60697,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -61261,8 +61358,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 32,
@@ -61810,7 +61907,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/19871/1/Gondwana_Research.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/19871/1/Gondwana_Research.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -61955,13 +62052,13 @@
         "value_usd": 3700
       },
       "apc_paid": null,
-      "fwci": 0.7923,
+      "fwci": 0.7919,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63627562,
+        "value": 0.63617296,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -62215,7 +62312,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/19871/1/Gondwana_Research.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/19871/1/Gondwana_Research.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/19871/1/Gondwana_Research.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -62247,7 +62344,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/19871/1/Gondwana_Research.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/19871/1/Gondwana_Research.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/19871/1/Gondwana_Research.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -62292,8 +62389,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 23,
@@ -62394,7 +62491,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -62468,7 +62565,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/11749/1/Woodland_last_submission.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/11749/1/Woodland_last_submission.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -62828,13 +62925,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5498,
+      "fwci": 1.5468,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 36,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79092865,
+        "value": 0.79033593,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -63071,7 +63168,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/11749/1/Woodland_last_submission.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/11749/1/Woodland_last_submission.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/11749/1/Woodland_last_submission.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -63149,7 +63246,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/11749/1/Woodland_last_submission.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/11749/1/Woodland_last_submission.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/11749/1/Woodland_last_submission.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -63207,8 +63304,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 57,
@@ -63830,7 +63927,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -64548,8 +64645,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1992673920.pdf",
@@ -65649,13 +65746,13 @@
         "currency": "USD",
         "value_usd": 3300
       },
-      "fwci": 2.073,
+      "fwci": 2.0736,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 30,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8568525,
+        "value": 0.85652111,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -66023,7 +66120,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://eprints.whiterose.ac.uk/144609/1/Emmings_et_al_accepted%20version.pdf",
-          "pdf_url": "http://eprints.whiterose.ac.uk/144609/1/Emmings_et_al_accepted%20version.pdf",
+          "pdf_url": "https://eprints.whiterose.ac.uk/144609/1/Emmings_et_al_accepted%20version.pdf",
           "source": {
             "id": "https://openalex.org/S4306400854",
             "display_name": "White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",
@@ -66054,7 +66151,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/523691/1/1-s2.0-S0034666718302859-main.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/523691/1/1-s2.0-S0034666718302859-main.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/523691/1/1-s2.0-S0034666718302859-main.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -66231,8 +66328,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2931062164.pdf",
@@ -67243,7 +67340,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-04-11T00:00:00"
     },
     {
@@ -67966,8 +68063,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 26,
@@ -68561,7 +68658,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/3565/1/Angiolini_et_al_TRSE.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/3565/1/Angiolini_et_al_TRSE.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -68897,13 +68994,13 @@
         "value_usd": 3550
       },
       "apc_paid": null,
-      "fwci": 0.5687,
+      "fwci": 0.567,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 23,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59365727,
+        "value": 0.59287437,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -69141,7 +69238,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/3565/1/Angiolini_et_al_TRSE.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/3565/1/Angiolini_et_al_TRSE.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/3565/1/Angiolini_et_al_TRSE.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -69219,7 +69316,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/3565/1/Angiolini_et_al_TRSE.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/3565/1/Angiolini_et_al_TRSE.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/3565/1/Angiolini_et_al_TRSE.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -69270,8 +69367,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2138670918.pdf",
@@ -69930,7 +70027,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -70144,13 +70241,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0808,
+      "fwci": 1.0777,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70817816,
+        "value": 0.70790531,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -70498,7 +70595,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/515747/1/7671-22827-1-SM.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/515747/1/7671-22827-1-SM.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/515747/1/7671-22827-1-SM.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -70649,8 +70746,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2564457604.pdf",
@@ -71380,7 +71477,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2017-01-06T00:00:00"
     },
     {
@@ -71456,7 +71553,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/528061/1/Avdat%20paper_MHS_final-clean.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/528061/1/Avdat%20paper_MHS_final-clean.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -71562,13 +71659,13 @@
         "value_usd": 3300
       },
       "apc_paid": null,
-      "fwci": 1.1079,
+      "fwci": 1.1059,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70817628,
+        "value": 0.7073843,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -71832,7 +71929,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/528061/1/Avdat%20paper_MHS_final-clean.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/528061/1/Avdat%20paper_MHS_final-clean.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/528061/1/Avdat%20paper_MHS_final-clean.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -71864,7 +71961,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/528061/1/Avdat%20paper_MHS_final-clean.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/528061/1/Avdat%20paper_MHS_final-clean.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/528061/1/Avdat%20paper_MHS_final-clean.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -71914,8 +72011,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 37,
@@ -72002,7 +72099,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2020-01-10T00:00:00"
     },
     {
@@ -72277,13 +72374,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9178,
+      "fwci": 0.9171,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6672619,
+        "value": 0.66731141,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -72589,7 +72686,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/523699/1/Powelletal2019.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/523699/1/Powelletal2019.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/523699/1/Powelletal2019.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -72745,8 +72842,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2923770826.pdf",
@@ -73495,7 +73592,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-04-01T00:00:00"
     },
     {
@@ -73833,8 +73930,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 34,
@@ -74353,8 +74450,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -75427,8 +75524,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -76705,8 +76802,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4401362486.pdf",
@@ -77803,8 +77900,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 67,
@@ -78974,8 +79071,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4318312072.pdf",
@@ -80293,8 +80390,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4366992704.pdf",
@@ -81628,8 +81725,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 54,
@@ -82563,13 +82660,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 1.7317,
+      "fwci": 1.7094,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78830585,
+        "value": 0.78514629,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -83005,8 +83102,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -83504,8 +83601,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -84153,8 +84250,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 29,
@@ -85102,8 +85199,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1903847998.pdf",
@@ -86036,13 +86133,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7193,
+      "fwci": 0.7177,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.60026231,
+        "value": 0.59970845,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -86387,7 +86484,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/517396/1/239.full.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/517396/1/239.full.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/517396/1/239.full.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -86635,8 +86732,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2739257327.pdf",
@@ -87295,7 +87392,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2017-07-31T00:00:00"
     },
     {
@@ -87719,8 +87816,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 18,
@@ -88162,8 +88259,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 2,
@@ -88440,13 +88537,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.2541,
+      "fwci": 0.2537,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.51313266,
+        "value": 0.51296157,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -88751,7 +88848,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/514099/1/6948-20789-1-SM.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/514099/1/6948-20789-1-SM.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/514099/1/6948-20789-1-SM.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -88902,8 +88999,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2345181148.pdf",
@@ -89450,7 +89547,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -90263,8 +90360,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 34,
@@ -91326,8 +91423,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -92121,8 +92218,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2947262027.pdf"
@@ -92830,8 +92927,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 66,
@@ -93331,8 +93428,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 17,
@@ -93838,8 +93935,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 32,
@@ -94958,8 +95055,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 10,
@@ -95411,7 +95508,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/510967/1/Stephenson%20OSPZ%20paper.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/510967/1/Stephenson%20OSPZ%20paper.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -95483,13 +95580,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 0.4872,
+      "fwci": 0.4843,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.53976187,
+        "value": 0.53857479,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -95757,7 +95854,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/510967/1/Stephenson%20OSPZ%20paper.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/510967/1/Stephenson%20OSPZ%20paper.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/510967/1/Stephenson%20OSPZ%20paper.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -95789,7 +95886,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/510967/1/Stephenson%20OSPZ%20paper.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/510967/1/Stephenson%20OSPZ%20paper.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/510967/1/Stephenson%20OSPZ%20paper.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -95831,8 +95928,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -95909,7 +96006,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -96341,8 +96438,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -96860,8 +96957,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 29,
@@ -97009,7 +97106,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/520259/1/R2-Geological%20Suitability%20and%20Capacity%20of%20CO2%20Storage%20in%20the%20Jiyang%20Depr.._.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/520259/1/R2-Geological%20Suitability%20and%20Capacity%20of%20CO2%20Storage%20in%20the%20Jiyang%20Depr.._.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -97540,7 +97637,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/520259/1/R2-Geological%20Suitability%20and%20Capacity%20of%20CO2%20Storage%20in%20the%20Jiyang%20Depr.._.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/520259/1/R2-Geological%20Suitability%20and%20Capacity%20of%20CO2%20Storage%20in%20the%20Jiyang%20Depr.._.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/520259/1/R2-Geological%20Suitability%20and%20Capacity%20of%20CO2%20Storage%20in%20the%20Jiyang%20Depr.._.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -97572,7 +97669,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/520259/1/R2-Geological%20Suitability%20and%20Capacity%20of%20CO2%20Storage%20in%20the%20Jiyang%20Depr.._.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/520259/1/R2-Geological%20Suitability%20and%20Capacity%20of%20CO2%20Storage%20in%20the%20Jiyang%20Depr.._.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/520259/1/R2-Geological%20Suitability%20and%20Capacity%20of%20CO2%20Storage%20in%20the%20Jiyang%20Depr.._.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -97640,8 +97737,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 28,
@@ -98095,7 +98192,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2018-05-17T00:00:00"
     },
     {
@@ -98809,8 +98906,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4312883963.pdf",
@@ -99443,8 +99540,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2948001292.pdf",
@@ -99808,8 +99905,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -99870,7 +99967,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/517472/1/ECSSR%20Stephenson.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/517472/1/ECSSR%20Stephenson.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/517472/1/ECSSR%20Stephenson.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -99908,7 +100005,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/517472/1/ECSSR%20Stephenson.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/517472/1/ECSSR%20Stephenson.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -99943,13 +100040,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9729,
+      "fwci": 0.9719,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68523002,
+        "value": 0.68478261,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -100279,7 +100376,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/517472/1/ECSSR%20Stephenson.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/517472/1/ECSSR%20Stephenson.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/517472/1/ECSSR%20Stephenson.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -100326,7 +100423,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/517472/1/ECSSR%20Stephenson.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/517472/1/ECSSR%20Stephenson.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/517472/1/ECSSR%20Stephenson.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -100368,8 +100465,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2765693573.pdf",
@@ -101368,367 +101465,8 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2017-11-10T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2498120460",
-      "doi": "https://doi.org/10.1016/b978-0-12-407671-6.00001-x",
-      "title": "Of Hockey Sticks and Coal",
-      "display_name": "Of Hockey Sticks and Coal",
-      "alternate_titles": [],
-      "publication_year": 2013,
-      "publication_date": "2013-01-01",
-      "ids": {
-        "openalex": "https://openalex.org/W2498120460",
-        "doi": "https://doi.org/10.1016/b978-0-12-407671-6.00001-x",
-        "mag": "2498120460"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/b978-0-12-407671-6.00001-x",
-        "doi": "https://doi.org/10.1016/b978-0-12-407671-6.00001-x",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/b978-0-12-407671-6.00001-x",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306463230",
-          "display_name": "Elsevier eBooks",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "ebook platform"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Returning Coal and Carbon to Nature",
-        "raw_type": "book-chapter"
-      },
-      "parent_works": [
-        {
-          "id": "https://openalex.org/W4246786965",
-          "display_name": "Returning Coal and Carbon to Nature",
-          "relationship": "volume",
-          "link_type": "volume"
-        }
-      ],
-      "lineage": [
-        "https://openalex.org/W2498120460",
-        "https://openalex.org/W4246786965"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "book-chapter",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5040147688",
-            "display_name": "Michael H. Stephenson",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-9881-1578",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-9881-1578"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Michael Stephenson",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5040147688"
-      ],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 1.8474,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 2,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.82551656,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 93,
-        "max": 95
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": "1",
-        "last_page": "21"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T12639",
-        "display_name": "Global Energy and Sustainability Research",
-        "score": 0.5112000107765198,
-        "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T12639",
-          "display_name": "Global Energy and Sustainability Research",
-          "score": 0.5112000107765198,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2105",
-            "display_name": "Renewable Energy, Sustainability and the Environment"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/21",
-            "display_name": "Energy"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10471",
-          "display_name": "Climate Change Policy and Economics",
-          "score": 0.20090000331401825,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2002",
-            "display_name": "Economics and Econometrics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/20",
-            "display_name": "Economics, Econometrics and Finance"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/2",
-            "display_name": "Social Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10438",
-          "display_name": "Energy, Environment, Economic Growth",
-          "score": 0.08510000258684158,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2002",
-            "display_name": "Economics and Econometrics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/20",
-            "display_name": "Economics, Econometrics and Finance"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/2",
-            "display_name": "Social Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/coal",
-          "display_name": "coal",
-          "score": 0.7250000238418579
-        },
-        {
-          "id": "https://openalex.org/keywords/carbon-dioxide",
-          "display_name": "carbon dioxide",
-          "score": 0.550000011920929
-        },
-        {
-          "id": "https://openalex.org/keywords/fossil-fuel-combustion",
-          "display_name": "fossil fuel combustion",
-          "score": 0.6819999814033508
-        },
-        {
-          "id": "https://openalex.org/keywords/industrial-revolution",
-          "display_name": "Industrial Revolution",
-          "score": 0.7689999938011169
-        },
-        {
-          "id": "https://openalex.org/keywords/climate-change",
-          "display_name": "climate change",
-          "score": 0.6919999718666077
-        },
-        {
-          "id": "https://openalex.org/keywords/electricity-generation",
-          "display_name": "electricity generation",
-          "score": 0.640999972820282
-        },
-        {
-          "id": "https://openalex.org/keywords/economic-development",
-          "display_name": "economic development",
-          "score": 0.8939999938011169
-        },
-        {
-          "id": "https://openalex.org/keywords/developing-countries",
-          "display_name": "developing countries",
-          "score": 0.5019999742507935
-        },
-        {
-          "id": "https://openalex.org/keywords/greenhouse-gas-emissions",
-          "display_name": "greenhouse gas emissions",
-          "score": 0.46399998664855957
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C518851703",
-          "wikidata": "https://www.wikidata.org/wiki/Q24489",
-          "display_name": "Coal",
-          "level": 2,
-          "score": 0.48394113779067993
-        },
-        {
-          "id": "https://openalex.org/C95457728",
-          "wikidata": "https://www.wikidata.org/wiki/Q309",
-          "display_name": "History",
-          "level": 0,
-          "score": 0.22764772176742554
-        },
-        {
-          "id": "https://openalex.org/C166957645",
-          "wikidata": "https://www.wikidata.org/wiki/Q23498",
-          "display_name": "Archaeology",
-          "level": 1,
-          "score": 0.06935617327690125
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1016/b978-0-12-407671-6.00001-x",
-          "doi": "https://doi.org/10.1016/b978-0-12-407671-6.00001-x",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/b978-0-12-407671-6.00001-x",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306463230",
-            "display_name": "Elsevier eBooks",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "ebook platform"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Returning Coal and Carbon to Nature",
-          "raw_type": "book-chapter"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.75,
-          "display_name": "Climate action"
-        },
-        {
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy"
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 7,
-      "referenced_works": [
-        "https://openalex.org/W2008150785",
-        "https://openalex.org/W2102322783",
-        "https://openalex.org/W2113272240",
-        "https://openalex.org/W2123009377",
-        "https://openalex.org/W2161355391",
-        "https://openalex.org/W2480778134",
-        "https://openalex.org/W2795275314"
-      ],
-      "related_works": [
-        "https://openalex.org/W2560318686",
-        "https://openalex.org/W4392390610",
-        "https://openalex.org/W4251291861",
-        "https://openalex.org/W4225351140",
-        "https://openalex.org/W3194881116",
-        "https://openalex.org/W2805924009",
-        "https://openalex.org/W3767482",
-        "https://openalex.org/W4239216004",
-        "https://openalex.org/W3102159802",
-        "https://openalex.org/W7167590676"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2498120460",
-      "counts_by_year": [
-        {
-          "year": 2015,
-          "cited_by_count": 2
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2016-08-23T00:00:00"
     },
     {
       "id": "https://openalex.org/W4409638495",
@@ -102318,18 +102056,18 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 0.8659,
+      "fwci": 1.2821,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.58350825,
+        "value": 0.70352588,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 92,
+        "min": 89,
         "max": 95
       },
       "biblio": {
@@ -102646,8 +102384,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -102704,12 +102442,375 @@
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4409638495",
       "counts_by_year": [
         {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
           "year": 2025,
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2025-04-22T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2498120460",
+      "doi": "https://doi.org/10.1016/b978-0-12-407671-6.00001-x",
+      "title": "Of Hockey Sticks and Coal",
+      "display_name": "Of Hockey Sticks and Coal",
+      "alternate_titles": [],
+      "publication_year": 2013,
+      "publication_date": "2013-01-01",
+      "ids": {
+        "openalex": "https://openalex.org/W2498120460",
+        "doi": "https://doi.org/10.1016/b978-0-12-407671-6.00001-x",
+        "mag": "2498120460"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/b978-0-12-407671-6.00001-x",
+        "doi": "https://doi.org/10.1016/b978-0-12-407671-6.00001-x",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/b978-0-12-407671-6.00001-x",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463230",
+          "display_name": "Elsevier eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Returning Coal and Carbon to Nature",
+        "raw_type": "book-chapter"
+      },
+      "parent_works": [
+        {
+          "id": "https://openalex.org/W4246786965",
+          "display_name": "Returning Coal and Carbon to Nature",
+          "relationship": "volume",
+          "link_type": "volume"
+        }
+      ],
+      "lineage": [
+        "https://openalex.org/W2498120460",
+        "https://openalex.org/W4246786965"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "book-chapter",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5040147688",
+            "display_name": "Michael H. Stephenson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9881-1578",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9881-1578"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Michael Stephenson",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5040147688"
+      ],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 1.8474,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 2,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.82551656,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 93,
+        "max": 95
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "1",
+        "last_page": "21"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T12639",
+        "display_name": "Global Energy and Sustainability Research",
+        "score": 0.5112000107765198,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T12639",
+          "display_name": "Global Energy and Sustainability Research",
+          "score": 0.5112000107765198,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2105",
+            "display_name": "Renewable Energy, Sustainability and the Environment"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/21",
+            "display_name": "Energy"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10471",
+          "display_name": "Climate Change Policy and Economics",
+          "score": 0.20090000331401825,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2002",
+            "display_name": "Economics and Econometrics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10438",
+          "display_name": "Energy, Environment, Economic Growth",
+          "score": 0.08510000258684158,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2002",
+            "display_name": "Economics and Econometrics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/coal",
+          "display_name": "coal",
+          "score": 0.7250000238418579
+        },
+        {
+          "id": "https://openalex.org/keywords/carbon-dioxide",
+          "display_name": "carbon dioxide",
+          "score": 0.550000011920929
+        },
+        {
+          "id": "https://openalex.org/keywords/fossil-fuel-combustion",
+          "display_name": "fossil fuel combustion",
+          "score": 0.6819999814033508
+        },
+        {
+          "id": "https://openalex.org/keywords/industrial-revolution",
+          "display_name": "Industrial Revolution",
+          "score": 0.7689999938011169
+        },
+        {
+          "id": "https://openalex.org/keywords/climate-change",
+          "display_name": "climate change",
+          "score": 0.6919999718666077
+        },
+        {
+          "id": "https://openalex.org/keywords/electricity-generation",
+          "display_name": "electricity generation",
+          "score": 0.640999972820282
+        },
+        {
+          "id": "https://openalex.org/keywords/economic-development",
+          "display_name": "economic development",
+          "score": 0.8939999938011169
+        },
+        {
+          "id": "https://openalex.org/keywords/developing-countries",
+          "display_name": "developing countries",
+          "score": 0.5019999742507935
+        },
+        {
+          "id": "https://openalex.org/keywords/greenhouse-gas-emissions",
+          "display_name": "greenhouse gas emissions",
+          "score": 0.46399998664855957
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C518851703",
+          "wikidata": "https://www.wikidata.org/wiki/Q24489",
+          "display_name": "Coal",
+          "level": 2,
+          "score": 0.48394113779067993
+        },
+        {
+          "id": "https://openalex.org/C95457728",
+          "wikidata": "https://www.wikidata.org/wiki/Q309",
+          "display_name": "History",
+          "level": 0,
+          "score": 0.22764772176742554
+        },
+        {
+          "id": "https://openalex.org/C166957645",
+          "wikidata": "https://www.wikidata.org/wiki/Q23498",
+          "display_name": "Archaeology",
+          "level": 1,
+          "score": 0.06935617327690125
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/b978-0-12-407671-6.00001-x",
+          "doi": "https://doi.org/10.1016/b978-0-12-407671-6.00001-x",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/b978-0-12-407671-6.00001-x",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306463230",
+            "display_name": "Elsevier eBooks",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "ebook platform"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Returning Coal and Carbon to Nature",
+          "raw_type": "book-chapter"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.75,
+          "display_name": "Climate action"
+        },
+        {
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459,
+          "display_name": "Affordable and clean energy"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 7,
+      "referenced_works": [
+        "https://openalex.org/W2008150785",
+        "https://openalex.org/W2102322783",
+        "https://openalex.org/W2113272240",
+        "https://openalex.org/W2123009377",
+        "https://openalex.org/W2161355391",
+        "https://openalex.org/W2480778134",
+        "https://openalex.org/W2795275314"
+      ],
+      "related_works": [
+        "https://openalex.org/W2560318686",
+        "https://openalex.org/W4392390610",
+        "https://openalex.org/W4251291861",
+        "https://openalex.org/W4225351140",
+        "https://openalex.org/W3194881116",
+        "https://openalex.org/W2805924009",
+        "https://openalex.org/W3767482",
+        "https://openalex.org/W4239216004",
+        "https://openalex.org/W3102159802",
+        "https://openalex.org/W7167590676"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2498120460",
+      "counts_by_year": [
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        }
+      ],
+      "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2016-08-23T00:00:00"
     },
     {
       "id": "https://openalex.org/W4413683841",
@@ -103279,13 +103380,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5806,
+      "fwci": 1.5586,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82426525,
+        "value": 0.8219305,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -103622,8 +103723,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -104251,13 +104352,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.4829,
+      "fwci": 1.4678,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80497784,
+        "value": 0.80390812,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -104553,8 +104654,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -104791,13 +104892,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1588,
+      "fwci": 0.1584,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.35366247,
+        "value": 0.35317844,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -105075,7 +105176,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/19898/1/Stephenson_et_al_2012.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/19898/1/Stephenson_et_al_2012.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/19898/1/Stephenson_et_al_2012.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -105185,8 +105286,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1549392209.pdf",
@@ -105781,7 +105882,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -106213,8 +106314,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 17,
@@ -106807,8 +106908,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 38,
@@ -107393,8 +107494,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1537786900.pdf",
@@ -108089,8 +108190,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -108561,8 +108662,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 1,
@@ -109215,13 +109316,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 0.8632,
+      "fwci": 0.8547,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.5829583,
+        "value": 0.57854464,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -109727,8 +109828,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4409192459.pdf",
@@ -110147,8 +110248,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -110604,8 +110705,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -111083,8 +111184,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -111748,8 +111849,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 115,
@@ -113095,8 +113196,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -113520,8 +113621,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -113986,8 +114087,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -114539,8 +114640,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -115493,8 +115594,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -115929,8 +116030,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -116879,8 +116980,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7138960913.pdf",
@@ -117947,8 +118048,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -118517,8 +118618,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -118866,8 +118967,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2759826826.pdf",
@@ -119588,8 +119689,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -121002,8 +121103,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -122114,8 +122215,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -122710,8 +122811,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -123028,8 +123129,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -124119,8 +124220,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -124449,8 +124550,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -124996,8 +125097,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -125327,7 +125428,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/510602/1/EGU2015-12061.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/510602/1/EGU2015-12061.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/510602/1/EGU2015-12061.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -125365,7 +125466,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/510602/1/EGU2015-12061.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/510602/1/EGU2015-12061.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -125582,42 +125683,42 @@
         {
           "id": "https://openalex.org/keywords/organic-matter-distribution",
           "display_name": "organic matter distribution",
-          "score": 0.7760000228881836
+          "score": 0.7829999923706055
         },
         {
           "id": "https://openalex.org/keywords/unconventional-hydrocarbons",
           "display_name": "unconventional hydrocarbon resources",
-          "score": 0.7580000162124634
+          "score": 0.7329999804496765
+        },
+        {
+          "id": "https://openalex.org/keywords/lublin-basin",
+          "display_name": "Lublin Basin",
+          "score": 0.6470000147819519
         },
         {
           "id": "https://openalex.org/keywords/sedimentology",
           "display_name": "sedimentology",
-          "score": 0.8159999847412109
+          "score": 0.8510000109672546
         },
         {
           "id": "https://openalex.org/keywords/geochemistry",
           "display_name": "geochemistry",
-          "score": 0.8939999938011169
+          "score": 0.8989999890327454
         },
         {
           "id": "https://openalex.org/keywords/organic-matter-preservation",
           "display_name": "organic matter preservation",
-          "score": 0.8610000014305115
-        },
-        {
-          "id": "https://openalex.org/keywords/resource-potential",
-          "display_name": "resource potential",
-          "score": 0.7179999947547913
+          "score": 0.8769999742507935
         },
         {
           "id": "https://openalex.org/keywords/carboniferous",
           "display_name": "Carboniferous",
-          "score": 0.5720000267028809
+          "score": 0.656000018119812
         },
         {
           "id": "https://openalex.org/keywords/mississippian",
           "display_name": "Mississippian",
-          "score": 0.8610000014305115
+          "score": 0.8420000076293945
         }
       ],
       "concepts": [
@@ -125686,7 +125787,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/510602/1/EGU2015-12061.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/510602/1/EGU2015-12061.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/510602/1/EGU2015-12061.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -125733,7 +125834,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/510602/1/EGU2015-12061.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/510602/1/EGU2015-12061.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/510602/1/EGU2015-12061.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -125764,8 +125865,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2174481660.pdf",
@@ -125988,7 +126089,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2174481660",
       "counts_by_year": [],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -126476,8 +126577,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -127246,8 +127347,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -127746,8 +127847,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -128111,8 +128212,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -128530,8 +128631,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -128914,8 +129015,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -129468,8 +129569,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -130692,8 +130793,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -131721,8 +131822,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -132671,8 +132772,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -133076,8 +133177,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -133472,8 +133573,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -133872,8 +133973,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -134361,8 +134462,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 19,
@@ -134903,8 +135004,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -135355,8 +135456,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -135871,8 +135972,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -136282,8 +136383,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -137206,8 +137307,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -137448,8 +137549,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -137907,8 +138008,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -138412,8 +138513,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -138834,8 +138935,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -139259,8 +139360,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -140214,8 +140315,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4233155148.pdf",
@@ -140699,8 +140800,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -141392,8 +141493,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -141434,7 +141535,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/20276/1/469%5B1%5D.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/20276/1/469%5B1%5D.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/20276/1/469%5B1%5D.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -141472,7 +141573,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/20276/1/469%5B1%5D.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/20276/1/469%5B1%5D.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -141761,7 +141862,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/20276/1/469%5B1%5D.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/20276/1/469%5B1%5D.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/20276/1/469%5B1%5D.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -141808,7 +141909,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/20276/1/469%5B1%5D.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/20276/1/469%5B1%5D.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/20276/1/469%5B1%5D.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -141845,8 +141946,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W49122545.pdf",
@@ -141940,7 +142041,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W49122545",
       "counts_by_year": [],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -142710,8 +142811,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -144654,8 +144755,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -145245,8 +145346,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -145754,8 +145855,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 25,

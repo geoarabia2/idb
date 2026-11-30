@@ -21,7 +21,7 @@
     ],
     "full_name": "Israa S. Abu‐Mahfouz",
     "works_count": 91,
-    "cited_by_count": 934,
+    "cited_by_count": 935,
     "summary_stats": {
       "2yr_mean_citedness": 7.517241379310345,
       "h_index": 17,
@@ -192,7 +192,7 @@
       {
         "id": "https://openalex.org/T11225",
         "display_name": "Geothermal Energy Systems and Applications",
-        "value": 0.0001809,
+        "value": 0.0001803,
         "subfield": {
           "id": "https://openalex.org/subfields/2105",
           "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -209,7 +209,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0001582,
+        "value": 0.000158,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -226,7 +226,7 @@
       {
         "id": "https://openalex.org/T10635",
         "display_name": "Hydraulic Fracturing and Reservoir Analysis",
-        "value": 0.0001451,
+        "value": 0.000145,
         "subfield": {
           "id": "https://openalex.org/subfields/2103",
           "display_name": "Fuel Technology"
@@ -243,7 +243,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0001423,
+        "value": 0.0001422,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -354,7 +354,7 @@
         "year": 2024,
         "works_count": 19,
         "oa_works_count": 9,
-        "cited_by_count": 153
+        "cited_by_count": 154
       },
       {
         "year": 2025,
@@ -385,7 +385,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5079903196",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5079903196",
-    "updated_date": "2026-11-27T10:00:31",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -982,13 +982,13 @@
         "currency": "USD",
         "value_usd": 2760
       },
-      "fwci": 8.8161,
+      "fwci": 8.8846,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 128,
+      "cited_by_count": 129,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99221477,
+        "value": 0.99239587,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -1367,14 +1367,14 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.9090999960899353,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -2345,14 +2345,14 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 29
+          "cited_by_count": 30
         },
         {
           "year": 2023,
           "cited_by_count": 22
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2023-02-15T00:00:00"
     },
     {
@@ -2984,14 +2984,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.9853000044822693,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -3996,9 +3996,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.75,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -5816,14 +5816,14 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.75,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
-          "display_name": "Climate action",
           "score": 0.685699999332428,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -10510,9 +10510,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -14478,9 +14478,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.75,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -15790,9 +15790,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.821399986743927,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -17162,14 +17162,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.878000020980835,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
-          "display_name": "Climate action",
           "score": 0.46149998903274536,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -20567,13 +20567,13 @@
         "currency": "USD",
         "value_usd": 2590
       },
-      "fwci": 3.228,
+      "fwci": 3.2249,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93726911,
+        "value": 0.9368869,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -20665,47 +20665,42 @@
         {
           "id": "https://openalex.org/keywords/lithium-enrichment",
           "display_name": "lithium enrichment",
-          "score": 0.9869999885559082
+          "score": 0.9919999837875366
         },
         {
           "id": "https://openalex.org/keywords/geothermal-water",
           "display_name": "geothermal water",
-          "score": 0.8510000109672546
+          "score": 0.8330000042915344
         },
         {
           "id": "https://openalex.org/keywords/seawater-mixing",
           "display_name": "seawater mixing",
-          "score": 0.8019999861717224
+          "score": 0.8080000281333923
         },
         {
           "id": "https://openalex.org/keywords/hot-springs",
           "display_name": "hot springs",
-          "score": 0.8980000019073486
+          "score": 0.8870000243186951
         },
         {
           "id": "https://openalex.org/keywords/lithium-recovery",
           "display_name": "lithium recovery",
-          "score": 0.7459999918937683
-        },
-        {
-          "id": "https://openalex.org/keywords/sodium-chloride-water",
-          "display_name": "sodium chloride water",
-          "score": 0.7080000042915344
-        },
-        {
-          "id": "https://openalex.org/keywords/water-rock-interaction",
-          "display_name": "water-rock interaction",
-          "score": 0.6869999766349792
+          "score": 0.7409999966621399
         },
         {
           "id": "https://openalex.org/keywords/reservoir-temperature",
           "display_name": "reservoir temperature",
-          "score": 0.7820000052452087
+          "score": 0.5239999890327454
+        },
+        {
+          "id": "https://openalex.org/keywords/water-rock-interaction",
+          "display_name": "water-rock interaction",
+          "score": 0.5709999799728394
         },
         {
           "id": "https://openalex.org/keywords/isotopic-composition",
           "display_name": "isotopic composition",
-          "score": 0.6690000295639038
+          "score": 0.6019999980926514
         }
       ],
       "concepts": [
@@ -21021,9 +21016,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.9853000044822693,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -21615,7 +21610,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2024-10-16T00:00:00"
     },
     {
@@ -22296,9 +22291,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.75,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -23092,13 +23087,13 @@
         "value_usd": 4500
       },
       "apc_paid": null,
-      "fwci": 2.6691,
+      "fwci": 2.6361,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89552945,
+        "value": 0.89386401,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23388,9 +23383,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.8485000133514404,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -24696,13 +24691,13 @@
         "currency": "USD",
         "value_usd": 2690
       },
-      "fwci": 5.6109,
+      "fwci": 5.5557,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97629763,
+        "value": 0.975994,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -26692,9 +26687,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -31927,13 +31922,13 @@
         "currency": "USD",
         "value_usd": 1935
       },
-      "fwci": 2.0388,
+      "fwci": 2.0367,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85896414,
+        "value": 0.8584824,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31954,7 +31949,7 @@
       "primary_topic": {
         "id": "https://openalex.org/T10398",
         "display_name": "Groundwater and Isotope Geochemistry",
-        "score": 0.9937000274658203,
+        "score": 0.9897000193595886,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -31972,7 +31967,7 @@
         {
           "id": "https://openalex.org/T10398",
           "display_name": "Groundwater and Isotope Geochemistry",
-          "score": 0.9937000274658203,
+          "score": 0.9897000193595886,
           "subfield": {
             "id": "https://openalex.org/subfields/1906",
             "display_name": "Geochemistry and Petrology"
@@ -31989,7 +31984,7 @@
         {
           "id": "https://openalex.org/T11225",
           "display_name": "Geothermal Energy Systems and Applications",
-          "score": 0.004000000189989805,
+          "score": 0.006599999964237213,
           "subfield": {
             "id": "https://openalex.org/subfields/2105",
             "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -32006,7 +32001,7 @@
         {
           "id": "https://openalex.org/T12773",
           "display_name": "Water Quality and Resources Studies",
-          "score": 0.0006000000284984708,
+          "score": 0.0010999999940395355,
           "subfield": {
             "id": "https://openalex.org/subfields/2312",
             "display_name": "Water Science and Technology"
@@ -32025,52 +32020,52 @@
         {
           "id": "https://openalex.org/keywords/water-chemistry",
           "display_name": "water chemistry",
-          "score": 0.6790000200271606
+          "score": 0.6589999794960022
         },
         {
           "id": "https://openalex.org/keywords/geothermometry",
           "display_name": "geothermometry",
-          "score": 0.9580000042915344
+          "score": 0.949999988079071
         },
         {
           "id": "https://openalex.org/keywords/meteoric-water",
           "display_name": "meteoric water",
-          "score": 0.6679999828338623
+          "score": 0.6970000267028809
         },
         {
           "id": "https://openalex.org/keywords/stable-isotopes",
           "display_name": "stable isotopes",
-          "score": 0.7419999837875366
+          "score": 0.7789999842643738
         },
         {
           "id": "https://openalex.org/keywords/quartz-geothermometer",
           "display_name": "quartz geothermometer",
-          "score": 0.8600000143051147
+          "score": 0.8320000171661377
         },
         {
           "id": "https://openalex.org/keywords/na-k-ca-geothermometer",
           "display_name": "Na-K-Ca geothermometer",
-          "score": 0.8299999833106995
+          "score": 0.8240000009536743
         },
         {
           "id": "https://openalex.org/keywords/na-hco3-water-type",
           "display_name": "Na-HCO3 water type",
-          "score": 0.6949999928474426
+          "score": 0.6909999847412109
         },
         {
           "id": "https://openalex.org/keywords/trace-elements",
           "display_name": "trace elements",
-          "score": 0.6079999804496765
+          "score": 0.5899999737739563
         },
         {
           "id": "https://openalex.org/keywords/red-sea-rifting",
           "display_name": "Red Sea rifting",
-          "score": 0.8159999847412109
+          "score": 0.8140000104904175
         },
         {
           "id": "https://openalex.org/keywords/geothermal-reservoir-temperature",
           "display_name": "geothermal reservoir temperature",
-          "score": 0.7580000162124634
+          "score": 0.675000011920929
         }
       ],
       "concepts": [
@@ -32334,9 +32329,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -33153,7 +33148,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2024-05-31T00:00:00"
     },
     {
@@ -34769,9 +34764,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.7778000235557556,
-          "id": "https://metadata.un.org/sdg/6"
+          "id": "https://metadata.un.org/sdg/6",
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -38277,9 +38272,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.875,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -38946,19 +38941,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.9853000044822693,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
-          "display_name": "Industry, innovation and infrastructure",
           "score": 0.4943999946117401,
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -43517,9 +43512,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.75,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -45242,14 +45237,14 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
-          "display_name": "Responsible consumption and production",
           "score": 0.5171999931335449,
-          "id": "https://metadata.un.org/sdg/12"
+          "id": "https://metadata.un.org/sdg/12",
+          "display_name": "Responsible consumption and production"
         }
       ],
       "study_designs": [],
@@ -47633,9 +47628,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -48864,9 +48859,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.878000020980835,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -55228,9 +55223,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.75,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -55996,13 +55991,13 @@
         "value_usd": 1700
       },
       "apc_paid": null,
-      "fwci": 0.7626,
+      "fwci": 0.7532,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.60596467,
+        "value": 0.60261194,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -56277,14 +56272,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.75,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -57113,19 +57108,19 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.75,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
-          "display_name": "Responsible consumption and production",
           "score": 0.6000000238418579,
-          "id": "https://metadata.un.org/sdg/12"
+          "id": "https://metadata.un.org/sdg/12",
+          "display_name": "Responsible consumption and production"
         },
         {
-          "display_name": "Industry, innovation and infrastructure",
           "score": 0.5378999710083008,
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -59398,13 +59393,13 @@
         "value_usd": 1700
       },
       "apc_paid": null,
-      "fwci": 0.3813,
+      "fwci": 0.3766,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.45350454,
+        "value": 0.45075219,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -59683,9 +59678,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -65162,14 +65157,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -66387,9 +66382,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -67649,9 +67644,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.9853000044822693,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -69710,14 +69705,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -71048,14 +71043,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -71382,13 +71377,13 @@
         "value_usd": 0
       },
       "apc_paid": null,
-      "fwci": 1.1996,
+      "fwci": 1.1857,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69916982,
+        "value": 0.69762461,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -73308,14 +73303,14 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -74586,9 +74581,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -75425,13 +75420,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.3906,
+      "fwci": 5.0578,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92487884,
+        "value": 0.9254509,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -75676,9 +75671,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.878000020980835,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -77612,9 +77607,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.8485000133514404,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -81859,9 +81854,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -81903,13 +81898,13 @@
           68,
           78,
           188,
-          201,
-          234,
-          259,
-          266,
-          315,
-          387,
-          391
+          202,
+          235,
+          260,
+          267,
+          316,
+          389,
+          393
         ],
         "low-carbon": [
           3
@@ -81919,7 +81914,7 @@
         ],
         "storing": [
           5,
-          370
+          372
         ],
         "carbon": [
           6
@@ -81931,16 +81926,16 @@
           8,
           67,
           143,
-          233,
-          265,
-          277,
-          298,
-          309,
-          327,
-          350,
-          357,
-          372,
-          394
+          234,
+          266,
+          278,
+          299,
+          310,
+          328,
+          351,
+          359,
+          374,
+          396
         ],
         "the": [
           9,
@@ -81948,13 +81943,13 @@
           163,
           170,
           174,
-          197,
-          272,
-          281,
-          299,
-          321,
-          341,
-          345
+          198,
+          273,
+          282,
+          300,
+          322,
+          342,
+          346
         ],
         "Earth's": [
           10
@@ -81983,16 +81978,16 @@
         ],
         "basalt": [
           18,
-          351
+          352
         ],
         "rocks": [
           19,
-          300
+          301
         ],
         "is": [
           20,
           53,
-          364
+          366
         ],
         "promising": [
           22
@@ -82002,7 +81997,7 @@
         ],
         "This": [
           24,
-          375
+          377
         ],
         "study": [
           25
@@ -82016,28 +82011,28 @@
           132,
           156,
           193,
-          219,
-          267,
-          275,
-          338,
-          348,
-          371
+          220,
+          268,
+          276,
+          339,
+          349,
+          373
         ],
         "interaction": [
           28,
           157,
-          317,
-          339
-        ],
-        "with": [
-          29,
-          204,
           318,
           340
         ],
+        "with": [
+          29,
+          205,
+          319,
+          341
+        ],
         "Saudi": [
           30,
-          395
+          397
         ],
         "scoriaceous": [
           31
@@ -82060,20 +82055,20 @@
           139,
           151,
           185,
-          210,
-          226,
-          251,
-          280,
-          289,
-          295,
-          312,
-          361,
-          368,
-          381
+          211,
+          227,
+          252,
+          281,
+          290,
+          296,
+          313,
+          363,
+          370,
+          383
         ],
         "dense": [
           34,
-          227
+          228
         ],
         "(DB)": [
           35
@@ -82084,9 +82079,9 @@
         "to": [
           37,
           141,
-          247,
-          254,
-          378
+          248,
+          255,
+          380
         ],
         "assess": [
           38,
@@ -82094,7 +82089,7 @@
         ],
         "their": [
           39,
-          238
+          239
         ],
         "capacity": [
           40
@@ -82104,11 +82099,11 @@
           77,
           155,
           191,
-          217,
-          249,
-          256,
-          274,
-          366
+          218,
+          250,
+          257,
+          275,
+          368
         ],
         "storage.": [
           43
@@ -82117,8 +82112,8 @@
           44,
           112,
           181,
-          225,
-          305
+          226,
+          306
         ],
         "contains": [
           45
@@ -82145,7 +82140,7 @@
           63,
           114,
           164,
-          228
+          229
         ],
         "composed": [
           54
@@ -82155,9 +82150,9 @@
           103,
           111,
           177,
-          284,
-          347,
-          355
+          285,
+          348,
+          357
         ],
         "anorthite,": [
           56
@@ -82181,7 +82176,7 @@
         ],
         "supercritical": [
           69,
-          235
+          236
         ],
         "CO2/brine": [
           70
@@ -82193,8 +82188,8 @@
           72,
           88,
           95,
-          207,
-          213
+          208,
+          214
         ],
         "50°C": [
           73
@@ -82231,18 +82226,18 @@
         ],
         "pressures": [
           87,
-          209
+          210
         ],
         "50°C,": [
           89
         ],
         "contact": [
           91,
-          242
+          243
         ],
         "angles": [
           92,
-          243
+          244
         ],
         "measured": [
           94
@@ -82314,7 +82309,7 @@
         ],
         "exposure.": [
           133,
-          303
+          304
         ],
         "Micro-CT": [
           134
@@ -82330,7 +82325,7 @@
         ],
         "post-exposure": [
           140,
-          334
+          335
         ],
         "situ": [
           144
@@ -82340,8 +82335,8 @@
         ],
         "DB,": [
           146,
-          250,
-          324
+          251,
+          325
         ],
         "characterized": [
           147
@@ -82359,12 +82354,12 @@
         ],
         "showed": [
           153,
-          292
+          293
         ],
         "potential": [
           154,
           192,
-          273
+          274
         ],
         "predominantly": [
           158
@@ -82380,7 +82375,7 @@
         ],
         "However,": [
           162,
-          232
+          233
         ],
         "core": [
           165
@@ -82399,8 +82394,8 @@
         ],
         "surface": [
           171,
-          296,
-          331
+          297,
+          332
         ],
         "area": [
           172,
@@ -82413,7 +82408,8 @@
           176
         ],
         "interaction.": [
-          178
+          178,
+          194
         ],
         "In": [
           179
@@ -82426,349 +82422,350 @@
         ],
         "considerable": [
           183,
-          307
+          308
         ],
         "indicating": [
           187,
-          258,
-          314
+          259,
+          315
         ],
         "broader": [
           189
         ],
-        "interaction.The": [
-          194
+        "The": [
+          195
         ],
         "results": [
-          195,
-          270
-        ],
-        "from": [
           196,
-          245,
-          252
-        ],
-        "IFT": [
-          198
-        ],
-        "measurements": [
-          199
-        ],
-        "revealed": [
-          200
-        ],
-        "pressure-sensitive": [
-          202
-        ],
-        "pattern,": [
-          203
-        ],
-        "significant": [
-          205,
-          388
-        ],
-        "alterations": [
-          206
-        ],
-        "lower": [
-          208
-        ],
-        "smaller": [
-          211
-        ],
-        "ones": [
-          212
-        ],
-        "higher": [
-          214
-        ],
-        "pressures,": [
-          215
-        ],
-        "essential": [
-          216
-        ],
-        "assessing": [
-          218
-        ],
-        "storage": [
-          220,
-          276
-        ],
-        "potential.": [
-          221
-        ],
-        "Under": [
-          222
-        ],
-        "standard": [
-          223
-        ],
-        "conditions,": [
-          224
-        ],
-        "exhibited": [
-          229,
-          330
-        ],
-        "water-wetting": [
-          230
-        ],
-        "properties.": [
-          231
-        ],
-        "CO2/Brine": [
-          236
-        ],
-        "environment,": [
-          237
-        ],
-        "wettability": [
-          239
-        ],
-        "significantly": [
-          240
-        ],
-        "changed:": [
-          241
-        ],
-        "increased": [
-          244
-        ],
-        "32.9°": [
-          246
-        ],
-        "85.8°": [
-          248
-        ],
-        "42.6°": [
-          253
-        ],
-        "104°": [
-          255
-        ],
-        "SB,": [
-          257
-        ],
-        "move": [
-          260
-        ],
-        "towards": [
-          261,
-          390
-        ],
-        "intermediate": [
-          262
-        ],
-        "water": [
-          263
-        ],
-        "wetness": [
-          264
-        ],
-        "environment.": [
-          268
-        ],
-        "These": [
-          269,
-          333
-        ],
-        "highlight": [
           271
         ],
-        "basaltic": [
-          278,
-          373
+        "from": [
+          197,
+          246,
+          253
         ],
-        "formations": [
-          279
+        "IFT": [
+          199
         ],
-        "complex": [
-          282
+        "measurements": [
+          200
         ],
-        "dynamics": [
-          283
+        "revealed": [
+          201
         ],
-        "CO2-brine-rock": [
-          285
+        "pressure-sensitive": [
+          203
         ],
-        "interactions.": [
-          286
+        "pattern,": [
+          204
         ],
-        "Micro": [
-          287
+        "significant": [
+          206,
+          390
         ],
-        "CT": [
-          288
+        "alterations": [
+          207
         ],
-        "SEM": [
-          290
+        "lower": [
+          209
         ],
-        "analyses": [
-          291
+        "smaller": [
+          212
         ],
-        "dissolution,": [
-          293
+        "ones": [
+          213
         ],
-        "precipitation,": [
-          294
+        "higher": [
+          215
         ],
-        "variations": [
-          297
+        "pressures,": [
+          216
         ],
-        "during": [
-          301
+        "essential": [
+          217
         ],
-        "brine-CO2": [
-          302
+        "assessing": [
+          219
         ],
-        "Specifically,": [
-          304
+        "storage": [
+          221,
+          277
         ],
-        "demonstrated": [
-          306
+        "potential.": [
+          222
         ],
-        "changes": [
-          308,
-          356
+        "Under": [
+          223
         ],
-        "pore": [
-          310
+        "standard": [
+          224
         ],
-        "structure": [
-          311
+        "conditions,": [
+          225
         ],
-        "surface,": [
-          313
+        "exhibited": [
+          230,
+          331
         ],
-        "substantial": [
-          316
+        "water-wetting": [
+          231
         ],
-        "CO2.": [
-          319
+        "properties.": [
+          232
         ],
-        "On": [
-          320
+        "CO2/Brine": [
+          237
         ],
-        "other": [
-          322
+        "environment,": [
+          238
         ],
-        "hand,": [
-          323
+        "wettability": [
+          240
         ],
-        "being": [
-          325
+        "significantly": [
+          241
         ],
-        "non-porous": [
-          326
+        "changed:": [
+          242
         ],
-        "nature,": [
-          328
+        "increased": [
+          245
         ],
-        "primarily": [
-          329
+        "32.9°": [
+          247
         ],
-        "changes.": [
-          332
+        "85.8°": [
+          249
         ],
-        "transformations": [
-          335
+        "42.6°": [
+          254
         ],
-        "confirm": [
-          336
+        "104°": [
+          256
         ],
-        "effective": [
-          337
+        "SB,": [
+          258
         ],
-        "rocks,": [
-          342
+        "move": [
+          261
         ],
-        "further": [
-          343
-        ],
-        "supporting": [
-          344
-        ],
-        "feasibility": [
-          346
-        ],
-        "sequestration": [
-          349
-        ],
-        "rocks.Our": [
-          352
-        ],
-        "in-depth": [
-          353
-        ],
-        "understanding": [
-          354
-        ],
-        "interfacial": [
-          358
-        ],
-        "tension,": [
-          359
-        ],
-        "wettability,": [
-          360
-        ],
-        "rock": [
-          362
-        ],
-        "morphology": [
-          363
-        ],
-        "crucial": [
-          365
-        ],
-        "safely": [
-          367
-        ],
-        "efficiently": [
-          369
-        ],
-        "rocks.": [
-          374
-        ],
-        "knowledge": [
-          376
-        ],
-        "contributes": [
-          377
-        ],
-        "environmental": [
-          379
-        ],
-        "sustainability": [
-          380
-        ],
-        "innovative": [
-          382
-        ],
-        "climate": [
-          383
-        ],
-        "change": [
-          384
-        ],
-        "mitigation,": [
-          385
-        ],
-        "marking": [
-          386
-        ],
-        "step": [
-          389
-        ],
-        "greener": [
+        "towards": [
+          262,
           392
         ],
+        "intermediate": [
+          263
+        ],
+        "water": [
+          264
+        ],
+        "wetness": [
+          265
+        ],
+        "environment.": [
+          269
+        ],
+        "These": [
+          270,
+          334
+        ],
+        "highlight": [
+          272
+        ],
+        "basaltic": [
+          279,
+          375
+        ],
+        "formations": [
+          280
+        ],
+        "complex": [
+          283
+        ],
+        "dynamics": [
+          284
+        ],
+        "CO2-brine-rock": [
+          286
+        ],
+        "interactions.": [
+          287
+        ],
+        "Micro": [
+          288
+        ],
+        "CT": [
+          289
+        ],
+        "SEM": [
+          291
+        ],
+        "analyses": [
+          292
+        ],
+        "dissolution,": [
+          294
+        ],
+        "precipitation,": [
+          295
+        ],
+        "variations": [
+          298
+        ],
+        "during": [
+          302
+        ],
+        "brine-CO2": [
+          303
+        ],
+        "Specifically,": [
+          305
+        ],
+        "demonstrated": [
+          307
+        ],
+        "changes": [
+          309,
+          358
+        ],
+        "pore": [
+          311
+        ],
+        "structure": [
+          312
+        ],
+        "surface,": [
+          314
+        ],
+        "substantial": [
+          317
+        ],
+        "CO2.": [
+          320
+        ],
+        "On": [
+          321
+        ],
+        "other": [
+          323
+        ],
+        "hand,": [
+          324
+        ],
+        "being": [
+          326
+        ],
+        "non-porous": [
+          327
+        ],
+        "nature,": [
+          329
+        ],
+        "primarily": [
+          330
+        ],
+        "changes.": [
+          333
+        ],
+        "transformations": [
+          336
+        ],
+        "confirm": [
+          337
+        ],
+        "effective": [
+          338
+        ],
+        "rocks,": [
+          343
+        ],
+        "further": [
+          344
+        ],
+        "supporting": [
+          345
+        ],
+        "feasibility": [
+          347
+        ],
+        "sequestration": [
+          350
+        ],
+        "rocks.": [
+          353,
+          376
+        ],
+        "Our": [
+          354
+        ],
+        "in-depth": [
+          355
+        ],
+        "understanding": [
+          356
+        ],
+        "interfacial": [
+          360
+        ],
+        "tension,": [
+          361
+        ],
+        "wettability,": [
+          362
+        ],
+        "rock": [
+          364
+        ],
+        "morphology": [
+          365
+        ],
+        "crucial": [
+          367
+        ],
+        "safely": [
+          369
+        ],
+        "efficiently": [
+          371
+        ],
+        "knowledge": [
+          378
+        ],
+        "contributes": [
+          379
+        ],
+        "environmental": [
+          381
+        ],
+        "sustainability": [
+          382
+        ],
+        "innovative": [
+          384
+        ],
+        "climate": [
+          385
+        ],
+        "change": [
+          386
+        ],
+        "mitigation,": [
+          387
+        ],
+        "marking": [
+          388
+        ],
+        "step": [
+          391
+        ],
+        "greener": [
+          394
+        ],
         "future": [
-          393
+          395
         ],
         "Arabia.": [
-          396
+          398
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4392644115",
@@ -82782,7 +82779,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-20T13:11:24.684918",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2024-03-12T00:00:00"
     },
     {
@@ -84343,9 +84340,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -90346,14 +90343,14 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.8485000133514404,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -91966,14 +91963,14 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.9853000044822693,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
-          "display_name": "Climate action",
           "score": 0.46149998903274536,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -95725,9 +95722,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.7778000235557556,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -100372,9 +100369,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -103471,9 +103468,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -104923,14 +104920,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         },
         {
-          "display_name": "Climate action",
           "score": 0.75,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -106266,9 +106263,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.821399986743927,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -107593,9 +107590,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.878000020980835,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -109863,14 +109860,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.75,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],

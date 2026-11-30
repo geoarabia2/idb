@@ -35,7 +35,7 @@
     ],
     "full_name": "Abdullatif Abdulrahman Al-Shuhail",
     "works_count": 179,
-    "cited_by_count": 1680,
+    "cited_by_count": 1681,
     "summary_stats": {
       "2yr_mean_citedness": 4.2105263157894735,
       "h_index": 23,
@@ -263,7 +263,7 @@
       {
         "id": "https://openalex.org/T10271",
         "display_name": "Seismic Imaging and Inversion Techniques",
-        "value": 0.0005114,
+        "value": 0.0005113,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -280,7 +280,7 @@
       {
         "id": "https://openalex.org/T11757",
         "display_name": "Seismic Waves and Analysis",
-        "value": 0.0002983,
+        "value": 0.000298,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -297,7 +297,7 @@
       {
         "id": "https://openalex.org/T13018",
         "display_name": "Seismology and Earthquake Studies",
-        "value": 0.0002108,
+        "value": 0.0002104,
         "subfield": {
           "id": "https://openalex.org/subfields/1702",
           "display_name": "Artificial Intelligence"
@@ -314,7 +314,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.000166,
+        "value": 0.0001659,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -331,7 +331,7 @@
       {
         "id": "https://openalex.org/T10635",
         "display_name": "Hydraulic Fracturing and Reservoir Analysis",
-        "value": 0.0001583,
+        "value": 0.0001582,
         "subfield": {
           "id": "https://openalex.org/subfields/2103",
           "display_name": "Fuel Technology"
@@ -491,7 +491,7 @@
         "year": 2021,
         "works_count": 10,
         "oa_works_count": 4,
-        "cited_by_count": 156
+        "cited_by_count": 157
       },
       {
         "year": 2022,
@@ -554,7 +554,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5054922583",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5054922583",
-    "updated_date": "2026-11-28T10:16:11",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -3585,8 +3585,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -5108,8 +5108,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -5793,8 +5793,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -6542,8 +6542,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.46149998903274536,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.46149998903274536
         }
       ],
       "study_designs": [],
@@ -9480,10 +9480,10 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.5852,
+      "fwci": 5.5738,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 32,
+      "cited_by_count": 33,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0.94674556,
@@ -9743,7 +9743,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2020,
@@ -9754,7 +9754,7 @@
           "cited_by_count": 14
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2017-06-09T00:00:00"
     },
     {
@@ -11450,8 +11450,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.685699999332428,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],
@@ -12398,8 +12398,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -15421,13 +15421,13 @@
       "sustainable_development_goals": [
         {
           "display_name": "Affordable and clean energy",
-          "score": 0.75,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.75
         },
         {
           "display_name": "Climate action",
-          "score": 0.4399999976158142,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
@@ -20290,15 +20290,15 @@
             "poland-70",
             "russia-white-list-2"
           ],
-          "host_organization": "https://openalex.org/P4310320083",
-          "host_organization_name": "IOP Publishing",
+          "host_organization": "https://openalex.org/P4310311648",
+          "host_organization_name": "Oxford University Press",
           "host_organization_lineage": [
-            "https://openalex.org/P4310320083",
-            "https://openalex.org/P4310311669"
+            "https://openalex.org/P4310311648",
+            "https://openalex.org/P4310311647"
           ],
           "host_organization_lineage_names": [
-            "IOP Publishing",
-            "Institute of Physics"
+            "Oxford University Press",
+            "University of Oxford"
           ],
           "type": "journal"
         },
@@ -20516,13 +20516,13 @@
         "value_usd": 1550
       },
       "apc_paid": null,
-      "fwci": 1.8038,
+      "fwci": 1.7982,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 43,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81254585,
+        "value": 0.81210677,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20830,15 +20830,15 @@
               "poland-70",
               "russia-white-list-2"
             ],
-            "host_organization": "https://openalex.org/P4310320083",
-            "host_organization_name": "IOP Publishing",
+            "host_organization": "https://openalex.org/P4310311648",
+            "host_organization_name": "Oxford University Press",
             "host_organization_lineage": [
-              "https://openalex.org/P4310320083",
-              "https://openalex.org/P4310311669"
+              "https://openalex.org/P4310311648",
+              "https://openalex.org/P4310311647"
             ],
             "host_organization_lineage_names": [
-              "IOP Publishing",
-              "Institute of Physics"
+              "Oxford University Press",
+              "University of Oxford"
             ],
             "type": "journal"
           },
@@ -20879,15 +20879,15 @@
             "poland-70",
             "russia-white-list-2"
           ],
-          "host_organization": "https://openalex.org/P4310320083",
-          "host_organization_name": "IOP Publishing",
+          "host_organization": "https://openalex.org/P4310311648",
+          "host_organization_name": "Oxford University Press",
           "host_organization_lineage": [
-            "https://openalex.org/P4310320083",
-            "https://openalex.org/P4310311669"
+            "https://openalex.org/P4310311648",
+            "https://openalex.org/P4310311647"
           ],
           "host_organization_lineage_names": [
-            "IOP Publishing",
-            "Institute of Physics"
+            "Oxford University Press",
+            "University of Oxford"
           ],
           "type": "journal"
         },
@@ -21479,7 +21479,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-11-30T00:00:00"
     },
     {
@@ -24615,23 +24615,23 @@
       "sustainable_development_goals": [
         {
           "display_name": "Clean water and sanitation",
-          "score": 0.8999999761581421,
-          "id": "https://metadata.un.org/sdg/6"
+          "id": "https://metadata.un.org/sdg/6",
+          "score": 0.8999999761581421
         },
         {
           "display_name": "Life on land",
-          "score": 0.8518999814987183,
-          "id": "https://metadata.un.org/sdg/15"
+          "id": "https://metadata.un.org/sdg/15",
+          "score": 0.8518999814987183
         },
         {
           "display_name": "Climate action",
-          "score": 0.821399986743927,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.821399986743927
         },
         {
           "display_name": "Sustainable cities and communities",
-          "score": 0.7250000238418579,
-          "id": "https://metadata.un.org/sdg/11"
+          "id": "https://metadata.un.org/sdg/11",
+          "score": 0.7250000238418579
         }
       ],
       "study_designs": [],
@@ -25687,8 +25687,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.4399999976158142,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
@@ -29089,8 +29089,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.685699999332428,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],
@@ -35701,13 +35701,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 1.4006,
+      "fwci": 1.3816,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83124845,
+        "value": 0.82900813,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -47217,7 +47217,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://eprints.kfupm.edu.sa/139824/1/Paul_Irikefe_Edigbue_Thesis_Report.pdf",
+        "oa_url": "https://eprints.kfupm.edu.sa/139824/1/Paul_Irikefe_Edigbue_Thesis_Report.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -47639,7 +47639,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://eprints.kfupm.edu.sa/139824/1/Paul_Irikefe_Edigbue_Thesis_Report.pdf",
-          "pdf_url": "http://eprints.kfupm.edu.sa/139824/1/Paul_Irikefe_Edigbue_Thesis_Report.pdf",
+          "pdf_url": "https://eprints.kfupm.edu.sa/139824/1/Paul_Irikefe_Edigbue_Thesis_Report.pdf",
           "source": {
             "id": "https://openalex.org/S4306400607",
             "display_name": "Research Publication Repository of King Fahd University of Petroleum and Minerals (King Fahd University of Petroleum and Minerals)",
@@ -47671,7 +47671,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://eprints.kfupm.edu.sa/139824/1/Paul_Irikefe_Edigbue_Thesis_Report.pdf",
-        "pdf_url": "http://eprints.kfupm.edu.sa/139824/1/Paul_Irikefe_Edigbue_Thesis_Report.pdf",
+        "pdf_url": "https://eprints.kfupm.edu.sa/139824/1/Paul_Irikefe_Edigbue_Thesis_Report.pdf",
         "source": {
           "id": "https://openalex.org/S4306400607",
           "display_name": "Research Publication Repository of King Fahd University of Petroleum and Minerals (King Fahd University of Petroleum and Minerals)",
@@ -47793,7 +47793,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-20T13:11:24.684918",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-07-22T00:00:00"
     },
     {
@@ -55496,8 +55496,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -56640,8 +56640,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.428600013256073,
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "score": 0.428600013256073
         }
       ],
       "study_designs": [],
@@ -73618,13 +73618,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.5475,
+      "fwci": 3.6081,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90750408,
+        "value": 0.90913454,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -77225,13 +77225,13 @@
         "currency": "USD",
         "value_usd": 2690
       },
-      "fwci": 0.3793,
+      "fwci": 0.3766,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.45229849,
+        "value": 0.45075219,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -77684,8 +77684,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -84774,8 +84774,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.7822999954223633,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.7822999954223633
         }
       ],
       "study_designs": [],
@@ -92827,7 +92827,7 @@
       "primary_topic": {
         "id": "https://openalex.org/T10271",
         "display_name": "Seismic Imaging and Inversion Techniques",
-        "score": 0.7964000105857849,
+        "score": 0.6514000296592712,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -92845,7 +92845,7 @@
         {
           "id": "https://openalex.org/T10271",
           "display_name": "Seismic Imaging and Inversion Techniques",
-          "score": 0.7964000105857849,
+          "score": 0.6514000296592712,
           "subfield": {
             "id": "https://openalex.org/subfields/1908",
             "display_name": "Geophysics"
@@ -92862,7 +92862,7 @@
         {
           "id": "https://openalex.org/T11757",
           "display_name": "Seismic Waves and Analysis",
-          "score": 0.1843000054359436,
+          "score": 0.29910001158714294,
           "subfield": {
             "id": "https://openalex.org/subfields/1908",
             "display_name": "Geophysics"
@@ -92879,7 +92879,7 @@
         {
           "id": "https://openalex.org/T13885",
           "display_name": "Geophysics and Sensor Technology",
-          "score": 0.003800000064074993,
+          "score": 0.020999999716877937,
           "subfield": {
             "id": "https://openalex.org/subfields/1908",
             "display_name": "Geophysics"
@@ -92898,22 +92898,27 @@
         {
           "id": "https://openalex.org/keywords/seismic-arrays",
           "display_name": "seismic arrays",
-          "score": 0.6840000152587891
+          "score": 0.9779999852180481
         },
         {
           "id": "https://openalex.org/keywords/topography",
           "display_name": "topography",
-          "score": 0.7450000047683716
+          "score": 0.5879999995231628
         },
         {
-          "id": "https://openalex.org/keywords/weathered-layer",
-          "display_name": "weathered layer",
-          "score": 0.5320000052452087
+          "id": "https://openalex.org/keywords/ricker-wavelet",
+          "display_name": "Ricker wavelet",
+          "score": 0.7120000123977661
         },
         {
-          "id": "https://openalex.org/keywords/seismic-data-processing",
-          "display_name": "seismic data processing",
-          "score": 0.3889999985694885
+          "id": "https://openalex.org/keywords/equal-weights",
+          "display_name": "equal weighting",
+          "score": 0.8059999942779541
+        },
+        {
+          "id": "https://openalex.org/keywords/incidence-angle",
+          "display_name": "angle of incidence",
+          "score": 0.5789999961853027
         }
       ],
       "concepts": [
@@ -93475,7 +93480,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -93520,15 +93525,15 @@
             "poland-70",
             "russia-white-list-2"
           ],
-          "host_organization": "https://openalex.org/P4310320083",
-          "host_organization_name": "IOP Publishing",
+          "host_organization": "https://openalex.org/P4310311648",
+          "host_organization_name": "Oxford University Press",
           "host_organization_lineage": [
-            "https://openalex.org/P4310320083",
-            "https://openalex.org/P4310311669"
+            "https://openalex.org/P4310311648",
+            "https://openalex.org/P4310311647"
           ],
           "host_organization_lineage_names": [
-            "IOP Publishing",
-            "Institute of Physics"
+            "Oxford University Press",
+            "University of Oxford"
           ],
           "type": "journal"
         },
@@ -93860,15 +93865,15 @@
               "poland-70",
               "russia-white-list-2"
             ],
-            "host_organization": "https://openalex.org/P4310320083",
-            "host_organization_name": "IOP Publishing",
+            "host_organization": "https://openalex.org/P4310311648",
+            "host_organization_name": "Oxford University Press",
             "host_organization_lineage": [
-              "https://openalex.org/P4310320083",
-              "https://openalex.org/P4310311669"
+              "https://openalex.org/P4310311648",
+              "https://openalex.org/P4310311647"
             ],
             "host_organization_lineage_names": [
-              "IOP Publishing",
-              "Institute of Physics"
+              "Oxford University Press",
+              "University of Oxford"
             ],
             "type": "journal"
           },
@@ -93909,15 +93914,15 @@
             "poland-70",
             "russia-white-list-2"
           ],
-          "host_organization": "https://openalex.org/P4310320083",
-          "host_organization_name": "IOP Publishing",
+          "host_organization": "https://openalex.org/P4310311648",
+          "host_organization_name": "Oxford University Press",
           "host_organization_lineage": [
-            "https://openalex.org/P4310320083",
-            "https://openalex.org/P4310311669"
+            "https://openalex.org/P4310311648",
+            "https://openalex.org/P4310311647"
           ],
           "host_organization_lineage_names": [
-            "IOP Publishing",
-            "Institute of Physics"
+            "Oxford University Press",
+            "University of Oxford"
           ],
           "type": "journal"
         },
@@ -94427,7 +94432,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -99757,13 +99762,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8611,
+      "fwci": 0.8755,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62941071,
+        "value": 0.63566028,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -100669,13 +100674,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8842,
+      "fwci": 0.8934,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64333179,
+        "value": 0.64705882,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -101278,13 +101283,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8869,
+      "fwci": 0.902,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6177814,
+        "value": 0.62454007,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -102405,8 +102410,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -103307,7 +103312,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://eprints.kfupm.edu.sa/140670/1/AMohamed_Thesis_report_Final.pdf",
-          "pdf_url": "http://eprints.kfupm.edu.sa/140670/1/AMohamed_Thesis_report_Final.pdf",
+          "pdf_url": "https://eprints.kfupm.edu.sa/140670/1/AMohamed_Thesis_report_Final.pdf",
           "source": {
             "id": "https://openalex.org/S4306400607",
             "display_name": "Research Publication Repository of King Fahd University of Petroleum and Minerals (King Fahd University of Petroleum and Minerals)",
@@ -103426,7 +103431,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-16T12:05:36.265796",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2023-11-29T00:00:00"
     },
     {
@@ -104798,13 +104803,13 @@
         "currency": "USD",
         "value_usd": 2690
       },
-      "fwci": 0.3479,
+      "fwci": 0.3464,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.37722933,
+        "value": 0.37647694,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -105237,8 +105242,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Sustainable cities and communities",
-          "score": 0.5142999887466431,
-          "id": "https://metadata.un.org/sdg/11"
+          "id": "https://metadata.un.org/sdg/11",
+          "score": 0.5142999887466431
         }
       ],
       "study_designs": [],
@@ -106122,13 +106127,13 @@
         "currency": "USD",
         "value_usd": 2690
       },
-      "fwci": 0.2642,
+      "fwci": 0.2625,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.41967786,
+        "value": 0.41833509,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -108471,13 +108476,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.0747,
+      "fwci": 0.0719,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.24298529,
+        "value": 0.24055619,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -109283,7 +109288,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://eprints.kfupm.edu.sa/139094/1/Afeez_Popoola_MS_Thesis_g201003920.pdf",
+        "oa_url": "https://eprints.kfupm.edu.sa/139094/1/Afeez_Popoola_MS_Thesis_g201003920.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -109638,7 +109643,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://eprints.kfupm.edu.sa/139094/1/Afeez_Popoola_MS_Thesis_g201003920.pdf",
-          "pdf_url": "http://eprints.kfupm.edu.sa/139094/1/Afeez_Popoola_MS_Thesis_g201003920.pdf",
+          "pdf_url": "https://eprints.kfupm.edu.sa/139094/1/Afeez_Popoola_MS_Thesis_g201003920.pdf",
           "source": {
             "id": "https://openalex.org/S4306400607",
             "display_name": "Research Publication Repository of King Fahd University of Petroleum and Minerals (King Fahd University of Petroleum and Minerals)",
@@ -109670,7 +109675,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://eprints.kfupm.edu.sa/139094/1/Afeez_Popoola_MS_Thesis_g201003920.pdf",
-        "pdf_url": "http://eprints.kfupm.edu.sa/139094/1/Afeez_Popoola_MS_Thesis_g201003920.pdf",
+        "pdf_url": "https://eprints.kfupm.edu.sa/139094/1/Afeez_Popoola_MS_Thesis_g201003920.pdf",
         "source": {
           "id": "https://openalex.org/S4306400607",
           "display_name": "Research Publication Repository of King Fahd University of Petroleum and Minerals (King Fahd University of Petroleum and Minerals)",
@@ -110015,7 +110020,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -124685,8 +124690,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Clean water and sanitation",
-          "score": 0.8999999761581421,
-          "id": "https://metadata.un.org/sdg/6"
+          "id": "https://metadata.un.org/sdg/6",
+          "score": 0.8999999761581421
         }
       ],
       "study_designs": [],
@@ -126368,8 +126373,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.5378999710083008,
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "score": 0.5378999710083008
         }
       ],
       "study_designs": [],
@@ -139553,8 +139558,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -149147,13 +149152,13 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.9786999821662903
         },
         {
           "display_name": "Affordable and clean energy",
-          "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -154759,8 +154764,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.4943999946117401,
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "score": 0.4943999946117401
         }
       ],
       "study_designs": [],
@@ -158447,8 +158452,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -160903,8 +160908,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.685699999332428,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],

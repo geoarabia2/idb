@@ -18,7 +18,7 @@
     ],
     "full_name": "Abdulaziz Abdullah al-Laboun",
     "works_count": 14,
-    "cited_by_count": 339,
+    "cited_by_count": 341,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 9,
@@ -381,7 +381,7 @@
         "year": 2020,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 8
+        "cited_by_count": 10
       },
       {
         "year": 2021,
@@ -435,7 +435,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5061320565",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5061320565",
-    "updated_date": "2026-11-25T10:29:20",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -565,10 +565,10 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3684,
+      "fwci": 1.3697,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 100,
+      "cited_by_count": 101,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0.76859504,
@@ -1093,7 +1093,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2019,
@@ -1128,7 +1128,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -1236,13 +1236,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4486,
+      "fwci": 0.4472,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 77,
+      "cited_by_count": 78,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63482801,
+        "value": 0.63462723,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1886,6 +1886,10 @@
           "cited_by_count": 1
         },
         {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
           "year": 2019,
           "cited_by_count": 1
         },
@@ -1914,7 +1918,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {

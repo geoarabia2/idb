@@ -20,7 +20,7 @@
     ],
     "full_name": "Moujahed I. Al-Husseini",
     "works_count": 86,
-    "cited_by_count": 3087,
+    "cited_by_count": 3096,
     "summary_stats": {
       "2yr_mean_citedness": 2.5,
       "h_index": 28,
@@ -238,7 +238,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000559,
+        "value": 0.0000558,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -255,7 +255,7 @@
       {
         "id": "https://openalex.org/T12639",
         "display_name": "Global Energy and Sustainability Research",
-        "value": 0.0000451,
+        "value": 0.000045,
         "subfield": {
           "id": "https://openalex.org/subfields/2105",
           "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -474,7 +474,7 @@
         "year": 2016,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 99
+        "cited_by_count": 100
       },
       {
         "year": 2017,
@@ -510,19 +510,19 @@
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 197
+        "cited_by_count": 202
       },
       {
         "year": 2023,
         "works_count": 2,
         "oa_works_count": 1,
-        "cited_by_count": 175
+        "cited_by_count": 177
       },
       {
         "year": 2024,
         "works_count": 6,
         "oa_works_count": 2,
-        "cited_by_count": 209
+        "cited_by_count": 210
       },
       {
         "year": 2025,
@@ -552,7 +552,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5081811780",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5081811780",
-    "updated_date": "2026-11-28T10:16:11",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -661,13 +661,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.8698,
+      "fwci": 7.8344,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 402,
+      "cited_by_count": 405,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97161937,
+        "value": 0.97063037,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1634,11 +1634,11 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 28
+          "cited_by_count": 29
         },
         {
           "year": 2022,
-          "cited_by_count": 29
+          "cited_by_count": 30
         },
         {
           "year": 2021,
@@ -1662,7 +1662,7 @@
         },
         {
           "year": 2016,
-          "cited_by_count": 11
+          "cited_by_count": 12
         },
         {
           "year": 2015,
@@ -1681,7 +1681,7 @@
           "cited_by_count": 10
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-07-12T00:00:00"
     },
     {
@@ -1789,13 +1789,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.3732,
+      "fwci": 3.3599,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 244,
+      "cited_by_count": 245,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89697322,
+        "value": 0.89655843,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2794,7 +2794,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 17
+          "cited_by_count": 18
         },
         {
           "year": 2021,
@@ -2837,7 +2837,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-12-05T00:00:00"
     },
     {
@@ -3067,13 +3067,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 18.9453,
+      "fwci": 18.8842,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 235,
+      "cited_by_count": 236,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99449993,
+        "value": 0.99450072,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -4264,7 +4264,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 11
+          "cited_by_count": 12
         },
         {
           "year": 2021,
@@ -4307,7 +4307,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-06-14T00:00:00"
     },
     {
@@ -8888,9 +8888,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.685699999332428
+          "score": 0.685699999332428,
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -12474,13 +12474,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4156,
+      "fwci": 0.4139,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 60,
+      "cited_by_count": 61,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.54258723,
+        "value": 0.54155209,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14104,7 +14104,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2022,
@@ -14147,7 +14147,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2017-03-16T00:00:00"
     },
     {
@@ -15793,9 +15793,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.685699999332428
+          "score": 0.685699999332428,
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -17005,9 +17005,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "score": 0.5351999998092651,
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -18755,13 +18755,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0245,
+      "fwci": 1.0196,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 68,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69593985,
+        "value": 0.69456193,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19095,11 +19095,11 @@
       ],
       "abstract_inverted_index": {
         "2": [
-          108
+          109
         ],
         "80": [
-          113,
-          233
+          114,
+          234
         ],
         "Seismic": [
           0
@@ -19119,8 +19119,8 @@
         ],
         "be": [
           5,
-          146,
-          212
+          147,
+          213
         ],
         "designed": [
           6
@@ -19131,7 +19131,7 @@
         "that": [
           8,
           45,
-          138
+          139
         ],
         "the": [
           9,
@@ -19140,15 +19140,15 @@
           46,
           77,
           85,
-          139,
-          162,
-          166,
-          187,
-          196,
-          207,
-          223,
-          240,
-          246
+          140,
+          163,
+          167,
+          188,
+          197,
+          208,
+          224,
+          241,
+          247
         ],
         "source-generated": [
           10,
@@ -19172,9 +19172,9 @@
         "is": [
           16,
           59,
-          97,
-          254,
-          267
+          98,
+          255,
+          268
         ],
         "preferentially": [
           17
@@ -19188,8 +19188,8 @@
         "P-wave": [
           20,
           67,
-          126,
-          170
+          127,
+          171
         ],
         "signal": [
           21
@@ -19200,21 +19200,22 @@
         "and": [
           23,
           30,
-          116,
-          133,
-          156,
-          191,
-          198,
-          225,
-          232,
-          242
+          117,
+          134,
+          157,
+          192,
+          199,
+          226,
+          233,
+          243
         ],
         "recording.": [
           24
         ],
         "The": [
           25,
-          110
+          94,
+          111
         ],
         "correct": [
           26
@@ -19227,16 +19228,16 @@
           36,
           51,
           79,
-          104,
-          120,
-          125,
-          131,
-          142,
-          152,
-          165,
-          186,
-          227,
-          249
+          105,
+          121,
+          126,
+          132,
+          143,
+          153,
+          166,
+          187,
+          228,
+          250
         ],
         "spatial": [
           29
@@ -19260,19 +19261,19 @@
           38,
           53,
           80,
-          114,
-          177
+          115,
+          178
         ],
         "properties": [
           39,
-          164
+          165
         ],
         "in": [
           40,
           70,
-          148,
-          150,
-          173
+          149,
+          151,
+          174
         ],
         "area.": [
           42
@@ -19282,7 +19283,7 @@
         ],
         "show": [
           44,
-          137
+          138
         ],
         "strong": [
           47
@@ -19290,18 +19291,18 @@
         "Rayleigh": [
           48,
           91,
-          153,
-          216,
-          250,
-          261
+          154,
+          217,
+          251,
+          262
         ],
         "wave": [
           49,
           92,
-          154,
-          158,
-          217,
-          262
+          155,
+          159,
+          218,
+          263
         ],
         "component": [
           50
@@ -19312,19 +19313,19 @@
         "a": [
           55,
           62,
-          117
+          118
         ],
         "wavelength": [
           56,
-          247
+          248
         ],
         "range": [
           57,
-          248
+          249
         ],
         "which": [
           58,
-          221
+          222
         ],
         "predictable": [
           60
@@ -19346,12 +19347,12 @@
         ],
         "measurements": [
           69,
-          124
+          125
         ],
         "shallow": [
           71,
-          168,
-          174
+          169,
+          175
         ],
         "upholes.": [
           72
@@ -19373,22 +19374,22 @@
         ],
         "analyses": [
           81,
-          115
+          116
         ],
         "required": [
           82
         ],
         "to": [
           83,
-          182,
-          214,
-          244,
-          257,
-          269
+          183,
+          215,
+          245,
+          258,
+          270
         ],
         "map": [
           84,
-          258
+          259
         ],
         "boundaries": [
           86
@@ -19405,301 +19406,301 @@
         "different": [
           90
         ],
-        "properties.The": [
+        "properties.": [
           93
         ],
         "case": [
-          94
-        ],
-        "history": [
           95
         ],
-        "presented": [
+        "history": [
           96
         ],
+        "presented": [
+          97
+        ],
         "for": [
-          98,
-          239
+          99,
+          240
         ],
         "northeastern": [
-          99
-        ],
-        "Saudi": [
           100
         ],
-        "Arabia,": [
+        "Saudi": [
           101
         ],
-        "an": [
+        "Arabia,": [
           102
         ],
+        "an": [
+          103
+        ],
         "area": [
-          103,
-          241
+          104,
+          242
         ],
         "roughly": [
-          105
-        ],
-        "150,000": [
           106
         ],
-        "km": [
+        "150,000": [
           107
         ],
+        "km": [
+          108
+        ],
         ".": [
-          109
+          110
         ],
         "data": [
-          111,
-          118
-        ],
-        "comprise": [
-          112
-        ],
-        "base": [
+          112,
           119
         ],
-        "over": [
-          121
+        "comprise": [
+          113
         ],
-        "10,000": [
+        "base": [
+          120
+        ],
+        "over": [
           122
         ],
-        "uphole": [
+        "10,000": [
           123
         ],
+        "uphole": [
+          124
+        ],
         "velocities,": [
-          127,
-          171
-        ],
-        "supplemented": [
-          128
-        ],
-        "by": [
-          129,
-          161,
-          194
-        ],
-        "maps": [
-          130
-        ],
-        "topography": [
-          132,
-          266
-        ],
-        "geologic": [
-          134
-        ],
-        "outcrops.": [
-          135
-        ],
-        "Examples": [
-          136
-        ],
-        "frequency-wavenumber": [
-          140
-        ],
-        "transforms": [
-          141
-        ],
-        "time-offset": [
-          143
-        ],
-        "records": [
-          144
-        ],
-        "can": [
-          145,
-          211
-        ],
-        "interpreted": [
-          147
-        ],
-        "detail": [
-          149
-        ],
-        "terms": [
-          151
-        ],
-        "dispersion": [
-          155,
-          200
-        ],
-        "air": [
-          157
-        ],
-        "coupling,": [
-          159
-        ],
-        "dictated": [
-          160
-        ],
-        "elastic": [
-          163
-        ],
-        "very": [
-          167
-        ],
-        "layers.": [
-          169
-        ],
-        "measured": [
+          128,
           172
         ],
-        "upholes": [
-          175
+        "supplemented": [
+          129
         ],
-        "at": [
-          176,
-          219
-        ],
-        "analysis": [
-          178
-        ],
-        "sites,": [
-          179
-        ],
-        "are": [
-          180,
-          237
-        ],
-        "used": [
-          181,
-          213,
-          243
-        ],
-        "form": [
-          183
-        ],
-        "initial": [
-          184,
-          208
-        ],
-        "estimates": [
-          185
-        ],
-        "corresponding": [
-          188
-        ],
-        "shear-wave": [
-          189
-        ],
-        "velocities": [
-          190,
-          210,
-          218,
-          236
-        ],
-        "subsequently": [
-          192
-        ],
-        "refined": [
-          193
-        ],
-        "matching": [
+        "by": [
+          130,
+          162,
           195
         ],
-        "observed": [
-          197
+        "maps": [
+          131
         ],
-        "predicted": [
-          199
+        "topography": [
+          133,
+          267
         ],
-        "curves.": [
+        "geologic": [
+          135
+        ],
+        "outcrops.": [
+          136
+        ],
+        "Examples": [
+          137
+        ],
+        "frequency-wavenumber": [
+          141
+        ],
+        "transforms": [
+          142
+        ],
+        "time-offset": [
+          144
+        ],
+        "records": [
+          145
+        ],
+        "can": [
+          146,
+          212
+        ],
+        "interpreted": [
+          148
+        ],
+        "detail": [
+          150
+        ],
+        "terms": [
+          152
+        ],
+        "dispersion": [
+          156,
           201
         ],
-        "Even": [
-          202
+        "air": [
+          158
         ],
-        "without": [
-          203
+        "coupling,": [
+          160
         ],
-        "this": [
-          204
+        "dictated": [
+          161
         ],
-        "refinement": [
-          205
+        "elastic": [
+          164
         ],
-        "process,": [
-          206
+        "very": [
+          168
         ],
-        "S-wave": [
-          209
+        "layers.": [
+          170
         ],
-        "estimate": [
-          215
+        "measured": [
+          173
         ],
-        "frequencies": [
+        "upholes": [
+          176
+        ],
+        "at": [
+          177,
           220
         ],
-        "typify": [
-          222
+        "analysis": [
+          179
         ],
-        "top": [
-          224
+        "sites,": [
+          180
         ],
-        "bottom": [
-          226
-        ],
-        "current": [
-          228
-        ],
-        "vibrator": [
-          229
-        ],
-        "sweeps": [
-          230
-        ],
-        "(10": [
-          231
-        ],
-        "Hz).": [
-          234
-        ],
-        "These": [
-          235
-        ],
-        "mapped": [
+        "are": [
+          181,
           238
         ],
+        "used": [
+          182,
+          214,
+          244
+        ],
+        "form": [
+          184
+        ],
+        "initial": [
+          185,
+          209
+        ],
+        "estimates": [
+          186
+        ],
+        "corresponding": [
+          189
+        ],
+        "shear-wave": [
+          190
+        ],
+        "velocities": [
+          191,
+          211,
+          219,
+          237
+        ],
+        "subsequently": [
+          193
+        ],
+        "refined": [
+          194
+        ],
+        "matching": [
+          196
+        ],
+        "observed": [
+          198
+        ],
+        "predicted": [
+          200
+        ],
+        "curves.": [
+          202
+        ],
+        "Even": [
+          203
+        ],
+        "without": [
+          204
+        ],
+        "this": [
+          205
+        ],
+        "refinement": [
+          206
+        ],
+        "process,": [
+          207
+        ],
+        "S-wave": [
+          210
+        ],
+        "estimate": [
+          216
+        ],
+        "frequencies": [
+          221
+        ],
+        "typify": [
+          223
+        ],
+        "top": [
+          225
+        ],
+        "bottom": [
+          227
+        ],
+        "current": [
+          229
+        ],
+        "vibrator": [
+          230
+        ],
+        "sweeps": [
+          231
+        ],
+        "(10": [
+          232
+        ],
+        "Hz).": [
+          235
+        ],
+        "These": [
+          236
+        ],
+        "mapped": [
+          239
+        ],
         "determine": [
-          245
+          246
         ],
         "waves.": [
-          251
-        ],
-        "An": [
           252
         ],
-        "effort": [
+        "An": [
           253
         ],
-        "also": [
-          255
+        "effort": [
+          254
         ],
-        "made": [
+        "also": [
           256
         ],
-        "regions": [
-          259
+        "made": [
+          257
         ],
-        "where": [
+        "regions": [
           260
         ],
-        "scattering": [
-          263
+        "where": [
+          261
         ],
-        "from": [
+        "scattering": [
           264
         ],
-        "surface": [
+        "from": [
           265
         ],
+        "surface": [
+          266
+        ],
         "likely": [
-          268
+          269
         ],
         "occur.": [
-          270
+          271
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2121166329",
@@ -19765,7 +19766,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -22007,7 +22008,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.5623,
+      "fwci": 4.5581,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 47,
@@ -22286,31 +22287,31 @@
       ],
       "abstract_inverted_index": {
         "6": [
-          522
+          529
         ],
         "278": [
-          579
+          586
         ],
         "304": [
-          377
+          381
         ],
         "308": [
-          244
+          246
         ],
         "309": [
-          242
+          244
         ],
         "310": [
-          188
+          189
         ],
         "311": [
-          186
+          187
         ],
         "405": [
           96
         ],
         "2004": [
-          586
+          593
         ],
         "A": [
           0
@@ -22329,21 +22330,21 @@
           63,
           85,
           115,
-          204,
-          218,
-          256,
-          279,
-          350,
-          364,
-          383,
-          479,
-          510,
-          523
+          205,
+          219,
+          258,
+          281,
+          354,
+          368,
+          387,
+          485,
+          516,
+          530
         ],
         "proposed": [
           4,
           80,
-          206
+          207
         ],
         "for": [
           5,
@@ -22362,29 +22363,29 @@
           102,
           108,
           118,
-          166,
-          180,
-          208,
-          211,
-          263,
-          290,
-          299,
-          326,
-          353,
-          418,
-          444,
-          486,
-          490,
-          502,
-          549,
-          569,
-          575
+          167,
+          181,
+          209,
+          212,
+          265,
+          292,
+          301,
+          329,
+          357,
+          423,
+          449,
+          492,
+          496,
+          508,
+          556,
+          576,
+          582
         ],
         "Arabian": [
           7,
           56,
           119,
-          167
+          168
         ],
         "Plate’s": [
           8
@@ -22405,24 +22406,24 @@
         ],
         "Aptian": [
           13,
-          163,
-          199,
-          234,
-          253,
-          275,
-          306,
-          321,
-          332,
-          347,
-          360,
-          408,
-          431,
-          449,
-          475,
-          516,
-          518,
-          521,
-          550
+          164,
+          200,
+          236,
+          255,
+          277,
+          309,
+          324,
+          336,
+          351,
+          364,
+          413,
+          436,
+          455,
+          481,
+          522,
+          525,
+          528,
+          557
         ],
         "transgressive-regressive": [
           14
@@ -22439,10 +22440,10 @@
         "which": [
           18,
           62,
-          192,
-          224,
-          288,
-          433
+          193,
+          225,
+          290,
+          438
         ],
         "calibrates": [
           19
@@ -22463,26 +22464,26 @@
           121,
           144,
           157,
-          172,
-          174,
-          187,
-          237,
-          243,
-          248,
-          316,
-          342,
-          372,
-          388,
-          441,
-          455,
-          471,
-          485,
-          495,
-          532,
-          538,
-          559,
-          561,
-          566
+          173,
+          175,
+          188,
+          239,
+          245,
+          250,
+          319,
+          346,
+          376,
+          392,
+          446,
+          461,
+          477,
+          491,
+          501,
+          539,
+          545,
+          566,
+          568,
+          573
         ],
         "attempts": [
           24
@@ -22492,19 +22493,19 @@
           28,
           138,
           153,
-          184,
-          220,
-          240,
-          310,
-          325,
-          336,
-          352,
-          391,
-          437,
-          465,
-          481,
-          540,
-          548
+          185,
+          221,
+          242,
+          313,
+          328,
+          340,
+          356,
+          395,
+          442,
+          471,
+          487,
+          547,
+          555
         ],
         "correlate": [
           26
@@ -22515,20 +22516,20 @@
         "global": [
           30,
           154,
-          221,
-          259,
-          291,
-          329,
-          356,
-          392,
-          438,
-          482,
-          553
+          222,
+          261,
+          293,
+          332,
+          360,
+          396,
+          443,
+          488,
+          560
         ],
         "sequences": [
           31,
           155,
-          463
+          469
         ],
         "in": [
           32,
@@ -22536,18 +22537,18 @@
           117,
           135,
           159,
-          231,
-          266,
-          298,
-          303,
-          367,
-          403,
-          411,
-          452,
-          501,
-          505,
-          525,
-          533
+          232,
+          268,
+          300,
+          305,
+          371,
+          407,
+          416,
+          458,
+          507,
+          511,
+          532,
+          540
         ],
         "geologic": [
           34
@@ -22565,35 +22566,38 @@
           37,
           77,
           160,
-          232,
-          304,
-          404,
-          585
+          233,
+          306,
+          408,
+          592
         ],
         "2004.": [
           38,
-          78
+          78,
+          161,
+          234,
+          307
         ],
         "The": [
           39,
           79,
           111,
-          201,
-          216,
-          270
+          202,
+          217,
+          272
         ],
         "constrained": [
           43
         ],
         "by": [
           44,
-          370
+          374
         ],
         "a": [
           45,
-          175,
-          196,
-          513
+          176,
+          197,
+          519
         ],
         "substantial": [
           46
@@ -22620,7 +22624,7 @@
         "Plate": [
           57,
           120,
-          168
+          169
         ],
         "(GeoArabia": [
           58
@@ -22636,7 +22640,7 @@
         ],
         "an": [
           64,
-          386
+          390
         ],
         "improvement": [
           65
@@ -22646,7 +22650,7 @@
         ],
         "three": [
           68,
-          461
+          467
         ],
         "radiometric": [
           69
@@ -22659,7 +22663,7 @@
         ],
         "interval": [
           75,
-          509
+          515
         ],
         "new": [
           81
@@ -22679,7 +22683,7 @@
         ],
         "that": [
           90,
-          568
+          575
         ],
         "Earth’s": [
           92
@@ -22690,30 +22694,30 @@
         "cycles": [
           94,
           127,
-          170,
-          235,
-          307,
-          333
+          171,
+          237,
+          310,
+          337
         ],
         "(ca.": [
           95,
           141,
-          189,
-          213,
-          245,
-          313,
-          339,
-          395,
-          423,
-          468,
-          543
+          190,
+          214,
+          247,
+          316,
+          343,
+          399,
+          428,
+          474,
+          550
         ],
         "ky),": [
           97
         ],
         "here": [
           98,
-          205
+          206
         ],
         "called": [
           99
@@ -22723,8 +22727,8 @@
         ],
         "are": [
           101,
-          193,
-          415
+          194,
+          420
         ],
         "best-expressed": [
           103
@@ -22740,15 +22744,15 @@
         ],
         "of": [
           107,
-          210,
-          273,
-          328,
-          355,
-          420,
-          443,
-          489,
-          552,
-          577
+          211,
+          275,
+          331,
+          359,
+          425,
+          448,
+          495,
+          559,
+          584
         ],
         "stratigraphic": [
           109
@@ -22761,30 +22765,30 @@
         ],
         "interpreted": [
           116,
-          194,
-          416,
-          511
+          195,
+          421,
+          517
         ],
         "globally": [
           122
         ],
         "as": [
           123,
-          195,
-          385,
-          417,
-          499,
-          512,
-          582
+          196,
+          389,
+          422,
+          505,
+          518,
+          589
         ],
         "follows:": [
           124
         ],
         "Late": [
           125,
-          407,
-          448,
-          515
+          412,
+          454,
+          521
         ],
         "WM3–WM7": [
           128
@@ -22794,11 +22798,11 @@
         ],
         "Wadi": [
           131,
-          368
+          372
         ],
         "Mu’aydin": [
           132,
-          369
+          373
         ],
         "type": [
           133
@@ -22811,21 +22815,21 @@
         ],
         "correspond": [
           137,
-          183,
-          239,
-          309,
-          335,
-          464
+          184,
+          241,
+          312,
+          339,
+          470
         ],
         "stratons": [
           139,
-          185,
-          241,
-          311,
-          337,
-          421,
-          466,
-          541
+          186,
+          243,
+          314,
+          341,
+          426,
+          472,
+          548
         ],
         "316–312": [
           140
@@ -22835,64 +22839,64 @@
         ],
         "Ma)": [
           143,
-          191,
-          247,
-          315,
-          341,
-          581
+          192,
+          249,
+          318,
+          345,
+          588
         ],
         "form": [
           145,
-          249,
-          317,
-          343,
-          428,
-          472
+          251,
+          320,
+          347,
+          433,
+          478
         ],
         "together": [
           146,
-          250,
-          318,
-          344,
-          458
+          252,
+          321,
+          348,
+          464
         ],
         "Sequence": [
           147,
-          251,
-          319,
-          345,
-          429,
-          473,
-          519
+          253,
+          322,
+          349,
+          434,
+          479,
+          526
         ],
         "AP": [
           148,
-          252,
-          276,
-          320,
-          346,
-          361,
-          430,
-          474,
-          520
+          254,
+          278,
+          323,
+          350,
+          365,
+          435,
+          480,
+          527
         ],
         "2.": [
           150,
-          322
+          325
         ],
         "This": [
           151,
-          255,
-          323,
-          349,
-          477,
-          508
+          257,
+          326,
+          353,
+          483,
+          514
         ],
         "correlates": [
           152,
-          324,
-          434,
-          547
+          327,
+          439,
+          554
         ],
         "Bar5": [
           156
@@ -22900,533 +22904,537 @@
         "Bar6": [
           158
         ],
-        "2004.An": [
-          161
+        "An": [
+          162
         ],
         "Early": [
-          162,
-          198
+          163,
+          199,
+          235,
+          308,
+          335
         ],
         "Hiatus": [
-          164
-        ],
-        "over": [
           165
         ],
+        "over": [
+          166
+        ],
         "(between": [
-          169
+          170
         ],
         "WM7": [
-          171
+          172
         ],
         "WM8)": [
-          173
+          174
         ],
         "coeval": [
-          176
-        ],
-        "lowstand": [
           177
         ],
+        "lowstand": [
+          178
+        ],
         "wedge": [
-          178,
-          212,
-          217
+          179,
+          213,
+          218
         ],
         "at": [
-          179,
-          207,
-          226,
-          294,
-          379,
-          574
+          180,
+          208,
+          227,
+          296,
+          383,
+          581
         ],
         "Neo-Tethyan": [
-          181
-        ],
-        "margin": [
           182
         ],
+        "margin": [
+          183
+        ],
         "125.9–125.1": [
-          190
+          191
         ],
         "short-lived": [
-          197
+          198
         ],
         "Glaciation.": [
-          200
+          201,
+          523
         ],
         "Barremian/Aptian": [
-          202
+          203
         ],
         "boundary": [
-          203,
-          402,
-          571
+          204,
+          406,
+          578
         ],
         "base": [
-          209
+          210
         ],
         "125.9": [
-          214
+          215
         ],
         "Ma).": [
-          215,
-          425,
-          545,
-          590
+          216,
+          430,
+          552,
+          597
         ],
         "correlated": [
-          219,
-          257,
-          351,
-          390,
-          480
+          220,
+          259,
+          355,
+          394,
+          486
         ],
         "sequence": [
-          222,
-          260,
-          330,
-          357,
-          439,
-          478,
-          483,
-          554
+          223,
+          262,
+          333,
+          361,
+          444,
+          484,
+          489,
+          561
         ],
         "Ap1": [
-          223
+          224
         ],
         "started": [
-          225
+          226
         ],
         "125.0": [
-          227
+          228
         ],
         "±": [
-          228,
-          588
+          229,
+          595
         ],
         "1.0": [
-          229,
-          589
+          230,
+          596
         ],
         "Ma": [
-          230,
-          297,
-          382
-        ],
-        "2004.Early": [
-          233,
-          305
+          231,
+          299,
+          386
         ],
         "WM8": [
-          236
+          238
         ],
         "WM9": [
-          238,
-          282
-        ],
-        "125.1–124.3": [
-          246
-        ],
-        "1.": [
-          254
-        ],
-        "with": [
-          258,
-          262,
-          459,
-          584
-        ],
-        "Ap2": [
-          261,
-          293
-        ],
-        "Nannoconid": [
-          264
-        ],
-        "Crisis": [
-          265
-        ],
-        "its": [
-          267
-        ],
-        "later": [
-          268
-        ],
-        "part.": [
-          269
-        ],
-        "preferred": [
-          271
-        ],
-        "position": [
-          272
-        ],
-        "lowermost": [
-          274
-        ],
-        "MFS": [
-          277,
-          292,
-          362,
-          393
-        ],
-        "K70": [
-          278
-        ],
-        "within": [
-          280
-        ],
-        "cycle": [
-          281
-        ],
-        "(mid": [
-          283
-        ],
-        "straton": [
+          240,
           284
         ],
-        "308:": [
+        "125.1–124.3": [
+          248
+        ],
+        "1.": [
+          256
+        ],
+        "with": [
+          260,
+          264,
+          465,
+          591
+        ],
+        "Ap2": [
+          263,
+          295
+        ],
+        "Nannoconid": [
+          266
+        ],
+        "Crisis": [
+          267
+        ],
+        "its": [
+          269
+        ],
+        "later": [
+          270
+        ],
+        "part.": [
+          271
+        ],
+        "preferred": [
+          273
+        ],
+        "position": [
+          274
+        ],
+        "lowermost": [
+          276
+        ],
+        "MFS": [
+          279,
+          294,
+          366,
+          397
+        ],
+        "K70": [
+          280
+        ],
+        "within": [
+          282
+        ],
+        "cycle": [
+          283
+        ],
+        "(mid": [
           285
         ],
-        "124.5": [
+        "straton": [
           286
         ],
+        "308:": [
+          287
+        ],
+        "124.5": [
+          288
+        ],
         "Ma),": [
-          287,
-          470
+          289,
+          476
         ],
         "matches": [
-          289
+          291
         ],
         "ca.": [
-          295,
-          380,
-          398
+          297,
+          384,
+          402
         ],
         "124.4": [
-          296
+          298
         ],
         "D.": [
-          300,
-          399
+          302,
+          403
         ],
         "oglanlensis": [
-          301
+          303
         ],
         "zone": [
-          302,
-          558
+          304,
+          565
         ],
         "WM10–WM12": [
-          308
+          311
         ],
         "307–305": [
-          312
+          315
         ],
         "124.3–123.1": [
-          314
+          317
         ],
         "TST": [
-          327
-        ],
-        "Ap3.Early": [
-          331
-        ],
-        "WM13–WM16": [
-          334
-        ],
-        "304–301": [
-          338
-        ],
-        "123.1–121.4": [
-          340
-        ],
-        "3.": [
-          348
-        ],
-        "HST/RST": [
-          354
+          330
         ],
         "Ap3.": [
+          334,
+          362
+        ],
+        "WM13–WM16": [
+          338
+        ],
+        "304–301": [
+          342
+        ],
+        "123.1–121.4": [
+          344
+        ],
+        "3.": [
+          352
+        ],
+        "HST/RST": [
           358
         ],
         "Lower": [
-          359
-        ],
-        "K80": [
           363
         ],
+        "K80": [
+          367
+        ],
         "variably": [
-          365
+          369
         ],
         "positioned": [
-          366
+          370
         ],
         "authors": [
-          371
-        ],
-        "not": [
-          373
-        ],
-        "resolved": [
-          374
-        ],
-        "here.": [
           375
         ],
-        "Straton": [
-          376,
-          578
+        "not": [
+          377
         ],
-        "(WM13)": [
+        "resolved": [
           378
         ],
+        "here.": [
+          379
+        ],
+        "Straton": [
+          380,
+          585
+        ],
+        "(WM13)": [
+          382
+        ],
         "122.9": [
-          381
+          385
         ],
         "predicted": [
-          384
+          388
         ],
         "MFI": [
-          387
+          391
         ],
         "possibly": [
-          389,
-          460
+          393,
+          466
         ],
         "Ap3": [
-          394
+          398
         ],
         "123.0": [
-          396
-        ],
-        "Ma,": [
-          397
-        ],
-        "weissi/D.": [
           400
         ],
-        "deshayesi": [
+        "Ma,": [
           401
         ],
-        "2004).Eight": [
+        "weissi/D.": [
+          404
+        ],
+        "deshayesi": [
           405
         ],
+        "2004).": [
+          409
+        ],
+        "Eight": [
+          410
+        ],
         "early": [
-          406
+          411
         ],
         "clinoforms,": [
-          409,
-          450
-        ],
-        "defined": [
-          410,
-          524
-        ],
-        "subsurface": [
-          412,
-          453,
-          526
-        ],
-        "Abu": [
-          413,
+          414,
           456
         ],
-        "Dhabi,": [
-          414,
-          457
+        "defined": [
+          415,
+          531
         ],
-        "expression": [
-          419
+        "subsurface": [
+          417,
+          459,
+          533
         ],
-        "300–293": [
-          422
-        ],
-        "121.4–118.2": [
-          424
-        ],
-        "Together": [
-          426
-        ],
-        "these": [
-          427
-        ],
-        "4,": [
-          432
-        ],
-        "almost": [
-          435
-        ],
-        "precisely": [
-          436
-        ],
-        "Ap4": [
-          440
-        ],
-        "most": [
-          442
-        ],
-        "E.": [
-          445,
-          491
-        ],
-        "subnodosocostatum": [
-          446
-        ],
-        "zone.Nine": [
-          447
-        ],
-        "recognized": [
-          451
-        ],
-        "Oman": [
-          454
-        ],
-        "unresolved": [
+        "Abu": [
+          418,
           462
         ],
-        "292–281": [
-          467
+        "Dhabi,": [
+          419,
+          463
         ],
-        "118.2–113.3": [
-          469
+        "expression": [
+          424
         ],
-        "5.": [
-          476
+        "300–293": [
+          427
         ],
-        "Ap5": [
-          484
+        "121.4–118.2": [
+          429
         ],
-        "uppermost": [
-          487
+        "Together": [
+          431
         ],
-        "part": [
-          488,
-          551
+        "these": [
+          432
         ],
-        "subnodosocostatum,": [
-          492
+        "4,": [
+          437
         ],
-        "P.": [
-          493
+        "almost": [
+          440
         ],
-        "melchioris": [
-          494
+        "precisely": [
+          441
         ],
-        "N.": [
-          496
+        "Ap4": [
+          445
         ],
-        "nolani": [
+        "most": [
+          447
+        ],
+        "E.": [
+          450,
           497
         ],
-        "zones,": [
+        "subnodosocostatum": [
+          451
+        ],
+        "zone.": [
+          452
+        ],
+        "Nine": [
+          453
+        ],
+        "recognized": [
+          457
+        ],
+        "Oman": [
+          460
+        ],
+        "unresolved": [
+          468
+        ],
+        "292–281": [
+          473
+        ],
+        "118.2–113.3": [
+          475
+        ],
+        "5.": [
+          482
+        ],
+        "Ap5": [
+          490
+        ],
+        "uppermost": [
+          493
+        ],
+        "part": [
+          494,
+          558
+        ],
+        "subnodosocostatum,": [
           498
         ],
-        "dated": [
+        "P.": [
+          499
+        ],
+        "melchioris": [
           500
         ],
-        "Kazhdumi": [
+        "N.": [
+          502
+        ],
+        "nolani": [
           503
         ],
-        "Basin": [
+        "zones,": [
           504
         ],
+        "dated": [
+          506
+        ],
+        "Kazhdumi": [
+          509
+        ],
+        "Basin": [
+          510
+        ],
         "southwest": [
-          506,
-          534
+          512,
+          541
         ],
         "Iran.": [
-          507
+          513
         ],
         "long-lasting": [
-          514
+          520
         ],
-        "Glaciation.Uppermost": [
-          517
+        "Uppermost": [
+          524
         ],
         "Qatar": [
-          527
+          534
         ],
         "(lower": [
-          528
-        ],
-        "Nahr": [
-          529
-        ],
-        "Umr": [
-          530
-        ],
-        "Formation)": [
-          531,
-          537
-        ],
-        "Iran": [
           535
         ],
-        "(Kazhdumi": [
+        "Nahr": [
           536
         ],
-        "corresponds": [
-          539
+        "Umr": [
+          537
         ],
-        "280–278": [
-          542
-        ],
-        "113.3–112.1": [
+        "Formation)": [
+          538,
           544
         ],
-        "It": [
+        "Iran": [
+          542
+        ],
+        "(Kazhdumi": [
+          543
+        ],
+        "corresponds": [
           546
         ],
+        "280–278": [
+          549
+        ],
+        "113.3–112.1": [
+          551
+        ],
+        "It": [
+          553
+        ],
         "Ap6,": [
-          555
-        ],
-        "H.": [
-          556
-        ],
-        "jacobi": [
-          557
-        ],
-        "Jacob": [
-          560
-        ],
-        "Killian": [
           562
         ],
-        "oceanic": [
+        "H.": [
           563
         ],
-        "anoxic": [
+        "jacobi": [
           564
         ],
-        "events,": [
-          565
-        ],
-        "implies": [
+        "Jacob": [
           567
         ],
-        "Aptian/Albian": [
+        "Killian": [
+          569
+        ],
+        "oceanic": [
           570
         ],
-        "probably": [
+        "anoxic": [
+          571
+        ],
+        "events,": [
           572
         ],
+        "implies": [
+          574
+        ],
+        "Aptian/Albian": [
+          577
+        ],
+        "probably": [
+          579
+        ],
         "occurs": [
-          573
-        ],
-        "top": [
-          576
-        ],
-        "(112.1": [
           580
         ],
-        "consistent": [
+        "top": [
           583
         ],
-        "(112.0": [
+        "(112.1": [
           587
+        ],
+        "consistent": [
+          590
+        ],
+        "(112.0": [
+          594
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3158958244",
@@ -23492,7 +23500,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2021-05-10T00:00:00"
     },
     {
@@ -26591,13 +26599,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.9759,
+      "fwci": 4.9588,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 41,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94791667,
+        "value": 0.94583333,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -26806,17 +26814,17 @@
       ],
       "abstract_inverted_index": {
         "1": [
-          320
+          321
         ],
         "2": [
-          342
+          343
         ],
         "3": [
-          344,
-          398
+          345,
+          399
         ],
         "98": [
-          299
+          300
         ],
         "100": [
           93
@@ -26843,12 +26851,12 @@
           188,
           205,
           222,
-          246,
-          270,
-          355,
-          363,
-          372,
-          392
+          247,
+          271,
+          356,
+          364,
+          373,
+          393
         ],
         "western": [
           2
@@ -26869,12 +26877,12 @@
           170,
           187,
           215,
-          251,
-          284,
-          302,
-          354,
-          365,
-          395
+          252,
+          285,
+          303,
+          355,
+          366,
+          396
         ],
         "Haushi-Huqf": [
           6
@@ -26887,8 +26895,8 @@
           120,
           183,
           204,
-          256,
-          371
+          257,
+          372
         ],
         "Oman,": [
           9
@@ -26908,8 +26916,8 @@
         "consists": [
           14,
           99,
-          250,
-          301
+          251,
+          302
         ],
         "(from": [
           16
@@ -26921,9 +26929,9 @@
           18,
           108,
           126,
-          316,
-          334,
-          360
+          317,
+          335,
+          361
         ],
         "youngest):": [
           19
@@ -26947,8 +26955,8 @@
           46,
           66,
           224,
-          386,
-          409
+          387,
+          410
         ],
         "Al": [
           25,
@@ -26967,7 +26975,7 @@
         "marine": [
           29,
           67,
-          272
+          273
         ],
         "Lower": [
           30,
@@ -26980,7 +26988,7 @@
           161,
           189,
           196,
-          247
+          248
         ],
         "Formation": [
           33,
@@ -26990,9 +26998,9 @@
           132,
           162,
           197,
-          238,
-          296,
-          374
+          239,
+          297,
+          375
         ],
         "(=": [
           34,
@@ -27002,10 +27010,10 @@
           36,
           48,
           54,
-          237,
-          263,
-          313,
-          366
+          238,
+          264,
+          314,
+          367
         ],
         "Member": [
           37
@@ -27035,29 +27043,29 @@
           145,
           180,
           219,
-          249,
-          253,
-          258,
-          275,
-          343,
-          380,
-          412
+          250,
+          254,
+          259,
+          276,
+          344,
+          381,
+          413
         ],
         "Middle": [
           45,
           51,
           65,
-          385,
-          408
+          386,
+          409
         ],
         "redefined": [
           47,
-          236
+          237
         ],
         "members": [
           55,
-          305,
-          341
+          306,
+          342
         ],
         "(4)": [
           60
@@ -27066,7 +27074,7 @@
           61,
           73,
           137,
-          351
+          352
         ],
         "part": [
           62,
@@ -27075,13 +27083,13 @@
         "Khuff": [
           68,
           78,
-          273,
-          295,
-          318,
-          340,
-          356,
-          373,
-          396
+          274,
+          296,
+          319,
+          341,
+          357,
+          374,
+          397
         ],
         "Formation.": [
           69
@@ -27091,10 +27099,11 @@
           87,
           129,
           195,
-          293,
-          310,
-          350,
-          404
+          236,
+          294,
+          311,
+          351,
+          405
         ],
         "overlies": [
           72
@@ -27109,9 +27118,9 @@
           80,
           91,
           227,
-          281,
-          289,
-          358
+          282,
+          290,
+          359
         ],
         "truncated": [
           81
@@ -27140,8 +27149,8 @@
         ],
         "ft)": [
           96,
-          242,
-          300
+          243,
+          301
         ],
         "thick,": [
           97
@@ -27152,22 +27161,22 @@
           127,
           175,
           191,
-          277,
-          285,
-          326,
-          331,
-          335,
-          346,
-          384,
-          400,
-          407
+          278,
+          286,
+          327,
+          332,
+          336,
+          347,
+          385,
+          401,
+          408
         ],
         "diamictite,": [
           104
         ],
         "sandstone": [
           105,
-          254
+          255
         ],
         "enclosing": [
           106
@@ -27207,10 +27216,10 @@
         ],
         "from": [
           122,
-          307,
-          312,
-          325,
-          391
+          308,
+          313,
+          326,
+          392
         ],
         "few": [
           124
@@ -27249,7 +27258,7 @@
         "m,": [
           141,
           151,
-          298
+          299
         ],
         "33-59": [
           142
@@ -27319,8 +27328,8 @@
         "age.": [
           177,
           194,
-          388,
-          403
+          389,
+          404
         ],
         "Brachiopod,": [
           178
@@ -27339,13 +27348,13 @@
         ],
         "indicate": [
           190,
-          383,
-          406
+          384,
+          407
         ],
         "late": [
           192,
           216,
-          401
+          402
         ],
         "Sakmarian": [
           193,
@@ -27353,7 +27362,7 @@
         ],
         "contains": [
           198,
-          276
+          277
         ],
         "(5": [
           199
@@ -27363,15 +27372,15 @@
         ],
         "above": [
           201,
-          245
+          246
         ],
         "its": [
           202
         ],
         "base": [
           203,
-          308,
-          364
+          309,
+          365
         ],
         "type": [
           206
@@ -27402,7 +27411,7 @@
         ],
         "age,": [
           218,
-          287
+          288
         ],
         "based": [
           220
@@ -27424,7 +27433,7 @@
         ],
         "at": [
           229,
-          362
+          363
         ],
         "Ma": [
           232
@@ -27432,256 +27441,256 @@
         "(previously": [
           233
         ],
-        "Ma).The": [
+        "Ma).": [
           235
         ],
         "(70-100": [
-          239
-        ],
-        "m;": [
           240
         ],
-        "230-328": [
+        "m;": [
           241
         ],
+        "230-328": [
+          242
+        ],
         "lies": [
-          243,
-          267
-        ],
-        "unconformably": [
-          244
-        ],
-        "Formation,": [
-          248
-        ],
-        "shale": [
-          252
-        ],
-        "deposited": [
-          255
-        ],
-        "floodplain": [
-          257
-        ],
-        "ephemeral": [
-          259
-        ],
-        "shallow-lake": [
-          260
-        ],
-        "environments.": [
-          261
-        ],
-        "Uppermost": [
-          262
-        ],
-        "‘estuarine’": [
-          264
-        ],
-        "subunit": [
-          265,
-          314,
-          367
-        ],
-        "B": [
-          266,
-          315
-        ],
-        "conformably": [
+          244,
           268
         ],
-        "below": [
-          269
+        "unconformably": [
+          245
         ],
-        "first": [
-          271
+        "Formation,": [
+          249
         ],
-        "deposits,": [
-          274
+        "shale": [
+          253
         ],
-        "rich": [
-          278
+        "deposited": [
+          256
         ],
-        "macroflora": [
-          279
+        "floodplain": [
+          258
         ],
-        "that": [
-          280
+        "ephemeral": [
+          260
         ],
-        "not": [
-          282
+        "shallow-lake": [
+          261
         ],
-        "diagnostic": [
-          283
+        "environments.": [
+          262
         ],
-        "precise": [
-          286
+        "Uppermost": [
+          263
         ],
-        "but": [
-          288
+        "‘estuarine’": [
+          265
         ],
-        "considered": [
-          290
-        ],
-        "?Roadian-?early": [
-          291
-        ],
-        "Wordian.": [
-          292
-        ],
-        "incomplete": [
-          294
-        ],
-        "(30": [
-          297
-        ],
-        "three": [
-          303
-        ],
-        "informal": [
-          304
-        ],
-        "(1-3": [
-          306
-        ],
-        "up).": [
-          309
-        ],
-        "transition": [
-          311
-        ],
-        "lowermost": [
-          317
-        ],
-        "member": [
-          319,
-          397
-        ],
-        "represents": [
-          321
-        ],
-        "an": [
-          322
-        ],
-        "environmental": [
-          323
-        ],
-        "change": [
-          324
-        ],
-        "distal": [
-          327
-        ],
-        "fluviatile/estuarine": [
-          328
-        ],
-        "system": [
-          329
-        ],
-        "bordering": [
-          330
-        ],
-        "coastal": [
-          332
-        ],
-        "plain,": [
-          333
-        ],
-        "clastic": [
-          336
-        ],
-        "transgressive": [
-          337
-        ],
-        "shoal/barrier": [
-          338
-        ],
-        "environment.": [
-          339,
-          349
-        ],
-        "reflect": [
-          345
-        ],
-        "carbonate": [
-          347
-        ],
-        "shelf": [
-          348
-        ],
-        "sequence": [
-          352
-        ],
-        "boundary": [
-          353
-        ],
-        "transgression": [
-          357
-        ],
-        "interpreted": [
-          359
-        ],
-        "be": [
-          361
-        ],
-        "B.": [
+        "subunit": [
+          266,
+          315,
           368
         ],
-        "Marine": [
+        "B": [
+          267,
+          316
+        ],
+        "conformably": [
+          269
+        ],
+        "below": [
+          270
+        ],
+        "first": [
+          272
+        ],
+        "deposits,": [
+          275
+        ],
+        "rich": [
+          279
+        ],
+        "macroflora": [
+          280
+        ],
+        "that": [
+          281
+        ],
+        "not": [
+          283
+        ],
+        "diagnostic": [
+          284
+        ],
+        "precise": [
+          287
+        ],
+        "but": [
+          289
+        ],
+        "considered": [
+          291
+        ],
+        "?Roadian-?early": [
+          292
+        ],
+        "Wordian.": [
+          293
+        ],
+        "incomplete": [
+          295
+        ],
+        "(30": [
+          298
+        ],
+        "three": [
+          304
+        ],
+        "informal": [
+          305
+        ],
+        "(1-3": [
+          307
+        ],
+        "up).": [
+          310
+        ],
+        "transition": [
+          312
+        ],
+        "lowermost": [
+          318
+        ],
+        "member": [
+          320,
+          398
+        ],
+        "represents": [
+          322
+        ],
+        "an": [
+          323
+        ],
+        "environmental": [
+          324
+        ],
+        "change": [
+          325
+        ],
+        "distal": [
+          328
+        ],
+        "fluviatile/estuarine": [
+          329
+        ],
+        "system": [
+          330
+        ],
+        "bordering": [
+          331
+        ],
+        "coastal": [
+          333
+        ],
+        "plain,": [
+          334
+        ],
+        "clastic": [
+          337
+        ],
+        "transgressive": [
+          338
+        ],
+        "shoal/barrier": [
+          339
+        ],
+        "environment.": [
+          340,
+          350
+        ],
+        "reflect": [
+          346
+        ],
+        "carbonate": [
+          348
+        ],
+        "shelf": [
+          349
+        ],
+        "sequence": [
+          353
+        ],
+        "boundary": [
+          354
+        ],
+        "transgression": [
+          358
+        ],
+        "interpreted": [
+          360
+        ],
+        "be": [
+          362
+        ],
+        "B.": [
           369
         ],
+        "Marine": [
+          370
+        ],
         "fauna": [
-          370,
-          390
+          371,
+          391
         ],
         "includes": [
-          375
-        ],
-        "cephalopods,": [
           376
         ],
-        "brachiopods,": [
+        "cephalopods,": [
           377
         ],
-        "conodonts,": [
+        "brachiopods,": [
           378
         ],
-        "ostracods": [
+        "conodonts,": [
           379
         ],
-        "bivalves,": [
-          381
+        "ostracods": [
+          380
         ],
-        "which": [
+        "bivalves,": [
           382
         ],
+        "which": [
+          383
+        ],
         "Wordian": [
-          387,
-          402
+          388,
+          403
         ],
         "Conodont": [
-          389
+          390
         ],
         "uppermost": [
-          393
-        ],
-        "levels": [
           394
         ],
+        "levels": [
+          395
+        ],
         "suggests": [
-          399
+          400
         ],
         "foraminifera": [
-          405
+          406
         ],
         "age": [
-          410
-        ],
-        "(Wordian": [
           411
         ],
+        "(Wordian": [
+          412
+        ],
         "Capitanian).": [
-          413
+          414
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3157716230",
@@ -27719,7 +27728,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2021-05-10T00:00:00"
     },
     {
@@ -29599,13 +29608,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.956,
+      "fwci": 1.9515,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 31,
+      "cited_by_count": 32,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82761733,
+        "value": 0.82743063,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -29913,131 +29922,132 @@
           16
         ],
         "2": [
-          51,
-          124,
-          151
+          53,
+          127,
+          155
         ],
         "3": [
-          223
+          229
         ],
         "4": [
-          313
+          321
         ],
         "11": [
-          52,
-          125,
-          152
+          54,
+          128,
+          156
         ],
         "50": [
-          449,
-          500
+          462,
+          515
         ],
         "The": [
-          0
+          0,
+          267
         ],
         "Jurassic": [
           1,
-          69
+          71
         ],
         "Period": [
           2
         ],
         "in": [
           3,
-          58,
-          92,
-          105,
-          172,
-          236,
-          272,
-          283,
-          384,
-          407,
-          475
+          60,
+          94,
+          108,
+          176,
+          242,
+          279,
+          290,
+          395,
+          419,
+          489
         ],
         "Saudi": [
           4,
-          93,
-          101,
-          243
+          95,
+          104,
+          249
         ],
         "Arabia": [
           5,
-          94,
-          102
+          96,
+          105
         ],
         "is": [
           6,
-          126,
-          153,
-          208,
+          129,
+          157,
           214,
-          387,
-          510
+          220,
+          398,
+          526
         ],
         "represented": [
           7
         ],
         "by": [
           8,
-          140,
-          389,
-          458,
-          512
+          143,
+          400,
+          471,
+          528
         ],
         "the": [
           9,
           12,
-          31,
-          35,
-          59,
-          79,
-          82,
-          97,
-          114,
+          32,
+          37,
+          61,
+          81,
+          84,
+          100,
           117,
-          136,
-          143,
-          158,
-          194,
-          198,
-          201,
-          205,
-          233,
-          237,
-          284,
-          287,
-          293,
-          408
+          120,
+          139,
+          147,
+          162,
+          199,
+          203,
+          207,
+          211,
+          239,
+          243,
+          291,
+          295,
+          301,
+          420
         ],
         "deposition": [
           10
         ],
         "of": [
           11,
-          99,
-          116,
-          135,
-          157,
-          175,
-          197,
-          264,
-          289,
-          312,
-          357,
-          493,
-          517
+          102,
+          119,
+          138,
+          161,
+          179,
+          202,
+          271,
+          297,
+          320,
+          366,
+          508,
+          533
         ],
         "Shaqra": [
           13,
-          227
+          233
         ],
         "Group": [
           14
         ],
         "(Figure": [
           15,
-          165
+          169
         ],
         "after": [
           17
@@ -30049,18 +30059,18 @@
           19,
           22,
           26,
-          75,
-          111,
-          229,
-          303
+          77,
+          114,
+          235,
+          311
         ],
         "al.,": [
           20,
           23,
           27,
-          76,
-          112,
-          304
+          78,
+          115,
+          312
         ],
         "2001;Powers": [
           21
@@ -30071,941 +30081,962 @@
         "1968;Manivit": [
           25
         ],
-        "1990).This": [
+        "1990).": [
           28
         ],
-        "group": [
-          29
+        "This": [
+          29,
+          195,
+          387,
+          524
         ],
-        "includes": [
+        "group": [
           30
         ],
+        "includes": [
+          31
+        ],
         "prolific": [
-          32
+          33
         ],
         "Arab": [
-          33,
-          161
+          34,
+          165
         ],
-        "reservoirs.In": [
-          34
+        "reservoirs.": [
+          35
+        ],
+        "In": [
+          36,
+          99,
+          294
         ],
         "Arabian": [
-          36
-        ],
-        "Orbital": [
-          37
-        ],
-        "Stratigraphy": [
           38
         ],
-        "(AROS)": [
+        "Orbital": [
           39
         ],
-        "framework,": [
+        "Stratigraphy": [
           40
         ],
-        "Al-Husseini": [
+        "(AROS)": [
           41
         ],
-        "and": [
-          42,
-          85,
-          95,
-          108,
-          162,
-          167,
-          188,
-          213,
-          254,
-          297,
-          307,
-          328,
-          344,
-          351,
-          371,
-          374,
-          386,
-          403,
-          424,
-          428,
-          443,
-          472,
-          490
+        "framework,": [
+          42
         ],
-        "Matthews": [
+        "Al-Husseini": [
           43
         ],
-        "(2005)": [
-          44
+        "and": [
+          44,
+          87,
+          97,
+          111,
+          166,
+          171,
+          192,
+          219,
+          260,
+          305,
+          315,
+          336,
+          353,
+          360,
+          381,
+          384,
+          397,
+          415,
+          436,
+          440,
+          456,
+          486,
+          505
         ],
-        "correlated": [
+        "Matthews": [
           45
         ],
-        "model": [
+        "(2005)": [
           46
         ],
+        "correlated": [
+          47
+        ],
+        "model": [
+          48
+        ],
         "second-order": [
-          47,
-          147
+          49,
+          151
         ],
         "sequence": [
-          48,
-          149,
-          220
+          50,
+          153,
+          226
         ],
         "boundary": [
-          49,
-          80,
-          221
+          51,
+          82,
+          227
         ],
         "SB": [
-          50,
-          123
+          52,
+          126
         ],
         "(predicted": [
-          53
+          55
         ],
         "at": [
-          54
+          56
         ],
         "c.": [
-          55,
-          182
-        ],
-        "159.7": [
-          56,
-          183
-        ],
-        "Ma": [
           57,
           186
         ],
-        "early": [
-          60
-        ],
-        "Oxfordian": [
-          61
-        ],
-        "Stage;": [
-          62
-        ],
-        "i.e": [
-          63
-        ],
-        "younger": [
-          64
-        ],
-        "than": [
-          65
-        ],
-        "Oxfordian/Callovian": [
-          66
-        ],
-        "=": [
-          67,
-          70
-        ],
-        "Late/Middle": [
-          68
-        ],
-        "161.2±": [
-          71
-        ],
-        "4.0": [
-          72
-        ],
-        "Ma;": [
-          73
-        ],
-        "Gradstein": [
-          74
-        ],
-        "2004)": [
-          77
-        ],
-        "to": [
-          78,
-          155,
-          168,
-          184,
-          336,
-          359,
-          417,
-          453
-        ],
-        "between": [
-          81
-        ],
-        "Hanifa": [
-          83,
-          141,
-          199,
-          225,
-          234
-        ],
-        "Formation": [
-          84,
-          235
-        ],
-        "underlying": [
-          86
-        ],
-        "Tuwaiq": [
-          87,
-          137
-        ],
-        "Mountain": [
-          88,
-          138
-        ],
-        "Limestone": [
-          89
-        ],
-        "(denoted": [
-          90
-        ],
-        "Hanifa/Tuwaiq)": [
-          91
-        ],
-        "Oman.In": [
-          96
-        ],
-        "subsurface": [
-          98
-        ],
-        "eastern": [
-          100
-        ],
-        "(C.D.": [
-          103
-        ],
-        "Redmond,": [
-          104
-        ],
-        "Powers,": [
-          106
-        ],
-        "1968)": [
-          107,
-          212
-        ],
-        "Oman": [
-          109
-        ],
-        "(Rousseau": [
-          110
-        ],
-        "2005;2006),": [
-          113
-        ],
-        "signature": [
-          115
-        ],
-        "maximum": [
-          118
-        ],
-        "sea-level": [
-          119
-        ],
-        "drop": [
-          120
-        ],
-        "associated": [
-          121
-        ],
-        "with": [
-          122,
-          275,
-          341,
-          352,
-          421,
-          504
-        ],
-        "manifested": [
-          127
-        ],
-        "as": [
-          128,
-          217
-        ],
-        "a": [
-          129,
-          173,
-          218,
-          265,
-          276,
-          390,
-          513
-        ],
-        "regional": [
-          130
-        ],
-        "unconformity": [
-          131
-        ],
-        "that": [
-          132
-        ],
-        "involved": [
-          133
-        ],
-        "erosion": [
-          134
-        ],
-        "followed": [
-          139
-        ],
-        "onlap.Above": [
-          142
-        ],
-        "Hanifa/Tuwaiq": [
-          144,
-          203
-        ],
-        "Boundary,": [
-          145,
-          204
-        ],
-        "orbital": [
-          146
-        ],
-        "depositional": [
-          148
-        ],
-        "DS": [
-          150
-        ],
-        "interpreted": [
-          154,
-          216
-        ],
-        "consist": [
-          156
-        ],
-        "Hanifa,": [
-          159
-        ],
-        "Jubaila,": [
-          160
-        ],
-        "Hith": [
-          163
-        ],
-        "formations": [
-          164
-        ],
-        "1),": [
-          166
-        ],
-        "have": [
-          169
-        ],
-        "been": [
-          170
-        ],
-        "deposited": [
-          171
-        ],
-        "period": [
-          174
-        ],
-        "about": [
-          176
-        ],
-        "14.58": [
-          177
-        ],
-        "million": [
-          178
-        ],
-        "years": [
-          179
-        ],
-        "(my)": [
-          180
-        ],
-        "from": [
-          181
-        ],
-        "145.1": [
-          185
-        ],
-        "(Al-Husseini": [
+        "159.7": [
+          58,
           187
         ],
-        "Matthews,": [
-          189
-        ],
-        "2005).This": [
+        "Ma": [
+          59,
           190
         ],
-        "note": [
-          191
+        "early": [
+          62
         ],
-        "focuses": [
-          192
+        "Oxfordian": [
+          63
         ],
-        "on": [
-          193
+        "Stage;": [
+          64
         ],
-        "stratigraphic": [
-          195
+        "i.e": [
+          65
         ],
-        "architecture": [
-          196
+        "younger": [
+          66
         ],
-        "Formation.Unlike": [
-          200
+        "than": [
+          67
         ],
-        "erosional": [
-          202
+        "Oxfordian/Callovian": [
+          68
         ],
-        "Jubaila/Hanifa": [
-          206
+        "=": [
+          69,
+          72
         ],
-        "Boundary": [
-          207
+        "Late/Middle": [
+          70
         ],
-        "apparently": [
-          209
+        "161.2±": [
+          73
         ],
-        "conformable": [
-          210
+        "4.0": [
+          74
         ],
-        "(Powers,": [
-          211
+        "Ma;": [
+          75
         ],
-        "here": [
-          215
+        "Gradstein": [
+          76
         ],
-        "third-order": [
-          219
+        "2004)": [
+          79
         ],
-        "(SB": [
-          222
-        ],
-        ").": [
-          224
-        ],
-        "Formation,": [
-          226
-        ],
-        "GroupVaslet": [
-          228
-        ],
-        "al.": [
-          230
-        ],
-        "(1983)": [
-          231
-        ],
-        "divided": [
-          232
-        ],
-        "Wadi": [
-          238
-        ],
-        "ar": [
-          239
-        ],
-        "Rayn": [
-          240
-        ],
-        "quadrangle,": [
-          241
-        ],
-        "central": [
-          242
-        ],
-        "Arabia,": [
-          244
-        ],
-        "into": [
-          245
-        ],
-        "two": [
-          246
-        ],
-        "formal": [
-          247
-        ],
-        "members:": [
-          248
-        ],
-        "Hawtah": [
-          249,
-          285,
-          294,
-          317
-        ],
-        "Member": [
-          250,
-          257
-        ],
-        "(52.5": [
-          251
-        ],
-        "m": [
-          252,
-          259,
-          383
-        ],
-        "thick)": [
-          253
-        ],
-        "overlying": [
-          255
-        ],
-        "Ulayyah": [
-          256,
-          262,
-          298,
-          411
-        ],
-        "(53": [
-          258
-        ],
-        "thick).The": [
-          260
-        ],
-        "basal": [
-          261
-        ],
-        "consists": [
-          263,
-          311
-        ],
-        "4.5": [
-          266
-        ],
-        "m-thick": [
-          267
-        ],
-        "bioclastic": [
-          268,
-          330,
-          343,
-          361,
-          373,
-          398,
-          427,
-          455,
-          465
-        ],
-        "coral": [
-          269
-        ],
-        "limestone": [
-          270,
-          327,
-          339,
-          370,
-          399,
-          406,
-          420,
-          439,
-          456,
-          507
-        ],
-        "(rich": [
-          271
-        ],
-        "echinoderm": [
-          273
-        ],
-        "debris)": [
-          274
-        ],
-        "carbonate-pebble": [
-          277
-        ],
-        "conglomeratic": [
-          278
-        ],
-        "base": [
-          279
-        ],
-        "filling": [
-          280
-        ],
-        "channels": [
-          281
-        ],
-        "cut": [
-          282
-        ],
-        "Member.In": [
-          286
-        ],
-        "outcrops": [
-          288
-        ],
-        "Ar": [
-          290
-        ],
-        "Riyad": [
-          291
-        ],
-        "quadrangle": [
-          292
-        ],
-        "(57": [
-          295
-        ],
-        "m)": [
-          296,
-          300,
-          321,
-          334,
-          366,
-          394,
-          415,
-          436,
-          463,
-          486
-        ],
-        "(68": [
-          299
-        ],
-        "members": [
-          301
-        ],
-        "(Vaslet": [
-          302
-        ],
-        "1991;": [
-          305
-        ],
-        "Mattner": [
-          306
-        ],
-        "Al-Husseini,": [
-          308
-        ],
-        "2002)": [
-          309
-        ],
-        "each": [
-          310
-        ],
-        "units": [
-          314
-        ],
-        "(from": [
-          315
-        ],
-        "base-up):": [
-          316
-        ],
-        "MemberUnit": [
-          318,
-          412
-        ],
-        "1:": [
-          319,
-          413
-        ],
-        "(15": [
-          320,
-          414,
-          435
-        ],
-        "Yellow": [
-          322,
-          416
-        ],
-        "fossiliferous": [
-          323
-        ],
-        "(brachiopods,": [
-          324
-        ],
-        "bivalves)": [
-          325
-        ],
-        "clayey": [
-          326,
-          338,
-          369,
-          396,
-          419,
-          506
-        ],
-        "beige": [
-          329,
-          358
-        ],
-        "limestone.Unit": [
-          331,
-          363
-        ],
-        "2:": [
-          332,
-          434
-        ],
-        "(22": [
-          333
-        ],
-        "Yellowish": [
-          335,
-          395
-        ],
-        "gray": [
-          337,
-          404,
-          418,
-          454
-        ],
-        "interspersed": [
-          340,
-          503
-        ],
-        "ocher": [
-          342,
-          360,
-          372,
-          426,
-          480,
-          518
-        ],
-        "pelletoidal": [
+        "to": [
+          80,
+          159,
+          172,
+          188,
           345,
           368,
           429,
+          466
+        ],
+        "between": [
+          83
+        ],
+        "Hanifa": [
+          85,
+          144,
+          204,
+          231,
+          240
+        ],
+        "Formation": [
+          86,
+          241
+        ],
+        "underlying": [
+          88
+        ],
+        "Tuwaiq": [
+          89,
+          140
+        ],
+        "Mountain": [
+          90,
+          141
+        ],
+        "Limestone": [
+          91
+        ],
+        "(denoted": [
+          92
+        ],
+        "Hanifa/Tuwaiq)": [
+          93
+        ],
+        "Oman.": [
+          98
+        ],
+        "subsurface": [
+          101
+        ],
+        "eastern": [
+          103
+        ],
+        "(C.D.": [
+          106
+        ],
+        "Redmond,": [
+          107
+        ],
+        "Powers,": [
+          109
+        ],
+        "1968)": [
+          110,
+          218
+        ],
+        "Oman": [
+          112
+        ],
+        "(Rousseau": [
+          113
+        ],
+        "2005;2006),": [
+          116
+        ],
+        "signature": [
+          118
+        ],
+        "maximum": [
+          121
+        ],
+        "sea-level": [
+          122
+        ],
+        "drop": [
+          123
+        ],
+        "associated": [
+          124
+        ],
+        "with": [
+          125,
+          282,
+          350,
+          361,
+          433,
           519
         ],
-        "calcarenite": [
-          346,
-          430,
-          496
+        "manifested": [
+          130
         ],
-        "containing": [
-          347,
-          400,
-          440,
-          469
+        "as": [
+          131,
+          223
         ],
-        "rare": [
-          348,
-          401
+        "a": [
+          132,
+          177,
+          224,
+          272,
+          283,
+          401,
+          529
         ],
-        "silicified": [
-          349,
-          422,
-          441,
-          470
+        "regional": [
+          133
         ],
-        "stromatoporoids": [
-          350
+        "unconformity": [
+          134
         ],
-        "three": [
-          353
+        "that": [
+          135
         ],
-        "massive": [
-          354,
-          446,
-          466,
-          498,
-          514
+        "involved": [
+          136
         ],
-        "meter-thick": [
-          355,
-          515
+        "erosion": [
+          137
         ],
-        "beds": [
-          356,
-          448,
-          499
+        "followed": [
+          142
         ],
-        "cherty": [
-          362
+        "onlap.": [
+          145
         ],
-        "3:": [
-          364,
-          461
+        "Above": [
+          146
         ],
-        "(10": [
-          365,
-          393
+        "Hanifa/Tuwaiq": [
+          148,
+          209
         ],
-        "Cream": [
-          367,
-          437,
-          464
+        "Boundary,": [
+          149,
+          210
         ],
-        "intraclastic": [
-          375,
-          482
+        "orbital": [
+          150
         ],
-        "calcarenite.This": [
-          376
+        "depositional": [
+          152
         ],
-        "assemblage": [
-          377,
-          509
+        "DS": [
+          154
         ],
-        "has": [
-          378
+        "interpreted": [
+          158,
+          222
         ],
-        "yielded": [
-          379
+        "consist": [
+          160
         ],
-        "large": [
-          380
+        "Hanifa,": [
+          163
         ],
-        "nautili": [
-          381
+        "Jubaila,": [
+          164
         ],
-        "(1": [
-          382
+        "Hith": [
+          167
         ],
-        "diameter)": [
-          385
+        "formations": [
+          168
         ],
-        "capped": [
-          388,
-          511
+        "1),": [
+          170
         ],
-        "hardground.Unit": [
-          391
+        "have": [
+          173
         ],
-        "4:": [
-          392,
-          484
+        "been": [
+          174
         ],
-        "limestone,": [
-          397,
-          468
+        "deposited": [
+          175
         ],
-        "ammonites,": [
-          402
+        "period": [
+          178
         ],
-        "bioturbated": [
-          405
+        "about": [
+          180
         ],
-        "upper": [
-          409
+        "14.58": [
+          181
         ],
-        "part.": [
-          410
+        "million": [
+          182
         ],
-        "corals": [
-          423,
-          442,
-          471
+        "years": [
+          183
         ],
-        "stromatoporoids;": [
-          425
+        "(my)": [
+          184
         ],
-        "showing": [
-          431
+        "from": [
+          185
         ],
-        "hummocky": [
-          432
+        "145.1": [
+          189
         ],
-        "stratification.Unit": [
-          433
+        "(Al-Husseini": [
+          191
         ],
-        "reef": [
-          438,
-          467
+        "Matthews,": [
+          193
         ],
-        "stromatoporoids,": [
-          444,
-          473
+        "2005).": [
+          194
         ],
-        "forming": [
-          445,
-          497
+        "note": [
+          196
         ],
-        "biostromal": [
-          447
+        "focuses": [
+          197
         ],
-        "cm": [
-          450,
-          501
+        "on": [
+          198
         ],
-        "thick;": [
-          451
+        "stratigraphic": [
+          200
         ],
-        "yellow": [
-          452
+        "architecture": [
+          201
         ],
-        "interrupted": [
-          457
+        "Formation.": [
+          205
         ],
-        "several": [
-          459
+        "Unlike": [
+          206
         ],
-        "hard-grounds.Unit": [
-          460
+        "erosional": [
+          208
         ],
-        "(15.5": [
-          462
+        "Jubaila/Hanifa": [
+          212
         ],
-        "either": [
-          474
+        "Boundary": [
+          213
         ],
-        "growing": [
-          476
+        "apparently": [
+          215
         ],
-        "position": [
-          477
+        "conformable": [
+          216
         ],
-        "or": [
-          478
+        "(Powers,": [
+          217
         ],
-        "broken;": [
+        "here": [
+          221
+        ],
+        "third-order": [
+          225
+        ],
+        "(SB": [
+          228
+        ],
+        ").": [
+          230
+        ],
+        "Formation,": [
+          232
+        ],
+        "GroupVaslet": [
+          234
+        ],
+        "al.": [
+          236
+        ],
+        "(1983)": [
+          237
+        ],
+        "divided": [
+          238
+        ],
+        "Wadi": [
+          244
+        ],
+        "ar": [
+          245
+        ],
+        "Rayn": [
+          246
+        ],
+        "quadrangle,": [
+          247
+        ],
+        "central": [
+          248
+        ],
+        "Arabia,": [
+          250
+        ],
+        "into": [
+          251
+        ],
+        "two": [
+          252
+        ],
+        "formal": [
+          253
+        ],
+        "members:": [
+          254
+        ],
+        "Hawtah": [
+          255,
+          292,
+          302,
+          325
+        ],
+        "Member": [
+          256,
+          263
+        ],
+        "(52.5": [
+          257
+        ],
+        "m": [
+          258,
+          265,
+          394
+        ],
+        "thick)": [
+          259
+        ],
+        "overlying": [
+          261
+        ],
+        "Ulayyah": [
+          262,
+          269,
+          306,
+          423
+        ],
+        "(53": [
+          264
+        ],
+        "thick).": [
+          266
+        ],
+        "basal": [
+          268
+        ],
+        "consists": [
+          270,
+          319
+        ],
+        "4.5": [
+          273
+        ],
+        "m-thick": [
+          274
+        ],
+        "bioclastic": [
+          275,
+          338,
+          352,
+          370,
+          383,
+          410,
+          439,
+          468,
           479
         ],
-        "oncolitic": [
-          481
+        "coral": [
+          276
         ],
-        "calcarenite.Unit": [
+        "limestone": [
+          277,
+          335,
+          348,
+          380,
+          411,
+          418,
+          432,
+          452,
+          469,
+          522
+        ],
+        "(rich": [
+          278
+        ],
+        "echinoderm": [
+          280
+        ],
+        "debris)": [
+          281
+        ],
+        "carbonate-pebble": [
+          284
+        ],
+        "conglomeratic": [
+          285
+        ],
+        "base": [
+          286
+        ],
+        "filling": [
+          287
+        ],
+        "channels": [
+          288
+        ],
+        "cut": [
+          289
+        ],
+        "Member.": [
+          293
+        ],
+        "outcrops": [
+          296
+        ],
+        "Ar": [
+          298
+        ],
+        "Riyad": [
+          299
+        ],
+        "quadrangle": [
+          300
+        ],
+        "(57": [
+          303
+        ],
+        "m)": [
+          304,
+          308,
+          329,
+          343,
+          376,
+          406,
+          427,
+          449,
+          477,
+          501
+        ],
+        "(68": [
+          307
+        ],
+        "members": [
+          309
+        ],
+        "(Vaslet": [
+          310
+        ],
+        "1991;": [
+          313
+        ],
+        "Mattner": [
+          314
+        ],
+        "Al-Husseini,": [
+          316
+        ],
+        "2002)": [
+          317
+        ],
+        "each": [
+          318
+        ],
+        "units": [
+          322
+        ],
+        "(from": [
+          323
+        ],
+        "base-up):": [
+          324
+        ],
+        "MemberUnit": [
+          326,
+          424
+        ],
+        "1:": [
+          327,
+          425
+        ],
+        "(15": [
+          328,
+          426,
+          448
+        ],
+        "Yellow": [
+          330,
+          428
+        ],
+        "fossiliferous": [
+          331
+        ],
+        "(brachiopods,": [
+          332
+        ],
+        "bivalves)": [
+          333
+        ],
+        "clayey": [
+          334,
+          347,
+          379,
+          408,
+          431,
+          521
+        ],
+        "beige": [
+          337,
+          367
+        ],
+        "limestone.": [
+          339,
+          372
+        ],
+        "Unit": [
+          340,
+          373,
+          403,
+          446,
+          474,
+          498
+        ],
+        "2:": [
+          341,
+          447
+        ],
+        "(22": [
+          342
+        ],
+        "Yellowish": [
+          344,
+          407
+        ],
+        "gray": [
+          346,
+          416,
+          430,
+          467
+        ],
+        "interspersed": [
+          349,
+          518
+        ],
+        "ocher": [
+          351,
+          369,
+          382,
+          438,
+          494,
+          534
+        ],
+        "pelletoidal": [
+          354,
+          378,
+          441,
+          535
+        ],
+        "calcarenite": [
+          355,
+          442,
+          511
+        ],
+        "containing": [
+          356,
+          412,
+          453,
           483
         ],
-        "(22.5": [
-          485
+        "rare": [
+          357,
+          413
         ],
-        "Ocher": [
-          487
+        "silicified": [
+          358,
+          434,
+          454,
+          484
         ],
-        "pelletoidal,": [
-          488
+        "stromatoporoids": [
+          359
         ],
-        "bioclastic,": [
-          489
+        "three": [
+          362
         ],
-        "lithoclastic": [
-          491
+        "massive": [
+          363,
+          459,
+          480,
+          513,
+          530
         ],
-        "(reworking": [
-          492
+        "meter-thick": [
+          364,
+          531
         ],
-        "mudstone": [
-          494
+        "beds": [
+          365,
+          461,
+          514
         ],
-        "pebbles)": [
-          495
+        "cherty": [
+          371
         ],
-        "thick,": [
-          502
+        "3:": [
+          374,
+          475
         ],
-        "cream": [
-          505
+        "(10": [
+          375,
+          405
         ],
-        "(mudstone).This": [
-          508
+        "Cream": [
+          377,
+          450,
+          478
         ],
-        "bed": [
-          516
-        ],
-        "cross-bedded": [
-          520
+        "intraclastic": [
+          385,
+          496
         ],
         "calcarenite.": [
-          521
+          386,
+          497,
+          537
+        ],
+        "assemblage": [
+          388,
+          525
+        ],
+        "has": [
+          389
+        ],
+        "yielded": [
+          390
+        ],
+        "large": [
+          391
+        ],
+        "nautili": [
+          392
+        ],
+        "(1": [
+          393
+        ],
+        "diameter)": [
+          396
+        ],
+        "capped": [
+          399,
+          527
+        ],
+        "hardground.": [
+          402
+        ],
+        "4:": [
+          404,
+          499
+        ],
+        "limestone,": [
+          409,
+          482
+        ],
+        "ammonites,": [
+          414
+        ],
+        "bioturbated": [
+          417
+        ],
+        "upper": [
+          421
+        ],
+        "part.": [
+          422
+        ],
+        "corals": [
+          435,
+          455,
+          485
+        ],
+        "stromatoporoids;": [
+          437
+        ],
+        "showing": [
+          443
+        ],
+        "hummocky": [
+          444
+        ],
+        "stratification.": [
+          445
+        ],
+        "reef": [
+          451,
+          481
+        ],
+        "stromatoporoids,": [
+          457,
+          487
+        ],
+        "forming": [
+          458,
+          512
+        ],
+        "biostromal": [
+          460
+        ],
+        "cm": [
+          463,
+          516
+        ],
+        "thick;": [
+          464
+        ],
+        "yellow": [
+          465
+        ],
+        "interrupted": [
+          470
+        ],
+        "several": [
+          472
+        ],
+        "hard-grounds.": [
+          473
+        ],
+        "(15.5": [
+          476
+        ],
+        "either": [
+          488
+        ],
+        "growing": [
+          490
+        ],
+        "position": [
+          491
+        ],
+        "or": [
+          492
+        ],
+        "broken;": [
+          493
+        ],
+        "oncolitic": [
+          495
+        ],
+        "(22.5": [
+          500
+        ],
+        "Ocher": [
+          502
+        ],
+        "pelletoidal,": [
+          503
+        ],
+        "bioclastic,": [
+          504
+        ],
+        "lithoclastic": [
+          506
+        ],
+        "(reworking": [
+          507
+        ],
+        "mudstone": [
+          509
+        ],
+        "pebbles)": [
+          510
+        ],
+        "thick,": [
+          517
+        ],
+        "cream": [
+          520
+        ],
+        "(mudstone).": [
+          523
+        ],
+        "bed": [
+          532
+        ],
+        "cross-bedded": [
+          536
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2946023000",
@@ -31028,7 +31059,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 7
+          "cited_by_count": 8
         },
         {
           "year": 2020,
@@ -31051,7 +31082,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-16T12:05:36.265796",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-05-29T00:00:00"
     },
     {
@@ -31566,9 +31597,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "score": 0.5351999998092651,
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -35926,11 +35957,12 @@
       ],
       "abstract_inverted_index": {
         "120": [
-          165
+          166
         ],
         "The": [
           0,
-          20
+          20,
+          184
         ],
         "Rub'": [
           1
@@ -35943,9 +35975,9 @@
         ],
         "with": [
           4,
-          100,
-          196,
-          221
+          101,
+          198,
+          223
         ],
         "its": [
           5
@@ -35959,8 +35991,8 @@
           30,
           58,
           64,
-          97,
-          207
+          98,
+          209
         ],
         "massive": [
           8
@@ -35969,11 +36001,11 @@
           9,
           27,
           37,
-          96
+          97
         ],
         "dunes": [
           10,
-          191
+          193
         ],
         "presents": [
           11
@@ -35992,11 +36024,11 @@
         ],
         "for": [
           17,
-          94
+          95
         ],
         "reflection": [
           18,
-          219
+          221
         ],
         "prospecting.": [
           19
@@ -36012,12 +36044,12 @@
           25,
           34,
           54,
-          83,
-          130,
-          141,
-          151,
-          180,
-          216
+          84,
+          131,
+          142,
+          152,
+          181,
+          218
         ],
         "repose": [
           24
@@ -36031,25 +36063,25 @@
           52,
           56,
           75,
-          95,
-          104,
-          113,
-          118,
-          122,
-          134,
-          139,
-          142,
-          160,
-          171,
-          186,
-          190,
-          197,
-          214,
-          225
+          96,
+          105,
+          114,
+          119,
+          123,
+          135,
+          140,
+          143,
+          161,
+          172,
+          188,
+          192,
+          199,
+          216,
+          227
         ],
         "dune": [
           28,
-          84
+          85
         ],
         "faces": [
           29
@@ -36059,7 +36091,7 @@
         ],
         "velocity": [
           33,
-          93
+          94
         ],
         "air-filled": [
           36
@@ -36077,10 +36109,10 @@
           41,
           50,
           70,
-          111,
-          138,
-          158,
-          166
+          112,
+          139,
+          159,
+          167
         ],
         "reflected": [
           43
@@ -36091,15 +36123,15 @@
         "In": [
           45,
           74,
-          168
+          169
         ],
         "dunes,": [
           47,
-          127
+          128
         ],
         "in": [
           48,
-          213
+          215
         ],
         "order": [
           49
@@ -36124,34 +36156,34 @@
         ],
         "small": [
           61,
-          105,
-          131
+          106,
+          132
         ],
         "dynamite": [
           62,
-          152
+          153
         ],
         "source": [
           63
         ],
         "receiver": [
           65,
-          162
+          163
         ],
         "arrays": [
           66,
           79,
-          106,
-          115,
-          132,
-          163
+          107,
+          116,
+          133,
+          164
         ],
         "are": [
           67,
           80,
-          87,
-          107,
-          192
+          88,
+          108,
+          194
         ],
         "each": [
           68
@@ -36161,8 +36193,8 @@
         ],
         "a": [
           71,
-          148,
-          178
+          149,
+          179
         ],
         "single": [
           72
@@ -36172,265 +36204,268 @@
         ],
         "flat": [
           76,
-          119
+          120
         ],
         "sabkhas,": [
           77
         ],
         "larger": [
           78,
-          114
+          115
         ],
-        "maintained.After": [
+        "maintained.": [
           81
         ],
-        "application": [
+        "After": [
           82
         ],
-        "statics": [
-          85
+        "application": [
+          83
         ],
-        "(which": [
+        "statics": [
           86
         ],
-        "derived": [
-          88
+        "(which": [
+          87
         ],
-        "initially": [
+        "derived": [
           89
         ],
+        "initially": [
+          90
+        ],
         "from": [
-          90,
-          164,
-          185
+          91,
+          165,
+          187
         ],
         "an": [
-          91
-        ],
-        "average": [
           92
         ],
+        "average": [
+          93
+        ],
         "then": [
-          98,
-          193
+          99,
+          195
         ],
         "refined": [
-          99
+          100
         ],
         "residual": [
-          101
-        ],
-        "refraction": [
           102
         ],
-        "statics),": [
+        "refraction": [
           103
         ],
+        "statics),": [
+          104
+        ],
         "summed": [
-          108
+          109
         ],
         "so": [
-          109,
-          156
-        ],
-        "as": [
           110,
           157
         ],
+        "as": [
+          111,
+          158
+        ],
         "simulate": [
-          112
+          113
         ],
         "used": [
-          116
+          117
         ],
         "on": [
-          117,
-          189
+          118,
+          191
         ],
         "sabkhas.": [
-          120
-        ],
-        "When": [
           121
         ],
+        "When": [
+          122
+        ],
         "terrain": [
-          123
+          124
         ],
         "is": [
-          124,
-          154,
-          175
+          125,
+          155,
+          176
         ],
         "dominated": [
-          125
-        ],
-        "by": [
           126
         ],
-        "increased": [
-          128
+        "by": [
+          127
         ],
-        "use": [
+        "increased": [
           129
         ],
+        "use": [
+          130
+        ],
         "reduces": [
-          133
+          134
         ],
         "maximum": [
-          135
+          136
         ],
         "spread": [
-          136,
-          173
-        ],
-        "length": [
           137,
           174
         ],
+        "length": [
+          138,
+          175
+        ],
         "detriment": [
-          140
+          141
         ],
         "deeper": [
-          143
-        ],
-        "reflections.": [
           144
         ],
-        "Where": [
+        "reflections.": [
           145
         ],
+        "Where": [
+          146
+        ],
         "this": [
-          146,
-          169
-        ],
-        "occurs,": [
-          147
-        ],
-        "second": [
-          149
-        ],
-        "set": [
-          150
-        ],
-        "patterns": [
-          153
-        ],
-        "fired": [
-          155
-        ],
-        "increase": [
-          159
-        ],
-        "effective": [
-          161
-        ],
-        "240.": [
-          167
-        ],
-        "manner": [
+          147,
           170
         ],
+        "occurs,": [
+          148
+        ],
+        "second": [
+          150
+        ],
+        "set": [
+          151
+        ],
+        "patterns": [
+          154
+        ],
+        "fired": [
+          156
+        ],
+        "increase": [
+          160
+        ],
+        "effective": [
+          162
+        ],
+        "240.": [
+          168
+        ],
+        "manner": [
+          171
+        ],
         "simulated": [
-          172
+          173
         ],
         "maintained": [
-          176
-        ],
-        "at": [
           177
         ],
+        "at": [
+          178
+        ],
         "minimum": [
-          179
+          180
         ],
         "12,000": [
-          181
-        ],
-        "ft.The": [
           182
         ],
-        "traces": [
+        "ft.": [
           183
         ],
+        "traces": [
+          185
+        ],
         "resulting": [
-          184
+          186
         ],
         "array": [
-          187
+          189
         ],
         "simulation": [
-          188
+          190
         ],
         "gathered,": [
-          194
+          196
         ],
         "along": [
-          195
+          197
         ],
         "sabkha": [
-          198
-        ],
-        "traces,": [
-          199
-        ],
-        "into": [
           200
         ],
-        "mixed": [
+        "traces,": [
           201
         ],
-        "fold": [
+        "into": [
           202
         ],
-        "common-depth": [
+        "mixed": [
           203
         ],
-        "point": [
+        "fold": [
           204
         ],
-        "(CDP)": [
+        "common-depth": [
           205
         ],
-        "gathers": [
+        "point": [
           206
         ],
-        "processed": [
+        "(CDP)": [
+          207
+        ],
+        "gathers": [
           208
         ],
-        "conventionally.": [
-          209
-        ],
-        "This": [
+        "processed": [
           210
         ],
-        "technique": [
+        "conventionally.": [
           211
         ],
-        "results": [
+        "This": [
           212
         ],
-        "recording": [
-          215
+        "technique": [
+          213
         ],
-        "high-quality,": [
+        "results": [
+          214
+        ],
+        "recording": [
           217
         ],
-        "broadband": [
-          218
+        "high-quality,": [
+          219
         ],
-        "profiles": [
+        "broadband": [
           220
         ],
-        "improved": [
+        "profiles": [
           222
         ],
-        "continuity": [
-          223
-        ],
-        "beneath": [
+        "improved": [
           224
         ],
-        "dunes.": [
+        "continuity": [
+          225
+        ],
+        "beneath": [
           226
+        ],
+        "dunes.": [
+          228
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1988880858",
@@ -36492,7 +36527,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -36929,9 +36964,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.46149998903274536
+          "score": 0.46149998903274536,
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -40281,6 +40316,1380 @@
       "created_date": "2019-09-12T00:00:00"
     },
     {
+      "id": "https://openalex.org/W2202216454",
+      "doi": "https://doi.org/10.2113/geoarabia170117",
+      "title": "Late Oligocene–Early Miocene Nukhul Sequence, Gulf of Suez and Red Sea",
+      "display_name": "Late Oligocene–Early Miocene Nukhul Sequence, Gulf of Suez and Red Sea",
+      "alternate_titles": [],
+      "publication_year": 2012,
+      "publication_date": "2012-01-01",
+      "ids": {
+        "openalex": "https://openalex.org/W2202216454",
+        "doi": "https://doi.org/10.2113/geoarabia170117",
+        "mag": "2202216454"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.2113/geoarabia170117",
+        "doi": "https://doi.org/10.2113/geoarabia170117",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.2113/geoarabia170117",
+        "pdf_url": "https://pubs.geoscienceworld.org/geoarabia/article-pdf/17/1/17/5445753/al-husseini.pdf",
+        "source": {
+          "id": "https://openalex.org/S189311251",
+          "display_name": "GeoArabia",
+          "issn_l": "1025-6059",
+          "issn": [
+            "1025-6059"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "jufo-1",
+            "norway-1"
+          ],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": "cc-by-nc",
+        "license_id": "https://openalex.org/licenses/cc-by-nc",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "GeoArabia",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2202216454"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://pubs.geoscienceworld.org/geoarabia/article-pdf/17/1/17/5445753/al-husseini.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5081811780",
+            "display_name": "Moujahed I. Al-Husseini",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0002-1087-5882",
+            "observed_orcids": [
+              "https://orcid.org/0009-0002-1087-5882"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Moujahed I. Al-Husseini",
+          "raw_affiliation_strings": [
+            "Gulf of Suez Gulf of Aqaba"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Gulf of Suez Gulf of Aqaba",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5081811780"
+      ],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 2.1847,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 24,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.84449191,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 86,
+        "max": 97
+      },
+      "biblio": {
+        "volume": "17",
+        "issue": "1",
+        "first_page": "17",
+        "last_page": "44"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10965",
+        "display_name": "Geological formations and processes",
+        "score": 0.6601999998092651,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1904",
+          "display_name": "Earth-Surface Processes"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.6601999998092651,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13177",
+          "display_name": "Geological and Geophysical Studies",
+          "score": 0.30640000104904175,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0.01940000057220459,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/late-oligocene-early-miocene",
+          "display_name": "Late Oligocene–Early Miocene",
+          "score": 0.859000027179718
+        },
+        {
+          "id": "https://openalex.org/keywords/gulf-of-suez",
+          "display_name": "Gulf of Suez",
+          "score": 0.8629999756813049
+        },
+        {
+          "id": "https://openalex.org/keywords/depositional-sequences",
+          "display_name": "depositional sequences",
+          "score": 0.7590000033378601
+        },
+        {
+          "id": "https://openalex.org/keywords/salt-diapirs",
+          "display_name": "salt diapirs",
+          "score": 0.5529999732971191
+        },
+        {
+          "id": "https://openalex.org/keywords/transgressive-regressive-cycles",
+          "display_name": "transgressive-regressive cycles",
+          "score": 0.7390000224113464
+        },
+        {
+          "id": "https://openalex.org/keywords/strontium-isotope-dating",
+          "display_name": "strontium isotope dating",
+          "score": 0.6650000214576721
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.9101400375366211
+        },
+        {
+          "id": "https://openalex.org/C166839181",
+          "wikidata": "https://www.wikidata.org/wiki/Q192810",
+          "display_name": "Graben",
+          "level": 3,
+          "score": 0.8189297914505005
+        },
+        {
+          "id": "https://openalex.org/C92927620",
+          "wikidata": "https://www.wikidata.org/wiki/Q184053",
+          "display_name": "Marl",
+          "level": 3,
+          "score": 0.7269519567489624
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.6979411840438843
+        },
+        {
+          "id": "https://openalex.org/C77271252",
+          "wikidata": "https://www.wikidata.org/wiki/Q301920",
+          "display_name": "Marine transgression",
+          "level": 3,
+          "score": 0.6797944903373718
+        },
+        {
+          "id": "https://openalex.org/C191735495",
+          "wikidata": "https://www.wikidata.org/wiki/Q876798",
+          "display_name": "Unconformity",
+          "level": 3,
+          "score": 0.6763926148414612
+        },
+        {
+          "id": "https://openalex.org/C146588470",
+          "wikidata": "https://www.wikidata.org/wiki/Q742139",
+          "display_name": "Facies",
+          "level": 3,
+          "score": 0.633604884147644
+        },
+        {
+          "id": "https://openalex.org/C126753816",
+          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
+          "display_name": "Sedimentary depositional environment",
+          "level": 3,
+          "score": 0.6030005216598511
+        },
+        {
+          "id": "https://openalex.org/C122792734",
+          "wikidata": "https://www.wikidata.org/wiki/Q6538759",
+          "display_name": "Lithology",
+          "level": 2,
+          "score": 0.5528653264045715
+        },
+        {
+          "id": "https://openalex.org/C50682988",
+          "wikidata": "https://www.wikidata.org/wiki/Q473935",
+          "display_name": "Rift",
+          "level": 3,
+          "score": 0.5030788779258728
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.4957455098628998
+        },
+        {
+          "id": "https://openalex.org/C138170599",
+          "wikidata": "https://www.wikidata.org/wiki/Q612133",
+          "display_name": "Clastic rock",
+          "level": 3,
+          "score": 0.47494056820869446
+        },
+        {
+          "id": "https://openalex.org/C112959462",
+          "wikidata": "https://www.wikidata.org/wiki/Q1434465",
+          "display_name": "Fluvial",
+          "level": 3,
+          "score": 0.4593098759651184
+        },
+        {
+          "id": "https://openalex.org/C106804226",
+          "wikidata": "https://www.wikidata.org/wiki/Q191704",
+          "display_name": "Conglomerate",
+          "level": 3,
+          "score": 0.4497140645980835
+        },
+        {
+          "id": "https://openalex.org/C32552466",
+          "wikidata": "https://www.wikidata.org/wiki/Q465088",
+          "display_name": "Alluvial fan",
+          "level": 3,
+          "score": 0.4198061227798462
+        },
+        {
+          "id": "https://openalex.org/C2778112365",
+          "wikidata": "https://www.wikidata.org/wiki/Q3511065",
+          "display_name": "Sequence (biology)",
+          "level": 2,
+          "score": 0.41102731227874756
+        },
+        {
+          "id": "https://openalex.org/C41440632",
+          "wikidata": "https://www.wikidata.org/wiki/Q516553",
+          "display_name": "Arenite",
+          "level": 4,
+          "score": 0.4103997051715851
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.30258607864379883
+        },
+        {
+          "id": "https://openalex.org/C86803240",
+          "wikidata": "https://www.wikidata.org/wiki/Q420",
+          "display_name": "Biology",
+          "level": 0,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C54355233",
+          "wikidata": "https://www.wikidata.org/wiki/Q7162",
+          "display_name": "Genetics",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.2113/geoarabia170117",
+          "doi": "https://doi.org/10.2113/geoarabia170117",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.2113/geoarabia170117",
+          "pdf_url": "https://pubs.geoscienceworld.org/geoarabia/article-pdf/17/1/17/5445753/al-husseini.pdf",
+          "source": {
+            "id": "https://openalex.org/S189311251",
+            "display_name": "GeoArabia",
+            "issn_l": "1025-6059",
+            "issn": [
+              "1025-6059"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "jufo-1",
+              "norway-1"
+            ],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": "cc-by-nc",
+          "license_id": "https://openalex.org/licenses/cc-by-nc",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "GeoArabia",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.2113/geoarabia170117",
+        "doi": "https://doi.org/10.2113/geoarabia170117",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.2113/geoarabia170117",
+        "pdf_url": "https://pubs.geoscienceworld.org/geoarabia/article-pdf/17/1/17/5445753/al-husseini.pdf",
+        "source": {
+          "id": "https://openalex.org/S189311251",
+          "display_name": "GeoArabia",
+          "issn_l": "1025-6059",
+          "issn": [
+            "1025-6059"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "jufo-1",
+            "norway-1"
+          ],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": "cc-by-nc",
+        "license_id": "https://openalex.org/licenses/cc-by-nc",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "GeoArabia",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320324706",
+          "display_name": "Saudi Aramco",
+          "ror": "https://ror.org/03ypap427"
+        }
+      ],
+      "has_content": {
+        "grobid_xml": true,
+        "pdf": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W2202216454.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W2202216454.grobid-xml"
+      },
+      "referenced_works_count": 40,
+      "referenced_works": [
+        "https://openalex.org/W62718268",
+        "https://openalex.org/W113080698",
+        "https://openalex.org/W134648490",
+        "https://openalex.org/W182273409",
+        "https://openalex.org/W1580287752",
+        "https://openalex.org/W1969031280",
+        "https://openalex.org/W1978905410",
+        "https://openalex.org/W1985428716",
+        "https://openalex.org/W1990480626",
+        "https://openalex.org/W2016857075",
+        "https://openalex.org/W2018383784",
+        "https://openalex.org/W2022568017",
+        "https://openalex.org/W2031120211",
+        "https://openalex.org/W2058339838",
+        "https://openalex.org/W2071984317",
+        "https://openalex.org/W2094040404",
+        "https://openalex.org/W2118008506",
+        "https://openalex.org/W2122379499",
+        "https://openalex.org/W2129571186",
+        "https://openalex.org/W2130950244",
+        "https://openalex.org/W2133968137",
+        "https://openalex.org/W2135715440",
+        "https://openalex.org/W2152241636",
+        "https://openalex.org/W2184414675",
+        "https://openalex.org/W2510114225",
+        "https://openalex.org/W2605707177",
+        "https://openalex.org/W2891538667",
+        "https://openalex.org/W2922003475",
+        "https://openalex.org/W2932696668",
+        "https://openalex.org/W2955710534",
+        "https://openalex.org/W3004842663",
+        "https://openalex.org/W3040764450",
+        "https://openalex.org/W3120523555",
+        "https://openalex.org/W3123620808",
+        "https://openalex.org/W3123652700",
+        "https://openalex.org/W3209962557",
+        "https://openalex.org/W4408127541",
+        "https://openalex.org/W6724522589",
+        "https://openalex.org/W6726525935",
+        "https://openalex.org/W6727760441"
+      ],
+      "related_works": [
+        "https://openalex.org/W1592203033",
+        "https://openalex.org/W2103762845",
+        "https://openalex.org/W2112026912",
+        "https://openalex.org/W2528742502",
+        "https://openalex.org/W2753384522",
+        "https://openalex.org/W4391649026",
+        "https://openalex.org/W4394612905",
+        "https://openalex.org/W2135715440",
+        "https://openalex.org/W4296640569"
+      ],
+      "abstract_inverted_index": {
+        "1": [
+          319
+        ],
+        "5": [
+          338
+        ],
+        "10": [
+          321,
+          336,
+          363
+        ],
+        "60": [
+          232
+        ],
+        "900": [
+          169
+        ],
+        "Egypt’s": [
+          0
+        ],
+        "Late": [
+          1
+        ],
+        "Oligocene–Early": [
+          2
+        ],
+        "Miocene": [
+          3
+        ],
+        "Nukhul": [
+          4,
+          71,
+          140,
+          155,
+          189,
+          277,
+          297,
+          304,
+          317,
+          334
+        ],
+        "Formation": [
+          5,
+          141,
+          278,
+          298
+        ],
+        "was": [
+          6,
+          55
+        ],
+        "deposited": [
+          7
+        ],
+        "during": [
+          8
+        ],
+        "the": [
+          9,
+          14,
+          26,
+          41,
+          61,
+          66,
+          70,
+          73,
+          80,
+          88,
+          117,
+          139,
+          162,
+          178,
+          183,
+          187,
+          235,
+          257,
+          282,
+          293,
+          303,
+          309,
+          345,
+          350,
+          356,
+          359,
+          369,
+          375
+        ],
+        "earliest": [
+          10
+        ],
+        "geological": [
+          11
+        ],
+        "evolution": [
+          12
+        ],
+        "of": [
+          13,
+          16,
+          43,
+          65,
+          69,
+          99,
+          116,
+          138,
+          181,
+          195,
+          199,
+          211,
+          237,
+          250,
+          316,
+          344,
+          358,
+          374
+        ],
+        "Gulf": [
+          15,
+          42,
+          180,
+          236
+        ],
+        "Suez": [
+          17,
+          44,
+          81,
+          182
+        ],
+        "and": [
+          18,
+          38,
+          45,
+          132,
+          206,
+          216,
+          290,
+          306,
+          349,
+          378,
+          388
+        ],
+        "Red": [
+          19,
+          47,
+          90,
+          258
+        ],
+        "Sea": [
+          20,
+          259
+        ],
+        "Rift": [
+          21,
+          82
+        ],
+        "System.": [
+          22
+        ],
+        "In": [
+          23,
+          177,
+          191
+        ],
+        "this": [
+          24,
+          93
+        ],
+        "paper": [
+          25
+        ],
+        "formation": [
+          27
+        ],
+        "is": [
+          28,
+          109,
+          207,
+          265,
+          279,
+          299
+        ],
+        "cast": [
+          29
+        ],
+        "as": [
+          30,
+          121,
+          223,
+          302,
+          367
+        ],
+        "a": [
+          31,
+          84,
+          97,
+          143
+        ],
+        "depositional": [
+          32
+        ],
+        "sequence": [
+          33
+        ],
+        "based": [
+          34
+        ],
+        "on": [
+          35,
+          256
+        ],
+        "published": [
+          36
+        ],
+        "sections,": [
+          37
+        ],
+        "correlated": [
+          39,
+          229
+        ],
+        "across": [
+          40,
+          230
+        ],
+        "northern": [
+          46
+        ],
+        "Sea.": [
+          48,
+          91
+        ],
+        "The": [
+          49,
+          77,
+          135,
+          218,
+          239,
+          262,
+          276,
+          296,
+          331,
+          362
+        ],
+        "resulting": [
+          50
+        ],
+        "correlations": [
+          51
+        ],
+        "indicate": [
+          52
+        ],
+        "that": [
+          53,
+          127,
+          226
+        ],
+        "deposition": [
+          54
+        ],
+        "initiated": [
+          56
+        ],
+        "in": [
+          57,
+          106,
+          173,
+          175,
+          234,
+          253,
+          308,
+          326
+        ],
+        "local": [
+          58
+        ],
+        "grabens": [
+          59
+        ],
+        "by": [
+          60,
+          209,
+          267,
+          281,
+          292,
+          341,
+          355
+        ],
+        "oldest": [
+          62
+        ],
+        "continental": [
+          63
+        ],
+        "clastics": [
+          64
+        ],
+        "lower": [
+          67,
+          332
+        ],
+        "member": [
+          68,
+          78,
+          94,
+          118
+        ],
+        "Formation,": [
+          72,
+          247
+        ],
+        "Shoab": [
+          74,
+          346
+        ],
+        "Ali": [
+          75,
+          347
+        ],
+        "Member.": [
+          76,
+          361
+        ],
+        "overlies": [
+          79
+        ],
+        "Unconformity,": [
+          83
+        ],
+        "term": [
+          85
+        ],
+        "proposed": [
+          86,
+          301
+        ],
+        "for": [
+          87
+        ],
+        "entire": [
+          89
+        ],
+        "Although": [
+          92
+        ],
+        "can": [
+          95,
+          148,
+          227
+        ],
+        "attain": [
+          96
+        ],
+        "thickness": [
+          98,
+          174,
+          327
+        ],
+        "ca.": [
+          100,
+          231,
+          271,
+          381,
+          386
+        ],
+        "1,000": [
+          101
+        ],
+        "ft": [
+          102,
+          170
+        ],
+        "(305": [
+          103
+        ],
+        "m)": [
+          104,
+          172
+        ],
+        "locally": [
+          105
+        ],
+        "grabens,": [
+          107
+        ],
+        "it": [
+          108,
+          193,
+          314
+        ],
+        "generally": [
+          110
+        ],
+        "absent": [
+          111,
+          160
+        ],
+        "over": [
+          112,
+          161
+        ],
+        "horsts.": [
+          113
+        ],
+        "Sedimentary": [
+          114
+        ],
+        "facies": [
+          115
+        ],
+        "are": [
+          119,
+          159,
+          221,
+          339,
+          353,
+          365
+        ],
+        "interpreted": [
+          120,
+          222,
+          366
+        ],
+        "indicating": [
+          122
+        ],
+        "an": [
+          123,
+          130,
+          203
+        ],
+        "initial": [
+          124
+        ],
+        "alluvial-fluvial": [
+          125
+        ],
+        "setting": [
+          126
+        ],
+        "evolved": [
+          128
+        ],
+        "to": [
+          129,
+          168,
+          243,
+          320,
+          337,
+          379
+        ],
+        "estuarine": [
+          131
+        ],
+        "coastal": [
+          133,
+          260
+        ],
+        "setting.": [
+          134
+        ],
+        "upper": [
+          136,
+          351
+        ],
+        "part": [
+          137
+        ],
+        "records": [
+          142
+        ],
+        "regional": [
+          144
+        ],
+        "shallow-marine": [
+          145
+        ],
+        "transgression,": [
+          146
+        ],
+        "which": [
+          147,
+          200,
+          248
+        ],
+        "be": [
+          149,
+          228
+        ],
+        "subdivided": [
+          150
+        ],
+        "into": [
+          151
+        ],
+        "three": [
+          152
+        ],
+        "correlative": [
+          153,
+          286
+        ],
+        "Upper": [
+          154,
+          188
+        ],
+        "members.": [
+          156,
+          190
+        ],
+        "These": [
+          157
+        ],
+        "sediments": [
+          158
+        ],
+        "highest": [
+          163
+        ],
+        "paleo-horsts,": [
+          164
+        ],
+        "but": [
+          165
+        ],
+        "reach": [
+          166
+        ],
+        "up": [
+          167
+        ],
+        "(275": [
+          171
+        ],
+        "grabens.": [
+          176
+        ],
+        "southern": [
+          179
+        ],
+        "Ghara": [
+          184,
+          240,
+          360
+        ],
+        "Member": [
+          185,
+          241
+        ],
+        "represents": [
+          186
+        ],
+        "places": [
+          192
+        ],
+        "consists": [
+          194,
+          249,
+          315
+        ],
+        "four": [
+          196,
+          219,
+          352
+        ],
+        "cycles,": [
+          197
+        ],
+        "each": [
+          198
+        ],
+        "starts": [
+          201
+        ],
+        "with": [
+          202
+        ],
+        "anhydrite": [
+          204
+        ],
+        "bed": [
+          205
+        ],
+        "overlain": [
+          208,
+          291
+        ],
+        "deposits": [
+          210
+        ],
+        "mixed": [
+          212
+        ],
+        "lithology": [
+          213
+        ],
+        "(sandstone,": [
+          214
+        ],
+        "marl,": [
+          215
+        ],
+        "limestone).": [
+          217
+        ],
+        "cycles": [
+          220,
+          343,
+          357
+        ],
+        "transgressive-regressive": [
+          224
+        ],
+        "subsequences": [
+          225,
+          318,
+          335,
+          364
+        ],
+        "km": [
+          233
+        ],
+        "Suez.": [
+          238
+        ],
+        "correlates": [
+          242
+        ],
+        "Saudi": [
+          244
+        ],
+        "Arabia’s": [
+          245
+        ],
+        "Yanbu": [
+          246,
+          263
+        ],
+        "massive": [
+          251
+        ],
+        "salt": [
+          252
+        ],
+        "wells": [
+          254
+        ],
+        "drilled": [
+          255
+        ],
+        "plains.": [
+          261
+        ],
+        "Salt": [
+          264
+        ],
+        "dated": [
+          266
+        ],
+        "strontium-isotope": [
+          268
+        ],
+        "analysis": [
+          269
+        ],
+        "at": [
+          270
+        ],
+        "23.1–21.6": [
+          272
+        ],
+        "Ma": [
+          273
+        ],
+        "(earliest": [
+          274
+        ],
+        "Aquitanian).": [
+          275
+        ],
+        "capped": [
+          280
+        ],
+        "Sub-Rudeis": [
+          283
+        ],
+        "Unconformity": [
+          284
+        ],
+        "or": [
+          285
+        ],
+        "Rudeis": [
+          287,
+          294
+        ],
+        "Sequence": [
+          288,
+          305
+        ],
+        "Boundary,": [
+          289
+        ],
+        "Formation.": [
+          295
+        ],
+        "here": [
+          300
+        ],
+        "defined": [
+          307
+        ],
+        "Wadi": [
+          310
+        ],
+        "Dib-1": [
+          311
+        ],
+        "Well,": [
+          312
+        ],
+        "wherein": [
+          313
+        ],
+        "(in": [
+          322
+        ],
+        "descending": [
+          323
+        ],
+        "order,": [
+          324
+        ],
+        "ranging": [
+          325
+        ],
+        "between": [
+          328,
+          385
+        ],
+        "33–84": [
+          329
+        ],
+        "m).": [
+          330
+        ],
+        "six": [
+          333
+        ],
+        "characterized": [
+          340
+        ],
+        "shale-to-sandstone": [
+          342
+        ],
+        "Member,": [
+          348
+        ],
+        "represented": [
+          354
+        ],
+        "tracking": [
+          368
+        ],
+        "405,000": [
+          370
+        ],
+        "year": [
+          371
+        ],
+        "eccentricity": [
+          372
+        ],
+        "signal": [
+          373
+        ],
+        "Earth’s": [
+          376
+        ],
+        "orbit": [
+          377
+        ],
+        "span": [
+          380
+        ],
+        "4.0": [
+          382
+        ],
+        "million": [
+          383
+        ],
+        "years": [
+          384
+        ],
+        "25.0": [
+          387
+        ],
+        "21.0": [
+          389
+        ],
+        "Ma.": [
+          390
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2202216454",
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 2
+        }
+      ],
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W2967258048",
       "doi": "https://doi.org/10.2113/geoarabia1501137",
       "title": "MIDDLE EAST GEOLOGIC TIME SCALE 2010: Early Cambrian Asfar Sequence",
@@ -41561,1380 +42970,6 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2019-08-22T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2202216454",
-      "doi": "https://doi.org/10.2113/geoarabia170117",
-      "title": "Late Oligocene–Early Miocene Nukhul Sequence, Gulf of Suez and Red Sea",
-      "display_name": "Late Oligocene–Early Miocene Nukhul Sequence, Gulf of Suez and Red Sea",
-      "alternate_titles": [],
-      "publication_year": 2012,
-      "publication_date": "2012-01-01",
-      "ids": {
-        "openalex": "https://openalex.org/W2202216454",
-        "doi": "https://doi.org/10.2113/geoarabia170117",
-        "mag": "2202216454"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.2113/geoarabia170117",
-        "doi": "https://doi.org/10.2113/geoarabia170117",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.2113/geoarabia170117",
-        "pdf_url": "https://pubs.geoscienceworld.org/geoarabia/article-pdf/17/1/17/5445753/al-husseini.pdf",
-        "source": {
-          "id": "https://openalex.org/S189311251",
-          "display_name": "GeoArabia",
-          "issn_l": "1025-6059",
-          "issn": [
-            "1025-6059"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "jufo-1",
-            "norway-1"
-          ],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
-          "type": "journal"
-        },
-        "license": "cc-by-nc",
-        "license_id": "https://openalex.org/licenses/cc-by-nc",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "GeoArabia",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2202216454"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "hybrid",
-        "oa_url": "https://pubs.geoscienceworld.org/geoarabia/article-pdf/17/1/17/5445753/al-husseini.pdf",
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5081811780",
-            "display_name": "Moujahed I. Al-Husseini",
-            "type": null,
-            "orcid": "https://orcid.org/0009-0002-1087-5882",
-            "observed_orcids": [
-              "https://orcid.org/0009-0002-1087-5882"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Moujahed I. Al-Husseini",
-          "raw_affiliation_strings": [
-            "Gulf of Suez Gulf of Aqaba"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Gulf of Suez Gulf of Aqaba",
-              "institution_ids": []
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5081811780"
-      ],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 2.1896,
-      "is_authors_truncated": false,
-      "has_fulltext": true,
-      "cited_by_count": 23,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.84465621,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 86,
-        "max": 97
-      },
-      "biblio": {
-        "volume": "17",
-        "issue": "1",
-        "first_page": "17",
-        "last_page": "44"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10965",
-        "display_name": "Geological formations and processes",
-        "score": 0.6601999998092651,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.6601999998092651,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13177",
-          "display_name": "Geological and Geophysical Studies",
-          "score": 0.30640000104904175,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0.01940000057220459,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/late-oligocene-early-miocene",
-          "display_name": "Late Oligocene–Early Miocene",
-          "score": 0.859000027179718
-        },
-        {
-          "id": "https://openalex.org/keywords/gulf-of-suez",
-          "display_name": "Gulf of Suez",
-          "score": 0.8629999756813049
-        },
-        {
-          "id": "https://openalex.org/keywords/depositional-sequences",
-          "display_name": "depositional sequences",
-          "score": 0.7590000033378601
-        },
-        {
-          "id": "https://openalex.org/keywords/salt-diapirs",
-          "display_name": "salt diapirs",
-          "score": 0.5529999732971191
-        },
-        {
-          "id": "https://openalex.org/keywords/transgressive-regressive-cycles",
-          "display_name": "transgressive-regressive cycles",
-          "score": 0.7390000224113464
-        },
-        {
-          "id": "https://openalex.org/keywords/strontium-isotope-dating",
-          "display_name": "strontium isotope dating",
-          "score": 0.6650000214576721
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.9101400375366211
-        },
-        {
-          "id": "https://openalex.org/C166839181",
-          "wikidata": "https://www.wikidata.org/wiki/Q192810",
-          "display_name": "Graben",
-          "level": 3,
-          "score": 0.8189297914505005
-        },
-        {
-          "id": "https://openalex.org/C92927620",
-          "wikidata": "https://www.wikidata.org/wiki/Q184053",
-          "display_name": "Marl",
-          "level": 3,
-          "score": 0.7269519567489624
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.6979411840438843
-        },
-        {
-          "id": "https://openalex.org/C77271252",
-          "wikidata": "https://www.wikidata.org/wiki/Q301920",
-          "display_name": "Marine transgression",
-          "level": 3,
-          "score": 0.6797944903373718
-        },
-        {
-          "id": "https://openalex.org/C191735495",
-          "wikidata": "https://www.wikidata.org/wiki/Q876798",
-          "display_name": "Unconformity",
-          "level": 3,
-          "score": 0.6763926148414612
-        },
-        {
-          "id": "https://openalex.org/C146588470",
-          "wikidata": "https://www.wikidata.org/wiki/Q742139",
-          "display_name": "Facies",
-          "level": 3,
-          "score": 0.633604884147644
-        },
-        {
-          "id": "https://openalex.org/C126753816",
-          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
-          "display_name": "Sedimentary depositional environment",
-          "level": 3,
-          "score": 0.6030005216598511
-        },
-        {
-          "id": "https://openalex.org/C122792734",
-          "wikidata": "https://www.wikidata.org/wiki/Q6538759",
-          "display_name": "Lithology",
-          "level": 2,
-          "score": 0.5528653264045715
-        },
-        {
-          "id": "https://openalex.org/C50682988",
-          "wikidata": "https://www.wikidata.org/wiki/Q473935",
-          "display_name": "Rift",
-          "level": 3,
-          "score": 0.5030788779258728
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.4957455098628998
-        },
-        {
-          "id": "https://openalex.org/C138170599",
-          "wikidata": "https://www.wikidata.org/wiki/Q612133",
-          "display_name": "Clastic rock",
-          "level": 3,
-          "score": 0.47494056820869446
-        },
-        {
-          "id": "https://openalex.org/C112959462",
-          "wikidata": "https://www.wikidata.org/wiki/Q1434465",
-          "display_name": "Fluvial",
-          "level": 3,
-          "score": 0.4593098759651184
-        },
-        {
-          "id": "https://openalex.org/C106804226",
-          "wikidata": "https://www.wikidata.org/wiki/Q191704",
-          "display_name": "Conglomerate",
-          "level": 3,
-          "score": 0.4497140645980835
-        },
-        {
-          "id": "https://openalex.org/C32552466",
-          "wikidata": "https://www.wikidata.org/wiki/Q465088",
-          "display_name": "Alluvial fan",
-          "level": 3,
-          "score": 0.4198061227798462
-        },
-        {
-          "id": "https://openalex.org/C2778112365",
-          "wikidata": "https://www.wikidata.org/wiki/Q3511065",
-          "display_name": "Sequence (biology)",
-          "level": 2,
-          "score": 0.41102731227874756
-        },
-        {
-          "id": "https://openalex.org/C41440632",
-          "wikidata": "https://www.wikidata.org/wiki/Q516553",
-          "display_name": "Arenite",
-          "level": 4,
-          "score": 0.4103997051715851
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.30258607864379883
-        },
-        {
-          "id": "https://openalex.org/C86803240",
-          "wikidata": "https://www.wikidata.org/wiki/Q420",
-          "display_name": "Biology",
-          "level": 0,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C54355233",
-          "wikidata": "https://www.wikidata.org/wiki/Q7162",
-          "display_name": "Genetics",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.2113/geoarabia170117",
-          "doi": "https://doi.org/10.2113/geoarabia170117",
-          "is_oa": true,
-          "landing_page_url": "https://doi.org/10.2113/geoarabia170117",
-          "pdf_url": "https://pubs.geoscienceworld.org/geoarabia/article-pdf/17/1/17/5445753/al-husseini.pdf",
-          "source": {
-            "id": "https://openalex.org/S189311251",
-            "display_name": "GeoArabia",
-            "issn_l": "1025-6059",
-            "issn": [
-              "1025-6059"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "cwts-core",
-              "jufo-1",
-              "norway-1"
-            ],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
-            "type": "journal"
-          },
-          "license": "cc-by-nc",
-          "license_id": "https://openalex.org/licenses/cc-by-nc",
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "GeoArabia",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": {
-        "id": "doi:10.2113/geoarabia170117",
-        "doi": "https://doi.org/10.2113/geoarabia170117",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.2113/geoarabia170117",
-        "pdf_url": "https://pubs.geoscienceworld.org/geoarabia/article-pdf/17/1/17/5445753/al-husseini.pdf",
-        "source": {
-          "id": "https://openalex.org/S189311251",
-          "display_name": "GeoArabia",
-          "issn_l": "1025-6059",
-          "issn": [
-            "1025-6059"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "jufo-1",
-            "norway-1"
-          ],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
-          "type": "journal"
-        },
-        "license": "cc-by-nc",
-        "license_id": "https://openalex.org/licenses/cc-by-nc",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "GeoArabia",
-        "raw_type": "journal-article"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320324706",
-          "display_name": "Saudi Aramco",
-          "ror": "https://ror.org/03ypap427"
-        }
-      ],
-      "has_content": {
-        "grobid_xml": true,
-        "pdf": true
-      },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W2202216454.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W2202216454.grobid-xml"
-      },
-      "referenced_works_count": 40,
-      "referenced_works": [
-        "https://openalex.org/W62718268",
-        "https://openalex.org/W113080698",
-        "https://openalex.org/W134648490",
-        "https://openalex.org/W182273409",
-        "https://openalex.org/W1580287752",
-        "https://openalex.org/W1969031280",
-        "https://openalex.org/W1978905410",
-        "https://openalex.org/W1985428716",
-        "https://openalex.org/W1990480626",
-        "https://openalex.org/W2016857075",
-        "https://openalex.org/W2018383784",
-        "https://openalex.org/W2022568017",
-        "https://openalex.org/W2031120211",
-        "https://openalex.org/W2058339838",
-        "https://openalex.org/W2071984317",
-        "https://openalex.org/W2094040404",
-        "https://openalex.org/W2118008506",
-        "https://openalex.org/W2122379499",
-        "https://openalex.org/W2129571186",
-        "https://openalex.org/W2130950244",
-        "https://openalex.org/W2133968137",
-        "https://openalex.org/W2135715440",
-        "https://openalex.org/W2152241636",
-        "https://openalex.org/W2184414675",
-        "https://openalex.org/W2510114225",
-        "https://openalex.org/W2605707177",
-        "https://openalex.org/W2891538667",
-        "https://openalex.org/W2922003475",
-        "https://openalex.org/W2932696668",
-        "https://openalex.org/W2955710534",
-        "https://openalex.org/W3004842663",
-        "https://openalex.org/W3040764450",
-        "https://openalex.org/W3120523555",
-        "https://openalex.org/W3123620808",
-        "https://openalex.org/W3123652700",
-        "https://openalex.org/W3209962557",
-        "https://openalex.org/W4408127541",
-        "https://openalex.org/W6724522589",
-        "https://openalex.org/W6726525935",
-        "https://openalex.org/W6727760441"
-      ],
-      "related_works": [
-        "https://openalex.org/W1592203033",
-        "https://openalex.org/W2103762845",
-        "https://openalex.org/W2112026912",
-        "https://openalex.org/W2528742502",
-        "https://openalex.org/W2753384522",
-        "https://openalex.org/W4391649026",
-        "https://openalex.org/W4394612905",
-        "https://openalex.org/W2135715440",
-        "https://openalex.org/W4296640569"
-      ],
-      "abstract_inverted_index": {
-        "1": [
-          319
-        ],
-        "5": [
-          338
-        ],
-        "10": [
-          321,
-          336,
-          363
-        ],
-        "60": [
-          232
-        ],
-        "900": [
-          169
-        ],
-        "Egypt’s": [
-          0
-        ],
-        "Late": [
-          1
-        ],
-        "Oligocene–Early": [
-          2
-        ],
-        "Miocene": [
-          3
-        ],
-        "Nukhul": [
-          4,
-          71,
-          140,
-          155,
-          189,
-          277,
-          297,
-          304,
-          317,
-          334
-        ],
-        "Formation": [
-          5,
-          141,
-          278,
-          298
-        ],
-        "was": [
-          6,
-          55
-        ],
-        "deposited": [
-          7
-        ],
-        "during": [
-          8
-        ],
-        "the": [
-          9,
-          14,
-          26,
-          41,
-          61,
-          66,
-          70,
-          73,
-          80,
-          88,
-          117,
-          139,
-          162,
-          178,
-          183,
-          187,
-          235,
-          257,
-          282,
-          293,
-          303,
-          309,
-          345,
-          350,
-          356,
-          359,
-          369,
-          375
-        ],
-        "earliest": [
-          10
-        ],
-        "geological": [
-          11
-        ],
-        "evolution": [
-          12
-        ],
-        "of": [
-          13,
-          16,
-          43,
-          65,
-          69,
-          99,
-          116,
-          138,
-          181,
-          195,
-          199,
-          211,
-          237,
-          250,
-          316,
-          344,
-          358,
-          374
-        ],
-        "Gulf": [
-          15,
-          42,
-          180,
-          236
-        ],
-        "Suez": [
-          17,
-          44,
-          81,
-          182
-        ],
-        "and": [
-          18,
-          38,
-          45,
-          132,
-          206,
-          216,
-          290,
-          306,
-          349,
-          378,
-          388
-        ],
-        "Red": [
-          19,
-          47,
-          90,
-          258
-        ],
-        "Sea": [
-          20,
-          259
-        ],
-        "Rift": [
-          21,
-          82
-        ],
-        "System.": [
-          22
-        ],
-        "In": [
-          23,
-          177,
-          191
-        ],
-        "this": [
-          24,
-          93
-        ],
-        "paper": [
-          25
-        ],
-        "formation": [
-          27
-        ],
-        "is": [
-          28,
-          109,
-          207,
-          265,
-          279,
-          299
-        ],
-        "cast": [
-          29
-        ],
-        "as": [
-          30,
-          121,
-          223,
-          302,
-          367
-        ],
-        "a": [
-          31,
-          84,
-          97,
-          143
-        ],
-        "depositional": [
-          32
-        ],
-        "sequence": [
-          33
-        ],
-        "based": [
-          34
-        ],
-        "on": [
-          35,
-          256
-        ],
-        "published": [
-          36
-        ],
-        "sections,": [
-          37
-        ],
-        "correlated": [
-          39,
-          229
-        ],
-        "across": [
-          40,
-          230
-        ],
-        "northern": [
-          46
-        ],
-        "Sea.": [
-          48,
-          91
-        ],
-        "The": [
-          49,
-          77,
-          135,
-          218,
-          239,
-          262,
-          276,
-          296,
-          331,
-          362
-        ],
-        "resulting": [
-          50
-        ],
-        "correlations": [
-          51
-        ],
-        "indicate": [
-          52
-        ],
-        "that": [
-          53,
-          127,
-          226
-        ],
-        "deposition": [
-          54
-        ],
-        "initiated": [
-          56
-        ],
-        "in": [
-          57,
-          106,
-          173,
-          175,
-          234,
-          253,
-          308,
-          326
-        ],
-        "local": [
-          58
-        ],
-        "grabens": [
-          59
-        ],
-        "by": [
-          60,
-          209,
-          267,
-          281,
-          292,
-          341,
-          355
-        ],
-        "oldest": [
-          62
-        ],
-        "continental": [
-          63
-        ],
-        "clastics": [
-          64
-        ],
-        "lower": [
-          67,
-          332
-        ],
-        "member": [
-          68,
-          78,
-          94,
-          118
-        ],
-        "Formation,": [
-          72,
-          247
-        ],
-        "Shoab": [
-          74,
-          346
-        ],
-        "Ali": [
-          75,
-          347
-        ],
-        "Member.": [
-          76,
-          361
-        ],
-        "overlies": [
-          79
-        ],
-        "Unconformity,": [
-          83
-        ],
-        "term": [
-          85
-        ],
-        "proposed": [
-          86,
-          301
-        ],
-        "for": [
-          87
-        ],
-        "entire": [
-          89
-        ],
-        "Although": [
-          92
-        ],
-        "can": [
-          95,
-          148,
-          227
-        ],
-        "attain": [
-          96
-        ],
-        "thickness": [
-          98,
-          174,
-          327
-        ],
-        "ca.": [
-          100,
-          231,
-          271,
-          381,
-          386
-        ],
-        "1,000": [
-          101
-        ],
-        "ft": [
-          102,
-          170
-        ],
-        "(305": [
-          103
-        ],
-        "m)": [
-          104,
-          172
-        ],
-        "locally": [
-          105
-        ],
-        "grabens,": [
-          107
-        ],
-        "it": [
-          108,
-          193,
-          314
-        ],
-        "generally": [
-          110
-        ],
-        "absent": [
-          111,
-          160
-        ],
-        "over": [
-          112,
-          161
-        ],
-        "horsts.": [
-          113
-        ],
-        "Sedimentary": [
-          114
-        ],
-        "facies": [
-          115
-        ],
-        "are": [
-          119,
-          159,
-          221,
-          339,
-          353,
-          365
-        ],
-        "interpreted": [
-          120,
-          222,
-          366
-        ],
-        "indicating": [
-          122
-        ],
-        "an": [
-          123,
-          130,
-          203
-        ],
-        "initial": [
-          124
-        ],
-        "alluvial-fluvial": [
-          125
-        ],
-        "setting": [
-          126
-        ],
-        "evolved": [
-          128
-        ],
-        "to": [
-          129,
-          168,
-          243,
-          320,
-          337,
-          379
-        ],
-        "estuarine": [
-          131
-        ],
-        "coastal": [
-          133,
-          260
-        ],
-        "setting.": [
-          134
-        ],
-        "upper": [
-          136,
-          351
-        ],
-        "part": [
-          137
-        ],
-        "records": [
-          142
-        ],
-        "regional": [
-          144
-        ],
-        "shallow-marine": [
-          145
-        ],
-        "transgression,": [
-          146
-        ],
-        "which": [
-          147,
-          200,
-          248
-        ],
-        "be": [
-          149,
-          228
-        ],
-        "subdivided": [
-          150
-        ],
-        "into": [
-          151
-        ],
-        "three": [
-          152
-        ],
-        "correlative": [
-          153,
-          286
-        ],
-        "Upper": [
-          154,
-          188
-        ],
-        "members.": [
-          156,
-          190
-        ],
-        "These": [
-          157
-        ],
-        "sediments": [
-          158
-        ],
-        "highest": [
-          163
-        ],
-        "paleo-horsts,": [
-          164
-        ],
-        "but": [
-          165
-        ],
-        "reach": [
-          166
-        ],
-        "up": [
-          167
-        ],
-        "(275": [
-          171
-        ],
-        "grabens.": [
-          176
-        ],
-        "southern": [
-          179
-        ],
-        "Ghara": [
-          184,
-          240,
-          360
-        ],
-        "Member": [
-          185,
-          241
-        ],
-        "represents": [
-          186
-        ],
-        "places": [
-          192
-        ],
-        "consists": [
-          194,
-          249,
-          315
-        ],
-        "four": [
-          196,
-          219,
-          352
-        ],
-        "cycles,": [
-          197
-        ],
-        "each": [
-          198
-        ],
-        "starts": [
-          201
-        ],
-        "with": [
-          202
-        ],
-        "anhydrite": [
-          204
-        ],
-        "bed": [
-          205
-        ],
-        "overlain": [
-          208,
-          291
-        ],
-        "deposits": [
-          210
-        ],
-        "mixed": [
-          212
-        ],
-        "lithology": [
-          213
-        ],
-        "(sandstone,": [
-          214
-        ],
-        "marl,": [
-          215
-        ],
-        "limestone).": [
-          217
-        ],
-        "cycles": [
-          220,
-          343,
-          357
-        ],
-        "transgressive-regressive": [
-          224
-        ],
-        "subsequences": [
-          225,
-          318,
-          335,
-          364
-        ],
-        "km": [
-          233
-        ],
-        "Suez.": [
-          238
-        ],
-        "correlates": [
-          242
-        ],
-        "Saudi": [
-          244
-        ],
-        "Arabia’s": [
-          245
-        ],
-        "Yanbu": [
-          246,
-          263
-        ],
-        "massive": [
-          251
-        ],
-        "salt": [
-          252
-        ],
-        "wells": [
-          254
-        ],
-        "drilled": [
-          255
-        ],
-        "plains.": [
-          261
-        ],
-        "Salt": [
-          264
-        ],
-        "dated": [
-          266
-        ],
-        "strontium-isotope": [
-          268
-        ],
-        "analysis": [
-          269
-        ],
-        "at": [
-          270
-        ],
-        "23.1–21.6": [
-          272
-        ],
-        "Ma": [
-          273
-        ],
-        "(earliest": [
-          274
-        ],
-        "Aquitanian).": [
-          275
-        ],
-        "capped": [
-          280
-        ],
-        "Sub-Rudeis": [
-          283
-        ],
-        "Unconformity": [
-          284
-        ],
-        "or": [
-          285
-        ],
-        "Rudeis": [
-          287,
-          294
-        ],
-        "Sequence": [
-          288,
-          305
-        ],
-        "Boundary,": [
-          289
-        ],
-        "Formation.": [
-          295
-        ],
-        "here": [
-          300
-        ],
-        "defined": [
-          307
-        ],
-        "Wadi": [
-          310
-        ],
-        "Dib-1": [
-          311
-        ],
-        "Well,": [
-          312
-        ],
-        "wherein": [
-          313
-        ],
-        "(in": [
-          322
-        ],
-        "descending": [
-          323
-        ],
-        "order,": [
-          324
-        ],
-        "ranging": [
-          325
-        ],
-        "between": [
-          328,
-          385
-        ],
-        "33–84": [
-          329
-        ],
-        "m).": [
-          330
-        ],
-        "six": [
-          333
-        ],
-        "characterized": [
-          340
-        ],
-        "shale-to-sandstone": [
-          342
-        ],
-        "Member,": [
-          348
-        ],
-        "represented": [
-          354
-        ],
-        "tracking": [
-          368
-        ],
-        "405,000": [
-          370
-        ],
-        "year": [
-          371
-        ],
-        "eccentricity": [
-          372
-        ],
-        "signal": [
-          373
-        ],
-        "Earth’s": [
-          376
-        ],
-        "orbit": [
-          377
-        ],
-        "span": [
-          380
-        ],
-        "4.0": [
-          382
-        ],
-        "million": [
-          383
-        ],
-        "years": [
-          384
-        ],
-        "25.0": [
-          387
-        ],
-        "21.0": [
-          389
-        ],
-        "Ma.": [
-          390
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2202216454",
-      "counts_by_year": [
-        {
-          "year": 2025,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 2
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2016-06-24T00:00:00"
     },
     {
       "id": "https://openalex.org/W3096033924",
@@ -50206,13 +50241,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3624,
+      "fwci": 1.3589,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 21,
+      "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77331587,
+        "value": 0.77279348,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -50857,7 +50892,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2021,
@@ -50876,7 +50911,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2021-03-01T00:00:00"
     },
     {
@@ -57403,13 +57438,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5988,
+      "fwci": 0.5963,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71153846,
+        "value": 0.71092757,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -57747,7 +57782,8 @@
       ],
       "abstract_inverted_index": {
         "The": [
-          0
+          0,
+          31
         ],
         "enclosed": [
           1
@@ -57755,7 +57791,7 @@
         "Permian": [
           2,
           13,
-          70
+          72
         ],
         "Arabian": [
           3,
@@ -57772,7 +57808,7 @@
         ],
         "a": [
           7,
-          51
+          52
         ],
         "tentative": [
           8
@@ -57785,33 +57821,33 @@
         ],
         "of": [
           11,
-          53,
-          61
+          54,
+          62
         ],
         "the": [
           12,
           28,
-          35,
-          69
+          36,
+          71
         ],
         "and": [
           14,
           22,
           25,
-          57,
-          65,
-          91
+          58,
+          66,
+          93
         ],
         "encompassing": [
           15
         ],
         "rock": [
           16,
-          63
+          64
         ],
         "units": [
           17,
-          64
+          65
         ],
         "(formations,": [
           18
@@ -57837,168 +57873,171 @@
         "in": [
           27
         ],
-        "Plate.The": [
+        "Plate.": [
           30
         ],
         "chart": [
-          31
+          32
         ],
         "is": [
-          32,
-          72
-        ],
-        "calibrated": [
-          33
-        ],
-        "to": [
-          34
-        ],
-        "approved": [
-          36
-        ],
-        "International": [
-          37
-        ],
-        "Commission": [
-          38
-        ],
-        "on": [
-          39
-        ],
-        "Stratigraphy": [
-          40
-        ],
-        "(ICS)": [
-          41
-        ],
-        "Geological": [
-          42
-        ],
-        "Time": [
-          43
-        ],
-        "Scale": [
-          44
-        ],
-        "GTS": [
-          45,
-          67
-        ],
-        "2004(Gradstein": [
-          46
-        ],
-        "et": [
-          47
-        ],
-        "al.,": [
-          48
-        ],
-        "2004)": [
-          49
-        ],
-        "using": [
-          50
-        ],
-        "combination": [
-          52
-        ],
-        "biostratigraphic": [
-          54
-        ],
-        "age": [
-          55
-        ],
-        "dating": [
-          56
-        ],
-        "sequence": [
-          58
-        ],
-        "stratigraphic": [
-          59
-        ],
-        "interpretations": [
-          60
-        ],
-        "many": [
-          62
-        ],
-        "surfaces.In": [
-          66
-        ],
-        "2004,": [
-          68
-        ],
-        "Period": [
-          71
-        ],
-        "divided": [
-          73
-        ],
-        "into": [
+          33,
           74
         ],
-        "three": [
+        "calibrated": [
+          34
+        ],
+        "to": [
+          35
+        ],
+        "approved": [
+          37
+        ],
+        "International": [
+          38
+        ],
+        "Commission": [
+          39
+        ],
+        "on": [
+          40
+        ],
+        "Stratigraphy": [
+          41
+        ],
+        "(ICS)": [
+          42
+        ],
+        "Geological": [
+          43
+        ],
+        "Time": [
+          44
+        ],
+        "Scale": [
+          45
+        ],
+        "GTS": [
+          46,
+          69
+        ],
+        "2004(Gradstein": [
+          47
+        ],
+        "et": [
+          48
+        ],
+        "al.,": [
+          49
+        ],
+        "2004)": [
+          50
+        ],
+        "using": [
+          51
+        ],
+        "combination": [
+          53
+        ],
+        "biostratigraphic": [
+          55
+        ],
+        "age": [
+          56
+        ],
+        "dating": [
+          57
+        ],
+        "sequence": [
+          59
+        ],
+        "stratigraphic": [
+          60
+        ],
+        "interpretations": [
+          61
+        ],
+        "many": [
+          63
+        ],
+        "surfaces.": [
+          67
+        ],
+        "In": [
+          68
+        ],
+        "2004,": [
+          70
+        ],
+        "Period": [
+          73
+        ],
+        "divided": [
           75
         ],
-        "formal": [
+        "into": [
           76
         ],
-        "epochs:": [
+        "three": [
           77
         ],
-        "(1)": [
+        "formal": [
           78
         ],
-        "Russian": [
+        "epochs:": [
           79
         ],
-        "Cisuralian": [
+        "(1)": [
           80
         ],
-        "(hereafter": [
-          81,
-          88,
-          95
+        "Russian": [
+          81
         ],
-        "early": [
+        "Cisuralian": [
           82
         ],
-        "Permian);": [
-          83
+        "(hereafter": [
+          83,
+          90,
+          97
         ],
-        "(2)": [
+        "early": [
           84
         ],
-        "North": [
+        "Permian);": [
           85
         ],
-        "American": [
+        "(2)": [
           86
         ],
-        "Guadalupian": [
+        "North": [
           87
         ],
-        "middle": [
+        "American": [
+          88
+        ],
+        "Guadalupian": [
           89
         ],
-        "Permian),": [
-          90
+        "middle": [
+          91
         ],
-        "(3)": [
+        "Permian),": [
           92
         ],
-        "Chinese": [
-          93
-        ],
-        "Lopingian": [
+        "(3)": [
           94
         ],
-        "late": [
+        "Chinese": [
+          95
+        ],
+        "Lopingian": [
           96
         ],
+        "late": [
+          98
+        ],
         "Permian).": [
-          97
+          99
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2970361768",
@@ -58036,7 +58075,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-09-05T00:00:00"
     },
     {

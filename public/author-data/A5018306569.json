@@ -235,7 +235,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000348,
+        "value": 0.0000347,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -252,7 +252,7 @@
       {
         "id": "https://openalex.org/T11740",
         "display_name": "Geochemistry and Elemental Analysis",
-        "value": 0.0000334,
+        "value": 0.0000333,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -412,7 +412,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5018306569",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5018306569",
-    "updated_date": "2026-11-28T10:16:11",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -773,13 +773,13 @@
         "currency": "USD",
         "value_usd": 2390
       },
-      "fwci": 5.3121,
+      "fwci": 5.3704,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 40,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96983716,
+        "value": 0.97021044,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -800,7 +800,7 @@
       "primary_topic": {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "score": 0.9101999998092651,
+        "score": 0.9106000065803528,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -818,7 +818,7 @@
         {
           "id": "https://openalex.org/T10399",
           "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.9101999998092651,
+          "score": 0.9106000065803528,
           "subfield": {
             "id": "https://openalex.org/subfields/1907",
             "display_name": "Geology"
@@ -835,7 +835,7 @@
         {
           "id": "https://openalex.org/T10491",
           "display_name": "Enhanced Oil Recovery Techniques",
-          "score": 0.08609999716281891,
+          "score": 0.0851999968290329,
           "subfield": {
             "id": "https://openalex.org/subfields/2103",
             "display_name": "Fuel Technology"
@@ -852,7 +852,7 @@
         {
           "id": "https://openalex.org/T11801",
           "display_name": "Reservoir Engineering and Simulation Methods",
-          "score": 0.0003000000142492354,
+          "score": 0.00039999998989515007,
           "subfield": {
             "id": "https://openalex.org/subfields/2103",
             "display_name": "Fuel Technology"
@@ -871,57 +871,57 @@
         {
           "id": "https://openalex.org/keywords/reservoir-heterogeneity",
           "display_name": "reservoir heterogeneity",
-          "score": 0.9929999709129333
+          "score": 0.9900000095367432
         },
         {
           "id": "https://openalex.org/keywords/multifractal-analysis",
           "display_name": "multifractal analysis",
-          "score": 0.7870000004768372
+          "score": 0.7570000290870667
         },
         {
           "id": "https://openalex.org/keywords/fractal-dimension",
           "display_name": "fractal dimension",
-          "score": 0.9649999737739563
+          "score": 0.9660000205039978
         },
         {
           "id": "https://openalex.org/keywords/lower-cretaceous-limestone",
           "display_name": "Lower Cretaceous limestone",
-          "score": 0.8289999961853027
+          "score": 0.8600000143051147
         },
         {
           "id": "https://openalex.org/keywords/carbonate-reservoirs",
           "display_name": "carbonate reservoirs",
-          "score": 0.9549999833106995
+          "score": 0.9520000219345093
         },
         {
           "id": "https://openalex.org/keywords/pore-structure-characterization",
           "display_name": "pore structure characterization",
-          "score": 0.8429999947547913
+          "score": 0.8460000157356262
         },
         {
           "id": "https://openalex.org/keywords/high-pressure-mercury-injection",
           "display_name": "high-pressure mercury injection",
-          "score": 0.9649999737739563
+          "score": 0.9700000286102295
         },
         {
           "id": "https://openalex.org/keywords/porosity",
           "display_name": "porosity",
-          "score": 0.734000027179718
+          "score": 0.7450000047683716
         },
         {
           "id": "https://openalex.org/keywords/pore-size-distribution",
           "display_name": "pore size distribution",
-          "score": 0.9139999747276306
+          "score": 0.8960000276565552
         },
         {
           "id": "https://openalex.org/keywords/fractal-image-analysis",
           "display_name": "fractal image analysis",
-          "score": 0.5289999842643738
+          "score": 0.5090000033378601
         },
         {
           "id": "https://openalex.org/keywords/united-arab-emirates",
           "display_name": "United Arab Emirates",
-          "score": 0.8920000195503235
+          "score": 0.8949999809265137
         }
       ],
       "concepts": [
@@ -1406,8 +1406,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4388818709.pdf",
@@ -1830,7 +1830,7 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2023-11-21T00:00:00"
     },
     {
@@ -2673,8 +2673,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 71,
@@ -3654,8 +3654,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 59,
@@ -4680,8 +4680,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4391640940.pdf",
@@ -5773,13 +5773,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 2.6561,
+      "fwci": 2.6852,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89785344,
+        "value": 0.89906167,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6160,8 +6160,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 115,
@@ -7072,8 +7072,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 62,
@@ -8157,8 +8157,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 81,
@@ -9244,8 +9244,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 87,
@@ -10288,13 +10288,13 @@
             "russia-white-list-2",
             "vabb-shw"
           ],
-          "host_organization": "https://openalex.org/P4310316053",
-          "host_organization_name": "ASM International",
+          "host_organization": "https://openalex.org/P4310321320",
+          "host_organization_name": "American Society of Mechanical Engineers",
           "host_organization_lineage": [
-            "https://openalex.org/P4310316053"
+            "https://openalex.org/P4310321320"
           ],
           "host_organization_lineage_names": [
-            "ASM International"
+            "American Society of Mechanical Engineers"
           ],
           "type": "journal"
         },
@@ -10643,13 +10643,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2207,
+      "fwci": 1.2199,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 30,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73295936,
+        "value": 0.73271038,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10962,13 +10962,13 @@
               "russia-white-list-2",
               "vabb-shw"
             ],
-            "host_organization": "https://openalex.org/P4310316053",
-            "host_organization_name": "ASM International",
+            "host_organization": "https://openalex.org/P4310321320",
+            "host_organization_name": "American Society of Mechanical Engineers",
             "host_organization_lineage": [
-              "https://openalex.org/P4310316053"
+              "https://openalex.org/P4310321320"
             ],
             "host_organization_lineage_names": [
-              "ASM International"
+              "American Society of Mechanical Engineers"
             ],
             "type": "journal"
           },
@@ -10993,8 +10993,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 41,
@@ -11604,7 +11604,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2020-07-02T00:00:00"
     },
     {
@@ -12541,13 +12541,13 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.5690000057220459,
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7"
         },
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -12566,8 +12566,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2942122954.pdf",
@@ -12986,13 +12986,13 @@
         "value_usd": 3100
       },
       "apc_paid": null,
-      "fwci": 2.2968,
+      "fwci": 2.2561,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 27,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88114809,
+        "value": 0.87957091,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13316,8 +13316,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 80,
@@ -14057,8 +14057,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 72,
@@ -14969,8 +14969,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.821399986743927,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -15011,8 +15011,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4281644459.pdf",
@@ -16384,8 +16384,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.46149998903274536,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -16426,8 +16426,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 51,
@@ -17124,8 +17124,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 68,
@@ -18551,8 +18551,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4393031684.pdf",
@@ -19678,8 +19678,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14"
         }
       ],
@@ -19701,8 +19701,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 156,
@@ -20615,8 +20615,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -21084,13 +21084,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 3.4634,
+      "fwci": 3.4189,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93223388,
+        "value": 0.93068267,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -21378,8 +21378,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 98,
@@ -22021,13 +22021,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
           "score": 0.9853000044822693,
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7"
         },
         {
-          "display_name": "Climate action",
           "score": 0.46149998903274536,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -22035,8 +22035,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 72,
@@ -23737,8 +23737,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.46149998903274536,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -23757,8 +23757,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4288040109.pdf",
@@ -25054,8 +25054,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 106,
@@ -25907,8 +25907,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 87,
@@ -26806,8 +26806,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 86,
@@ -27271,13 +27271,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 2.1646,
+      "fwci": 2.1368,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84662669,
+        "value": 0.84351088,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -27555,8 +27555,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 117,
@@ -28282,8 +28282,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.9786999821662903,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -28312,8 +28312,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 59,
@@ -29489,8 +29489,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2890054025.pdf",
@@ -30986,8 +30986,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -31016,8 +31016,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 110,
@@ -32829,8 +32829,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.4399999976158142,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -32857,8 +32857,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4377293771.pdf",
@@ -33900,8 +33900,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.685699999332428,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -33915,8 +33915,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 110,
@@ -34823,8 +34823,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.8273000121116638,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -34832,8 +34832,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 118,
@@ -36167,8 +36167,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 50,
@@ -36967,13 +36967,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7162,
+      "fwci": 0.7282,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64572011,
+        "value": 0.65155052,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -37339,8 +37339,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 60,
@@ -38602,8 +38602,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 2,
@@ -39947,8 +39947,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -40932,13 +40932,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 0.4329,
+      "fwci": 0.4274,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.41184408,
+        "value": 0.40975244,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -41195,13 +41195,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 1,
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14"
         },
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -41223,8 +41223,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 106,
@@ -41962,8 +41962,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -43104,13 +43104,13 @@
         "currency": "USD",
         "value_usd": 3160
       },
-      "fwci": 2.0605,
+      "fwci": 2.029,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73963516,
+        "value": 0.73825173,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -43532,8 +43532,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.821399986743927,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -43560,8 +43560,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 73,
@@ -45183,8 +45183,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -46303,8 +46303,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -47474,8 +47474,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -48486,8 +48486,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -48932,8 +48932,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -49531,8 +49531,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14"
         }
       ],
@@ -49540,8 +49540,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -50965,8 +50965,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -52747,8 +52747,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 98,
@@ -53281,8 +53281,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -53290,8 +53290,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -53835,8 +53835,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -54773,8 +54773,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -54795,7 +54795,7 @@
         "The": [
           0,
           43,
-          234
+          236
         ],
         "solidity": [
           1
@@ -54804,13 +54804,13 @@
           2,
           17,
           28,
-          82,
-          96,
-          112,
-          140,
-          178,
-          209,
-          238
+          83,
+          97,
+          113,
+          141,
+          180,
+          211,
+          240
         ],
         "porosity": [
           3
@@ -54821,21 +54821,21 @@
           46,
           59,
           71,
-          124,
-          128,
-          236,
-          250,
-          252
+          125,
+          129,
+          238,
+          252,
+          254
         ],
         "calcium": [
           5,
-          79
+          80
         ],
         "carbonate": [
           6,
           26,
-          80,
-          119
+          81,
+          120
         ],
         "rocks": [
           7
@@ -54843,9 +54843,9 @@
         "are": [
           8,
           56,
-          161,
-          211,
-          225
+          162,
+          213,
+          227
         ],
         "major": [
           10
@@ -54883,18 +54883,18 @@
         ],
         "diagenetic": [
           22,
-          215
+          217
         ],
         "process": [
           23,
-          242
+          244
         ],
         "that": [
           24,
           63,
-          117,
-          158,
-          170
+          118,
+          159,
+          172
         ],
         "converts": [
           25
@@ -54919,7 +54919,7 @@
         ],
         "these": [
           34,
-          165
+          166
         ],
         "rock": [
           35
@@ -54984,11 +54984,11 @@
         "the": [
           60,
           72,
-          101,
-          118,
-          214,
-          240,
-          248
+          102,
+          119,
+          216,
+          242,
+          250
         ],
         "low-anglecarbonate": [
           61
@@ -55004,9 +55004,9 @@
         ],
         "in": [
           66,
-          154,
-          164,
-          195
+          155,
+          165,
+          197
         ],
         "epeiric": [
           67
@@ -55019,414 +55019,418 @@
         ],
         "much": [
           70,
-          200
+          202
         ],
         "geological": [
           73
         ],
-        "past.In": [
+        "past.": [
           74
         ],
-        "this": [
-          75
-        ],
-        "study,": [
-          76
-        ],
-        "we": [
-          77
-        ],
-        "investigate": [
-          78
-        ],
-        "muds": [
-          81
-        ],
-        "associated": [
-          83,
-          143
-        ],
-        "pore": [
-          84
-        ],
-        "waters": [
-          85
-        ],
-        "from": [
-          86
-        ],
-        "a": [
-          87,
-          192
-        ],
-        "rangeof": [
-          88
-        ],
-        "depositional": [
-          89
-        ],
-        "environments,": [
-          90,
-          139,
-          184
-        ],
-        "including": [
-          91
-        ],
-        "mangroves,": [
-          92
-        ],
-        "tidal": [
-          93
-        ],
-        "channels,": [
-          94
-        ],
-        "sabkhas,": [
-          95
-        ],
-        "offshoresettings,": [
-          97
-        ],
-        "to": [
-          98,
-          203,
-          218
-        ],
-        "better": [
-          99
-        ],
-        "understand": [
-          100
-        ],
-        "processes": [
-          102,
-          160
-        ],
-        "controlling": [
-          103
-        ],
-        "micritization.": [
-          104
-        ],
-        "We": [
-          105
-        ],
-        "apply": [
-          106
-        ],
-        "an": [
-          107
-        ],
-        "integratedapproach": [
-          108
-        ],
-        "combining": [
-          109
-        ],
-        "sedimentological,": [
-          110
-        ],
-        "mineralogical,": [
-          111
-        ],
-        "geochemical": [
-          113
-        ],
-        "methods.": [
-          114
-        ],
-        "Preliminaryresults": [
-          115
-        ],
-        "indicate": [
-          116
-        ],
-        "mud": [
-          120
-        ],
-        "is": [
-          121,
-          141,
-          172,
-          199
-        ],
-        "predominantly": [
-          122
-        ],
-        "composed": [
-          123
-        ],
-        "aragonite,": [
-          125
-        ],
-        "with": [
-          126,
-          135,
-          144,
-          191
-        ],
-        "minoramounts": [
-          127
-        ],
-        "low": [
-          129
-        ],
-        "magnesium": [
-          130
-        ],
-        "calcite.": [
-          131
-        ],
-        "Boring": [
-          132
-        ],
-        "intensity": [
-          133
-        ],
-        "increases": [
-          134
-        ],
-        "depth,": [
-          136
-        ],
-        "particularly": [
-          137
-        ],
-        "intidal-channel": [
-          138
-        ],
-        "closely": [
-          142
-        ],
-        "physical": [
-          145
-        ],
-        "erosion": [
-          146
-        ],
-        "by": [
-          147,
-          174
-        ],
-        "endolithicfauna.": [
-          148
-        ],
         "In": [
-          149,
-          181
-        ],
-        "contrast,": [
-          150
-        ],
-        "crystal": [
-          151
-        ],
-        "morphologies": [
-          152
-        ],
-        "observed": [
-          153
-        ],
-        "sabkha": [
-          155
-        ],
-        "sediments": [
-          156
-        ],
-        "suggest": [
-          157
-        ],
-        "chemicalprecipitation": [
-          159
-        ],
-        "more": [
-          162
-        ],
-        "dominant": [
-          163
-        ],
-        "settings.Trace": [
-          166
-        ],
-        "element": [
-          167
-        ],
-        "systematics": [
-          168
-        ],
-        "reveal": [
-          169
-        ],
-        "micritization": [
-          171,
-          241
-        ],
-        "accompanied": [
-          173
-        ],
-        "systematic": [
-          175
-        ],
-        "changes": [
-          176
-        ],
-        "inSr/Ca": [
-          177
-        ],
-        "Mg/Ca": [
-          179,
-          210,
-          223
-        ],
-        "ratios.": [
-          180
-        ],
-        "all": [
-          182
-        ],
-        "tested": [
+          75,
+          150,
           183
         ],
-        "grain": [
-          185,
-          231
+        "this": [
+          76
         ],
-        "size": [
-          186,
-          232
+        "study,": [
+          77
         ],
-        "reduction": [
-          187
+        "we": [
+          78
         ],
-        "(i.e.,": [
-          188
+        "investigate": [
+          79
         ],
-        "micritization)": [
-          189
+        "muds": [
+          82
         ],
-        "isassociated": [
-          190
+        "associated": [
+          84,
+          144
         ],
-        "significant": [
-          193
+        "pore": [
+          85
         ],
-        "increase": [
+        "waters": [
+          86
+        ],
+        "from": [
+          87
+        ],
+        "a": [
+          88,
           194
         ],
-        "Mg/Ca,": [
-          196
+        "rangeof": [
+          89
         ],
-        "while": [
-          197
+        "depositional": [
+          90
         ],
-        "Sr/Ca": [
-          198,
-          208
+        "environments,": [
+          91,
+          140,
+          186
         ],
-        "less": [
-          201
+        "including": [
+          92
         ],
-        "sensitive": [
-          202
+        "mangroves,": [
+          93
         ],
-        "thesame": [
-          204
+        "tidal": [
+          94
         ],
-        "process.": [
-          205
+        "channels,": [
+          95
         ],
-        "While": [
-          206
+        "sabkhas,": [
+          96
         ],
-        "both": [
-          207
+        "offshoresettings,": [
+          98
         ],
-        "incorporated": [
-          212
-        ],
-        "within": [
-          213
-        ],
-        "aragonitelattice": [
-          216
-        ],
-        "according": [
-          217
-        ],
-        "their": [
-          219
-        ],
-        "respective": [
+        "to": [
+          99,
+          205,
           220
         ],
-        "partition": [
-          221
+        "better": [
+          100
         ],
-        "coefficients,": [
-          222
+        "understand": [
+          101
         ],
-        "ratios": [
-          224
+        "processes": [
+          103,
+          161
         ],
-        "strongly": [
-          226
+        "controlling": [
+          104
         ],
-        "increasedby": [
-          227
+        "micritization.": [
+          105
         ],
-        "adsorption": [
-          228
+        "We": [
+          106
         ],
-        "during": [
-          229
+        "apply": [
+          107
         ],
-        "micritization-related": [
-          230
+        "an": [
+          108
         ],
-        "changes.": [
-          233
+        "integratedapproach": [
+          109
         ],
-        "decoupling": [
-          235
+        "combining": [
+          110
         ],
-        "Mg": [
-          237
+        "sedimentological,": [
+          111
         ],
-        "Srduring": [
-          239
+        "mineralogical,": [
+          112
         ],
-        "may": [
+        "geochemical": [
+          114
+        ],
+        "methods.": [
+          115
+        ],
+        "Preliminaryresults": [
+          116
+        ],
+        "indicate": [
+          117
+        ],
+        "mud": [
+          121
+        ],
+        "is": [
+          122,
+          142,
+          174,
+          201
+        ],
+        "predominantly": [
+          123
+        ],
+        "composed": [
+          124
+        ],
+        "aragonite,": [
+          126
+        ],
+        "with": [
+          127,
+          136,
+          145,
+          193
+        ],
+        "minoramounts": [
+          128
+        ],
+        "low": [
+          130
+        ],
+        "magnesium": [
+          131
+        ],
+        "calcite.": [
+          132
+        ],
+        "Boring": [
+          133
+        ],
+        "intensity": [
+          134
+        ],
+        "increases": [
+          135
+        ],
+        "depth,": [
+          137
+        ],
+        "particularly": [
+          138
+        ],
+        "intidal-channel": [
+          139
+        ],
+        "closely": [
+          143
+        ],
+        "physical": [
+          146
+        ],
+        "erosion": [
+          147
+        ],
+        "by": [
+          148,
+          176
+        ],
+        "endolithicfauna.": [
+          149
+        ],
+        "contrast,": [
+          151
+        ],
+        "crystal": [
+          152
+        ],
+        "morphologies": [
+          153
+        ],
+        "observed": [
+          154
+        ],
+        "sabkha": [
+          156
+        ],
+        "sediments": [
+          157
+        ],
+        "suggest": [
+          158
+        ],
+        "chemicalprecipitation": [
+          160
+        ],
+        "more": [
+          163
+        ],
+        "dominant": [
+          164
+        ],
+        "settings.": [
+          167
+        ],
+        "Trace": [
+          168
+        ],
+        "element": [
+          169
+        ],
+        "systematics": [
+          170
+        ],
+        "reveal": [
+          171
+        ],
+        "micritization": [
+          173,
           243
         ],
-        "provide": [
-          244
+        "accompanied": [
+          175
         ],
-        "new": [
+        "systematic": [
+          177
+        ],
+        "changes": [
+          178
+        ],
+        "inSr/Ca": [
+          179
+        ],
+        "Mg/Ca": [
+          181,
+          212,
+          225
+        ],
+        "ratios.": [
+          182
+        ],
+        "all": [
+          184
+        ],
+        "tested": [
+          185
+        ],
+        "grain": [
+          187,
+          233
+        ],
+        "size": [
+          188,
+          234
+        ],
+        "reduction": [
+          189
+        ],
+        "(i.e.,": [
+          190
+        ],
+        "micritization)": [
+          191
+        ],
+        "isassociated": [
+          192
+        ],
+        "significant": [
+          195
+        ],
+        "increase": [
+          196
+        ],
+        "Mg/Ca,": [
+          198
+        ],
+        "while": [
+          199
+        ],
+        "Sr/Ca": [
+          200,
+          210
+        ],
+        "less": [
+          203
+        ],
+        "sensitive": [
+          204
+        ],
+        "thesame": [
+          206
+        ],
+        "process.": [
+          207
+        ],
+        "While": [
+          208
+        ],
+        "both": [
+          209
+        ],
+        "incorporated": [
+          214
+        ],
+        "within": [
+          215
+        ],
+        "aragonitelattice": [
+          218
+        ],
+        "according": [
+          219
+        ],
+        "their": [
+          221
+        ],
+        "respective": [
+          222
+        ],
+        "partition": [
+          223
+        ],
+        "coefficients,": [
+          224
+        ],
+        "ratios": [
+          226
+        ],
+        "strongly": [
+          228
+        ],
+        "increasedby": [
+          229
+        ],
+        "adsorption": [
+          230
+        ],
+        "during": [
+          231
+        ],
+        "micritization-related": [
+          232
+        ],
+        "changes.": [
+          235
+        ],
+        "decoupling": [
+          237
+        ],
+        "Mg": [
+          239
+        ],
+        "Srduring": [
+          241
+        ],
+        "may": [
           245
         ],
-        "constraints": [
+        "provide": [
           246
         ],
-        "on": [
+        "new": [
           247
         ],
-        "question": [
+        "constraints": [
+          248
+        ],
+        "on": [
           249
         ],
-        "themechanism": [
+        "question": [
           251
         ],
-        "micrite": [
+        "themechanism": [
           253
         ],
+        "micrite": [
+          255
+        ],
         "formation.": [
-          254
+          256
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7135397955",
       "counts_by_year": [],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2026-03-15T00:00:00"
     }
   ]

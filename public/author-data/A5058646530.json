@@ -20,7 +20,7 @@
     ],
     "full_name": "DROSTE, HENK, Shell Research B.V.,",
     "works_count": 52,
-    "cited_by_count": 2773,
+    "cited_by_count": 2776,
     "summary_stats": {
       "2yr_mean_citedness": 2.6666666666666665,
       "h_index": 22,
@@ -324,7 +324,7 @@
       {
         "id": "https://openalex.org/T13177",
         "display_name": "Geological and Geophysical Studies",
-        "value": 0.000023,
+        "value": 0.0000229,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -484,7 +484,7 @@
         "year": 2016,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 104
+        "cited_by_count": 105
       },
       {
         "year": 2017,
@@ -520,7 +520,7 @@
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 144
+        "cited_by_count": 146
       },
       {
         "year": 2023,
@@ -562,7 +562,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5058646530",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5058646530",
-    "updated_date": "2026-11-28T10:16:11",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -779,13 +779,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.9739,
+      "fwci": 7.9527,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 604,
+      "cited_by_count": 605,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97190498,
+        "value": 0.97165714,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1157,8 +1157,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2939888277.pdf",
@@ -2076,7 +2076,7 @@
         },
         {
           "year": 2016,
-          "cited_by_count": 27
+          "cited_by_count": 28
         },
         {
           "year": 2015,
@@ -2095,7 +2095,7 @@
           "cited_by_count": 23
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -2616,8 +2616,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 66,
@@ -4425,8 +4425,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2774779682.pdf",
@@ -5886,8 +5886,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 120,
@@ -7615,8 +7615,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 67,
@@ -8445,13 +8445,13 @@
         "value_usd": 4250
       },
       "apc_paid": null,
-      "fwci": 7.5766,
+      "fwci": 7.5621,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 148,
+      "cited_by_count": 149,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98112895,
+        "value": 0.9811352,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8729,8 +8729,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 88,
@@ -9669,7 +9669,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 8
+          "cited_by_count": 9
         },
         {
           "year": 2021,
@@ -9712,7 +9712,7 @@
           "cited_by_count": 13
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -10170,13 +10170,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.6815,
+      "fwci": 5.657,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 142,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95403693,
+        "value": 0.95398732,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -10504,7 +10504,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://doc.rero.ch/record/13992/files/PAL_E1006.pdf",
-          "pdf_url": "http://doc.rero.ch/record/13992/files/PAL_E1006.pdf",
+          "pdf_url": "https://doc.rero.ch/record/13992/files/PAL_E1006.pdf",
           "source": {
             "id": "https://openalex.org/S4306400148",
             "display_name": "reroDoc Digital Library",
@@ -10535,8 +10535,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -10549,8 +10549,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 79,
@@ -11523,7 +11523,521 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2048410163",
+      "doi": "https://doi.org/10.1016/0037-0738(90)90054-w",
+      "title": "Depositional cycles and source rock development in an epeiric intra-platform basin: the Hanifa Formation of the Arabian peninsula",
+      "display_name": "Depositional cycles and source rock development in an epeiric intra-platform basin: the Hanifa Formation of the Arabian peninsula",
+      "alternate_titles": [],
+      "publication_year": 1990,
+      "publication_date": "1990-12-01",
+      "ids": {
+        "openalex": "https://openalex.org/W2048410163",
+        "doi": "https://doi.org/10.1016/0037-0738(90)90054-w",
+        "mag": "2048410163"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/0037-0738(90)90054-w",
+        "doi": "https://doi.org/10.1016/0037-0738(90)90054-w",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/0037-0738(90)90054-w",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S85417211",
+          "display_name": "Sedimentary Geology",
+          "issn_l": "0037-0738",
+          "issn": [
+            "0037-0738",
+            "1879-0968"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Sedimentary Geology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2048410163"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5058646530",
+            "display_name": "Henk Droste",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0008-1422-1783",
+            "observed_orcids": [
+              "https://orcid.org/0009-0008-1422-1783"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I7923278",
+              "display_name": "Shell (Netherlands)",
+              "ror": "https://ror.org/00b5m4j81",
+              "country_code": "NL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I7923278"
+              ]
+            }
+          ],
+          "countries": [
+            "NL"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Henk Droste",
+          "raw_affiliation_strings": [
+            "Shell Research B.V., Volmerlaan 6, 2280 GD Rijswijk, The Netherlands"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Shell Research B.V., Volmerlaan 6, 2280 GD Rijswijk, The Netherlands",
+              "institution_ids": [
+                "https://openalex.org/I7923278"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5058646530"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I7923278"
+      ],
+      "apc_list": {
+        "value": 3160,
+        "currency": "USD",
+        "value_usd": 3160
+      },
+      "apc_paid": null,
+      "fwci": 3.7396,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 135,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.902922,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 93,
+        "max": 99
+      },
+      "biblio": {
+        "volume": "69",
+        "issue": "3-4",
+        "first_page": "281",
+        "last_page": "296"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10965",
+        "display_name": "Geological formations and processes",
+        "score": 0.9223999977111816,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1904",
+          "display_name": "Earth-Surface Processes"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.9223999977111816,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.03550000116229057,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.020899999886751175,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/hanifa-formation",
+          "display_name": "Hanifa Formation",
+          "score": 0.9940000176429749
+        },
+        {
+          "id": "https://openalex.org/keywords/sedimentary-cycles",
+          "display_name": "sedimentary cycles",
+          "score": 0.9300000071525574
+        },
+        {
+          "id": "https://openalex.org/keywords/transgressive-regressive-cycles",
+          "display_name": "transgressive-regressive cycles",
+          "score": 0.8489999771118164
+        },
+        {
+          "id": "https://openalex.org/keywords/source-rocks",
+          "display_name": "source rocks",
+          "score": 0.9089999794960022
+        },
+        {
+          "id": "https://openalex.org/keywords/sea-level-change",
+          "display_name": "sea-level change",
+          "score": 0.8659999966621399
+        },
+        {
+          "id": "https://openalex.org/keywords/middle-jurassic",
+          "display_name": "Middle Jurassic",
+          "score": 0.3930000066757202
+        },
+        {
+          "id": "https://openalex.org/keywords/facies-stacking",
+          "display_name": "facies stacking",
+          "score": 0.5
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.9213873744010925
+        },
+        {
+          "id": "https://openalex.org/C126753816",
+          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
+          "display_name": "Sedimentary depositional environment",
+          "level": 3,
+          "score": 0.8980727791786194
+        },
+        {
+          "id": "https://openalex.org/C146588470",
+          "wikidata": "https://www.wikidata.org/wiki/Q742139",
+          "display_name": "Facies",
+          "level": 3,
+          "score": 0.7888212203979492
+        },
+        {
+          "id": "https://openalex.org/C126559015",
+          "wikidata": "https://www.wikidata.org/wiki/Q1988844",
+          "display_name": "Source rock",
+          "level": 3,
+          "score": 0.6778901815414429
+        },
+        {
+          "id": "https://openalex.org/C2777620812",
+          "wikidata": "https://www.wikidata.org/wiki/Q904896",
+          "display_name": "Transgressive",
+          "level": 4,
+          "score": 0.6544363498687744
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.6540232300758362
+        },
+        {
+          "id": "https://openalex.org/C2780659211",
+          "wikidata": "https://www.wikidata.org/wiki/Q181699",
+          "display_name": "Carbonate",
+          "level": 2,
+          "score": 0.5820342898368835
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.5456472635269165
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.5141049027442932
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.4641156792640686
+        },
+        {
+          "id": "https://openalex.org/C191897082",
+          "wikidata": "https://www.wikidata.org/wiki/Q11467",
+          "display_name": "Metallurgy",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C192562407",
+          "wikidata": "https://www.wikidata.org/wiki/Q228736",
+          "display_name": "Materials science",
+          "level": 0,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/0037-0738(90)90054-w",
+          "doi": "https://doi.org/10.1016/0037-0738(90)90054-w",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/0037-0738(90)90054-w",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S85417211",
+            "display_name": "Sedimentary Geology",
+            "issn_l": "0037-0738",
+            "issn": [
+              "0037-0738",
+              "1879-0968"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-c",
+              "jufo-1",
+              "norway-1",
+              "poland-100",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Sedimentary Geology",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322447",
+          "display_name": "Qatar Petroleum",
+          "ror": "https://ror.org/02g4n1614"
+        }
+      ],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 16,
+      "referenced_works": [
+        "https://openalex.org/W1579705084",
+        "https://openalex.org/W1580287752",
+        "https://openalex.org/W1584354900",
+        "https://openalex.org/W1980115633",
+        "https://openalex.org/W2048888468",
+        "https://openalex.org/W2062881688",
+        "https://openalex.org/W2068451724",
+        "https://openalex.org/W2079442945",
+        "https://openalex.org/W2113147151",
+        "https://openalex.org/W2124252057",
+        "https://openalex.org/W2136195355",
+        "https://openalex.org/W2164338243",
+        "https://openalex.org/W2228569540",
+        "https://openalex.org/W2269768242",
+        "https://openalex.org/W4205550164",
+        "https://openalex.org/W4214634148"
+      ],
+      "related_works": [
+        "https://openalex.org/W2330269340",
+        "https://openalex.org/W2023502112",
+        "https://openalex.org/W2121126365",
+        "https://openalex.org/W2068451724",
+        "https://openalex.org/W2054958085",
+        "https://openalex.org/W4381799952",
+        "https://openalex.org/W148932376",
+        "https://openalex.org/W1585755090",
+        "https://openalex.org/W2777090130",
+        "https://openalex.org/W2129594025"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2048410163",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 11
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 11
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 13
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 2
+        }
+      ],
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11989,8 +12503,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -12541,520 +13055,6 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2019-04-25T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2048410163",
-      "doi": "https://doi.org/10.1016/0037-0738(90)90054-w",
-      "title": "Depositional cycles and source rock development in an epeiric intra-platform basin: the Hanifa Formation of the Arabian peninsula",
-      "display_name": "Depositional cycles and source rock development in an epeiric intra-platform basin: the Hanifa Formation of the Arabian peninsula",
-      "alternate_titles": [],
-      "publication_year": 1990,
-      "publication_date": "1990-12-01",
-      "ids": {
-        "openalex": "https://openalex.org/W2048410163",
-        "doi": "https://doi.org/10.1016/0037-0738(90)90054-w",
-        "mag": "2048410163"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/0037-0738(90)90054-w",
-        "doi": "https://doi.org/10.1016/0037-0738(90)90054-w",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/0037-0738(90)90054-w",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S85417211",
-          "display_name": "Sedimentary Geology",
-          "issn_l": "0037-0738",
-          "issn": [
-            "0037-0738",
-            "1879-0968"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-c",
-            "jufo-1",
-            "norway-1",
-            "poland-100",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Sedimentary Geology",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2048410163"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5058646530",
-            "display_name": "Henk Droste",
-            "type": null,
-            "orcid": "https://orcid.org/0009-0008-1422-1783",
-            "observed_orcids": [
-              "https://orcid.org/0009-0008-1422-1783"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I7923278",
-              "display_name": "Shell (Netherlands)",
-              "ror": "https://ror.org/00b5m4j81",
-              "country_code": "NL",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I7923278"
-              ]
-            }
-          ],
-          "countries": [
-            "NL"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Henk Droste",
-          "raw_affiliation_strings": [
-            "Shell Research B.V., Volmerlaan 6, 2280 GD Rijswijk, The Netherlands"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Shell Research B.V., Volmerlaan 6, 2280 GD Rijswijk, The Netherlands",
-              "institution_ids": [
-                "https://openalex.org/I7923278"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5058646530"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I7923278"
-      ],
-      "apc_list": {
-        "value": 3160,
-        "currency": "USD",
-        "value_usd": 3160
-      },
-      "apc_paid": null,
-      "fwci": 3.7532,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 134,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.90364646,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 93,
-        "max": 99
-      },
-      "biblio": {
-        "volume": "69",
-        "issue": "3-4",
-        "first_page": "281",
-        "last_page": "296"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10965",
-        "display_name": "Geological formations and processes",
-        "score": 0.9223999977111816,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.9223999977111816,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.03550000116229057,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.020899999886751175,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/hanifa-formation",
-          "display_name": "Hanifa Formation",
-          "score": 0.9940000176429749
-        },
-        {
-          "id": "https://openalex.org/keywords/sedimentary-cycles",
-          "display_name": "sedimentary cycles",
-          "score": 0.9300000071525574
-        },
-        {
-          "id": "https://openalex.org/keywords/transgressive-regressive-cycles",
-          "display_name": "transgressive-regressive cycles",
-          "score": 0.8489999771118164
-        },
-        {
-          "id": "https://openalex.org/keywords/source-rocks",
-          "display_name": "source rocks",
-          "score": 0.9089999794960022
-        },
-        {
-          "id": "https://openalex.org/keywords/sea-level-change",
-          "display_name": "sea-level change",
-          "score": 0.8659999966621399
-        },
-        {
-          "id": "https://openalex.org/keywords/middle-jurassic",
-          "display_name": "Middle Jurassic",
-          "score": 0.3930000066757202
-        },
-        {
-          "id": "https://openalex.org/keywords/facies-stacking",
-          "display_name": "facies stacking",
-          "score": 0.5
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.9213873744010925
-        },
-        {
-          "id": "https://openalex.org/C126753816",
-          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
-          "display_name": "Sedimentary depositional environment",
-          "level": 3,
-          "score": 0.8980727791786194
-        },
-        {
-          "id": "https://openalex.org/C146588470",
-          "wikidata": "https://www.wikidata.org/wiki/Q742139",
-          "display_name": "Facies",
-          "level": 3,
-          "score": 0.7888212203979492
-        },
-        {
-          "id": "https://openalex.org/C126559015",
-          "wikidata": "https://www.wikidata.org/wiki/Q1988844",
-          "display_name": "Source rock",
-          "level": 3,
-          "score": 0.6778901815414429
-        },
-        {
-          "id": "https://openalex.org/C2777620812",
-          "wikidata": "https://www.wikidata.org/wiki/Q904896",
-          "display_name": "Transgressive",
-          "level": 4,
-          "score": 0.6544363498687744
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.6540232300758362
-        },
-        {
-          "id": "https://openalex.org/C2780659211",
-          "wikidata": "https://www.wikidata.org/wiki/Q181699",
-          "display_name": "Carbonate",
-          "level": 2,
-          "score": 0.5820342898368835
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.5456472635269165
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.5141049027442932
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.4641156792640686
-        },
-        {
-          "id": "https://openalex.org/C191897082",
-          "wikidata": "https://www.wikidata.org/wiki/Q11467",
-          "display_name": "Metallurgy",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C192562407",
-          "wikidata": "https://www.wikidata.org/wiki/Q228736",
-          "display_name": "Materials science",
-          "level": 0,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1016/0037-0738(90)90054-w",
-          "doi": "https://doi.org/10.1016/0037-0738(90)90054-w",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/0037-0738(90)90054-w",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S85417211",
-            "display_name": "Sedimentary Geology",
-            "issn_l": "0037-0738",
-            "issn": [
-              "0037-0738",
-              "1879-0968"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-c",
-              "jufo-1",
-              "norway-1",
-              "poland-100",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Sedimentary Geology",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320322447",
-          "display_name": "Qatar Petroleum",
-          "ror": "https://ror.org/02g4n1614"
-        }
-      ],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 16,
-      "referenced_works": [
-        "https://openalex.org/W1579705084",
-        "https://openalex.org/W1580287752",
-        "https://openalex.org/W1584354900",
-        "https://openalex.org/W1980115633",
-        "https://openalex.org/W2048888468",
-        "https://openalex.org/W2062881688",
-        "https://openalex.org/W2068451724",
-        "https://openalex.org/W2079442945",
-        "https://openalex.org/W2113147151",
-        "https://openalex.org/W2124252057",
-        "https://openalex.org/W2136195355",
-        "https://openalex.org/W2164338243",
-        "https://openalex.org/W2228569540",
-        "https://openalex.org/W2269768242",
-        "https://openalex.org/W4205550164",
-        "https://openalex.org/W4214634148"
-      ],
-      "related_works": [
-        "https://openalex.org/W2330269340",
-        "https://openalex.org/W2023502112",
-        "https://openalex.org/W2121126365",
-        "https://openalex.org/W2068451724",
-        "https://openalex.org/W2054958085",
-        "https://openalex.org/W4381799952",
-        "https://openalex.org/W148932376",
-        "https://openalex.org/W1585755090",
-        "https://openalex.org/W2777090130",
-        "https://openalex.org/W2129594025"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2048410163",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 8
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 10
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 11
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 13
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 5
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2012,
-          "cited_by_count": 2
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2016-06-24T00:00:00"
     },
     {
       "id": "https://openalex.org/W2773138833",
@@ -13886,8 +13886,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2773138833.pdf",
@@ -15399,8 +15399,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 41,
@@ -17342,8 +17342,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 79,
@@ -19030,8 +19030,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 409,
@@ -21070,8 +21070,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 61,
@@ -22309,8 +22309,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 21,
@@ -23573,14 +23573,14 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 14.6381,
+      "fwci": 14.5647,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 59,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99014337,
-        "is_in_top_1_percent": true,
+        "value": 0.98924731,
+        "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
@@ -23832,8 +23832,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -25099,7 +25099,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2021-06-07T00:00:00"
     },
     {
@@ -25462,8 +25462,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -26015,8 +26015,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -27192,8 +27192,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 46,
@@ -28495,8 +28495,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 37,
@@ -29962,8 +29962,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -31917,8 +31917,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 13,
@@ -32872,8 +32872,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -33737,8 +33737,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -34388,8 +34388,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -35123,8 +35123,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 1,
@@ -35533,8 +35533,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -35850,8 +35850,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -36436,8 +36436,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -37819,16 +37819,16 @@
       "sustainable_development_goals": [
         {
           "display_name": "Life below water",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 1
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -38222,8 +38222,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -38821,8 +38821,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -39191,8 +39191,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -40512,8 +40512,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -41649,8 +41649,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -42124,8 +42124,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -43247,8 +43247,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -43731,8 +43731,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -44617,8 +44617,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2314467085.pdf",
@@ -44640,7 +44640,7 @@
       ],
       "abstract_inverted_index": {
         "3": [
-          188
+          189
         ],
         "This": [
           0
@@ -44653,13 +44653,13 @@
           61,
           73,
           95,
-          111,
-          129
+          112,
+          130
         ],
         "for": [
           3,
           13,
-          180
+          181
         ],
         "an": [
           4
@@ -44690,8 +44690,8 @@
         ],
         "this": [
           14,
-          149,
-          171
+          150,
+          172
         ],
         "conference.": [
           15
@@ -44702,7 +44702,8 @@
         "The": [
           17,
           58,
-          75
+          75,
+          106
         ],
         "regional": [
           18
@@ -44717,20 +44718,20 @@
           63,
           83,
           100,
-          107,
-          125,
-          134,
-          154,
-          170,
-          238,
-          245,
-          259,
-          274,
-          282,
-          295,
-          303,
-          317,
-          325
+          108,
+          126,
+          135,
+          155,
+          171,
+          239,
+          246,
+          260,
+          275,
+          283,
+          296,
+          304,
+          318,
+          326
         ],
         "well": [
           21
@@ -44750,14 +44751,14 @@
           51,
           69,
           81,
-          122,
-          144,
-          218,
-          223,
-          271,
-          298,
-          306,
-          314
+          123,
+          145,
+          219,
+          224,
+          272,
+          299,
+          307,
+          315
         ],
         "published": [
           26
@@ -44768,8 +44769,8 @@
         "from": [
           28,
           66,
-          151,
-          286
+          152,
+          287
         ],
         "the": [
           29,
@@ -44779,72 +44780,72 @@
           70,
           92,
           101,
-          108,
-          118,
-          123,
-          126,
-          132,
-          135,
-          152,
-          155,
-          165,
-          168,
-          181,
-          187,
-          200,
-          204,
-          211,
-          221,
-          235,
-          239,
-          243,
-          246,
-          253,
-          268,
-          275,
-          291,
-          296,
-          322,
-          326
+          109,
+          119,
+          124,
+          127,
+          133,
+          136,
+          153,
+          156,
+          166,
+          169,
+          182,
+          188,
+          201,
+          205,
+          212,
+          222,
+          236,
+          240,
+          244,
+          247,
+          254,
+          269,
+          276,
+          292,
+          297,
+          323,
+          327
         ],
         "southern": [
           30,
-          222,
-          270,
-          323
+          223,
+          271,
+          324
         ],
         "part": [
           31,
-          324
+          325
         ],
         "Arabian": [
           34,
-          327
+          328
         ],
         "Peninsula": [
           35
         ],
         "has": [
           36,
-          309
+          310
         ],
         "led": [
           37
         ],
         "to": [
           38,
-          267,
-          312
+          268,
+          313
         ],
         "a": [
           39,
           79,
           84,
           96,
-          139,
-          175,
-          257,
-          280
+          140,
+          176,
+          258,
+          281
         ],
         "breakthrough": [
           40
@@ -44852,18 +44853,18 @@
         "in": [
           41,
           52,
-          210,
-          256,
-          279,
-          321
+          211,
+          257,
+          280,
+          322
         ],
         "understanding": [
           42,
-          299
+          300
         ],
         "stratigraphy": [
           44,
-          294
+          295
         ],
         "depositional": [
           46
@@ -44876,7 +44877,7 @@
           59,
           77,
           94,
-          120
+          121
         ],
         "extracting": [
           53
@@ -44904,7 +44905,7 @@
         ],
         "tracts": [
           65,
-          191
+          192
         ],
         "two": [
           67
@@ -44929,19 +44930,19 @@
         ],
         "TST": [
           80,
-          106
+          107
         ],
         "HST": [
           82,
-          124
+          125
         ],
         "supersequence": [
           85,
           103,
-          110,
-          128,
-          150,
-          189
+          111,
+          129,
+          151,
+          190
         ],
         "(Early": [
           86
@@ -44960,15 +44961,15 @@
         ],
         "while": [
           91,
-          214
+          215
         ],
         "Upper": [
           93
         ],
         "LST": [
           97,
-          153,
-          244
+          154,
+          245
         ],
         "prograding": [
           98
@@ -44978,376 +44979,376 @@
         ],
         "next": [
           102,
-          156
+          157
         ],
         "(late": [
           104
         ],
-        "Aptian).The": [
+        "Aptian).": [
           105
         ],
         "older": [
-          109,
-          201
+          110,
+          202
         ],
         "distributed": [
-          112
-        ],
-        "more": [
           113
         ],
+        "more": [
+          114
+        ],
         "or": [
-          114,
-          227,
-          278
+          115,
+          228,
+          279
         ],
         "less": [
-          115
-        ],
-        "equally": [
           116
         ],
-        "over": [
+        "equally": [
           117
         ],
+        "over": [
+          118
+        ],
         "entire": [
-          119
+          120
         ],
         "province": [
-          121
+          122
         ],
         "same": [
-          127
+          128
         ],
         "characterized": [
-          130
-        ],
-        "by": [
           131
         ],
+        "by": [
+          132
+        ],
         "development": [
-          133
+          134
         ],
         "Bab": [
-          136,
-          212,
-          240,
-          254,
-          276
-        ],
-        "Basin": [
           137,
           213,
+          241,
           255,
           277
         ],
-        "with": [
+        "Basin": [
           138,
-          186
+          214,
+          256,
+          278
+        ],
+        "with": [
+          139,
+          187
         ],
         "well-marked": [
-          140
-        ],
-        "differentiation": [
           141
         ],
-        "between": [
+        "differentiation": [
           142
         ],
+        "between": [
+          143
+        ],
         "basin": [
-          143,
-          225
+          144,
+          226
         ],
         "margins.": [
-          145
-        ],
-        "An": [
           146
         ],
-        "unconformity": [
+        "An": [
           147
         ],
-        "separates": [
+        "unconformity": [
           148
         ],
-        "Supersequence": [
-          157
+        "separates": [
+          149
         ],
-        "during": [
+        "Supersequence": [
           158
         ],
-        "which": [
+        "during": [
           159
         ],
+        "which": [
+          160
+        ],
         "new": [
-          160,
-          249
+          161,
+          250
         ],
         "carbonate": [
-          161,
-          197
+          162,
+          198
         ],
         "facies": [
-          162,
-          184,
-          198,
-          216
+          163,
+          185,
+          199,
+          217
         ],
         "prograded": [
-          163,
-          251
-        ],
-        "into": [
           164,
           252
         ],
-        "BabBasin.": [
-          166
+        "into": [
+          165,
+          253
         ],
-        "On": [
+        "BabBasin.": [
           167
         ],
+        "On": [
+          168
+        ],
         "basis": [
-          169
+          170
         ],
         "subdivision,": [
-          172
-        ],
-        "we": [
           173
         ],
-        "propose": [
+        "we": [
           174
         ],
-        "new,": [
-          176
+        "propose": [
+          175
         ],
-        "unified": [
+        "new,": [
           177
         ],
-        "stratigraphic": [
+        "unified": [
           178
         ],
-        "nomenclature": [
+        "stratigraphic": [
           179
         ],
-        "Shuaiba.": [
-          182
+        "nomenclature": [
+          180
         ],
-        "Depositional": [
+        "Shuaiba.": [
           183
         ],
+        "Depositional": [
+          184
+        ],
         "associated": [
-          185
+          186
         ],
         "systems": [
-          190
+          191
         ],
         "are": [
-          192
-        ],
-        "markedly": [
           193
         ],
-        "different.": [
+        "markedly": [
           194
         ],
-        "Monotonous,": [
+        "different.": [
           195
         ],
-        "widespread": [
+        "Monotonous,": [
           196
         ],
+        "widespread": [
+          197
+        ],
         "dominated": [
-          199
+          200
         ],
         "supersequence.": [
-          202
-        ],
-        "During": [
           203
         ],
-        "HST,": [
-          205
+        "During": [
+          204
         ],
-        "organic-rich": [
+        "HST,": [
           206
         ],
-        "fine": [
+        "organic-rich": [
           207
         ],
-        "carbonates": [
+        "fine": [
           208
         ],
-        "accumulated": [
+        "carbonates": [
           209
         ],
+        "accumulated": [
+          210
+        ],
         "rudist-rich": [
-          215
+          216
         ],
         "lined": [
-          217
+          218
         ],
         "vertically": [
-          219
-        ],
-        "enhanced": [
           220
         ],
+        "enhanced": [
+          221
+        ],
         "western": [
-          224,
-          272
-        ],
-        "margin": [
-          226
-        ],
-        "developed": [
-          228
-        ],
-        "as": [
-          229
-        ],
-        "relatively": [
-          230
-        ],
-        "large": [
-          231
-        ],
-        "isolated": [
-          232,
-          288
-        ],
-        "platforms": [
-          233,
-          250
-        ],
-        "on": [
-          234
-        ],
-        "eastern": [
-          236
-        ],
-        "slope": [
-          237
-        ],
-        "Basin.": [
-          241
-        ],
-        "In": [
-          242
-        ],
-        "younger": [
-          247
-        ],
-        "supersequence,": [
-          248
-        ],
-        "series": [
-          258,
-          281
-        ],
-        "sub-linear,": [
-          260
-        ],
-        "regular": [
-          261
-        ],
-        "clinoforms": [
-          262,
-          297
-        ],
-        "that": [
-          263
-        ],
-        "grew": [
-          264
-        ],
-        "either": [
-          265
-        ],
-        "parallel": [
-          266
-        ],
-        "pre-existing": [
-          269,
-          287
-        ],
-        "margins": [
+          225,
           273
         ],
-        "concentric": [
-          283
+        "margin": [
+          227
         ],
-        "rings,": [
-          284
+        "developed": [
+          229
         ],
-        "away": [
-          285
+        "as": [
+          230
         ],
-        "platforms.": [
+        "relatively": [
+          231
+        ],
+        "large": [
+          232
+        ],
+        "isolated": [
+          233,
           289
         ],
-        "Extracting": [
+        "platforms": [
+          234,
+          251
+        ],
+        "on": [
+          235
+        ],
+        "eastern": [
+          237
+        ],
+        "slope": [
+          238
+        ],
+        "Basin.": [
+          242
+        ],
+        "In": [
+          243
+        ],
+        "younger": [
+          248
+        ],
+        "supersequence,": [
+          249
+        ],
+        "series": [
+          259,
+          282
+        ],
+        "sub-linear,": [
+          261
+        ],
+        "regular": [
+          262
+        ],
+        "clinoforms": [
+          263,
+          298
+        ],
+        "that": [
+          264
+        ],
+        "grew": [
+          265
+        ],
+        "either": [
+          266
+        ],
+        "parallel": [
+          267
+        ],
+        "pre-existing": [
+          270,
+          288
+        ],
+        "margins": [
+          274
+        ],
+        "concentric": [
+          284
+        ],
+        "rings,": [
+          285
+        ],
+        "away": [
+          286
+        ],
+        "platforms.": [
           290
         ],
-        "detailed": [
-          292
+        "Extracting": [
+          291
         ],
-        "sequence": [
+        "detailed": [
           293
         ],
-        "reservoir": [
-          300
+        "sequence": [
+          294
         ],
-        "quality,": [
+        "reservoir": [
           301
         ],
-        "presence": [
+        "quality,": [
           302
         ],
-        "intraformational": [
-          304
+        "presence": [
+          303
         ],
-        "seals": [
+        "intraformational": [
           305
         ],
-        "trap": [
-          307
+        "seals": [
+          306
         ],
-        "configuration": [
+        "trap": [
           308
         ],
-        "allowed": [
-          310
+        "configuration": [
+          309
         ],
-        "us": [
+        "allowed": [
           311
         ],
+        "us": [
+          312
+        ],
         "identify": [
-          313
+          314
         ],
         "predict": [
-          315
-        ],
-        "areas": [
           316
         ],
-        "higher": [
-          318
+        "areas": [
+          317
         ],
-        "HC": [
+        "higher": [
           319
         ],
-        "prospectivity": [
+        "HC": [
           320
         ],
+        "prospectivity": [
+          321
+        ],
         "Peninsula.": [
-          328
+          329
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2314467085",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -45718,8 +45719,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -46415,8 +46416,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -47303,8 +47304,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -47937,16 +47938,16 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 0.4399999976158142,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -48993,8 +48994,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -50197,8 +50198,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -50217,36 +50218,38 @@
       ],
       "abstract_inverted_index": {
         "1": [
-          241
+          244
         ],
         "150": [
-          127,
-          385
+          128,
+          389
         ],
         "250": [
-          229
+          232
         ],
         "1300": [
-          345
+          349
         ],
         "The": [
           0,
           23,
-          157,
-          274,
-          305
+          159,
+          277,
+          308,
+          329,
+          423
         ],
         "Late": [
           1,
-          326
+          330
         ],
         "Cretaceous": [
           2,
-          76
+          77
         ],
         "emplacement": [
           3,
-          299
+          302
         ],
         "of": [
           4,
@@ -50254,24 +50257,24 @@
           34,
           49,
           59,
-          92,
-          98,
-          109,
-          171,
-          207,
-          215,
-          233,
-          238,
-          248,
-          282,
-          335,
-          349,
-          367,
-          411,
-          442,
-          462,
-          472,
-          483
+          93,
+          99,
+          110,
+          173,
+          209,
+          217,
+          236,
+          241,
+          251,
+          285,
+          339,
+          353,
+          371,
+          415,
+          447,
+          467,
+          477,
+          488
         ],
         "the": [
           5,
@@ -50282,106 +50285,106 @@
           47,
           50,
           60,
-          74,
-          82,
-          90,
-          99,
-          110,
-          113,
-          130,
-          148,
-          155,
-          161,
-          168,
-          208,
-          212,
-          216,
-          221,
-          245,
-          249,
-          270,
-          291,
+          75,
+          83,
+          91,
+          100,
+          111,
+          114,
+          132,
+          150,
+          157,
+          163,
+          170,
+          210,
+          214,
+          218,
+          224,
+          248,
+          252,
+          273,
           294,
-          302,
-          315,
-          324,
-          332,
-          353,
-          368,
-          412,
-          417,
+          297,
+          305,
+          318,
+          327,
+          336,
+          357,
+          372,
+          416,
           421,
-          439,
-          446,
-          459,
-          463,
-          481,
-          488,
-          491
+          426,
+          444,
+          451,
+          464,
+          468,
+          486,
+          493,
+          496
         ],
         "Semail": [
           6
         ],
         "ophiolite": [
           7,
-          422,
-          464
+          427,
+          469
         ],
         "and": [
           8,
           25,
           53,
-          106,
-          119,
-          141,
-          151,
-          224,
-          260,
-          266,
-          287,
-          338,
-          409,
-          434,
-          466,
-          490
+          107,
+          120,
+          143,
+          153,
+          227,
+          263,
+          269,
+          290,
+          342,
+          413,
+          439,
+          471,
+          495
         ],
         "underlying": [
           9
         ],
         "thrust": [
           10,
-          149
+          151
         ],
         "sheets": [
           11
         ],
         "onto": [
           12,
-          154
+          156
         ],
         "Arabian": [
           14,
-          217
+          219
         ],
         "continental": [
           15,
-          414
+          418
         ],
         "margin": [
           16,
-          214,
-          415
+          216,
+          419
         ],
         "is": [
           17,
           38,
-          63,
-          87,
-          225,
-          277,
-          319,
-          355,
-          372
+          64,
+          88,
+          228,
+          280,
+          322,
+          359,
+          376
         ],
         "well": [
           18
@@ -50391,15 +50394,15 @@
         ],
         "by": [
           20,
-          122,
-          174,
-          196,
-          227,
-          257,
-          279,
-          374,
-          431,
-          476
+          123,
+          176,
+          198,
+          230,
+          260,
+          282,
+          378,
+          436,
+          481
         ],
         "geochronological": [
           21
@@ -50412,13 +50415,13 @@
         ],
         "development": [
           27,
-          91,
-          173
+          92,
+          175
         ],
         "foreland": [
           30,
           51,
-          94
+          95
         ],
         "basin": [
           31,
@@ -50426,27 +50429,27 @@
         ],
         "in": [
           32,
-          96,
-          220,
-          301,
-          314,
-          331,
-          365,
-          400,
-          416
+          97,
+          223,
+          304,
+          317,
+          335,
+          369,
+          404,
+          420
         ],
         "front": [
           33,
-          97,
-          366
+          98,
+          370
         ],
         "advancing": [
           36,
-          101
+          102
         ],
         "nappes": [
           37,
-          292
+          295
         ],
         "still": [
           39
@@ -50459,9 +50462,9 @@
         ],
         "This": [
           42,
-          251,
-          370,
-          393
+          254,
+          374,
+          397
         ],
         "study": [
           43
@@ -50472,12 +50475,12 @@
         "to": [
           45,
           56,
-          89,
-          293,
-          328,
-          357,
-          384,
-          398
+          90,
+          296,
+          332,
+          361,
+          388,
+          402
         ],
         "unravel": [
           46
@@ -50490,8 +50493,8 @@
         ],
         "this": [
           55,
-          86,
-          450
+          87,
+          455
         ],
         "different": [
           57
@@ -50501,722 +50504,729 @@
         ],
         "nappe": [
           61,
-          298
+          301
         ],
-        "emplacement.Obduction": [
+        "emplacement.": [
           62
         ],
+        "Obduction": [
+          63
+        ],
         "associated": [
-          64,
-          380
+          65,
+          384
         ],
         "with": [
-          65,
-          137,
-          381,
-          389,
-          404
-        ],
-        "a": [
           66,
-          93,
-          133,
-          175,
-          189,
-          234,
-          280,
-          358,
-          361,
-          375,
-          426,
-          469
-        ],
-        "major": [
-          67
-        ],
-        "regional": [
-          68
-        ],
-        "Turonian": [
-          69
-        ],
-        "(92Ma)": [
-          70
-        ],
-        "unconformity": [
-          71,
-          159
-        ],
-        "that": [
-          72,
-          200,
-          297,
-          449
-        ],
-        "ended": [
-          73,
-          219,
-          300
-        ],
-        "middle": [
-          75
-        ],
-        "shallow": [
-          77
-        ],
-        "water": [
-          78
-        ],
-        "carbonate": [
-          79,
-          163,
-          183
-        ],
-        "deposition": [
-          80,
-          330
-        ],
-        "on": [
-          81,
-          160
-        ],
-        "passive": [
-          83
-        ],
-        "margin.": [
-          84,
-          156
-        ],
-        "Locally": [
-          85
-        ],
-        "related": [
-          88,
-          397,
-          458
-        ],
-        "bulge": [
-          95
-        ],
-        "southward": [
-          100
-        ],
-        "nappes.": [
-          102
-        ],
-        "It": [
-          103
-        ],
-        "caused": [
-          104
-        ],
-        "collapse": [
-          105,
-          265
-        ],
-        "erosional": [
-          107
-        ],
-        "recession": [
-          108
-        ],
-        "platform": [
-          111,
-          114,
           139,
-          164
-        ],
-        "margin;": [
-          112
-        ],
-        "top": [
-          115
-        ],
-        "was": [
-          116,
-          120,
-          165,
-          195,
-          425,
-          451
-        ],
-        "subaerially": [
-          117
-        ],
-        "exposed": [
-          118,
-          162,
-          310
-        ],
-        "incised": [
-          121,
-          256
-        ],
-        "fluvial": [
-          123
-        ],
-        "valley": [
-          124
-        ],
-        "systems": [
-          125
-        ],
-        "some": [
-          126,
-          228
-        ],
-        "m": [
-          128,
-          178,
-          346,
-          386
-        ],
-        "deep.Along": [
-          129
-        ],
-        "collapsed": [
-          131
-        ],
-        "margin,": [
-          132
-        ],
-        "sedimentary": [
-          134
-        ],
-        "mélange": [
-          135
-        ],
-        "formed": [
-          136
-        ],
-        "re-deposited": [
-          138
-        ],
-        "sediments": [
-          140,
-          351
-        ],
-        "blocks.": [
-          142
-        ],
-        "These": [
-          143
-        ],
-        "were": [
-          144,
-          201
-        ],
-        "later": [
-          145
-        ],
-        "incorporated": [
-          146
-        ],
-        "into": [
-          147,
-          188,
-          244
-        ],
-        "complex": [
-          150,
-          237,
-          424
-        ],
-        "returned": [
-          152
-        ],
-        "tectonically": [
-          153
-        ],
-        "subaerial": [
-          158
-        ],
-        "onlapped": [
-          166,
-          278
-        ],
-        "during": [
-          167,
-          269
-        ],
-        "initial": [
-          169
-        ],
-        "phase": [
-          170
-        ],
-        "foredeep": [
-          172,
-          333,
-          419
-        ],
-        "thin": [
-          176
-        ],
-        "(150": [
-          177
-        ],
-        "thick": [
-          179,
-          243
-        ],
-        "150km": [
-          180
-        ],
-        "wide)": [
-          181
-        ],
-        "transgressive": [
-          182
-        ],
-        "ramp": [
-          184
-        ],
-        "as": [
-          185
-        ],
-        "it": [
-          186
-        ],
-        "subsided": [
-          187
-        ],
-        "starved": [
-          190
-        ],
-        "foredeep.": [
-          191,
-          250
-        ],
-        "Further": [
-          192
-        ],
-        "forebulge": [
-          193,
-          489
-        ],
-        "onlap": [
-          194,
-          290
-        ],
-        "fine-grained": [
-          197
-        ],
-        "coastal": [
-          198
-        ],
-        "clastics": [
-          199,
-          306,
-          313
-        ],
-        "sourced": [
-          202,
-          308
-        ],
-        "laterally": [
-          203
-        ],
-        "from": [
-          204,
-          309,
-          323,
-          352,
-          438,
-          445,
-          486
-        ],
-        "local": [
-          205,
-          435
-        ],
-        "uplift": [
-          206,
-          379,
-          455
-        ],
-        "Huqf": [
-          209,
-          316
-        ],
-        "Basement": [
-          210
-        ],
-        "along": [
-          211,
-          420
-        ],
-        "eastern": [
-          213,
-          401
-        ],
-        "Plate.Transgression": [
-          218
-        ],
-        "Santonian": [
-          222
-        ],
-        "(85Ma)": [
-          223
-        ],
-        "followed": [
-          226
-        ],
-        "km": [
-          230,
-          242
-        ],
-        "northward": [
-          231
-        ],
-        "progradation": [
-          232
-        ],
-        "mud-prone": [
-          235
-        ],
-        "delta": [
-          236
-        ],
-        "more": [
-          239,
-          343
-        ],
-        "than": [
-          240,
-          344
-        ],
-        "southeastern": [
-          246
-        ],
-        "part": [
-          247
-        ],
-        "deltaic": [
-          252
-        ],
-        "wedge": [
-          253
-        ],
-        "has": [
-          254
-        ],
-        "been": [
-          255
-        ],
-        "deep": [
-          258,
-          387
-        ],
-        "canyons": [
-          259
-        ],
-        "slump": [
-          261
-        ],
-        "scars": [
-          262
-        ],
-        "suggesting": [
-          263
-        ],
-        "slope": [
-          264,
-          276
-        ],
-        "sediment": [
-          267,
-          443,
-          484
-        ],
-        "by-pass": [
-          268
-        ],
-        "Early": [
-          271
-        ],
-        "Campanian": [
-          272,
-          327,
-          377
-        ],
-        "(83Ma).": [
-          273
-        ],
-        "eroded": [
-          275
-        ],
-        "sequence": [
-          281,
-          371
-        ],
-        "laterally-derived": [
-          283
-        ],
-        "siliciclastic": [
-          284
-        ],
-        "turbidite": [
-          285
-        ],
-        "siltstones": [
-          286
-        ],
-        "sands": [
-          288
-        ],
-        "which": [
-          289,
-          340
-        ],
-        "north": [
-          295
-        ],
-        "demonstrating": [
-          296
-        ],
-        "early": [
-          303
-        ],
-        "Campanian.": [
-          304
-        ],
-        "are": [
-          307
-        ],
-        "Upper": [
-          311
-        ],
-        "Paleozoic": [
-          312
-        ],
-        "area.": [
-          317
-        ],
-        "There": [
-          318
-        ],
-        "very": [
-          320
-        ],
-        "little": [
-          321
-        ],
-        "detritus": [
-          322,
-          437
-        ],
-        "orogen.The": [
-          325
-        ],
-        "Maastrichtian": [
-          329
-        ],
-        "consists": [
-          334
-        ],
-        "hemipelagic": [
-          336,
-          391,
-          432
-        ],
-        "chalks": [
-          337
-        ],
-        "marls": [
-          339
-        ],
-        "can": [
-          341
-        ],
-        "be": [
-          342,
-          396,
-          457,
-          468
-        ],
-        "thick.": [
-          347
-        ],
-        "Influx": [
-          348
-        ],
-        "detrital": [
-          350
-        ],
-        "orogen": [
-          354,
-          447
-        ],
-        "restricted": [
-          356
-        ],
-        "strip": [
-          359
-        ],
-        "just": [
-          360
-        ],
-        "few": [
-          362
-        ],
-        "kilometers": [
-          363
-        ],
-        "wide": [
-          364
-        ],
-        "thrusts.": [
-          369
-        ],
-        "affected": [
-          373
-        ],
-        "latest": [
-          376
-        ],
-        "tectonic": [
-          378
-        ],
-        "incisions": [
-          382
-        ],
-        "up": [
-          383
-        ],
-        "filled": [
-          388,
-          430
-        ],
-        "redeposited": [
-          390
-        ],
-        "carbonates.": [
-          392
-        ],
-        "event": [
-          394
-        ],
-        "may": [
-          395,
-          456
-        ],
-        "inversion": [
-          399
-        ],
-        "Oman": [
-          402
-        ],
-        "coinciding": [
-          403
-        ],
-        "slab": [
-          405,
-          465
-        ],
-        "break-off": [
-          406
-        ],
-        "(ca": [
-          407
-        ],
-        "75Ma)": [
+          385,
+          393,
           408
         ],
-        "exhumation": [
-          410
-        ],
-        "subducted": [
-          413
-        ],
-        "northeast.The": [
-          418
-        ],
-        "obduction": [
-          423,
-          473
-        ],
-        "persistently": [
-          427
-        ],
-        "underfilled": [
-          428
-        ],
-        "basin:": [
-          429
-        ],
-        "carbonates": [
-          433
-        ],
-        "clastic": [
-          436
-        ],
-        "forebulge.": [
-          440
-        ],
-        "Lack": [
-          441
-        ],
-        "input": [
-          444,
-          485
-        ],
-        "suggest": [
-          448
-        ],
-        "mostly": [
-          452
-        ],
-        "subaqueous.": [
-          453
-        ],
-        "Limited": [
-          454
-        ],
-        "high": [
-          460
-        ],
-        "density": [
-          461
-        ],
-        "could": [
-          467,
-          478
-        ],
-        "general": [
-          470
-        ],
-        "feature": [
-          471
-        ],
-        "orogens.": [
+        "a": [
+          67,
+          94,
+          135,
+          177,
+          191,
+          237,
+          283,
+          362,
+          365,
+          379,
+          431,
           474
         ],
-        "Erosion": [
-          475
+        "major": [
+          68
         ],
-        "dissolution": [
-          477
+        "regional": [
+          69
         ],
-        "help": [
-          479
+        "Turonian": [
+          70
         ],
-        "explain": [
-          480
+        "(92Ma)": [
+          71
         ],
-        "lack": [
-          482
+        "unconformity": [
+          72,
+          161
         ],
-        "both": [
-          487
+        "that": [
+          73,
+          202,
+          300,
+          454
+        ],
+        "ended": [
+          74,
+          222,
+          303
+        ],
+        "middle": [
+          76
+        ],
+        "shallow": [
+          78
+        ],
+        "water": [
+          79
+        ],
+        "carbonate": [
+          80,
+          165,
+          185
+        ],
+        "deposition": [
+          81,
+          334
+        ],
+        "on": [
+          82,
+          162
+        ],
+        "passive": [
+          84
+        ],
+        "margin.": [
+          85,
+          158
+        ],
+        "Locally": [
+          86
+        ],
+        "related": [
+          89,
+          401,
+          463
+        ],
+        "bulge": [
+          96
+        ],
+        "southward": [
+          101
+        ],
+        "nappes.": [
+          103
+        ],
+        "It": [
+          104
+        ],
+        "caused": [
+          105
+        ],
+        "collapse": [
+          106,
+          268
+        ],
+        "erosional": [
+          108
+        ],
+        "recession": [
+          109
+        ],
+        "platform": [
+          112,
+          115,
+          141,
+          166
+        ],
+        "margin;": [
+          113
+        ],
+        "top": [
+          116
+        ],
+        "was": [
+          117,
+          121,
+          167,
+          197,
+          430,
+          456
+        ],
+        "subaerially": [
+          118
+        ],
+        "exposed": [
+          119,
+          164,
+          313
+        ],
+        "incised": [
+          122,
+          259
+        ],
+        "fluvial": [
+          124
+        ],
+        "valley": [
+          125
+        ],
+        "systems": [
+          126
+        ],
+        "some": [
+          127,
+          231
+        ],
+        "m": [
+          129,
+          180,
+          350,
+          390
+        ],
+        "deep.": [
+          130
+        ],
+        "Along": [
+          131
+        ],
+        "collapsed": [
+          133
+        ],
+        "margin,": [
+          134
+        ],
+        "sedimentary": [
+          136
+        ],
+        "mélange": [
+          137
+        ],
+        "formed": [
+          138
+        ],
+        "re-deposited": [
+          140
+        ],
+        "sediments": [
+          142,
+          355
+        ],
+        "blocks.": [
+          144
+        ],
+        "These": [
+          145
+        ],
+        "were": [
+          146,
+          203
+        ],
+        "later": [
+          147
+        ],
+        "incorporated": [
+          148
+        ],
+        "into": [
+          149,
+          190,
+          247
+        ],
+        "complex": [
+          152,
+          240,
+          429
+        ],
+        "returned": [
+          154
+        ],
+        "tectonically": [
+          155
+        ],
+        "subaerial": [
+          160
+        ],
+        "onlapped": [
+          168,
+          281
+        ],
+        "during": [
+          169,
+          272
+        ],
+        "initial": [
+          171
+        ],
+        "phase": [
+          172
+        ],
+        "foredeep": [
+          174,
+          337,
+          424
+        ],
+        "thin": [
+          178
+        ],
+        "(150": [
+          179
+        ],
+        "thick": [
+          181,
+          246
+        ],
+        "150km": [
+          182
+        ],
+        "wide)": [
+          183
+        ],
+        "transgressive": [
+          184
+        ],
+        "ramp": [
+          186
+        ],
+        "as": [
+          187
+        ],
+        "it": [
+          188
+        ],
+        "subsided": [
+          189
+        ],
+        "starved": [
+          192
+        ],
+        "foredeep.": [
+          193,
+          253
+        ],
+        "Further": [
+          194
+        ],
+        "forebulge": [
+          195,
+          494
+        ],
+        "onlap": [
+          196,
+          293
+        ],
+        "fine-grained": [
+          199
+        ],
+        "coastal": [
+          200
+        ],
+        "clastics": [
+          201,
+          309,
+          316
+        ],
+        "sourced": [
+          204,
+          311
+        ],
+        "laterally": [
+          205
+        ],
+        "from": [
+          206,
+          312,
+          326,
+          356,
+          443,
+          450,
+          491
+        ],
+        "local": [
+          207,
+          440
+        ],
+        "uplift": [
+          208,
+          383,
+          460
+        ],
+        "Huqf": [
+          211,
+          319
+        ],
+        "Basement": [
+          212
+        ],
+        "along": [
+          213,
+          425
+        ],
+        "eastern": [
+          215,
+          405
+        ],
+        "Plate.": [
+          220
+        ],
+        "Transgression": [
+          221
+        ],
+        "Santonian": [
+          225
+        ],
+        "(85Ma)": [
+          226
+        ],
+        "followed": [
+          229
+        ],
+        "km": [
+          233,
+          245
+        ],
+        "northward": [
+          234
+        ],
+        "progradation": [
+          235
+        ],
+        "mud-prone": [
+          238
+        ],
+        "delta": [
+          239
+        ],
+        "more": [
+          242,
+          347
+        ],
+        "than": [
+          243,
+          348
+        ],
+        "southeastern": [
+          249
+        ],
+        "part": [
+          250
+        ],
+        "deltaic": [
+          255
+        ],
+        "wedge": [
+          256
+        ],
+        "has": [
+          257
+        ],
+        "been": [
+          258
+        ],
+        "deep": [
+          261,
+          391
+        ],
+        "canyons": [
+          262
+        ],
+        "slump": [
+          264
+        ],
+        "scars": [
+          265
+        ],
+        "suggesting": [
+          266
+        ],
+        "slope": [
+          267,
+          279
+        ],
+        "sediment": [
+          270,
+          448,
+          489
+        ],
+        "by-pass": [
+          271
+        ],
+        "Early": [
+          274
+        ],
+        "Campanian": [
+          275,
+          331,
+          381
+        ],
+        "(83Ma).": [
+          276
+        ],
+        "eroded": [
+          278
+        ],
+        "sequence": [
+          284,
+          375
+        ],
+        "laterally-derived": [
+          286
+        ],
+        "siliciclastic": [
+          287
+        ],
+        "turbidite": [
+          288
+        ],
+        "siltstones": [
+          289
+        ],
+        "sands": [
+          291
+        ],
+        "which": [
+          292,
+          344
+        ],
+        "north": [
+          298
+        ],
+        "demonstrating": [
+          299
+        ],
+        "early": [
+          306
+        ],
+        "Campanian.": [
+          307
+        ],
+        "are": [
+          310
+        ],
+        "Upper": [
+          314
+        ],
+        "Paleozoic": [
+          315
+        ],
+        "area.": [
+          320
+        ],
+        "There": [
+          321
+        ],
+        "very": [
+          323
+        ],
+        "little": [
+          324
+        ],
+        "detritus": [
+          325,
+          442
         ],
         "orogen.": [
+          328,
+          497
+        ],
+        "Maastrichtian": [
+          333
+        ],
+        "consists": [
+          338
+        ],
+        "hemipelagic": [
+          340,
+          395,
+          437
+        ],
+        "chalks": [
+          341
+        ],
+        "marls": [
+          343
+        ],
+        "can": [
+          345
+        ],
+        "be": [
+          346,
+          400,
+          462,
+          473
+        ],
+        "thick.": [
+          351
+        ],
+        "Influx": [
+          352
+        ],
+        "detrital": [
+          354
+        ],
+        "orogen": [
+          358,
+          452
+        ],
+        "restricted": [
+          360
+        ],
+        "strip": [
+          363
+        ],
+        "just": [
+          364
+        ],
+        "few": [
+          366
+        ],
+        "kilometers": [
+          367
+        ],
+        "wide": [
+          368
+        ],
+        "thrusts.": [
+          373
+        ],
+        "affected": [
+          377
+        ],
+        "latest": [
+          380
+        ],
+        "tectonic": [
+          382
+        ],
+        "incisions": [
+          386
+        ],
+        "up": [
+          387
+        ],
+        "filled": [
+          392,
+          435
+        ],
+        "redeposited": [
+          394
+        ],
+        "carbonates.": [
+          396
+        ],
+        "event": [
+          398
+        ],
+        "may": [
+          399,
+          461
+        ],
+        "inversion": [
+          403
+        ],
+        "Oman": [
+          406
+        ],
+        "coinciding": [
+          407
+        ],
+        "slab": [
+          409,
+          470
+        ],
+        "break-off": [
+          410
+        ],
+        "(ca": [
+          411
+        ],
+        "75Ma)": [
+          412
+        ],
+        "exhumation": [
+          414
+        ],
+        "subducted": [
+          417
+        ],
+        "northeast.": [
+          422
+        ],
+        "obduction": [
+          428,
+          478
+        ],
+        "persistently": [
+          432
+        ],
+        "underfilled": [
+          433
+        ],
+        "basin:": [
+          434
+        ],
+        "carbonates": [
+          438
+        ],
+        "clastic": [
+          441
+        ],
+        "forebulge.": [
+          445
+        ],
+        "Lack": [
+          446
+        ],
+        "input": [
+          449,
+          490
+        ],
+        "suggest": [
+          453
+        ],
+        "mostly": [
+          457
+        ],
+        "subaqueous.": [
+          458
+        ],
+        "Limited": [
+          459
+        ],
+        "high": [
+          465
+        ],
+        "density": [
+          466
+        ],
+        "could": [
+          472,
+          483
+        ],
+        "general": [
+          475
+        ],
+        "feature": [
+          476
+        ],
+        "orogens.": [
+          479
+        ],
+        "Erosion": [
+          480
+        ],
+        "dissolution": [
+          482
+        ],
+        "help": [
+          484
+        ],
+        "explain": [
+          485
+        ],
+        "lack": [
+          487
+        ],
+        "both": [
           492
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4392599299",
       "counts_by_year": [],
-      "updated_date": "2026-11-20T13:11:24.684918",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2024-03-09T00:00:00"
     }
   ]

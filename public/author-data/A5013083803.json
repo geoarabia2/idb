@@ -15,7 +15,7 @@
     ],
     "full_name": "Neil William Craigie",
     "works_count": 31,
-    "cited_by_count": 361,
+    "cited_by_count": 362,
     "summary_stats": {
       "2yr_mean_citedness": 0.5,
       "h_index": 10,
@@ -157,7 +157,7 @@
       {
         "id": "https://openalex.org/T11740",
         "display_name": "Geochemistry and Elemental Analysis",
-        "value": 0.0000501,
+        "value": 0.00005,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -191,7 +191,7 @@
       {
         "id": "https://openalex.org/T12157",
         "display_name": "Geochemistry and Geologic Mapping",
-        "value": 0.0000375,
+        "value": 0.0000374,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -313,7 +313,7 @@
         "year": 2020,
         "works_count": 2,
         "oa_works_count": 0,
-        "cited_by_count": 28
+        "cited_by_count": 29
       },
       {
         "year": 2021,
@@ -362,7 +362,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5013083803",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5013083803",
-    "updated_date": "2026-11-28T10:16:11",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -2250,13 +2250,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 2.4346,
+      "fwci": 2.4159,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 40,
+      "cited_by_count": 41,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86088282,
+        "value": 0.85922524,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2634,7 +2634,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2019,
@@ -2653,7 +2653,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-09-16T00:00:00"
     },
     {
@@ -6289,13 +6289,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3297,
+      "fwci": 1.3062,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 17,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7443067,
+        "value": 0.74207259,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13101,13 +13101,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 10.1729,
+      "fwci": 10.3176,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97391304,
+        "value": 0.97432972,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -23052,7 +23052,8 @@
         ],
         "The": [
           1,
-          152
+          119,
+          153
         ],
         "research": [
           2,
@@ -23068,8 +23069,8 @@
           76,
           111,
           114,
-          123,
-          160
+          124,
+          161
         ],
         "importance": [
           5
@@ -23084,9 +23085,9 @@
           94,
           102,
           113,
-          126,
-          143,
-          154
+          127,
+          144,
+          155
         ],
         "Principal": [
           7
@@ -23109,9 +23110,9 @@
           70,
           79,
           83,
-          128,
-          159,
-          171
+          129,
+          160,
+          172
         ],
         "processing": [
           13
@@ -23128,7 +23129,7 @@
           75,
           88,
           109,
-          145
+          146
         ],
         "assist": [
           18
@@ -23138,7 +23139,7 @@
         ],
         "geological": [
           21,
-          174
+          175
         ],
         "conditions": [
           22,
@@ -23149,11 +23150,11 @@
           48,
           62,
           92,
-          135,
-          149,
-          162,
-          165,
-          177
+          136,
+          150,
+          163,
+          166,
+          178
         ],
         "provenance": [
           24,
@@ -23186,7 +23187,7 @@
         ],
         "that": [
           35,
-          122
+          123
         ],
         "can": [
           36
@@ -23200,7 +23201,7 @@
         "are": [
           39,
           68,
-          179
+          180
         ],
         "related": [
           40
@@ -23214,7 +23215,7 @@
         "changes": [
           44,
           59,
-          158
+          159
         ],
         "base": [
           46
@@ -23274,10 +23275,10 @@
         "PCA": [
           82,
           117,
-          127,
-          134,
-          161,
-          170
+          128,
+          135,
+          162,
+          171
         ],
         "chemostratigraphy,": [
           84
@@ -23287,7 +23288,7 @@
         ],
         "is": [
           86,
-          130
+          131
         ],
         "important": [
           87
@@ -23339,7 +23340,7 @@
         ],
         "sample": [
           107,
-          155
+          156
         ],
         "sizes": [
           108
@@ -23352,120 +23353,120 @@
         ],
         "eigenvectors": [
           115,
-          163
+          164
         ],
         "during": [
           116
         ],
-        "analysis.The": [
+        "analysis.": [
           118
         ],
         "key": [
-          119
-        ],
-        "findings": [
           120
         ],
-        "show": [
+        "findings": [
           121
         ],
-        "successful": [
-          124
+        "show": [
+          122
         ],
-        "application": [
+        "successful": [
           125
         ],
+        "application": [
+          126
+        ],
         "chemostratigraphy": [
-          129,
-          172
-        ],
-        "dependent": [
-          131
-        ],
-        "upon": [
-          132
-        ],
-        "robust": [
-          133,
-          148
-        ],
-        "eigenvector": [
-          136
-        ],
-        "models.": [
-          137,
-          151
-        ],
-        "This": [
-          138
-        ],
-        "requires": [
-          139
-        ],
-        "a": [
-          140
-        ],
-        "minimum": [
-          141
-        ],
-        "number": [
-          142
-        ],
-        "samples": [
-          144
-        ],
-        "build": [
-          146
-        ],
-        "such": [
-          147
-        ],
-        "reliable": [
-          150
-        ],
-        "effects": [
-          153
-        ],
-        "numbers,": [
-          156
-        ],
-        "associated": [
-          157
-        ],
-        "distribution,": [
-          164
-        ],
-        "some": [
-          166
-        ],
-        "guidelines": [
-          167
-        ],
-        "about": [
-          168
-        ],
-        "performing": [
-          169
-        ],
-        "for": [
+          130,
           173
         ],
-        "applications,": [
-          175
+        "dependent": [
+          132
         ],
-        "interpretations": [
+        "upon": [
+          133
+        ],
+        "robust": [
+          134,
+          149
+        ],
+        "eigenvector": [
+          137
+        ],
+        "models.": [
+          138,
+          152
+        ],
+        "This": [
+          139
+        ],
+        "requires": [
+          140
+        ],
+        "a": [
+          141
+        ],
+        "minimum": [
+          142
+        ],
+        "number": [
+          143
+        ],
+        "samples": [
+          145
+        ],
+        "build": [
+          147
+        ],
+        "such": [
+          148
+        ],
+        "reliable": [
+          151
+        ],
+        "effects": [
+          154
+        ],
+        "numbers,": [
+          157
+        ],
+        "associated": [
+          158
+        ],
+        "distribution,": [
+          165
+        ],
+        "some": [
+          167
+        ],
+        "guidelines": [
+          168
+        ],
+        "about": [
+          169
+        ],
+        "performing": [
+          170
+        ],
+        "for": [
+          174
+        ],
+        "applications,": [
           176
         ],
+        "interpretations": [
+          177
+        ],
         "correlations": [
-          178
+          179
         ],
         "discussed.": [
-          180
+          181
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4399188468",
       "counts_by_year": [],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2024-05-31T00:00:00"
     },
     {

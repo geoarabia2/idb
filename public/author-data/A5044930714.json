@@ -18,7 +18,7 @@
     ],
     "full_name": "Abdullah M. Memesh",
     "works_count": 29,
-    "cited_by_count": 518,
+    "cited_by_count": 519,
     "summary_stats": {
       "2yr_mean_citedness": 1.25,
       "h_index": 12,
@@ -334,7 +334,7 @@
         "year": 2026,
         "works_count": 3,
         "oa_works_count": 1,
-        "cited_by_count": 65
+        "cited_by_count": 66
       }
     ],
     "display_name_alternatives": [
@@ -350,7 +350,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5044930714",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5044930714",
-    "updated_date": "2026-11-28T10:16:11",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -7841,13 +7841,13 @@
         "currency": "EUR",
         "value_usd": 841
       },
-      "fwci": 0.1386,
+      "fwci": 0.1383,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 12,
+      "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.27305065,
+        "value": 0.27246871,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8745,7 +8745,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 5
+          "cited_by_count": 6
         },
         {
           "year": 2025,
@@ -8756,7 +8756,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2021-10-11T00:00:00"
     },
     {
@@ -11616,13 +11616,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9743,
+      "fwci": 0.9714,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.67004079,
+        "value": 0.66913208,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11932,19 +11932,22 @@
       ],
       "abstract_inverted_index": {
         "2": [
-          182
+          189
         ],
         "3": [
-          184
+          191
         ],
         "21": [
-          71
+          74
         ],
         "44": [
-          67
+          70
         ],
         "The": [
-          0
+          0,
+          21,
+          43,
+          124
         ],
         "current": [
           1
@@ -11961,85 +11964,85 @@
         "the": [
           5,
           12,
-          32,
-          45,
-          49,
-          58,
-          80,
-          86,
-          93,
-          110,
-          128,
-          132,
+          33,
+          47,
+          51,
+          60,
+          84,
+          90,
+          97,
+          115,
+          134,
           138,
-          142,
-          161,
-          172,
-          178,
-          186,
-          196
+          144,
+          148,
+          167,
+          179,
+          185,
+          193,
+          203
         ],
         "first": [
           6
         ],
         "calcareous": [
           7,
-          168
+          175
         ],
         "nannofossil": [
           8,
-          40,
-          63,
-          169
+          41,
+          66,
+          176
         ],
         "biostratigraphic": [
           9,
-          64
+          67
         ],
         "record": [
           10
         ],
         "of": [
           11,
-          48,
-          82,
-          88,
-          114,
-          122,
-          134,
-          150,
-          165,
-          185
+          50,
+          86,
+          92,
+          119,
+          128,
+          140,
+          156,
+          171,
+          192
         ],
         "upper": [
           13
         ],
         "Eocene": [
           14,
-          25,
-          117
+          26,
+          122
         ],
         "Rashrashiyah": [
           15,
-          21,
-          42,
-          173
+          22,
+          44,
+          180
         ],
         "Formation": [
           16,
-          22,
-          43,
-          52,
-          174,
-          189
+          23,
+          45,
+          54,
+          181,
+          196
         ],
         "in": [
           17,
-          90,
-          109,
-          141,
-          190,
-          195
+          94,
+          114,
+          147,
+          197,
+          202
         ],
         "northern": [
           18
@@ -12047,361 +12050,371 @@
         "Saudi": [
           19
         ],
-        "Arabia.The": [
+        "Arabia.": [
           20
         ],
         "is": [
-          23,
-          54
-        ],
-        "an": [
-          24
-        ],
-        "carbonate": [
-          26
-        ],
-        "sedimentary": [
-          27
-        ],
-        "unit,": [
-          28
-        ],
-        "exposed": [
-          29
-        ],
-        "adjacent": [
-          30
-        ],
-        "to": [
-          31,
-          70
-        ],
-        "Jordanian": [
-          33
-        ],
-        "border,": [
-          34
-        ],
-        "and": [
-          35,
-          38,
-          53,
-          85,
-          100,
-          105,
-          146,
-          158,
-          183
-        ],
-        "yielded": [
-          36
-        ],
-        "rich": [
-          37
-        ],
-        "diverse": [
-          39
-        ],
-        "assemblages.The": [
-          41
-        ],
-        "overlies": [
-          44
-        ],
-        "Paleogene": [
-          46
-        ],
-        "rocks": [
-          47
-        ],
-        "Umm": [
-          50
-        ],
-        "Wu'al": [
-          51
-        ],
-        "unconformably": [
-          55
-        ],
-        "topped": [
+          24,
           56
         ],
-        "by": [
-          57
+        "an": [
+          25
         ],
-        "Neogene": [
-          59
+        "carbonate": [
+          27
         ],
-        "(Miocene)": [
-          60
+        "sedimentary": [
+          28
         ],
-        "Sirhan": [
-          61
+        "unit,": [
+          29
         ],
-        "Formation.Our": [
-          62
+        "exposed": [
+          30
         ],
-        "data": [
-          65
+        "adjacent": [
+          31
         ],
-        "recognized": [
-          66,
-          108
-        ],
-        "species": [
-          68
-        ],
-        "belonging": [
-          69
-        ],
-        "genera.These": [
-          72
-        ],
-        "taxa": [
+        "to": [
+          32,
           73
         ],
-        "indicate": [
-          74
+        "Jordanian": [
+          34
         ],
-        "a": [
-          75,
-          115
+        "border,": [
+          35
         ],
-        "Priabonian": [
-          76,
-          95
+        "and": [
+          36,
+          39,
+          55,
+          89,
+          105,
+          110,
+          152,
+          164,
+          190
         ],
-        "age": [
-          77
+        "yielded": [
+          37
         ],
-        "based": [
-          78
+        "rich": [
+          38
         ],
-        "on": [
-          79
+        "diverse": [
+          40
         ],
-        "presence": [
-          81
+        "assemblages.": [
+          42
         ],
-        "Chiasmolithus": [
-          83,
-          135
+        "overlies": [
+          46
         ],
-        "oamaruensis,": [
-          84
+        "Paleogene": [
+          48
         ],
-        "recognition": [
-          87
+        "rocks": [
+          49
         ],
-        "bioevents": [
-          89
+        "Umm": [
+          52
         ],
-        "concordance": [
-          91
+        "Wu'al": [
+          53
         ],
-        "with": [
-          92,
-          177
+        "unconformably": [
+          57
         ],
-        "global": [
-          94
+        "topped": [
+          58
         ],
-        "zonations.Three": [
-          96
+        "by": [
+          59
         ],
-        "comparable": [
-          97
+        "Neogene": [
+          61
         ],
-        "major": [
-          98
+        "(Miocene)": [
+          62
         ],
-        "zones": [
-          99
+        "Sirhan": [
+          63
         ],
-        "zonal": [
-          101
+        "Formation.": [
+          64
         ],
-        "boundaries": [
-          102
+        "Our": [
+          65,
+          174
         ],
-        "(CP14b/CP15,": [
-          103
+        "data": [
+          68
         ],
-        "NP18,": [
-          104
-        ],
-        "CNE17)": [
-          106
-        ],
-        "were": [
-          107
-        ],
-        "study": [
-          111
-        ],
-        "section": [
-          112
-        ],
-        "indicative": [
+        "recognized": [
+          69,
           113
         ],
-        "late": [
-          116
+        "species": [
+          71
         ],
-        "age.The": [
-          118
+        "belonging": [
+          72
         ],
-        "Base": [
-          119
+        "genera.": [
+          75
         ],
-        "common": [
+        "These": [
+          76
+        ],
+        "taxa": [
+          77
+        ],
+        "indicate": [
+          78
+        ],
+        "a": [
+          79,
           120
         ],
-        "(Bc)": [
+        "Priabonian": [
+          80,
+          99
+        ],
+        "age": [
+          81
+        ],
+        "based": [
+          82
+        ],
+        "on": [
+          83
+        ],
+        "presence": [
+          85
+        ],
+        "Chiasmolithus": [
+          87,
+          141
+        ],
+        "oamaruensis,": [
+          88
+        ],
+        "recognition": [
+          91
+        ],
+        "bioevents": [
+          93
+        ],
+        "concordance": [
+          95
+        ],
+        "with": [
+          96,
+          184
+        ],
+        "global": [
+          98
+        ],
+        "zonations.": [
+          100
+        ],
+        "Three": [
+          101
+        ],
+        "comparable": [
+          102
+        ],
+        "major": [
+          103
+        ],
+        "zones": [
+          104
+        ],
+        "zonal": [
+          106
+        ],
+        "boundaries": [
+          107
+        ],
+        "(CP14b/CP15,": [
+          108
+        ],
+        "NP18,": [
+          109
+        ],
+        "CNE17)": [
+          111
+        ],
+        "were": [
+          112
+        ],
+        "study": [
+          116
+        ],
+        "section": [
+          117
+        ],
+        "indicative": [
+          118
+        ],
+        "late": [
           121
         ],
-        "Reticulofenestra": [
+        "age.": [
           123
         ],
-        "erbae": [
-          124
+        "Base": [
+          125
         ],
-        "was": [
-          125,
-          153
-        ],
-        "detected": [
+        "common": [
           126
         ],
-        "at": [
-          127,
-          160
+        "(Bc)": [
+          127
         ],
-        "same": [
+        "Reticulofenestra": [
           129
         ],
-        "level": [
+        "erbae": [
           130
         ],
-        "as": [
-          131
-        ],
-        "top": [
-          133
-        ],
-        "grandis,": [
-          136
-        ],
-        "supporting": [
-          137
-        ],
-        "bioevent": [
-          139
-        ],
-        "reliability": [
-          140
-        ],
-        "Tethys": [
-          143
-        ],
-        "realm.A": [
-          144
-        ],
-        "single": [
-          145
-        ],
-        "more": [
-          147
-        ],
-        "isolated": [
-          148
-        ],
-        "occurrence": [
-          149
-        ],
-        "Isthmolithus": [
-          151
-        ],
-        "recurvus": [
-          152
-        ],
-        "observed": [
-          154
-        ],
-        "within": [
-          155
-        ],
-        "Zones": [
-          156
-        ],
-        "CP15": [
-          157
-        ],
-        "NP18": [
+        "was": [
+          131,
           159
         ],
-        "maximum": [
-          162
+        "detected": [
+          132
         ],
-        "increase": [
-          163
-        ],
-        "abundance": [
-          164
-        ],
-        "R.": [
+        "at": [
+          133,
           166
         ],
-        "erbae.Our": [
-          167
+        "same": [
+          135
         ],
-        "biostratigraphy": [
+        "level": [
+          136
+        ],
+        "as": [
+          137
+        ],
+        "top": [
+          139
+        ],
+        "grandis,": [
+          142
+        ],
+        "supporting": [
+          143
+        ],
+        "bioevent": [
+          145
+        ],
+        "reliability": [
+          146
+        ],
+        "Tethys": [
+          149
+        ],
+        "realm.A": [
+          150
+        ],
+        "single": [
+          151
+        ],
+        "more": [
+          153
+        ],
+        "isolated": [
+          154
+        ],
+        "occurrence": [
+          155
+        ],
+        "Isthmolithus": [
+          157
+        ],
+        "recurvus": [
+          158
+        ],
+        "observed": [
+          160
+        ],
+        "within": [
+          161
+        ],
+        "Zones": [
+          162
+        ],
+        "CP15": [
+          163
+        ],
+        "NP18": [
+          165
+        ],
+        "maximum": [
+          168
+        ],
+        "increase": [
+          169
+        ],
+        "abundance": [
           170
         ],
+        "R.": [
+          172
+        ],
+        "erbae.": [
+          173
+        ],
+        "biostratigraphy": [
+          177
+        ],
         "from": [
-          171
+          178
         ],
         "has": [
-          175
+          182
         ],
         "coincided": [
-          176
+          183
         ],
         "assignment": [
-          179
+          186
         ],
         "for": [
-          180
-        ],
-        "units": [
-          181
-        ],
-        "Wadi": [
           187
         ],
-        "Esh-Shallalah": [
+        "units": [
           188
         ],
-        "Qa'": [
-          191
-        ],
-        "Faydat": [
-          192
-        ],
-        "ad": [
-          193
-        ],
-        "Dahikiya": [
+        "Wadi": [
           194
         ],
-        "eastern": [
-          197
+        "Esh-Shallalah": [
+          195
         ],
-        "desert": [
+        "Qa'": [
           198
         ],
-        "Jordan.": [
+        "Faydat": [
           199
+        ],
+        "ad": [
+          200
+        ],
+        "Dahikiya": [
+          201
+        ],
+        "eastern": [
+          204
+        ],
+        "desert": [
+          205
+        ],
+        "Jordan.": [
+          206
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4254410303",
@@ -12427,7 +12440,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2022-05-12T00:00:00"
     },
     {
@@ -13583,13 +13596,13 @@
         "currency": "CHF",
         "value_usd": 1944
       },
-      "fwci": 1.0856,
+      "fwci": 1.0687,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68438112,
+        "value": 0.68324113,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -24017,13 +24030,13 @@
         "currency": "USD",
         "value_usd": 2382
       },
-      "fwci": 2.7795,
+      "fwci": 2.767,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88033341,
+        "value": 0.87995317,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -24467,7 +24480,7 @@
           "id": "pmh:oai:pubmedcentral.nih.gov:12633919",
           "doi": null,
           "is_oa": true,
-          "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12633919/",
+          "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/12633919",
           "pdf_url": null,
           "source": {
             "id": "https://openalex.org/S2764455111",
@@ -25296,7 +25309,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2025-11-20T00:00:00"
     },
     {
@@ -31330,13 +31343,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0553,
+      "fwci": 2.029,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73984143,
+        "value": 0.73825173,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },

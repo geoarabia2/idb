@@ -18,7 +18,7 @@
     ],
     "full_name": "DIRK KNAUST",
     "works_count": 117,
-    "cited_by_count": 3398,
+    "cited_by_count": 3406,
     "summary_stats": {
       "2yr_mean_citedness": 2.076923076923077,
       "h_index": 32,
@@ -264,7 +264,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.000139,
+        "value": 0.0001389,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -487,19 +487,19 @@
         "year": 2022,
         "works_count": 8,
         "oa_works_count": 4,
-        "cited_by_count": 271
+        "cited_by_count": 272
       },
       {
         "year": 2023,
         "works_count": 9,
         "oa_works_count": 3,
-        "cited_by_count": 292
+        "cited_by_count": 293
       },
       {
         "year": 2024,
         "works_count": 4,
         "oa_works_count": 2,
-        "cited_by_count": 372
+        "cited_by_count": 374
       },
       {
         "year": 2025,
@@ -511,7 +511,7 @@
         "year": 2026,
         "works_count": 2,
         "oa_works_count": 2,
-        "cited_by_count": 365
+        "cited_by_count": 369
       }
     ],
     "display_name_alternatives": [
@@ -527,7 +527,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5013195813",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5013195813",
-    "updated_date": "2026-11-28T10:16:11",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -650,10 +650,10 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 26.8216,
+      "fwci": 26.8128,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 284,
+      "cited_by_count": 286,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 1,
@@ -959,8 +959,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -997,7 +997,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 38
+          "cited_by_count": 39
         },
         {
           "year": 2025,
@@ -1009,7 +1009,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 30
+          "cited_by_count": 31
         },
         {
           "year": 2022,
@@ -1036,7 +1036,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2022-05-12T00:00:00"
     },
     {
@@ -1489,8 +1489,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 230,
@@ -2276,8 +2276,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 231,
@@ -3443,8 +3443,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4306871357.pdf",
@@ -4518,8 +4518,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 102,
@@ -5088,8 +5088,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 57,
@@ -5323,13 +5323,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.7398,
+      "fwci": 7.7903,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 124,
+      "cited_by_count": 125,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9704797,
+        "value": 0.97090909,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -5624,8 +5624,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -5662,7 +5662,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 12
+          "cited_by_count": 13
         },
         {
           "year": 2021,
@@ -5701,7 +5701,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5936,10 +5936,10 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.1008,
+      "fwci": 5.094,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 100,
+      "cited_by_count": 101,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0.96017699,
@@ -6279,17 +6279,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 124,
@@ -6444,7 +6444,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 14
+          "cited_by_count": 15
         },
         {
           "year": 2023,
@@ -6495,7 +6495,7 @@
           "cited_by_count": 7
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -6950,8 +6950,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 86,
@@ -7343,13 +7343,13 @@
         "value_usd": 5120
       },
       "apc_paid": null,
-      "fwci": 2.6222,
+      "fwci": 2.6202,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 81,
+      "cited_by_count": 82,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90416667,
+        "value": 0.90418093,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7595,8 +7595,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 50,
@@ -7669,7 +7669,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 10
+          "cited_by_count": 11
         },
         {
           "year": 2025,
@@ -7704,7 +7704,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2018-06-01T00:00:00"
     },
     {
@@ -8190,8 +8190,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2982501932.pdf",
@@ -9346,9 +9346,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -9361,8 +9361,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 32,
@@ -10358,8 +10358,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 75,
@@ -10966,8 +10966,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 19,
@@ -11195,13 +11195,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.9669,
+      "fwci": 4.0404,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 73,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93181818,
+        "value": 0.93286219,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -11483,8 +11483,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 36,
@@ -13075,8 +13075,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2254468177.pdf",
@@ -14289,8 +14289,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 115,
@@ -14905,8 +14905,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 89,
@@ -15410,8 +15410,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 199,
@@ -16508,8 +16508,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 122,
@@ -17123,8 +17123,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 47,
@@ -17617,8 +17617,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 46,
@@ -18886,8 +18886,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 111,
@@ -20003,17 +20003,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 41,
@@ -21013,13 +21013,13 @@
         "value_usd": 3100
       },
       "apc_paid": null,
-      "fwci": 4.3322,
+      "fwci": 4.3252,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 49,
+      "cited_by_count": 50,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94487503,
+        "value": 0.94490789,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -21445,8 +21445,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2992184602.pdf",
@@ -21498,7 +21498,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 8
+          "cited_by_count": 9
         },
         {
           "year": 2023,
@@ -21517,7 +21517,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-12-13T00:00:00"
     },
     {
@@ -21887,8 +21887,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 149,
@@ -22477,8 +22477,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 104,
@@ -23899,8 +23899,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 43,
@@ -25259,8 +25259,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -26281,8 +26281,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3207939391.pdf",
@@ -26794,8 +26794,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 57,
@@ -26888,6 +26888,1206 @@
       ],
       "updated_date": "2026-11-27T09:11:17.138145",
       "created_date": "2023-11-18T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4375845990",
+      "doi": "https://doi.org/10.1002/spp2.1491",
+      "title": "Two almost‐forgotten Trypanites ichnospecies names for the most common Palaeozoic macroboring",
+      "display_name": "Two almost‐forgotten Trypanites ichnospecies names for the most common Palaeozoic macroboring",
+      "alternate_titles": [],
+      "publication_year": 2023,
+      "publication_date": "2023-05-01",
+      "ids": {
+        "openalex": "https://openalex.org/W4375845990",
+        "doi": "https://doi.org/10.1002/spp2.1491"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1002/spp2.1491",
+        "doi": "https://doi.org/10.1002/spp2.1491",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1002/spp2.1491",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210224816",
+          "display_name": "Papers in Palaeontology",
+          "issn_l": "2056-2802",
+          "issn": [
+            "2056-2802",
+            "2056-2799"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-d",
+            "jufo-1",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Papers in Palaeontology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4375845990"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5013195813",
+            "display_name": "Dirk Knaust",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1698-2489",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1698-2489"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I49324905",
+              "display_name": "Equinor (Norway)",
+              "ror": "https://ror.org/017mte255",
+              "country_code": "NO",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I49324905"
+              ]
+            }
+          ],
+          "countries": [
+            "NO"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Dirk Knaust",
+          "raw_affiliation_strings": [
+            "Equinor ASA, 4035 Stavanger, Norway"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-1698-2489",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Equinor ASA, 4035 Stavanger, Norway",
+              "institution_ids": [
+                "https://openalex.org/I49324905"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5082408066",
+            "display_name": "Andrei V. Dronov",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0229-8598",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0229-8598"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1313323035",
+              "display_name": "Russian Academy of Sciences",
+              "ror": "https://ror.org/05qrfxd25",
+              "country_code": "RU",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1313323035"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210124538",
+              "display_name": "Geological Institute",
+              "ror": "https://ror.org/02f0cra24",
+              "country_code": "RU",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1313323035",
+                "https://openalex.org/I4210124538",
+                "https://openalex.org/I4210163714"
+              ]
+            }
+          ],
+          "countries": [
+            "RU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Andrei V. Dronov",
+          "raw_affiliation_strings": [
+            "Institute of Geology, Russian Academy of Sciences, Pyzhevsky per. 7, Moscow, 119017 Russia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute of Geology, Russian Academy of Sciences, Pyzhevsky per. 7, Moscow, 119017 Russia",
+              "institution_ids": [
+                "https://openalex.org/I1313323035",
+                "https://openalex.org/I4210124538"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5063616506",
+            "display_name": "Ursula Toom",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7782-6615",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7782-6615"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I111112146",
+              "display_name": "Tallinn University of Technology",
+              "ror": "https://ror.org/0443cwa12",
+              "country_code": "EE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I111112146"
+              ]
+            }
+          ],
+          "countries": [
+            "EE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ursula Toom",
+          "raw_affiliation_strings": [
+            "Department of Geology, School of Science, Tallinn University of Technology, Ehitajate tee 5, 19086 Tallinn, Estonia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geology, School of Science, Tallinn University of Technology, Ehitajate tee 5, 19086 Tallinn, Estonia",
+              "institution_ids": [
+                "https://openalex.org/I111112146"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 3,
+      "institutions_distinct_count": 4,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5013195813"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I49324905"
+      ],
+      "apc_list": {
+        "value": 4070,
+        "currency": "USD",
+        "value_usd": 4070
+      },
+      "apc_paid": null,
+      "fwci": 2.4058,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 16,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.88628276,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 92,
+        "max": 99
+      },
+      "biblio": {
+        "volume": "9",
+        "issue": "3",
+        "first_page": "e1491",
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "score": 0.9878000020980835,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.9878000020980835,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10955",
+          "display_name": "Paleontology and Evolutionary Biology",
+          "score": 0.007400000002235174,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.001500000013038516,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/trypanites",
+          "display_name": "Trypanites",
+          "score": 0.9860000014305115
+        },
+        {
+          "id": "https://openalex.org/keywords/trypanites-sozialis",
+          "display_name": "Trypanites sozialis",
+          "score": 0.9160000085830688
+        },
+        {
+          "id": "https://openalex.org/keywords/forgotten-names",
+          "display_name": "forgotten names",
+          "score": 0.46299999952316284
+        },
+        {
+          "id": "https://openalex.org/keywords/senior-synonym",
+          "display_name": "senior synonym",
+          "score": 0.7450000047683716
+        },
+        {
+          "id": "https://openalex.org/keywords/lectotype-designation",
+          "display_name": "lectotype designation",
+          "score": 0.9449999928474426
+        },
+        {
+          "id": "https://openalex.org/keywords/hardgrounds",
+          "display_name": "hardgrounds",
+          "score": 0.7820000052452087
+        },
+        {
+          "id": "https://openalex.org/keywords/ordovician-carbonates",
+          "display_name": "Ordovician carbonates",
+          "score": 0.7599999904632568
+        },
+        {
+          "id": "https://openalex.org/keywords/baltic-sea-region",
+          "display_name": "Baltic Sea region",
+          "score": 0.9020000100135803
+        },
+        {
+          "id": "https://openalex.org/keywords/morphometric-variation",
+          "display_name": "morphometric variation",
+          "score": 0.7269999980926514
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.8682246804237366
+        },
+        {
+          "id": "https://openalex.org/C13106087",
+          "wikidata": "https://www.wikidata.org/wiki/Q75507",
+          "display_name": "Paleozoic",
+          "level": 2,
+          "score": 0.8438718318939209
+        },
+        {
+          "id": "https://openalex.org/C91442348",
+          "wikidata": "https://www.wikidata.org/wiki/Q62100",
+          "display_name": "Ordovician",
+          "level": 2,
+          "score": 0.8008317947387695
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.735826313495636
+        },
+        {
+          "id": "https://openalex.org/C107832698",
+          "wikidata": "https://www.wikidata.org/wiki/Q65955",
+          "display_name": "Devonian",
+          "level": 2,
+          "score": 0.6745868921279907
+        },
+        {
+          "id": "https://openalex.org/C2778053807",
+          "wikidata": "https://www.wikidata.org/wiki/Q5986365",
+          "display_name": "Ichnofacies",
+          "level": 4,
+          "score": 0.6372629404067993
+        },
+        {
+          "id": "https://openalex.org/C2780915717",
+          "wikidata": "https://www.wikidata.org/wiki/Q17170",
+          "display_name": "Trilobite",
+          "level": 3,
+          "score": 0.5547918081283569
+        },
+        {
+          "id": "https://openalex.org/C2781148125",
+          "wikidata": "https://www.wikidata.org/wiki/Q80583",
+          "display_name": "Gondwana",
+          "level": 3,
+          "score": 0.5260907411575317
+        },
+        {
+          "id": "https://openalex.org/C2777040169",
+          "wikidata": "https://www.wikidata.org/wiki/Q805735",
+          "display_name": "Baltica",
+          "level": 3,
+          "score": 0.4998507499694824
+        },
+        {
+          "id": "https://openalex.org/C160937034",
+          "wikidata": "https://www.wikidata.org/wiki/Q853800",
+          "display_name": "Trace fossil",
+          "level": 2,
+          "score": 0.474517285823822
+        },
+        {
+          "id": "https://openalex.org/C173483453",
+          "wikidata": "https://www.wikidata.org/wiki/Q1040689",
+          "display_name": "Synonym (taxonomy)",
+          "level": 3,
+          "score": 0.45108872652053833
+        },
+        {
+          "id": "https://openalex.org/C156137136",
+          "wikidata": "https://www.wikidata.org/wiki/Q4120531",
+          "display_name": "Bioerosion",
+          "level": 3,
+          "score": 0.42153090238571167
+        },
+        {
+          "id": "https://openalex.org/C126753816",
+          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
+          "display_name": "Sedimentary depositional environment",
+          "level": 3,
+          "score": 0.13250449299812317
+        },
+        {
+          "id": "https://openalex.org/C77044568",
+          "wikidata": "https://www.wikidata.org/wiki/Q184358",
+          "display_name": "Reef",
+          "level": 2,
+          "score": 0.12071722745895386
+        },
+        {
+          "id": "https://openalex.org/C86803240",
+          "wikidata": "https://www.wikidata.org/wiki/Q420",
+          "display_name": "Biology",
+          "level": 0,
+          "score": 0.0918140709400177
+        },
+        {
+          "id": "https://openalex.org/C90856448",
+          "wikidata": "https://www.wikidata.org/wiki/Q431",
+          "display_name": "Zoology",
+          "level": 1,
+          "score": 0.06831297278404236
+        },
+        {
+          "id": "https://openalex.org/C111368507",
+          "wikidata": "https://www.wikidata.org/wiki/Q43518",
+          "display_name": "Oceanography",
+          "level": 1,
+          "score": 0.067373126745224
+        },
+        {
+          "id": "https://openalex.org/C157369684",
+          "wikidata": "https://www.wikidata.org/wiki/Q34740",
+          "display_name": "Genus",
+          "level": 2,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1002/spp2.1491",
+          "doi": "https://doi.org/10.1002/spp2.1491",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1002/spp2.1491",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4210224816",
+            "display_name": "Papers in Palaeontology",
+            "issn_l": "2056-2802",
+            "issn": [
+              "2056-2802",
+              "2056-2799"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-d",
+              "jufo-1",
+              "norway-1",
+              "poland-100",
+              "russia-white-list-1"
+            ],
+            "host_organization": "https://openalex.org/P4310320595",
+            "host_organization_name": "Wiley",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320595"
+            ],
+            "host_organization_lineage_names": [
+              "Wiley"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Papers in Palaeontology",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 62,
+      "referenced_works": [
+        "https://openalex.org/W69412179",
+        "https://openalex.org/W78713724",
+        "https://openalex.org/W155005340",
+        "https://openalex.org/W156384296",
+        "https://openalex.org/W1489807260",
+        "https://openalex.org/W1976160448",
+        "https://openalex.org/W1991149510",
+        "https://openalex.org/W2002558645",
+        "https://openalex.org/W2006730812",
+        "https://openalex.org/W2008071554",
+        "https://openalex.org/W2013432809",
+        "https://openalex.org/W2015520799",
+        "https://openalex.org/W2017749108",
+        "https://openalex.org/W2019251967",
+        "https://openalex.org/W2019368294",
+        "https://openalex.org/W2047913918",
+        "https://openalex.org/W2050663365",
+        "https://openalex.org/W2065405477",
+        "https://openalex.org/W2066336078",
+        "https://openalex.org/W2066604192",
+        "https://openalex.org/W2070699954",
+        "https://openalex.org/W2081059467",
+        "https://openalex.org/W2084148629",
+        "https://openalex.org/W2106464844",
+        "https://openalex.org/W2140342117",
+        "https://openalex.org/W2172980927",
+        "https://openalex.org/W2179974453",
+        "https://openalex.org/W2180873305",
+        "https://openalex.org/W2227347199",
+        "https://openalex.org/W2248608004",
+        "https://openalex.org/W2254468177",
+        "https://openalex.org/W2273650796",
+        "https://openalex.org/W2316960709",
+        "https://openalex.org/W2323490829",
+        "https://openalex.org/W2409467026",
+        "https://openalex.org/W2416583025",
+        "https://openalex.org/W2469634853",
+        "https://openalex.org/W2515877369",
+        "https://openalex.org/W2605151589",
+        "https://openalex.org/W2611869794",
+        "https://openalex.org/W2761867912",
+        "https://openalex.org/W2776403599",
+        "https://openalex.org/W2801422340",
+        "https://openalex.org/W2811299795",
+        "https://openalex.org/W2884829533",
+        "https://openalex.org/W2910576486",
+        "https://openalex.org/W2925674569",
+        "https://openalex.org/W2941294716",
+        "https://openalex.org/W3023115372",
+        "https://openalex.org/W3127972408",
+        "https://openalex.org/W3158493888",
+        "https://openalex.org/W3189502182",
+        "https://openalex.org/W3192036954",
+        "https://openalex.org/W3208598060",
+        "https://openalex.org/W3214291707",
+        "https://openalex.org/W4220739407",
+        "https://openalex.org/W4242687661",
+        "https://openalex.org/W4252398326",
+        "https://openalex.org/W4280562511",
+        "https://openalex.org/W4295537273",
+        "https://openalex.org/W4306871357",
+        "https://openalex.org/W4389065911"
+      ],
+      "related_works": [
+        "https://openalex.org/W4380204157",
+        "https://openalex.org/W2611869794",
+        "https://openalex.org/W2805649986",
+        "https://openalex.org/W4386934890",
+        "https://openalex.org/W2065405477",
+        "https://openalex.org/W2156040929",
+        "https://openalex.org/W1972669649",
+        "https://openalex.org/W4401044148",
+        "https://openalex.org/W2469634853",
+        "https://openalex.org/W3185005713"
+      ],
+      "abstract_inverted_index": {
+        "Trypanites": [
+          0,
+          19,
+          105,
+          223
+        ],
+        "is": [
+          1,
+          14,
+          57,
+          175,
+          189,
+          221,
+          225
+        ],
+        "the": [
+          2,
+          11,
+          15,
+          18,
+          26,
+          54,
+          86,
+          92,
+          115,
+          128,
+          144,
+          160,
+          169,
+          195,
+          213,
+          237
+        ],
+        "most": [
+          3
+        ],
+        "common": [
+          4,
+          227
+        ],
+        "macroboring": [
+          5
+        ],
+        "with": [
+          6
+        ],
+        "a": [
+          7,
+          49,
+          109,
+          210,
+          226
+        ],
+        "global": [
+          8
+        ],
+        "occurrence": [
+          9
+        ],
+        "throughout": [
+          10
+        ],
+        "Phanerozoic": [
+          12
+        ],
+        "and": [
+          13,
+          30,
+          70,
+          78,
+          82,
+          122,
+          147,
+          177,
+          182,
+          187,
+          191,
+          197,
+          234,
+          242
+        ],
+        "eponym": [
+          16
+        ],
+        "of": [
+          17,
+          28,
+          35,
+          40,
+          85,
+          91,
+          130,
+          143,
+          163,
+          172,
+          185,
+          200,
+          212,
+          216,
+          239
+        ],
+        "ichnofacies.": [
+          20
+        ],
+        "It": [
+          21
+        ],
+        "has": [
+          22,
+          99
+        ],
+        "great": [
+          23
+        ],
+        "value": [
+          24
+        ],
+        "for": [
+          25,
+          137
+        ],
+        "recognition": [
+          27
+        ],
+        "discontinuity": [
+          29
+        ],
+        "hiatal": [
+          31
+        ],
+        "surfaces": [
+          32
+        ],
+        "on": [
+          33,
+          114,
+          236
+        ],
+        "top": [
+          34
+        ],
+        "carbonate": [
+          36
+        ],
+        "hardgrounds.": [
+          37
+        ],
+        "Four": [
+          38
+        ],
+        "ichnospecies": [
+          39,
+          98,
+          133,
+          174,
+          215
+        ],
+        "this": [
+          41,
+          97,
+          201
+        ],
+        "ichnogenus": [
+          42
+        ],
+        "are": [
+          43
+        ],
+        "currently": [
+          44
+        ],
+        "regarded": [
+          45
+        ],
+        "as": [
+          46,
+          75,
+          104,
+          123,
+          159
+        ],
+        "valid,": [
+          47
+        ],
+        "while": [
+          48
+        ],
+        "characteristic": [
+          50
+        ],
+        "fifth": [
+          51
+        ],
+        "form": [
+          52
+        ],
+        "from": [
+          53,
+          108,
+          127,
+          168,
+          180
+        ],
+        "early": [
+          55
+        ],
+        "Palaeozoic": [
+          56
+        ],
+        "frequently": [
+          58
+        ],
+        "reported": [
+          59
+        ],
+        "in": [
+          60,
+          67,
+          80,
+          229
+        ],
+        "open": [
+          61
+        ],
+        "nomenclature.": [
+          62
+        ],
+        "The": [
+          63
+        ],
+        "latter": [
+          64
+        ],
+        "commonly": [
+          65
+        ],
+        "occurs": [
+          66,
+          235
+        ],
+        "lithic": [
+          68
+        ],
+        "hardgrounds": [
+          69,
+          233
+        ],
+        "skeletal": [
+          71
+        ],
+        "hard": [
+          72
+        ],
+        "substrates": [
+          73
+        ],
+        "(such": [
+          74
+        ],
+        "stromatoporoids,": [
+          76
+        ],
+        "bryozoans": [
+          77
+        ],
+        "corals)": [
+          79
+        ],
+        "Ordovician": [
+          81,
+          129,
+          181
+        ],
+        "Silurian": [
+          83,
+          110,
+          183
+        ],
+        "carbonates": [
+          84,
+          184
+        ],
+        "Baltic": [
+          87
+        ],
+        "region.": [
+          88
+        ],
+        "A": [
+          89,
+          140,
+          166
+        ],
+        "review": [
+          90
+        ],
+        "old": [
+          93
+        ],
+        "literature": [
+          94
+        ],
+        "found": [
+          95,
+          113
+        ],
+        "that": [
+          96
+        ],
+        "previously": [
+          100
+        ],
+        "been": [
+          101
+        ],
+        "introduced": [
+          102
+        ],
+        "twice,": [
+          103
+        ],
+        "sozialis": [
+          106,
+          158,
+          224
+        ],
+        "Eisenack": [
+          107
+        ],
+        "erratic": [
+          111
+        ],
+        "boulder": [
+          112
+        ],
+        "Sambia": [
+          116
+        ],
+        "Peninsula": [
+          117
+        ],
+        "near": [
+          118
+        ],
+        "Kaliningrad": [
+          119
+        ],
+        "(now": [
+          120
+        ],
+        "Russia),": [
+          121
+        ],
+        "T.": [
+          124,
+          157,
+          164,
+          218
+        ],
+        "keilaensis": [
+          125
+        ],
+        "Orviku": [
+          126
+        ],
+        "Estonia.": [
+          131
+        ],
+        "Both": [
+          132
+        ],
+        "became": [
+          134
+        ],
+        "forgotten": [
+          135
+        ],
+        "names": [
+          136
+        ],
+        "unknown": [
+          138
+        ],
+        "reasons.": [
+          139
+        ],
+        "morphometric": [
+          141,
+          198
+        ],
+        "analysis": [
+          142
+        ],
+        "type": [
+          145,
+          170,
+          214
+        ],
+        "material": [
+          146,
+          179
+        ],
+        "topotype": [
+          148
+        ],
+        "specimens": [
+          149
+        ],
+        "indicates": [
+          150
+        ],
+        "gradational": [
+          151
+        ],
+        "transitions": [
+          152
+        ],
+        "between": [
+          153
+        ],
+        "both": [
+          154,
+          173
+        ],
+        "ichnospecies,": [
+          155
+        ],
+        "rendering": [
+          156
+        ],
+        "senior": [
+          161
+        ],
+        "synonym": [
+          162
+        ],
+        "keilaensis.": [
+          165
+        ],
+        "lectotype": [
+          167,
+          211
+        ],
+        "series": [
+          171
+        ],
+        "defined": [
+          176
+        ],
+        "additional": [
+          178
+        ],
+        "Estonia": [
+          186
+        ],
+        "Russia": [
+          188
+        ],
+        "described": [
+          190
+        ],
+        "illustrated": [
+          192
+        ],
+        "to": [
+          193,
+          231
+        ],
+        "show": [
+          194
+        ],
+        "morphological": [
+          196
+        ],
+        "variation": [
+          199
+        ],
+        "important": [
+          202
+        ],
+        "bioerosion": [
+          203
+        ],
+        "trace": [
+          204
+        ],
+        "fossil.": [
+          205
+        ],
+        "To": [
+          206
+        ],
+        "enable": [
+          207
+        ],
+        "interspecies": [
+          208
+        ],
+        "comparison,": [
+          209
+        ],
+        "Trypanites,": [
+          217
+        ],
+        "weisei": [
+          219
+        ],
+        "Mägdefrau,": [
+          220
+        ],
+        "selected.": [
+          222
+        ],
+        "boring": [
+          228
+        ],
+        "Cambrian": [
+          230
+        ],
+        "Devonian": [
+          232
+        ],
+        "palaeocontinents": [
+          238
+        ],
+        "Baltica,": [
+          240
+        ],
+        "Laurentia": [
+          241
+        ],
+        "Gondwana.": [
+          243
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4375845990",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 2
+        }
+      ],
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "created_date": "2023-05-10T00:00:00"
     },
     {
       "id": "https://openalex.org/W2005854624",
@@ -27263,8 +28463,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 44,
@@ -28432,8 +29632,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 47,
@@ -29594,8 +30794,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 25,
@@ -32137,8 +33337,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 70,
@@ -32815,8 +34015,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 34,
@@ -33770,8 +34970,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 40,
@@ -34422,8 +35622,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 89,
@@ -35052,8 +36252,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 22,
@@ -36006,8 +37206,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 61,
@@ -36627,8 +37827,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 55,
@@ -37371,8 +38571,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 72,
@@ -38368,1206 +39568,6 @@
       "created_date": "2019-06-14T00:00:00"
     },
     {
-      "id": "https://openalex.org/W4375845990",
-      "doi": "https://doi.org/10.1002/spp2.1491",
-      "title": "Two almost‐forgotten Trypanites ichnospecies names for the most common Palaeozoic macroboring",
-      "display_name": "Two almost‐forgotten Trypanites ichnospecies names for the most common Palaeozoic macroboring",
-      "alternate_titles": [],
-      "publication_year": 2023,
-      "publication_date": "2023-05-01",
-      "ids": {
-        "openalex": "https://openalex.org/W4375845990",
-        "doi": "https://doi.org/10.1002/spp2.1491"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1002/spp2.1491",
-        "doi": "https://doi.org/10.1002/spp2.1491",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1002/spp2.1491",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4210224816",
-          "display_name": "Papers in Palaeontology",
-          "issn_l": "2056-2802",
-          "issn": [
-            "2056-2802",
-            "2056-2799"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-d",
-            "jufo-1",
-            "norway-1",
-            "poland-100",
-            "russia-white-list-1"
-          ],
-          "host_organization": "https://openalex.org/P4310320595",
-          "host_organization_name": "Wiley",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320595"
-          ],
-          "host_organization_lineage_names": [
-            "Wiley"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Papers in Palaeontology",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4375845990"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5013195813",
-            "display_name": "Dirk Knaust",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-1698-2489",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-1698-2489"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I49324905",
-              "display_name": "Equinor (Norway)",
-              "ror": "https://ror.org/017mte255",
-              "country_code": "NO",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I49324905"
-              ]
-            }
-          ],
-          "countries": [
-            "NO"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Dirk Knaust",
-          "raw_affiliation_strings": [
-            "Equinor ASA, 4035 Stavanger, Norway"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0002-1698-2489",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Equinor ASA, 4035 Stavanger, Norway",
-              "institution_ids": [
-                "https://openalex.org/I49324905"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5082408066",
-            "display_name": "Andrei V. Dronov",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-0229-8598",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-0229-8598"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1313323035",
-              "display_name": "Russian Academy of Sciences",
-              "ror": "https://ror.org/05qrfxd25",
-              "country_code": "RU",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1313323035"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210124538",
-              "display_name": "Geological Institute",
-              "ror": "https://ror.org/02f0cra24",
-              "country_code": "RU",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1313323035",
-                "https://openalex.org/I4210124538",
-                "https://openalex.org/I4210163714"
-              ]
-            }
-          ],
-          "countries": [
-            "RU"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Andrei V. Dronov",
-          "raw_affiliation_strings": [
-            "Institute of Geology, Russian Academy of Sciences, Pyzhevsky per. 7, Moscow, 119017 Russia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Institute of Geology, Russian Academy of Sciences, Pyzhevsky per. 7, Moscow, 119017 Russia",
-              "institution_ids": [
-                "https://openalex.org/I1313323035",
-                "https://openalex.org/I4210124538"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5063616506",
-            "display_name": "Ursula Toom",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-7782-6615",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-7782-6615"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I111112146",
-              "display_name": "Tallinn University of Technology",
-              "ror": "https://ror.org/0443cwa12",
-              "country_code": "EE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I111112146"
-              ]
-            }
-          ],
-          "countries": [
-            "EE"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Ursula Toom",
-          "raw_affiliation_strings": [
-            "Department of Geology, School of Science, Tallinn University of Technology, Ehitajate tee 5, 19086 Tallinn, Estonia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geology, School of Science, Tallinn University of Technology, Ehitajate tee 5, 19086 Tallinn, Estonia",
-              "institution_ids": [
-                "https://openalex.org/I111112146"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 3,
-      "institutions_distinct_count": 4,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5013195813"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I49324905"
-      ],
-      "apc_list": {
-        "value": 4070,
-        "currency": "USD",
-        "value_usd": 4070
-      },
-      "apc_paid": null,
-      "fwci": 2.2674,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 15,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.8747978,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 92,
-        "max": 98
-      },
-      "biblio": {
-        "volume": "9",
-        "issue": "3",
-        "first_page": "e1491",
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10109",
-        "display_name": "Paleontology and Stratigraphy of Fossils",
-        "score": 0.9878000020980835,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1911",
-          "display_name": "Paleontology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.9878000020980835,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10955",
-          "display_name": "Paleontology and Evolutionary Biology",
-          "score": 0.007400000002235174,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.001500000013038516,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/trypanites",
-          "display_name": "Trypanites",
-          "score": 0.9860000014305115
-        },
-        {
-          "id": "https://openalex.org/keywords/trypanites-sozialis",
-          "display_name": "Trypanites sozialis",
-          "score": 0.9160000085830688
-        },
-        {
-          "id": "https://openalex.org/keywords/forgotten-names",
-          "display_name": "forgotten names",
-          "score": 0.46299999952316284
-        },
-        {
-          "id": "https://openalex.org/keywords/senior-synonym",
-          "display_name": "senior synonym",
-          "score": 0.7450000047683716
-        },
-        {
-          "id": "https://openalex.org/keywords/lectotype-designation",
-          "display_name": "lectotype designation",
-          "score": 0.9449999928474426
-        },
-        {
-          "id": "https://openalex.org/keywords/hardgrounds",
-          "display_name": "hardgrounds",
-          "score": 0.7820000052452087
-        },
-        {
-          "id": "https://openalex.org/keywords/ordovician-carbonates",
-          "display_name": "Ordovician carbonates",
-          "score": 0.7599999904632568
-        },
-        {
-          "id": "https://openalex.org/keywords/baltic-sea-region",
-          "display_name": "Baltic Sea region",
-          "score": 0.9020000100135803
-        },
-        {
-          "id": "https://openalex.org/keywords/morphometric-variation",
-          "display_name": "morphometric variation",
-          "score": 0.7269999980926514
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.8682246804237366
-        },
-        {
-          "id": "https://openalex.org/C13106087",
-          "wikidata": "https://www.wikidata.org/wiki/Q75507",
-          "display_name": "Paleozoic",
-          "level": 2,
-          "score": 0.8438718318939209
-        },
-        {
-          "id": "https://openalex.org/C91442348",
-          "wikidata": "https://www.wikidata.org/wiki/Q62100",
-          "display_name": "Ordovician",
-          "level": 2,
-          "score": 0.8008317947387695
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.735826313495636
-        },
-        {
-          "id": "https://openalex.org/C107832698",
-          "wikidata": "https://www.wikidata.org/wiki/Q65955",
-          "display_name": "Devonian",
-          "level": 2,
-          "score": 0.6745868921279907
-        },
-        {
-          "id": "https://openalex.org/C2778053807",
-          "wikidata": "https://www.wikidata.org/wiki/Q5986365",
-          "display_name": "Ichnofacies",
-          "level": 4,
-          "score": 0.6372629404067993
-        },
-        {
-          "id": "https://openalex.org/C2780915717",
-          "wikidata": "https://www.wikidata.org/wiki/Q17170",
-          "display_name": "Trilobite",
-          "level": 3,
-          "score": 0.5547918081283569
-        },
-        {
-          "id": "https://openalex.org/C2781148125",
-          "wikidata": "https://www.wikidata.org/wiki/Q80583",
-          "display_name": "Gondwana",
-          "level": 3,
-          "score": 0.5260907411575317
-        },
-        {
-          "id": "https://openalex.org/C2777040169",
-          "wikidata": "https://www.wikidata.org/wiki/Q805735",
-          "display_name": "Baltica",
-          "level": 3,
-          "score": 0.4998507499694824
-        },
-        {
-          "id": "https://openalex.org/C160937034",
-          "wikidata": "https://www.wikidata.org/wiki/Q853800",
-          "display_name": "Trace fossil",
-          "level": 2,
-          "score": 0.474517285823822
-        },
-        {
-          "id": "https://openalex.org/C173483453",
-          "wikidata": "https://www.wikidata.org/wiki/Q1040689",
-          "display_name": "Synonym (taxonomy)",
-          "level": 3,
-          "score": 0.45108872652053833
-        },
-        {
-          "id": "https://openalex.org/C156137136",
-          "wikidata": "https://www.wikidata.org/wiki/Q4120531",
-          "display_name": "Bioerosion",
-          "level": 3,
-          "score": 0.42153090238571167
-        },
-        {
-          "id": "https://openalex.org/C126753816",
-          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
-          "display_name": "Sedimentary depositional environment",
-          "level": 3,
-          "score": 0.13250449299812317
-        },
-        {
-          "id": "https://openalex.org/C77044568",
-          "wikidata": "https://www.wikidata.org/wiki/Q184358",
-          "display_name": "Reef",
-          "level": 2,
-          "score": 0.12071722745895386
-        },
-        {
-          "id": "https://openalex.org/C86803240",
-          "wikidata": "https://www.wikidata.org/wiki/Q420",
-          "display_name": "Biology",
-          "level": 0,
-          "score": 0.0918140709400177
-        },
-        {
-          "id": "https://openalex.org/C90856448",
-          "wikidata": "https://www.wikidata.org/wiki/Q431",
-          "display_name": "Zoology",
-          "level": 1,
-          "score": 0.06831297278404236
-        },
-        {
-          "id": "https://openalex.org/C111368507",
-          "wikidata": "https://www.wikidata.org/wiki/Q43518",
-          "display_name": "Oceanography",
-          "level": 1,
-          "score": 0.067373126745224
-        },
-        {
-          "id": "https://openalex.org/C157369684",
-          "wikidata": "https://www.wikidata.org/wiki/Q34740",
-          "display_name": "Genus",
-          "level": 2,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1002/spp2.1491",
-          "doi": "https://doi.org/10.1002/spp2.1491",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1002/spp2.1491",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4210224816",
-            "display_name": "Papers in Palaeontology",
-            "issn_l": "2056-2802",
-            "issn": [
-              "2056-2802",
-              "2056-2799"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-d",
-              "jufo-1",
-              "norway-1",
-              "poland-100",
-              "russia-white-list-1"
-            ],
-            "host_organization": "https://openalex.org/P4310320595",
-            "host_organization_name": "Wiley",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320595"
-            ],
-            "host_organization_lineage_names": [
-              "Wiley"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Papers in Palaeontology",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 62,
-      "referenced_works": [
-        "https://openalex.org/W69412179",
-        "https://openalex.org/W78713724",
-        "https://openalex.org/W155005340",
-        "https://openalex.org/W156384296",
-        "https://openalex.org/W1489807260",
-        "https://openalex.org/W1976160448",
-        "https://openalex.org/W1991149510",
-        "https://openalex.org/W2002558645",
-        "https://openalex.org/W2006730812",
-        "https://openalex.org/W2008071554",
-        "https://openalex.org/W2013432809",
-        "https://openalex.org/W2015520799",
-        "https://openalex.org/W2017749108",
-        "https://openalex.org/W2019251967",
-        "https://openalex.org/W2019368294",
-        "https://openalex.org/W2047913918",
-        "https://openalex.org/W2050663365",
-        "https://openalex.org/W2065405477",
-        "https://openalex.org/W2066336078",
-        "https://openalex.org/W2066604192",
-        "https://openalex.org/W2070699954",
-        "https://openalex.org/W2081059467",
-        "https://openalex.org/W2084148629",
-        "https://openalex.org/W2106464844",
-        "https://openalex.org/W2140342117",
-        "https://openalex.org/W2172980927",
-        "https://openalex.org/W2179974453",
-        "https://openalex.org/W2180873305",
-        "https://openalex.org/W2227347199",
-        "https://openalex.org/W2248608004",
-        "https://openalex.org/W2254468177",
-        "https://openalex.org/W2273650796",
-        "https://openalex.org/W2316960709",
-        "https://openalex.org/W2323490829",
-        "https://openalex.org/W2409467026",
-        "https://openalex.org/W2416583025",
-        "https://openalex.org/W2469634853",
-        "https://openalex.org/W2515877369",
-        "https://openalex.org/W2605151589",
-        "https://openalex.org/W2611869794",
-        "https://openalex.org/W2761867912",
-        "https://openalex.org/W2776403599",
-        "https://openalex.org/W2801422340",
-        "https://openalex.org/W2811299795",
-        "https://openalex.org/W2884829533",
-        "https://openalex.org/W2910576486",
-        "https://openalex.org/W2925674569",
-        "https://openalex.org/W2941294716",
-        "https://openalex.org/W3023115372",
-        "https://openalex.org/W3127972408",
-        "https://openalex.org/W3158493888",
-        "https://openalex.org/W3189502182",
-        "https://openalex.org/W3192036954",
-        "https://openalex.org/W3208598060",
-        "https://openalex.org/W3214291707",
-        "https://openalex.org/W4220739407",
-        "https://openalex.org/W4242687661",
-        "https://openalex.org/W4252398326",
-        "https://openalex.org/W4280562511",
-        "https://openalex.org/W4295537273",
-        "https://openalex.org/W4306871357",
-        "https://openalex.org/W4389065911"
-      ],
-      "related_works": [
-        "https://openalex.org/W4380204157",
-        "https://openalex.org/W2611869794",
-        "https://openalex.org/W2805649986",
-        "https://openalex.org/W4386934890",
-        "https://openalex.org/W2065405477",
-        "https://openalex.org/W2156040929",
-        "https://openalex.org/W1972669649",
-        "https://openalex.org/W4401044148",
-        "https://openalex.org/W2469634853",
-        "https://openalex.org/W3185005713"
-      ],
-      "abstract_inverted_index": {
-        "Trypanites": [
-          0,
-          19,
-          105,
-          223
-        ],
-        "is": [
-          1,
-          14,
-          57,
-          175,
-          189,
-          221,
-          225
-        ],
-        "the": [
-          2,
-          11,
-          15,
-          18,
-          26,
-          54,
-          86,
-          92,
-          115,
-          128,
-          144,
-          160,
-          169,
-          195,
-          213,
-          237
-        ],
-        "most": [
-          3
-        ],
-        "common": [
-          4,
-          227
-        ],
-        "macroboring": [
-          5
-        ],
-        "with": [
-          6
-        ],
-        "a": [
-          7,
-          49,
-          109,
-          210,
-          226
-        ],
-        "global": [
-          8
-        ],
-        "occurrence": [
-          9
-        ],
-        "throughout": [
-          10
-        ],
-        "Phanerozoic": [
-          12
-        ],
-        "and": [
-          13,
-          30,
-          70,
-          78,
-          82,
-          122,
-          147,
-          177,
-          182,
-          187,
-          191,
-          197,
-          234,
-          242
-        ],
-        "eponym": [
-          16
-        ],
-        "of": [
-          17,
-          28,
-          35,
-          40,
-          85,
-          91,
-          130,
-          143,
-          163,
-          172,
-          185,
-          200,
-          212,
-          216,
-          239
-        ],
-        "ichnofacies.": [
-          20
-        ],
-        "It": [
-          21
-        ],
-        "has": [
-          22,
-          99
-        ],
-        "great": [
-          23
-        ],
-        "value": [
-          24
-        ],
-        "for": [
-          25,
-          137
-        ],
-        "recognition": [
-          27
-        ],
-        "discontinuity": [
-          29
-        ],
-        "hiatal": [
-          31
-        ],
-        "surfaces": [
-          32
-        ],
-        "on": [
-          33,
-          114,
-          236
-        ],
-        "top": [
-          34
-        ],
-        "carbonate": [
-          36
-        ],
-        "hardgrounds.": [
-          37
-        ],
-        "Four": [
-          38
-        ],
-        "ichnospecies": [
-          39,
-          98,
-          133,
-          174,
-          215
-        ],
-        "this": [
-          41,
-          97,
-          201
-        ],
-        "ichnogenus": [
-          42
-        ],
-        "are": [
-          43
-        ],
-        "currently": [
-          44
-        ],
-        "regarded": [
-          45
-        ],
-        "as": [
-          46,
-          75,
-          104,
-          123,
-          159
-        ],
-        "valid,": [
-          47
-        ],
-        "while": [
-          48
-        ],
-        "characteristic": [
-          50
-        ],
-        "fifth": [
-          51
-        ],
-        "form": [
-          52
-        ],
-        "from": [
-          53,
-          108,
-          127,
-          168,
-          180
-        ],
-        "early": [
-          55
-        ],
-        "Palaeozoic": [
-          56
-        ],
-        "frequently": [
-          58
-        ],
-        "reported": [
-          59
-        ],
-        "in": [
-          60,
-          67,
-          80,
-          229
-        ],
-        "open": [
-          61
-        ],
-        "nomenclature.": [
-          62
-        ],
-        "The": [
-          63
-        ],
-        "latter": [
-          64
-        ],
-        "commonly": [
-          65
-        ],
-        "occurs": [
-          66,
-          235
-        ],
-        "lithic": [
-          68
-        ],
-        "hardgrounds": [
-          69,
-          233
-        ],
-        "skeletal": [
-          71
-        ],
-        "hard": [
-          72
-        ],
-        "substrates": [
-          73
-        ],
-        "(such": [
-          74
-        ],
-        "stromatoporoids,": [
-          76
-        ],
-        "bryozoans": [
-          77
-        ],
-        "corals)": [
-          79
-        ],
-        "Ordovician": [
-          81,
-          129,
-          181
-        ],
-        "Silurian": [
-          83,
-          110,
-          183
-        ],
-        "carbonates": [
-          84,
-          184
-        ],
-        "Baltic": [
-          87
-        ],
-        "region.": [
-          88
-        ],
-        "A": [
-          89,
-          140,
-          166
-        ],
-        "review": [
-          90
-        ],
-        "old": [
-          93
-        ],
-        "literature": [
-          94
-        ],
-        "found": [
-          95,
-          113
-        ],
-        "that": [
-          96
-        ],
-        "previously": [
-          100
-        ],
-        "been": [
-          101
-        ],
-        "introduced": [
-          102
-        ],
-        "twice,": [
-          103
-        ],
-        "sozialis": [
-          106,
-          158,
-          224
-        ],
-        "Eisenack": [
-          107
-        ],
-        "erratic": [
-          111
-        ],
-        "boulder": [
-          112
-        ],
-        "Sambia": [
-          116
-        ],
-        "Peninsula": [
-          117
-        ],
-        "near": [
-          118
-        ],
-        "Kaliningrad": [
-          119
-        ],
-        "(now": [
-          120
-        ],
-        "Russia),": [
-          121
-        ],
-        "T.": [
-          124,
-          157,
-          164,
-          218
-        ],
-        "keilaensis": [
-          125
-        ],
-        "Orviku": [
-          126
-        ],
-        "Estonia.": [
-          131
-        ],
-        "Both": [
-          132
-        ],
-        "became": [
-          134
-        ],
-        "forgotten": [
-          135
-        ],
-        "names": [
-          136
-        ],
-        "unknown": [
-          138
-        ],
-        "reasons.": [
-          139
-        ],
-        "morphometric": [
-          141,
-          198
-        ],
-        "analysis": [
-          142
-        ],
-        "type": [
-          145,
-          170,
-          214
-        ],
-        "material": [
-          146,
-          179
-        ],
-        "topotype": [
-          148
-        ],
-        "specimens": [
-          149
-        ],
-        "indicates": [
-          150
-        ],
-        "gradational": [
-          151
-        ],
-        "transitions": [
-          152
-        ],
-        "between": [
-          153
-        ],
-        "both": [
-          154,
-          173
-        ],
-        "ichnospecies,": [
-          155
-        ],
-        "rendering": [
-          156
-        ],
-        "senior": [
-          161
-        ],
-        "synonym": [
-          162
-        ],
-        "keilaensis.": [
-          165
-        ],
-        "lectotype": [
-          167,
-          211
-        ],
-        "series": [
-          171
-        ],
-        "defined": [
-          176
-        ],
-        "additional": [
-          178
-        ],
-        "Estonia": [
-          186
-        ],
-        "Russia": [
-          188
-        ],
-        "described": [
-          190
-        ],
-        "illustrated": [
-          192
-        ],
-        "to": [
-          193,
-          231
-        ],
-        "show": [
-          194
-        ],
-        "morphological": [
-          196
-        ],
-        "variation": [
-          199
-        ],
-        "important": [
-          202
-        ],
-        "bioerosion": [
-          203
-        ],
-        "trace": [
-          204
-        ],
-        "fossil.": [
-          205
-        ],
-        "To": [
-          206
-        ],
-        "enable": [
-          207
-        ],
-        "interspecies": [
-          208
-        ],
-        "comparison,": [
-          209
-        ],
-        "Trypanites,": [
-          217
-        ],
-        "weisei": [
-          219
-        ],
-        "Mägdefrau,": [
-          220
-        ],
-        "selected.": [
-          222
-        ],
-        "boring": [
-          228
-        ],
-        "Cambrian": [
-          230
-        ],
-        "Devonian": [
-          232
-        ],
-        "palaeocontinents": [
-          238
-        ],
-        "Baltica,": [
-          240
-        ],
-        "Laurentia": [
-          241
-        ],
-        "Gondwana.": [
-          243
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4375845990",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 5
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 2
-        }
-      ],
-      "updated_date": "2026-11-26T09:34:50.682384",
-      "created_date": "2023-05-10T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W4404321961",
       "doi": "https://doi.org/10.1016/j.earscirev.2024.104988",
       "title": "The ichnogenus Ophiomorpha : Taxonomy and environmental distribution",
@@ -39977,17 +39977,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 126,
@@ -40868,8 +40868,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 52,
@@ -41460,8 +41460,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4396849210.pdf",
@@ -42077,13 +42077,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 2.5976,
+      "fwci": 2.5642,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88365817,
+        "value": 0.88252063,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -42308,8 +42308,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 88,
@@ -42530,13 +42530,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.6446,
+      "fwci": 2.6936,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 31,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87937063,
+        "value": 0.87985866,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -42858,8 +42858,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -43362,8 +43362,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 41,
@@ -43896,8 +43896,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 97,
@@ -44429,8 +44429,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 25,
@@ -44989,8 +44989,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 21,
@@ -45549,8 +45549,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 17,
@@ -46244,8 +46244,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 62,
@@ -46820,8 +46820,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -47838,8 +47838,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 37,
@@ -49239,8 +49239,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3124968926.pdf",
@@ -50264,8 +50264,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -51459,8 +51459,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3213121632.pdf",
@@ -52467,8 +52467,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 44,
@@ -53345,8 +53345,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 151,
@@ -54032,8 +54032,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 39,
@@ -54656,18 +54656,18 @@
         "currency": "EUR",
         "value_usd": 539
       },
-      "fwci": 0.9031,
+      "fwci": 1.0525,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 6,
+      "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62142857,
+        "value": 0.67114203,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 93,
+        "min": 95,
         "max": 97
       },
       "biblio": {
@@ -55001,8 +55001,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4380204157.pdf",
@@ -55356,14 +55356,14 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2024,
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2023-06-11T00:00:00"
     },
     {
@@ -55787,8 +55787,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -56375,8 +56375,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2529550218.pdf",
@@ -57343,8 +57343,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 37,
@@ -58232,13 +58232,13 @@
         "value_usd": 3550
       },
       "apc_paid": null,
-      "fwci": 0.2668,
+      "fwci": 0.2657,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.46181818,
+        "value": 0.45955793,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -58582,8 +58582,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 22,
@@ -58646,7 +58646,7 @@
         ],
         "common": [
           5,
-          158
+          159
         ],
         "constituent": [
           6
@@ -58656,7 +58656,7 @@
           14,
           25,
           80,
-          165
+          166
         ],
         "the": [
           8,
@@ -58664,8 +58664,8 @@
           22,
           78,
           102,
-          123,
-          166
+          124,
+          167
         ],
         "Lower": [
           9,
@@ -58703,7 +58703,7 @@
           21,
           52,
           58,
-          173
+          174
         ],
         "upper": [
           23
@@ -58716,7 +58716,7 @@
         ],
         "upward": [
           27,
-          163
+          164
         ],
         "cycles.": [
           28
@@ -58732,10 +58732,10 @@
           55,
           61,
           101,
-          133,
-          161,
-          169,
-          175
+          134,
+          162,
+          170,
+          176
         ],
         "marly": [
           34
@@ -58752,10 +58752,10 @@
           69,
           76,
           91,
-          120,
-          141,
-          150,
-          159
+          121,
+          142,
+          151,
+          160
         ],
         "commonly": [
           39
@@ -58765,7 +58765,7 @@
         ],
         "with": [
           41,
-          154
+          155
         ],
         "omission": [
           42
@@ -58781,14 +58781,14 @@
         ],
         "structures": [
           48,
-          156
+          157
         ],
         "(domichnia)": [
           49
         ],
         "were": [
           50,
-          126
+          127
         ],
         "created": [
           51
@@ -58804,7 +58804,7 @@
         ],
         "an": [
           59,
-          162
+          163
         ],
         "intertidal": [
           60
@@ -58866,7 +58866,7 @@
         ],
         "as": [
           86,
-          143
+          144
         ],
         "general": [
           87
@@ -58879,7 +58879,7 @@
         ],
         "lining,": [
           90,
-          122
+          123
         ],
         "branching": [
           92
@@ -58919,7 +58919,7 @@
         ],
         "are": [
           108,
-          157
+          158
         ],
         "named": [
           109
@@ -58942,122 +58942,125 @@
         "platiformis,andP.": [
           115
         ],
-        "elongatus.Based": [
+        "elongatus.": [
           116
         ],
-        "on": [
+        "Based": [
           117
         ],
-        "geometry,": [
+        "on": [
           118
         ],
-        "size,": [
+        "geometry,": [
           119
         ],
+        "size,": [
+          120
+        ],
         "wall": [
-          121
+          122
         ],
         "burrow": [
-          124,
-          148,
-          152
-        ],
-        "producers": [
-          125
-        ],
-        "most": [
-          127
-        ],
-        "probably": [
-          128
-        ],
-        "decapod": [
-          129
-        ],
-        "crustaceans.": [
-          130
-        ],
-        "Many": [
-          131
-        ],
-        "similarities": [
-          132
-        ],
-        "modern": [
-          134
-        ],
-        "burrows": [
-          135,
-          167
-        ],
-        "ofCallianassasp.,Neocallichirus": [
-          136
-        ],
-        "grandimina,andNephrops": [
-          137
-        ],
-        "norvegicussuggest": [
-          138
-        ],
-        "thalassinian": [
-          139
-        ],
-        "shrimps": [
-          140
-        ],
-        "lobsters": [
-          142
-        ],
-        "likely": [
-          144
-        ],
-        "tracemakers": [
-          145
-        ],
-        "ofPholeusburrows.": [
-          146
-        ],
-        "Compound": [
-          147
-        ],
-        "systems": [
-          149
-        ],
-        "retrusive": [
-          151
-        ],
-        "parts": [
+          125,
+          149,
           153
         ],
-        "spreiten-like": [
-          155
+        "producers": [
+          126
         ],
-        "point": [
-          160
+        "most": [
+          128
         ],
-        "shifting": [
-          164
+        "probably": [
+          129
         ],
-        "related": [
+        "decapod": [
+          130
+        ],
+        "crustaceans.": [
+          131
+        ],
+        "Many": [
+          132
+        ],
+        "similarities": [
+          133
+        ],
+        "modern": [
+          135
+        ],
+        "burrows": [
+          136,
           168
         ],
-        "certain": [
-          170
+        "ofCallianassasp.,Neocallichirus": [
+          137
         ],
-        "sediment": [
+        "grandimina,andNephrops": [
+          138
+        ],
+        "norvegicussuggest": [
+          139
+        ],
+        "thalassinian": [
+          140
+        ],
+        "shrimps": [
+          141
+        ],
+        "lobsters": [
+          143
+        ],
+        "likely": [
+          145
+        ],
+        "tracemakers": [
+          146
+        ],
+        "ofPholeusburrows.": [
+          147
+        ],
+        "Compound": [
+          148
+        ],
+        "systems": [
+          150
+        ],
+        "retrusive": [
+          152
+        ],
+        "parts": [
+          154
+        ],
+        "spreiten-like": [
+          156
+        ],
+        "point": [
+          161
+        ],
+        "shifting": [
+          165
+        ],
+        "related": [
+          169
+        ],
+        "certain": [
           171
         ],
-        "input": [
+        "sediment": [
           172
         ],
+        "input": [
+          173
+        ],
         "relation": [
-          174
+          175
         ],
         "tidal": [
-          176
+          177
         ],
         "currents.": [
-          177
+          178
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2175799887",
@@ -59087,7 +59090,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -59522,8 +59525,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 46,
@@ -59754,13 +59757,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.6717,
+      "fwci": 3.6314,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92205638,
+        "value": 0.92166667,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -59973,8 +59976,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 429,
@@ -60941,8 +60944,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 61,
@@ -61643,8 +61646,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 96,
@@ -62203,9 +62206,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 1,
-          "display_name": "Life below water"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -62228,8 +62231,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 17,
@@ -63096,8 +63099,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 40,
@@ -64026,8 +64029,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -64475,8 +64478,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 34,
@@ -65439,8 +65442,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4310253155.pdf",
@@ -66663,8 +66666,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 123,
@@ -67220,8 +67223,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 28,
@@ -67500,13 +67503,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8659,
+      "fwci": 0.8547,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.58350825,
+        "value": 0.57854464,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -67768,8 +67771,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 60,
@@ -68807,8 +68810,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -69705,8 +69708,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 54,
@@ -70859,8 +70862,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 36,
@@ -71410,17 +71413,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 21,
@@ -72182,8 +72185,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 68,
@@ -73147,8 +73150,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 18,
@@ -73866,8 +73869,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 31,
@@ -74701,8 +74704,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -75219,8 +75222,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -75625,8 +75628,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -76112,13 +76115,13 @@
         "value_usd": 2490
       },
       "apc_paid": null,
-      "fwci": 0.4329,
+      "fwci": 0.4274,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.41184408,
+        "value": 0.40975244,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -76406,8 +76409,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 29,
@@ -76665,13 +76668,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0553,
+      "fwci": 2.029,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73984143,
+        "value": 0.73825173,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -76974,8 +76977,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7160068141.pdf",
@@ -77929,8 +77932,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 36,
@@ -78493,8 +78496,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -79253,8 +79256,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -79700,8 +79703,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -80810,13 +80813,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6995,
+      "fwci": 0.6957,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.5591002,
+        "value": 0.55995106,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -81050,8 +81053,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -81087,11 +81090,11 @@
           66,
           96,
           121,
-          177,
-          212,
-          272,
-          327,
-          340
+          178,
+          213,
+          274,
+          330,
+          343
         ],
         "chronostratigraphic": [
           3
@@ -81099,24 +81102,24 @@
         "well": [
           4,
           115,
-          260,
-          280,
-          321,
-          355
+          262,
+          282,
+          324,
+          358
         ],
         "correlation": [
           5,
           67,
           86,
           90,
-          227,
-          242
+          229,
+          244
         ],
         "are": [
           6,
           46,
-          223,
-          244
+          225,
+          246
         ],
         "essential": [
           7
@@ -81128,10 +81131,10 @@
         "in": [
           9,
           102,
-          257,
-          268,
-          277,
-          290
+          259,
+          270,
+          279,
+          292
         ],
         "the": [
           10,
@@ -81141,24 +81144,24 @@
           42,
           57,
           94,
-          139,
-          159,
-          164,
-          178,
-          208,
-          219,
-          236,
-          247,
-          250,
-          295,
-          298,
-          310,
-          313,
-          352
+          140,
+          160,
+          165,
+          179,
+          209,
+          220,
+          238,
+          249,
+          252,
+          297,
+          300,
+          312,
+          316,
+          355
         ],
         "basin": [
           11,
-          161
+          162
         ],
         "reservoir": [
           13
@@ -81188,15 +81191,15 @@
           22,
           52,
           54,
-          249,
-          351
+          251,
+          354
         ],
         "depositional": [
           23,
-          136,
-          195,
-          220,
-          296
+          137,
+          196,
+          221,
+          298
         ],
         "history": [
           24
@@ -81225,11 +81228,11 @@
           72,
           93,
           97,
-          153,
-          158,
-          301,
-          309,
-          316
+          154,
+          159,
+          303,
+          311,
+          319
         ],
         "meters),": [
           35
@@ -81237,8 +81240,8 @@
         "correlations": [
           36,
           116,
-          222,
-          339
+          224,
+          342
         ],
         "affect": [
           37
@@ -81248,7 +81251,7 @@
         ],
         "geometry": [
           40,
-          162
+          163
         ],
         "geobodies": [
           43
@@ -81281,7 +81284,7 @@
         ],
         "at": [
           56,
-          192
+          193
         ],
         "relevant": [
           58
@@ -81308,13 +81311,13 @@
         ],
         "may": [
           69,
-          281
+          283
         ],
         "be": [
           70,
-          205,
-          262,
-          282
+          206,
+          264,
+          284
         ],
         "necessary": [
           71
@@ -81326,20 +81329,20 @@
           74,
           103,
           108,
-          131,
-          142,
-          149,
-          171,
-          193,
-          200,
-          213,
-          226,
-          258,
-          269,
-          278,
-          286,
-          291,
-          349
+          132,
+          143,
+          150,
+          172,
+          194,
+          201,
+          214,
+          228,
+          260,
+          271,
+          280,
+          288,
+          293,
+          352
         ],
         "model": [
           75
@@ -81352,8 +81355,8 @@
         ],
         "by": [
           78,
-          175,
-          235
+          176,
+          237
         ],
         "experts,": [
           79
@@ -81381,7 +81384,7 @@
         ],
         "due": [
           92,
-          152
+          153
         ],
         "interpreter": [
           95
@@ -81394,9 +81397,9 @@
         ],
         "stratigraphic": [
           100,
-          166,
-          180,
-          343
+          167,
+          181,
+          346
         ],
         "reproducible": [
           104
@@ -81406,7 +81409,7 @@
         ],
         "we": [
           106,
-          168
+          169
         ],
         "propose": [
           107
@@ -81416,9 +81419,9 @@
         ],
         "method": [
           110,
-          125,
-          299,
-          315
+          126,
+          301,
+          318
         ],
         "which": [
           111
@@ -81431,425 +81434,434 @@
         ],
         "possible": [
           114,
-          231
+          233
         ],
         "based": [
           117,
-          245
+          247
         ],
         "on": [
           118,
-          246
+          248
         ],
         "facies": [
           119,
-          127,
-          255,
-          266,
-          275,
-          288,
-          306
+          128,
+          257,
+          268,
+          277,
+          290,
+          308
         ],
         "interpretations": [
           120,
-          128
+          129
         ],
         "formal": [
           122
         ],
-        "concepts.This": [
+        "concepts.": [
           124
         ],
+        "This": [
+          125
+        ],
         "uses": [
-          126
+          127
         ],
         "translated": [
-          129
-        ],
-        "into": [
           130
         ],
-        "paleo-geographic": [
-          132
+        "into": [
+          131
         ],
-        "variable": [
+        "paleo-geographic": [
           133
         ],
-        "inferred": [
+        "variable": [
           134
         ],
-        "from": [
+        "inferred": [
           135
         ],
-        "environments": [
-          137
+        "from": [
+          136
         ],
-        "(e.g.": [
+        "environments": [
           138
         ],
+        "(e.g.": [
+          139
+        ],
         "position": [
-          140,
-          155
+          141,
+          156
         ],
         "along": [
-          141,
-          184,
-          207,
-          218
+          142,
+          185,
+          208,
+          219
         ],
         "proximal-to-distal": [
-          143
-        ],
-        "transect).": [
           144
         ],
-        "Assuming": [
+        "transect).": [
           145
         ],
-        "that": [
+        "Assuming": [
           146
         ],
-        "wells": [
+        "that": [
           147
         ],
+        "wells": [
+          148
+        ],
         "have": [
-          148,
-          330
-        ],
-        "global": [
-          150
-        ],
-        "distality": [
-          151
-        ],
-        "their": [
-          154
-        ],
-        "with": [
-          156,
-          264,
-          285,
-          307,
-          348
-        ],
-        "respect": [
-          157,
-          308
-        ],
-        "overall": [
-          160
-        ],
-        "during": [
-          163
-        ],
-        "considered": [
-          165
-        ],
-        "interval,": [
-          167
-        ],
-        "can": [
-          169
-        ],
-        "interpolate": [
-          170
-        ],
-        "three-dimensional": [
-          172
-        ],
-        "surface": [
-          173
-        ],
-        "constrained": [
-          174
-        ],
-        "well-markers": [
-          176
-        ],
-        "local": [
-          179
-        ],
-        "dip": [
-          181
-        ],
-        "measurement": [
-          182
-        ],
-        "acquired": [
-          183
-        ],
-        "wells.": [
-          185
-        ],
-        "These": [
-          186,
-          241
-        ],
-        "surfaces": [
-          187,
-          191
-        ],
-        "represent": [
-          188
-        ],
-        "relative": [
-          189,
-          251
-        ],
-        "paleo-topographic": [
-          190
-        ],
-        "given": [
-          194
-        ],
-        "time.": [
-          196
-        ],
-        "In": [
-          197
-        ],
-        "first": [
-          198
-        ],
-        "approximation,": [
-          199
-        ],
-        "large": [
-          201
-        ],
-        "paleo-depth": [
-          202
-        ],
-        "gradient": [
-          203
-        ],
-        "should": [
-          204,
-          216
-        ],
-        "observed": [
-          206
-        ],
-        "sediment": [
-          209
-        ],
-        "transport": [
-          210
-        ],
-        "direction,": [
-          211
-        ],
-        "smaller": [
-          214
-        ],
-        "slope": [
-          215
-        ],
-        "exist": [
-          217
-        ],
-        "strike.Well": [
-          221
-        ],
-        "computed": [
-          224
-        ],
-        "using": [
-          225
-        ],
-        "cost": [
-          228
-        ],
-        "between": [
-          229
-        ],
-        "all": [
-          230
-        ],
-        "marker": [
-          232
-        ],
-        "combinations": [
-          233
-        ],
-        "aggregated": [
-          234
-        ],
-        "Dynamic": [
-          237
-        ],
-        "Time": [
-          238
-        ],
-        "Warping": [
-          239
-        ],
-        "algorithm.": [
-          240
-        ],
-        "costs": [
-          243
-        ],
-        "shape": [
-          248
-        ],
-        "paleo-topography.": [
-          252
-        ],
-        "Additionally,": [
-          253
-        ],
-        "proximal": [
-          254,
-          270,
-          287,
-          292
-        ],
-        "interpreted": [
-          256,
-          267,
-          276,
-          289
-        ],
-        "distal": [
-          259,
-          265,
-          274,
-          279
-        ],
-        "cannot": [
-          261
-        ],
-        "associated": [
-          263,
-          284
-        ],
-        "well,": [
-          271
-        ],
-        "conversely": [
-          273
-        ],
-        "likely": [
-          283
-        ],
-        "well.": [
-          293
-        ],
-        "Along": [
-          294
-        ],
-        "strike,": [
-          297
-        ],
-        "tries": [
-          300
-        ],
-        "associate": [
-          302
-        ],
-        "identical": [
-          303
-        ],
-        "or": [
-          304
-        ],
-        "close": [
-          305
-        ],
-        "distality.We": [
-          311
-        ],
-        "apply": [
-          312
-        ],
-        "developed": [
-          314
-        ],
-        "correlate": [
-          317
-        ],
-        "North": [
-          318
-        ],
-        "Sea": [
-          319
-        ],
-        "Jurassic": [
-          320
-        ],
-        "cores": [
-          322
-        ],
-        "where": [
-          323,
-          336
-        ],
-        "lagoon,": [
-          324
-        ],
-        "wave-dominated": [
-          325
-        ],
-        "deltaic": [
-          326
-        ],
-        "fluvial": [
-          328
-        ],
-        "deposits": [
-          329
-        ],
-        "been": [
-          331
-        ],
-        "identified.": [
-          332
-        ],
-        "Results": [
+          149,
           333
         ],
-        "highlight": [
+        "global": [
+          151
+        ],
+        "distality": [
+          152
+        ],
+        "their": [
+          155
+        ],
+        "with": [
+          157,
+          266,
+          287,
+          309,
+          351
+        ],
+        "respect": [
+          158,
+          310
+        ],
+        "overall": [
+          161
+        ],
+        "during": [
+          164
+        ],
+        "considered": [
+          166
+        ],
+        "interval,": [
+          168
+        ],
+        "can": [
+          170
+        ],
+        "interpolate": [
+          171
+        ],
+        "three-dimensional": [
+          173
+        ],
+        "surface": [
+          174
+        ],
+        "constrained": [
+          175
+        ],
+        "well-markers": [
+          177
+        ],
+        "local": [
+          180
+        ],
+        "dip": [
+          182
+        ],
+        "measurement": [
+          183
+        ],
+        "acquired": [
+          184
+        ],
+        "wells.": [
+          186
+        ],
+        "These": [
+          187,
+          243
+        ],
+        "surfaces": [
+          188,
+          192
+        ],
+        "represent": [
+          189
+        ],
+        "relative": [
+          190,
+          253
+        ],
+        "paleo-topographic": [
+          191
+        ],
+        "given": [
+          195
+        ],
+        "time.": [
+          197
+        ],
+        "In": [
+          198
+        ],
+        "first": [
+          199
+        ],
+        "approximation,": [
+          200
+        ],
+        "large": [
+          202
+        ],
+        "paleo-depth": [
+          203
+        ],
+        "gradient": [
+          204
+        ],
+        "should": [
+          205,
+          217
+        ],
+        "observed": [
+          207
+        ],
+        "sediment": [
+          210
+        ],
+        "transport": [
+          211
+        ],
+        "direction,": [
+          212
+        ],
+        "smaller": [
+          215
+        ],
+        "slope": [
+          216
+        ],
+        "exist": [
+          218
+        ],
+        "strike.": [
+          222
+        ],
+        "Well": [
+          223
+        ],
+        "computed": [
+          226
+        ],
+        "using": [
+          227
+        ],
+        "cost": [
+          230
+        ],
+        "between": [
+          231
+        ],
+        "all": [
+          232
+        ],
+        "marker": [
+          234
+        ],
+        "combinations": [
+          235
+        ],
+        "aggregated": [
+          236
+        ],
+        "Dynamic": [
+          239
+        ],
+        "Time": [
+          240
+        ],
+        "Warping": [
+          241
+        ],
+        "algorithm.": [
+          242
+        ],
+        "costs": [
+          245
+        ],
+        "shape": [
+          250
+        ],
+        "paleo-topography.": [
+          254
+        ],
+        "Additionally,": [
+          255
+        ],
+        "proximal": [
+          256,
+          272,
+          289,
+          294
+        ],
+        "interpreted": [
+          258,
+          269,
+          278,
+          291
+        ],
+        "distal": [
+          261,
+          267,
+          276,
+          281
+        ],
+        "cannot": [
+          263
+        ],
+        "associated": [
+          265,
+          286
+        ],
+        "well,": [
+          273
+        ],
+        "conversely": [
+          275
+        ],
+        "likely": [
+          285
+        ],
+        "well.": [
+          295
+        ],
+        "Along": [
+          296
+        ],
+        "strike,": [
+          299
+        ],
+        "tries": [
+          302
+        ],
+        "associate": [
+          304
+        ],
+        "identical": [
+          305
+        ],
+        "or": [
+          306
+        ],
+        "close": [
+          307
+        ],
+        "distality.": [
+          313
+        ],
+        "We": [
+          314
+        ],
+        "apply": [
+          315
+        ],
+        "developed": [
+          317
+        ],
+        "correlate": [
+          320
+        ],
+        "North": [
+          321
+        ],
+        "Sea": [
+          322
+        ],
+        "Jurassic": [
+          323
+        ],
+        "cores": [
+          325
+        ],
+        "where": [
+          326,
+          339
+        ],
+        "lagoon,": [
+          327
+        ],
+        "wave-dominated": [
+          328
+        ],
+        "deltaic": [
+          329
+        ],
+        "fluvial": [
+          331
+        ],
+        "deposits": [
+          332
+        ],
+        "been": [
           334
         ],
-        "well-sections": [
+        "identified.": [
           335
         ],
-        "manual": [
+        "Results": [
+          336
+        ],
+        "highlight": [
           337
         ],
-        "biostratigraphic": [
+        "well-sections": [
           338
         ],
-        "generated": [
+        "manual": [
+          340
+        ],
+        "biostratigraphic": [
           341
         ],
-        "consistent": [
-          342
-        ],
-        "scenarios": [
+        "generated": [
           344
         ],
-        "differ": [
+        "consistent": [
           345
         ],
-        "providing": [
-          346
-        ],
-        "interpreters": [
+        "scenarios": [
           347
         ],
-        "map": [
+        "differ": [
+          348
+        ],
+        "providing": [
+          349
+        ],
+        "interpreters": [
           350
         ],
-        "most": [
+        "map": [
           353
         ],
+        "most": [
+          356
+        ],
         "uncertain": [
-          354
+          357
         ],
         "sections.": [
-          356
+          359
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4287659013",
@@ -81859,7 +81871,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-16T12:05:36.265796",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2022-07-25T00:00:00"
     },
     {
@@ -82732,8 +82744,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4380270079.pdf",
@@ -84011,8 +84023,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 51,
@@ -85092,8 +85104,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 13,
@@ -85557,8 +85569,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -85987,8 +85999,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -86425,8 +86437,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -86724,8 +86736,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -86949,8 +86961,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -87449,8 +87461,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4280617832.pdf",
@@ -87495,35 +87507,36 @@
       ],
       "abstract_inverted_index": {
         "1985": [
-          55
+          57
         ],
         "1990": [
-          75
+          77
         ],
         "2007": [
-          165
+          169
         ],
         "In": [
-          0
+          0,
+          103
         ],
         "the": [
           1,
           32,
-          49,
-          83,
-          101,
-          106,
-          111,
-          116,
-          151,
-          156,
-          170,
-          173,
-          176,
-          184,
-          190,
-          256,
-          269
+          50,
+          85,
+          104,
+          109,
+          114,
+          119,
+          155,
+          160,
+          174,
+          177,
+          181,
+          189,
+          195,
+          262,
+          276
         ],
         "peaceful": [
           2
@@ -87551,8 +87564,8 @@
         ],
         "on": [
           10,
-          58,
-          223
+          60,
+          229
         ],
         "fellow": [
           11
@@ -87562,11 +87575,11 @@
         ],
         "Markus": [
           13,
-          37,
-          69,
-          145,
-          179,
-          267
+          38,
+          71,
+          149,
+          184,
+          274
         ],
         "Bertling": [
           14
@@ -87582,27 +87595,27 @@
         ],
         "he": [
           18,
-          86,
-          166,
-          205
+          88,
+          170,
+          211
         ],
         "learned": [
           19
         ],
         "of": [
           20,
-          153,
-          155,
-          169,
-          172,
-          189,
-          212,
-          254,
-          271
+          157,
+          159,
+          173,
+          176,
+          194,
+          218,
+          260,
+          278
         ],
         "a": [
           21,
-          42
+          43
         ],
         "devastating": [
           22
@@ -87612,7 +87625,7 @@
         ],
         "that": [
           24,
-          123
+          126
         ],
         "gave": [
           25
@@ -87631,492 +87644,510 @@
         ],
         "to": [
           30,
-          113,
-          196,
-          247
+          116,
+          201,
+          253
         ],
         "turn": [
           31
         ],
-        "tide.On": [
+        "tide.": [
           33
         ],
-        "February": [
+        "On": [
           34
         ],
-        "13,": [
+        "February": [
           35
         ],
-        "2022,": [
+        "13,": [
           36
         ],
-        "passed": [
-          38
+        "2022,": [
+          37
         ],
-        "away,": [
+        "passed": [
           39
         ],
-        "leaving": [
+        "away,": [
           40
         ],
-        "behind": [
+        "leaving": [
           41
         ],
-        "painful": [
-          43
+        "behind": [
+          42
         ],
-        "void": [
+        "painful": [
           44
         ],
+        "void": [
+          45
+        ],
         "in": [
-          45,
-          54,
-          66,
-          74,
-          82,
-          88,
-          160,
-          164,
-          183,
-          201,
-          209,
-          219,
-          226
-        ],
-        "his": [
           46,
-          71,
-          94,
-          125,
-          198,
-          207
-        ],
-        "family": [
-          47
-        ],
-        "and": [
-          48,
-          64,
-          76,
-          92,
-          110,
-          163,
-          187,
-          192,
-          203,
-          214,
-          228,
-          242,
-          251
-        ],
-        "ichnologic": [
-          50
-        ],
-        "community": [
-          51
-        ],
-        "alike.Starting": [
-          52
-        ],
-        "off": [
-          53
-        ],
-        "with": [
           56,
-          244
-        ],
-        "research": [
-          57
-        ],
-        "Upper": [
-          59
-        ],
-        "Jurassic": [
-          60,
-          89
-        ],
-        "coral": [
-          61,
-          120
-        ],
-        "reef": [
-          62,
-          90,
-          121
-        ],
-        "palaeoecology": [
-          63
-        ],
-        "sedimentology": [
-          65
-        ],
-        "northern": [
-          67
-        ],
-        "Germany,": [
           68,
-          162
-        ],
-        "received": [
-          70
-        ],
-        "doctoral": [
-          72
-        ],
-        "degree": [
-          73
-        ],
-        "quickly": [
-          77
-        ],
-        "picked": [
-          78
-        ],
-        "upon": [
-          79
-        ],
-        "an": [
-          80,
-          248
-        ],
-        "interest": [
-          81,
-          127,
-          208
-        ],
-        "trace": [
+          76,
           84,
-          108
-        ],
-        "fossils": [
-          85,
-          109
-        ],
-        "found": [
-          87
-        ],
-        "settings": [
-          91,
-          122
-        ],
-        "established": [
-          93
-        ],
-        "first": [
-          95
-        ],
-        "new": [
-          96
-        ],
-        "ichnogenus,": [
-          97
-        ],
-        "Arachnostega": [
-          98,
-          265
-        ],
-        "Bertling,": [
-          99,
-          129,
-          142,
-          237
-        ],
-        "1992.In": [
-          100
-        ],
-        "following": [
-          102
-        ],
-        "years,": [
-          103
-        ],
-        "it": [
-          104
-        ],
-        "was": [
-          105,
-          146,
-          180,
-          215
-        ],
-        "bioerosion": [
-          107,
-          117,
-          224,
-          258
-        ],
-        "lessons": [
-          112
-        ],
-        "learn": [
-          114
-        ],
-        "from": [
-          115,
-          264
-        ],
-        "at": [
-          118,
-          150,
-          272
-        ],
-        "Mesozoic": [
-          119
-        ],
-        "caught": [
-          124
-        ],
-        "particular": [
-          126
-        ],
-        "(e.g.,": [
-          128,
-          231
-        ],
-        "1995Bertling,": [
-          130
-        ],
-        ",": [
-          131,
-          133,
-          135,
-          137,
-          139
-        ],
-        "1997aBertling,": [
-          132
-        ],
-        "1999aBertling,": [
-          134
-        ],
-        "1999bBertling,": [
-          136
-        ],
-        "1999cBertling,": [
-          138
-        ],
-        "2002;;Perry": [
-          140
-        ],
-        "&": [
-          141,
-          236
-        ],
-        "2000).Since": [
-          143
-        ],
-        "1998,": [
-          144
-        ],
-        "curator": [
-          147
-        ],
-        "for": [
-          148,
-          217
-        ],
-        "palaeontology": [
-          149
-        ],
-        "Institute": [
-          152
-        ],
-        "Palaeontology": [
-          154
-        ],
-        "Westphalian": [
-          157
-        ],
-        "Wilhelm's": [
-          158
-        ],
-        "University": [
-          159
-        ],
-        "Münster,": [
-          161
-        ],
-        "became": [
-          167
-        ],
-        "one": [
-          168
-        ],
-        "heads": [
-          171
-        ],
-        "University's": [
-          174
-        ],
-        "Geomuseum.For": [
-          175
-        ],
-        "past": [
-          177
-        ],
-        "decade,": [
-          178
-        ],
-        "heavily": [
-          181
-        ],
-        "involved": [
-          182
-        ],
-        "complete": [
-          185
-        ],
-        "refurnishing": [
-          186
-        ],
-        "modernization": [
-          188
-        ],
-        "museum": [
-          191
-        ],
-        "had": [
-          193
-        ],
-        "less": [
-          194
-        ],
-        "valency": [
-          195
-        ],
-        "follow": [
-          197
-        ],
-        "scientific": [
-          199
-        ],
-        "passion": [
-          200
-        ],
-        "ichnology": [
-          202
-        ],
-        "ichnotaxonomy.Nevertheless,": [
-          204
-        ],
-        "sustained": [
-          206
-        ],
-        "this": [
-          210,
-          245
-        ],
-        "field": [
-          211
-        ],
-        "science": [
-          213
-        ],
-        "involved,": [
-          216
-        ],
-        "instance,": [
-          218
-        ],
-        "various": [
-          220
-        ],
-        "case": [
-          221
-        ],
-        "studies": [
-          222
-        ],
-        "traces": [
-          225
-        ],
-        "osteic": [
-          227
-        ],
-        "xylic": [
-          229
-        ],
-        "substrates": [
-          230
-        ],
-        "Feng": [
+          90,
+          164,
+          168,
+          188,
+          206,
+          215,
+          225,
           232
         ],
-        "et": [
-          233,
-          239,
-          261
+        "his": [
+          47,
+          73,
+          96,
+          128,
+          203,
+          213
         ],
-        "al.,": [
+        "family": [
+          48
+        ],
+        "and": [
+          49,
+          66,
+          78,
+          94,
+          113,
+          167,
+          192,
+          197,
+          208,
+          220,
           234,
-          240,
-          262
-        ],
-        "2019;Höpner": [
-          235
-        ],
-        "2017;Mikuláš": [
-          238
-        ],
-        "2020)": [
-          241
-        ],
-        "contributed": [
-          243
-        ],
-        "expertise": [
-          246
-        ],
-        "extensive": [
-          249
-        ],
-        "review": [
-          250
-        ],
-        "annotated": [
-          252
-        ],
-        "list": [
-          253
-        ],
-        "all": [
-          255
-        ],
-        "known": [
+          248,
           257
         ],
-        "ichnotaxa": [
-          259
+        "ichnologic": [
+          51
         ],
-        "(Wisshak": [
-          260
+        "community": [
+          52
         ],
-        "2019).Aside": [
-          263
+        "alike.": [
+          53
         ],
-        "gastrochaenae,": [
-          266
+        "Starting": [
+          54
         ],
-        "co-authored": [
+        "off": [
+          55
+        ],
+        "with": [
+          58,
+          250
+        ],
+        "research": [
+          59
+        ],
+        "Upper": [
+          61
+        ],
+        "Jurassic": [
+          62,
+          91
+        ],
+        "coral": [
+          63,
+          123
+        ],
+        "reef": [
+          64,
+          92,
+          124
+        ],
+        "palaeoecology": [
+          65
+        ],
+        "sedimentology": [
+          67
+        ],
+        "northern": [
+          69
+        ],
+        "Germany,": [
+          70,
+          166
+        ],
+        "received": [
+          72
+        ],
+        "doctoral": [
+          74
+        ],
+        "degree": [
+          75
+        ],
+        "quickly": [
+          79
+        ],
+        "picked": [
+          80
+        ],
+        "upon": [
+          81
+        ],
+        "an": [
+          82,
+          254
+        ],
+        "interest": [
+          83,
+          130,
+          214
+        ],
+        "trace": [
+          86,
+          111
+        ],
+        "fossils": [
+          87,
+          112
+        ],
+        "found": [
+          89
+        ],
+        "settings": [
+          93,
+          125
+        ],
+        "established": [
+          95
+        ],
+        "first": [
+          97
+        ],
+        "new": [
+          98
+        ],
+        "ichnogenus,": [
+          99
+        ],
+        "Arachnostega": [
+          100,
+          272
+        ],
+        "Bertling,": [
+          101,
+          132,
+          145,
+          243
+        ],
+        "1992.": [
+          102
+        ],
+        "following": [
+          105
+        ],
+        "years,": [
+          106
+        ],
+        "it": [
+          107
+        ],
+        "was": [
+          108,
+          150,
+          185,
+          221
+        ],
+        "bioerosion": [
+          110,
+          120,
+          230,
+          264
+        ],
+        "lessons": [
+          115
+        ],
+        "learn": [
+          117
+        ],
+        "from": [
+          118,
+          271
+        ],
+        "at": [
+          121,
+          154,
+          279
+        ],
+        "Mesozoic": [
+          122
+        ],
+        "caught": [
+          127
+        ],
+        "particular": [
+          129
+        ],
+        "(e.g.,": [
+          131,
+          237
+        ],
+        "1995Bertling,": [
+          133
+        ],
+        ",": [
+          134,
+          136,
+          138,
+          140,
+          142
+        ],
+        "1997aBertling,": [
+          135
+        ],
+        "1999aBertling,": [
+          137
+        ],
+        "1999bBertling,": [
+          139
+        ],
+        "1999cBertling,": [
+          141
+        ],
+        "2002;;Perry": [
+          143
+        ],
+        "&": [
+          144,
+          242
+        ],
+        "2000).": [
+          146
+        ],
+        "Since": [
+          147
+        ],
+        "1998,": [
+          148
+        ],
+        "curator": [
+          151
+        ],
+        "for": [
+          152,
+          223
+        ],
+        "palaeontology": [
+          153
+        ],
+        "Institute": [
+          156
+        ],
+        "Palaeontology": [
+          158
+        ],
+        "Westphalian": [
+          161
+        ],
+        "Wilhelm's": [
+          162
+        ],
+        "University": [
+          163
+        ],
+        "Münster,": [
+          165
+        ],
+        "became": [
+          171
+        ],
+        "one": [
+          172
+        ],
+        "heads": [
+          175
+        ],
+        "University's": [
+          178
+        ],
+        "Geomuseum.": [
+          179
+        ],
+        "For": [
+          180
+        ],
+        "past": [
+          182
+        ],
+        "decade,": [
+          183
+        ],
+        "heavily": [
+          186
+        ],
+        "involved": [
+          187
+        ],
+        "complete": [
+          190
+        ],
+        "refurnishing": [
+          191
+        ],
+        "modernization": [
+          193
+        ],
+        "museum": [
+          196
+        ],
+        "had": [
+          198
+        ],
+        "less": [
+          199
+        ],
+        "valency": [
+          200
+        ],
+        "follow": [
+          202
+        ],
+        "scientific": [
+          204
+        ],
+        "passion": [
+          205
+        ],
+        "ichnology": [
+          207
+        ],
+        "ichnotaxonomy.": [
+          209
+        ],
+        "Nevertheless,": [
+          210
+        ],
+        "sustained": [
+          212
+        ],
+        "this": [
+          216,
+          251
+        ],
+        "field": [
+          217
+        ],
+        "science": [
+          219
+        ],
+        "involved,": [
+          222
+        ],
+        "instance,": [
+          224
+        ],
+        "various": [
+          226
+        ],
+        "case": [
+          227
+        ],
+        "studies": [
+          228
+        ],
+        "traces": [
+          231
+        ],
+        "osteic": [
+          233
+        ],
+        "xylic": [
+          235
+        ],
+        "substrates": [
+          236
+        ],
+        "Feng": [
+          238
+        ],
+        "et": [
+          239,
+          245,
+          267
+        ],
+        "al.,": [
+          240,
+          246,
           268
         ],
-        "erection": [
+        "2019;Höpner": [
+          241
+        ],
+        "2017;Mikuláš": [
+          244
+        ],
+        "2020)": [
+          247
+        ],
+        "contributed": [
+          249
+        ],
+        "expertise": [
+          252
+        ],
+        "extensive": [
+          255
+        ],
+        "review": [
+          256
+        ],
+        "annotated": [
+          258
+        ],
+        "list": [
+          259
+        ],
+        "all": [
+          261
+        ],
+        "known": [
+          263
+        ],
+        "ichnotaxa": [
+          265
+        ],
+        "(Wisshak": [
+          266
+        ],
+        "2019).": [
+          269
+        ],
+        "Aside": [
           270
         ],
-        "least": [
+        "gastrochaenae,": [
           273
         ],
+        "co-authored": [
+          275
+        ],
+        "erection": [
+          277
+        ],
+        "least": [
+          280
+        ],
         "three": [
-          274,
-          276
+          281,
+          283
         ],
         "ichnospecies,": [
-          275
+          282
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4280617832",
       "counts_by_year": [],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2022-05-22T00:00:00"
     },
     {
@@ -88753,8 +88784,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -90045,8 +90076,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -90615,8 +90646,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -91336,8 +91367,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 57,
@@ -91939,8 +91970,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4412684415.pdf",
@@ -92834,8 +92865,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -93345,9 +93376,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 1,
-          "display_name": "Life below water"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -93360,8 +93391,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7221506506.pdf",

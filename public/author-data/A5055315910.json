@@ -20,7 +20,7 @@
     ],
     "full_name": "Geraint Wyn ap Gwilym Hughes",
     "works_count": 26,
-    "cited_by_count": 667,
+    "cited_by_count": 673,
     "summary_stats": {
       "2yr_mean_citedness": 2,
       "h_index": 13,
@@ -444,19 +444,19 @@
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 73
+        "cited_by_count": 76
       },
       {
         "year": 2023,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 42
+        "cited_by_count": 43
       },
       {
         "year": 2024,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 52
+        "cited_by_count": 54
       },
       {
         "year": 2025,
@@ -486,7 +486,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5055315910",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5055315910",
-    "updated_date": "2026-11-26T10:23:11",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -588,13 +588,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2607,
+      "fwci": 1.2596,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 159,
+      "cited_by_count": 161,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77038014,
+        "value": 0.7698221,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -972,8 +972,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2944267028.pdf",
@@ -1927,7 +1927,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2023,
@@ -1935,7 +1935,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 23
+          "cited_by_count": 24
         },
         {
           "year": 2021,
@@ -1978,7 +1978,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-05-16T00:00:00"
     },
     {
@@ -2409,8 +2409,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -2643,13 +2643,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5664,
+      "fwci": 0.5648,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 64,
+      "cited_by_count": 65,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.58480074,
+        "value": 0.58437209,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3026,8 +3026,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 49,
@@ -4100,7 +4100,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 17
+          "cited_by_count": 18
         },
         {
           "year": 2021,
@@ -4127,7 +4127,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2019-07-12T00:00:00"
     },
     {
@@ -4223,13 +4223,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7532,
+      "fwci": 0.753,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 61,
+      "cited_by_count": 62,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64724439,
+        "value": 0.64744186,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4567,8 +4567,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -5315,7 +5315,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2023,
@@ -5366,7 +5366,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5474,13 +5474,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9238,
+      "fwci": 0.9171,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 32,
+      "cited_by_count": 33,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66854935,
+        "value": 0.66731141,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5838,8 +5838,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -6593,7 +6593,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 11
+          "cited_by_count": 12
         },
         {
           "year": 2021,
@@ -6608,7 +6608,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-16T12:05:36.265796",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2022-09-09T00:00:00"
     },
     {
@@ -7043,9 +7043,9 @@
       },
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/14",
           "score": 0.7560999989509583,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -7058,8 +7058,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 83,
@@ -8327,8 +8327,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 56,
@@ -10162,14 +10162,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "display_name": "Life below water"
         },
         {
+          "id": "https://metadata.un.org/sdg/13",
           "score": 0.685699999332428,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -10197,8 +10197,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 120,
@@ -10786,8 +10786,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2984433358.pdf",
@@ -11309,13 +11309,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6481,
+      "fwci": 0.6457,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 27,
+      "cited_by_count": 28,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59681932,
+        "value": 0.59555359,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11623,9 +11623,9 @@
       },
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -11648,8 +11648,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1531273367.pdf",
@@ -12881,7 +12881,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2022,
@@ -12912,7 +12912,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -13330,8 +13330,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -14058,13 +14058,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.7538,
+      "fwci": 2.7236,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89220564,
+        "value": 0.89166667,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14311,8 +14311,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 86,
@@ -15336,17 +15336,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -15853,9 +15853,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -15868,8 +15868,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 32,
@@ -16382,8 +16382,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -17398,8 +17398,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -18525,8 +18525,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2106561307.pdf",
@@ -18570,7 +18570,7 @@
           46,
           64,
           82,
-          110
+          111
         ],
         "cored": [
           5
@@ -18617,7 +18617,7 @@
         ],
         "logs": [
           19,
-          96
+          97
         ],
         "from": [
           20
@@ -18629,7 +18629,7 @@
           47,
           65,
           71,
-          111
+          112
         ],
         "equivalentcored": [
           22
@@ -18646,7 +18646,7 @@
         "images": [
           26,
           76,
-          93
+          94
         ],
         "related": [
           27
@@ -18654,13 +18654,13 @@
         "to": [
           28,
           80,
-          90,
-          103
+          91,
+          104
         ],
         "rudist": [
           30,
           51,
-          92
+          93
         ],
         "content.": [
           31
@@ -18674,12 +18674,12 @@
         "can": [
           34,
           77,
-          100
+          101
         ],
         "be": [
           35,
           78,
-          101
+          102
         ],
         "identified": [
           36
@@ -18687,8 +18687,8 @@
         "in": [
           37,
           70,
-          94,
-          97
+          95,
+          98
         ],
         "cores": [
           39
@@ -18721,7 +18721,7 @@
         "FMI": [
           50,
           75,
-          95
+          96
         ],
         "images.": [
           52
@@ -18767,7 +18767,7 @@
         ],
         "used": [
           79,
-          102
+          103
         ],
         "assistdetermination": [
           81
@@ -18780,49 +18780,52 @@
         ],
         "reservoir": [
           86,
-          113
+          114
         ],
-        "facies.This": [
+        "facies.": [
           87
         ],
-        "new": [
+        "This": [
           88
         ],
-        "ability": [
+        "new": [
           89
         ],
+        "ability": [
+          90
+        ],
         "identify": [
-          91
+          92
         ],
         "uncoreddevelopment": [
-          98
-        ],
-        "wells": [
           99
         ],
-        "extend": [
-          104
+        "wells": [
+          100
         ],
-        "depositional": [
+        "extend": [
           105
         ],
-        "facies": [
+        "depositional": [
           106
         ],
-        "modelsinto": [
+        "facies": [
           107
         ],
-        "uncored": [
+        "modelsinto": [
           108
         ],
-        "parts": [
+        "uncored": [
           109
         ],
+        "parts": [
+          110
+        ],
         "hydrocarbon": [
-          112
+          113
         ],
         "models.": [
-          114
+          115
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2106561307",
@@ -18836,7 +18839,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -19223,17 +19226,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -20417,8 +20420,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -21196,17 +21199,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -21701,8 +21704,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -22481,8 +22484,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -23460,8 +23463,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -24426,8 +24429,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -25230,8 +25233,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -25607,8 +25610,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

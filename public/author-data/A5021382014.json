@@ -1186,8 +1186,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651,
           "display_name": "Climate action"
         }
       ],
@@ -1211,8 +1211,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 31,
@@ -2253,8 +2253,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -3125,8 +3125,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2254901902.pdf",
@@ -3841,8 +3841,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "id": "https://metadata.un.org/sdg/14",
+          "score": 1,
           "display_name": "Life below water"
         }
       ],
@@ -3850,8 +3850,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -4372,8 +4372,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -5252,8 +5252,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -6214,8 +6214,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -6234,14 +6234,14 @@
       ],
       "abstract_inverted_index": {
         "9": [
-          128
+          129
         ],
         "20": [
-          130
+          131
         ],
         "This": [
           0,
-          290
+          291
         ],
         "study": [
           1
@@ -6257,64 +6257,64 @@
           28,
           34,
           38,
-          104,
-          147,
-          181,
-          213,
-          219,
-          226,
-          229,
-          235,
-          239,
-          253,
-          257,
-          267,
-          270,
-          275,
-          278,
-          281,
-          285,
-          288,
-          300,
-          304,
-          315
+          105,
+          148,
+          182,
+          214,
+          220,
+          227,
+          230,
+          236,
+          240,
+          254,
+          258,
+          268,
+          271,
+          276,
+          279,
+          282,
+          286,
+          289,
+          301,
+          305,
+          316
         ],
         "cycles": [
           4,
-          112,
-          133,
-          242
+          113,
+          134,
+          243
         ],
         "and": [
           5,
           24,
           47,
-          121,
-          154,
-          168,
-          199,
-          241,
-          248,
-          259,
-          280,
-          326,
-          340
+          122,
+          155,
+          169,
+          200,
+          242,
+          249,
+          260,
+          281,
+          327,
+          341
         ],
         "sequence": [
           6,
           79,
-          149,
-          162,
-          173,
-          190,
-          206
+          150,
+          163,
+          174,
+          191,
+          207
         ],
         "stratigraphic": [
           7
         ],
         "framework": [
           8,
-          298
+          299
         ],
         "of": [
           9,
@@ -6325,29 +6325,29 @@
           44,
           53,
           89,
-          103,
-          111,
-          136,
-          151,
-          164,
-          175,
-          192,
-          228,
-          238,
-          256,
-          269,
-          277,
-          287
+          104,
+          112,
+          137,
+          152,
+          165,
+          176,
+          193,
+          229,
+          239,
+          257,
+          270,
+          278,
+          288
         ],
         "Arab-C": [
           11,
           29,
           66,
-          301
+          302
         ],
         "Member": [
           12,
-          107
+          108
         ],
         "Khursaniyah": [
           15,
@@ -6360,11 +6360,11 @@
         "to": [
           17,
           59,
-          129,
-          225,
-          294,
-          312,
-          319
+          130,
+          226,
+          295,
+          313,
+          320
         ],
         "enhance": [
           18
@@ -6377,14 +6377,14 @@
         ],
         "sedimentological": [
           23,
-          316
+          317
         ],
         "depositional": [
           25
         ],
         "models": [
           26,
-          335
+          336
         ],
         "reservoir.": [
           30
@@ -6392,11 +6392,12 @@
         "The": [
           31,
           64,
-          142,
-          160,
-          171,
-          188,
-          261
+          101,
+          143,
+          161,
+          172,
+          189,
+          262
         ],
         "sediments": [
           32
@@ -6410,10 +6411,10 @@
         "in": [
           37,
           68,
-          212,
-          234,
-          252,
-          274
+          213,
+          235,
+          253,
+          275
         ],
         "Arabian": [
           39
@@ -6423,9 +6424,9 @@
         ],
         "are": [
           41,
-          125,
-          232,
-          309
+          126,
+          233,
+          310
         ],
         "typically": [
           42
@@ -6447,15 +6448,15 @@
         ],
         "with": [
           50,
-          323
+          324
         ],
         "restricted": [
           51
         ],
         "facies": [
           52,
-          247,
-          322
+          248,
+          323
         ],
         "anhydrites.": [
           54
@@ -6484,39 +6485,40 @@
         ],
         "cycles.": [
           63,
-          260
+          100,
+          261
         ],
         "reservoir-bearing": [
           65
         ],
         "carbonate": [
           67,
-          210
+          211
         ],
         "(150": [
           71
         ],
         "ft": [
           72,
-          131
+          132
         ],
         "thick)": [
           73
         ],
         "is": [
           74,
-          108,
-          145,
-          202,
-          216
+          109,
+          146,
+          203,
+          217
         ],
         "an": [
           75,
-          158
+          159
         ],
         "overall": [
           76,
-          143
+          144
         ],
         "shallowing-upward": [
           77
@@ -6526,23 +6528,23 @@
         ],
         "that": [
           80,
-          113,
-          134,
-          146,
-          207,
-          215,
-          222,
-          329
+          114,
+          135,
+          147,
+          208,
+          216,
+          223,
+          330
         ],
         "can": [
           81,
           93,
-          330
+          331
         ],
         "be": [
           82,
           94,
-          331
+          332
         ],
         "subdivided": [
           83,
@@ -6551,8 +6553,8 @@
         "into": [
           84,
           96,
-          118,
-          333
+          119,
+          334
         ],
         "five": [
           85
@@ -6569,8 +6571,8 @@
         ],
         "sequences": [
           92,
-          240,
-          258
+          241,
+          259
         ],
         "multiple": [
           97
@@ -6581,380 +6583,377 @@
         "small-scale": [
           99
         ],
-        "cycles.The": [
-          100
-        ],
         "lower": [
-          101
-        ],
-        "part": [
           102
         ],
-        "Arab-": [
-          105
+        "part": [
+          103
         ],
-        "C": [
+        "Arab-": [
           106
         ],
-        "made": [
-          109
+        "C": [
+          107
         ],
-        "up": [
+        "made": [
           110
         ],
-        "fine-upward": [
-          114
+        "up": [
+          111
         ],
-        "from": [
+        "fine-upward": [
           115
         ],
-        "intraclastic/oolitic": [
+        "from": [
           116
         ],
-        "rudstone": [
+        "intraclastic/oolitic": [
           117
         ],
-        "skeletal": [
-          119
+        "rudstone": [
+          118
         ],
-        "wackestone": [
+        "skeletal": [
           120
         ],
-        "lime": [
-          122
+        "wackestone": [
+          121
         ],
-        "mudstone.": [
+        "lime": [
           123
         ],
-        "These": [
+        "mudstone.": [
           124
         ],
+        "These": [
+          125
+        ],
         "overlain": [
-          126
+          127
         ],
         "by": [
-          127,
+          128,
+          141,
+          158,
+          186,
+          197,
+          219
+        ],
+        "thick": [
+          133,
+          177
+        ],
+        "consist": [
+          136
+        ],
+        "ooid": [
+          138,
+          153,
+          167
+        ],
+        "grainstones": [
+          139,
+          154,
+          168,
+          179,
+          195
+        ],
+        "capped": [
           140,
           157,
           185,
           196,
           218
         ],
-        "thick": [
-          132,
-          176
-        ],
-        "consist": [
-          135
-        ],
-        "ooid": [
-          137,
-          152,
-          166
-        ],
-        "grainstones": [
-          138,
-          153,
-          167,
-          178,
-          194
-        ],
-        "capped": [
-          139,
-          156,
-          184,
-          195,
-          217
-        ],
         "anhydrite.": [
-          141,
-          159
+          142,
+          160
         ],
         "evolution": [
-          144
+          145
         ],
         "basal": [
-          148
+          149
         ],
         "consists": [
-          150,
-          163,
-          174,
-          191
+          151,
+          164,
+          175,
+          192
         ],
         "rudstones": [
-          155
+          156
         ],
         "second": [
-          161
+          162
         ],
         "cyclic": [
-          165
+          166
         ],
         "dolomitized": [
-          169
-        ],
-        "mudstones.": [
           170
         ],
+        "mudstones.": [
+          171
+        ],
         "third": [
-          172
+          173
         ],
         "cross-bedded": [
-          177
+          178
         ],
         "(which": [
-          179
-        ],
-        "mark": [
           180
         ],
-        "maximum": [
-          182
+        "mark": [
+          181
         ],
-        "flooding)": [
+        "maximum": [
           183
         ],
-        "thrombolite": [
-          186
+        "flooding)": [
+          184
         ],
-        "facies.": [
+        "thrombolite": [
           187
         ],
+        "facies.": [
+          188
+        ],
         "fourth": [
-          189
+          190
         ],
         "peloidal": [
-          193
+          194
         ],
         "thin": [
-          197,
-          204
-        ],
-        "evaporites": [
-          198
-        ],
-        "then": [
-          200
-        ],
-        "there": [
-          201
-        ],
-        "a": [
-          203,
-          209,
-          295
-        ],
-        "fifth": [
+          198,
           205
         ],
-        "has": [
-          208
+        "evaporites": [
+          199
         ],
-        "stringer": [
-          211
+        "then": [
+          201
         ],
-        "base": [
-          214,
-          227
+        "there": [
+          202
         ],
-        "regional": [
-          220
-        ],
-        "anhydrite": [
-          221
-        ],
-        "extends": [
-          223
-        ],
-        "upward": [
-          224
-        ],
-        "Arab-C.": [
-          230
-        ],
-        "Grainstones": [
-          231
-        ],
-        "mostly": [
-          233,
-          250
-        ],
-        "transgressive": [
-          236
-        ],
-        "portions": [
-          237
-        ],
-        "while": [
-          243
-        ],
-        "anhydrite,": [
-          244
-        ],
-        "tidal": [
-          245
-        ],
-        "flat": [
-          246
-        ],
-        "thrombolites": [
-          249
-        ],
-        "occur": [
-          251
-        ],
-        "highstand": [
-          254
-        ],
-        "parts": [
-          255
-        ],
-        "middle": [
-          262
-        ],
-        "evaporite": [
-          263
-        ],
-        "package": [
-          264
-        ],
-        "thins": [
-          265
-        ],
-        "toward": [
-          266
-        ],
-        "northeast": [
-          268
-        ],
-        "field.": [
-          271,
-          289
-        ],
-        "Dolomite": [
-          272
-        ],
-        "increases": [
-          273
-        ],
-        "southeast": [
-          276
-        ],
-        "field": [
-          279,
-          341
-        ],
-        "thromoblites": [
-          282
-        ],
-        "decrease": [
-          283
-        ],
-        "on": [
-          284
-        ],
-        "crest": [
-          286
-        ],
-        "core/log": [
-          291
-        ],
-        "basedwork": [
-          292
-        ],
-        "leads": [
-          293
-        ],
-        "better": [
+        "a": [
+          204,
+          210,
           296
         ],
-        "correlation": [
-          297
+        "fifth": [
+          206
         ],
-        "for": [
-          299,
-          336
+        "has": [
+          209
         ],
-        "Reservoir": [
-          302
+        "stringer": [
+          212
         ],
-        "where": [
-          303
+        "base": [
+          215,
+          228
         ],
-        "wire": [
-          305
+        "regional": [
+          221
         ],
-        "line": [
-          306
+        "anhydrite": [
+          222
         ],
-        "logs": [
-          307
+        "extends": [
+          224
         ],
-        "alone": [
-          308
+        "upward": [
+          225
         ],
-        "often": [
-          310
+        "Arab-C.": [
+          231
         ],
-        "difficult": [
-          311
+        "Grainstones": [
+          232
         ],
-        "correlate.": [
-          313
+        "mostly": [
+          234,
+          251
         ],
-        "Moreover,": [
-          314
+        "transgressive": [
+          237
         ],
-        "work": [
-          317
+        "portions": [
+          238
         ],
-        "helps": [
-          318
+        "while": [
+          244
         ],
-        "break": [
-          320
+        "anhydrite,": [
+          245
         ],
-        "out": [
-          321
+        "tidal": [
+          246
         ],
-        "differing": [
-          324
+        "flat": [
+          247
         ],
-        "porosity": [
-          325
+        "thrombolites": [
+          250
         ],
-        "permeability": [
-          327
+        "occur": [
+          252
         ],
-        "relationships": [
-          328
+        "highstand": [
+          255
         ],
-        "imported": [
-          332
+        "parts": [
+          256
         ],
-        "geocellular": [
-          334
+        "middle": [
+          263
         ],
-        "matching": [
-          337
+        "evaporite": [
+          264
         ],
-        "production": [
-          338
+        "package": [
+          265
         ],
-        "history": [
-          339
+        "thins": [
+          266
         ],
-        "optimization": [
+        "toward": [
+          267
+        ],
+        "northeast": [
+          269
+        ],
+        "field.": [
+          272,
+          290
+        ],
+        "Dolomite": [
+          273
+        ],
+        "increases": [
+          274
+        ],
+        "southeast": [
+          277
+        ],
+        "field": [
+          280,
           342
         ],
-        "planning.": [
+        "thromoblites": [
+          283
+        ],
+        "decrease": [
+          284
+        ],
+        "on": [
+          285
+        ],
+        "crest": [
+          287
+        ],
+        "core/log": [
+          292
+        ],
+        "basedwork": [
+          293
+        ],
+        "leads": [
+          294
+        ],
+        "better": [
+          297
+        ],
+        "correlation": [
+          298
+        ],
+        "for": [
+          300,
+          337
+        ],
+        "Reservoir": [
+          303
+        ],
+        "where": [
+          304
+        ],
+        "wire": [
+          306
+        ],
+        "line": [
+          307
+        ],
+        "logs": [
+          308
+        ],
+        "alone": [
+          309
+        ],
+        "often": [
+          311
+        ],
+        "difficult": [
+          312
+        ],
+        "correlate.": [
+          314
+        ],
+        "Moreover,": [
+          315
+        ],
+        "work": [
+          318
+        ],
+        "helps": [
+          319
+        ],
+        "break": [
+          321
+        ],
+        "out": [
+          322
+        ],
+        "differing": [
+          325
+        ],
+        "porosity": [
+          326
+        ],
+        "permeability": [
+          328
+        ],
+        "relationships": [
+          329
+        ],
+        "imported": [
+          333
+        ],
+        "geocellular": [
+          335
+        ],
+        "matching": [
+          338
+        ],
+        "production": [
+          339
+        ],
+        "history": [
+          340
+        ],
+        "optimization": [
           343
+        ],
+        "planning.": [
+          344
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2565148508",
       "counts_by_year": [],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2017-01-06T00:00:00"
     }
   ]

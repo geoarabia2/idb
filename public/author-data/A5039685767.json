@@ -23,7 +23,7 @@
     ],
     "full_name": "Vecoli, Marco",
     "works_count": 142,
-    "cited_by_count": 3475,
+    "cited_by_count": 3481,
     "summary_stats": {
       "2yr_mean_citedness": 0.42857142857142855,
       "h_index": 36,
@@ -366,7 +366,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0001808,
+        "value": 0.0001807,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -400,7 +400,7 @@
       {
         "id": "https://openalex.org/T13811",
         "display_name": "Earth Systems and Cosmic Evolution",
-        "value": 0.0001092,
+        "value": 0.0001091,
         "subfield": {
           "id": "https://openalex.org/subfields/2306",
           "display_name": "Global and Planetary Change"
@@ -417,7 +417,7 @@
       {
         "id": "https://openalex.org/T11354",
         "display_name": "Evolution and Paleontology Studies",
-        "value": 0.0000866,
+        "value": 0.0000865,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -434,7 +434,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000654,
+        "value": 0.0000653,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -612,13 +612,13 @@
         "year": 2016,
         "works_count": 6,
         "oa_works_count": 2,
-        "cited_by_count": 166
+        "cited_by_count": 167
       },
       {
         "year": 2017,
         "works_count": 10,
         "oa_works_count": 2,
-        "cited_by_count": 233
+        "cited_by_count": 235
       },
       {
         "year": 2018,
@@ -648,7 +648,7 @@
         "year": 2022,
         "works_count": 2,
         "oa_works_count": 1,
-        "cited_by_count": 276
+        "cited_by_count": 277
       },
       {
         "year": 2023,
@@ -672,7 +672,7 @@
         "year": 2026,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 189
+        "cited_by_count": 191
       }
     ],
     "display_name_alternatives": [
@@ -693,7 +693,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5039685767",
     "awards_count": 1,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5039685767",
-    "updated_date": "2026-11-28T10:16:11",
+    "updated_date": "2026-11-29T11:03:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1124,13 +1124,13 @@
         "value_usd": 3300
       },
       "apc_paid": null,
-      "fwci": 6.0417,
+      "fwci": 6.0242,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 240,
+      "cited_by_count": 242,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97442076,
+        "value": 0.97432558,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1478,8 +1478,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.7778000235557556,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         }
       ],
@@ -1487,8 +1487,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 60,
@@ -2017,7 +2017,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2025,
@@ -2057,7 +2057,7 @@
         },
         {
           "year": 2016,
-          "cited_by_count": 18
+          "cited_by_count": 19
         },
         {
           "year": 2015,
@@ -2076,7 +2076,7 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -2280,13 +2280,13 @@
         "value_usd": 5120
       },
       "apc_paid": null,
-      "fwci": 6.4233,
+      "fwci": 6.4152,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 195,
+      "cited_by_count": 196,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97359988,
+        "value": 0.97357165,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2637,8 +2637,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 89,
@@ -2786,7 +2786,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 7
+          "cited_by_count": 8
         },
         {
           "year": 2016,
@@ -2809,7 +2809,7 @@
           "cited_by_count": 11
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -3295,13 +3295,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 2.5462,
+      "fwci": 2.534,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 164,
+      "cited_by_count": 165,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89544063,
+        "value": 0.89464343,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3599,8 +3599,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 309,
@@ -3948,7 +3948,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 15
+          "cited_by_count": 16
         },
         {
           "year": 2021,
@@ -3987,7 +3987,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4628,8 +4628,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 160,
@@ -7880,8 +7880,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2115272001.pdf",
@@ -9086,8 +9086,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 59,
@@ -9800,8 +9800,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2314927738.pdf",
@@ -10855,8 +10855,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 195,
@@ -12108,8 +12108,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2033718063.pdf",
@@ -13086,8 +13086,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2059964545.pdf",
@@ -14126,8 +14126,8 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -14141,8 +14141,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2005211478.pdf",
@@ -15140,8 +15140,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 36,
@@ -15704,6 +15704,1037 @@
         }
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2069450063",
+      "doi": "https://doi.org/10.1016/j.palaeo.2011.09.011",
+      "title": "Phytoplankton dynamics across the Ordovician/Silurian boundary at low palaeolatitudes: Correlations with carbon isotopic and glacial events",
+      "display_name": "Phytoplankton dynamics across the Ordovician/Silurian boundary at low palaeolatitudes: Correlations with carbon isotopic and glacial events",
+      "alternate_titles": [],
+      "publication_year": 2011,
+      "publication_date": "2011-09-30",
+      "ids": {
+        "openalex": "https://openalex.org/W2069450063",
+        "doi": "https://doi.org/10.1016/j.palaeo.2011.09.011",
+        "mag": "2069450063"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/j.palaeo.2011.09.011",
+        "doi": "https://doi.org/10.1016/j.palaeo.2011.09.011",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.palaeo.2011.09.011",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S159210951",
+          "display_name": "Palaeogeography Palaeoclimatology Palaeoecology",
+          "issn_l": "0031-0182",
+          "issn": [
+            "0031-0182",
+            "1872-616X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-2",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2069450063"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5018450545",
+            "display_name": "Aurélien Delabroye",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I134560555",
+              "display_name": "Université Toulouse III - Paul Sabatier",
+              "ror": "https://ror.org/02v6kpv12",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134560555",
+                "https://openalex.org/I4405258862"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210164289",
+              "display_name": "Géosciences Environnement Toulouse",
+              "ror": "https://ror.org/05k0qmv73",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2799535048",
+                "https://openalex.org/I2802818602",
+                "https://openalex.org/I4210090127",
+                "https://openalex.org/I4210131494",
+                "https://openalex.org/I4210148025",
+                "https://openalex.org/I4210164289",
+                "https://openalex.org/I4210166444",
+                "https://openalex.org/I4405258862"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4387154560",
+              "display_name": "Université Lille 1",
+              "ror": "https://ror.org/040hwdc70",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I4387154560"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Aurélien Delabroye",
+          "raw_affiliation_strings": [
+            "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France",
+            "Université Paul Sabatier de Toulouse, Laboratoire GET UMR 5563 du CNRS, 14 avenue Edouard Belin, 31400 Toulouse, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I4387154560"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Université Paul Sabatier de Toulouse, Laboratoire GET UMR 5563 du CNRS, 14 avenue Edouard Belin, 31400 Toulouse, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I134560555",
+                "https://openalex.org/I4210164289"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5014647917",
+            "display_name": "Axel Munnecke",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6898-1082",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6898-1082"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I181369854",
+              "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+              "ror": "https://ror.org/00f7hpc57",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I181369854"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Axel Munnecke",
+          "raw_affiliation_strings": [
+            "GeoZentrum Nordbayern, Fachgruppe Paläoumwelt, Universität Erlangen-Nürnberg, Loewenichstrasse 28, 91054 Erlangen, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "GeoZentrum Nordbayern, Fachgruppe Paläoumwelt, Universität Erlangen-Nürnberg, Loewenichstrasse 28, 91054 Erlangen, Germany",
+              "institution_ids": [
+                "https://openalex.org/I181369854"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5039685767",
+            "display_name": "Marco Vecoli",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9203-7625",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9203-7625"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4387154560",
+              "display_name": "Université Lille 1",
+              "ror": "https://ror.org/040hwdc70",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I4387154560"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Marco Vecoli",
+          "raw_affiliation_strings": [
+            "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I4387154560"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5004344879",
+            "display_name": "Paul Copper",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I52353378",
+              "display_name": "Laurentian University",
+              "ror": "https://ror.org/03rcwtr18",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I52353378"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Paul Copper",
+          "raw_affiliation_strings": [
+            "Department of Earth Sciences, Laurentian University, ON P3E 2C6, Canada"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Earth Sciences, Laurentian University, ON P3E 2C6, Canada",
+              "institution_ids": [
+                "https://openalex.org/I52353378"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5020511134",
+            "display_name": "Nicolas Tribovillard",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3493-5579",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3493-5579"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4387154560",
+              "display_name": "Université Lille 1",
+              "ror": "https://ror.org/040hwdc70",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I4387154560"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nicolas Tribovillard",
+          "raw_affiliation_strings": [
+            "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I4387154560"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5052108259",
+            "display_name": "Michael M. Joachimski",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6088-3261",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6088-3261"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I181369854",
+              "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+              "ror": "https://ror.org/00f7hpc57",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I181369854"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michael M. Joachimski",
+          "raw_affiliation_strings": [
+            "GeoZentrum Nordbayern, Fachgruppe Krustendynamik, Universität Erlangen-Nürnberg, Schlossgarten 5, 91054 Erlangen, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "GeoZentrum Nordbayern, Fachgruppe Krustendynamik, Universität Erlangen-Nürnberg, Schlossgarten 5, 91054 Erlangen, Germany",
+              "institution_ids": [
+                "https://openalex.org/I181369854"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "André Desrochers",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I153718931",
+              "display_name": "University of Ottawa",
+              "ror": "https://ror.org/03c4mmv16",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I153718931"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "André Desrochers",
+          "raw_affiliation_strings": [
+            "Department of Earth Sciences, University of Ottawa, ON, K1N 6N5, Canada"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Earth Sciences, University of Ottawa, ON, K1N 6N5, Canada",
+              "institution_ids": [
+                "https://openalex.org/I153718931"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5088719239",
+            "display_name": "Thomas Servais",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4089-7874",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4089-7874"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4387154560",
+              "display_name": "Université Lille 1",
+              "ror": "https://ror.org/040hwdc70",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I4387154560"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Thomas Servais",
+          "raw_affiliation_strings": [
+            "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I4387154560"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 3,
+      "institutions_distinct_count": 7,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5018450545"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I1294671590",
+        "https://openalex.org/I134560555",
+        "https://openalex.org/I4210164289",
+        "https://openalex.org/I4387154560"
+      ],
+      "apc_list": {
+        "value": 3210,
+        "currency": "USD",
+        "value_usd": 3210
+      },
+      "apc_paid": null,
+      "fwci": 2.4113,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 68,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.88566121,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 86,
+        "max": 99
+      },
+      "biblio": {
+        "volume": "312",
+        "issue": "1-2",
+        "first_page": "79",
+        "last_page": "97"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "score": 1,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 1,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11354",
+          "display_name": "Evolution and Paleontology Studies",
+          "score": 0.00009999999747378752,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10017",
+          "display_name": "Geology and Paleoclimatology Research",
+          "score": 0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1902",
+            "display_name": "Atmospheric Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/ordovician-silurian-boundary",
+          "display_name": "Ordovician-Silurian boundary",
+          "score": 0.9079999923706055
+        },
+        {
+          "id": "https://openalex.org/keywords/phytoplankton-dynamics",
+          "display_name": "phytoplankton dynamics",
+          "score": 0.8790000081062317
+        },
+        {
+          "id": "https://openalex.org/keywords/acritarchs",
+          "display_name": "acritarchs",
+          "score": 0.9919999837875366
+        },
+        {
+          "id": "https://openalex.org/keywords/carbon-isotope-excursion",
+          "display_name": "carbon isotope excursion",
+          "score": 0.8029999732971191
+        },
+        {
+          "id": "https://openalex.org/keywords/late-ordovician-glaciation",
+          "display_name": "Late Ordovician glaciation",
+          "score": 0.8510000109672546
+        },
+        {
+          "id": "https://openalex.org/keywords/hirnantian",
+          "display_name": "Hirnantian",
+          "score": 0.6980000138282776
+        },
+        {
+          "id": "https://openalex.org/keywords/deglaciation",
+          "display_name": "deglaciation",
+          "score": 0.6389999985694885
+        },
+        {
+          "id": "https://openalex.org/keywords/glacial-events",
+          "display_name": "glacial events",
+          "score": 0.5609999895095825
+        },
+        {
+          "id": "https://openalex.org/keywords/anticosti-island",
+          "display_name": "Anticosti Island",
+          "score": 0.8180000185966492
+        },
+        {
+          "id": "https://openalex.org/keywords/chitinozoans",
+          "display_name": "chitinozoans",
+          "score": 0.6790000200271606
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C91442348",
+          "wikidata": "https://www.wikidata.org/wiki/Q62100",
+          "display_name": "Ordovician",
+          "level": 2,
+          "score": 0.8055374622344971
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.7883808612823486
+        },
+        {
+          "id": "https://openalex.org/C15739521",
+          "wikidata": "https://www.wikidata.org/wiki/Q602963",
+          "display_name": "Glacial period",
+          "level": 2,
+          "score": 0.7207774519920349
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.5782030820846558
+        },
+        {
+          "id": "https://openalex.org/C2780892065",
+          "wikidata": "https://www.wikidata.org/wiki/Q184755",
+          "display_name": "Phytoplankton",
+          "level": 3,
+          "score": 0.48216313123703003
+        },
+        {
+          "id": "https://openalex.org/C185059815",
+          "wikidata": "https://www.wikidata.org/wiki/Q471790",
+          "display_name": "Isotopes of carbon",
+          "level": 3,
+          "score": 0.44916045665740967
+        },
+        {
+          "id": "https://openalex.org/C111368507",
+          "wikidata": "https://www.wikidata.org/wiki/Q43518",
+          "display_name": "Oceanography",
+          "level": 1,
+          "score": 0.41796430945396423
+        },
+        {
+          "id": "https://openalex.org/C158787203",
+          "wikidata": "https://www.wikidata.org/wiki/Q900291",
+          "display_name": "Total organic carbon",
+          "level": 2,
+          "score": 0.12195751070976257
+        },
+        {
+          "id": "https://openalex.org/C18903297",
+          "wikidata": "https://www.wikidata.org/wiki/Q7150",
+          "display_name": "Ecology",
+          "level": 1,
+          "score": 0.1128292977809906
+        },
+        {
+          "id": "https://openalex.org/C86803240",
+          "wikidata": "https://www.wikidata.org/wiki/Q420",
+          "display_name": "Biology",
+          "level": 0,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C142796444",
+          "wikidata": "https://www.wikidata.org/wiki/Q181394",
+          "display_name": "Nutrient",
+          "level": 2,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.1016/j.palaeo.2011.09.011",
+          "doi": "https://doi.org/10.1016/j.palaeo.2011.09.011",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.palaeo.2011.09.011",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S159210951",
+            "display_name": "Palaeogeography Palaeoclimatology Palaeoecology",
+            "issn_l": "0031-0182",
+            "issn": [
+              "0031-0182",
+              "1872-616X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-b",
+              "jufo-2",
+              "norway-2",
+              "poland-100",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:iris.unica.it:11584/63806",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "http://hdl.handle.net/11584/63806",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4377196293",
+            "display_name": "UNICA IRIS Institutional Research Information System (University of Cagliari)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I172446870",
+            "host_organization_name": "University of Cagliari",
+            "host_organization_lineage": [
+              "https://openalex.org/I172446870"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "",
+          "raw_type": "info:eu-repo/semantics/article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
+        }
+      ],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G85095859",
+          "display_name": null,
+          "funder_award_id": "Mu 2352/1",
+          "funder_id": "https://openalex.org/F4320320879",
+          "funder_display_name": "Deutsche Forschungsgemeinschaft"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320320879",
+          "display_name": "Deutsche Forschungsgemeinschaft",
+          "ror": "https://ror.org/018mejw64"
+        }
+      ],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 94,
+      "referenced_works": [
+        "https://openalex.org/W275652064",
+        "https://openalex.org/W292821781",
+        "https://openalex.org/W354928117",
+        "https://openalex.org/W576431235",
+        "https://openalex.org/W1497300741",
+        "https://openalex.org/W1550978638",
+        "https://openalex.org/W1891849076",
+        "https://openalex.org/W1966153623",
+        "https://openalex.org/W1966339226",
+        "https://openalex.org/W1970084100",
+        "https://openalex.org/W1970930119",
+        "https://openalex.org/W1972427593",
+        "https://openalex.org/W1973749223",
+        "https://openalex.org/W1976008949",
+        "https://openalex.org/W1976509208",
+        "https://openalex.org/W1978580724",
+        "https://openalex.org/W1981188779",
+        "https://openalex.org/W1984355297",
+        "https://openalex.org/W1984579377",
+        "https://openalex.org/W1986648489",
+        "https://openalex.org/W1989808170",
+        "https://openalex.org/W1991794436",
+        "https://openalex.org/W1993164662",
+        "https://openalex.org/W1995131223",
+        "https://openalex.org/W1998156982",
+        "https://openalex.org/W1999416400",
+        "https://openalex.org/W2001778524",
+        "https://openalex.org/W2004579979",
+        "https://openalex.org/W2008160096",
+        "https://openalex.org/W2012645324",
+        "https://openalex.org/W2013561114",
+        "https://openalex.org/W2020209097",
+        "https://openalex.org/W2020886444",
+        "https://openalex.org/W2026173916",
+        "https://openalex.org/W2026976268",
+        "https://openalex.org/W2032223644",
+        "https://openalex.org/W2032401976",
+        "https://openalex.org/W2034936184",
+        "https://openalex.org/W2035185140",
+        "https://openalex.org/W2042489045",
+        "https://openalex.org/W2045808131",
+        "https://openalex.org/W2047794692",
+        "https://openalex.org/W2048008371",
+        "https://openalex.org/W2050756275",
+        "https://openalex.org/W2059307407",
+        "https://openalex.org/W2060010373",
+        "https://openalex.org/W2062381840",
+        "https://openalex.org/W2065110112",
+        "https://openalex.org/W2068650327",
+        "https://openalex.org/W2072023009",
+        "https://openalex.org/W2080075282",
+        "https://openalex.org/W2080515444",
+        "https://openalex.org/W2080870675",
+        "https://openalex.org/W2083003365",
+        "https://openalex.org/W2090114393",
+        "https://openalex.org/W2091272914",
+        "https://openalex.org/W2092786715",
+        "https://openalex.org/W2092882688",
+        "https://openalex.org/W2105973155",
+        "https://openalex.org/W2113341958",
+        "https://openalex.org/W2115341494",
+        "https://openalex.org/W2115810412",
+        "https://openalex.org/W2115931436",
+        "https://openalex.org/W2117955198",
+        "https://openalex.org/W2118419715",
+        "https://openalex.org/W2120954925",
+        "https://openalex.org/W2123879195",
+        "https://openalex.org/W2129347742",
+        "https://openalex.org/W2136439851",
+        "https://openalex.org/W2136668140",
+        "https://openalex.org/W2137815670",
+        "https://openalex.org/W2156166714",
+        "https://openalex.org/W2165927865",
+        "https://openalex.org/W2166890315",
+        "https://openalex.org/W2168097570",
+        "https://openalex.org/W2168538297",
+        "https://openalex.org/W2309893747",
+        "https://openalex.org/W2321730264",
+        "https://openalex.org/W2473316719",
+        "https://openalex.org/W2479119718",
+        "https://openalex.org/W2492601248",
+        "https://openalex.org/W2494990091",
+        "https://openalex.org/W2908521221",
+        "https://openalex.org/W2910142450",
+        "https://openalex.org/W2910705315",
+        "https://openalex.org/W2958135216",
+        "https://openalex.org/W3007298644",
+        "https://openalex.org/W3099246107",
+        "https://openalex.org/W4211128516",
+        "https://openalex.org/W4376487920",
+        "https://openalex.org/W6893468684",
+        "https://openalex.org/W6963803414",
+        "https://openalex.org/W7143309775",
+        "https://openalex.org/W7167967379"
+      ],
+      "related_works": [
+        "https://openalex.org/W6888509224",
+        "https://openalex.org/W6888520957",
+        "https://openalex.org/W2580793903",
+        "https://openalex.org/W2123879195",
+        "https://openalex.org/W7143309775",
+        "https://openalex.org/W1976509208",
+        "https://openalex.org/W2305686837",
+        "https://openalex.org/W4380682678",
+        "https://openalex.org/W1993164662",
+        "https://openalex.org/W6944550395"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2069450063",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 3
+        }
+      ],
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -16360,8 +17391,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 72,
@@ -16508,1037 +17539,6 @@
         },
         {
           "year": 2013,
-          "cited_by_count": 3
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2069450063",
-      "doi": "https://doi.org/10.1016/j.palaeo.2011.09.011",
-      "title": "Phytoplankton dynamics across the Ordovician/Silurian boundary at low palaeolatitudes: Correlations with carbon isotopic and glacial events",
-      "display_name": "Phytoplankton dynamics across the Ordovician/Silurian boundary at low palaeolatitudes: Correlations with carbon isotopic and glacial events",
-      "alternate_titles": [],
-      "publication_year": 2011,
-      "publication_date": "2011-09-30",
-      "ids": {
-        "openalex": "https://openalex.org/W2069450063",
-        "doi": "https://doi.org/10.1016/j.palaeo.2011.09.011",
-        "mag": "2069450063"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/j.palaeo.2011.09.011",
-        "doi": "https://doi.org/10.1016/j.palaeo.2011.09.011",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/j.palaeo.2011.09.011",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S159210951",
-          "display_name": "Palaeogeography Palaeoclimatology Palaeoecology",
-          "issn_l": "0031-0182",
-          "issn": [
-            "0031-0182",
-            "1872-616X"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "anvur-scientific",
-            "cwts-core",
-            "dongbi-b",
-            "jufo-2",
-            "norway-2",
-            "poland-100",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Palaeogeography, Palaeoclimatology, Palaeoecology",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2069450063"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5018450545",
-            "display_name": "Aurélien Delabroye",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I134560555",
-              "display_name": "Université Toulouse III - Paul Sabatier",
-              "ror": "https://ror.org/02v6kpv12",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134560555",
-                "https://openalex.org/I4405258862"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210164289",
-              "display_name": "Géosciences Environnement Toulouse",
-              "ror": "https://ror.org/05k0qmv73",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2799535048",
-                "https://openalex.org/I2802818602",
-                "https://openalex.org/I4210090127",
-                "https://openalex.org/I4210131494",
-                "https://openalex.org/I4210148025",
-                "https://openalex.org/I4210164289",
-                "https://openalex.org/I4210166444",
-                "https://openalex.org/I4405258862"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4387154560",
-              "display_name": "Université Lille 1",
-              "ror": "https://ror.org/040hwdc70",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I4387154560"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Aurélien Delabroye",
-          "raw_affiliation_strings": [
-            "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France",
-            "Université Paul Sabatier de Toulouse, Laboratoire GET UMR 5563 du CNRS, 14 avenue Edouard Belin, 31400 Toulouse, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I4387154560"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Université Paul Sabatier de Toulouse, Laboratoire GET UMR 5563 du CNRS, 14 avenue Edouard Belin, 31400 Toulouse, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I134560555",
-                "https://openalex.org/I4210164289"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5014647917",
-            "display_name": "Axel Munnecke",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-6898-1082",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-6898-1082"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I181369854",
-              "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
-              "ror": "https://ror.org/00f7hpc57",
-              "country_code": "DE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I181369854"
-              ]
-            }
-          ],
-          "countries": [
-            "DE"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Axel Munnecke",
-          "raw_affiliation_strings": [
-            "GeoZentrum Nordbayern, Fachgruppe Paläoumwelt, Universität Erlangen-Nürnberg, Loewenichstrasse 28, 91054 Erlangen, Germany"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "GeoZentrum Nordbayern, Fachgruppe Paläoumwelt, Universität Erlangen-Nürnberg, Loewenichstrasse 28, 91054 Erlangen, Germany",
-              "institution_ids": [
-                "https://openalex.org/I181369854"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5039685767",
-            "display_name": "Marco Vecoli",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-9203-7625",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-9203-7625"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4387154560",
-              "display_name": "Université Lille 1",
-              "ror": "https://ror.org/040hwdc70",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I4387154560"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Marco Vecoli",
-          "raw_affiliation_strings": [
-            "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I4387154560"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5004344879",
-            "display_name": "Paul Copper",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I52353378",
-              "display_name": "Laurentian University",
-              "ror": "https://ror.org/03rcwtr18",
-              "country_code": "CA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I52353378"
-              ]
-            }
-          ],
-          "countries": [
-            "CA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Paul Copper",
-          "raw_affiliation_strings": [
-            "Department of Earth Sciences, Laurentian University, ON P3E 2C6, Canada"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Earth Sciences, Laurentian University, ON P3E 2C6, Canada",
-              "institution_ids": [
-                "https://openalex.org/I52353378"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5020511134",
-            "display_name": "Nicolas Tribovillard",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-3493-5579",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-3493-5579"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4387154560",
-              "display_name": "Université Lille 1",
-              "ror": "https://ror.org/040hwdc70",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I4387154560"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Nicolas Tribovillard",
-          "raw_affiliation_strings": [
-            "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I4387154560"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5052108259",
-            "display_name": "Michael M. Joachimski",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6088-3261",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6088-3261"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I181369854",
-              "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
-              "ror": "https://ror.org/00f7hpc57",
-              "country_code": "DE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I181369854"
-              ]
-            }
-          ],
-          "countries": [
-            "DE"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Michael M. Joachimski",
-          "raw_affiliation_strings": [
-            "GeoZentrum Nordbayern, Fachgruppe Krustendynamik, Universität Erlangen-Nürnberg, Schlossgarten 5, 91054 Erlangen, Germany"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "GeoZentrum Nordbayern, Fachgruppe Krustendynamik, Universität Erlangen-Nürnberg, Schlossgarten 5, 91054 Erlangen, Germany",
-              "institution_ids": [
-                "https://openalex.org/I181369854"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": null,
-            "display_name": "André Desrochers",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I153718931",
-              "display_name": "University of Ottawa",
-              "ror": "https://ror.org/03c4mmv16",
-              "country_code": "CA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I153718931"
-              ]
-            }
-          ],
-          "countries": [
-            "CA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "André Desrochers",
-          "raw_affiliation_strings": [
-            "Department of Earth Sciences, University of Ottawa, ON, K1N 6N5, Canada"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Earth Sciences, University of Ottawa, ON, K1N 6N5, Canada",
-              "institution_ids": [
-                "https://openalex.org/I153718931"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5088719239",
-            "display_name": "Thomas Servais",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4089-7874",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4089-7874"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4387154560",
-              "display_name": "Université Lille 1",
-              "ror": "https://ror.org/040hwdc70",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I4387154560"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Thomas Servais",
-          "raw_affiliation_strings": [
-            "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Université Lille 1, Laboratoire Géosystèmes, FRE 3298 CNRS-Lille1, SN5, Cité Scientifique, 59655 Villeneuve d'Ascq, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I4387154560"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 3,
-      "institutions_distinct_count": 7,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5018450545"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I1294671590",
-        "https://openalex.org/I134560555",
-        "https://openalex.org/I4210164289",
-        "https://openalex.org/I4387154560"
-      ],
-      "apc_list": {
-        "value": 3210,
-        "currency": "USD",
-        "value_usd": 3210
-      },
-      "apc_paid": null,
-      "fwci": 2.4212,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 67,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.88609517,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 86,
-        "max": 99
-      },
-      "biblio": {
-        "volume": "312",
-        "issue": "1-2",
-        "first_page": "79",
-        "last_page": "97"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10109",
-        "display_name": "Paleontology and Stratigraphy of Fossils",
-        "score": 1,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1911",
-          "display_name": "Paleontology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 1,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11354",
-          "display_name": "Evolution and Paleontology Studies",
-          "score": 0.00009999999747378752,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10017",
-          "display_name": "Geology and Paleoclimatology Research",
-          "score": 0,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1902",
-            "display_name": "Atmospheric Science"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/ordovician-silurian-boundary",
-          "display_name": "Ordovician-Silurian boundary",
-          "score": 0.9079999923706055
-        },
-        {
-          "id": "https://openalex.org/keywords/phytoplankton-dynamics",
-          "display_name": "phytoplankton dynamics",
-          "score": 0.8790000081062317
-        },
-        {
-          "id": "https://openalex.org/keywords/acritarchs",
-          "display_name": "acritarchs",
-          "score": 0.9919999837875366
-        },
-        {
-          "id": "https://openalex.org/keywords/carbon-isotope-excursion",
-          "display_name": "carbon isotope excursion",
-          "score": 0.8029999732971191
-        },
-        {
-          "id": "https://openalex.org/keywords/late-ordovician-glaciation",
-          "display_name": "Late Ordovician glaciation",
-          "score": 0.8510000109672546
-        },
-        {
-          "id": "https://openalex.org/keywords/hirnantian",
-          "display_name": "Hirnantian",
-          "score": 0.6980000138282776
-        },
-        {
-          "id": "https://openalex.org/keywords/deglaciation",
-          "display_name": "deglaciation",
-          "score": 0.6389999985694885
-        },
-        {
-          "id": "https://openalex.org/keywords/glacial-events",
-          "display_name": "glacial events",
-          "score": 0.5609999895095825
-        },
-        {
-          "id": "https://openalex.org/keywords/anticosti-island",
-          "display_name": "Anticosti Island",
-          "score": 0.8180000185966492
-        },
-        {
-          "id": "https://openalex.org/keywords/chitinozoans",
-          "display_name": "chitinozoans",
-          "score": 0.6790000200271606
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C91442348",
-          "wikidata": "https://www.wikidata.org/wiki/Q62100",
-          "display_name": "Ordovician",
-          "level": 2,
-          "score": 0.8055374622344971
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.7883808612823486
-        },
-        {
-          "id": "https://openalex.org/C15739521",
-          "wikidata": "https://www.wikidata.org/wiki/Q602963",
-          "display_name": "Glacial period",
-          "level": 2,
-          "score": 0.7207774519920349
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.5782030820846558
-        },
-        {
-          "id": "https://openalex.org/C2780892065",
-          "wikidata": "https://www.wikidata.org/wiki/Q184755",
-          "display_name": "Phytoplankton",
-          "level": 3,
-          "score": 0.48216313123703003
-        },
-        {
-          "id": "https://openalex.org/C185059815",
-          "wikidata": "https://www.wikidata.org/wiki/Q471790",
-          "display_name": "Isotopes of carbon",
-          "level": 3,
-          "score": 0.44916045665740967
-        },
-        {
-          "id": "https://openalex.org/C111368507",
-          "wikidata": "https://www.wikidata.org/wiki/Q43518",
-          "display_name": "Oceanography",
-          "level": 1,
-          "score": 0.41796430945396423
-        },
-        {
-          "id": "https://openalex.org/C158787203",
-          "wikidata": "https://www.wikidata.org/wiki/Q900291",
-          "display_name": "Total organic carbon",
-          "level": 2,
-          "score": 0.12195751070976257
-        },
-        {
-          "id": "https://openalex.org/C18903297",
-          "wikidata": "https://www.wikidata.org/wiki/Q7150",
-          "display_name": "Ecology",
-          "level": 1,
-          "score": 0.1128292977809906
-        },
-        {
-          "id": "https://openalex.org/C86803240",
-          "wikidata": "https://www.wikidata.org/wiki/Q420",
-          "display_name": "Biology",
-          "level": 0,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C142796444",
-          "wikidata": "https://www.wikidata.org/wiki/Q181394",
-          "display_name": "Nutrient",
-          "level": 2,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 2,
-      "locations": [
-        {
-          "id": "doi:10.1016/j.palaeo.2011.09.011",
-          "doi": "https://doi.org/10.1016/j.palaeo.2011.09.011",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/j.palaeo.2011.09.011",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S159210951",
-            "display_name": "Palaeogeography Palaeoclimatology Palaeoecology",
-            "issn_l": "0031-0182",
-            "issn": [
-              "0031-0182",
-              "1872-616X"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "anvur-scientific",
-              "cwts-core",
-              "dongbi-b",
-              "jufo-2",
-              "norway-2",
-              "poland-100",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Palaeogeography, Palaeoclimatology, Palaeoecology",
-          "raw_type": "journal-article"
-        },
-        {
-          "id": "pmh:oai:iris.unica.it:11584/63806",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "http://hdl.handle.net/11584/63806",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4377196293",
-            "display_name": "UNICA IRIS Institutional Research Information System (University of Cagliari)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I172446870",
-            "host_organization_name": "University of Cagliari",
-            "host_organization_lineage": [
-              "https://openalex.org/I172446870"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "",
-          "raw_type": "info:eu-repo/semantics/article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762,
-          "display_name": "Life below water"
-        }
-      ],
-      "study_designs": [],
-      "awards": [
-        {
-          "id": "https://openalex.org/G85095859",
-          "display_name": null,
-          "funder_award_id": "Mu 2352/1",
-          "funder_id": "https://openalex.org/F4320320879",
-          "funder_display_name": "Deutsche Forschungsgemeinschaft"
-        }
-      ],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320320879",
-          "display_name": "Deutsche Forschungsgemeinschaft",
-          "ror": "https://ror.org/018mejw64"
-        }
-      ],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 94,
-      "referenced_works": [
-        "https://openalex.org/W275652064",
-        "https://openalex.org/W292821781",
-        "https://openalex.org/W354928117",
-        "https://openalex.org/W576431235",
-        "https://openalex.org/W1497300741",
-        "https://openalex.org/W1550978638",
-        "https://openalex.org/W1891849076",
-        "https://openalex.org/W1966153623",
-        "https://openalex.org/W1966339226",
-        "https://openalex.org/W1970084100",
-        "https://openalex.org/W1970930119",
-        "https://openalex.org/W1972427593",
-        "https://openalex.org/W1973749223",
-        "https://openalex.org/W1976008949",
-        "https://openalex.org/W1976509208",
-        "https://openalex.org/W1978580724",
-        "https://openalex.org/W1981188779",
-        "https://openalex.org/W1984355297",
-        "https://openalex.org/W1984579377",
-        "https://openalex.org/W1986648489",
-        "https://openalex.org/W1989808170",
-        "https://openalex.org/W1991794436",
-        "https://openalex.org/W1993164662",
-        "https://openalex.org/W1995131223",
-        "https://openalex.org/W1998156982",
-        "https://openalex.org/W1999416400",
-        "https://openalex.org/W2001778524",
-        "https://openalex.org/W2004579979",
-        "https://openalex.org/W2008160096",
-        "https://openalex.org/W2012645324",
-        "https://openalex.org/W2013561114",
-        "https://openalex.org/W2020209097",
-        "https://openalex.org/W2020886444",
-        "https://openalex.org/W2026173916",
-        "https://openalex.org/W2026976268",
-        "https://openalex.org/W2032223644",
-        "https://openalex.org/W2032401976",
-        "https://openalex.org/W2034936184",
-        "https://openalex.org/W2035185140",
-        "https://openalex.org/W2042489045",
-        "https://openalex.org/W2045808131",
-        "https://openalex.org/W2047794692",
-        "https://openalex.org/W2048008371",
-        "https://openalex.org/W2050756275",
-        "https://openalex.org/W2059307407",
-        "https://openalex.org/W2060010373",
-        "https://openalex.org/W2062381840",
-        "https://openalex.org/W2065110112",
-        "https://openalex.org/W2068650327",
-        "https://openalex.org/W2072023009",
-        "https://openalex.org/W2080075282",
-        "https://openalex.org/W2080515444",
-        "https://openalex.org/W2080870675",
-        "https://openalex.org/W2083003365",
-        "https://openalex.org/W2090114393",
-        "https://openalex.org/W2091272914",
-        "https://openalex.org/W2092786715",
-        "https://openalex.org/W2092882688",
-        "https://openalex.org/W2105973155",
-        "https://openalex.org/W2113341958",
-        "https://openalex.org/W2115341494",
-        "https://openalex.org/W2115810412",
-        "https://openalex.org/W2115931436",
-        "https://openalex.org/W2117955198",
-        "https://openalex.org/W2118419715",
-        "https://openalex.org/W2120954925",
-        "https://openalex.org/W2123879195",
-        "https://openalex.org/W2129347742",
-        "https://openalex.org/W2136439851",
-        "https://openalex.org/W2136668140",
-        "https://openalex.org/W2137815670",
-        "https://openalex.org/W2156166714",
-        "https://openalex.org/W2165927865",
-        "https://openalex.org/W2166890315",
-        "https://openalex.org/W2168097570",
-        "https://openalex.org/W2168538297",
-        "https://openalex.org/W2309893747",
-        "https://openalex.org/W2321730264",
-        "https://openalex.org/W2473316719",
-        "https://openalex.org/W2479119718",
-        "https://openalex.org/W2492601248",
-        "https://openalex.org/W2494990091",
-        "https://openalex.org/W2908521221",
-        "https://openalex.org/W2910142450",
-        "https://openalex.org/W2910705315",
-        "https://openalex.org/W2958135216",
-        "https://openalex.org/W3007298644",
-        "https://openalex.org/W3099246107",
-        "https://openalex.org/W4211128516",
-        "https://openalex.org/W4376487920",
-        "https://openalex.org/W6893468684",
-        "https://openalex.org/W6963803414",
-        "https://openalex.org/W7143309775",
-        "https://openalex.org/W7167967379"
-      ],
-      "related_works": [
-        "https://openalex.org/W6888509224",
-        "https://openalex.org/W6888520957",
-        "https://openalex.org/W2580793903",
-        "https://openalex.org/W2123879195",
-        "https://openalex.org/W7143309775",
-        "https://openalex.org/W1976509208",
-        "https://openalex.org/W2305686837",
-        "https://openalex.org/W4380682678",
-        "https://openalex.org/W1993164662",
-        "https://openalex.org/W6944550395"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2069450063",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 5
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 8
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 7
-        },
-        {
-          "year": 2012,
           "cited_by_count": 3
         }
       ],
@@ -18622,13 +18622,13 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
           "score": 1,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.75,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -18665,8 +18665,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3082615075.pdf",
@@ -19924,8 +19924,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 41,
@@ -20341,13 +20341,13 @@
         "value_usd": 2470
       },
       "apc_paid": null,
-      "fwci": 1.898,
+      "fwci": 1.8899,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 56,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8412375,
+        "value": 0.84078679,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20629,8 +20629,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 60,
@@ -20768,7 +20768,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -21425,8 +21425,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -22011,8 +22011,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -22020,8 +22020,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 47,
@@ -23872,8 +23872,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2791922014.pdf",
@@ -25005,8 +25005,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 210,
@@ -26616,8 +26616,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -27126,8 +27126,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         }
       ],
@@ -27141,8 +27141,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 47,
@@ -27566,13 +27566,13 @@
         "value_usd": 3270
       },
       "apc_paid": null,
-      "fwci": 1.6084,
+      "fwci": 1.6075,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 67,
+      "cited_by_count": 68,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81030405,
+        "value": 0.8101672,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -27898,8 +27898,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 65,
@@ -27986,7 +27986,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2025,
@@ -28041,7 +28041,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -28735,8 +28735,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 79,
@@ -29536,8 +29536,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 51,
@@ -30894,8 +30894,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2792965592.pdf",
@@ -31535,13 +31535,13 @@
         "value_usd": 3300
       },
       "apc_paid": null,
-      "fwci": 1.7241,
+      "fwci": 1.7224,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 39,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81912258,
+        "value": 0.81909621,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31816,7 +31816,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/520976/1/Servais%20et%20al.%20Lethaia%20FAD%20ms.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/520976/1/Servais%20et%20al.%20Lethaia%20FAD%20ms.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/520976/1/Servais%20et%20al.%20Lethaia%20FAD%20ms.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -32089,8 +32089,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2761574567.pdf",
@@ -32902,7 +32902,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2017-10-20T00:00:00"
     },
     {
@@ -33272,8 +33272,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -34271,8 +34271,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 85,
@@ -35043,8 +35043,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 37,
@@ -35686,8 +35686,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -36319,13 +36319,13 @@
         "value_usd": 2470
       },
       "apc_paid": null,
-      "fwci": 1.1494,
+      "fwci": 1.1483,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 23,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71957441,
+        "value": 0.71924198,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -36543,7 +36543,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://eprints.whiterose.ac.uk/144910/8/QSIM_801_4.05.pdf",
-          "pdf_url": "http://eprints.whiterose.ac.uk/144910/8/QSIM_801_4.05.pdf",
+          "pdf_url": "https://eprints.whiterose.ac.uk/144910/8/QSIM_801_4.05.pdf",
           "source": {
             "id": "https://openalex.org/S4306400854",
             "display_name": "White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",
@@ -36720,8 +36720,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 99,
@@ -36878,7 +36878,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2017-10-06T00:00:00"
     },
     {
@@ -37665,8 +37665,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 46,
@@ -38922,8 +38922,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 23,
@@ -39632,8 +39632,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 106,
@@ -40038,13 +40038,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 2.1646,
+      "fwci": 2.1368,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84662669,
+        "value": 0.84351088,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -40324,8 +40324,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 105,
@@ -41061,8 +41061,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -41682,8 +41682,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 49,
@@ -42375,8 +42375,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 61,
@@ -43076,8 +43076,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -43938,8 +43938,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 66,
@@ -45541,8 +45541,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 28,
@@ -46357,8 +46357,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 77,
@@ -47285,8 +47285,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 47,
@@ -47483,7 +47483,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://nora.nerc.ac.uk/id/eprint/7574/1/Coryphidium.pdf",
+        "oa_url": "https://nora.nerc.ac.uk/id/eprint/7574/1/Coryphidium.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -47719,13 +47719,13 @@
         "value_usd": 2470
       },
       "apc_paid": null,
-      "fwci": 0.949,
+      "fwci": 0.945,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70118562,
+        "value": 0.6995732,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -47986,7 +47986,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/7574/1/Coryphidium.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/7574/1/Coryphidium.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/7574/1/Coryphidium.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -48095,7 +48095,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/7574/1/Coryphidium.pdf",
-        "pdf_url": "http://nora.nerc.ac.uk/id/eprint/7574/1/Coryphidium.pdf",
+        "pdf_url": "https://nora.nerc.ac.uk/id/eprint/7574/1/Coryphidium.pdf",
         "source": {
           "id": "https://openalex.org/S4306400758",
           "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -48126,8 +48126,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 93,
@@ -48286,7 +48286,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -48959,8 +48959,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 19,
@@ -49529,13 +49529,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.821399986743927,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         },
         {
-          "id": "https://metadata.un.org/sdg/15",
           "score": 0.7605999708175659,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land"
         }
       ],
@@ -49543,8 +49543,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -50849,8 +50849,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 45,
@@ -51852,8 +51852,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
           "score": 0.7605999708175659,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land"
         }
       ],
@@ -51861,8 +51861,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 1,
@@ -52832,8 +52832,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 49,
@@ -53417,8 +53417,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 47,
@@ -54432,8 +54432,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 179,
@@ -55450,8 +55450,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 296,
@@ -57034,8 +57034,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 88,
@@ -58262,8 +58262,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 57,
@@ -58938,8 +58938,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -59441,13 +59441,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1624,
+      "fwci": 0.1614,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.38115537,
+        "value": 0.3786808,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -59741,7 +59741,7 @@
           "doi": null,
           "is_oa": false,
           "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/508039/1/Servais_et_al%20_Veryhachium_revised_SGM.pdf",
-          "pdf_url": "http://nora.nerc.ac.uk/id/eprint/508039/1/Servais_et_al%20_Veryhachium_revised_SGM.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/508039/1/Servais_et_al%20_Veryhachium_revised_SGM.pdf",
           "source": {
             "id": "https://openalex.org/S4306400758",
             "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
@@ -59897,8 +59897,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -60243,7 +60243,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -60980,8 +60980,8 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
           "score": 0.4390000104904175,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land"
         }
       ],
@@ -61003,8 +61003,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2217563084.pdf",
@@ -61598,8 +61598,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 21,
@@ -62171,13 +62171,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 2.5636,
+      "fwci": 2.5605,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 39,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90079461,
+        "value": 0.90057776,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -62545,8 +62545,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5742999911308289,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         }
       ],
@@ -62560,8 +62560,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 100,
@@ -62727,7 +62727,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -63117,8 +63117,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -64396,8 +64396,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 64,
@@ -65559,8 +65559,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -66688,8 +66688,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -67239,8 +67239,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -68321,8 +68321,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 50,
@@ -69477,8 +69477,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1999330874.pdf",
@@ -70573,8 +70573,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 22,
@@ -71128,8 +71128,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -72533,8 +72533,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 54,
@@ -73293,8 +73293,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 11,
@@ -73799,8 +73799,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -74378,13 +74378,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0241,
+      "fwci": 1.0242,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73921427,
+        "value": 0.7390467,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -74666,7 +74666,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://www.vliz.be/imisdocs/publications/278753.pdf",
-          "pdf_url": "http://www.vliz.be/imisdocs/publications/278753.pdf",
+          "pdf_url": "https://www.vliz.be/imisdocs/publications/278753.pdf",
           "source": {
             "id": "https://openalex.org/S4377196427",
             "display_name": "Flanders Marine Institute (Flanders Marine Institute)",
@@ -74805,8 +74805,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2117658441.pdf",
@@ -74849,7 +74849,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -75346,8 +75346,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -76518,8 +76518,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2085575216.pdf",
@@ -77437,8 +77437,8 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         }
       ],
@@ -77446,8 +77446,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2026131738.pdf",
@@ -78116,8 +78116,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 11,
@@ -78312,13 +78312,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.3983,
+      "fwci": 4.4538,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9015444,
+        "value": 0.90359168,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -78549,8 +78549,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -78741,13 +78741,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.7874,
+      "fwci": 3.8276,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84650456,
+        "value": 0.8481203,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -79016,8 +79016,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -80286,8 +80286,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -80854,8 +80854,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -82692,8 +82692,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4401598947.pdf",
@@ -83564,8 +83564,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -84057,8 +84057,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -84228,13 +84228,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.8448,
+      "fwci": 3.9138,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85585586,
+        "value": 0.85840708,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -84504,8 +84504,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -85244,8 +85244,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
           "score": 0.4390000104904175,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land"
         }
       ],
@@ -85274,8 +85274,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 31,
@@ -85856,8 +85856,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -86230,8 +86230,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -86702,8 +86702,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -87844,8 +87844,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -89070,8 +89070,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -89595,8 +89595,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -89744,13 +89744,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5773,
+      "fwci": 1.601,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75286416,
+        "value": 0.7536,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -89961,8 +89961,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -90386,8 +90386,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         }
       ],
@@ -90395,8 +90395,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -91056,8 +91056,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -91491,8 +91491,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2240897016.pdf",
@@ -91691,9 +91691,9 @@
         ],
         "of": [
           2,
-          20,
-          46,
-          62
+          21,
+          48,
+          64
         ],
         "all": [
           3
@@ -91706,7 +91706,7 @@
         ],
         "land": [
           6,
-          63
+          65
         ],
         "plant": [
           7
@@ -91716,10 +91716,10 @@
         ],
         "and": [
           9,
-          25,
-          43,
-          49,
-          59
+          26,
+          45,
+          51,
+          61
         ],
         "dispersed": [
           10
@@ -91732,147 +91732,156 @@
         ],
         "has": [
           13,
-          22
+          23
         ],
         "been": [
           14,
-          23
-        ],
-        "assembled.For": [
-          15
-        ],
-        "each": [
-          16
-        ],
-        "assemblage": [
-          17
-        ],
-        "a": [
-          18
-        ],
-        "list": [
-          19
-        ],
-        "taxa": [
-          21
-        ],
-        "prepared": [
           24
         ],
-        "its": [
-          26
+        "assembled.": [
+          15
         ],
-        "location": [
+        "For": [
+          16
+        ],
+        "each": [
+          17
+        ],
+        "assemblage": [
+          18
+        ],
+        "a": [
+          19
+        ],
+        "list": [
+          20
+        ],
+        "taxa": [
+          22
+        ],
+        "prepared": [
+          25
+        ],
+        "its": [
           27
         ],
-        "plotted": [
+        "location": [
           28
         ],
-        "on": [
+        "plotted": [
           29
         ],
+        "on": [
+          30
+        ],
         "new": [
-          30,
-          33,
-          67
+          31,
+          35,
+          70
         ],
         "palaeocontinental": [
-          31
-        ],
-        "reconstructions.These": [
           32
         ],
-        "data": [
+        "reconstructions.": [
+          33
+        ],
+        "These": [
           34
         ],
-        "compilations": [
-          35
-        ],
-        "are": [
+        "data": [
           36
         ],
-        "analyzed": [
+        "compilations": [
           37
         ],
-        "with": [
+        "are": [
           38
         ],
-        "respect": [
+        "analyzed": [
           39
         ],
-        "to": [
+        "with": [
           40
         ],
-        "palaeophytogeographical": [
+        "respect": [
           41
         ],
-        "differentiation": [
+        "to": [
           42
         ],
-        "various": [
+        "palaeophytogeographical": [
+          43
+        ],
+        "differentiation": [
           44
         ],
-        "patterns": [
-          45
+        "various": [
+          46
         ],
-        "taxon": [
+        "patterns": [
           47
         ],
-        "diversity": [
-          48
+        "taxon": [
+          49
         ],
-        "morphological": [
+        "diversity": [
           50
         ],
-        "disparity": [
-          51
-        ],
-        "that": [
+        "morphological": [
           52
         ],
-        "emerged": [
+        "disparity": [
           53
         ],
-        "during": [
+        "that": [
           54
         ],
-        "the": [
+        "emerged": [
           55
         ],
-        "origin,": [
+        "during": [
           56
         ],
-        "adaptive": [
+        "the": [
           57
         ],
-        "radiation": [
+        "origin,": [
           58
         ],
-        "geographical": [
+        "adaptive": [
+          59
+        ],
+        "radiation": [
           60
         ],
+        "geographical": [
+          62
+        ],
         "spread": [
-          61
+          63
         ],
-        "plants.Our": [
-          64
-        ],
-        "analyses": [
-          65
-        ],
-        "include": [
+        "plants.": [
           66
         ],
-        "quantitative": [
+        "Our": [
+          67
+        ],
+        "analyses": [
           68
         ],
-        "assessments.": [
+        "include": [
           69
+        ],
+        "quantitative": [
+          71
+        ],
+        "assessments.": [
+          72
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2240897016",
       "counts_by_year": [],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -92322,8 +92331,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -92793,8 +92802,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -93234,8 +93243,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -93686,8 +93695,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -94203,8 +94212,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -94688,8 +94697,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -95175,8 +95184,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -95630,8 +95639,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 1,
@@ -96031,8 +96040,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 58,
@@ -96428,8 +96437,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -96816,8 +96825,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -97198,8 +97207,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -97707,8 +97716,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -98186,8 +98195,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -98564,8 +98573,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -99009,8 +99018,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -99467,8 +99476,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -99880,8 +99889,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -100443,8 +100452,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
           "score": 0.4390000104904175,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land"
         }
       ],
@@ -100452,8 +100461,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -101141,8 +101150,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4249337156.pdf",
@@ -101413,8 +101422,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -101936,8 +101945,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -102269,8 +102278,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -102775,8 +102784,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -103265,8 +103274,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 10,
@@ -104492,8 +104501,8 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         }
       ],
@@ -104501,8 +104510,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -105254,8 +105263,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
