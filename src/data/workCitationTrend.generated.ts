@@ -535,6 +535,13 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
     "previousYearCitations": 0,
     "yearOverYearDelta": 1
   },
+  "https://openalex.org/W1591747868": {
+    "workId": "https://openalex.org/W1591747868",
+    "latestYear": 2025,
+    "latestYearCitations": 2,
+    "previousYearCitations": 0,
+    "yearOverYearDelta": 2
+  },
   "https://openalex.org/W159236770": {
     "workId": "https://openalex.org/W159236770",
     "latestYear": 2020,
@@ -1280,9 +1287,9 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
   "https://openalex.org/W1979422933": {
     "workId": "https://openalex.org/W1979422933",
     "latestYear": 2026,
-    "latestYearCitations": 2,
+    "latestYearCitations": 3,
     "previousYearCitations": 2,
-    "yearOverYearDelta": 0
+    "yearOverYearDelta": 1
   },
   "https://openalex.org/W1979591659": {
     "workId": "https://openalex.org/W1979591659",
@@ -1469,9 +1476,9 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
   "https://openalex.org/W1986362233": {
     "workId": "https://openalex.org/W1986362233",
     "latestYear": 2022,
-    "latestYearCitations": 1,
+    "latestYearCitations": 2,
     "previousYearCitations": 0,
-    "yearOverYearDelta": 1
+    "yearOverYearDelta": 2
   },
   "https://openalex.org/W1986439882": {
     "workId": "https://openalex.org/W1986439882",
@@ -2354,6 +2361,13 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
     "latestYearCitations": 5,
     "previousYearCitations": 1,
     "yearOverYearDelta": 4
+  },
+  "https://openalex.org/W2017311949": {
+    "workId": "https://openalex.org/W2017311949",
+    "latestYear": 2025,
+    "latestYearCitations": 2,
+    "previousYearCitations": 1,
+    "yearOverYearDelta": 1
   },
   "https://openalex.org/W2017550441": {
     "workId": "https://openalex.org/W2017550441",
@@ -3300,6 +3314,13 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
     "previousYearCitations": 0,
     "yearOverYearDelta": 1
   },
+  "https://openalex.org/W2056900959": {
+    "workId": "https://openalex.org/W2056900959",
+    "latestYear": 2026,
+    "latestYearCitations": 1,
+    "previousYearCitations": 0,
+    "yearOverYearDelta": 1
+  },
   "https://openalex.org/W2056966040": {
     "workId": "https://openalex.org/W2056966040",
     "latestYear": 2026,
@@ -3863,9 +3884,9 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
   "https://openalex.org/W2074542506": {
     "workId": "https://openalex.org/W2074542506",
     "latestYear": 2026,
-    "latestYearCitations": 1,
+    "latestYearCitations": 2,
     "previousYearCitations": 3,
-    "yearOverYearDelta": -2
+    "yearOverYearDelta": -1
   },
   "https://openalex.org/W2074960479": {
     "workId": "https://openalex.org/W2074960479",
@@ -5019,8 +5040,8 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
     "workId": "https://openalex.org/W2136306839",
     "latestYear": 2026,
     "latestYearCitations": 2,
-    "previousYearCitations": 4,
-    "yearOverYearDelta": -2
+    "previousYearCitations": 5,
+    "yearOverYearDelta": -3
   },
   "https://openalex.org/W2137773879": {
     "workId": "https://openalex.org/W2137773879",
@@ -5047,8 +5068,8 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
     "workId": "https://openalex.org/W2138821921",
     "latestYear": 2026,
     "latestYearCitations": 80,
-    "previousYearCitations": 81,
-    "yearOverYearDelta": -1
+    "previousYearCitations": 82,
+    "yearOverYearDelta": -2
   },
   "https://openalex.org/W2139395994": {
     "workId": "https://openalex.org/W2139395994",
@@ -7873,7 +7894,7 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
   },
   "https://openalex.org/W2621261520": {
     "workId": "https://openalex.org/W2621261520",
-    "latestYear": 2018,
+    "latestYear": 2019,
     "latestYearCitations": 1,
     "previousYearCitations": 1,
     "yearOverYearDelta": 0
@@ -12187,8 +12208,8 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
     "workId": "https://openalex.org/W3132684617",
     "latestYear": 2026,
     "latestYearCitations": 22,
-    "previousYearCitations": 13,
-    "yearOverYearDelta": 9
+    "previousYearCitations": 14,
+    "yearOverYearDelta": 8
   },
   "https://openalex.org/W3133254179": {
     "workId": "https://openalex.org/W3133254179",
@@ -12729,6 +12750,13 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
     "previousYearCitations": 1,
     "yearOverYearDelta": 0
   },
+  "https://openalex.org/W3184013206": {
+    "workId": "https://openalex.org/W3184013206",
+    "latestYear": 2023,
+    "latestYearCitations": 1,
+    "previousYearCitations": 3,
+    "yearOverYearDelta": -2
+  },
   "https://openalex.org/W3184140825": {
     "workId": "https://openalex.org/W3184140825",
     "latestYear": 2026,
@@ -13015,6 +13043,13 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
     "latestYearCitations": 1,
     "previousYearCitations": 1,
     "yearOverYearDelta": 0
+  },
+  "https://openalex.org/W3207614801": {
+    "workId": "https://openalex.org/W3207614801",
+    "latestYear": 2024,
+    "latestYearCitations": 1,
+    "previousYearCitations": 0,
+    "yearOverYearDelta": 1
   },
   "https://openalex.org/W3207939391": {
     "workId": "https://openalex.org/W3207939391",
@@ -13856,6 +13891,13 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
     "previousYearCitations": 1,
     "yearOverYearDelta": 0
   },
+  "https://openalex.org/W4249657291": {
+    "workId": "https://openalex.org/W4249657291",
+    "latestYear": 2024,
+    "latestYearCitations": 2,
+    "previousYearCitations": 0,
+    "yearOverYearDelta": 2
+  },
   "https://openalex.org/W4249843936": {
     "workId": "https://openalex.org/W4249843936",
     "latestYear": 2022,
@@ -14559,9 +14601,9 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
   "https://openalex.org/W4298747322": {
     "workId": "https://openalex.org/W4298747322",
     "latestYear": 2022,
-    "latestYearCitations": 1,
+    "latestYearCitations": 2,
     "previousYearCitations": 0,
-    "yearOverYearDelta": 1
+    "yearOverYearDelta": 2
   },
   "https://openalex.org/W4299684354": {
     "workId": "https://openalex.org/W4299684354",
@@ -15231,9 +15273,9 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
   "https://openalex.org/W4362580681": {
     "workId": "https://openalex.org/W4362580681",
     "latestYear": 2026,
-    "latestYearCitations": 11,
+    "latestYearCitations": 12,
     "previousYearCitations": 4,
-    "yearOverYearDelta": 7
+    "yearOverYearDelta": 8
   },
   "https://openalex.org/W4362584973": {
     "workId": "https://openalex.org/W4362584973",
@@ -15820,8 +15862,8 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
     "workId": "https://openalex.org/W4386365539",
     "latestYear": 2026,
     "latestYearCitations": 6,
-    "previousYearCitations": 6,
-    "yearOverYearDelta": 0
+    "previousYearCitations": 7,
+    "yearOverYearDelta": -1
   },
   "https://openalex.org/W4386380008": {
     "workId": "https://openalex.org/W4386380008",
@@ -15935,6 +15977,13 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
     "previousYearCitations": 5,
     "yearOverYearDelta": -4
   },
+  "https://openalex.org/W4387230205": {
+    "workId": "https://openalex.org/W4387230205",
+    "latestYear": 2025,
+    "latestYearCitations": 2,
+    "previousYearCitations": 2,
+    "yearOverYearDelta": 0
+  },
   "https://openalex.org/W4387235239": {
     "workId": "https://openalex.org/W4387235239",
     "latestYear": 2026,
@@ -16001,9 +16050,9 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
   "https://openalex.org/W4387747437": {
     "workId": "https://openalex.org/W4387747437",
     "latestYear": 2026,
-    "latestYearCitations": 12,
+    "latestYearCitations": 13,
     "previousYearCitations": 5,
-    "yearOverYearDelta": 7
+    "yearOverYearDelta": 8
   },
   "https://openalex.org/W4387760936": {
     "workId": "https://openalex.org/W4387760936",
@@ -17121,9 +17170,9 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
   "https://openalex.org/W4400487005": {
     "workId": "https://openalex.org/W4400487005",
     "latestYear": 2026,
-    "latestYearCitations": 10,
+    "latestYearCitations": 11,
     "previousYearCitations": 9,
-    "yearOverYearDelta": 1
+    "yearOverYearDelta": 2
   },
   "https://openalex.org/W4400487522": {
     "workId": "https://openalex.org/W4400487522",
@@ -17394,9 +17443,9 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
   "https://openalex.org/W4402326942": {
     "workId": "https://openalex.org/W4402326942",
     "latestYear": 2026,
-    "latestYearCitations": 32,
+    "latestYearCitations": 33,
     "previousYearCitations": 19,
-    "yearOverYearDelta": 13
+    "yearOverYearDelta": 14
   },
   "https://openalex.org/W4402430360": {
     "workId": "https://openalex.org/W4402430360",
@@ -17709,9 +17758,9 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
   "https://openalex.org/W4405350447": {
     "workId": "https://openalex.org/W4405350447",
     "latestYear": 2026,
-    "latestYearCitations": 10,
+    "latestYearCitations": 11,
     "previousYearCitations": 4,
-    "yearOverYearDelta": 6
+    "yearOverYearDelta": 7
   },
   "https://openalex.org/W4405386656": {
     "workId": "https://openalex.org/W4405386656",
@@ -17856,9 +17905,9 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
   "https://openalex.org/W4406901108": {
     "workId": "https://openalex.org/W4406901108",
     "latestYear": 2026,
-    "latestYearCitations": 7,
+    "latestYearCitations": 8,
     "previousYearCitations": 3,
-    "yearOverYearDelta": 4
+    "yearOverYearDelta": 5
   },
   "https://openalex.org/W4407029831": {
     "workId": "https://openalex.org/W4407029831",
@@ -19631,8 +19680,22 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
     "previousYearCitations": 0,
     "yearOverYearDelta": 3
   },
+  "https://openalex.org/W7140321960": {
+    "workId": "https://openalex.org/W7140321960",
+    "latestYear": 2026,
+    "latestYearCitations": 47,
+    "previousYearCitations": 0,
+    "yearOverYearDelta": 47
+  },
   "https://openalex.org/W7140324594": {
     "workId": "https://openalex.org/W7140324594",
+    "latestYear": 2026,
+    "latestYearCitations": 2,
+    "previousYearCitations": 0,
+    "yearOverYearDelta": 2
+  },
+  "https://openalex.org/W7141325614": {
+    "workId": "https://openalex.org/W7141325614",
     "latestYear": 2026,
     "latestYearCitations": 2,
     "previousYearCitations": 0,
@@ -19787,6 +19850,13 @@ export const workCitationTrendByWorkId: Record<string, WorkCitationTrendRecord> 
   },
   "https://openalex.org/W7165841200": {
     "workId": "https://openalex.org/W7165841200",
+    "latestYear": 2026,
+    "latestYearCitations": 1,
+    "previousYearCitations": 0,
+    "yearOverYearDelta": 1
+  },
+  "https://openalex.org/W7166506158": {
+    "workId": "https://openalex.org/W7166506158",
     "latestYear": 2026,
     "latestYearCitations": 1,
     "previousYearCitations": 0,

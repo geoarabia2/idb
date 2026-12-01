@@ -7,6 +7,7 @@
     ],
     "display_name": "Ayman Fazea Al-Lehyani",
     "type": null,
+    "is_claimed": false,
     "raw_author_names": [
       "A. Al-Lehyani",
       "Ayman Al-Lehyani",
@@ -629,19 +630,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6003,
+      "fwci": 0.5981,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 66,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70675386,
+        "value": 0.70657001,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 93,
-        "max": 100
+        "min": 94,
+        "max": 95
       },
       "biblio": {
         "volume": "76",
@@ -904,8 +905,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -1780,19 +1781,19 @@
         "currency": "USD",
         "value_usd": 2690
       },
-      "fwci": 3.1121,
+      "fwci": 3.1009,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90571792,
+        "value": 0.90535049,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 98,
-        "max": 99
+        "min": 94,
+        "max": 95
       },
       "biblio": {
         "volume": "15",
@@ -2209,8 +2210,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4410159041.pdf",
@@ -3500,19 +3501,19 @@
         "value_usd": 2690
       },
       "apc_paid": null,
-      "fwci": 1.5376,
+      "fwci": 1.5317,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78970461,
+        "value": 0.78904127,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 97
+        "min": 84,
+        "max": 85
       },
       "biblio": {
         "volume": "12",
@@ -3825,8 +3826,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 28,
@@ -3898,6 +3899,938 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2019-04-01T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2238788930",
+      "doi": null,
+      "title": "DATA DRIVEN MAPPING AND ATTENUATION OF NEAR-SURFACE DIFFRACTORS",
+      "display_name": "DATA DRIVEN MAPPING AND ATTENUATION OF NEAR-SURFACE DIFFRACTORS",
+      "alternate_titles": [],
+      "publication_year": 2009,
+      "publication_date": "2009-06-13",
+      "ids": {
+        "openalex": "https://openalex.org/W2238788930",
+        "mag": "2238788930"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "pmh:oai:eprints.kfupm.edu.sa:136092",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/1/Master_Thesis_of_Ayman_Al-Lehyani.pdf",
+        "pdf_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/1/Master_Thesis_of_Ayman_Al-Lehyani.pdf",
+        "source": {
+          "id": "https://openalex.org/S4306400607",
+          "display_name": "Research Publication Repository of King Fahd University of Petroleum and Minerals (King Fahd University of Petroleum and Minerals)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I134085113",
+          "host_organization_name": "King Fahd University of Petroleum and Minerals",
+          "host_organization_lineage": [
+            "https://openalex.org/I134085113"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "Thesis"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2238788930"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "dissertation",
+      "is_traditional": true,
+      "indexed_in": [],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/1/Master_Thesis_of_Ayman_Al-Lehyani.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5059100961",
+            "display_name": "Ayman Fazea Al-Lehyani",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5595-0017",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5595-0017"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Ayman Fazea Al-Lehyani",
+          "raw_affiliation_strings": [
+            "Deanship of Graduate Studies, KING FAHD UNIVERSITY OF PETROLEUM & MINERALS"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Deanship of Graduate Studies, KING FAHD UNIVERSITY OF PETROLEUM & MINERALS",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5059100961"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": null,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 11,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": null,
+      "cited_by_percentile_year": {
+        "min": 81,
+        "max": 82
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10271",
+        "display_name": "Seismic Imaging and Inversion Techniques",
+        "score": 0.9779999852180481,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1908",
+          "display_name": "Geophysics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10271",
+          "display_name": "Seismic Imaging and Inversion Techniques",
+          "score": 0.9779999852180481,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11757",
+          "display_name": "Seismic Waves and Analysis",
+          "score": 0.019099999219179153,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10160",
+          "display_name": "Seismic Performance and Analysis",
+          "score": 0.00009999999747378752,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2205",
+            "display_name": "Civil and Structural Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/surface-wave-suppression",
+          "display_name": "surface wave suppression",
+          "score": 0.6320000290870667
+        },
+        {
+          "id": "https://openalex.org/keywords/land-seismic-exploration",
+          "display_name": "land seismic exploration",
+          "score": 0.7710000276565552
+        },
+        {
+          "id": "https://openalex.org/keywords/ricker-wavelet",
+          "display_name": "Ricker wavelet",
+          "score": 0.7820000052452087
+        },
+        {
+          "id": "https://openalex.org/keywords/rayleigh-waves",
+          "display_name": "Rayleigh waves",
+          "score": 0.6520000100135803
+        },
+        {
+          "id": "https://openalex.org/keywords/synthetic-seismic-data",
+          "display_name": "synthetic seismic data",
+          "score": 0.453000009059906
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C184652730",
+          "wikidata": "https://www.wikidata.org/wiki/Q2357982",
+          "display_name": "Attenuation",
+          "level": 2,
+          "score": 0.7109235525131226
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.361223042011261
+        },
+        {
+          "id": "https://openalex.org/C121332964",
+          "wikidata": "https://www.wikidata.org/wiki/Q413",
+          "display_name": "Physics",
+          "level": 0,
+          "score": 0.27862274646759033
+        },
+        {
+          "id": "https://openalex.org/C120665830",
+          "wikidata": "https://www.wikidata.org/wiki/Q14620",
+          "display_name": "Optics",
+          "level": 1,
+          "score": 0.1879694163799286
+        }
+      ],
+      "mesh": [],
+      "locations_count": 3,
+      "locations": [
+        {
+          "id": "pmh:oai:eprints.kfupm.edu.sa:136092",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/1/Master_Thesis_of_Ayman_Al-Lehyani.pdf",
+          "pdf_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/1/Master_Thesis_of_Ayman_Al-Lehyani.pdf",
+          "source": {
+            "id": "https://openalex.org/S4306400607",
+            "display_name": "Research Publication Repository of King Fahd University of Petroleum and Minerals (King Fahd University of Petroleum and Minerals)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I134085113",
+            "host_organization_name": "King Fahd University of Petroleum and Minerals",
+            "host_organization_lineage": [
+              "https://openalex.org/I134085113"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Thesis"
+        },
+        {
+          "id": "pmh:oai:generic.eprints.org:136092",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "http://eprints.kfupm.edu.sa/136092/1/Master_Thesis_of_Ayman_Al%2DLehyani.pdf",
+          "pdf_url": "https://eprints.kfupm.edu.sa/136092/1/Master_Thesis_of_Ayman_Al%2DLehyani.pdf",
+          "source": {
+            "id": "https://openalex.org/S4306400607",
+            "display_name": "Research Publication Repository of King Fahd University of Petroleum and Minerals (King Fahd University of Petroleum and Minerals)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I134085113",
+            "host_organization_name": "King Fahd University of Petroleum and Minerals",
+            "host_organization_lineage": [
+              "https://openalex.org/I134085113"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "",
+          "raw_type": "Thesis"
+        },
+        {
+          "id": "mag:2238788930",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": null
+        }
+      ],
+      "best_oa_location": {
+        "id": "pmh:oai:eprints.kfupm.edu.sa:136092",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/1/Master_Thesis_of_Ayman_Al-Lehyani.pdf",
+        "pdf_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/1/Master_Thesis_of_Ayman_Al-Lehyani.pdf",
+        "source": {
+          "id": "https://openalex.org/S4306400607",
+          "display_name": "Research Publication Repository of King Fahd University of Petroleum and Minerals (King Fahd University of Petroleum and Minerals)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I134085113",
+          "host_organization_name": "King Fahd University of Petroleum and Minerals",
+          "host_organization_lineage": [
+            "https://openalex.org/I134085113"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "Thesis"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W2238788930.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W2238788930.grobid-xml"
+      },
+      "referenced_works_count": 5,
+      "referenced_works": [
+        "https://openalex.org/W1975096369",
+        "https://openalex.org/W1997893789",
+        "https://openalex.org/W2008341810",
+        "https://openalex.org/W2017622980",
+        "https://openalex.org/W2162171712"
+      ],
+      "related_works": [
+        "https://openalex.org/W3128723810",
+        "https://openalex.org/W3026813299",
+        "https://openalex.org/W1582979067",
+        "https://openalex.org/W1647712444",
+        "https://openalex.org/W2318602018",
+        "https://openalex.org/W2041757888",
+        "https://openalex.org/W3014809448",
+        "https://openalex.org/W2561421803",
+        "https://openalex.org/W2289807998",
+        "https://openalex.org/W2537613786"
+      ],
+      "abstract_inverted_index": {
+        "Near-surface": [
+          0
+        ],
+        "diffractors": [
+          1,
+          37,
+          117,
+          175,
+          224
+        ],
+        "are": [
+          2,
+          130
+        ],
+        "one": [
+          3,
+          199
+        ],
+        "of": [
+          4,
+          61,
+          78,
+          98,
+          102,
+          118,
+          154,
+          183,
+          189,
+          205,
+          212,
+          230
+        ],
+        "the": [
+          5,
+          14,
+          20,
+          25,
+          35,
+          51,
+          76,
+          144,
+          177,
+          213,
+          220,
+          227,
+          231
+        ],
+        "problems": [
+          6,
+          218
+        ],
+        "in": [
+          7,
+          126,
+          210
+        ],
+        "land": [
+          8
+        ],
+        "seismic": [
+          9,
+          21,
+          29,
+          41,
+          89,
+          127
+        ],
+        "exploration.": [
+          10
+        ],
+        "They": [
+          11,
+          215
+        ],
+        "can": [
+          12
+        ],
+        "scatter": [
+          13
+        ],
+        "surface": [
+          15,
+          62,
+          119,
+          232
+        ],
+        "wave": [
+          16
+        ],
+        "energy": [
+          17,
+          33,
+          125
+        ],
+        "emanating": [
+          18
+        ],
+        "from": [
+          19,
+          34,
+          75,
+          88,
+          165
+        ],
+        "source": [
+          22
+        ],
+        "and": [
+          23,
+          95,
+          121,
+          140
+        ],
+        "contaminate": [
+          24
+        ],
+        "signal": [
+          26
+        ],
+        "received": [
+          27
+        ],
+        "by": [
+          28,
+          72
+        ],
+        "receivers.": [
+          30,
+          79
+        ],
+        "The": [
+          31,
+          132,
+          157,
+          169,
+          203
+        ],
+        "scattered": [
+          32,
+          71
+        ],
+        "near-surface": [
+          36,
+          116,
+          174,
+          184,
+          191
+        ],
+        "manifests": [
+          38
+        ],
+        "itself": [
+          39
+        ],
+        "on": [
+          40,
+          137,
+          149,
+          162
+        ],
+        "shot": [
+          42,
+          128
+        ],
+        "gathers": [
+          43,
+          129
+        ],
+        "as": [
+          44
+        ],
+        "strong": [
+          45
+        ],
+        "hyperbolic": [
+          46
+        ],
+        "events,": [
+          47
+        ],
+        "called": [
+          48
+        ],
+        "diffractions,": [
+          49
+        ],
+        "masking": [
+          50
+        ],
+        "weak": [
+          52
+        ],
+        "reflected": [
+          53
+        ],
+        "body": [
+          54
+        ],
+        "waves.": [
+          55,
+          100
+        ],
+        "Diffractions": [
+          56
+        ],
+        "present": [
+          57
+        ],
+        "complications": [
+          58
+        ],
+        "to": [
+          59,
+          85,
+          114,
+          201
+        ],
+        "most": [
+          60,
+          211
+        ],
+        "waves": [
+          63,
+          120
+        ],
+        "suppression": [
+          64
+        ],
+        "schemes,": [
+          65
+        ],
+        "especially": [
+          66
+        ],
+        "when": [
+          67,
+          219
+        ],
+        "they": [
+          68
+        ],
+        "have": [
+          69,
+          82,
+          159
+        ],
+        "been": [
+          70,
+          83,
+          160
+        ],
+        "scatterers": [
+          73
+        ],
+        "away": [
+          74
+        ],
+        "line": [
+          77
+        ],
+        "Different": [
+          80
+        ],
+        "methods": [
+          81,
+          104
+        ],
+        "tried": [
+          84
+        ],
+        "eliminate": [
+          86
+        ],
+        "diffractions": [
+          87
+        ],
+        "data": [
+          90,
+          164
+        ],
+        "e.g.,": [
+          91
+        ],
+        "geophone": [
+          92
+        ],
+        "arrays,": [
+          93
+        ],
+        "filtering,": [
+          94
+        ],
+        "inverse": [
+          96
+        ],
+        "scattering": [
+          97
+        ],
+        "Rayleigh": [
+          99
+        ],
+        "Each": [
+          101,
+          186
+        ],
+        "those": [
+          103
+        ],
+        "has": [
+          105,
+          172,
+          180
+        ],
+        "its": [
+          106
+        ],
+        "own": [
+          107
+        ],
+        "limitations.": [
+          108
+        ],
+        "In": [
+          109
+        ],
+        "this": [
+          110
+        ],
+        "thesis": [
+          111
+        ],
+        "processing": [
+          112
+        ],
+        "algorithms": [
+          113,
+          158,
+          207
+        ],
+        "map": [
+          115
+        ],
+        "attenuate": [
+          122
+        ],
+        "their": [
+          123
+        ],
+        "diffracted": [
+          124
+        ],
+        "presented.": [
+          131
+        ],
+        "mapping": [
+          133
+        ],
+        "algorithm": [
+          134,
+          146
+        ],
+        "is": [
+          135,
+          147,
+          225
+        ],
+        "based": [
+          136,
+          148
+        ],
+        "semblance": [
+          138
+        ],
+        "measurement": [
+          139
+        ],
+        "time-offset": [
+          141
+        ],
+        "relation": [
+          142
+        ],
+        "while": [
+          143,
+          176
+        ],
+        "attenuation": [
+          145
+        ],
+        "least": [
+          150
+        ],
+        "mean": [
+          151
+        ],
+        "square": [
+          152
+        ],
+        "best-fit": [
+          153
+        ],
+        "Ricker": [
+          155
+        ],
+        "wavelet.": [
+          156
+        ],
+        "applied": [
+          161
+        ],
+        "synthetic": [
+          163
+        ],
+        "two": [
+          166
+        ],
+        "different": [
+          167
+        ],
+        "models.": [
+          168
+        ],
+        "first": [
+          170
+        ],
+        "model": [
+          171,
+          179
+        ],
+        "three": [
+          173,
+          181,
+          190
+        ],
+        "second": [
+          178
+        ],
+        "clusters": [
+          182
+        ],
+        "diffractors.": [
+          185
+        ],
+        "cluster": [
+          187,
+          200
+        ],
+        "consists": [
+          188
+        ],
+        "diffractors,": [
+          192
+        ],
+        "with": [
+          193
+        ],
+        "distances": [
+          194
+        ],
+        "between": [
+          195,
+          222
+        ],
+        "them": [
+          196
+        ],
+        "varying": [
+          197
+        ],
+        "form": [
+          198
+        ],
+        "another.": [
+          202
+        ],
+        "results": [
+          204
+        ],
+        "both": [
+          206
+        ],
+        "were": [
+          208
+        ],
+        "excellent": [
+          209
+        ],
+        "cases.": [
+          214
+        ],
+        "only": [
+          216
+        ],
+        "had": [
+          217
+        ],
+        "separation": [
+          221
+        ],
+        "individual": [
+          223
+        ],
+        "below": [
+          226
+        ],
+        "expected": [
+          228
+        ],
+        "wavelength": [
+          229
+        ],
+        "wave.": [
+          233
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2238788930",
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "cited_by_count": 11
+        }
+      ],
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "created_date": "2016-06-24T00:00:00"
     },
     {
       "id": "https://openalex.org/W2047497427",
@@ -4100,8 +5033,8 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 87,
-        "max": 92
+        "min": 56,
+        "max": 64
       },
       "biblio": {
         "volume": "7",
@@ -4384,8 +5317,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -4682,8 +5615,8 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 92
+        "min": 52,
+        "max": 62
       },
       "biblio": {
         "volume": null,
@@ -4964,8 +5897,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -5712,935 +6645,6 @@
       "created_date": "2019-03-22T00:00:00"
     },
     {
-      "id": "https://openalex.org/W2238788930",
-      "doi": null,
-      "title": "DATA DRIVEN MAPPING AND ATTENUATION OF NEAR-SURFACE DIFFRACTORS",
-      "display_name": "DATA DRIVEN MAPPING AND ATTENUATION OF NEAR-SURFACE DIFFRACTORS",
-      "alternate_titles": [],
-      "publication_year": 2009,
-      "publication_date": "2009-06-13",
-      "ids": {
-        "openalex": "https://openalex.org/W2238788930",
-        "mag": "2238788930"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "pmh:oai:eprints.kfupm.edu.sa:136092",
-        "doi": null,
-        "is_oa": true,
-        "landing_page_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/1/Master_Thesis_of_Ayman_Al-Lehyani.pdf",
-        "pdf_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/1/Master_Thesis_of_Ayman_Al-Lehyani.pdf",
-        "source": {
-          "id": "https://openalex.org/S4306400607",
-          "display_name": "Research Publication Repository of King Fahd University of Petroleum and Minerals (King Fahd University of Petroleum and Minerals)",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/I134085113",
-          "host_organization_name": "King Fahd University of Petroleum and Minerals",
-          "host_organization_lineage": [
-            "https://openalex.org/I134085113"
-          ],
-          "host_organization_lineage_names": [],
-          "type": "repository"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": null,
-        "raw_type": "Thesis"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2238788930"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "dissertation",
-      "is_traditional": true,
-      "indexed_in": [],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "green",
-        "oa_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/1/Master_Thesis_of_Ayman_Al-Lehyani.pdf",
-        "any_repository_has_fulltext": true
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5059100961",
-            "display_name": "Ayman Fazea Al-Lehyani",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-5595-0017",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-5595-0017"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Ayman Fazea Al-Lehyani",
-          "raw_affiliation_strings": [
-            "Deanship of Graduate Studies, KING FAHD UNIVERSITY OF PETROLEUM & MINERALS"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Deanship of Graduate Studies, KING FAHD UNIVERSITY OF PETROLEUM & MINERALS",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5059100961"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I134085113"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": null,
-      "is_authors_truncated": false,
-      "has_fulltext": true,
-      "cited_by_count": 11,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": null,
-      "cited_by_percentile_year": null,
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10271",
-        "display_name": "Seismic Imaging and Inversion Techniques",
-        "score": 0.9779999852180481,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1908",
-          "display_name": "Geophysics"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10271",
-          "display_name": "Seismic Imaging and Inversion Techniques",
-          "score": 0.9779999852180481,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11757",
-          "display_name": "Seismic Waves and Analysis",
-          "score": 0.019099999219179153,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10160",
-          "display_name": "Seismic Performance and Analysis",
-          "score": 0.00009999999747378752,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2205",
-            "display_name": "Civil and Structural Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/22",
-            "display_name": "Engineering"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/surface-wave-suppression",
-          "display_name": "surface wave suppression",
-          "score": 0.6320000290870667
-        },
-        {
-          "id": "https://openalex.org/keywords/land-seismic-exploration",
-          "display_name": "land seismic exploration",
-          "score": 0.7710000276565552
-        },
-        {
-          "id": "https://openalex.org/keywords/ricker-wavelet",
-          "display_name": "Ricker wavelet",
-          "score": 0.7820000052452087
-        },
-        {
-          "id": "https://openalex.org/keywords/rayleigh-waves",
-          "display_name": "Rayleigh waves",
-          "score": 0.6520000100135803
-        },
-        {
-          "id": "https://openalex.org/keywords/synthetic-seismic-data",
-          "display_name": "synthetic seismic data",
-          "score": 0.453000009059906
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C184652730",
-          "wikidata": "https://www.wikidata.org/wiki/Q2357982",
-          "display_name": "Attenuation",
-          "level": 2,
-          "score": 0.7109235525131226
-        },
-        {
-          "id": "https://openalex.org/C205649164",
-          "wikidata": "https://www.wikidata.org/wiki/Q1071",
-          "display_name": "Geography",
-          "level": 0,
-          "score": 0.361223042011261
-        },
-        {
-          "id": "https://openalex.org/C121332964",
-          "wikidata": "https://www.wikidata.org/wiki/Q413",
-          "display_name": "Physics",
-          "level": 0,
-          "score": 0.27862274646759033
-        },
-        {
-          "id": "https://openalex.org/C120665830",
-          "wikidata": "https://www.wikidata.org/wiki/Q14620",
-          "display_name": "Optics",
-          "level": 1,
-          "score": 0.1879694163799286
-        }
-      ],
-      "mesh": [],
-      "locations_count": 3,
-      "locations": [
-        {
-          "id": "pmh:oai:eprints.kfupm.edu.sa:136092",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/1/Master_Thesis_of_Ayman_Al-Lehyani.pdf",
-          "pdf_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/1/Master_Thesis_of_Ayman_Al-Lehyani.pdf",
-          "source": {
-            "id": "https://openalex.org/S4306400607",
-            "display_name": "Research Publication Repository of King Fahd University of Petroleum and Minerals (King Fahd University of Petroleum and Minerals)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I134085113",
-            "host_organization_name": "King Fahd University of Petroleum and Minerals",
-            "host_organization_lineage": [
-              "https://openalex.org/I134085113"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": "Thesis"
-        },
-        {
-          "id": "pmh:oai:generic.eprints.org:136092",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "http://eprints.kfupm.edu.sa/136092/1/Master_Thesis_of_Ayman_Al%2DLehyani.pdf",
-          "pdf_url": "https://eprints.kfupm.edu.sa/136092/1/Master_Thesis_of_Ayman_Al%2DLehyani.pdf",
-          "source": {
-            "id": "https://openalex.org/S4306400607",
-            "display_name": "Research Publication Repository of King Fahd University of Petroleum and Minerals (King Fahd University of Petroleum and Minerals)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I134085113",
-            "host_organization_name": "King Fahd University of Petroleum and Minerals",
-            "host_organization_lineage": [
-              "https://openalex.org/I134085113"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "",
-          "raw_type": "Thesis"
-        },
-        {
-          "id": "mag:2238788930",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/",
-          "pdf_url": null,
-          "source": null,
-          "license": null,
-          "license_id": null,
-          "version": null,
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": null
-        }
-      ],
-      "best_oa_location": {
-        "id": "pmh:oai:eprints.kfupm.edu.sa:136092",
-        "doi": null,
-        "is_oa": true,
-        "landing_page_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/1/Master_Thesis_of_Ayman_Al-Lehyani.pdf",
-        "pdf_url": "https://eprints.kfupm.edu.sa/id/eprint/136092/1/Master_Thesis_of_Ayman_Al-Lehyani.pdf",
-        "source": {
-          "id": "https://openalex.org/S4306400607",
-          "display_name": "Research Publication Repository of King Fahd University of Petroleum and Minerals (King Fahd University of Petroleum and Minerals)",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/I134085113",
-          "host_organization_name": "King Fahd University of Petroleum and Minerals",
-          "host_organization_lineage": [
-            "https://openalex.org/I134085113"
-          ],
-          "host_organization_lineage_names": [],
-          "type": "repository"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": null,
-        "raw_type": "Thesis"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": true,
-        "pdf": true
-      },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W2238788930.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W2238788930.grobid-xml"
-      },
-      "referenced_works_count": 5,
-      "referenced_works": [
-        "https://openalex.org/W1975096369",
-        "https://openalex.org/W1997893789",
-        "https://openalex.org/W2008341810",
-        "https://openalex.org/W2017622980",
-        "https://openalex.org/W2162171712"
-      ],
-      "related_works": [
-        "https://openalex.org/W3128723810",
-        "https://openalex.org/W3026813299",
-        "https://openalex.org/W1582979067",
-        "https://openalex.org/W1647712444",
-        "https://openalex.org/W2318602018",
-        "https://openalex.org/W2041757888",
-        "https://openalex.org/W3014809448",
-        "https://openalex.org/W2561421803",
-        "https://openalex.org/W2289807998",
-        "https://openalex.org/W2537613786"
-      ],
-      "abstract_inverted_index": {
-        "Near-surface": [
-          0
-        ],
-        "diffractors": [
-          1,
-          37,
-          117,
-          175,
-          224
-        ],
-        "are": [
-          2,
-          130
-        ],
-        "one": [
-          3,
-          199
-        ],
-        "of": [
-          4,
-          61,
-          78,
-          98,
-          102,
-          118,
-          154,
-          183,
-          189,
-          205,
-          212,
-          230
-        ],
-        "the": [
-          5,
-          14,
-          20,
-          25,
-          35,
-          51,
-          76,
-          144,
-          177,
-          213,
-          220,
-          227,
-          231
-        ],
-        "problems": [
-          6,
-          218
-        ],
-        "in": [
-          7,
-          126,
-          210
-        ],
-        "land": [
-          8
-        ],
-        "seismic": [
-          9,
-          21,
-          29,
-          41,
-          89,
-          127
-        ],
-        "exploration.": [
-          10
-        ],
-        "They": [
-          11,
-          215
-        ],
-        "can": [
-          12
-        ],
-        "scatter": [
-          13
-        ],
-        "surface": [
-          15,
-          62,
-          119,
-          232
-        ],
-        "wave": [
-          16
-        ],
-        "energy": [
-          17,
-          33,
-          125
-        ],
-        "emanating": [
-          18
-        ],
-        "from": [
-          19,
-          34,
-          75,
-          88,
-          165
-        ],
-        "source": [
-          22
-        ],
-        "and": [
-          23,
-          95,
-          121,
-          140
-        ],
-        "contaminate": [
-          24
-        ],
-        "signal": [
-          26
-        ],
-        "received": [
-          27
-        ],
-        "by": [
-          28,
-          72
-        ],
-        "receivers.": [
-          30,
-          79
-        ],
-        "The": [
-          31,
-          132,
-          157,
-          169,
-          203
-        ],
-        "scattered": [
-          32,
-          71
-        ],
-        "near-surface": [
-          36,
-          116,
-          174,
-          184,
-          191
-        ],
-        "manifests": [
-          38
-        ],
-        "itself": [
-          39
-        ],
-        "on": [
-          40,
-          137,
-          149,
-          162
-        ],
-        "shot": [
-          42,
-          128
-        ],
-        "gathers": [
-          43,
-          129
-        ],
-        "as": [
-          44
-        ],
-        "strong": [
-          45
-        ],
-        "hyperbolic": [
-          46
-        ],
-        "events,": [
-          47
-        ],
-        "called": [
-          48
-        ],
-        "diffractions,": [
-          49
-        ],
-        "masking": [
-          50
-        ],
-        "weak": [
-          52
-        ],
-        "reflected": [
-          53
-        ],
-        "body": [
-          54
-        ],
-        "waves.": [
-          55,
-          100
-        ],
-        "Diffractions": [
-          56
-        ],
-        "present": [
-          57
-        ],
-        "complications": [
-          58
-        ],
-        "to": [
-          59,
-          85,
-          114,
-          201
-        ],
-        "most": [
-          60,
-          211
-        ],
-        "waves": [
-          63,
-          120
-        ],
-        "suppression": [
-          64
-        ],
-        "schemes,": [
-          65
-        ],
-        "especially": [
-          66
-        ],
-        "when": [
-          67,
-          219
-        ],
-        "they": [
-          68
-        ],
-        "have": [
-          69,
-          82,
-          159
-        ],
-        "been": [
-          70,
-          83,
-          160
-        ],
-        "scatterers": [
-          73
-        ],
-        "away": [
-          74
-        ],
-        "line": [
-          77
-        ],
-        "Different": [
-          80
-        ],
-        "methods": [
-          81,
-          104
-        ],
-        "tried": [
-          84
-        ],
-        "eliminate": [
-          86
-        ],
-        "diffractions": [
-          87
-        ],
-        "data": [
-          90,
-          164
-        ],
-        "e.g.,": [
-          91
-        ],
-        "geophone": [
-          92
-        ],
-        "arrays,": [
-          93
-        ],
-        "filtering,": [
-          94
-        ],
-        "inverse": [
-          96
-        ],
-        "scattering": [
-          97
-        ],
-        "Rayleigh": [
-          99
-        ],
-        "Each": [
-          101,
-          186
-        ],
-        "those": [
-          103
-        ],
-        "has": [
-          105,
-          172,
-          180
-        ],
-        "its": [
-          106
-        ],
-        "own": [
-          107
-        ],
-        "limitations.": [
-          108
-        ],
-        "In": [
-          109
-        ],
-        "this": [
-          110
-        ],
-        "thesis": [
-          111
-        ],
-        "processing": [
-          112
-        ],
-        "algorithms": [
-          113,
-          158,
-          207
-        ],
-        "map": [
-          115
-        ],
-        "attenuate": [
-          122
-        ],
-        "their": [
-          123
-        ],
-        "diffracted": [
-          124
-        ],
-        "presented.": [
-          131
-        ],
-        "mapping": [
-          133
-        ],
-        "algorithm": [
-          134,
-          146
-        ],
-        "is": [
-          135,
-          147,
-          225
-        ],
-        "based": [
-          136,
-          148
-        ],
-        "semblance": [
-          138
-        ],
-        "measurement": [
-          139
-        ],
-        "time-offset": [
-          141
-        ],
-        "relation": [
-          142
-        ],
-        "while": [
-          143,
-          176
-        ],
-        "attenuation": [
-          145
-        ],
-        "least": [
-          150
-        ],
-        "mean": [
-          151
-        ],
-        "square": [
-          152
-        ],
-        "best-fit": [
-          153
-        ],
-        "Ricker": [
-          155
-        ],
-        "wavelet.": [
-          156
-        ],
-        "applied": [
-          161
-        ],
-        "synthetic": [
-          163
-        ],
-        "two": [
-          166
-        ],
-        "different": [
-          167
-        ],
-        "models.": [
-          168
-        ],
-        "first": [
-          170
-        ],
-        "model": [
-          171,
-          179
-        ],
-        "three": [
-          173,
-          181,
-          190
-        ],
-        "second": [
-          178
-        ],
-        "clusters": [
-          182
-        ],
-        "diffractors.": [
-          185
-        ],
-        "cluster": [
-          187,
-          200
-        ],
-        "consists": [
-          188
-        ],
-        "diffractors,": [
-          192
-        ],
-        "with": [
-          193
-        ],
-        "distances": [
-          194
-        ],
-        "between": [
-          195,
-          222
-        ],
-        "them": [
-          196
-        ],
-        "varying": [
-          197
-        ],
-        "form": [
-          198
-        ],
-        "another.": [
-          202
-        ],
-        "results": [
-          204
-        ],
-        "both": [
-          206
-        ],
-        "were": [
-          208
-        ],
-        "excellent": [
-          209
-        ],
-        "cases.": [
-          214
-        ],
-        "only": [
-          216
-        ],
-        "had": [
-          217
-        ],
-        "separation": [
-          221
-        ],
-        "individual": [
-          223
-        ],
-        "below": [
-          226
-        ],
-        "expected": [
-          228
-        ],
-        "wavelength": [
-          229
-        ],
-        "wave.": [
-          233
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2238788930",
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "cited_by_count": 11
-        }
-      ],
-      "updated_date": "2026-11-29T10:15:13.290424",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W2070209977",
       "doi": "https://doi.org/10.3997/2214-4609.201402605",
       "title": "Integration of geoelectric and seismic data to characterize the near surface of the Dammam dome, Saudi Arabia",
@@ -7103,8 +7107,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -8032,8 +8036,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 18,
@@ -9407,8 +9411,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7162439439.pdf",

@@ -5,6 +5,7 @@
     "observed_orcids": [],
     "display_name": "Hussain F. Al Ajmi",
     "type": null,
+    "is_claimed": false,
     "raw_author_names": [
       "Al Ajmi, Hussain",
       "H. Al Ajmi",
@@ -408,1201 +409,6 @@
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
-    {
-      "id": "https://openalex.org/W2790764243",
-      "doi": "https://doi.org/10.1007/s00767-017-0388-6",
-      "title": "Hydrogeology of the Umm Er Radhuma Aquifer (Arabian peninsula)",
-      "display_name": "Hydrogeology of the Umm Er Radhuma Aquifer (Arabian peninsula)",
-      "alternate_titles": [
-        "Zur Hydrogeologie des Umm Er Radhuma Aquifers (Arabische Halbinsel)"
-      ],
-      "publication_year": 2018,
-      "publication_date": "2018-02-07",
-      "ids": {
-        "openalex": "https://openalex.org/W2790764243",
-        "doi": "https://doi.org/10.1007/s00767-017-0388-6",
-        "mag": "2790764243"
-      },
-      "language": "no",
-      "primary_location": {
-        "id": "doi:10.1007/s00767-017-0388-6",
-        "doi": "https://doi.org/10.1007/s00767-017-0388-6",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1007/s00767-017-0388-6",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S18466612",
-          "display_name": "Grundwasser",
-          "issn_l": "1430-483X",
-          "issn": [
-            "1430-483X",
-            "1432-1165"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-c",
-            "jufo-1",
-            "norway-1",
-            "poland-40",
-            "russia-white-list-3"
-          ],
-          "host_organization": "https://openalex.org/P4310319900",
-          "host_organization_name": "Springer Science+Business Media",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319900",
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Springer Science+Business Media",
-            "Springer Nature"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Grundwasser",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2790764243"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5008853309",
-            "display_name": "Heiko Dirks",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-5192-1753",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-5192-1753"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Heiko Dirks",
-          "raw_affiliation_strings": [
-            "Dornier Consulting, Abu Dhabi, United Arab Emirates"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0002-5192-1753",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Dornier Consulting, Abu Dhabi, United Arab Emirates",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5047482366",
-            "display_name": "Hussain F. Al Ajmi",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Hussain Al Ajmi",
-          "raw_affiliation_strings": [
-            "Ministry of Water & Electricity, Riyadh, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Ministry of Water & Electricity, Riyadh, Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5007581940",
-            "display_name": "Peter Kienast",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Peter Kienast",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5070429780",
-            "display_name": "Randolf Rausch",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-3635-7821",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-3635-7821"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I31512782",
-              "display_name": "Technische Universität Darmstadt",
-              "ror": "https://ror.org/05n911h24",
-              "country_code": "DE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I31512782"
-              ]
-            }
-          ],
-          "countries": [
-            "DE"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Randolf Rausch",
-          "raw_affiliation_strings": [
-            "TU Darmstadt, Darmstadt, Germany"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "TU Darmstadt, Darmstadt, Germany",
-              "institution_ids": [
-                "https://openalex.org/I31512782"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5008853309"
-      ],
-      "corresponding_institution_ids": [],
-      "apc_list": {
-        "value": 2290,
-        "currency": "USD",
-        "value_usd": 2290
-      },
-      "apc_paid": null,
-      "fwci": 0.9355,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 37,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.68613714,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 87,
-        "max": 99
-      },
-      "biblio": {
-        "volume": "23",
-        "issue": "1",
-        "first_page": "5",
-        "last_page": "15"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T12083",
-        "display_name": "Karst Systems and Hydrogeology",
-        "score": 0.9970999956130981,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T12083",
-          "display_name": "Karst Systems and Hydrogeology",
-          "score": 0.9970999956130981,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10398",
-          "display_name": "Groundwater and Isotope Geochemistry",
-          "score": 0.002300000051036477,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10894",
-          "display_name": "Groundwater flow and contamination studies",
-          "score": 0.00009999999747378752,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2305",
-            "display_name": "Environmental Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/karst-aquifers",
-          "display_name": "karst aquifers",
-          "score": 0.7789999842643738
-        },
-        {
-          "id": "https://openalex.org/keywords/limestone-aquifer",
-          "display_name": "limestone aquifer",
-          "score": 0.7639999985694885
-        },
-        {
-          "id": "https://openalex.org/keywords/groundwater-recharge",
-          "display_name": "groundwater recharge",
-          "score": 0.7250000238418579
-        },
-        {
-          "id": "https://openalex.org/keywords/groundwater-depletion",
-          "display_name": "groundwater depletion",
-          "score": 0.6340000033378601
-        },
-        {
-          "id": "https://openalex.org/keywords/quaternary-climate-change",
-          "display_name": "Quaternary climate change",
-          "score": 0.7390000224113464
-        },
-        {
-          "id": "https://openalex.org/keywords/sea-level-change",
-          "display_name": "sea-level change",
-          "score": 0.8489999771118164
-        },
-        {
-          "id": "https://openalex.org/keywords/water-chemistry",
-          "display_name": "water chemistry",
-          "score": 0.5830000042915344
-        },
-        {
-          "id": "https://openalex.org/keywords/hydraulic-properties",
-          "display_name": "hydraulic properties",
-          "score": 0.48500001430511475
-        },
-        {
-          "id": "https://openalex.org/keywords/arabian-peninsula",
-          "display_name": "Arabian Peninsula",
-          "score": 0.9470000267028809
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C75622301",
-          "wikidata": "https://www.wikidata.org/wiki/Q208791",
-          "display_name": "Aquifer",
-          "level": 3,
-          "score": 0.9364289045333862
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.7831944227218628
-        },
-        {
-          "id": "https://openalex.org/C174091901",
-          "wikidata": "https://www.wikidata.org/wiki/Q2670986",
-          "display_name": "Groundwater recharge",
-          "level": 4,
-          "score": 0.6862772107124329
-        },
-        {
-          "id": "https://openalex.org/C123588078",
-          "wikidata": "https://www.wikidata.org/wiki/Q34763",
-          "display_name": "Peninsula",
-          "level": 2,
-          "score": 0.6012282371520996
-        },
-        {
-          "id": "https://openalex.org/C2776608160",
-          "wikidata": "https://www.wikidata.org/wiki/Q4785462",
-          "display_name": "Natural (archaeology)",
-          "level": 2,
-          "score": 0.5964930653572083
-        },
-        {
-          "id": "https://openalex.org/C33556824",
-          "wikidata": "https://www.wikidata.org/wiki/Q179509",
-          "display_name": "Hydrogeology",
-          "level": 2,
-          "score": 0.5857834815979004
-        },
-        {
-          "id": "https://openalex.org/C160464908",
-          "wikidata": "https://www.wikidata.org/wiki/Q26185",
-          "display_name": "Quaternary",
-          "level": 2,
-          "score": 0.5700976252555847
-        },
-        {
-          "id": "https://openalex.org/C76886044",
-          "wikidata": "https://www.wikidata.org/wiki/Q2883300",
-          "display_name": "Hydrology (agriculture)",
-          "level": 2,
-          "score": 0.5019965171813965
-        },
-        {
-          "id": "https://openalex.org/C76177295",
-          "wikidata": "https://www.wikidata.org/wiki/Q161598",
-          "display_name": "Groundwater",
-          "level": 2,
-          "score": 0.43776482343673706
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.397818922996521
-        },
-        {
-          "id": "https://openalex.org/C114793014",
-          "wikidata": "https://www.wikidata.org/wiki/Q52109",
-          "display_name": "Geomorphology",
-          "level": 1,
-          "score": 0.33775967359542847
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.2763456106185913
-        },
-        {
-          "id": "https://openalex.org/C166957645",
-          "wikidata": "https://www.wikidata.org/wiki/Q23498",
-          "display_name": "Archaeology",
-          "level": 1,
-          "score": 0.15079528093338013
-        },
-        {
-          "id": "https://openalex.org/C205649164",
-          "wikidata": "https://www.wikidata.org/wiki/Q1071",
-          "display_name": "Geography",
-          "level": 0,
-          "score": 0.09944614768028259
-        },
-        {
-          "id": "https://openalex.org/C187320778",
-          "wikidata": "https://www.wikidata.org/wiki/Q1349130",
-          "display_name": "Geotechnical engineering",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 2,
-      "locations": [
-        {
-          "id": "doi:10.1007/s00767-017-0388-6",
-          "doi": "https://doi.org/10.1007/s00767-017-0388-6",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1007/s00767-017-0388-6",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S18466612",
-            "display_name": "Grundwasser",
-            "issn_l": "1430-483X",
-            "issn": [
-              "1430-483X",
-              "1432-1165"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-c",
-              "jufo-1",
-              "norway-1",
-              "poland-40",
-              "russia-white-list-3"
-            ],
-            "host_organization": "https://openalex.org/P4310319900",
-            "host_organization_name": "Springer Science+Business Media",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310319900",
-              "https://openalex.org/P4310319965"
-            ],
-            "host_organization_lineage_names": [
-              "Springer Science+Business Media",
-              "Springer Nature"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Grundwasser",
-          "raw_type": "journal-article"
-        },
-        {
-          "id": "pmh:oai:digitalcommons.usf.edu:kip_articles-7875",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://digitalcommons.usf.edu/kip_articles/6875",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4377196272",
-            "display_name": "Digital Commons - University of South Florida (University of South Florida)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I2613432",
-            "host_organization_name": "University of South Florida",
-            "host_organization_lineage": [
-              "https://openalex.org/I2613432"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "KIP Articles",
-          "raw_type": "text"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 16,
-      "referenced_works": [
-        "https://openalex.org/W195523536",
-        "https://openalex.org/W203584942",
-        "https://openalex.org/W649820064",
-        "https://openalex.org/W1467821615",
-        "https://openalex.org/W1575680728",
-        "https://openalex.org/W1892752429",
-        "https://openalex.org/W1970121189",
-        "https://openalex.org/W2102570291",
-        "https://openalex.org/W2143558021",
-        "https://openalex.org/W2183796025",
-        "https://openalex.org/W2589202187",
-        "https://openalex.org/W2754859214",
-        "https://openalex.org/W2898659379",
-        "https://openalex.org/W3149077640",
-        "https://openalex.org/W4249886930",
-        "https://openalex.org/W7024690604"
-      ],
-      "related_works": [
-        "https://openalex.org/W1970121189",
-        "https://openalex.org/W2184091819",
-        "https://openalex.org/W6960357519",
-        "https://openalex.org/W2171934692",
-        "https://openalex.org/W3159964394",
-        "https://openalex.org/W1509156530",
-        "https://openalex.org/W2067134871",
-        "https://openalex.org/W4205883122",
-        "https://openalex.org/W2993051564",
-        "https://openalex.org/W2050602178"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2790764243",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 8
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 12
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2018-03-29T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2063118675",
-      "doi": "https://doi.org/10.1007/s12517-013-0918-1",
-      "title": "The scarp lands of Saudi Arabia",
-      "display_name": "The scarp lands of Saudi Arabia",
-      "alternate_titles": [],
-      "publication_year": 2013,
-      "publication_date": "2013-03-26",
-      "ids": {
-        "openalex": "https://openalex.org/W2063118675",
-        "doi": "https://doi.org/10.1007/s12517-013-0918-1",
-        "mag": "2063118675"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1007/s12517-013-0918-1",
-        "doi": "https://doi.org/10.1007/s12517-013-0918-1",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1007/s12517-013-0918-1",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S38407038",
-          "display_name": "Arabian Journal of Geosciences",
-          "issn_l": "1866-7511",
-          "issn": [
-            "1866-7511",
-            "1866-7538"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "poland-20",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310319900",
-          "host_organization_name": "Springer Science+Business Media",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319900",
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Springer Science+Business Media",
-            "Springer Nature"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Arabian Journal of Geosciences",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2063118675"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5070429780",
-            "display_name": "Randolf Rausch",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-3635-7821",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-3635-7821"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Randolf Rausch",
-          "raw_affiliation_strings": [
-            "GIZ International Services, P.O. Box 2730, Riyadh, 11461, Kingdom of Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "GIZ International Services, P.O. Box 2730, Riyadh, 11461, Kingdom of Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5103155003",
-            "display_name": "Théo Simon",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-0750-1313",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-0750-1313"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I100066346",
-              "display_name": "University of Stuttgart",
-              "ror": "https://ror.org/04vnq7t77",
-              "country_code": "DE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I100066346"
-              ]
-            }
-          ],
-          "countries": [
-            "DE"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Theo Simon",
-          "raw_affiliation_strings": [
-            "Universität Stuttgart, Institut für Planetologie, Herdweg 51, 70174, Stuttgart, Germany"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Universität Stuttgart, Institut für Planetologie, Herdweg 51, 70174, Stuttgart, Germany",
-              "institution_ids": [
-                "https://openalex.org/I100066346"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5047482366",
-            "display_name": "Hussain F. Al Ajmi",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Hussain Al Ajmi",
-          "raw_affiliation_strings": [
-            "Ministry of Water and Electricity, Riyadh, Kingdom of Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Ministry of Water and Electricity, Riyadh, Kingdom of Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5008853309",
-            "display_name": "Heiko Dirks",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-5192-1753",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-5192-1753"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Heiko Dirks",
-          "raw_affiliation_strings": [
-            "Dornier Consulting, P.O. Box 2730, Riyadh, 11461, Kingdom of Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Dornier Consulting, P.O. Box 2730, Riyadh, 11461, Kingdom of Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5070429780"
-      ],
-      "corresponding_institution_ids": [],
-      "apc_list": {
-        "value": 3090,
-        "currency": "USD",
-        "value_usd": 3090
-      },
-      "apc_paid": null,
-      "fwci": 1.6027,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 26,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.7939008,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 87,
-        "max": 99
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10965",
-        "display_name": "Geological formations and processes",
-        "score": 0.7856000065803528,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.7856000065803528,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T12577",
-          "display_name": "Geography and Environmental Studies",
-          "score": 0.07599999755620956,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2312",
-            "display_name": "Water Science and Technology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13177",
-          "display_name": "Geological and Geophysical Studies",
-          "score": 0.05180000141263008,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/escarpment",
-          "display_name": "escarpment",
-          "score": 0.8920000195503235
-        },
-        {
-          "id": "https://openalex.org/keywords/late-miocene",
-          "display_name": "Late Miocene",
-          "score": 0.7080000042915344
-        },
-        {
-          "id": "https://openalex.org/keywords/early-quaternary",
-          "display_name": "early Quaternary",
-          "score": 0.9679999947547913
-        },
-        {
-          "id": "https://openalex.org/keywords/fluvial-processes",
-          "display_name": "fluvial processes",
-          "score": 0.7279999852180481
-        },
-        {
-          "id": "https://openalex.org/keywords/eolian-sedimentation",
-          "display_name": "eolian sedimentation",
-          "score": 0.9589999914169312
-        },
-        {
-          "id": "https://openalex.org/keywords/tectonics",
-          "display_name": "tectonics",
-          "score": 0.8510000109672546
-        },
-        {
-          "id": "https://openalex.org/keywords/climate",
-          "display_name": "climate",
-          "score": 0.8209999799728394
-        },
-        {
-          "id": "https://openalex.org/keywords/morphogenesis",
-          "display_name": "morphogenesis",
-          "score": 0.8920000195503235
-        },
-        {
-          "id": "https://openalex.org/keywords/central-saudi-arabia",
-          "display_name": "central Saudi Arabia",
-          "score": 0.7879999876022339
-        },
-        {
-          "id": "https://openalex.org/keywords/rock-types",
-          "display_name": "rock types",
-          "score": 0.8709999918937683
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C179226041",
-          "wikidata": "https://www.wikidata.org/wiki/Q1174791",
-          "display_name": "Escarpment",
-          "level": 2,
-          "score": 0.9947100877761841
-        },
-        {
-          "id": "https://openalex.org/C114679195",
-          "wikidata": "https://www.wikidata.org/wiki/Q475080",
-          "display_name": "Fault scarp",
-          "level": 3,
-          "score": 0.8794967532157898
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8024645447731018
-        },
-        {
-          "id": "https://openalex.org/C112959462",
-          "wikidata": "https://www.wikidata.org/wiki/Q1434465",
-          "display_name": "Fluvial",
-          "level": 3,
-          "score": 0.58077073097229
-        },
-        {
-          "id": "https://openalex.org/C160464908",
-          "wikidata": "https://www.wikidata.org/wiki/Q26185",
-          "display_name": "Quaternary",
-          "level": 2,
-          "score": 0.5103313326835632
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.48907381296157837
-        },
-        {
-          "id": "https://openalex.org/C77928131",
-          "wikidata": "https://www.wikidata.org/wiki/Q193343",
-          "display_name": "Tectonics",
-          "level": 2,
-          "score": 0.48532313108444214
-        },
-        {
-          "id": "https://openalex.org/C114793014",
-          "wikidata": "https://www.wikidata.org/wiki/Q52109",
-          "display_name": "Geomorphology",
-          "level": 1,
-          "score": 0.4716357886791229
-        },
-        {
-          "id": "https://openalex.org/C180093795",
-          "wikidata": "https://www.wikidata.org/wiki/Q215839",
-          "display_name": "Aeolian processes",
-          "level": 2,
-          "score": 0.45073288679122925
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.4229419231414795
-        },
-        {
-          "id": "https://openalex.org/C166957645",
-          "wikidata": "https://www.wikidata.org/wiki/Q23498",
-          "display_name": "Archaeology",
-          "level": 1,
-          "score": 0.3529360592365265
-        },
-        {
-          "id": "https://openalex.org/C205649164",
-          "wikidata": "https://www.wikidata.org/wiki/Q1071",
-          "display_name": "Geography",
-          "level": 0,
-          "score": 0.16596609354019165
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1007/s12517-013-0918-1",
-          "doi": "https://doi.org/10.1007/s12517-013-0918-1",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1007/s12517-013-0918-1",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S38407038",
-            "display_name": "Arabian Journal of Geosciences",
-            "issn_l": "1866-7511",
-            "issn": [
-              "1866-7511",
-              "1866-7538"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "cwts-core",
-              "poland-20",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310319900",
-            "host_organization_name": "Springer Science+Business Media",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310319900",
-              "https://openalex.org/P4310319965"
-            ],
-            "host_organization_lineage_names": [
-              "Springer Science+Business Media",
-              "Springer Nature"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Arabian Journal of Geosciences",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 6,
-      "referenced_works": [
-        "https://openalex.org/W195523536",
-        "https://openalex.org/W413578628",
-        "https://openalex.org/W650514499",
-        "https://openalex.org/W1581625917",
-        "https://openalex.org/W2939888277",
-        "https://openalex.org/W3126698714"
-      ],
-      "related_works": [
-        "https://openalex.org/W3118450872",
-        "https://openalex.org/W2056944196",
-        "https://openalex.org/W3034823049",
-        "https://openalex.org/W2562574445",
-        "https://openalex.org/W3200000910",
-        "https://openalex.org/W7125382319",
-        "https://openalex.org/W2757732133",
-        "https://openalex.org/W2181947219",
-        "https://openalex.org/W2000389944",
-        "https://openalex.org/W4406795457"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2063118675",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 7
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 5
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2016-06-24T00:00:00"
-    },
     {
       "id": "https://openalex.org/W4407918264",
       "doi": "https://doi.org/10.3390/rs17050766",
@@ -2084,19 +890,19 @@
         "currency": "EUR",
         "value_usd": 772
       },
-      "fwci": 2.4547,
+      "fwci": 2.4438,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88140912,
+        "value": 0.8807296,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 95,
-        "max": 99
+        "min": 96,
+        "max": 97
       },
       "biblio": {
         "volume": "17",
@@ -2441,9 +1247,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.965499997138977,
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -3238,6 +2044,629 @@
       "created_date": "2025-02-26T00:00:00"
     },
     {
+      "id": "https://openalex.org/W2790764243",
+      "doi": "https://doi.org/10.1007/s00767-017-0388-6",
+      "title": "Hydrogeology of the Umm Er Radhuma Aquifer (Arabian peninsula)",
+      "display_name": "Hydrogeology of the Umm Er Radhuma Aquifer (Arabian peninsula)",
+      "alternate_titles": [
+        "Zur Hydrogeologie des Umm Er Radhuma Aquifers (Arabische Halbinsel)"
+      ],
+      "publication_year": 2018,
+      "publication_date": "2018-02-07",
+      "ids": {
+        "openalex": "https://openalex.org/W2790764243",
+        "doi": "https://doi.org/10.1007/s00767-017-0388-6",
+        "mag": "2790764243"
+      },
+      "language": "no",
+      "primary_location": {
+        "id": "doi:10.1007/s00767-017-0388-6",
+        "doi": "https://doi.org/10.1007/s00767-017-0388-6",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/s00767-017-0388-6",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S18466612",
+          "display_name": "Grundwasser",
+          "issn_l": "1430-483X",
+          "issn": [
+            "1430-483X",
+            "1432-1165"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-40",
+            "russia-white-list-3"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Grundwasser",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2790764243"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5008853309",
+            "display_name": "Heiko Dirks",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5192-1753",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5192-1753"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Heiko Dirks",
+          "raw_affiliation_strings": [
+            "Dornier Consulting, Abu Dhabi, United Arab Emirates"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-5192-1753",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Dornier Consulting, Abu Dhabi, United Arab Emirates",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5047482366",
+            "display_name": "Hussain F. Al Ajmi",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hussain Al Ajmi",
+          "raw_affiliation_strings": [
+            "Ministry of Water & Electricity, Riyadh, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Ministry of Water & Electricity, Riyadh, Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5007581940",
+            "display_name": "Peter Kienast",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Peter Kienast",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5070429780",
+            "display_name": "Randolf Rausch",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3635-7821",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3635-7821"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I31512782",
+              "display_name": "Technische Universität Darmstadt",
+              "ror": "https://ror.org/05n911h24",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I31512782"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Randolf Rausch",
+          "raw_affiliation_strings": [
+            "TU Darmstadt, Darmstadt, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "TU Darmstadt, Darmstadt, Germany",
+              "institution_ids": [
+                "https://openalex.org/I31512782"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5008853309"
+      ],
+      "corresponding_institution_ids": [],
+      "apc_list": {
+        "value": 2290,
+        "currency": "USD",
+        "value_usd": 2290
+      },
+      "apc_paid": null,
+      "fwci": 0.9322,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 37,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.6853618,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 92,
+        "max": 93
+      },
+      "biblio": {
+        "volume": "23",
+        "issue": "1",
+        "first_page": "5",
+        "last_page": "15"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T12083",
+        "display_name": "Karst Systems and Hydrogeology",
+        "score": 0.9970999956130981,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1904",
+          "display_name": "Earth-Surface Processes"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T12083",
+          "display_name": "Karst Systems and Hydrogeology",
+          "score": 0.9970999956130981,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10398",
+          "display_name": "Groundwater and Isotope Geochemistry",
+          "score": 0.002300000051036477,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10894",
+          "display_name": "Groundwater flow and contamination studies",
+          "score": 0.00009999999747378752,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2305",
+            "display_name": "Environmental Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/karst-aquifers",
+          "display_name": "karst aquifers",
+          "score": 0.7789999842643738
+        },
+        {
+          "id": "https://openalex.org/keywords/limestone-aquifer",
+          "display_name": "limestone aquifer",
+          "score": 0.7639999985694885
+        },
+        {
+          "id": "https://openalex.org/keywords/groundwater-recharge",
+          "display_name": "groundwater recharge",
+          "score": 0.7250000238418579
+        },
+        {
+          "id": "https://openalex.org/keywords/groundwater-depletion",
+          "display_name": "groundwater depletion",
+          "score": 0.6340000033378601
+        },
+        {
+          "id": "https://openalex.org/keywords/quaternary-climate-change",
+          "display_name": "Quaternary climate change",
+          "score": 0.7390000224113464
+        },
+        {
+          "id": "https://openalex.org/keywords/sea-level-change",
+          "display_name": "sea-level change",
+          "score": 0.8489999771118164
+        },
+        {
+          "id": "https://openalex.org/keywords/water-chemistry",
+          "display_name": "water chemistry",
+          "score": 0.5830000042915344
+        },
+        {
+          "id": "https://openalex.org/keywords/hydraulic-properties",
+          "display_name": "hydraulic properties",
+          "score": 0.48500001430511475
+        },
+        {
+          "id": "https://openalex.org/keywords/arabian-peninsula",
+          "display_name": "Arabian Peninsula",
+          "score": 0.9470000267028809
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C75622301",
+          "wikidata": "https://www.wikidata.org/wiki/Q208791",
+          "display_name": "Aquifer",
+          "level": 3,
+          "score": 0.9364289045333862
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.7831944227218628
+        },
+        {
+          "id": "https://openalex.org/C174091901",
+          "wikidata": "https://www.wikidata.org/wiki/Q2670986",
+          "display_name": "Groundwater recharge",
+          "level": 4,
+          "score": 0.6862772107124329
+        },
+        {
+          "id": "https://openalex.org/C123588078",
+          "wikidata": "https://www.wikidata.org/wiki/Q34763",
+          "display_name": "Peninsula",
+          "level": 2,
+          "score": 0.6012282371520996
+        },
+        {
+          "id": "https://openalex.org/C2776608160",
+          "wikidata": "https://www.wikidata.org/wiki/Q4785462",
+          "display_name": "Natural (archaeology)",
+          "level": 2,
+          "score": 0.5964930653572083
+        },
+        {
+          "id": "https://openalex.org/C33556824",
+          "wikidata": "https://www.wikidata.org/wiki/Q179509",
+          "display_name": "Hydrogeology",
+          "level": 2,
+          "score": 0.5857834815979004
+        },
+        {
+          "id": "https://openalex.org/C160464908",
+          "wikidata": "https://www.wikidata.org/wiki/Q26185",
+          "display_name": "Quaternary",
+          "level": 2,
+          "score": 0.5700976252555847
+        },
+        {
+          "id": "https://openalex.org/C76886044",
+          "wikidata": "https://www.wikidata.org/wiki/Q2883300",
+          "display_name": "Hydrology (agriculture)",
+          "level": 2,
+          "score": 0.5019965171813965
+        },
+        {
+          "id": "https://openalex.org/C76177295",
+          "wikidata": "https://www.wikidata.org/wiki/Q161598",
+          "display_name": "Groundwater",
+          "level": 2,
+          "score": 0.43776482343673706
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.397818922996521
+        },
+        {
+          "id": "https://openalex.org/C114793014",
+          "wikidata": "https://www.wikidata.org/wiki/Q52109",
+          "display_name": "Geomorphology",
+          "level": 1,
+          "score": 0.33775967359542847
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.2763456106185913
+        },
+        {
+          "id": "https://openalex.org/C166957645",
+          "wikidata": "https://www.wikidata.org/wiki/Q23498",
+          "display_name": "Archaeology",
+          "level": 1,
+          "score": 0.15079528093338013
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.09944614768028259
+        },
+        {
+          "id": "https://openalex.org/C187320778",
+          "wikidata": "https://www.wikidata.org/wiki/Q1349130",
+          "display_name": "Geotechnical engineering",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.1007/s00767-017-0388-6",
+          "doi": "https://doi.org/10.1007/s00767-017-0388-6",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/s00767-017-0388-6",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S18466612",
+            "display_name": "Grundwasser",
+            "issn_l": "1430-483X",
+            "issn": [
+              "1430-483X",
+              "1432-1165"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-c",
+              "jufo-1",
+              "norway-1",
+              "poland-40",
+              "russia-white-list-3"
+            ],
+            "host_organization": "https://openalex.org/P4310319900",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319900",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Science+Business Media",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Grundwasser",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:digitalcommons.usf.edu:kip_articles-7875",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://digitalcommons.usf.edu/kip_articles/6875",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4377196272",
+            "display_name": "Digital Commons - University of South Florida (University of South Florida)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I2613432",
+            "host_organization_name": "University of South Florida",
+            "host_organization_lineage": [
+              "https://openalex.org/I2613432"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "KIP Articles",
+          "raw_type": "text"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "score": 0.5351999998092651,
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 16,
+      "referenced_works": [
+        "https://openalex.org/W195523536",
+        "https://openalex.org/W203584942",
+        "https://openalex.org/W649820064",
+        "https://openalex.org/W1467821615",
+        "https://openalex.org/W1575680728",
+        "https://openalex.org/W1892752429",
+        "https://openalex.org/W1970121189",
+        "https://openalex.org/W2102570291",
+        "https://openalex.org/W2143558021",
+        "https://openalex.org/W2183796025",
+        "https://openalex.org/W2589202187",
+        "https://openalex.org/W2754859214",
+        "https://openalex.org/W2898659379",
+        "https://openalex.org/W3149077640",
+        "https://openalex.org/W4249886930",
+        "https://openalex.org/W7024690604"
+      ],
+      "related_works": [
+        "https://openalex.org/W1970121189",
+        "https://openalex.org/W2184091819",
+        "https://openalex.org/W6960357519",
+        "https://openalex.org/W2171934692",
+        "https://openalex.org/W3159964394",
+        "https://openalex.org/W1509156530",
+        "https://openalex.org/W2067134871",
+        "https://openalex.org/W4205883122",
+        "https://openalex.org/W2993051564",
+        "https://openalex.org/W2050602178"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2790764243",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 12
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2018-03-29T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W1925721664",
       "doi": "https://doi.org/10.1007/s10040-010-0609-x",
       "title": "Fracture flow modelling based on satellite images of the Wajid Sandstone, Saudi Arabia",
@@ -3563,19 +2992,19 @@
         "value_usd": 2390
       },
       "apc_paid": null,
-      "fwci": 1.7137,
+      "fwci": 1.7039,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 29,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82968353,
+        "value": 0.82948612,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 87,
-        "max": 98
+        "min": 89,
+        "max": 90
       },
       "biblio": {
         "volume": "18",
@@ -4033,6 +3462,578 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
+      "id": "https://openalex.org/W2063118675",
+      "doi": "https://doi.org/10.1007/s12517-013-0918-1",
+      "title": "The scarp lands of Saudi Arabia",
+      "display_name": "The scarp lands of Saudi Arabia",
+      "alternate_titles": [],
+      "publication_year": 2013,
+      "publication_date": "2013-03-26",
+      "ids": {
+        "openalex": "https://openalex.org/W2063118675",
+        "doi": "https://doi.org/10.1007/s12517-013-0918-1",
+        "mag": "2063118675"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1007/s12517-013-0918-1",
+        "doi": "https://doi.org/10.1007/s12517-013-0918-1",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/s12517-013-0918-1",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S38407038",
+          "display_name": "Arabian Journal of Geosciences",
+          "issn_l": "1866-7511",
+          "issn": [
+            "1866-7511",
+            "1866-7538"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "poland-20",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Arabian Journal of Geosciences",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2063118675"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5070429780",
+            "display_name": "Randolf Rausch",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3635-7821",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3635-7821"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Randolf Rausch",
+          "raw_affiliation_strings": [
+            "GIZ International Services, P.O. Box 2730, Riyadh, 11461, Kingdom of Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "GIZ International Services, P.O. Box 2730, Riyadh, 11461, Kingdom of Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5103155003",
+            "display_name": "Théo Simon",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0750-1313",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0750-1313"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I100066346",
+              "display_name": "University of Stuttgart",
+              "ror": "https://ror.org/04vnq7t77",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I100066346"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Theo Simon",
+          "raw_affiliation_strings": [
+            "Universität Stuttgart, Institut für Planetologie, Herdweg 51, 70174, Stuttgart, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universität Stuttgart, Institut für Planetologie, Herdweg 51, 70174, Stuttgart, Germany",
+              "institution_ids": [
+                "https://openalex.org/I100066346"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5047482366",
+            "display_name": "Hussain F. Al Ajmi",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hussain Al Ajmi",
+          "raw_affiliation_strings": [
+            "Ministry of Water and Electricity, Riyadh, Kingdom of Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Ministry of Water and Electricity, Riyadh, Kingdom of Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5008853309",
+            "display_name": "Heiko Dirks",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5192-1753",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5192-1753"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Heiko Dirks",
+          "raw_affiliation_strings": [
+            "Dornier Consulting, P.O. Box 2730, Riyadh, 11461, Kingdom of Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Dornier Consulting, P.O. Box 2730, Riyadh, 11461, Kingdom of Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5070429780"
+      ],
+      "corresponding_institution_ids": [],
+      "apc_list": {
+        "value": 3090,
+        "currency": "USD",
+        "value_usd": 3090
+      },
+      "apc_paid": null,
+      "fwci": 1.5944,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 26,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.79308034,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 89,
+        "max": 90
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10965",
+        "display_name": "Geological formations and processes",
+        "score": 0.7856000065803528,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1904",
+          "display_name": "Earth-Surface Processes"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.7856000065803528,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12577",
+          "display_name": "Geography and Environmental Studies",
+          "score": 0.07599999755620956,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2312",
+            "display_name": "Water Science and Technology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13177",
+          "display_name": "Geological and Geophysical Studies",
+          "score": 0.05180000141263008,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/escarpment",
+          "display_name": "escarpment",
+          "score": 0.8920000195503235
+        },
+        {
+          "id": "https://openalex.org/keywords/late-miocene",
+          "display_name": "Late Miocene",
+          "score": 0.7080000042915344
+        },
+        {
+          "id": "https://openalex.org/keywords/early-quaternary",
+          "display_name": "early Quaternary",
+          "score": 0.9679999947547913
+        },
+        {
+          "id": "https://openalex.org/keywords/fluvial-processes",
+          "display_name": "fluvial processes",
+          "score": 0.7279999852180481
+        },
+        {
+          "id": "https://openalex.org/keywords/eolian-sedimentation",
+          "display_name": "eolian sedimentation",
+          "score": 0.9589999914169312
+        },
+        {
+          "id": "https://openalex.org/keywords/tectonics",
+          "display_name": "tectonics",
+          "score": 0.8510000109672546
+        },
+        {
+          "id": "https://openalex.org/keywords/climate",
+          "display_name": "climate",
+          "score": 0.8209999799728394
+        },
+        {
+          "id": "https://openalex.org/keywords/morphogenesis",
+          "display_name": "morphogenesis",
+          "score": 0.8920000195503235
+        },
+        {
+          "id": "https://openalex.org/keywords/central-saudi-arabia",
+          "display_name": "central Saudi Arabia",
+          "score": 0.7879999876022339
+        },
+        {
+          "id": "https://openalex.org/keywords/rock-types",
+          "display_name": "rock types",
+          "score": 0.8709999918937683
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C179226041",
+          "wikidata": "https://www.wikidata.org/wiki/Q1174791",
+          "display_name": "Escarpment",
+          "level": 2,
+          "score": 0.9947100877761841
+        },
+        {
+          "id": "https://openalex.org/C114679195",
+          "wikidata": "https://www.wikidata.org/wiki/Q475080",
+          "display_name": "Fault scarp",
+          "level": 3,
+          "score": 0.8794967532157898
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8024645447731018
+        },
+        {
+          "id": "https://openalex.org/C112959462",
+          "wikidata": "https://www.wikidata.org/wiki/Q1434465",
+          "display_name": "Fluvial",
+          "level": 3,
+          "score": 0.58077073097229
+        },
+        {
+          "id": "https://openalex.org/C160464908",
+          "wikidata": "https://www.wikidata.org/wiki/Q26185",
+          "display_name": "Quaternary",
+          "level": 2,
+          "score": 0.5103313326835632
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.48907381296157837
+        },
+        {
+          "id": "https://openalex.org/C77928131",
+          "wikidata": "https://www.wikidata.org/wiki/Q193343",
+          "display_name": "Tectonics",
+          "level": 2,
+          "score": 0.48532313108444214
+        },
+        {
+          "id": "https://openalex.org/C114793014",
+          "wikidata": "https://www.wikidata.org/wiki/Q52109",
+          "display_name": "Geomorphology",
+          "level": 1,
+          "score": 0.4716357886791229
+        },
+        {
+          "id": "https://openalex.org/C180093795",
+          "wikidata": "https://www.wikidata.org/wiki/Q215839",
+          "display_name": "Aeolian processes",
+          "level": 2,
+          "score": 0.45073288679122925
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.4229419231414795
+        },
+        {
+          "id": "https://openalex.org/C166957645",
+          "wikidata": "https://www.wikidata.org/wiki/Q23498",
+          "display_name": "Archaeology",
+          "level": 1,
+          "score": 0.3529360592365265
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.16596609354019165
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1007/s12517-013-0918-1",
+          "doi": "https://doi.org/10.1007/s12517-013-0918-1",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/s12517-013-0918-1",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S38407038",
+            "display_name": "Arabian Journal of Geosciences",
+            "issn_l": "1866-7511",
+            "issn": [
+              "1866-7511",
+              "1866-7538"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "poland-20",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310319900",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319900",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Science+Business Media",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Arabian Journal of Geosciences",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 6,
+      "referenced_works": [
+        "https://openalex.org/W195523536",
+        "https://openalex.org/W413578628",
+        "https://openalex.org/W650514499",
+        "https://openalex.org/W1581625917",
+        "https://openalex.org/W2939888277",
+        "https://openalex.org/W3126698714"
+      ],
+      "related_works": [
+        "https://openalex.org/W3118450872",
+        "https://openalex.org/W2056944196",
+        "https://openalex.org/W3034823049",
+        "https://openalex.org/W2562574445",
+        "https://openalex.org/W3200000910",
+        "https://openalex.org/W7125382319",
+        "https://openalex.org/W2757732133",
+        "https://openalex.org/W2181947219",
+        "https://openalex.org/W2000389944",
+        "https://openalex.org/W4406795457"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2063118675",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W1661310403",
       "doi": "https://doi.org/10.1007/s00767-014-0258-4",
       "title": "Matrix versus fracture permeability in a regional sandstone aquifer (Wajid sandstone, SW Saudi Arabia)",
@@ -4467,19 +4468,19 @@
         "value_usd": 2290
       },
       "apc_paid": null,
-      "fwci": 1.3006,
+      "fwci": 1.2946,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 17,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7700818,
+        "value": 0.76910168,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 87,
-        "max": 97
+        "min": 86,
+        "max": 87
       },
       "biblio": {
         "volume": "19",
@@ -4869,1325 +4870,6 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
-      "id": "https://openalex.org/W3165704357",
-      "doi": "https://doi.org/10.2118/202117-ms",
-      "title": "Unlocking Oman's Tight Gas Potential using State-of-the-Art Underbalanced Coiled Tubing Drilling Technologies",
-      "display_name": "Unlocking Oman's Tight Gas Potential using State-of-the-Art Underbalanced Coiled Tubing Drilling Technologies",
-      "alternate_titles": [],
-      "publication_year": 2021,
-      "publication_date": "2021-05-25",
-      "ids": {
-        "openalex": "https://openalex.org/W3165704357",
-        "doi": "https://doi.org/10.2118/202117-ms",
-        "mag": "3165704357"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.2118/202117-ms",
-        "doi": "https://doi.org/10.2118/202117-ms",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.2118/202117-ms",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306530656",
-          "display_name": "SPE/IADC Middle East Drilling Technology Conference and Exhibition",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
-          "type": "conference"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "SPE/IADC Middle East Drilling Technology Conference and Exhibition",
-        "raw_type": "proceedings-article"
-      },
-      "parent_works": [
-        {
-          "id": "https://openalex.org/W7240125297",
-          "display_name": "SPE/IADC Middle East Drilling Technology Conference and Exhibition 2020",
-          "relationship": "volume",
-          "link_type": "volume"
-        }
-      ],
-      "lineage": [
-        "https://openalex.org/W3165704357",
-        "https://openalex.org/W7240125297"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "conference-paper",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5004057272",
-            "display_name": "Stephen Lynn",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I257179599",
-              "display_name": "Baker Hughes (United States)",
-              "ror": "https://ror.org/05ts6js78",
-              "country_code": "US",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I257179599"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Stephen Lynn",
-          "raw_affiliation_strings": [
-            "Baker Hughes"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Baker Hughes",
-              "institution_ids": [
-                "https://openalex.org/I257179599"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5023825696",
-            "display_name": "Sumith Manoharan",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I257179599",
-              "display_name": "Baker Hughes (United States)",
-              "ror": "https://ror.org/05ts6js78",
-              "country_code": "US",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I257179599"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Sumith Manoharan",
-          "raw_affiliation_strings": [
-            "Baker Hughes"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Baker Hughes",
-              "institution_ids": [
-                "https://openalex.org/I257179599"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5086367320",
-            "display_name": "Souhaibe Barkat",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I257179599",
-              "display_name": "Baker Hughes (United States)",
-              "ror": "https://ror.org/05ts6js78",
-              "country_code": "US",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I257179599"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Souhaibe Barkat",
-          "raw_affiliation_strings": [
-            "Baker Hughes"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Baker Hughes",
-              "institution_ids": [
-                "https://openalex.org/I257179599"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5012405184",
-            "display_name": "Saleh Al-Ruzeiqi",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I257179599",
-              "display_name": "Baker Hughes (United States)",
-              "ror": "https://ror.org/05ts6js78",
-              "country_code": "US",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I257179599"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Saleh Al-Ruzeiqi",
-          "raw_affiliation_strings": [
-            "Baker Hughes"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Baker Hughes",
-              "institution_ids": [
-                "https://openalex.org/I257179599"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5014589896",
-            "display_name": "Yan Terras",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4405272748",
-              "display_name": "Petroleum Development Oman (Oman)",
-              "ror": "https://ror.org/04ng5af54",
-              "country_code": "OM",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4405272748"
-              ]
-            }
-          ],
-          "countries": [
-            "OM"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Yan Terras",
-          "raw_affiliation_strings": [
-            "Petroleum Development of Oman"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Petroleum Development of Oman",
-              "institution_ids": [
-                "https://openalex.org/I4405272748"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5045436129",
-            "display_name": "Ahmed Al Kindi",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4405272748",
-              "display_name": "Petroleum Development Oman (Oman)",
-              "ror": "https://ror.org/04ng5af54",
-              "country_code": "OM",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4405272748"
-              ]
-            }
-          ],
-          "countries": [
-            "OM"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Ahmed Kindi",
-          "raw_affiliation_strings": [
-            "Petroleum Development of Oman"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Petroleum Development of Oman",
-              "institution_ids": [
-                "https://openalex.org/I4405272748"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5079331472",
-            "display_name": "Saud Khaldi",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4405272748",
-              "display_name": "Petroleum Development Oman (Oman)",
-              "ror": "https://ror.org/04ng5af54",
-              "country_code": "OM",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4405272748"
-              ]
-            }
-          ],
-          "countries": [
-            "OM"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Saud Khaldi",
-          "raw_affiliation_strings": [
-            "Petroleum Development of Oman"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Petroleum Development of Oman",
-              "institution_ids": [
-                "https://openalex.org/I4405272748"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5073408220",
-            "display_name": "Ahmed Sibani",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4405272748",
-              "display_name": "Petroleum Development Oman (Oman)",
-              "ror": "https://ror.org/04ng5af54",
-              "country_code": "OM",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4405272748"
-              ]
-            }
-          ],
-          "countries": [
-            "OM"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Ahmed Sibani",
-          "raw_affiliation_strings": [
-            "Petroleum Development of Oman"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Petroleum Development of Oman",
-              "institution_ids": [
-                "https://openalex.org/I4405272748"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5047482366",
-            "display_name": "Hussain F. Al Ajmi",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4405272748",
-              "display_name": "Petroleum Development Oman (Oman)",
-              "ror": "https://ror.org/04ng5af54",
-              "country_code": "OM",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4405272748"
-              ]
-            }
-          ],
-          "countries": [
-            "OM"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Hussain Ajmi",
-          "raw_affiliation_strings": [
-            "Petroleum Development of Oman"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Petroleum Development of Oman",
-              "institution_ids": [
-                "https://openalex.org/I4405272748"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5015319375",
-            "display_name": "Abdullah Saud Al Ruqaishi",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4405272748",
-              "display_name": "Petroleum Development Oman (Oman)",
-              "ror": "https://ror.org/04ng5af54",
-              "country_code": "OM",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4405272748"
-              ]
-            }
-          ],
-          "countries": [
-            "OM"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdullah Ruqaishi",
-          "raw_affiliation_strings": [
-            "Petroleum Development of Oman"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Petroleum Development of Oman",
-              "institution_ids": [
-                "https://openalex.org/I4405272748"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 2,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 1.5053,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 4,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.75922361,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 86,
-        "max": 94
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10892",
-        "display_name": "Drilling and Well Engineering",
-        "score": 0.9990000128746033,
-        "subfield": {
-          "id": "https://openalex.org/subfields/2103",
-          "display_name": "Fuel Technology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10892",
-          "display_name": "Drilling and Well Engineering",
-          "score": 0.9990000128746033,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2103",
-            "display_name": "Fuel Technology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/21",
-            "display_name": "Energy"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.0003000000142492354,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10188",
-          "display_name": "Advanced machining processes and optimization",
-          "score": 0.00009999999747378752,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2210",
-            "display_name": "Mechanical Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/22",
-            "display_name": "Engineering"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/tight-gas",
-          "display_name": "tight gas",
-          "score": 0.7910000085830688
-        },
-        {
-          "id": "https://openalex.org/keywords/underbalanced-drilling",
-          "display_name": "underbalanced drilling",
-          "score": 0.9629999995231628
-        },
-        {
-          "id": "https://openalex.org/keywords/well-delivery",
-          "display_name": "well delivery",
-          "score": 0.4779999852180481
-        },
-        {
-          "id": "https://openalex.org/keywords/carbon-emission-reduction",
-          "display_name": "carbon emission reduction",
-          "score": 0.7039999961853027
-        },
-        {
-          "id": "https://openalex.org/keywords/integrated-management-system",
-          "display_name": "integrated management system",
-          "score": 0.4819999933242798
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C141813653",
-          "wikidata": "https://www.wikidata.org/wiki/Q7883440",
-          "display_name": "Underbalanced drilling",
-          "level": 4,
-          "score": 0.6917019486427307
-        },
-        {
-          "id": "https://openalex.org/C42016506",
-          "wikidata": "https://www.wikidata.org/wiki/Q3682434",
-          "display_name": "Coiled tubing",
-          "level": 2,
-          "score": 0.6629543900489807
-        },
-        {
-          "id": "https://openalex.org/C25197100",
-          "wikidata": "https://www.wikidata.org/wiki/Q890886",
-          "display_name": "Drilling",
-          "level": 2,
-          "score": 0.6348360776901245
-        },
-        {
-          "id": "https://openalex.org/C78762247",
-          "wikidata": "https://www.wikidata.org/wiki/Q1273174",
-          "display_name": "Petroleum engineering",
-          "level": 1,
-          "score": 0.5534661412239075
-        },
-        {
-          "id": "https://openalex.org/C105339364",
-          "wikidata": "https://www.wikidata.org/wiki/Q2297740",
-          "display_name": "Software deployment",
-          "level": 2,
-          "score": 0.46663933992385864
-        },
-        {
-          "id": "https://openalex.org/C168630323",
-          "wikidata": "https://www.wikidata.org/wiki/Q1422489",
-          "display_name": "Directional drilling",
-          "level": 3,
-          "score": 0.4519902169704437
-        },
-        {
-          "id": "https://openalex.org/C2779538338",
-          "wikidata": "https://www.wikidata.org/wiki/Q2990590",
-          "display_name": "Completion (oil and gas wells)",
-          "level": 2,
-          "score": 0.4359252154827118
-        },
-        {
-          "id": "https://openalex.org/C127413603",
-          "wikidata": "https://www.wikidata.org/wiki/Q11023",
-          "display_name": "Engineering",
-          "level": 0,
-          "score": 0.3883785605430603
-        },
-        {
-          "id": "https://openalex.org/C152068911",
-          "wikidata": "https://www.wikidata.org/wiki/Q890914",
-          "display_name": "Drilling fluid",
-          "level": 3,
-          "score": 0.24187305569648743
-        },
-        {
-          "id": "https://openalex.org/C78519656",
-          "wikidata": "https://www.wikidata.org/wiki/Q101333",
-          "display_name": "Mechanical engineering",
-          "level": 1,
-          "score": 0.18839484453201294
-        },
-        {
-          "id": "https://openalex.org/C115903868",
-          "wikidata": "https://www.wikidata.org/wiki/Q80993",
-          "display_name": "Software engineering",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.2118/202117-ms",
-          "doi": "https://doi.org/10.2118/202117-ms",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.2118/202117-ms",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306530656",
-            "display_name": "SPE/IADC Middle East Drilling Technology Conference and Exhibition",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
-            "type": "conference"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "SPE/IADC Middle East Drilling Technology Conference and Exhibition",
-          "raw_type": "proceedings-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "id": "https://metadata.un.org/sdg/9",
-          "score": 0.8970999717712402,
-          "display_name": "Industry, innovation and infrastructure"
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W2170788687",
-        "https://openalex.org/W1990663841",
-        "https://openalex.org/W4396496522",
-        "https://openalex.org/W1981681317",
-        "https://openalex.org/W4387235275",
-        "https://openalex.org/W4307666201",
-        "https://openalex.org/W4377224000",
-        "https://openalex.org/W4385268947",
-        "https://openalex.org/W4386887070",
-        "https://openalex.org/W3096666617"
-      ],
-      "abstract_inverted_index": {
-        "With": [
-          0
-        ],
-        "the": [
-          1,
-          24,
-          31,
-          34,
-          38,
-          52,
-          83,
-          121,
-          150,
-          156,
-          162,
-          179,
-          182,
-          216,
-          220
-        ],
-        "large": [
-          2
-        ],
-        "amount": [
-          3
-        ],
-        "of": [
-          4,
-          30,
-          40,
-          127,
-          133,
-          149,
-          158,
-          181,
-          207
-        ],
-        "tight": [
-          5
-        ],
-        "gas": [
-          6
-        ],
-        "reserves": [
-          7,
-          19
-        ],
-        "remaining": [
-          8
-        ],
-        "in": [
-          9,
-          95
-        ],
-        "Oman,": [
-          10
-        ],
-        "new": [
-          11
-        ],
-        "innovative": [
-          12
-        ],
-        "techniques": [
-          13
-        ],
-        "and": [
-          14,
-          28,
-          67,
-          70,
-          85,
-          111,
-          142,
-          164,
-          173,
-          203,
-          219
-        ],
-        "methods": [
-          15
-        ],
-        "to": [
-          16,
-          50,
-          120,
-          195,
-          209
-        ],
-        "unlock": [
-          17
-        ],
-        "these": [
-          18
-        ],
-        "have": [
-          20
-        ],
-        "become": [
-          21
-        ],
-        "imperative": [
-          22
-        ],
-        "for": [
-          23
-        ],
-        "future": [
-          25
-        ],
-        "economic": [
-          26
-        ],
-        "success": [
-          27
-        ],
-        "stability": [
-          29
-        ],
-        "country.": [
-          32
-        ],
-        "Among": [
-          33
-        ],
-        "various": [
-          35
-        ],
-        "technologies": [
-          36
-        ],
-        "considered,": [
-          37
-        ],
-        "concept": [
-          39
-        ],
-        "underbalanced": [
-          41,
-          128
-        ],
-        "coiled": [
-          42,
-          104
-        ],
-        "tubing": [
-          43,
-          105
-        ],
-        "drilling": [
-          44,
-          98,
-          106,
-          129,
-          136,
-          198
-        ],
-        "(UBCTD)": [
-          45
-        ],
-        "was": [
-          46,
-          79,
-          152,
-          189,
-          199
-        ],
-        "introduced.": [
-          47
-        ],
-        "In": [
-          48,
-          89
-        ],
-        "order": [
-          49
-        ],
-        "address": [
-          51
-        ],
-        "harsh": [
-          53
-        ],
-        "downhole": [
-          54,
-          97
-        ],
-        "challenges": [
-          55,
-          217
-        ],
-        "such": [
-          56
-        ],
-        "as": [
-          57
-        ],
-        "high": [
-          58,
-          134
-        ],
-        "temperatures,": [
-          59
-        ],
-        "deep": [
-          60
-        ],
-        "burial": [
-          61
-        ],
-        "depths,": [
-          62
-        ],
-        "under": [
-          63
-        ],
-        "pressured": [
-          64
-        ],
-        "reservoirs,": [
-          65
-        ],
-        "abrasive": [
-          66
-        ],
-        "hard": [
-          68
-        ],
-        "sands": [
-          69
-        ],
-        "logistical": [
-          71
-        ],
-        "constraints;": [
-          72
-        ],
-        "a": [
-          73,
-          100,
-          143,
-          169
-        ],
-        "fully": [
-          74,
-          102
-        ],
-        "integrated": [
-          75,
-          145
-        ],
-        "well": [
-          76,
-          188,
-          226
-        ],
-        "delivery": [
-          77
-        ],
-        "solution": [
-          78
-        ],
-        "developed": [
-          80
-        ],
-        "jointly": [
-          81
-        ],
-        "by": [
-          82
-        ],
-        "operator": [
-          84
-        ],
-        "energy": [
-          86
-        ],
-        "service": [
-          87
-        ],
-        "company.": [
-          88
-        ],
-        "accordance": [
-          90
-        ],
-        "with": [
-          91,
-          109
-        ],
-        "this": [
-          92,
-          224
-        ],
-        "strategy,": [
-          93
-        ],
-        "best": [
-          94
-        ],
-        "class": [
-          96
-        ],
-        "tools,": [
-          99
-        ],
-        "state-of-the-art": [
-          101
-        ],
-        "automated": [
-          103
-        ],
-        "unit": [
-          107
-        ],
-        "together": [
-          108
-        ],
-        "technical": [
-          110
-        ],
-        "project": [
-          112,
-          163
-        ],
-        "management": [
-          113,
-          146
-        ],
-        "experts": [
-          114
-        ],
-        "were": [
-          115,
-          211
-        ],
-        "deployed.": [
-          116
-        ],
-        "Application": [
-          117
-        ],
-        "specific": [
-          118
-        ],
-        "solutions": [
-          119,
-          221
-        ],
-        "challenging": [
-          122
-        ],
-        "subsurface": [
-          123
-        ],
-        "conditions": [
-          124
-        ],
-        "included": [
-          125
-        ],
-        "utilization": [
-          126
-        ],
-        "(UBD)": [
-          130
-        ],
-        "techniques,": [
-          131
-        ],
-        "deployment": [
-          132
-        ],
-        "temperature": [
-          135
-        ],
-        "assemblies,": [
-          137
-        ],
-        "fit-for-purpose": [
-          138
-        ],
-        "bit": [
-          139
-        ],
-        "drive": [
-          140
-        ],
-        "mechanism": [
-          141
-        ],
-        "robust": [
-          144
-        ],
-        "system.": [
-          147
-        ],
-        "All": [
-          148
-        ],
-        "above": [
-          151
-        ],
-        "achieved": [
-          153
-        ],
-        "whilst": [
-          154
-        ],
-        "ensuring": [
-          155
-        ],
-        "safety": [
-          157
-        ],
-        "all": [
-          159
-        ],
-        "personnel": [
-          160
-        ],
-        "during": [
-          161,
-          223
-        ],
-        "reducing": [
-          165
-        ],
-        "carbon": [
-          166
-        ],
-        "emissions": [
-          167
-        ],
-        "through": [
-          168
-        ],
-        "flare": [
-          170
-        ],
-        "minimization": [
-          171
-        ],
-        "strategy": [
-          172
-        ],
-        "diesel": [
-          174
-        ],
-        "consumption": [
-          175
-        ],
-        "reduction": [
-          176
-        ],
-        "initiatives.": [
-          177
-        ],
-        "Over": [
-          178
-        ],
-        "course": [
-          180
-        ],
-        "pilot": [
-          183,
-          227
-        ],
-        "campaign,": [
-          184
-        ],
-        "reservoir": [
-          185
-        ],
-        "exposure": [
-          186
-        ],
-        "per": [
-          187
-        ],
-        "doubled,": [
-          190
-        ],
-        "average": [
-          191
-        ],
-        "penetration": [
-          192
-        ],
-        "rate": [
-          193
-        ],
-        "compared": [
-          194
-        ],
-        "conventional": [
-          196
-        ],
-        "rotary": [
-          197
-        ],
-        "more": [
-          200
-        ],
-        "than": [
-          201
-        ],
-        "tripled": [
-          202
-        ],
-        "incremental": [
-          204
-        ],
-        "production": [
-          205
-        ],
-        "improvements": [
-          206
-        ],
-        "up": [
-          208
-        ],
-        "230%": [
-          210
-        ],
-        "observed.": [
-          212
-        ],
-        "This": [
-          213
-        ],
-        "paper": [
-          214
-        ],
-        "discusses": [
-          215
-        ],
-        "faced": [
-          218
-        ],
-        "implemented": [
-          222
-        ],
-        "three": [
-          225
-        ],
-        "campaign.": [
-          228
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3165704357",
-      "counts_by_year": [
-        {
-          "year": 2025,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-27T09:11:17.138145",
-      "created_date": "2021-06-07T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W2582847651",
       "doi": "https://doi.org/10.1007/s12517-016-2800-4",
       "title": "The Wajid Sandstone around Abha/Khamis Mushayt and in its type area: lithostratigraphic architecture and correlations",
@@ -6394,19 +5076,19 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 0.3985,
+      "fwci": 0.3975,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.56478285,
+        "value": 0.56309621,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 93
+        "min": 73,
+        "max": 75
       },
       "biblio": {
         "volume": "10",
@@ -6883,7 +5565,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9214,
+      "fwci": 0.9199,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
@@ -6894,8 +5576,8 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 87,
-        "max": 93
+        "min": 72,
+        "max": 74
       },
       "biblio": {
         "volume": null,
@@ -6981,72 +5663,67 @@
         {
           "id": "https://openalex.org/keywords/reservoir-quality",
           "display_name": "reservoir quality",
-          "score": 0.7390000224113464
+          "score": 0.7799999713897705
         },
         {
           "id": "https://openalex.org/keywords/outcrop-analogs",
           "display_name": "outcrop analogs",
-          "score": 0.6880000233650208
+          "score": 0.7429999709129333
         },
         {
-          "id": "https://openalex.org/keywords/hydraulic-properties",
-          "display_name": "hydraulic properties",
-          "score": 0.8069999814033508
-        },
-        {
-          "id": "https://openalex.org/keywords/porosity",
-          "display_name": "porosity",
-          "score": 0.621999979019165
-        },
-        {
-          "id": "https://openalex.org/keywords/permeability",
-          "display_name": "permeability",
-          "score": 0.9940000176429749
-        },
-        {
-          "id": "https://openalex.org/keywords/gamma-radiation",
-          "display_name": "gamma radiation",
-          "score": 0.3569999933242798
+          "id": "https://openalex.org/keywords/sedimentary-facies",
+          "display_name": "sedimentary facies",
+          "score": 0.8109999895095825
         },
         {
           "id": "https://openalex.org/keywords/lithofacies",
           "display_name": "lithofacies",
-          "score": 0.6629999876022339
-        },
-        {
-          "id": "https://openalex.org/keywords/depositional-environment",
-          "display_name": "depositional environment",
-          "score": 0.6850000023841858
+          "score": 0.8560000061988831
         },
         {
           "id": "https://openalex.org/keywords/stratigraphy",
           "display_name": "stratigraphy",
-          "score": 0.6570000052452087
-        },
-        {
-          "id": "https://openalex.org/keywords/unconformity",
-          "display_name": "unconformity",
-          "score": 0.7570000290870667
-        },
-        {
-          "id": "https://openalex.org/keywords/palynology",
-          "display_name": "palynology",
-          "score": 0.8299999833106995
+          "score": 0.7269999980926514
         },
         {
           "id": "https://openalex.org/keywords/glacial-deposits",
           "display_name": "glacial deposits",
-          "score": 0.7739999890327454
+          "score": 0.7599999904632568
+        },
+        {
+          "id": "https://openalex.org/keywords/hydraulic-properties",
+          "display_name": "hydraulic properties",
+          "score": 0.5820000171661377
+        },
+        {
+          "id": "https://openalex.org/keywords/porosity",
+          "display_name": "porosity",
+          "score": 0.8550000190734863
+        },
+        {
+          "id": "https://openalex.org/keywords/permeability",
+          "display_name": "permeability",
+          "score": 0.9959999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/gamma-radiation",
+          "display_name": "gamma radiation",
+          "score": 0.46799999475479126
+        },
+        {
+          "id": "https://openalex.org/keywords/palynology",
+          "display_name": "palynology",
+          "score": 0.8600000143051147
+        },
+        {
+          "id": "https://openalex.org/keywords/unconformity",
+          "display_name": "unconformity",
+          "score": 0.9020000100135803
         },
         {
           "id": "https://openalex.org/keywords/fossil-groundwater",
           "display_name": "fossil groundwater",
-          "score": 0.5979999899864197
-        },
-        {
-          "id": "https://openalex.org/keywords/groundwater-overexploitation",
-          "display_name": "groundwater overexploitation",
-          "score": 0.453000009059906
+          "score": 0.515999972820282
         }
       ],
       "concepts": [
@@ -10246,7 +8923,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-11-30T10:53:49.223530",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -10383,19 +9060,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.562,
+      "fwci": 0.5602,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71258503,
+        "value": 0.71162913,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 87,
-        "max": 93
+        "min": 69,
+        "max": 72
       },
       "biblio": {
         "volume": null,
@@ -10627,42 +9304,67 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
-      "id": "https://openalex.org/W436324498",
-      "doi": null,
-      "title": "The role of outcrop analogue studies for the characterization of aquifer units",
-      "display_name": "The role of outcrop analogue studies for the characterization of aquifer units",
+      "id": "https://openalex.org/W3165704357",
+      "doi": "https://doi.org/10.2118/202117-ms",
+      "title": "Unlocking Oman's Tight Gas Potential using State-of-the-Art Underbalanced Coiled Tubing Drilling Technologies",
+      "display_name": "Unlocking Oman's Tight Gas Potential using State-of-the-Art Underbalanced Coiled Tubing Drilling Technologies",
       "alternate_titles": [],
-      "publication_year": 2010,
-      "publication_date": "2010-01-01",
+      "publication_year": 2021,
+      "publication_date": "2021-05-25",
       "ids": {
-        "openalex": "https://openalex.org/W436324498",
-        "mag": "436324498"
+        "openalex": "https://openalex.org/W3165704357",
+        "doi": "https://doi.org/10.2118/202117-ms",
+        "mag": "3165704357"
       },
       "language": "en",
       "primary_location": {
-        "id": "mag:436324498",
-        "doi": null,
+        "id": "doi:10.2118/202117-ms",
+        "doi": "https://doi.org/10.2118/202117-ms",
         "is_oa": false,
-        "landing_page_url": "https://tubiblio.ulb.tu-darmstadt.de/40461/",
+        "landing_page_url": "https://doi.org/10.2118/202117-ms",
         "pdf_url": null,
-        "source": null,
+        "source": {
+          "id": "https://openalex.org/S4306530656",
+          "display_name": "SPE/IADC Middle East Drilling Technology Conference and Exhibition",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
         "license": null,
         "license_id": null,
-        "version": null,
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": null,
-        "raw_type": null
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "SPE/IADC Middle East Drilling Technology Conference and Exhibition",
+        "raw_type": "proceedings-article"
       },
-      "parent_works": [],
+      "parent_works": [
+        {
+          "id": "https://openalex.org/W7240125297",
+          "display_name": "SPE/IADC Middle East Drilling Technology Conference and Exhibition 2020",
+          "relationship": "volume",
+          "link_type": "volume"
+        }
+      ],
       "lineage": [
-        "https://openalex.org/W436324498"
+        "https://openalex.org/W3165704357",
+        "https://openalex.org/W7240125297"
       ],
       "child_works_count": 0,
       "pull_notice_works": [],
-      "type": "article",
+      "type": "conference-paper",
       "is_traditional": true,
-      "indexed_in": [],
+      "indexed_in": [
+        "crossref"
+      ],
       "open_access": {
         "is_oa": false,
         "oa_status": "closed",
@@ -10673,6 +9375,334 @@
         {
           "author_position": "first",
           "author": {
+            "id": "https://openalex.org/A5004057272",
+            "display_name": "Stephen Lynn",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I257179599",
+              "display_name": "Baker Hughes (United States)",
+              "ror": "https://ror.org/05ts6js78",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I257179599"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Stephen Lynn",
+          "raw_affiliation_strings": [
+            "Baker Hughes"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Baker Hughes",
+              "institution_ids": [
+                "https://openalex.org/I257179599"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5023825696",
+            "display_name": "Sumith Manoharan",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I257179599",
+              "display_name": "Baker Hughes (United States)",
+              "ror": "https://ror.org/05ts6js78",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I257179599"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sumith Manoharan",
+          "raw_affiliation_strings": [
+            "Baker Hughes"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Baker Hughes",
+              "institution_ids": [
+                "https://openalex.org/I257179599"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5086367320",
+            "display_name": "Souhaibe Barkat",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I257179599",
+              "display_name": "Baker Hughes (United States)",
+              "ror": "https://ror.org/05ts6js78",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I257179599"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Souhaibe Barkat",
+          "raw_affiliation_strings": [
+            "Baker Hughes"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Baker Hughes",
+              "institution_ids": [
+                "https://openalex.org/I257179599"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5012405184",
+            "display_name": "Saleh Al-Ruzeiqi",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I257179599",
+              "display_name": "Baker Hughes (United States)",
+              "ror": "https://ror.org/05ts6js78",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I257179599"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Saleh Al-Ruzeiqi",
+          "raw_affiliation_strings": [
+            "Baker Hughes"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Baker Hughes",
+              "institution_ids": [
+                "https://openalex.org/I257179599"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5014589896",
+            "display_name": "Yan Terras",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405272748",
+              "display_name": "Petroleum Development Oman (Oman)",
+              "ror": "https://ror.org/04ng5af54",
+              "country_code": "OM",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4405272748"
+              ]
+            }
+          ],
+          "countries": [
+            "OM"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yan Terras",
+          "raw_affiliation_strings": [
+            "Petroleum Development of Oman"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Petroleum Development of Oman",
+              "institution_ids": [
+                "https://openalex.org/I4405272748"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5045436129",
+            "display_name": "Ahmed Al Kindi",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405272748",
+              "display_name": "Petroleum Development Oman (Oman)",
+              "ror": "https://ror.org/04ng5af54",
+              "country_code": "OM",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4405272748"
+              ]
+            }
+          ],
+          "countries": [
+            "OM"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ahmed Kindi",
+          "raw_affiliation_strings": [
+            "Petroleum Development of Oman"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Petroleum Development of Oman",
+              "institution_ids": [
+                "https://openalex.org/I4405272748"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5079331472",
+            "display_name": "Saud Khaldi",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405272748",
+              "display_name": "Petroleum Development Oman (Oman)",
+              "ror": "https://ror.org/04ng5af54",
+              "country_code": "OM",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4405272748"
+              ]
+            }
+          ],
+          "countries": [
+            "OM"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Saud Khaldi",
+          "raw_affiliation_strings": [
+            "Petroleum Development of Oman"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Petroleum Development of Oman",
+              "institution_ids": [
+                "https://openalex.org/I4405272748"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5073408220",
+            "display_name": "Ahmed Sibani",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405272748",
+              "display_name": "Petroleum Development Oman (Oman)",
+              "ror": "https://ror.org/04ng5af54",
+              "country_code": "OM",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4405272748"
+              ]
+            }
+          ],
+          "countries": [
+            "OM"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ahmed Sibani",
+          "raw_affiliation_strings": [
+            "Petroleum Development of Oman"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Petroleum Development of Oman",
+              "institution_ids": [
+                "https://openalex.org/I4405272748"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
             "id": "https://openalex.org/A5047482366",
             "display_name": "Hussain F. Al Ajmi",
             "type": null,
@@ -10680,99 +9710,99 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405272748",
+              "display_name": "Petroleum Development Oman (Oman)",
+              "ror": "https://ror.org/04ng5af54",
+              "country_code": "OM",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4405272748"
+              ]
+            }
+          ],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Hussain Al Ajmi",
-          "raw_affiliation_strings": [],
+          "raw_author_name": "Hussain Ajmi",
+          "raw_affiliation_strings": [
+            "Petroleum Development of Oman"
+          ],
           "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5074383190",
-            "display_name": "Matthias Hinderer",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-5528-3728",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-5528-3728"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Matthias Hinderer",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5078290557",
-            "display_name": "Martin Keller",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-5994-7547",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-5994-7547"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Martin Keller",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Petroleum Development of Oman",
+              "institution_ids": [
+                "https://openalex.org/I4405272748"
+              ]
+            }
+          ]
         },
         {
           "author_position": "last",
           "author": {
-            "id": "https://openalex.org/A5070429780",
-            "display_name": "Randolf Rausch",
+            "id": "https://openalex.org/A5015319375",
+            "display_name": "Abdullah Saud Al Ruqaishi",
             "type": null,
-            "orcid": "https://orcid.org/0000-0003-3635-7821",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-3635-7821"
-            ]
+            "orcid": null,
+            "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405272748",
+              "display_name": "Petroleum Development Oman (Oman)",
+              "ror": "https://ror.org/04ng5af54",
+              "country_code": "OM",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4405272748"
+              ]
+            }
+          ],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Randolf Rausch",
-          "raw_affiliation_strings": [],
+          "raw_author_name": "Abdullah Ruqaishi",
+          "raw_affiliation_strings": [
+            "Petroleum Development of Oman"
+          ],
           "raw_orcid": null,
-          "affiliations": []
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Petroleum Development of Oman",
+              "institution_ids": [
+                "https://openalex.org/I4405272748"
+              ]
+            }
+          ]
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0,
+      "fwci": 1.5006,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 1,
+      "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0,
+        "value": 0.75827338,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 89,
-        "max": 93
+        "min": 68,
+        "max": 71
       },
       "biblio": {
         "volume": null,
@@ -10785,16 +9815,16 @@
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
-        "id": "https://openalex.org/T10894",
-        "display_name": "Groundwater flow and contamination studies",
-        "score": 0.7143999934196472,
+        "id": "https://openalex.org/T10892",
+        "display_name": "Drilling and Well Engineering",
+        "score": 0.9990000128746033,
         "subfield": {
-          "id": "https://openalex.org/subfields/2305",
-          "display_name": "Environmental Engineering"
+          "id": "https://openalex.org/subfields/2103",
+          "display_name": "Fuel Technology"
         },
         "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
         },
         "domain": {
           "id": "https://openalex.org/domains/3",
@@ -10803,16 +9833,16 @@
       },
       "topics": [
         {
-          "id": "https://openalex.org/T10894",
-          "display_name": "Groundwater flow and contamination studies",
-          "score": 0.7143999934196472,
+          "id": "https://openalex.org/T10892",
+          "display_name": "Drilling and Well Engineering",
+          "score": 0.9990000128746033,
           "subfield": {
-            "id": "https://openalex.org/subfields/2305",
-            "display_name": "Environmental Engineering"
+            "id": "https://openalex.org/subfields/2103",
+            "display_name": "Fuel Technology"
           },
           "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
+            "id": "https://openalex.org/fields/21",
+            "display_name": "Energy"
           },
           "domain": {
             "id": "https://openalex.org/domains/3",
@@ -10820,26 +9850,9 @@
           }
         },
         {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.10419999808073044,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13067",
-          "display_name": "Geological Modeling and Analysis",
-          "score": 0.05810000002384186,
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.0003000000142492354,
           "subfield": {
             "id": "https://openalex.org/subfields/1907",
             "display_name": "Geology"
@@ -10852,95 +9865,127 @@
             "id": "https://openalex.org/domains/3",
             "display_name": "Physical Sciences"
           }
+        },
+        {
+          "id": "https://openalex.org/T10188",
+          "display_name": "Advanced machining processes and optimization",
+          "score": 0.00009999999747378752,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2210",
+            "display_name": "Mechanical Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
         }
       ],
       "keywords": [
         {
-          "id": "https://openalex.org/keywords/aquifer-characterization",
-          "display_name": "aquifer characterization",
-          "score": 0.9860000014305115
+          "id": "https://openalex.org/keywords/tight-gas",
+          "display_name": "tight gas",
+          "score": 0.7910000085830688
         },
         {
-          "id": "https://openalex.org/keywords/hydrogeology",
-          "display_name": "hydrogeology",
-          "score": 0.7329999804496765
+          "id": "https://openalex.org/keywords/underbalanced-drilling",
+          "display_name": "underbalanced drilling",
+          "score": 0.9629999995231628
+        },
+        {
+          "id": "https://openalex.org/keywords/well-delivery",
+          "display_name": "well delivery",
+          "score": 0.4779999852180481
+        },
+        {
+          "id": "https://openalex.org/keywords/carbon-emission-reduction",
+          "display_name": "carbon emission reduction",
+          "score": 0.7039999961853027
+        },
+        {
+          "id": "https://openalex.org/keywords/integrated-management-system",
+          "display_name": "integrated management system",
+          "score": 0.4819999933242798
         }
       ],
       "concepts": [
         {
-          "id": "https://openalex.org/C169212394",
-          "wikidata": "https://www.wikidata.org/wiki/Q531953",
-          "display_name": "Outcrop",
-          "level": 2,
-          "score": 0.7190070748329163
+          "id": "https://openalex.org/C141813653",
+          "wikidata": "https://www.wikidata.org/wiki/Q7883440",
+          "display_name": "Underbalanced drilling",
+          "level": 4,
+          "score": 0.6917019486427307
         },
         {
-          "id": "https://openalex.org/C75622301",
-          "wikidata": "https://www.wikidata.org/wiki/Q208791",
-          "display_name": "Aquifer",
+          "id": "https://openalex.org/C42016506",
+          "wikidata": "https://www.wikidata.org/wiki/Q3682434",
+          "display_name": "Coiled tubing",
+          "level": 2,
+          "score": 0.6629543900489807
+        },
+        {
+          "id": "https://openalex.org/C25197100",
+          "wikidata": "https://www.wikidata.org/wiki/Q890886",
+          "display_name": "Drilling",
+          "level": 2,
+          "score": 0.6348360776901245
+        },
+        {
+          "id": "https://openalex.org/C78762247",
+          "wikidata": "https://www.wikidata.org/wiki/Q1273174",
+          "display_name": "Petroleum engineering",
+          "level": 1,
+          "score": 0.5534661412239075
+        },
+        {
+          "id": "https://openalex.org/C105339364",
+          "wikidata": "https://www.wikidata.org/wiki/Q2297740",
+          "display_name": "Software deployment",
+          "level": 2,
+          "score": 0.46663933992385864
+        },
+        {
+          "id": "https://openalex.org/C168630323",
+          "wikidata": "https://www.wikidata.org/wiki/Q1422489",
+          "display_name": "Directional drilling",
           "level": 3,
-          "score": 0.6806682348251343
+          "score": 0.4519902169704437
         },
         {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.5770804286003113
-        },
-        {
-          "id": "https://openalex.org/C2780841128",
-          "wikidata": "https://www.wikidata.org/wiki/Q5073781",
-          "display_name": "Characterization (materials science)",
+          "id": "https://openalex.org/C2779538338",
+          "wikidata": "https://www.wikidata.org/wiki/Q2990590",
+          "display_name": "Completion (oil and gas wells)",
           "level": 2,
-          "score": 0.5183807015419006
+          "score": 0.4359252154827118
         },
         {
-          "id": "https://openalex.org/C39432304",
-          "wikidata": "https://www.wikidata.org/wiki/Q188847",
-          "display_name": "Environmental science",
+          "id": "https://openalex.org/C127413603",
+          "wikidata": "https://www.wikidata.org/wiki/Q11023",
+          "display_name": "Engineering",
           "level": 0,
-          "score": 0.32508498430252075
+          "score": 0.3883785605430603
         },
         {
-          "id": "https://openalex.org/C76886044",
-          "wikidata": "https://www.wikidata.org/wiki/Q2883300",
-          "display_name": "Hydrology (agriculture)",
-          "level": 2,
-          "score": 0.32231056690216064
+          "id": "https://openalex.org/C152068911",
+          "wikidata": "https://www.wikidata.org/wiki/Q890914",
+          "display_name": "Drilling fluid",
+          "level": 3,
+          "score": 0.24187305569648743
         },
         {
-          "id": "https://openalex.org/C114793014",
-          "wikidata": "https://www.wikidata.org/wiki/Q52109",
-          "display_name": "Geomorphology",
+          "id": "https://openalex.org/C78519656",
+          "wikidata": "https://www.wikidata.org/wiki/Q101333",
+          "display_name": "Mechanical engineering",
           "level": 1,
-          "score": 0.2909235954284668
+          "score": 0.18839484453201294
         },
         {
-          "id": "https://openalex.org/C76177295",
-          "wikidata": "https://www.wikidata.org/wiki/Q161598",
-          "display_name": "Groundwater",
-          "level": 2,
-          "score": 0.2490200698375702
-        },
-        {
-          "id": "https://openalex.org/C187320778",
-          "wikidata": "https://www.wikidata.org/wiki/Q1349130",
-          "display_name": "Geotechnical engineering",
-          "level": 1,
-          "score": 0.1943080723285675
-        },
-        {
-          "id": "https://openalex.org/C192562407",
-          "wikidata": "https://www.wikidata.org/wiki/Q228736",
-          "display_name": "Materials science",
-          "level": 0,
-          "score": 0.0882696807384491
-        },
-        {
-          "id": "https://openalex.org/C171250308",
-          "wikidata": "https://www.wikidata.org/wiki/Q11468",
-          "display_name": "Nanotechnology",
+          "id": "https://openalex.org/C115903868",
+          "wikidata": "https://www.wikidata.org/wiki/Q80993",
+          "display_name": "Software engineering",
           "level": 1,
           "score": 0
         }
@@ -10949,23 +9994,43 @@
       "locations_count": 1,
       "locations": [
         {
-          "id": "mag:436324498",
-          "doi": null,
+          "id": "doi:10.2118/202117-ms",
+          "doi": "https://doi.org/10.2118/202117-ms",
           "is_oa": false,
-          "landing_page_url": "https://tubiblio.ulb.tu-darmstadt.de/40461/",
+          "landing_page_url": "https://doi.org/10.2118/202117-ms",
           "pdf_url": null,
-          "source": null,
+          "source": {
+            "id": "https://openalex.org/S4306530656",
+            "display_name": "SPE/IADC Middle East Drilling Technology Conference and Exhibition",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
           "license": null,
           "license_id": null,
-          "version": null,
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": null
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "SPE/IADC Middle East Drilling Technology Conference and Exhibition",
+          "raw_type": "proceedings-article"
         }
       ],
       "best_oa_location": null,
-      "sustainable_development_goals": [],
+      "sustainable_development_goals": [
+        {
+          "score": 0.8970999717712402,
+          "display_name": "Industry, innovation and infrastructure",
+          "id": "https://metadata.un.org/sdg/9"
+        }
+      ],
       "study_designs": [],
       "awards": [],
       "funders": [],
@@ -10977,27 +10042,585 @@
       "referenced_works_count": 0,
       "referenced_works": [],
       "related_works": [
-        "https://openalex.org/W3023924693",
-        "https://openalex.org/W2608951939",
-        "https://openalex.org/W2323455798",
-        "https://openalex.org/W3092197052",
-        "https://openalex.org/W2921814408",
-        "https://openalex.org/W2320514888",
-        "https://openalex.org/W7096245410",
-        "https://openalex.org/W1614094616",
-        "https://openalex.org/W2061723352",
-        "https://openalex.org/W6998529196"
+        "https://openalex.org/W2170788687",
+        "https://openalex.org/W1990663841",
+        "https://openalex.org/W4396496522",
+        "https://openalex.org/W1981681317",
+        "https://openalex.org/W4387235275",
+        "https://openalex.org/W4307666201",
+        "https://openalex.org/W4377224000",
+        "https://openalex.org/W4385268947",
+        "https://openalex.org/W4386887070",
+        "https://openalex.org/W3096666617"
       ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W436324498",
+      "abstract_inverted_index": {
+        "With": [
+          0
+        ],
+        "the": [
+          1,
+          24,
+          31,
+          34,
+          38,
+          52,
+          83,
+          121,
+          150,
+          156,
+          162,
+          179,
+          182,
+          216,
+          220
+        ],
+        "large": [
+          2
+        ],
+        "amount": [
+          3
+        ],
+        "of": [
+          4,
+          30,
+          40,
+          127,
+          133,
+          149,
+          158,
+          181,
+          207
+        ],
+        "tight": [
+          5
+        ],
+        "gas": [
+          6
+        ],
+        "reserves": [
+          7,
+          19
+        ],
+        "remaining": [
+          8
+        ],
+        "in": [
+          9,
+          95
+        ],
+        "Oman,": [
+          10
+        ],
+        "new": [
+          11
+        ],
+        "innovative": [
+          12
+        ],
+        "techniques": [
+          13
+        ],
+        "and": [
+          14,
+          28,
+          67,
+          70,
+          85,
+          111,
+          142,
+          164,
+          173,
+          203,
+          219
+        ],
+        "methods": [
+          15
+        ],
+        "to": [
+          16,
+          50,
+          120,
+          195,
+          209
+        ],
+        "unlock": [
+          17
+        ],
+        "these": [
+          18
+        ],
+        "have": [
+          20
+        ],
+        "become": [
+          21
+        ],
+        "imperative": [
+          22
+        ],
+        "for": [
+          23
+        ],
+        "future": [
+          25
+        ],
+        "economic": [
+          26
+        ],
+        "success": [
+          27
+        ],
+        "stability": [
+          29
+        ],
+        "country.": [
+          32
+        ],
+        "Among": [
+          33
+        ],
+        "various": [
+          35
+        ],
+        "technologies": [
+          36
+        ],
+        "considered,": [
+          37
+        ],
+        "concept": [
+          39
+        ],
+        "underbalanced": [
+          41,
+          128
+        ],
+        "coiled": [
+          42,
+          104
+        ],
+        "tubing": [
+          43,
+          105
+        ],
+        "drilling": [
+          44,
+          98,
+          106,
+          129,
+          136,
+          198
+        ],
+        "(UBCTD)": [
+          45
+        ],
+        "was": [
+          46,
+          79,
+          152,
+          189,
+          199
+        ],
+        "introduced.": [
+          47
+        ],
+        "In": [
+          48,
+          89
+        ],
+        "order": [
+          49
+        ],
+        "address": [
+          51
+        ],
+        "harsh": [
+          53
+        ],
+        "downhole": [
+          54,
+          97
+        ],
+        "challenges": [
+          55,
+          217
+        ],
+        "such": [
+          56
+        ],
+        "as": [
+          57
+        ],
+        "high": [
+          58,
+          134
+        ],
+        "temperatures,": [
+          59
+        ],
+        "deep": [
+          60
+        ],
+        "burial": [
+          61
+        ],
+        "depths,": [
+          62
+        ],
+        "under": [
+          63
+        ],
+        "pressured": [
+          64
+        ],
+        "reservoirs,": [
+          65
+        ],
+        "abrasive": [
+          66
+        ],
+        "hard": [
+          68
+        ],
+        "sands": [
+          69
+        ],
+        "logistical": [
+          71
+        ],
+        "constraints;": [
+          72
+        ],
+        "a": [
+          73,
+          100,
+          143,
+          169
+        ],
+        "fully": [
+          74,
+          102
+        ],
+        "integrated": [
+          75,
+          145
+        ],
+        "well": [
+          76,
+          188,
+          226
+        ],
+        "delivery": [
+          77
+        ],
+        "solution": [
+          78
+        ],
+        "developed": [
+          80
+        ],
+        "jointly": [
+          81
+        ],
+        "by": [
+          82
+        ],
+        "operator": [
+          84
+        ],
+        "energy": [
+          86
+        ],
+        "service": [
+          87
+        ],
+        "company.": [
+          88
+        ],
+        "accordance": [
+          90
+        ],
+        "with": [
+          91,
+          109
+        ],
+        "this": [
+          92,
+          224
+        ],
+        "strategy,": [
+          93
+        ],
+        "best": [
+          94
+        ],
+        "class": [
+          96
+        ],
+        "tools,": [
+          99
+        ],
+        "state-of-the-art": [
+          101
+        ],
+        "automated": [
+          103
+        ],
+        "unit": [
+          107
+        ],
+        "together": [
+          108
+        ],
+        "technical": [
+          110
+        ],
+        "project": [
+          112,
+          163
+        ],
+        "management": [
+          113,
+          146
+        ],
+        "experts": [
+          114
+        ],
+        "were": [
+          115,
+          211
+        ],
+        "deployed.": [
+          116
+        ],
+        "Application": [
+          117
+        ],
+        "specific": [
+          118
+        ],
+        "solutions": [
+          119,
+          221
+        ],
+        "challenging": [
+          122
+        ],
+        "subsurface": [
+          123
+        ],
+        "conditions": [
+          124
+        ],
+        "included": [
+          125
+        ],
+        "utilization": [
+          126
+        ],
+        "(UBD)": [
+          130
+        ],
+        "techniques,": [
+          131
+        ],
+        "deployment": [
+          132
+        ],
+        "temperature": [
+          135
+        ],
+        "assemblies,": [
+          137
+        ],
+        "fit-for-purpose": [
+          138
+        ],
+        "bit": [
+          139
+        ],
+        "drive": [
+          140
+        ],
+        "mechanism": [
+          141
+        ],
+        "robust": [
+          144
+        ],
+        "system.": [
+          147
+        ],
+        "All": [
+          148
+        ],
+        "above": [
+          151
+        ],
+        "achieved": [
+          153
+        ],
+        "whilst": [
+          154
+        ],
+        "ensuring": [
+          155
+        ],
+        "safety": [
+          157
+        ],
+        "all": [
+          159
+        ],
+        "personnel": [
+          160
+        ],
+        "during": [
+          161,
+          223
+        ],
+        "reducing": [
+          165
+        ],
+        "carbon": [
+          166
+        ],
+        "emissions": [
+          167
+        ],
+        "through": [
+          168
+        ],
+        "flare": [
+          170
+        ],
+        "minimization": [
+          171
+        ],
+        "strategy": [
+          172
+        ],
+        "diesel": [
+          174
+        ],
+        "consumption": [
+          175
+        ],
+        "reduction": [
+          176
+        ],
+        "initiatives.": [
+          177
+        ],
+        "Over": [
+          178
+        ],
+        "course": [
+          180
+        ],
+        "pilot": [
+          183,
+          227
+        ],
+        "campaign,": [
+          184
+        ],
+        "reservoir": [
+          185
+        ],
+        "exposure": [
+          186
+        ],
+        "per": [
+          187
+        ],
+        "doubled,": [
+          190
+        ],
+        "average": [
+          191
+        ],
+        "penetration": [
+          192
+        ],
+        "rate": [
+          193
+        ],
+        "compared": [
+          194
+        ],
+        "conventional": [
+          196
+        ],
+        "rotary": [
+          197
+        ],
+        "more": [
+          200
+        ],
+        "than": [
+          201
+        ],
+        "tripled": [
+          202
+        ],
+        "incremental": [
+          204
+        ],
+        "production": [
+          205
+        ],
+        "improvements": [
+          206
+        ],
+        "up": [
+          208
+        ],
+        "230%": [
+          210
+        ],
+        "observed.": [
+          212
+        ],
+        "This": [
+          213
+        ],
+        "paper": [
+          214
+        ],
+        "discusses": [
+          215
+        ],
+        "faced": [
+          218
+        ],
+        "implemented": [
+          222
+        ],
+        "three": [
+          225
+        ],
+        "campaign.": [
+          228
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3165704357",
       "counts_by_year": [
         {
-          "year": 2026,
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
-      "created_date": "2016-06-24T00:00:00"
+      "updated_date": "2026-11-27T09:11:17.138145",
+      "created_date": "2021-06-07T00:00:00"
     },
     {
       "id": "https://openalex.org/W136310529",
@@ -11242,7 +10865,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7448,
+      "fwci": 0.7342,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
@@ -11253,8 +10876,8 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 92
+        "min": 66,
+        "max": 70
       },
       "biblio": {
         "volume": null,
@@ -11788,8 +11411,8 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 92
+        "min": 57,
+        "max": 65
       },
       "biblio": {
         "volume": null,
@@ -12090,9 +11713,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -12546,6 +12169,379 @@
         }
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W436324498",
+      "doi": null,
+      "title": "The role of outcrop analogue studies for the characterization of aquifer units",
+      "display_name": "The role of outcrop analogue studies for the characterization of aquifer units",
+      "alternate_titles": [],
+      "publication_year": 2010,
+      "publication_date": "2010-01-01",
+      "ids": {
+        "openalex": "https://openalex.org/W436324498",
+        "mag": "436324498"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "mag:436324498",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "https://tubiblio.ulb.tu-darmstadt.de/40461/",
+        "pdf_url": null,
+        "source": null,
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": null
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W436324498"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5047482366",
+            "display_name": "Hussain F. Al Ajmi",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hussain Al Ajmi",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5074383190",
+            "display_name": "Matthias Hinderer",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5528-3728",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5528-3728"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Matthias Hinderer",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5078290557",
+            "display_name": "Martin Keller",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5994-7547",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5994-7547"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Martin Keller",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5070429780",
+            "display_name": "Randolf Rausch",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3635-7821",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3635-7821"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Randolf Rausch",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 57,
+        "max": 65
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10894",
+        "display_name": "Groundwater flow and contamination studies",
+        "score": 0.7143999934196472,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2305",
+          "display_name": "Environmental Engineering"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10894",
+          "display_name": "Groundwater flow and contamination studies",
+          "score": 0.7143999934196472,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2305",
+            "display_name": "Environmental Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.10419999808073044,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13067",
+          "display_name": "Geological Modeling and Analysis",
+          "score": 0.05810000002384186,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/aquifer-characterization",
+          "display_name": "aquifer characterization",
+          "score": 0.9860000014305115
+        },
+        {
+          "id": "https://openalex.org/keywords/hydrogeology",
+          "display_name": "hydrogeology",
+          "score": 0.7329999804496765
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C169212394",
+          "wikidata": "https://www.wikidata.org/wiki/Q531953",
+          "display_name": "Outcrop",
+          "level": 2,
+          "score": 0.7190070748329163
+        },
+        {
+          "id": "https://openalex.org/C75622301",
+          "wikidata": "https://www.wikidata.org/wiki/Q208791",
+          "display_name": "Aquifer",
+          "level": 3,
+          "score": 0.6806682348251343
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.5770804286003113
+        },
+        {
+          "id": "https://openalex.org/C2780841128",
+          "wikidata": "https://www.wikidata.org/wiki/Q5073781",
+          "display_name": "Characterization (materials science)",
+          "level": 2,
+          "score": 0.5183807015419006
+        },
+        {
+          "id": "https://openalex.org/C39432304",
+          "wikidata": "https://www.wikidata.org/wiki/Q188847",
+          "display_name": "Environmental science",
+          "level": 0,
+          "score": 0.32508498430252075
+        },
+        {
+          "id": "https://openalex.org/C76886044",
+          "wikidata": "https://www.wikidata.org/wiki/Q2883300",
+          "display_name": "Hydrology (agriculture)",
+          "level": 2,
+          "score": 0.32231056690216064
+        },
+        {
+          "id": "https://openalex.org/C114793014",
+          "wikidata": "https://www.wikidata.org/wiki/Q52109",
+          "display_name": "Geomorphology",
+          "level": 1,
+          "score": 0.2909235954284668
+        },
+        {
+          "id": "https://openalex.org/C76177295",
+          "wikidata": "https://www.wikidata.org/wiki/Q161598",
+          "display_name": "Groundwater",
+          "level": 2,
+          "score": 0.2490200698375702
+        },
+        {
+          "id": "https://openalex.org/C187320778",
+          "wikidata": "https://www.wikidata.org/wiki/Q1349130",
+          "display_name": "Geotechnical engineering",
+          "level": 1,
+          "score": 0.1943080723285675
+        },
+        {
+          "id": "https://openalex.org/C192562407",
+          "wikidata": "https://www.wikidata.org/wiki/Q228736",
+          "display_name": "Materials science",
+          "level": 0,
+          "score": 0.0882696807384491
+        },
+        {
+          "id": "https://openalex.org/C171250308",
+          "wikidata": "https://www.wikidata.org/wiki/Q11468",
+          "display_name": "Nanotechnology",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "mag:436324498",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://tubiblio.ulb.tu-darmstadt.de/40461/",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": null
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W3023924693",
+        "https://openalex.org/W2608951939",
+        "https://openalex.org/W2323455798",
+        "https://openalex.org/W3092197052",
+        "https://openalex.org/W2921814408",
+        "https://openalex.org/W2320514888",
+        "https://openalex.org/W7096245410",
+        "https://openalex.org/W1614094616",
+        "https://openalex.org/W2061723352",
+        "https://openalex.org/W6998529196"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W436324498",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-21T10:27:49.728292",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -14039,7 +14035,13 @@
       "sustainable_development_goals": [],
       "study_designs": [],
       "awards": [],
-      "funders": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322930",
+          "display_name": "Ministerio de Ciencia e Innovación",
+          "ror": null
+        }
+      ],
       "has_content": {
         "grobid_xml": true,
         "pdf": true
@@ -14620,7 +14622,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1821045717",
       "counts_by_year": [],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-11-30T10:53:49.223530",
       "created_date": "2016-06-24T00:00:00"
     },
     {

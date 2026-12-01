@@ -4,7 +4,7 @@
     <title>Integrative Dashboard</title>
     <link>https://digitalgeosciences.github.io/dashboard3.2/</link>
     <description>Recent publications with OpenAlex abstracts and topics.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 02:38:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:52:23 GMT</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>Optimizing Mineral Exploration Workflows: A Quantitative Evaluation of the Agreement Between Handheld and Laboratory Geochemical and Petrophysical Instruments</title>
@@ -664,7 +664,7 @@
       <link>https://doi.org/10.23736/s1973-9087.26.09788-1</link>
       <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">https://openalex.org/W7213471881</guid>
-      <dc:creator>Fary Khan, Bhasker Amatya, Gaj Panagoda, Walter R. Frontera, Francesca Gimigliano, Levent Özçakar, Vũ Nguyễn, Steven J. FAUX, Jorge Laíns, Marta Imamura, Gerard E. Francisco, Leonard SW Li, Jianan LI, Linamara Rizzo Battistella, Joel A. DeLisa, John Melvin, ISPRM 2026 PC Meeting Collaborators</dc:creator>
+      <dc:creator>Fary Khan, Bhasker Amatya, Gaj Panagoda, Walter R. Frontera, Francesca Gimigliano, Levent Özçakar, Vũ Nguyễn, S. Faux, Jorge Laíns, Marta Imamura, Gerard E. Francisco, Leonard SW Li, Jianan LI, Linamara Rizzo Battistella, Joel A. DeLisa, John Melvin, ISPRM 2026 PC Meeting Collaborators</dc:creator>
       <dc:publisher>European Journal of Physical and Rehabilitation Medicine</dc:publisher>
       <category>Cabinet (room)</category>
       <category>Public relations</category>
@@ -1108,6 +1108,20 @@
       <description>Abstract: Riyadh, the capital of Saudi Arabia, is currently undergoing one of the most rapid periods of urbanization and growth in the Gulf region. An accurate assessment of Land Use/Land Cover (LULC) mapping faces significant challenges in a unique semi-arid environment. Traditional pixel-based remote sensing classification methods often struggle in such contexts due to spectral confusion, particularly between built-up areas and desert landscapes. For this reason, this study aims to evaluate and investigate the performance and limitations of supervised (Maximum Likelihood) and unsupervised (K-means) classification techniques using Sentinel-2 level-2 imagery at 10 m resolution for semi-arid to arid regions and propose the most effective approach. Despite the moderate performance of these methods, a notable research gap exists in applying advanced techniques tailored for arid environments, where vegetation classification remains particularly challenging, yielding user accuracies of 28–44%. The findings indicate that while supervised classification outperformed unsupervised methods, achieving an overall accuracy of 64% (Kappa = 0.52) compared to 49% (Kappa = 0.32) for unsupervised approaches, both methods struggled with classifying spectrally similar regions, such as built-up and desert areas, yielding user accuracies of 28–44%. This research suggests that exploring advanced deep learning methods, specifically convolutional neural networks, could potentially address the limitations obser…&#10;Topics: Remote sensing, Artificial intelligence, Computer science, Land use, Pattern recognition (psychology)&#10;Venue: Discover Geoscience&#10;Year: 2026&#10;Citations: 1</description>
     </item>
     <item>
+      <title>The potential for CO2 disposal in Harrat Rahat and other volcanic fields in the Arabian Peninsula</title>
+      <link>https://doi.org/10.1016/j.geogeo.2026.100552</link>
+      <pubDate>Mon, 29 Jun 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://openalex.org/W7166506158</guid>
+      <dc:creator>Miliausha V. Petrova, Jakub Fedorik, Abdulkader M. Afifi</dc:creator>
+      <dc:publisher>Geosystems and Geoenvironment</dc:publisher>
+      <category>Geology</category>
+      <category>Volcano</category>
+      <category>Peninsula</category>
+      <category>Geochemistry</category>
+      <category>Sinkhole</category>
+      <description>Abstract: This paper assesses the possibility of in-situ CO 2 mineralization in the Oligocene-Holocene basalt lava fields in the Arabian Peninsula. We consider the application of two methods: the injection of CO 2 dissolved in water (Carbfix method) and the injection of supercritical CO 2 . Both methods require thick water-saturated basalt aquifers exceeding 400 m and 800 m in thickness, respectively. A total of 23 basalt fields were mapped and evaluated for CO 2 disposal by either method. The basalt fields are distinguished into an older (30-14 Ma) generation of dissected fields, forming mesas above the Arabian Plateau, and a younger (14-0 Ma) generation of relatively uneroded fields. Most consist of unaltered basalts, which locally exhibit natural carbonation by calcite precipitation in fractures. The volcanic fields were fed by monogenetic volcanoes along four major trends, which vary from NNW to ENE. The thickness of each lava field and its groundwater aquifer height were estimated based on its geologic and topographic setting using a digital elevation model. This study found that most of the lava fields are not suitable for CO 2 disposal because the basalts are either too thin or are located higher than the groundwater table. However, there are areas in Harrat Rahat and the Yemen Traps that contain sufficient basalt thickness and groundwater aquifers for CO 2 mineralization. This study presents an approach for evaluating CO 2 disposal potential on basalt fields in desert regions. …&#10;Topics: Geology, Volcano, Peninsula, Geochemistry, Sinkhole&#10;Venue: Geosystems and Geoenvironment&#10;Year: 2026&#10;Citations: 1</description>
+    </item>
+    <item>
       <title>Hydrogeochemical Controls and Anthropogenic Impacts on Water Quality in an Arid Wadi-Dam System, Saudi Arabia</title>
       <link>https://doi.org/10.3390/earth7040107</link>
       <pubDate>Thu, 25 Jun 2026 00:00:00 GMT</pubDate>
@@ -1154,7 +1168,7 @@
       <link>https://doi.org/10.1016/j.palaeo.2026.113986</link>
       <pubDate>Thu, 18 Jun 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">https://openalex.org/W7165128792</guid>
-      <dc:creator>Maria Ardila-Sanchez, Jihede Haj Messaoud, Amir Kalifi, Khalil Ibrahim, Muhammad Usman, Israa S. Abu‐Mahfouz, Samer Aljurf, Volker Vahrenkamp, J. H. Powell, Frans van Buchem</dc:creator>
+      <dc:creator>Maria Ardila-Sanchez, Jihede Haj Messaoud, Amir Kalifi, Khalil M Ibrahim, Muhammad Usman, Israa S. Abu‐Mahfouz, Samer Aljurf, Volker Vahrenkamp, J. H. Powell, Frans van Buchem</dc:creator>
       <dc:publisher>Palaeogeography Palaeoclimatology Palaeoecology</dc:publisher>
       <category>Geology</category>
       <category>Upwelling</category>
@@ -1218,6 +1232,20 @@
       <category>Oil shale</category>
       <category>Dolomite</category>
       <description>Abstract: The present work aims to quantify the Lam lithological and reservoir petrophysical characteristics of the Late Jurassic in the Habban oil field, Marib Shabwah Basin, Yemen, from the wireline logs and core data. The results revealed that the Lam Member rocks consist of an interbedded sequence of claystone, intercalated limestone, dolomite claystone, and sandstone. Lam Member lithology consists of clayey and strongly carbonate-cemented, very fine to coarse-grained Sandstone, divided into three main layers with possible reservoir units in the upper and lower sections. The Lam Member rocks are encountered with a relatively thick thickness reaching up to 5008 m and have reasonable porosity (11-25%), shale content (15-25 %), and high hydrocarbon saturation in the Habban oil field up to (70%) with maximum pay thicknesses reaching 40 m. A scatter plot of petrophysical gamma ray values versus core gamma ray values gave an approximate linear relationship. Also, Cross-plots of porosity-density values versus core values revealed a linear relationship between the two datasets. Poor-sorting, pore-filling with clay, and carbonate cementation are the main causes of poor reservoir quality. The Lam reservoir is a tight or unconventional that will rely on Perforating, natural fracturing, and/or fracture stimulation to produce oil.&#10;Topics: Petrophysics, Geology, Lithology, Oil shale, Dolomite&#10;Venue: Scientific Contributions Oil and Gas&#10;Year: 2026&#10;Citations: 1</description>
+    </item>
+    <item>
+      <title>Trace element mobility during the injection of water-dissolved CO2 into basalts</title>
+      <link>https://doi.org/10.1038/s41598-026-57307-6</link>
+      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://openalex.org/W7164180042</guid>
+      <dc:creator>Abdirizak Omar, Mouadh Addassi, Niccolò Menegoni, Serguey Arkadakskiy, Jakub Fedorik, Zeyad Ahmed, Noushad Kunnummal, Thomas Finkbeiner, Sigurdur R. Gislason, Abdulkader M. Afifi, Hussein Hoteit, Éric H. Oelkers</dc:creator>
+      <dc:publisher>Scientific Reports</dc:publisher>
+      <category>Trace element</category>
+      <category>Mineralization (soil science)</category>
+      <category>Basalt</category>
+      <category>Groundwater</category>
+      <category>Environmental chemistry</category>
+      <description>Abstract: In-situ carbon mineralization in basalts has been identified as a permanent and scalable method to sequester CO2 in the subsurface. The extent of potentially toxic trace element mobilization during basalt dissolution, however, remains poorly constrained. The Jizan carbon sequestration pilot was undertaken to assess the potential for carbon disposal through the mineralization of water-dissolved CO2 injected into subsurface basalts in arid regions. The temporal evolution of trace element and potentially toxic metal concentrations in the Jizan groundwater during and following the injection of CO2-charged water and its recirculation has been assessed. Twenty-eight representative production well fluid samples were selected and analyzed by ICP-MS. Element mobility was quantified by comparing the increase in concentration of the selected elements in the aqueous phase to the corresponding increase in sodium concentration. Results indicate that the mobility of trace elements in the Jizan system is limited, with the average mobility of most trace elements remaining below 20% of that of sodium. Furthermore, the maximum measured concentrations of most trace elements are significantly below the acceptable levels in drinking water before, during, and after the CO2 injection. These observations suggest the risk of groundwater pollution during in-situ carbon mineralization efforts in basalt is likely minimal.&#10;Topics: Trace element, Mineralization (soil science), Basalt, Groundwater, Environmental chemistry&#10;Venue: Scientific Reports&#10;Year: 2026&#10;Citations: 0</description>
     </item>
     <item>
       <title>Vision-language models for automated carbonate petrography and depositional environment interpretation</title>
@@ -1372,34 +1400,6 @@
       <category>Transition (genetics)</category>
       <category>Critical thinking</category>
       <description>Topics: Raw material, Engineering ethics, Engineering, Transition (genetics), Critical thinking&#10;Venue: Geoenergy&#10;Year: 2026&#10;Citations: 0</description>
-    </item>
-    <item>
-      <title>Stratigraphic Encoding of Eccentricity and Obliquity Phases in Middle Miocene Glacioeustatic Cycles</title>
-      <link>https://doi.org/10.1016/j.palaeo.2026.113927</link>
-      <pubDate>Tue, 26 May 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">https://openalex.org/W7162405760</guid>
-      <dc:creator>Ahmed Abdeldaim, Mohammad Alsuwaidi, Khaled M. Al-Kahtany, Sherif Farouk</dc:creator>
-      <dc:publisher>Palaeogeography Palaeoclimatology Palaeoecology</dc:publisher>
-      <category>Geology</category>
-      <category>Paleontology</category>
-      <category>Eccentricity (behavior)</category>
-      <category>Encoding (memory)</category>
-      <category>Palaeogeography</category>
-      <description>Topics: Geology, Paleontology, Eccentricity (behavior), Encoding (memory), Palaeogeography&#10;Venue: Palaeogeography Palaeoclimatology Palaeoecology&#10;Year: 2026&#10;Citations: 3</description>
-    </item>
-    <item>
-      <title>Assessing the effect of sample size on laboratory acoustic velocity measurements of bioturbated carbonate rocks of Hanifa Formation, Saudi Arabia</title>
-      <link>https://doi.org/10.1007/s13146-026-01286-2</link>
-      <pubDate>Tue, 26 May 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">https://openalex.org/W7162439439</guid>
-      <dc:creator>Ayman Fazea Al-Lehyani, Hassan A. Eltom, Ammar El‐Husseiny, Abdullatif Abdulrahman Al-Shuhail, Sherif M. Hanafy, Michael A. Kaminski, Mohamed Mahmoud, Paul Irikefe Edigbue</dc:creator>
-      <dc:publisher>Carbonates and Evaporites</dc:publisher>
-      <category>Porosity</category>
-      <category>Standard deviation</category>
-      <category>Core sample</category>
-      <category>Geology</category>
-      <category>Mineralogy</category>
-      <description>Abstract: We investigated the influence of sample size on laboratory compressional-wave velocity ($$\:{V}_{p}$$) in bioturbated carbonates from the upper Ulayyah Member of the Hanifa Formation. A total of thirty core plugs, ranging from 1.5 to 6 inches, were extracted from five boulders. These samples were analyzed using medical CT imaging, characterized through dyed thin sections, and assessed for porosity (both helium and bulk density) as well as $$\:{V}_{p}$$ using the Proseq ® ultrasonic system. The samples were categorized into two styles: Burrow Network (BN) and Bioretexturing (BR). The bulk porosity for both styles was found to be comparable, with a median of approximately 15.9%, after the exclusion of two probable cemented outliers. However, the behavior of $$\:{V}_{p}$$ varied between the two styles: the mean $$\:{V}_{p}$$ for BN was approximately 4,931 m/s (with a standard deviation of 158 m/s), which exhibited an increase with core diameter (log fit R²≈0.67), converging around 3 to 4 inches. In contrast, the mean $$\:{V}_{p}$$ for BR was approximately 4,630 m/s (with a standard deviation of 228 m/s), demonstrating a weak dependence on size (R²≈0.05) and a stronger influence of porosity (R² reaching up to 0.87 when outliers were excluded). We conclude that the representative elementary volume for acoustic measurements is contingent upon bioturbation: in our dataset, BN samples demonstrate convergence towards a stable ultrasonic Vp at around 3–4 inches; considering the restric…&#10;Topics: Porosity, Standard deviation, Core sample, Geology, Mineralogy&#10;Venue: Carbonates and Evaporites&#10;Year: 2026&#10;Citations: 0</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,7 @@
     "observed_orcids": [],
     "display_name": "Khalid Al Ramadan",
     "type": null,
+    "is_claimed": false,
     "raw_author_names": [
       "Khalid Al Ramadan",
       "Khalid Ramadan"
@@ -876,19 +877,19 @@
         "value_usd": 3550
       },
       "apc_paid": null,
-      "fwci": 2.9237,
+      "fwci": 2.908,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 52,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88012152,
+        "value": 0.87953985,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 87,
-        "max": 99
+        "min": 93,
+        "max": 94
       },
       "biblio": {
         "volume": "77",
@@ -1186,9 +1187,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -1922,19 +1923,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3665,
+      "fwci": 0.3637,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.43139324,
+        "value": 0.42993053,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 97
+        "min": 81,
+        "max": 82
       },
       "biblio": {
         "volume": "66",
@@ -2876,8 +2877,8 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 95
+        "min": 73,
+        "max": 75
       },
       "biblio": {
         "volume": "37",
@@ -3617,19 +3618,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0352,
+      "fwci": 2.1016,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78444748,
+        "value": 0.79164835,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 87,
-        "max": 93
+        "min": 56,
+        "max": 65
       },
       "biblio": {
         "volume": null,
@@ -3841,9 +3842,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 1,
-          "display_name": "Life below water"
+          "score": 1
         }
       ],
       "study_designs": [],
