@@ -12,7 +12,7 @@
     ],
     "full_name": "Jacques Manivit",
     "works_count": 8,
-    "cited_by_count": 368,
+    "cited_by_count": 370,
     "summary_stats": {
       "2yr_mean_citedness": 1,
       "h_index": 6,
@@ -145,7 +145,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000109,
+        "value": 0.0000108,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -349,13 +349,13 @@
         "year": 2021,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 21
+        "cited_by_count": 22
       },
       {
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 27
+        "cited_by_count": 28
       },
       {
         "year": 2023,
@@ -390,7 +390,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5051867931",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5051867931",
-    "updated_date": "2026-11-29T11:03:34",
+    "updated_date": "2026-12-01T10:48:37",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -402,6 +402,7 @@
       "alternate_titles": [],
       "publication_year": 1987,
       "publication_date": "1987-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W1968584894",
         "doi": "https://doi.org/10.1016/s0016-6995(87)80071-2",
@@ -683,10 +684,10 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 1.3126,
+      "fwci": 1.3124,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 122,
+      "cited_by_count": 124,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0.77032923,
@@ -971,11 +972,11 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 11
+          "cited_by_count": 12
         },
         {
           "year": 2021,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2020,
@@ -1010,7 +1011,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -1021,6 +1022,7 @@
       "alternate_titles": [],
       "publication_year": 1990,
       "publication_date": "1990-11-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2320526590",
         "doi": "https://doi.org/10.2113/gssgfbull.vi.6.1025",
@@ -1203,7 +1205,7 @@
         "value_usd": 539
       },
       "apc_paid": null,
-      "fwci": 0.5026,
+      "fwci": 0.5025,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 95,
@@ -2172,6 +2174,7 @@
       "alternate_titles": [],
       "publication_year": 2001,
       "publication_date": "2001-01-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2571373978",
         "doi": "https://doi.org/10.2113/geoarabia060163",
@@ -2409,7 +2412,7 @@
       "cited_by_count": 85,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6,
+        "value": 0.60033686,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3393,6 +3396,7 @@
       "alternate_titles": [],
       "publication_year": 1987,
       "publication_date": "1987-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2070255403",
         "doi": "https://doi.org/10.1016/s0016-6995(87)80074-8",
@@ -3982,6 +3986,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-02-23",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4381681826",
         "doi": "https://doi.org/10.5802/crgeos.217"
@@ -4337,13 +4342,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.9207,
+      "fwci": 1.9281,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83992864,
+        "value": 0.84038399,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5757,6 +5762,7 @@
       "alternate_titles": [],
       "publication_year": 1987,
       "publication_date": "1987-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W57810535",
         "mag": "57810535"
@@ -6512,6 +6518,7 @@
       "alternate_titles": [],
       "publication_year": 1966,
       "publication_date": "1966-01-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2724564388",
         "doi": "https://doi.org/10.2113/gssgfbull.s7-viii.3.347",
@@ -7131,6 +7138,7 @@
       "alternate_titles": [],
       "publication_year": 1996,
       "publication_date": "1996-06-04",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2089169648",
         "doi": "https://doi.org/10.3997/2214-4609.201409151",

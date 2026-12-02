@@ -18,7 +18,7 @@
     ],
     "full_name": "ZIAD RAFIQ BEYDOUN",
     "works_count": 63,
-    "cited_by_count": 2236,
+    "cited_by_count": 2237,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 23,
@@ -215,7 +215,7 @@
       {
         "id": "https://openalex.org/T12639",
         "display_name": "Global Energy and Sustainability Research",
-        "value": 0.0000674,
+        "value": 0.0000673,
         "subfield": {
           "id": "https://openalex.org/subfields/2105",
           "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -540,7 +540,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5077725431",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5077725431",
-    "updated_date": "2026-11-30T11:46:03",
+    "updated_date": "2026-12-01T10:48:37",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -552,6 +552,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2282472653",
         "doi": "https://doi.org/10.1306/st33533",
@@ -667,7 +668,7 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 8.3214,
+      "fwci": 8.3713,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 402,
@@ -1725,1189 +1726,6 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
-      "id": "https://openalex.org/W2122379499",
-      "doi": "https://doi.org/10.1111/j.1747-5457.1992.tb00959.x",
-      "title": "THE RED SEA — GULF OF ADEN: BIOSTRATIGRAPHY, LITHOSTRATIGRAPHY AND PALAEOENVIRONMENTS",
-      "display_name": "THE RED SEA — GULF OF ADEN: BIOSTRATIGRAPHY, LITHOSTRATIGRAPHY AND PALAEOENVIRONMENTS",
-      "alternate_titles": [],
-      "publication_year": 1992,
-      "publication_date": "1992-01-01",
-      "ids": {
-        "openalex": "https://openalex.org/W2122379499",
-        "doi": "https://doi.org/10.1111/j.1747-5457.1992.tb00959.x",
-        "mag": "2122379499"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1111/j.1747-5457.1992.tb00959.x",
-        "doi": "https://doi.org/10.1111/j.1747-5457.1992.tb00959.x",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1111/j.1747-5457.1992.tb00959.x",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S198628674",
-          "display_name": "Journal of Petroleum Geology",
-          "issn_l": "0141-6421",
-          "issn": [
-            "0141-6421",
-            "1747-5457"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-c",
-            "jufo-1",
-            "norway-1",
-            "poland-70",
-            "russia-white-list-1"
-          ],
-          "host_organization": "https://openalex.org/P4310320595",
-          "host_organization_name": "Wiley",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320595"
-          ],
-          "host_organization_lineage_names": [
-            "Wiley"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Journal of Petroleum Geology",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2122379499"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5103499964",
-            "display_name": "Geraint Wyn Hughes",
-            "type": null,
-            "orcid": "https://orcid.org/0009-0007-2140-8370",
-            "observed_orcids": [
-              "https://orcid.org/0009-0007-2140-8370"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I62856769",
-              "display_name": "Saudi Aramco (United States)",
-              "ror": "https://ror.org/035n7q728",
-              "country_code": "US",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841",
-                "https://openalex.org/I62856769"
-              ]
-            }
-          ],
-          "countries": [
-            "SA",
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "G. W. Hughes",
-          "raw_affiliation_strings": [
-            "*Simon-Robertson, Llandudno, Gwynedd, LL30 ISA, Wales, UK. Present address: Saudi Aramco, Research and Development Divison, PO Box 5000, Dharan 31311. Saudi Arbaia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "*Simon-Robertson, Llandudno, Gwynedd, LL30 ISA, Wales, UK. Present address: Saudi Aramco, Research and Development Divison, PO Box 5000, Dharan 31311. Saudi Arbaia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841",
-                "https://openalex.org/I62856769"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5077725431",
-            "display_name": "Z. R. Beydoun",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I98635879",
-              "display_name": "American University of Beirut",
-              "ror": "https://ror.org/04pznsd21",
-              "country_code": "LB",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I98635879"
-              ]
-            }
-          ],
-          "countries": [
-            "LB"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Z. R. Beydoun",
-          "raw_affiliation_strings": [
-            "**American University of Beirut, Lebanon, and Marathon International Petroleum (GB) Ltd., London, UK. (Project Scientific Director, UNDP/World Bank Red Sea — Gulf of Aden Regional Hydrocarbon Study Project)"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "**American University of Beirut, Lebanon, and Marathon International Petroleum (GB) Ltd., London, UK. (Project Scientific Director, UNDP/World Bank Red Sea — Gulf of Aden Regional Hydrocarbon Study Project)",
-              "institution_ids": [
-                "https://openalex.org/I98635879"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 3,
-      "institutions_distinct_count": 3,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": {
-        "value": 3400,
-        "currency": "USD",
-        "value_usd": 3400
-      },
-      "apc_paid": null,
-      "fwci": 3.3622,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 115,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.89620316,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 92,
-        "max": 99
-      },
-      "biblio": {
-        "volume": "15",
-        "issue": "s3",
-        "first_page": "135",
-        "last_page": "156"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T13177",
-        "display_name": "Geological and Geophysical Studies",
-        "score": 0.8252000212669373,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1907",
-          "display_name": "Geology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T13177",
-          "display_name": "Geological and Geophysical Studies",
-          "score": 0.8252000212669373,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.07259999960660934,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.060600001364946365,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/red-sea",
-          "display_name": "Red Sea",
-          "score": 0.8700000047683716
-        },
-        {
-          "id": "https://openalex.org/keywords/gulf-of-aden",
-          "display_name": "Gulf of Aden",
-          "score": 0.996999979019165
-        },
-        {
-          "id": "https://openalex.org/keywords/biostratigraphy",
-          "display_name": "biostratigraphy",
-          "score": 0.9129999876022339
-        },
-        {
-          "id": "https://openalex.org/keywords/lithostratigraphy",
-          "display_name": "lithostratigraphy",
-          "score": 0.9959999918937683
-        },
-        {
-          "id": "https://openalex.org/keywords/paleoenvironment",
-          "display_name": "paleoenvironment",
-          "score": 0.9919999837875366
-        },
-        {
-          "id": "https://openalex.org/keywords/rift-development",
-          "display_name": "rift development",
-          "score": 0.628000020980835
-        },
-        {
-          "id": "https://openalex.org/keywords/miocene-sediments",
-          "display_name": "Miocene sediments",
-          "score": 0.5640000104904175
-        },
-        {
-          "id": "https://openalex.org/keywords/gulf-of-suez",
-          "display_name": "Gulf of Suez",
-          "score": 0.7229999899864197
-        },
-        {
-          "id": "https://openalex.org/keywords/rudeis-formation",
-          "display_name": "Rudeis Formation",
-          "score": 0.9800000190734863
-        },
-        {
-          "id": "https://openalex.org/keywords/kareem-formation",
-          "display_name": "Kareem Formation",
-          "score": 0.890999972820282
-        },
-        {
-          "id": "https://openalex.org/keywords/stratigraphic-correlation",
-          "display_name": "stratigraphic correlation",
-          "score": 0.5180000066757202
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8929604291915894
-        },
-        {
-          "id": "https://openalex.org/C61721801",
-          "wikidata": "https://www.wikidata.org/wiki/Q864826",
-          "display_name": "Biostratigraphy",
-          "level": 2,
-          "score": 0.7880761623382568
-        },
-        {
-          "id": "https://openalex.org/C40616122",
-          "wikidata": "https://www.wikidata.org/wiki/Q856124",
-          "display_name": "Lithostratigraphy",
-          "level": 3,
-          "score": 0.726746141910553
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.6909834146499634
-        },
-        {
-          "id": "https://openalex.org/C204330871",
-          "wikidata": "https://www.wikidata.org/wiki/Q55810",
-          "display_name": "Paleogene",
-          "level": 3,
-          "score": 0.5496037602424622
-        },
-        {
-          "id": "https://openalex.org/C50682988",
-          "wikidata": "https://www.wikidata.org/wiki/Q473935",
-          "display_name": "Rift",
-          "level": 3,
-          "score": 0.49522748589515686
-        },
-        {
-          "id": "https://openalex.org/C202783661",
-          "wikidata": "https://www.wikidata.org/wiki/Q83222",
-          "display_name": "Mesozoic",
-          "level": 3,
-          "score": 0.4930135905742645
-        },
-        {
-          "id": "https://openalex.org/C146588470",
-          "wikidata": "https://www.wikidata.org/wiki/Q742139",
-          "display_name": "Facies",
-          "level": 3,
-          "score": 0.4927716553211212
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.2660217881202698
-        }
-      ],
-      "mesh": [],
-      "locations_count": 2,
-      "locations": [
-        {
-          "id": "doi:10.1111/j.1747-5457.1992.tb00959.x",
-          "doi": "https://doi.org/10.1111/j.1747-5457.1992.tb00959.x",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1111/j.1747-5457.1992.tb00959.x",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S198628674",
-            "display_name": "Journal of Petroleum Geology",
-            "issn_l": "0141-6421",
-            "issn": [
-              "0141-6421",
-              "1747-5457"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-c",
-              "jufo-1",
-              "norway-1",
-              "poland-70",
-              "russia-white-list-1"
-            ],
-            "host_organization": "https://openalex.org/P4310320595",
-            "host_organization_name": "Wiley",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320595"
-            ],
-            "host_organization_lineage_names": [
-              "Wiley"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Journal of Petroleum Geology",
-          "raw_type": "journal-article"
-        },
-        {
-          "id": "doi:10.1306/bf9ab701-0eb6-11d7-8643000102c1865d",
-          "doi": "https://doi.org/10.1306/bf9ab701-0eb6-11d7-8643000102c1865d",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1306/bf9ab701-0eb6-11d7-8643000102c1865d",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S198628674",
-            "display_name": "Journal of Petroleum Geology",
-            "issn_l": "0141-6421",
-            "issn": [
-              "0141-6421",
-              "1747-5457"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-c",
-              "jufo-1",
-              "norway-1",
-              "poland-70",
-              "russia-white-list-1"
-            ],
-            "host_organization": "https://openalex.org/P4310320595",
-            "host_organization_name": "Wiley",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320595"
-            ],
-            "host_organization_lineage_names": [
-              "Wiley"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Journal of Petroleum Geology",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320307855",
-          "display_name": "World Bank Group",
-          "ror": "https://ror.org/00ae7jd04"
-        }
-      ],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 28,
-      "referenced_works": [
-        "https://openalex.org/W62718268",
-        "https://openalex.org/W168399852",
-        "https://openalex.org/W183004252",
-        "https://openalex.org/W255067108",
-        "https://openalex.org/W608719650",
-        "https://openalex.org/W618083525",
-        "https://openalex.org/W1966027382",
-        "https://openalex.org/W1978905410",
-        "https://openalex.org/W1985428716",
-        "https://openalex.org/W2022568017",
-        "https://openalex.org/W2071145119",
-        "https://openalex.org/W2103184619",
-        "https://openalex.org/W2131910978",
-        "https://openalex.org/W2146266047",
-        "https://openalex.org/W2147650435",
-        "https://openalex.org/W2152241636",
-        "https://openalex.org/W2495510737",
-        "https://openalex.org/W2605707177",
-        "https://openalex.org/W2885696621",
-        "https://openalex.org/W2979791090",
-        "https://openalex.org/W3159158602",
-        "https://openalex.org/W3171454199",
-        "https://openalex.org/W3195490053",
-        "https://openalex.org/W3212740848",
-        "https://openalex.org/W4233573547",
-        "https://openalex.org/W4387961395",
-        "https://openalex.org/W7047388463",
-        "https://openalex.org/W7217161243"
-      ],
-      "related_works": [
-        "https://openalex.org/W4392895071",
-        "https://openalex.org/W134648490",
-        "https://openalex.org/W2321929226",
-        "https://openalex.org/W1978905410",
-        "https://openalex.org/W205489788",
-        "https://openalex.org/W33769580",
-        "https://openalex.org/W3169602749",
-        "https://openalex.org/W2078711059",
-        "https://openalex.org/W2035310978",
-        "https://openalex.org/W2006254584"
-      ],
-      "abstract_inverted_index": {
-        "Sediments": [
-          0
-        ],
-        "of": [
-          1,
-          40,
-          51,
-          60,
-          105,
-          108,
-          112,
-          115,
-          125,
-          140,
-          162,
-          166,
-          174,
-          178,
-          181,
-          229,
-          232
-        ],
-        "Palaeozoic,": [
-          2
-        ],
-        "Mesozoic": [
-          3
-        ],
-        "and": [
-          4,
-          16,
-          24,
-          65,
-          91,
-          103,
-          123,
-          132,
-          170,
-          221,
-          225,
-          242,
-          253
-        ],
-        "early": [
-          5,
-          96
-        ],
-        "Palaeogene": [
-          6
-        ],
-        "ages": [
-          7
-        ],
-        "experienced": [
-          8
-        ],
-        "a": [
-          9,
-          45,
-          48,
-          134,
-          156,
-          163,
-          187
-        ],
-        "similar": [
-          10,
-          49
-        ],
-        "geological": [
-          11
-        ],
-        "history": [
-          12,
-          165
-        ],
-        "in": [
-          13,
-          33,
-          57,
-          86,
-          98
-        ],
-        "Ethiopia,": [
-          14,
-          63
-        ],
-        "Yemen": [
-          15,
-          64
-        ],
-        "Somalia.": [
-          17
-        ],
-        "During": [
-          18
-        ],
-        "the": [
-          19,
-          34,
-          38,
-          70,
-          83,
-          87,
-          95,
-          99,
-          113,
-          120,
-          138,
-          144,
-          175,
-          179,
-          193,
-          198,
-          217,
-          230,
-          249
-        ],
-        "late": [
-          20,
-          84
-        ],
-        "Eocene,": [
-          21
-        ],
-        "however,": [
-          22
-        ],
-        "uplift": [
-          23
-        ],
-        "differential": [
-          25
-        ],
-        "erosion": [
-          26
-        ],
-        "took": [
-          27
-        ],
-        "place,": [
-          28
-        ],
-        "prior": [
-          29
-        ],
-        "to": [
-          30,
-          79,
-          137,
-          212
-        ],
-        "rift": [
-          31,
-          117
-        ],
-        "development": [
-          32,
-          111
-        ],
-        "middle": [
-          35
-        ],
-        "Oligocene,": [
-          36
-        ],
-        "when": [
-          37
-        ],
-        "proto‐Gulf": [
-          39
-        ],
-        "Aden": [
-          41,
-          116
-        ],
-        "became": [
-          42
-        ],
-        "established.": [
-          43
-        ],
-        "To": [
-          44
-        ],
-        "certain": [
-          46
-        ],
-        "extent,": [
-          47
-        ],
-        "sequence": [
-          50
-        ],
-        "events": [
-          52
-        ],
-        "had": [
-          53
-        ],
-        "also": [
-          54
-        ],
-        "taken": [
-          55
-        ],
-        "place": [
-          56
-        ],
-        "those": [
-          58
-        ],
-        "regions": [
-          59
-        ],
-        "Egypt,": [
-          61
-        ],
-        "Sudan,": [
-          62
-        ],
-        "Saudi": [
-          66
-        ],
-        "Arabia": [
-          67
-        ],
-        "which": [
-          68,
-          192
-        ],
-        "border": [
-          69
-        ],
-        "Red": [
-          71,
-          89,
-          101,
-          121,
-          199,
-          250
-        ],
-        "Sea,": [
-          72
-        ],
-        "but": [
-          73
-        ],
-        "post‐Eocene": [
-          74
-        ],
-        "subsidence": [
-          75
-        ],
-        "is": [
-          76,
-          127
-        ],
-        "now": [
-          77
-        ],
-        "believed": [
-          78
-        ],
-        "have": [
-          80,
-          201,
-          245
-        ],
-        "commenced": [
-          81
-        ],
-        "during": [
-          82,
-          94
-        ],
-        "Oligocene": [
-          85
-        ],
-        "southern": [
-          88
-        ],
-        "Sea": [
-          90,
-          102,
-          122,
-          200,
-          251
-        ],
-        "progressed": [
-          92
-        ],
-        "later,": [
-          93
-        ],
-        "Miocene,": [
-          97
-        ],
-        "northern": [
-          100
-        ],
-        "Gulf": [
-          104,
-          114,
-          124,
-          180,
-          231
-        ],
-        "Suez.": [
-          106
-        ],
-        "Timing": [
-          107
-        ],
-        "this": [
-          109,
-          205
-        ],
-        "progressive": [
-          110
-        ],
-        "complex": [
-          118
-        ],
-        "through": [
-          119
-        ],
-        "Suez": [
-          126,
-          182,
-          233
-        ],
-        "well": [
-          128
-        ],
-        "constrained": [
-          129
-        ],
-        "by": [
-          130
-        ],
-        "biostratigraphy,": [
-          131
-        ],
-        "provides": [
-          133
-        ],
-        "new": [
-          135
-        ],
-        "approach": [
-          136
-        ],
-        "understanding": [
-          139
-        ],
-        "lithological": [
-          141,
-          147
-        ],
-        "variations": [
-          142,
-          148,
-          196
-        ],
-        "within": [
-          143,
-          197,
-          248
-        ],
-        "region.": [
-          145
-        ],
-        "These": [
-          146
-        ],
-        "have,": [
-          149
-        ],
-        "until": [
-          150
-        ],
-        "now,": [
-          151
-        ],
-        "only": [
-          152,
-          207
-        ],
-        "been": [
-          153,
-          184,
-          202,
-          210,
-          246
-        ],
-        "considered": [
-          154
-        ],
-        "on": [
-          155
-        ],
-        "country‐specific": [
-          157
-        ],
-        "basis,": [
-          158
-        ],
-        "thus": [
-          159
-        ],
-        "hindering": [
-          160
-        ],
-        "establishment": [
-          161
-        ],
-        "regional": [
-          164
-        ],
-        "sedimentation.": [
-          167
-        ],
-        "The": [
-          168
-        ],
-        "well‐understood": [
-          169
-        ],
-        "well‐documented": [
-          171
-        ],
-        "lithostratigraphic": [
-          172
-        ],
-        "nomenclature": [
-          173
-        ],
-        "Miocene": [
-          176
-        ],
-        "succession": [
-          177
-        ],
-        "has": [
-          183,
-          208
-        ],
-        "used": [
-          185
-        ],
-        "as": [
-          186
-        ],
-        "reference,": [
-          188
-        ],
-        "or": [
-          189
-        ],
-        "type,": [
-          190
-        ],
-        "with": [
-          191
-        ],
-        "lateral": [
-          194
-        ],
-        "facies": [
-          195
-        ],
-        "compared.": [
-          203
-        ],
-        "By": [
-          204
-        ],
-        "method": [
-          206
-        ],
-        "it": [
-          209
-        ],
-        "possible": [
-          211
-        ],
-        "produce": [
-          213
-        ],
-        "palaeoenvironmental": [
-          214
-        ],
-        "maps": [
-          215
-        ],
-        "for": [
-          216,
-          222
-        ],
-        "entire": [
-          218
-        ],
-        "study": [
-          219
-        ],
-        "region,": [
-          220
-        ],
-        "each": [
-          223
-        ],
-        "formation": [
-          224
-        ],
-        "member.": [
-          226
-        ],
-        "Lateral": [
-          227
-        ],
-        "equivalents": [
-          228
-        ],
-        "Nukhul,": [
-          234
-        ],
-        "Rudeis,": [
-          235
-        ],
-        "Kareem,": [
-          236
-        ],
-        "Belayim,": [
-          237
-        ],
-        "South": [
-          238
-        ],
-        "Gharib.": [
-          239
-        ],
-        "Zeit,": [
-          240
-        ],
-        "Wardan": [
-          241
-        ],
-        "Shagara": [
-          243
-        ],
-        "Formations": [
-          244
-        ],
-        "identified": [
-          247
-        ],
-        "syn‐rift": [
-          252
-        ],
-        "post‐rift": [
-          254
-        ],
-        "episodes.": [
-          255
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2122379499",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 7
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 7
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 13
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 8
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 10
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2012,
-          "cited_by_count": 3
-        }
-      ],
-      "updated_date": "2026-11-29T10:15:13.290424",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W1543099629",
       "doi": "https://doi.org/10.1306/m55563c12",
       "title": "Petroleum in the Zagros Basin A Late Tertiary Foreland Basin Overprinted onto the Outer Edge of a Vast Hydrocarbon-Rich Paleozoic-Mesozoic Passive-Margin Shelf",
@@ -2915,6 +1733,7 @@
       "alternate_titles": [],
       "publication_year": 1992,
       "publication_date": "1992-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W1543099629",
         "doi": "https://doi.org/10.1306/m55563c12",
@@ -3107,7 +1926,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.4121,
+      "fwci": 2.4037,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 164,
@@ -4016,6 +2835,7 @@
       "alternate_titles": [],
       "publication_year": 1970,
       "publication_date": "1970-12-31",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2045382172",
         "doi": "https://doi.org/10.1098/rsta.1970.0036",
@@ -4129,13 +2949,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0878,
+      "fwci": 2.0871,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 103,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86696658,
+        "value": 0.86632391,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5237,6 +4057,7 @@
       "alternate_titles": [],
       "publication_year": 1969,
       "publication_date": "1969-12-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2147650435",
         "doi": "https://doi.org/10.1144/gsjgs.125.1.0413",
@@ -5343,7 +4164,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4986,
+      "fwci": 0.4983,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 100,
@@ -6255,6 +5076,7 @@
       "alternate_titles": [],
       "publication_year": 1966,
       "publication_date": "1966-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W166150482",
         "doi": "https://doi.org/10.3133/pp560h",
@@ -6627,9 +5449,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5217000246047974,
           "display_name": "Partnerships for the goals",
-          "id": "https://metadata.un.org/sdg/17",
-          "score": 0.5217000246047974
+          "id": "https://metadata.un.org/sdg/17"
         }
       ],
       "study_designs": [],
@@ -7147,6 +5969,1190 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
+      "id": "https://openalex.org/W2122379499",
+      "doi": "https://doi.org/10.1111/j.1747-5457.1992.tb00959.x",
+      "title": "THE RED SEA — GULF OF ADEN: BIOSTRATIGRAPHY, LITHOSTRATIGRAPHY AND PALAEOENVIRONMENTS",
+      "display_name": "THE RED SEA — GULF OF ADEN: BIOSTRATIGRAPHY, LITHOSTRATIGRAPHY AND PALAEOENVIRONMENTS",
+      "alternate_titles": [],
+      "publication_year": 1992,
+      "publication_date": "1992-01-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W2122379499",
+        "doi": "https://doi.org/10.1111/j.1747-5457.1992.tb00959.x",
+        "mag": "2122379499"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1111/j.1747-5457.1992.tb00959.x",
+        "doi": "https://doi.org/10.1111/j.1747-5457.1992.tb00959.x",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1111/j.1747-5457.1992.tb00959.x",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S198628674",
+          "display_name": "Journal of Petroleum Geology",
+          "issn_l": "0141-6421",
+          "issn": [
+            "0141-6421",
+            "1747-5457"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Petroleum Geology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2122379499"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5103499964",
+            "display_name": "Geraint Wyn Hughes",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0007-2140-8370",
+            "observed_orcids": [
+              "https://orcid.org/0009-0007-2140-8370"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I62856769",
+              "display_name": "Saudi Aramco (United States)",
+              "ror": "https://ror.org/035n7q728",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841",
+                "https://openalex.org/I62856769"
+              ]
+            }
+          ],
+          "countries": [
+            "SA",
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "G. W. Hughes",
+          "raw_affiliation_strings": [
+            "*Simon-Robertson, Llandudno, Gwynedd, LL30 ISA, Wales, UK. Present address: Saudi Aramco, Research and Development Divison, PO Box 5000, Dharan 31311. Saudi Arbaia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "*Simon-Robertson, Llandudno, Gwynedd, LL30 ISA, Wales, UK. Present address: Saudi Aramco, Research and Development Divison, PO Box 5000, Dharan 31311. Saudi Arbaia",
+              "institution_ids": [
+                "https://openalex.org/I4210143841",
+                "https://openalex.org/I62856769"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5077725431",
+            "display_name": "Z. R. Beydoun",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I98635879",
+              "display_name": "American University of Beirut",
+              "ror": "https://ror.org/04pznsd21",
+              "country_code": "LB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I98635879"
+              ]
+            }
+          ],
+          "countries": [
+            "LB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Z. R. Beydoun",
+          "raw_affiliation_strings": [
+            "**American University of Beirut, Lebanon, and Marathon International Petroleum (GB) Ltd., London, UK. (Project Scientific Director, UNDP/World Bank Red Sea — Gulf of Aden Regional Hydrocarbon Study Project)"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "**American University of Beirut, Lebanon, and Marathon International Petroleum (GB) Ltd., London, UK. (Project Scientific Director, UNDP/World Bank Red Sea — Gulf of Aden Regional Hydrocarbon Study Project)",
+              "institution_ids": [
+                "https://openalex.org/I98635879"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 3,
+      "institutions_distinct_count": 3,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": {
+        "value": 3400,
+        "currency": "USD",
+        "value_usd": 3400
+      },
+      "apc_paid": null,
+      "fwci": 3.3569,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 115,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.89600789,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 96,
+        "max": 97
+      },
+      "biblio": {
+        "volume": "15",
+        "issue": "s3",
+        "first_page": "135",
+        "last_page": "156"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T13177",
+        "display_name": "Geological and Geophysical Studies",
+        "score": 0.8252000212669373,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1907",
+          "display_name": "Geology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T13177",
+          "display_name": "Geological and Geophysical Studies",
+          "score": 0.8252000212669373,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.07259999960660934,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.060600001364946365,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/red-sea",
+          "display_name": "Red Sea",
+          "score": 0.8700000047683716
+        },
+        {
+          "id": "https://openalex.org/keywords/gulf-of-aden",
+          "display_name": "Gulf of Aden",
+          "score": 0.996999979019165
+        },
+        {
+          "id": "https://openalex.org/keywords/biostratigraphy",
+          "display_name": "biostratigraphy",
+          "score": 0.9129999876022339
+        },
+        {
+          "id": "https://openalex.org/keywords/lithostratigraphy",
+          "display_name": "lithostratigraphy",
+          "score": 0.9959999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/paleoenvironment",
+          "display_name": "paleoenvironment",
+          "score": 0.9919999837875366
+        },
+        {
+          "id": "https://openalex.org/keywords/rift-development",
+          "display_name": "rift development",
+          "score": 0.628000020980835
+        },
+        {
+          "id": "https://openalex.org/keywords/miocene-sediments",
+          "display_name": "Miocene sediments",
+          "score": 0.5640000104904175
+        },
+        {
+          "id": "https://openalex.org/keywords/gulf-of-suez",
+          "display_name": "Gulf of Suez",
+          "score": 0.7229999899864197
+        },
+        {
+          "id": "https://openalex.org/keywords/rudeis-formation",
+          "display_name": "Rudeis Formation",
+          "score": 0.9800000190734863
+        },
+        {
+          "id": "https://openalex.org/keywords/kareem-formation",
+          "display_name": "Kareem Formation",
+          "score": 0.890999972820282
+        },
+        {
+          "id": "https://openalex.org/keywords/stratigraphic-correlation",
+          "display_name": "stratigraphic correlation",
+          "score": 0.5180000066757202
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8929604291915894
+        },
+        {
+          "id": "https://openalex.org/C61721801",
+          "wikidata": "https://www.wikidata.org/wiki/Q864826",
+          "display_name": "Biostratigraphy",
+          "level": 2,
+          "score": 0.7880761623382568
+        },
+        {
+          "id": "https://openalex.org/C40616122",
+          "wikidata": "https://www.wikidata.org/wiki/Q856124",
+          "display_name": "Lithostratigraphy",
+          "level": 3,
+          "score": 0.726746141910553
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.6909834146499634
+        },
+        {
+          "id": "https://openalex.org/C204330871",
+          "wikidata": "https://www.wikidata.org/wiki/Q55810",
+          "display_name": "Paleogene",
+          "level": 3,
+          "score": 0.5496037602424622
+        },
+        {
+          "id": "https://openalex.org/C50682988",
+          "wikidata": "https://www.wikidata.org/wiki/Q473935",
+          "display_name": "Rift",
+          "level": 3,
+          "score": 0.49522748589515686
+        },
+        {
+          "id": "https://openalex.org/C202783661",
+          "wikidata": "https://www.wikidata.org/wiki/Q83222",
+          "display_name": "Mesozoic",
+          "level": 3,
+          "score": 0.4930135905742645
+        },
+        {
+          "id": "https://openalex.org/C146588470",
+          "wikidata": "https://www.wikidata.org/wiki/Q742139",
+          "display_name": "Facies",
+          "level": 3,
+          "score": 0.4927716553211212
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.2660217881202698
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.1111/j.1747-5457.1992.tb00959.x",
+          "doi": "https://doi.org/10.1111/j.1747-5457.1992.tb00959.x",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1111/j.1747-5457.1992.tb00959.x",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S198628674",
+            "display_name": "Journal of Petroleum Geology",
+            "issn_l": "0141-6421",
+            "issn": [
+              "0141-6421",
+              "1747-5457"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-c",
+              "jufo-1",
+              "norway-1",
+              "poland-70",
+              "russia-white-list-1"
+            ],
+            "host_organization": "https://openalex.org/P4310320595",
+            "host_organization_name": "Wiley",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320595"
+            ],
+            "host_organization_lineage_names": [
+              "Wiley"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of Petroleum Geology",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "doi:10.1306/bf9ab701-0eb6-11d7-8643000102c1865d",
+          "doi": "https://doi.org/10.1306/bf9ab701-0eb6-11d7-8643000102c1865d",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1306/bf9ab701-0eb6-11d7-8643000102c1865d",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S198628674",
+            "display_name": "Journal of Petroleum Geology",
+            "issn_l": "0141-6421",
+            "issn": [
+              "0141-6421",
+              "1747-5457"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-c",
+              "jufo-1",
+              "norway-1",
+              "poland-70",
+              "russia-white-list-1"
+            ],
+            "host_organization": "https://openalex.org/P4310320595",
+            "host_organization_name": "Wiley",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320595"
+            ],
+            "host_organization_lineage_names": [
+              "Wiley"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of Petroleum Geology",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320307855",
+          "display_name": "World Bank Group",
+          "ror": "https://ror.org/00ae7jd04"
+        }
+      ],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 28,
+      "referenced_works": [
+        "https://openalex.org/W62718268",
+        "https://openalex.org/W168399852",
+        "https://openalex.org/W183004252",
+        "https://openalex.org/W255067108",
+        "https://openalex.org/W608719650",
+        "https://openalex.org/W618083525",
+        "https://openalex.org/W1966027382",
+        "https://openalex.org/W1978905410",
+        "https://openalex.org/W1985428716",
+        "https://openalex.org/W2022568017",
+        "https://openalex.org/W2071145119",
+        "https://openalex.org/W2103184619",
+        "https://openalex.org/W2131910978",
+        "https://openalex.org/W2146266047",
+        "https://openalex.org/W2147650435",
+        "https://openalex.org/W2152241636",
+        "https://openalex.org/W2495510737",
+        "https://openalex.org/W2605707177",
+        "https://openalex.org/W2885696621",
+        "https://openalex.org/W2979791090",
+        "https://openalex.org/W3159158602",
+        "https://openalex.org/W3171454199",
+        "https://openalex.org/W3195490053",
+        "https://openalex.org/W3212740848",
+        "https://openalex.org/W4233573547",
+        "https://openalex.org/W4387961395",
+        "https://openalex.org/W7047388463",
+        "https://openalex.org/W7217161243"
+      ],
+      "related_works": [
+        "https://openalex.org/W4392895071",
+        "https://openalex.org/W134648490",
+        "https://openalex.org/W2321929226",
+        "https://openalex.org/W1978905410",
+        "https://openalex.org/W205489788",
+        "https://openalex.org/W33769580",
+        "https://openalex.org/W3169602749",
+        "https://openalex.org/W2078711059",
+        "https://openalex.org/W2035310978",
+        "https://openalex.org/W2006254584"
+      ],
+      "abstract_inverted_index": {
+        "Sediments": [
+          0
+        ],
+        "of": [
+          1,
+          40,
+          51,
+          60,
+          105,
+          108,
+          112,
+          115,
+          125,
+          140,
+          162,
+          166,
+          174,
+          178,
+          181,
+          229,
+          232
+        ],
+        "Palaeozoic,": [
+          2
+        ],
+        "Mesozoic": [
+          3
+        ],
+        "and": [
+          4,
+          16,
+          24,
+          65,
+          91,
+          103,
+          123,
+          132,
+          170,
+          221,
+          225,
+          242,
+          253
+        ],
+        "early": [
+          5,
+          96
+        ],
+        "Palaeogene": [
+          6
+        ],
+        "ages": [
+          7
+        ],
+        "experienced": [
+          8
+        ],
+        "a": [
+          9,
+          45,
+          48,
+          134,
+          156,
+          163,
+          187
+        ],
+        "similar": [
+          10,
+          49
+        ],
+        "geological": [
+          11
+        ],
+        "history": [
+          12,
+          165
+        ],
+        "in": [
+          13,
+          33,
+          57,
+          86,
+          98
+        ],
+        "Ethiopia,": [
+          14,
+          63
+        ],
+        "Yemen": [
+          15,
+          64
+        ],
+        "Somalia.": [
+          17
+        ],
+        "During": [
+          18
+        ],
+        "the": [
+          19,
+          34,
+          38,
+          70,
+          83,
+          87,
+          95,
+          99,
+          113,
+          120,
+          138,
+          144,
+          175,
+          179,
+          193,
+          198,
+          217,
+          230,
+          249
+        ],
+        "late": [
+          20,
+          84
+        ],
+        "Eocene,": [
+          21
+        ],
+        "however,": [
+          22
+        ],
+        "uplift": [
+          23
+        ],
+        "differential": [
+          25
+        ],
+        "erosion": [
+          26
+        ],
+        "took": [
+          27
+        ],
+        "place,": [
+          28
+        ],
+        "prior": [
+          29
+        ],
+        "to": [
+          30,
+          79,
+          137,
+          212
+        ],
+        "rift": [
+          31,
+          117
+        ],
+        "development": [
+          32,
+          111
+        ],
+        "middle": [
+          35
+        ],
+        "Oligocene,": [
+          36
+        ],
+        "when": [
+          37
+        ],
+        "proto‐Gulf": [
+          39
+        ],
+        "Aden": [
+          41,
+          116
+        ],
+        "became": [
+          42
+        ],
+        "established.": [
+          43
+        ],
+        "To": [
+          44
+        ],
+        "certain": [
+          46
+        ],
+        "extent,": [
+          47
+        ],
+        "sequence": [
+          50
+        ],
+        "events": [
+          52
+        ],
+        "had": [
+          53
+        ],
+        "also": [
+          54
+        ],
+        "taken": [
+          55
+        ],
+        "place": [
+          56
+        ],
+        "those": [
+          58
+        ],
+        "regions": [
+          59
+        ],
+        "Egypt,": [
+          61
+        ],
+        "Sudan,": [
+          62
+        ],
+        "Saudi": [
+          66
+        ],
+        "Arabia": [
+          67
+        ],
+        "which": [
+          68,
+          192
+        ],
+        "border": [
+          69
+        ],
+        "Red": [
+          71,
+          89,
+          101,
+          121,
+          199,
+          250
+        ],
+        "Sea,": [
+          72
+        ],
+        "but": [
+          73
+        ],
+        "post‐Eocene": [
+          74
+        ],
+        "subsidence": [
+          75
+        ],
+        "is": [
+          76,
+          127
+        ],
+        "now": [
+          77
+        ],
+        "believed": [
+          78
+        ],
+        "have": [
+          80,
+          201,
+          245
+        ],
+        "commenced": [
+          81
+        ],
+        "during": [
+          82,
+          94
+        ],
+        "Oligocene": [
+          85
+        ],
+        "southern": [
+          88
+        ],
+        "Sea": [
+          90,
+          102,
+          122,
+          200,
+          251
+        ],
+        "progressed": [
+          92
+        ],
+        "later,": [
+          93
+        ],
+        "Miocene,": [
+          97
+        ],
+        "northern": [
+          100
+        ],
+        "Gulf": [
+          104,
+          114,
+          124,
+          180,
+          231
+        ],
+        "Suez.": [
+          106
+        ],
+        "Timing": [
+          107
+        ],
+        "this": [
+          109,
+          205
+        ],
+        "progressive": [
+          110
+        ],
+        "complex": [
+          118
+        ],
+        "through": [
+          119
+        ],
+        "Suez": [
+          126,
+          182,
+          233
+        ],
+        "well": [
+          128
+        ],
+        "constrained": [
+          129
+        ],
+        "by": [
+          130
+        ],
+        "biostratigraphy,": [
+          131
+        ],
+        "provides": [
+          133
+        ],
+        "new": [
+          135
+        ],
+        "approach": [
+          136
+        ],
+        "understanding": [
+          139
+        ],
+        "lithological": [
+          141,
+          147
+        ],
+        "variations": [
+          142,
+          148,
+          196
+        ],
+        "within": [
+          143,
+          197,
+          248
+        ],
+        "region.": [
+          145
+        ],
+        "These": [
+          146
+        ],
+        "have,": [
+          149
+        ],
+        "until": [
+          150
+        ],
+        "now,": [
+          151
+        ],
+        "only": [
+          152,
+          207
+        ],
+        "been": [
+          153,
+          184,
+          202,
+          210,
+          246
+        ],
+        "considered": [
+          154
+        ],
+        "on": [
+          155
+        ],
+        "country‐specific": [
+          157
+        ],
+        "basis,": [
+          158
+        ],
+        "thus": [
+          159
+        ],
+        "hindering": [
+          160
+        ],
+        "establishment": [
+          161
+        ],
+        "regional": [
+          164
+        ],
+        "sedimentation.": [
+          167
+        ],
+        "The": [
+          168
+        ],
+        "well‐understood": [
+          169
+        ],
+        "well‐documented": [
+          171
+        ],
+        "lithostratigraphic": [
+          172
+        ],
+        "nomenclature": [
+          173
+        ],
+        "Miocene": [
+          176
+        ],
+        "succession": [
+          177
+        ],
+        "has": [
+          183,
+          208
+        ],
+        "used": [
+          185
+        ],
+        "as": [
+          186
+        ],
+        "reference,": [
+          188
+        ],
+        "or": [
+          189
+        ],
+        "type,": [
+          190
+        ],
+        "with": [
+          191
+        ],
+        "lateral": [
+          194
+        ],
+        "facies": [
+          195
+        ],
+        "compared.": [
+          203
+        ],
+        "By": [
+          204
+        ],
+        "method": [
+          206
+        ],
+        "it": [
+          209
+        ],
+        "possible": [
+          211
+        ],
+        "produce": [
+          213
+        ],
+        "palaeoenvironmental": [
+          214
+        ],
+        "maps": [
+          215
+        ],
+        "for": [
+          216,
+          222
+        ],
+        "entire": [
+          218
+        ],
+        "study": [
+          219
+        ],
+        "region,": [
+          220
+        ],
+        "each": [
+          223
+        ],
+        "formation": [
+          224
+        ],
+        "member.": [
+          226
+        ],
+        "Lateral": [
+          227
+        ],
+        "equivalents": [
+          228
+        ],
+        "Nukhul,": [
+          234
+        ],
+        "Rudeis,": [
+          235
+        ],
+        "Kareem,": [
+          236
+        ],
+        "Belayim,": [
+          237
+        ],
+        "South": [
+          238
+        ],
+        "Gharib.": [
+          239
+        ],
+        "Zeit,": [
+          240
+        ],
+        "Wardan": [
+          241
+        ],
+        "Shagara": [
+          243
+        ],
+        "Formations": [
+          244
+        ],
+        "identified": [
+          247
+        ],
+        "syn‐rift": [
+          252
+        ],
+        "post‐rift": [
+          254
+        ],
+        "episodes.": [
+          255
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2122379499",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 13
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 10
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 3
+        }
+      ],
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W1978905410",
       "doi": "https://doi.org/10.1016/0264-8172(91)90088-i",
       "title": "Evidence for Middle Oligocene rifting of the Gulf of Aden and for Late Oligocene rifting of the southern Red Sea",
@@ -7154,6 +7160,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-08-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W1978905410",
         "doi": "https://doi.org/10.1016/0264-8172(91)90088-i",
@@ -7329,13 +7336,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 4.4051,
+      "fwci": 4.4041,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 100,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93390299,
+        "value": 0.93361831,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7713,6 +7720,7 @@
       "alternate_titles": [],
       "publication_year": 1977,
       "publication_date": "1977-01-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2104962054",
         "doi": "https://doi.org/10.1306/c1ea3bf4-16c9-11d7-8645000102c1865d",
@@ -7810,13 +7818,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.4903,
+      "fwci": 1.4896,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 85,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8425,
+        "value": 0.842,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8773,6 +8781,7 @@
       "alternate_titles": [],
       "publication_year": 1993,
       "publication_date": "1993-07-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2022842844",
         "doi": "https://doi.org/10.2516/ogst:1993021",
@@ -8896,13 +8905,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.7958,
+      "fwci": 2.7942,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 93,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88037135,
+        "value": 0.8801061,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9668,6 +9677,7 @@
       "alternate_titles": [],
       "publication_year": 1996,
       "publication_date": "1996-11-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2049128482",
         "doi": "https://doi.org/10.2516/ogst:1996049",
@@ -9854,7 +9864,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7469,
+      "fwci": 0.7466,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 93,
@@ -11175,6 +11185,7 @@
       "alternate_titles": [],
       "publication_year": 1989,
       "publication_date": "1989-04-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2071984317",
         "doi": "https://doi.org/10.1111/j.1747-5457.1989.tb00229.x",
@@ -11318,13 +11329,13 @@
         "value_usd": 3400
       },
       "apc_paid": null,
-      "fwci": 6.5432,
+      "fwci": 6.5414,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 82,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96118789,
+        "value": 0.96089385,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -12645,6 +12656,7 @@
       "alternate_titles": [],
       "publication_year": 1977,
       "publication_date": "1977-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W127980446",
         "doi": "https://doi.org/10.1007/978-1-4684-3036-3_8",
@@ -12766,7 +12778,7 @@
       "fwci": 0.5358,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 66,
+      "cited_by_count": 67,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0.64327485,
@@ -13135,7 +13147,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -13146,6 +13158,7 @@
       "alternate_titles": [],
       "publication_year": 1998,
       "publication_date": "1998-06-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2973294836",
         "doi": "https://doi.org/10.18814/epiiugs/1998/v21i2/001",
@@ -13243,13 +13256,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0189,
+      "fwci": 2.0186,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 89,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82070781,
+        "value": 0.82065535,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14096,6 +14109,7 @@
       "alternate_titles": [],
       "publication_year": 1994,
       "publication_date": "1994-04-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2104430377",
         "doi": "https://doi.org/10.1111/j.1747-5457.1994.tb00125.x",
@@ -14268,13 +14282,13 @@
         "value_usd": 3400
       },
       "apc_paid": null,
-      "fwci": 0.612,
+      "fwci": 0.6117,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 59,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.67296512,
+        "value": 0.67329132,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15329,6 +15343,7 @@
       "alternate_titles": [],
       "publication_year": 1997,
       "publication_date": "1997-09-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2147400866",
         "doi": "https://doi.org/10.1016/s0264-8172(96)00049-9",
@@ -15454,13 +15469,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 1.8563,
+      "fwci": 1.8587,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 57,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.825163,
+        "value": 0.82532013,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15900,6 +15915,7 @@
       "alternate_titles": [],
       "publication_year": 1992,
       "publication_date": "1992-10-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W1973778260",
         "doi": "https://doi.org/10.1016/0264-8172(92)90060-r",
@@ -16067,7 +16083,7 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 0.5601,
+      "fwci": 0.5595,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 54,
@@ -16511,6 +16527,7 @@
       "alternate_titles": [],
       "publication_year": 1981,
       "publication_date": "1981-01-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2084051598",
         "doi": "https://doi.org/10.1111/j.1747-5457.1981.tb00932.x",
@@ -16635,7 +16652,7 @@
         "value_usd": 3400
       },
       "apc_paid": null,
-      "fwci": 0.5743,
+      "fwci": 0.5742,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 41,
@@ -17586,6 +17603,7 @@
       "alternate_titles": [],
       "publication_year": 1999,
       "publication_date": "1999-01-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2031815022",
         "doi": "https://doi.org/10.1144/gsl.sp.1999.164.01.12",
@@ -17705,13 +17723,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1662,
+      "fwci": 1.1672,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 55,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74528302,
+        "value": 0.7455028,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18788,6 +18806,7 @@
       "alternate_titles": [],
       "publication_year": 1986,
       "publication_date": "1986-01-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2129205371",
         "doi": "https://doi.org/10.1111/j.1747-5457.1986.tb00370.x",
@@ -18912,7 +18931,7 @@
         "value_usd": 3400
       },
       "apc_paid": null,
-      "fwci": 0.8326,
+      "fwci": 0.8325,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 43,
@@ -20343,6 +20362,7 @@
       "alternate_titles": [],
       "publication_year": 1993,
       "publication_date": "1993-08-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2008608377",
         "doi": "https://doi.org/10.1016/0264-8172(93)90081-3",
@@ -20516,13 +20536,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 2.2367,
+      "fwci": 2.2353,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 42,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85782493,
+        "value": 0.85755968,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20865,6 +20885,7 @@
       "alternate_titles": [],
       "publication_year": 1976,
       "publication_date": "1976-08-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2064255822",
         "doi": "https://doi.org/10.1016/0025-3227(76)90013-x",
@@ -21353,9 +21374,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5769000053405762,
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -21444,6 +21465,7 @@
       "alternate_titles": [],
       "publication_year": 1995,
       "publication_date": "1995-01-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2168772769",
         "doi": "https://doi.org/10.1111/j.1747-5457.1995.tb00742.x",
@@ -21595,13 +21617,13 @@
         "value_usd": 3400
       },
       "apc_paid": null,
-      "fwci": 3.8895,
+      "fwci": 3.8898,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 39,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.915234,
+        "value": 0.91521376,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -23005,6 +23027,7 @@
       "alternate_titles": [],
       "publication_year": 1968,
       "publication_date": "1968-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W564464517",
         "mag": "564464517"
@@ -23107,13 +23130,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.2336,
+      "fwci": 2.2195,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83830455,
+        "value": 0.83560209,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23364,6 +23387,7 @@
       "alternate_titles": [],
       "publication_year": 1982,
       "publication_date": "1982-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2281944685",
         "doi": "https://doi.org/10.1007/978-1-4615-8038-6_6",
@@ -23740,9 +23764,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.7778000235557556,
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14",
-          "score": 0.7778000235557556
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -23888,6 +23912,7 @@
       "alternate_titles": [],
       "publication_year": 1980,
       "publication_date": "1980-04-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2060786586",
         "doi": "https://doi.org/10.1111/j.1747-5457.1980.tb00970.x",
@@ -24990,6 +25015,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4234645253",
         "doi": "https://doi.org/10.1306/99a4d044-3318-11d7-8649000102c1865d"
@@ -25208,6 +25234,7 @@
       "alternate_titles": [],
       "publication_year": 1966,
       "publication_date": "1966-03-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2051595569",
         "doi": "https://doi.org/10.2307/1793083",
@@ -25594,6 +25621,7 @@
       "alternate_titles": [],
       "publication_year": 1995,
       "publication_date": "1995-05-26",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1482204293",
         "doi": "https://doi.org/10.1002/9781444304091.ch14",
@@ -26956,6 +26984,7 @@
       "alternate_titles": [],
       "publication_year": 1989,
       "publication_date": "1989-07-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2321939636",
         "doi": "https://doi.org/10.2307/635079",
@@ -27077,7 +27106,7 @@
         "value_usd": 3840
       },
       "apc_paid": null,
-      "fwci": 0.4674,
+      "fwci": 0.4672,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
@@ -27371,6 +27400,7 @@
       "alternate_titles": [],
       "publication_year": 1997,
       "publication_date": "1997-01-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2069737605",
         "doi": "https://doi.org/10.1111/j.1747-5457.1997.tb00757.x",
@@ -27495,13 +27525,13 @@
         "value_usd": 3400
       },
       "apc_paid": null,
-      "fwci": 0.6188,
+      "fwci": 0.6196,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68461724,
+        "value": 0.68494806,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -28485,6 +28515,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W1972909589",
         "doi": "https://doi.org/10.1111/j.1747-5457.1991.tb00290.x",
@@ -28969,6 +29000,7 @@
       "alternate_titles": [],
       "publication_year": 1988,
       "publication_date": "1988-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W1930218472",
         "mag": "1930218472"
@@ -29235,9 +29267,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.4390000104904175,
           "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15",
-          "score": 0.4390000104904175
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],
@@ -29285,6 +29317,7 @@
       "alternate_titles": [],
       "publication_year": 1976,
       "publication_date": "1976-03-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W1987197011",
         "doi": "https://doi.org/10.2307/1796040",
@@ -29713,6 +29746,7 @@
       "alternate_titles": [],
       "publication_year": 1992,
       "publication_date": "1992-01-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2077019434",
         "doi": "https://doi.org/10.1111/j.1747-5457.1992.tb00964.x",
@@ -31031,6 +31065,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2131601849",
         "doi": "https://doi.org/10.1306/0c9b1abb-1710-11d7-8645000102c1865d",
@@ -32056,6 +32091,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W1503097061",
         "mag": "1503097061"
@@ -32376,6 +32412,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4249657291",
         "doi": "https://doi.org/10.1306/st33533c9"
@@ -33358,6 +33395,7 @@
       "alternate_titles": [],
       "publication_year": 1996,
       "publication_date": "1996-04-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2028765782",
         "doi": "https://doi.org/10.1111/j.1747-5457.1996.tb00428.x",
@@ -33756,6 +33794,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W1599080018",
         "mag": "1599080018"
@@ -34049,6 +34088,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2236445334",
         "mag": "2236445334"
@@ -34332,6 +34372,7 @@
       "alternate_titles": [],
       "publication_year": 1994,
       "publication_date": "1994-10-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W1980171695",
         "doi": "https://doi.org/10.1111/j.1747-5457.1994.tb00155.x",
@@ -34729,6 +34770,7 @@
       "alternate_titles": [],
       "publication_year": 1996,
       "publication_date": "1996-10-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W1992842241",
         "doi": "https://doi.org/10.1111/j.1747-5457.1996.tb00452.x",
@@ -35048,6 +35090,7 @@
       "alternate_titles": [],
       "publication_year": 1995,
       "publication_date": "1995-04-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2050077771",
         "doi": "https://doi.org/10.1111/j.1747-5457.1995.tb00900.x",
@@ -35391,6 +35434,7 @@
       "alternate_titles": [],
       "publication_year": 1982,
       "publication_date": "1982-04-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2167380020",
         "doi": "https://doi.org/10.1111/j.1747-5457.1982.tb00557.x",
@@ -35723,6 +35767,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2222483929",
         "mag": "2222483929"
@@ -36013,6 +36058,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2222525464",
         "mag": "2222525464"
@@ -36262,6 +36308,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2222593811",
         "mag": "2222593811"
@@ -36541,6 +36588,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2223919590",
         "mag": "2223919590"
@@ -36839,6 +36887,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2224308424",
         "mag": "2224308424"
@@ -37092,6 +37141,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2229359170",
         "mag": "2229359170"
@@ -37374,6 +37424,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2265541489",
         "mag": "2265541489"
@@ -37525,6 +37576,7 @@
       "alternate_titles": [],
       "publication_year": 1977,
       "publication_date": "1977-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W3190578800",
         "mag": "3190578800"
@@ -37769,6 +37821,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4238407172",
         "doi": "https://doi.org/10.1306/st33533c2"
@@ -38734,6 +38787,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4241421372",
         "doi": "https://doi.org/10.1306/st33533c7"
@@ -39644,6 +39698,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4246504648",
         "doi": "https://doi.org/10.1306/st33533c5"
@@ -40562,6 +40617,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4249654445",
         "doi": "https://doi.org/10.1306/st33533c8"
@@ -41455,6 +41511,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4251214017",
         "doi": "https://doi.org/10.1306/st33533c4"
@@ -42388,6 +42445,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4252171667",
         "doi": "https://doi.org/10.1306/st33533c6"
@@ -43308,6 +43366,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4252769022",
         "doi": "https://doi.org/10.1306/st33533c10"
@@ -44227,6 +44286,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W435123580",
         "mag": "435123580"
@@ -44508,6 +44568,7 @@
       "alternate_titles": [],
       "publication_year": 1990,
       "publication_date": "1990-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W912634748",
         "mag": "912634748"

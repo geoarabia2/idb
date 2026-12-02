@@ -19,7 +19,7 @@
     ],
     "full_name": "Mohammed A. Al-Masrahy",
     "works_count": 18,
-    "cited_by_count": 310,
+    "cited_by_count": 311,
     "summary_stats": {
       "2yr_mean_citedness": 4,
       "h_index": 6,
@@ -176,7 +176,7 @@
       {
         "id": "https://openalex.org/T12383",
         "display_name": "Aeolian processes and effects",
-        "value": 0.0000879,
+        "value": 0.0000878,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -210,7 +210,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000223,
+        "value": 0.0000222,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -362,7 +362,7 @@
         "year": 2023,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 31
+        "cited_by_count": 32
       },
       {
         "year": 2024,
@@ -396,7 +396,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5042665751",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5042665751",
-    "updated_date": "2026-11-30T11:46:03",
+    "updated_date": "2026-12-01T10:48:37",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -408,6 +408,7 @@
       "alternate_titles": [],
       "publication_year": 2015,
       "publication_date": "2015-02-25",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1999436875",
         "doi": "https://doi.org/10.1016/j.aeolia.2015.01.010",
@@ -578,14 +579,14 @@
         "value_usd": 3840
       },
       "apc_paid": null,
-      "fwci": 10.2248,
+      "fwci": 10.3194,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 172,
+      "cited_by_count": 173,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98972898,
-        "is_in_top_1_percent": false,
+        "value": 0.99014863,
+        "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
@@ -1035,7 +1036,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 18
+          "cited_by_count": 19
         },
         {
           "year": 2022,
@@ -1070,7 +1071,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -1081,6 +1082,7 @@
       "alternate_titles": [],
       "publication_year": 2013,
       "publication_date": "2013-07-17",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2004408791",
         "doi": "https://doi.org/10.1016/j.aeolia.2013.06.004",
@@ -1251,13 +1253,13 @@
         "value_usd": 3840
       },
       "apc_paid": null,
-      "fwci": 2.8699,
+      "fwci": 2.8847,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 84,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87886404,
+        "value": 0.87949686,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1564,9 +1566,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.4399999976158142,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.4399999976158142
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -1723,6 +1725,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-03-03",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4408385867",
         "doi": "https://doi.org/10.1111/sed.70000"
@@ -2051,13 +2054,13 @@
         "currency": "USD",
         "value_usd": 4250
       },
-      "fwci": 2.9096,
+      "fwci": 2.9275,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89803957,
+        "value": 0.8986626,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3398,6 +3401,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W4390510283",
         "doi": "https://doi.org/10.1007/s13369-023-08590-2"
@@ -3842,13 +3846,13 @@
         "value_usd": 3390
       },
       "apc_paid": null,
-      "fwci": 2.1619,
+      "fwci": 2.196,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86049809,
+        "value": 0.86211798,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4264,6 +4268,7 @@
       "alternate_titles": [],
       "publication_year": 2017,
       "publication_date": "2017-04-24",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2620854490",
         "doi": "https://doi.org/10.2118/188092-ms",
@@ -4384,13 +4389,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.6035,
+      "fwci": 5.6473,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93453355,
+        "value": 0.93509128,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -5519,6 +5524,7 @@
       "alternate_titles": [],
       "publication_year": 2020,
       "publication_date": "2020-01-13",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3000146708",
         "doi": "https://doi.org/10.2523/19635-abstract",
@@ -5635,13 +5641,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.6245,
+      "fwci": 4.6344,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94654312,
+        "value": 0.94665718,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6844,6 +6850,1271 @@
       "created_date": "2020-01-23T00:00:00"
     },
     {
+      "id": "https://openalex.org/W4392221632",
+      "doi": "https://doi.org/10.2523/iptc-24446-ea",
+      "title": "Advanced Paleocurrent Analysis Over the Permo-Carboniferous, Methods to Reveal Its Complex Depositional History, Saudi Arabia",
+      "display_name": "Advanced Paleocurrent Analysis Over the Permo-Carboniferous, Methods to Reveal Its Complex Depositional History, Saudi Arabia",
+      "alternate_titles": [],
+      "publication_year": 2024,
+      "publication_date": "2024-02-12",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4392221632",
+        "doi": "https://doi.org/10.2523/iptc-24446-ea"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.2523/iptc-24446-ea",
+        "doi": "https://doi.org/10.2523/iptc-24446-ea",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.2523/iptc-24446-ea",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4363607700",
+          "display_name": "International Petroleum Technology Conference",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "International Petroleum Technology Conference",
+        "raw_type": "proceedings-article"
+      },
+      "parent_works": [
+        {
+          "id": "https://openalex.org/W7240130602",
+          "display_name": "International Petroleum Technology Conference 2024",
+          "relationship": "volume",
+          "link_type": "volume"
+        }
+      ],
+      "lineage": [
+        "https://openalex.org/W4392221632",
+        "https://openalex.org/W7240130602"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-paper",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5042665751",
+            "display_name": "Mohammed A. Al-Masrahy",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8396-3923",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8396-3923"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mohammed A. Al-Masrahy",
+          "raw_affiliation_strings": [
+            "Aramco, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Aramco, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5073646506",
+            "display_name": "Hakima Ali Lahmar",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hakima Ali Lahmar",
+          "raw_affiliation_strings": [
+            "SLB, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "SLB, Dhahran, Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5079792803",
+            "display_name": "A. El-Araby",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0005-5635-8663",
+            "observed_orcids": [
+              "https://orcid.org/0009-0005-5635-8663"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I145487455",
+              "display_name": "Cairo University",
+              "ror": "https://ror.org/03q21mh05",
+              "country_code": "EG",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I145487455"
+              ]
+            }
+          ],
+          "countries": [
+            "EG"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdelmoniem Elaraby",
+          "raw_affiliation_strings": [
+            "SLB, Dhahran, Saudi Arabia / Cairo University, Cairo, Egypt"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "SLB, Dhahran, Saudi Arabia / Cairo University, Cairo, Egypt",
+              "institution_ids": [
+                "https://openalex.org/I145487455"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5070072699",
+            "display_name": "Aimen Amer",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2277-7024",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2277-7024"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Aimen Amer",
+          "raw_affiliation_strings": [
+            "SLB, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "SLB, Dhahran, Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 6.4478,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 4,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.95350052,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 75,
+        "max": 79
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10965",
+        "display_name": "Geological formations and processes",
+        "score": 0.9731000065803528,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1904",
+          "display_name": "Earth-Surface Processes"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.9731000065803528,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0.014499999582767487,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.009399999864399433,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/paleocurrent-analysis",
+          "display_name": "paleocurrent analysis",
+          "score": 0.9909999966621399
+        },
+        {
+          "id": "https://openalex.org/keywords/permo-carboniferous",
+          "display_name": "Permo-Carboniferous",
+          "score": 0.8619999885559082
+        },
+        {
+          "id": "https://openalex.org/keywords/paleogeography",
+          "display_name": "paleogeography",
+          "score": 0.8379999995231628
+        },
+        {
+          "id": "https://openalex.org/keywords/sedimentary-tectonics",
+          "display_name": "sedimentary tectonics",
+          "score": 0.6610000133514404
+        },
+        {
+          "id": "https://openalex.org/keywords/lacustrine-facies",
+          "display_name": "lacustrine facies",
+          "score": 0.9039999842643738
+        },
+        {
+          "id": "https://openalex.org/keywords/oil-reservoirs",
+          "display_name": "hydrocarbon reservoirs",
+          "score": 0.7360000014305115
+        },
+        {
+          "id": "https://openalex.org/keywords/depositional-systems",
+          "display_name": "depositional systems",
+          "score": 0.7250000238418579
+        },
+        {
+          "id": "https://openalex.org/keywords/paleoflow",
+          "display_name": "paleoflow",
+          "score": 0.6010000109672546
+        },
+        {
+          "id": "https://openalex.org/keywords/saudi-arabia",
+          "display_name": "Saudi Arabia",
+          "score": 0.4090000092983246
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C138841024",
+          "wikidata": "https://www.wikidata.org/wiki/Q7127148",
+          "display_name": "Paleocurrent",
+          "level": 4,
+          "score": 0.994531512260437
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8855482935905457
+        },
+        {
+          "id": "https://openalex.org/C126753816",
+          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
+          "display_name": "Sedimentary depositional environment",
+          "level": 3,
+          "score": 0.8777102828025818
+        },
+        {
+          "id": "https://openalex.org/C146588470",
+          "wikidata": "https://www.wikidata.org/wiki/Q742139",
+          "display_name": "Facies",
+          "level": 3,
+          "score": 0.826335072517395
+        },
+        {
+          "id": "https://openalex.org/C149918038",
+          "wikidata": "https://www.wikidata.org/wiki/Q133738",
+          "display_name": "Carboniferous",
+          "level": 3,
+          "score": 0.6775158643722534
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.625182032585144
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.4720367193222046
+        },
+        {
+          "id": "https://openalex.org/C77928131",
+          "wikidata": "https://www.wikidata.org/wiki/Q193343",
+          "display_name": "Tectonics",
+          "level": 2,
+          "score": 0.4712555706501007
+        },
+        {
+          "id": "https://openalex.org/C2779905724",
+          "wikidata": "https://www.wikidata.org/wiki/Q3485066",
+          "display_name": "Sinuosity",
+          "level": 2,
+          "score": 0.45366743206977844
+        },
+        {
+          "id": "https://openalex.org/C179158327",
+          "wikidata": "https://www.wikidata.org/wiki/Q52151",
+          "display_name": "Palaeogeography",
+          "level": 4,
+          "score": 0.4456249475479126
+        },
+        {
+          "id": "https://openalex.org/C114793014",
+          "wikidata": "https://www.wikidata.org/wiki/Q52109",
+          "display_name": "Geomorphology",
+          "level": 1,
+          "score": 0.29614710807800293
+        },
+        {
+          "id": "https://openalex.org/C6363049",
+          "wikidata": "https://www.wikidata.org/wiki/Q505748",
+          "display_name": "Volcanism",
+          "level": 3,
+          "score": 0.06557810306549072
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.2523/iptc-24446-ea",
+          "doi": "https://doi.org/10.2523/iptc-24446-ea",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.2523/iptc-24446-ea",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4363607700",
+            "display_name": "International Petroleum Technology Conference",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "International Petroleum Technology Conference",
+          "raw_type": "proceedings-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 4,
+      "referenced_works": [
+        "https://openalex.org/W2018579056",
+        "https://openalex.org/W2069633860",
+        "https://openalex.org/W2087567034",
+        "https://openalex.org/W3000146708"
+      ],
+      "related_works": [
+        "https://openalex.org/W4378231229",
+        "https://openalex.org/W3022452288",
+        "https://openalex.org/W2495655375",
+        "https://openalex.org/W2326519986",
+        "https://openalex.org/W2928103387",
+        "https://openalex.org/W7162325656",
+        "https://openalex.org/W203584942",
+        "https://openalex.org/W4312924491",
+        "https://openalex.org/W1499803425",
+        "https://openalex.org/W6908361674"
+      ],
+      "abstract_inverted_index": {
+        "The": [
+          0,
+          40,
+          113,
+          169,
+          185,
+          223
+        ],
+        "Permo-Carboniferous": [
+          1,
+          123
+        ],
+        "deposits": [
+          2
+        ],
+        "in": [
+          3,
+          15,
+          53,
+          66,
+          155,
+          165,
+          174,
+          215,
+          232,
+          238,
+          248,
+          299,
+          312,
+          322
+        ],
+        "Saudi": [
+          4
+        ],
+        "Arabia": [
+          5
+        ],
+        "display": [
+          6
+        ],
+        "a": [
+          7,
+          16,
+          75,
+          137,
+          145,
+          182,
+          191,
+          196,
+          229,
+          279,
+          328
+        ],
+        "high-level": [
+          8
+        ],
+        "of": [
+          9,
+          42,
+          50,
+          58,
+          95,
+          104,
+          115,
+          121,
+          147,
+          151,
+          159,
+          198,
+          219,
+          256,
+          275,
+          333
+        ],
+        "lateral": [
+          10,
+          111
+        ],
+        "and": [
+          11,
+          56,
+          62,
+          86,
+          110,
+          201,
+          236,
+          305
+        ],
+        "vertical": [
+          12,
+          109
+        ],
+        "heterogeneity": [
+          13
+        ],
+        "resulting": [
+          14
+        ],
+        "complex": [
+          17
+        ],
+        "facies": [
+          18,
+          212
+        ],
+        "architecture.": [
+          19
+        ],
+        "Such": [
+          20,
+          316
+        ],
+        "settings": [
+          21
+        ],
+        "can": [
+          22,
+          319
+        ],
+        "be": [
+          23,
+          320
+        ],
+        "challenging": [
+          24
+        ],
+        "to": [
+          25,
+          37,
+          46,
+          253,
+          327
+        ],
+        "decipher": [
+          26
+        ],
+        "using": [
+          27
+        ],
+        "basic": [
+          28
+        ],
+        "techniques": [
+          29
+        ],
+        "that": [
+          30,
+          119,
+          142,
+          244,
+          261,
+          285
+        ],
+        "depend": [
+          31
+        ],
+        "solely": [
+          32
+        ],
+        "on": [
+          33,
+          107
+        ],
+        "openhole": [
+          34,
+          84
+        ],
+        "logs": [
+          35
+        ],
+        "leading": [
+          36,
+          326
+        ],
+        "inconsistent": [
+          38
+        ],
+        "interpretation.": [
+          39
+        ],
+        "aim": [
+          41
+        ],
+        "this": [
+          43,
+          116,
+          208
+        ],
+        "paper": [
+          44,
+          117
+        ],
+        "is": [
+          45,
+          72,
+          129,
+          226,
+          242
+        ],
+        "examine": [
+          47
+        ],
+        "the": [
+          48,
+          54,
+          67,
+          93,
+          96,
+          122,
+          126,
+          152,
+          156,
+          160,
+          166,
+          175,
+          216,
+          220,
+          233,
+          245,
+          254,
+          265,
+          272,
+          276,
+          286,
+          296,
+          301,
+          308,
+          313,
+          334
+        ],
+        "role": [
+          49
+        ],
+        "local": [
+          51,
+          210
+        ],
+        "tectonics": [
+          52
+        ],
+        "formation": [
+          55
+        ],
+        "alternation": [
+          57
+        ],
+        "subsurface": [
+          59
+        ],
+        "depositional": [
+          60
+        ],
+        "systems": [
+          61
+        ],
+        "associated": [
+          63,
+          194
+        ],
+        "hydrocarbon": [
+          64
+        ],
+        "reservoirs": [
+          65
+        ],
+        "area": [
+          68,
+          128,
+          266
+        ],
+        "under": [
+          69
+        ],
+        "investigation.": [
+          70
+        ],
+        "This": [
+          71,
+          292
+        ],
+        "accomplished": [
+          73
+        ],
+        "through": [
+          74
+        ],
+        "multidisciplinary": [
+          76
+        ],
+        "data": [
+          77,
+          154
+        ],
+        "integration": [
+          78
+        ],
+        "approach": [
+          79,
+          318
+        ],
+        "involving": [
+          80
+        ],
+        "core,": [
+          81
+        ],
+        "borehole": [
+          82
+        ],
+        "images,": [
+          83
+        ],
+        "logs,": [
+          85
+        ],
+        "seismic": [
+          87
+        ],
+        "data.": [
+          88
+        ],
+        "Specific": [
+          89
+        ],
+        "objective": [
+          90
+        ],
+        "includes": [
+          91
+        ],
+        "reconstructing": [
+          92
+        ],
+        "paleogeography": [
+          94
+        ],
+        "study": [
+          97,
+          127,
+          221,
+          314
+        ],
+        "area,": [
+          98
+        ],
+        "which": [
+          99
+        ],
+        "will": [
+          100
+        ],
+        "grant": [
+          101
+        ],
+        "better": [
+          102
+        ],
+        "understanding": [
+          103
+        ],
+        "reservoir": [
+          105
+        ],
+        "behavior": [
+          106
+        ],
+        "both": [
+          108
+        ],
+        "scales.": [
+          112
+        ],
+        "results": [
+          114
+        ],
+        "suggest": [
+          118
+        ],
+        "deposition": [
+          120,
+          179
+        ],
+        "section": [
+          124,
+          311
+        ],
+        "at": [
+          125
+        ],
+        "represented": [
+          130
+        ],
+        "by": [
+          131,
+          136,
+          190,
+          228
+        ],
+        "low-sinuosity": [
+          132
+        ],
+        "braided": [
+          133
+        ],
+        "channels": [
+          134
+        ],
+        "controlled": [
+          135
+        ],
+        "preexisting": [
+          138,
+          183
+        ],
+        "Hercynian": [
+          139,
+          259
+        ],
+        "reactivated": [
+          140
+        ],
+        "structure": [
+          141
+        ],
+        "served": [
+          143
+        ],
+        "as": [
+          144
+        ],
+        "proxy": [
+          146
+        ],
+        "deposition.": [
+          148
+        ],
+        "Detailed": [
+          149
+        ],
+        "analysis": [
+          150
+        ],
+        "paleocurrent": [
+          153,
+          176,
+          234,
+          249,
+          282
+        ],
+        "southern": [
+          157
+        ],
+        "region": [
+          158,
+          274,
+          288
+        ],
+        "field": [
+          161,
+          277
+        ],
+        "reveals": [
+          162
+        ],
+        "three": [
+          163
+        ],
+        "breaks": [
+          164
+        ],
+        "sedimentary": [
+          167
+        ],
+        "record.": [
+          168
+        ],
+        "basal": [
+          170
+        ],
+        "events": [
+          171
+        ],
+        "show": [
+          172
+        ],
+        "variations": [
+          173
+        ],
+        "orientations,": [
+          177
+        ],
+        "suggesting": [
+          178,
+          284
+        ],
+        "occurred": [
+          180
+        ],
+        "over": [
+          181,
+          307
+        ],
+        "terrain.": [
+          184
+        ],
+        "second": [
+          186
+        ],
+        "event": [
+          187,
+          225
+        ],
+        "was": [
+          188,
+          289
+        ],
+        "characterized": [
+          189
+        ],
+        "flat": [
+          192
+        ],
+        "paleotopography": [
+          193
+        ],
+        "with": [
+          195,
+          267
+        ],
+        "period": [
+          197
+        ],
+        "tectonic": [
+          199
+        ],
+        "stability": [
+          200
+        ],
+        "dominant": [
+          202
+        ],
+        "unimodal": [
+          203
+        ],
+        "NW": [
+          204
+        ],
+        "sediment": [
+          205
+        ],
+        "paleoflow.": [
+          206
+        ],
+        "During": [
+          207
+        ],
+        "event,": [
+          209
+        ],
+        "lacustrine": [
+          211
+        ],
+        "were": [
+          213
+        ],
+        "developed": [
+          214
+        ],
+        "SW": [
+          217
+        ],
+        "part": [
+          218
+        ],
+        "area.": [
+          222,
+          315
+        ],
+        "last": [
+          224
+        ],
+        "marked": [
+          227
+        ],
+        "SSW": [
+          230
+        ],
+        "change": [
+          231
+        ],
+        "flow": [
+          235
+        ],
+        "changes": [
+          237,
+          247
+        ],
+        "lithofacies": [
+          239
+        ],
+        "composition.": [
+          240
+        ],
+        "It": [
+          241
+        ],
+        "postulated": [
+          243
+        ],
+        "dramatic": [
+          246
+        ],
+        "directions": [
+          250
+        ],
+        "are": [
+          251
+        ],
+        "attributed": [
+          252
+        ],
+        "reactivation": [
+          255
+        ],
+        "an": [
+          257,
+          317
+        ],
+        "earlier": [
+          258
+        ],
+        "paleostructure": [
+          260
+        ],
+        "could": [
+          262
+        ],
+        "have": [
+          263
+        ],
+        "supplied": [
+          264
+        ],
+        "new": [
+          268
+        ],
+        "sediments.": [
+          269
+        ],
+        "In": [
+          270
+        ],
+        "contrast,": [
+          271
+        ],
+        "northern": [
+          273,
+          287
+        ],
+        "displays": [
+          278
+        ],
+        "consistent": [
+          280
+        ],
+        "southerly": [
+          281
+        ],
+        "flow,": [
+          283
+        ],
+        "tectonically": [
+          290
+        ],
+        "stable.": [
+          291
+        ],
+        "work": [
+          293
+        ],
+        "reveals,": [
+          294
+        ],
+        "for": [
+          295
+        ],
+        "first": [
+          297
+        ],
+        "time,": [
+          298
+        ],
+        "detail": [
+          300
+        ],
+        "interaction": [
+          302
+        ],
+        "between": [
+          303
+        ],
+        "sedimentation": [
+          304
+        ],
+        "tectonism": [
+          306
+        ],
+        "Permo-": [
+          309
+        ],
+        "Carboniferous": [
+          310
+        ],
+        "adopted": [
+          321
+        ],
+        "other": [
+          323
+        ],
+        "fields,": [
+          324
+        ],
+        "ultimately": [
+          325
+        ],
+        "systematic": [
+          329
+        ],
+        "paleogeographic": [
+          330
+        ],
+        "reconstruction": [
+          331
+        ],
+        "mosaic": [
+          332
+        ],
+        "region.": [
+          335
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4392221632",
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 4
+        }
+      ],
+      "updated_date": "2026-11-27T09:11:17.138145",
+      "created_date": "2024-02-28T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W4414227515",
       "doi": "https://doi.org/10.2118/227114-ms",
       "title": "From Rock Record to Subsurface Reservoirs: A Novel Workflow Integrating Surface Analogs and Subsurface Data for Advanced Reservoir Characterization",
@@ -6851,6 +8122,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-09-16",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4414227515",
         "doi": "https://doi.org/10.2118/227114-ms"
@@ -7093,13 +8365,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.4716,
+      "fwci": 2.4763,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78729438,
+        "value": 0.78730606,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8172,1270 +9444,6 @@
       "created_date": "2025-10-10T00:00:00"
     },
     {
-      "id": "https://openalex.org/W4392221632",
-      "doi": "https://doi.org/10.2523/iptc-24446-ea",
-      "title": "Advanced Paleocurrent Analysis Over the Permo-Carboniferous, Methods to Reveal Its Complex Depositional History, Saudi Arabia",
-      "display_name": "Advanced Paleocurrent Analysis Over the Permo-Carboniferous, Methods to Reveal Its Complex Depositional History, Saudi Arabia",
-      "alternate_titles": [],
-      "publication_year": 2024,
-      "publication_date": "2024-02-12",
-      "ids": {
-        "openalex": "https://openalex.org/W4392221632",
-        "doi": "https://doi.org/10.2523/iptc-24446-ea"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.2523/iptc-24446-ea",
-        "doi": "https://doi.org/10.2523/iptc-24446-ea",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.2523/iptc-24446-ea",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4363607700",
-          "display_name": "International Petroleum Technology Conference",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
-          "type": "conference"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "International Petroleum Technology Conference",
-        "raw_type": "proceedings-article"
-      },
-      "parent_works": [
-        {
-          "id": "https://openalex.org/W7240130602",
-          "display_name": "International Petroleum Technology Conference 2024",
-          "relationship": "volume",
-          "link_type": "volume"
-        }
-      ],
-      "lineage": [
-        "https://openalex.org/W4392221632",
-        "https://openalex.org/W7240130602"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "conference-paper",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5042665751",
-            "display_name": "Mohammed A. Al-Masrahy",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-8396-3923",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-8396-3923"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mohammed A. Al-Masrahy",
-          "raw_affiliation_strings": [
-            "Aramco, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Aramco, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5073646506",
-            "display_name": "Hakima Ali Lahmar",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Hakima Ali Lahmar",
-          "raw_affiliation_strings": [
-            "SLB, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "SLB, Dhahran, Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5079792803",
-            "display_name": "A. El-Araby",
-            "type": null,
-            "orcid": "https://orcid.org/0009-0005-5635-8663",
-            "observed_orcids": [
-              "https://orcid.org/0009-0005-5635-8663"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I145487455",
-              "display_name": "Cairo University",
-              "ror": "https://ror.org/03q21mh05",
-              "country_code": "EG",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I145487455"
-              ]
-            }
-          ],
-          "countries": [
-            "EG"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdelmoniem Elaraby",
-          "raw_affiliation_strings": [
-            "SLB, Dhahran, Saudi Arabia / Cairo University, Cairo, Egypt"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "SLB, Dhahran, Saudi Arabia / Cairo University, Cairo, Egypt",
-              "institution_ids": [
-                "https://openalex.org/I145487455"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5070072699",
-            "display_name": "Aimen Amer",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-2277-7024",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-2277-7024"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Aimen Amer",
-          "raw_affiliation_strings": [
-            "SLB, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "SLB, Dhahran, Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 2,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 6.3932,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 4,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.95298468,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 75,
-        "max": 78
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10965",
-        "display_name": "Geological formations and processes",
-        "score": 0.9731000065803528,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.9731000065803528,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0.014499999582767487,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.009399999864399433,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/paleocurrent-analysis",
-          "display_name": "paleocurrent analysis",
-          "score": 0.9909999966621399
-        },
-        {
-          "id": "https://openalex.org/keywords/permo-carboniferous",
-          "display_name": "Permo-Carboniferous",
-          "score": 0.8619999885559082
-        },
-        {
-          "id": "https://openalex.org/keywords/paleogeography",
-          "display_name": "paleogeography",
-          "score": 0.8379999995231628
-        },
-        {
-          "id": "https://openalex.org/keywords/sedimentary-tectonics",
-          "display_name": "sedimentary tectonics",
-          "score": 0.6610000133514404
-        },
-        {
-          "id": "https://openalex.org/keywords/lacustrine-facies",
-          "display_name": "lacustrine facies",
-          "score": 0.9039999842643738
-        },
-        {
-          "id": "https://openalex.org/keywords/oil-reservoirs",
-          "display_name": "hydrocarbon reservoirs",
-          "score": 0.7360000014305115
-        },
-        {
-          "id": "https://openalex.org/keywords/depositional-systems",
-          "display_name": "depositional systems",
-          "score": 0.7250000238418579
-        },
-        {
-          "id": "https://openalex.org/keywords/paleoflow",
-          "display_name": "paleoflow",
-          "score": 0.6010000109672546
-        },
-        {
-          "id": "https://openalex.org/keywords/saudi-arabia",
-          "display_name": "Saudi Arabia",
-          "score": 0.4090000092983246
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C138841024",
-          "wikidata": "https://www.wikidata.org/wiki/Q7127148",
-          "display_name": "Paleocurrent",
-          "level": 4,
-          "score": 0.994531512260437
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8855482935905457
-        },
-        {
-          "id": "https://openalex.org/C126753816",
-          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
-          "display_name": "Sedimentary depositional environment",
-          "level": 3,
-          "score": 0.8777102828025818
-        },
-        {
-          "id": "https://openalex.org/C146588470",
-          "wikidata": "https://www.wikidata.org/wiki/Q742139",
-          "display_name": "Facies",
-          "level": 3,
-          "score": 0.826335072517395
-        },
-        {
-          "id": "https://openalex.org/C149918038",
-          "wikidata": "https://www.wikidata.org/wiki/Q133738",
-          "display_name": "Carboniferous",
-          "level": 3,
-          "score": 0.6775158643722534
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.625182032585144
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.4720367193222046
-        },
-        {
-          "id": "https://openalex.org/C77928131",
-          "wikidata": "https://www.wikidata.org/wiki/Q193343",
-          "display_name": "Tectonics",
-          "level": 2,
-          "score": 0.4712555706501007
-        },
-        {
-          "id": "https://openalex.org/C2779905724",
-          "wikidata": "https://www.wikidata.org/wiki/Q3485066",
-          "display_name": "Sinuosity",
-          "level": 2,
-          "score": 0.45366743206977844
-        },
-        {
-          "id": "https://openalex.org/C179158327",
-          "wikidata": "https://www.wikidata.org/wiki/Q52151",
-          "display_name": "Palaeogeography",
-          "level": 4,
-          "score": 0.4456249475479126
-        },
-        {
-          "id": "https://openalex.org/C114793014",
-          "wikidata": "https://www.wikidata.org/wiki/Q52109",
-          "display_name": "Geomorphology",
-          "level": 1,
-          "score": 0.29614710807800293
-        },
-        {
-          "id": "https://openalex.org/C6363049",
-          "wikidata": "https://www.wikidata.org/wiki/Q505748",
-          "display_name": "Volcanism",
-          "level": 3,
-          "score": 0.06557810306549072
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.2523/iptc-24446-ea",
-          "doi": "https://doi.org/10.2523/iptc-24446-ea",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.2523/iptc-24446-ea",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4363607700",
-            "display_name": "International Petroleum Technology Conference",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
-            "type": "conference"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "International Petroleum Technology Conference",
-          "raw_type": "proceedings-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 4,
-      "referenced_works": [
-        "https://openalex.org/W2018579056",
-        "https://openalex.org/W2069633860",
-        "https://openalex.org/W2087567034",
-        "https://openalex.org/W3000146708"
-      ],
-      "related_works": [
-        "https://openalex.org/W4378231229",
-        "https://openalex.org/W3022452288",
-        "https://openalex.org/W2495655375",
-        "https://openalex.org/W2326519986",
-        "https://openalex.org/W2928103387",
-        "https://openalex.org/W7162325656",
-        "https://openalex.org/W203584942",
-        "https://openalex.org/W4312924491",
-        "https://openalex.org/W1499803425",
-        "https://openalex.org/W6908361674"
-      ],
-      "abstract_inverted_index": {
-        "The": [
-          0,
-          40,
-          113,
-          169,
-          185,
-          223
-        ],
-        "Permo-Carboniferous": [
-          1,
-          123
-        ],
-        "deposits": [
-          2
-        ],
-        "in": [
-          3,
-          15,
-          53,
-          66,
-          155,
-          165,
-          174,
-          215,
-          232,
-          238,
-          248,
-          299,
-          312,
-          322
-        ],
-        "Saudi": [
-          4
-        ],
-        "Arabia": [
-          5
-        ],
-        "display": [
-          6
-        ],
-        "a": [
-          7,
-          16,
-          75,
-          137,
-          145,
-          182,
-          191,
-          196,
-          229,
-          279,
-          328
-        ],
-        "high-level": [
-          8
-        ],
-        "of": [
-          9,
-          42,
-          50,
-          58,
-          95,
-          104,
-          115,
-          121,
-          147,
-          151,
-          159,
-          198,
-          219,
-          256,
-          275,
-          333
-        ],
-        "lateral": [
-          10,
-          111
-        ],
-        "and": [
-          11,
-          56,
-          62,
-          86,
-          110,
-          201,
-          236,
-          305
-        ],
-        "vertical": [
-          12,
-          109
-        ],
-        "heterogeneity": [
-          13
-        ],
-        "resulting": [
-          14
-        ],
-        "complex": [
-          17
-        ],
-        "facies": [
-          18,
-          212
-        ],
-        "architecture.": [
-          19
-        ],
-        "Such": [
-          20,
-          316
-        ],
-        "settings": [
-          21
-        ],
-        "can": [
-          22,
-          319
-        ],
-        "be": [
-          23,
-          320
-        ],
-        "challenging": [
-          24
-        ],
-        "to": [
-          25,
-          37,
-          46,
-          253,
-          327
-        ],
-        "decipher": [
-          26
-        ],
-        "using": [
-          27
-        ],
-        "basic": [
-          28
-        ],
-        "techniques": [
-          29
-        ],
-        "that": [
-          30,
-          119,
-          142,
-          244,
-          261,
-          285
-        ],
-        "depend": [
-          31
-        ],
-        "solely": [
-          32
-        ],
-        "on": [
-          33,
-          107
-        ],
-        "openhole": [
-          34,
-          84
-        ],
-        "logs": [
-          35
-        ],
-        "leading": [
-          36,
-          326
-        ],
-        "inconsistent": [
-          38
-        ],
-        "interpretation.": [
-          39
-        ],
-        "aim": [
-          41
-        ],
-        "this": [
-          43,
-          116,
-          208
-        ],
-        "paper": [
-          44,
-          117
-        ],
-        "is": [
-          45,
-          72,
-          129,
-          226,
-          242
-        ],
-        "examine": [
-          47
-        ],
-        "the": [
-          48,
-          54,
-          67,
-          93,
-          96,
-          122,
-          126,
-          152,
-          156,
-          160,
-          166,
-          175,
-          216,
-          220,
-          233,
-          245,
-          254,
-          265,
-          272,
-          276,
-          286,
-          296,
-          301,
-          308,
-          313,
-          334
-        ],
-        "role": [
-          49
-        ],
-        "local": [
-          51,
-          210
-        ],
-        "tectonics": [
-          52
-        ],
-        "formation": [
-          55
-        ],
-        "alternation": [
-          57
-        ],
-        "subsurface": [
-          59
-        ],
-        "depositional": [
-          60
-        ],
-        "systems": [
-          61
-        ],
-        "associated": [
-          63,
-          194
-        ],
-        "hydrocarbon": [
-          64
-        ],
-        "reservoirs": [
-          65
-        ],
-        "area": [
-          68,
-          128,
-          266
-        ],
-        "under": [
-          69
-        ],
-        "investigation.": [
-          70
-        ],
-        "This": [
-          71,
-          292
-        ],
-        "accomplished": [
-          73
-        ],
-        "through": [
-          74
-        ],
-        "multidisciplinary": [
-          76
-        ],
-        "data": [
-          77,
-          154
-        ],
-        "integration": [
-          78
-        ],
-        "approach": [
-          79,
-          318
-        ],
-        "involving": [
-          80
-        ],
-        "core,": [
-          81
-        ],
-        "borehole": [
-          82
-        ],
-        "images,": [
-          83
-        ],
-        "logs,": [
-          85
-        ],
-        "seismic": [
-          87
-        ],
-        "data.": [
-          88
-        ],
-        "Specific": [
-          89
-        ],
-        "objective": [
-          90
-        ],
-        "includes": [
-          91
-        ],
-        "reconstructing": [
-          92
-        ],
-        "paleogeography": [
-          94
-        ],
-        "study": [
-          97,
-          127,
-          221,
-          314
-        ],
-        "area,": [
-          98
-        ],
-        "which": [
-          99
-        ],
-        "will": [
-          100
-        ],
-        "grant": [
-          101
-        ],
-        "better": [
-          102
-        ],
-        "understanding": [
-          103
-        ],
-        "reservoir": [
-          105
-        ],
-        "behavior": [
-          106
-        ],
-        "both": [
-          108
-        ],
-        "scales.": [
-          112
-        ],
-        "results": [
-          114
-        ],
-        "suggest": [
-          118
-        ],
-        "deposition": [
-          120,
-          179
-        ],
-        "section": [
-          124,
-          311
-        ],
-        "at": [
-          125
-        ],
-        "represented": [
-          130
-        ],
-        "by": [
-          131,
-          136,
-          190,
-          228
-        ],
-        "low-sinuosity": [
-          132
-        ],
-        "braided": [
-          133
-        ],
-        "channels": [
-          134
-        ],
-        "controlled": [
-          135
-        ],
-        "preexisting": [
-          138,
-          183
-        ],
-        "Hercynian": [
-          139,
-          259
-        ],
-        "reactivated": [
-          140
-        ],
-        "structure": [
-          141
-        ],
-        "served": [
-          143
-        ],
-        "as": [
-          144
-        ],
-        "proxy": [
-          146
-        ],
-        "deposition.": [
-          148
-        ],
-        "Detailed": [
-          149
-        ],
-        "analysis": [
-          150
-        ],
-        "paleocurrent": [
-          153,
-          176,
-          234,
-          249,
-          282
-        ],
-        "southern": [
-          157
-        ],
-        "region": [
-          158,
-          274,
-          288
-        ],
-        "field": [
-          161,
-          277
-        ],
-        "reveals": [
-          162
-        ],
-        "three": [
-          163
-        ],
-        "breaks": [
-          164
-        ],
-        "sedimentary": [
-          167
-        ],
-        "record.": [
-          168
-        ],
-        "basal": [
-          170
-        ],
-        "events": [
-          171
-        ],
-        "show": [
-          172
-        ],
-        "variations": [
-          173
-        ],
-        "orientations,": [
-          177
-        ],
-        "suggesting": [
-          178,
-          284
-        ],
-        "occurred": [
-          180
-        ],
-        "over": [
-          181,
-          307
-        ],
-        "terrain.": [
-          184
-        ],
-        "second": [
-          186
-        ],
-        "event": [
-          187,
-          225
-        ],
-        "was": [
-          188,
-          289
-        ],
-        "characterized": [
-          189
-        ],
-        "flat": [
-          192
-        ],
-        "paleotopography": [
-          193
-        ],
-        "with": [
-          195,
-          267
-        ],
-        "period": [
-          197
-        ],
-        "tectonic": [
-          199
-        ],
-        "stability": [
-          200
-        ],
-        "dominant": [
-          202
-        ],
-        "unimodal": [
-          203
-        ],
-        "NW": [
-          204
-        ],
-        "sediment": [
-          205
-        ],
-        "paleoflow.": [
-          206
-        ],
-        "During": [
-          207
-        ],
-        "event,": [
-          209
-        ],
-        "lacustrine": [
-          211
-        ],
-        "were": [
-          213
-        ],
-        "developed": [
-          214
-        ],
-        "SW": [
-          217
-        ],
-        "part": [
-          218
-        ],
-        "area.": [
-          222,
-          315
-        ],
-        "last": [
-          224
-        ],
-        "marked": [
-          227
-        ],
-        "SSW": [
-          230
-        ],
-        "change": [
-          231
-        ],
-        "flow": [
-          235
-        ],
-        "changes": [
-          237,
-          247
-        ],
-        "lithofacies": [
-          239
-        ],
-        "composition.": [
-          240
-        ],
-        "It": [
-          241
-        ],
-        "postulated": [
-          243
-        ],
-        "dramatic": [
-          246
-        ],
-        "directions": [
-          250
-        ],
-        "are": [
-          251
-        ],
-        "attributed": [
-          252
-        ],
-        "reactivation": [
-          255
-        ],
-        "an": [
-          257,
-          317
-        ],
-        "earlier": [
-          258
-        ],
-        "paleostructure": [
-          260
-        ],
-        "could": [
-          262
-        ],
-        "have": [
-          263
-        ],
-        "supplied": [
-          264
-        ],
-        "new": [
-          268
-        ],
-        "sediments.": [
-          269
-        ],
-        "In": [
-          270
-        ],
-        "contrast,": [
-          271
-        ],
-        "northern": [
-          273,
-          287
-        ],
-        "displays": [
-          278
-        ],
-        "consistent": [
-          280
-        ],
-        "southerly": [
-          281
-        ],
-        "flow,": [
-          283
-        ],
-        "tectonically": [
-          290
-        ],
-        "stable.": [
-          291
-        ],
-        "work": [
-          293
-        ],
-        "reveals,": [
-          294
-        ],
-        "for": [
-          295
-        ],
-        "first": [
-          297
-        ],
-        "time,": [
-          298
-        ],
-        "detail": [
-          300
-        ],
-        "interaction": [
-          302
-        ],
-        "between": [
-          303
-        ],
-        "sedimentation": [
-          304
-        ],
-        "tectonism": [
-          306
-        ],
-        "Permo-": [
-          309
-        ],
-        "Carboniferous": [
-          310
-        ],
-        "adopted": [
-          321
-        ],
-        "other": [
-          323
-        ],
-        "fields,": [
-          324
-        ],
-        "ultimately": [
-          325
-        ],
-        "systematic": [
-          329
-        ],
-        "paleogeographic": [
-          330
-        ],
-        "reconstruction": [
-          331
-        ],
-        "mosaic": [
-          332
-        ],
-        "region.": [
-          335
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4392221632",
-      "counts_by_year": [
-        {
-          "year": 2025,
-          "cited_by_count": 4
-        }
-      ],
-      "updated_date": "2026-11-27T09:11:17.138145",
-      "created_date": "2024-02-28T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W1591747868",
       "doi": null,
       "title": "Approaches to modelling stratigraphic heterogeneity in mixed fluvial and aeolian hydrocarbon reservoirs",
@@ -9443,6 +9451,7 @@
       "alternate_titles": [],
       "publication_year": 2014,
       "publication_date": "2014-06-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W1591747868",
         "mag": "1591747868"
@@ -9545,13 +9554,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.0096,
+      "fwci": 3.0041,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81913919,
+        "value": 0.81884721,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10656,6 +10665,7 @@
       "alternate_titles": [],
       "publication_year": 2011,
       "publication_date": "2011-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W7167391170"
       },
@@ -11003,6 +11013,7 @@
       "alternate_titles": [],
       "publication_year": 2021,
       "publication_date": "2021-07-30",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3190305429",
         "doi": "https://doi.org/10.2110/jsr.2020.077",
@@ -11303,13 +11314,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4358,
+      "fwci": 0.4415,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.48777788,
+        "value": 0.489043,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12571,6 +12582,7 @@
       "alternate_titles": [],
       "publication_year": 2011,
       "publication_date": "2011-10-09",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2015162425",
         "doi": "https://doi.org/10.2118/148362-ms",
@@ -13605,6 +13617,7 @@
       "alternate_titles": [],
       "publication_year": 2015,
       "publication_date": "2015-12-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2362747289",
         "mag": "2362747289"
@@ -14618,6 +14631,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4312650265",
         "doi": "https://doi.org/10.3997/2214-4609.2022627031"
@@ -15638,6 +15652,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-09-16",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4414226937",
         "doi": "https://doi.org/10.2118/227188-ms"
@@ -17182,6 +17197,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-09-16",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4414602344",
         "doi": "https://doi.org/10.2118/226915-ms"
@@ -18756,6 +18772,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-07-13",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7168136597",
         "doi": "https://doi.org/10.1016/j.marger.2026.207851"
@@ -19333,6 +19350,7 @@
       "alternate_titles": [],
       "publication_year": 2013,
       "publication_date": "2013-07-31",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W76048826",
         "mag": "76048826"

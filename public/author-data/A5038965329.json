@@ -15,7 +15,7 @@
     ],
     "full_name": "Vaslet, Denis",
     "works_count": 42,
-    "cited_by_count": 1801,
+    "cited_by_count": 1803,
     "summary_stats": {
       "2yr_mean_citedness": 0.5,
       "h_index": 22,
@@ -173,7 +173,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000472,
+        "value": 0.000047,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -190,7 +190,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000454,
+        "value": 0.0000451,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -207,7 +207,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000298,
+        "value": 0.0000297,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -449,13 +449,13 @@
         "year": 2021,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 74
+        "cited_by_count": 75
       },
       {
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 81
+        "cited_by_count": 82
       },
       {
         "year": 2023,
@@ -493,7 +493,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5038965329",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5038965329",
-    "updated_date": "2026-11-29T11:03:34",
+    "updated_date": "2026-12-01T10:48:37",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -505,6 +505,7 @@
       "alternate_titles": [],
       "publication_year": 1990,
       "publication_date": "1990-09-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2974207299",
         "doi": "https://doi.org/10.18814/epiiugs/1990/v13i3/002",
@@ -602,7 +603,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8568,
+      "fwci": 0.8566,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 217,
@@ -903,8 +904,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2974207299.pdf",
@@ -1408,6 +1409,7 @@
       "alternate_titles": [],
       "publication_year": 1992,
       "publication_date": "1992-10-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2125021582",
         "doi": "https://doi.org/10.1306/bdff8a24-1718-11d7-8645000102c1865d",
@@ -1563,7 +1565,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.161,
+      "fwci": 6.1542,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 198,
@@ -1803,8 +1805,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -2372,6 +2374,7 @@
       "alternate_titles": [],
       "publication_year": 1987,
       "publication_date": "1987-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W1968584894",
         "doi": "https://doi.org/10.1016/s0016-6995(87)80071-2",
@@ -2653,10 +2656,10 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 1.3126,
+      "fwci": 1.3124,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 122,
+      "cited_by_count": 124,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0.77032923,
@@ -2885,8 +2888,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 17,
@@ -2941,11 +2944,11 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 11
+          "cited_by_count": 12
         },
         {
           "year": 2021,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2020,
@@ -2980,7 +2983,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -2991,6 +2994,7 @@
       "alternate_titles": [],
       "publication_year": 1990,
       "publication_date": "1990-11-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2320526590",
         "doi": "https://doi.org/10.2113/gssgfbull.vi.6.1025",
@@ -3173,7 +3177,7 @@
         "value_usd": 539
       },
       "apc_paid": null,
-      "fwci": 0.5026,
+      "fwci": 0.5025,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 95,
@@ -3435,8 +3439,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -4142,6 +4146,7 @@
       "alternate_titles": [],
       "publication_year": 2005,
       "publication_date": "2005-10-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2287111010",
         "doi": "https://doi.org/10.2113/geoarabia100477",
@@ -4532,7 +4537,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1649,
+      "fwci": 2.1659,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 103,
@@ -4882,8 +4887,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 53,
@@ -6104,6 +6109,7 @@
       "alternate_titles": [],
       "publication_year": 2005,
       "publication_date": "2005-07-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W1580174060",
         "doi": "https://doi.org/10.1111/j.1475-4983.2005.00476.x",
@@ -6342,13 +6348,13 @@
         "value_usd": 5000
       },
       "apc_paid": null,
-      "fwci": 3.0309,
+      "fwci": 3.0323,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 92,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91078067,
+        "value": 0.91097633,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6663,8 +6669,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 13,
@@ -7091,6 +7097,7 @@
       "alternate_titles": [],
       "publication_year": 2003,
       "publication_date": "2003-01-21",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2041622963",
         "doi": "https://doi.org/10.1016/s0037-0738(02)00291-9",
@@ -7365,13 +7372,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 3.483,
+      "fwci": 3.4822,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 89,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89670982,
+        "value": 0.89681683,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -7681,8 +7688,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -7790,6 +7797,7 @@
       "alternate_titles": [],
       "publication_year": 2001,
       "publication_date": "2001-01-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2571373978",
         "doi": "https://doi.org/10.2113/geoarabia060163",
@@ -8027,7 +8035,7 @@
       "cited_by_count": 85,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6,
+        "value": 0.60033686,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8361,8 +8369,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 24,
@@ -9011,6 +9019,7 @@
       "alternate_titles": [],
       "publication_year": 2003,
       "publication_date": "2003-06-30",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2035689687",
         "doi": "https://doi.org/10.1016/s0031-0182(03)00313-4",
@@ -9652,13 +9661,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 2.9072,
+      "fwci": 2.9084,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 79,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89980396,
+        "value": 0.89997821,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10111,8 +10120,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -10248,6 +10257,7 @@
       "alternate_titles": [],
       "publication_year": 1998,
       "publication_date": "1998-01-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2009097639",
         "doi": "https://doi.org/10.1016/s1251-8050(97)87459-9",
@@ -10935,13 +10945,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3263,
+      "fwci": 0.3264,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 70,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.47913863,
+        "value": 0.47914985,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11295,8 +11305,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 10,
@@ -11390,6 +11400,7 @@
       "alternate_titles": [],
       "publication_year": 1997,
       "publication_date": "1997-05-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2127288366",
         "doi": "https://doi.org/10.1016/s0012-821x(97)00047-2",
@@ -11746,7 +11757,7 @@
         "value_usd": 4670
       },
       "apc_paid": null,
-      "fwci": 1.9048,
+      "fwci": 1.9044,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 68,
@@ -12122,8 +12133,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 51,
@@ -12259,6 +12270,7 @@
       "alternate_titles": [],
       "publication_year": 1996,
       "publication_date": "1996-12-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2140709095",
         "doi": "https://doi.org/10.1016/s0040-1951(96)00224-7",
@@ -13036,8 +13048,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 13,
@@ -13135,6 +13147,7 @@
       "alternate_titles": [],
       "publication_year": 2005,
       "publication_date": "2005-10-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2954113145",
         "doi": "https://doi.org/10.2113/geoarabia1004137",
@@ -13280,13 +13293,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5979,
+      "fwci": 2.5991,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 65,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89336725,
+        "value": 0.8935629,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13616,8 +13629,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2954113145.pdf",
@@ -14097,6 +14110,7 @@
       "alternate_titles": [],
       "publication_year": 2008,
       "publication_date": "2008-10-29",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1989814715",
         "doi": "https://doi.org/10.1016/j.sedgeo.2008.10.007",
@@ -14612,13 +14626,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 1.5485,
+      "fwci": 1.5563,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 53,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79945416,
+        "value": 0.79953498,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14888,8 +14902,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.7778000235557556,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -14902,8 +14916,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 61,
@@ -15057,6 +15071,7 @@
       "alternate_titles": [],
       "publication_year": 2008,
       "publication_date": "2008-04-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2581167478",
         "doi": "https://doi.org/10.2113/geoarabia130251",
@@ -15260,13 +15275,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.7099,
+      "fwci": 2.7235,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 40,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86818963,
+        "value": 0.86837849,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15635,8 +15650,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 23,
@@ -16800,6 +16815,7 @@
       "alternate_titles": [],
       "publication_year": 2002,
       "publication_date": "2002-10-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2971608975",
         "doi": "https://doi.org/10.2113/geoarabia0704699",
@@ -17105,13 +17121,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3575,
+      "fwci": 1.3577,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 41,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77263464,
+        "value": 0.77248908,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -17483,8 +17499,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 21,
@@ -18013,6 +18029,7 @@
       "alternate_titles": [],
       "publication_year": 2004,
       "publication_date": "2004-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W3157716230",
         "doi": "https://doi.org/10.2113/9781733475723-04",
@@ -18369,8 +18386,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -19349,6 +19366,7 @@
       "alternate_titles": [],
       "publication_year": 1987,
       "publication_date": "1987-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2070255403",
         "doi": "https://doi.org/10.1016/s0016-6995(87)80074-8",
@@ -19861,8 +19879,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -19938,6 +19956,7 @@
       "alternate_titles": [],
       "publication_year": 2006,
       "publication_date": "2006-01-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2188233270",
         "doi": "https://doi.org/10.2113/geoarabia110155",
@@ -20064,13 +20083,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9949,
+      "fwci": 0.9952,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 30,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70801233,
+        "value": 0.70806855,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20368,8 +20387,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5769000053405762,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -20387,8 +20406,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2188233270.pdf",
@@ -20871,6 +20890,7 @@
       "alternate_titles": [],
       "publication_year": 1998,
       "publication_date": "1998-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2515427009",
         "mag": "2515427009"
@@ -21630,13 +21650,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3263,
+      "fwci": 0.3264,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.47913863,
+        "value": 0.47914985,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21900,8 +21920,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -22271,6 +22291,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-02-23",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4381681826",
         "doi": "https://doi.org/10.5802/crgeos.217"
@@ -22626,13 +22647,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.9207,
+      "fwci": 1.9281,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83992864,
+        "value": 0.84038399,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23132,8 +23153,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -24046,6 +24067,7 @@
       "alternate_titles": [],
       "publication_year": 2006,
       "publication_date": "2006-07-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3127056474",
         "doi": "https://doi.org/10.2113/geoarabia110365",
@@ -24208,13 +24230,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1938,
+      "fwci": 1.1943,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 25,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75057781,
+        "value": 0.75081841,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -24542,8 +24564,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3127056474.pdf",
@@ -25085,6 +25107,7 @@
       "alternate_titles": [],
       "publication_year": 2003,
       "publication_date": "2003-01-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1991037148",
         "doi": "https://doi.org/10.2113/174.1.93",
@@ -25379,13 +25402,13 @@
         "value_usd": 539
       },
       "apc_paid": null,
-      "fwci": 0.6722,
+      "fwci": 0.6718,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 24,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71819374,
+        "value": 0.71800637,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -25826,8 +25849,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -26391,6 +26414,7 @@
       "alternate_titles": [],
       "publication_year": 1999,
       "publication_date": "1999-12-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W1972891910",
         "doi": "https://doi.org/10.1016/s1251-8050(00)88504-3",
@@ -26933,7 +26957,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8735,
+      "fwci": 0.8738,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
@@ -27164,8 +27188,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -27238,6 +27262,7 @@
       "alternate_titles": [],
       "publication_year": 2006,
       "publication_date": "2006-01-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2972134149",
         "doi": "https://doi.org/10.2113/geoarabia110181",
@@ -27364,13 +27389,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7959,
+      "fwci": 0.7962,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 17,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65986133,
+        "value": 0.66011939,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -27675,8 +27700,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2972134149.pdf",
@@ -28172,6 +28197,7 @@
       "alternate_titles": [],
       "publication_year": 1998,
       "publication_date": "1998-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2217680046",
         "mag": "2217680046"
@@ -28729,8 +28755,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -29610,6 +29636,7 @@
       "alternate_titles": [],
       "publication_year": 1987,
       "publication_date": "1987-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W57810535",
         "mag": "57810535"
@@ -29911,8 +29938,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -30365,6 +30392,7 @@
       "alternate_titles": [],
       "publication_year": 2006,
       "publication_date": "2006-10-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2968599283",
         "doi": "https://doi.org/10.2113/geoarabia110445",
@@ -30516,7 +30544,7 @@
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.38212635,
+        "value": 0.38205276,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30864,8 +30892,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2968599283.pdf",
@@ -31255,11 +31283,12 @@
     {
       "id": "https://openalex.org/W2979942938",
       "doi": "https://doi.org/10.2113/geoarabia110391",
-      "title": "First record of Permian conodont“jinogondolella”cf.altaduensisfrom the Midhnab Member, Khuff Formation, Saudi Arabia",
-      "display_name": "First record of Permian conodont“jinogondolella”cf.altaduensisfrom the Midhnab Member, Khuff Formation, Saudi Arabia",
+      "title": "First record of Permian conodont“jinogondolella”cf.altaduensis from the Midhnab Member, Khuff Formation, Saudi Arabia",
+      "display_name": "First record of Permian conodont“jinogondolella”cf.altaduensis from the Midhnab Member, Khuff Formation, Saudi Arabia",
       "alternate_titles": [],
       "publication_year": 2006,
       "publication_date": "2006-07-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2979942938",
         "doi": "https://doi.org/10.2113/geoarabia110391",
@@ -31384,13 +31413,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3979,
+      "fwci": 0.3981,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.50635593,
+        "value": 0.50645099,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31446,7 +31475,7 @@
         {
           "id": "https://openalex.org/T10955",
           "display_name": "Paleontology and Evolutionary Biology",
-          "score": 0.0003000000142492354,
+          "score": 0.00039999998989515007,
           "subfield": {
             "id": "https://openalex.org/subfields/1911",
             "display_name": "Paleontology"
@@ -31687,8 +31716,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2979942938.pdf",
@@ -32203,7 +32232,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2019-10-18T00:00:00"
     },
     {
@@ -32214,6 +32243,7 @@
       "alternate_titles": [],
       "publication_year": 2010,
       "publication_date": "2010-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W28724452",
         "doi": "https://doi.org/10.2113/9789990110593-03",
@@ -32370,7 +32400,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5221,
+      "fwci": 1.5193,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
@@ -32646,8 +32676,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 19,
@@ -33096,6 +33126,7 @@
       "alternate_titles": [],
       "publication_year": 1999,
       "publication_date": "1999-11-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2253479393",
         "mag": "2253479393"
@@ -33583,8 +33614,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -34583,6 +34614,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-02-23",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4385358246",
         "doi": "https://doi.org/10.5802/crgeos.227"
@@ -34983,13 +35015,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6402,
+      "fwci": 0.6427,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.53146286,
+        "value": 0.53189066,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -35501,8 +35533,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4385358246.pdf",
@@ -36187,6 +36219,7 @@
       "alternate_titles": [],
       "publication_year": 2012,
       "publication_date": "2012-12-09",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2049854591",
         "doi": "https://doi.org/10.3997/2214-4609.20142795",
@@ -36328,13 +36361,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6919,
+      "fwci": 0.6922,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69806763,
+        "value": 0.69787645,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -36527,8 +36560,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -36862,6 +36895,7 @@
       "alternate_titles": [],
       "publication_year": 1996,
       "publication_date": "1996-06-04",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2089169648",
         "doi": "https://doi.org/10.3997/2214-4609.201409151",
@@ -37271,8 +37305,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -37483,6 +37517,7 @@
       "alternate_titles": [],
       "publication_year": 1978,
       "publication_date": "1978-01-13",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2689493271",
         "mag": "2689493271"
@@ -37788,8 +37823,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -38088,6 +38123,7 @@
       "alternate_titles": [],
       "publication_year": 1998,
       "publication_date": "1998-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W1969496698",
         "doi": "https://doi.org/10.3997/2214-4609.201408493",
@@ -38481,8 +38517,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -38686,6 +38722,7 @@
       "alternate_titles": [],
       "publication_year": 2006,
       "publication_date": "2006-03-27",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2749259613",
         "mag": "2749259613"
@@ -39185,8 +39222,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -39217,6 +39254,7 @@
       "alternate_titles": [],
       "publication_year": 2005,
       "publication_date": "2005-09-09",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3093104488",
         "mag": "3093104488"
@@ -39821,8 +39859,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -39853,6 +39891,7 @@
       "alternate_titles": [],
       "publication_year": 2007,
       "publication_date": "2007-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W3159567963",
         "mag": "3159567963"
@@ -40327,8 +40366,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -40359,6 +40398,7 @@
       "alternate_titles": [],
       "publication_year": 2002,
       "publication_date": "2002-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W3164769664",
         "doi": "https://doi.org/10.3406/geoly.2002.3153",
@@ -40797,8 +40837,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -40950,6 +40990,7 @@
       "alternate_titles": [],
       "publication_year": 2005,
       "publication_date": "2005-10-14",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4294309255"
       },
@@ -41469,8 +41510,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

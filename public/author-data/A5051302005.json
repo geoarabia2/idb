@@ -345,6 +345,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-04-27",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7155892393",
         "doi": "https://doi.org/10.1016/j.gloplacha.2026.105497"
@@ -615,13 +616,13 @@
         "currency": "USD",
         "value_usd": 3120
       },
-      "fwci": 2.028,
+      "fwci": 2.0269,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73789595,
+        "value": 0.73805628,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1062,9 +1063,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "score": 1,
           "display_name": "Climate action",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -1279,8 +1280,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 53,
@@ -1875,6 +1876,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-04-15",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4407947147",
         "doi": "https://doi.org/10.2110/jsr.2024.124"
@@ -2323,13 +2325,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.9881,
+      "fwci": 2.9866,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91072768,
+        "value": 0.91036036,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2696,8 +2698,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 90,
@@ -3572,6 +3574,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-09-20",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4414373385",
         "doi": "https://doi.org/10.1002/dep2.70039"
@@ -3844,13 +3847,13 @@
         "currency": "USD",
         "value_usd": 2400
       },
-      "fwci": 1.9381,
+      "fwci": 1.9632,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82729428,
+        "value": 0.8284089,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4314,8 +4317,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4414373385.pdf",
@@ -5195,6 +5198,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4365516011",
         "doi": "https://doi.org/10.3389/feart.2023.1105547"
@@ -5592,13 +5596,13 @@
         "currency": "USD",
         "value_usd": 2950
       },
-      "fwci": 1.9323,
+      "fwci": 1.9654,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83978575,
+        "value": 0.84132667,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5971,8 +5975,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4365516011.pdf",
@@ -6952,6 +6956,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-09-14",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4402535949",
         "doi": "https://doi.org/10.1016/j.marpetgeo.2024.107106"
@@ -7333,13 +7338,13 @@
         "value_usd": 3590
       },
       "apc_paid": null,
-      "fwci": 1.7518,
+      "fwci": 1.7711,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80615977,
+        "value": 0.80792271,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -7668,8 +7673,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -7795,6 +7800,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-11-17",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4309609812",
         "doi": "https://doi.org/10.3389/feart.2022.1037126"
@@ -8192,13 +8198,13 @@
         "currency": "USD",
         "value_usd": 2950
       },
-      "fwci": 1.5182,
+      "fwci": 1.5443,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7867882,
+        "value": 0.7881843,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8569,8 +8575,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4309609812.pdf",
@@ -9466,6 +9472,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-04-27",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4395699692",
         "doi": "https://doi.org/10.1016/j.ejrs.2024.04.009"
@@ -9783,13 +9790,13 @@
         "currency": "USD",
         "value_usd": 900
       },
-      "fwci": 1.3562,
+      "fwci": 1.3817,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75683474,
+        "value": 0.75830859,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10152,8 +10159,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -10834,6 +10841,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-10-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W4415698517",
         "doi": "https://doi.org/10.7306/gq.1799"
@@ -11230,13 +11238,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2806,
+      "fwci": 1.28,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70277569,
+        "value": 0.7021021,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11585,17 +11593,17 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4415698517.pdf",
@@ -12143,6 +12151,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-07-04",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4412018459",
         "doi": "https://doi.org/10.1016/j.precamres.2025.107872"
@@ -12539,13 +12548,13 @@
         "currency": "USD",
         "value_usd": 3600
       },
-      "fwci": 0.8313,
+      "fwci": 0.8364,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.60361651,
+        "value": 0.60362625,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12896,8 +12905,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 75,
@@ -13690,6 +13699,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-09-25",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4414498621",
         "doi": "https://doi.org/10.1016/j.marpetgeo.2025.107611"
@@ -14025,13 +14035,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 0.7752,
+      "fwci": 0.7853,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63647139,
+        "value": 0.63771438,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14558,8 +14568,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 106,
@@ -14706,6 +14716,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-02-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4391672917",
         "doi": "https://doi.org/10.1016/j.geoen.2024.212699"
@@ -14922,13 +14933,13 @@
         "value_usd": 3530
       },
       "apc_paid": null,
-      "fwci": 1.1678,
+      "fwci": 1.1807,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69865255,
+        "value": 0.7,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15188,9 +15199,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "score": 1,
           "display_name": "Climate action",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -15211,8 +15222,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 75,
@@ -15332,6 +15343,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-12-30",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4405910999",
         "doi": "https://doi.org/10.1016/j.jseaes.2024.106483"
@@ -15720,13 +15732,13 @@
         "value_usd": 3430
       },
       "apc_paid": null,
-      "fwci": 1.0172,
+      "fwci": 1.0363,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.67186035,
+        "value": 0.67265223,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15982,8 +15994,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 121,
@@ -16145,6 +16157,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-03-15",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4392889256",
         "doi": "https://doi.org/10.29041/strat.21.1.04"
@@ -16325,18 +16338,18 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.067,
+      "fwci": 1.0712,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.67645151,
+        "value": 0.67621217,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 78,
+        "min": 79,
         "max": 81
       },
       "biblio": {
@@ -16616,8 +16629,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -17152,6 +17165,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-04-18",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4366273379",
         "doi": "https://doi.org/10.1016/j.sedgeo.2023.106393"
@@ -17592,13 +17606,13 @@
         "value_usd": 3300
       },
       "apc_paid": null,
-      "fwci": 0.9009,
+      "fwci": 0.9018,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62093512,
+        "value": 0.62035986,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -17920,8 +17934,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 68,
@@ -18033,6 +18047,7 @@
       "alternate_titles": [],
       "publication_year": 2021,
       "publication_date": "2021-01-05",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3119778467",
         "doi": "https://doi.org/10.1016/j.gca.2020.12.024",
@@ -18203,13 +18218,13 @@
         "value_usd": 3250
       },
       "apc_paid": null,
-      "fwci": 0.4517,
+      "fwci": 0.4545,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.48843338,
+        "value": 0.48916181,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18516,8 +18531,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 66,
@@ -18632,6 +18647,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-03-15",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4324354736",
         "doi": "https://doi.org/10.1155/2023/8445328"
@@ -18852,13 +18868,13 @@
         "currency": "USD",
         "value_usd": 2000
       },
-      "fwci": 0.3003,
+      "fwci": 0.3006,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.35414981,
+        "value": 0.3538661,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19248,9 +19264,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -19394,8 +19410,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4324354736.pdf",
@@ -19976,6 +19992,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-04-05",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4362637564",
         "doi": "https://doi.org/10.1016/j.marpetgeo.2023.106220"
@@ -20149,13 +20166,13 @@
         "currency": "USD",
         "value_usd": 3490
       },
-      "fwci": 0.2673,
+      "fwci": 0.2785,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.41655248,
+        "value": 0.41801174,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20501,8 +20518,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -21370,6 +21387,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-09-09",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4386575067",
         "doi": "https://doi.org/10.1016/j.jafrearsci.2023.105046"
@@ -21642,13 +21660,13 @@
         "value_usd": 2650
       },
       "apc_paid": null,
-      "fwci": 0.2761,
+      "fwci": 0.2798,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.40511854,
+        "value": 0.40603526,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21912,9 +21930,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762,
           "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -21966,8 +21984,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 77,
@@ -22085,6 +22103,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4399375474",
         "doi": "https://doi.org/10.1063/5.0208593"
@@ -22426,13 +22445,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0709,
+      "fwci": 1.0724,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64006462,
+        "value": 0.64039884,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -22686,17 +22705,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.4399999976158142,
           "display_name": "Climate action",
-          "score": 0.4399999976158142
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -23526,6 +23545,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-05-15",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4322211829",
         "doi": "https://doi.org/10.5194/egusphere-egu23-15952"
@@ -24243,8 +24263,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -25047,6 +25067,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4389353271",
         "doi": "https://doi.org/10.1130/abs/2023am-392344"
@@ -25675,8 +25696,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -25706,6 +25727,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4401966212",
         "doi": "https://doi.org/10.3997/2214-4609.2024634035"
@@ -26241,17 +26263,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762,
           "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -26997,6 +27019,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4401966288",
         "doi": "https://doi.org/10.3997/2214-4609.2024634057"
@@ -27712,8 +27735,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -27918,6 +27941,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-11-04",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4404013502",
         "doi": "https://doi.org/10.2118/223052-ms"
@@ -28549,8 +28573,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -29337,6 +29361,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-09-16",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4414226755",
         "doi": "https://doi.org/10.2118/227298-ms"
@@ -29923,8 +29948,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 25,
@@ -30568,6 +30593,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-09-16",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4414264351",
         "doi": "https://doi.org/10.2118/227236-ms"
@@ -31190,8 +31216,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 18,
@@ -31948,6 +31974,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-06-12",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7164575895",
         "doi": "https://doi.org/10.1007/s13369-026-11417-5"
@@ -32664,9 +32691,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -32684,8 +32711,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 122,
@@ -32839,6 +32866,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-06-24",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7165752919",
         "doi": "https://doi.org/10.1038/s41598-026-56404-w",
@@ -33226,14 +33254,14 @@
         "https://openalex.org/I134085113"
       ],
       "apc_list": {
-        "value": 2690,
+        "value": 2850,
         "currency": "USD",
-        "value_usd": 2690
+        "value_usd": 2850
       },
       "apc_paid": {
-        "value": 2690,
+        "value": 2850,
         "currency": "USD",
-        "value_usd": 2690
+        "value_usd": 2850
       },
       "fwci": 0,
       "is_authors_truncated": false,
@@ -33643,8 +33671,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 93,
@@ -34522,7 +34550,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7165752919",
       "counts_by_year": [],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2026-06-25T00:00:00"
     },
     {
@@ -34533,6 +34561,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-07-29",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7171744123",
         "doi": "https://doi.org/10.1016/j.chemgeo.2026.123623"
@@ -35190,8 +35219,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 112,
@@ -35335,6 +35364,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W7202131445",
         "doi": "https://doi.org/10.2110/sepmmisc.24.111"
@@ -36121,8 +36151,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -36703,6 +36733,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-09-10",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7212177385",
         "doi": "https://doi.org/10.1016/j.cretres.2026.106486"
@@ -37690,8 +37721,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 159,
@@ -37881,6 +37912,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W7213550579",
         "doi": "https://doi.org/10.3997/2214-4609.2026653019"
@@ -38670,8 +38702,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -39167,6 +39199,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-09-30",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7220382037",
         "doi": "https://doi.org/10.1306/09012624130"
@@ -39846,17 +39879,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

@@ -394,6 +394,7 @@
       "alternate_titles": [],
       "publication_year": 2012,
       "publication_date": "2012-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2606002868",
         "doi": "https://doi.org/10.1016/b978-0-444-53813-0.00027-7",
@@ -1242,8 +1243,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 51,
@@ -1387,6 +1388,7 @@
       "alternate_titles": [],
       "publication_year": 2014,
       "publication_date": "2014-10-02",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2010582339",
         "doi": "https://doi.org/10.1080/10420940.2014.958224",
@@ -1719,13 +1721,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.8933,
+      "fwci": 1.9347,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 30,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85375147,
+        "value": 0.85388976,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2065,8 +2067,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 72,
@@ -2734,6 +2736,7 @@
       "alternate_titles": [],
       "publication_year": 2021,
       "publication_date": "2021-01-18",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3122970365",
         "doi": "https://doi.org/10.1016/j.marpetgeo.2021.104915",
@@ -3031,13 +3034,13 @@
         "value_usd": 3100
       },
       "apc_paid": null,
-      "fwci": 1.5981,
+      "fwci": 1.6187,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78710451,
+        "value": 0.78871937,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3343,8 +3346,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 135,
@@ -3532,6 +3535,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-10-26",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4307637027",
         "doi": "https://doi.org/10.2110/jsr.2021.112"
@@ -3797,13 +3801,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7107,
+      "fwci": 0.7192,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.5709773,
+        "value": 0.57231896,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4121,8 +4125,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 94,
@@ -5008,6 +5012,7 @@
       "alternate_titles": [],
       "publication_year": 2018,
       "publication_date": "2018-09-18",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2891129024",
         "doi": "https://doi.org/10.2110/jsr.2018.43",
@@ -5377,13 +5382,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9322,
+      "fwci": 0.9383,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6853618,
+        "value": 0.68624014,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5663,8 +5668,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 100,
@@ -6813,6 +6818,7 @@
       "alternate_titles": [],
       "publication_year": 2020,
       "publication_date": "2020-01-19",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2979622934",
         "doi": "https://doi.org/10.1111/sed.12675",
@@ -7437,8 +7443,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 119,
@@ -8316,6 +8322,7 @@
       "alternate_titles": [],
       "publication_year": 2020,
       "publication_date": "2020-02-05",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3005990354",
         "doi": "https://doi.org/10.1051/e3sconf/202014601004",
@@ -8478,13 +8485,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0822,
+      "fwci": 2.0832,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8232899,
+        "value": 0.82331438,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8904,8 +8911,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3005990354.pdf",
@@ -9444,6 +9451,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-07-05",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2955843737",
         "doi": "https://doi.org/10.1016/j.palaeo.2019.109261",
@@ -9736,13 +9744,13 @@
         "value_usd": 3050
       },
       "apc_paid": null,
-      "fwci": 0.1557,
+      "fwci": 0.1572,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.38856616,
+        "value": 0.38904793,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10033,8 +10041,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 118,
@@ -10197,6 +10205,7 @@
       "alternate_titles": [],
       "publication_year": 2013,
       "publication_date": "2013-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2800502811",
         "doi": "https://doi.org/10.7939/r31p83",
@@ -10597,8 +10606,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

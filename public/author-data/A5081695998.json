@@ -226,7 +226,7 @@
       {
         "id": "https://openalex.org/T12157",
         "display_name": "Geochemistry and Geologic Mapping",
-        "value": 0.0000511,
+        "value": 0.000051,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -260,7 +260,7 @@
       {
         "id": "https://openalex.org/T13177",
         "display_name": "Geological and Geophysical Studies",
-        "value": 0.0000259,
+        "value": 0.0000258,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -496,7 +496,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5081695998",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5081695998",
-    "updated_date": "2026-11-30T11:46:03",
+    "updated_date": "2026-12-01T10:48:37",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -508,6 +508,7 @@
       "alternate_titles": [],
       "publication_year": 1994,
       "publication_date": "1994-11-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2064401694",
         "doi": "https://doi.org/10.1130/0016-7606(1994)106<1474:geotsr>2.3.co;2",
@@ -1223,13 +1224,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.3437,
+      "fwci": 7.3402,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 166,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96608527,
+        "value": 0.96606883,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2236,6 +2237,7 @@
       "alternate_titles": [],
       "publication_year": 2011,
       "publication_date": "2011-09-19",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2054796881",
         "doi": "https://doi.org/10.1016/j.oregeorev.2011.09.010",
@@ -2632,13 +2634,13 @@
         "value_usd": 3310
       },
       "apc_paid": null,
-      "fwci": 4.1972,
+      "fwci": 4.2227,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 128,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93482136,
+        "value": 0.93521105,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -3138,6 +3140,7 @@
       "alternate_titles": [],
       "publication_year": 2001,
       "publication_date": "2001-01-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2145047298",
         "doi": "https://doi.org/10.1016/s0301-9268(00)00120-0",
@@ -3470,7 +3473,7 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 2.4134,
+      "fwci": 2.4125,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 123,
@@ -3906,6 +3909,7 @@
       "alternate_titles": [],
       "publication_year": 2005,
       "publication_date": "2005-08-18",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2068448172",
         "doi": "https://doi.org/10.1016/j.chemer.2005.01.003",
@@ -4306,13 +4310,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 0.8344,
+      "fwci": 0.8366,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 102,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69058835,
+        "value": 0.69083434,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4821,6 +4825,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2731342583",
         "mag": "2731342583"
@@ -5105,13 +5110,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.6519,
+      "fwci": 1.6515,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 70,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8175421,
+        "value": 0.81770179,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5397,6 +5402,7 @@
       "alternate_titles": [],
       "publication_year": 2014,
       "publication_date": "2014-09-28",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1998093513",
         "doi": "https://doi.org/10.1016/j.oregeorev.2014.09.022",
@@ -5525,13 +5531,13 @@
         "value_usd": 3310
       },
       "apc_paid": null,
-      "fwci": 1.5953,
+      "fwci": 1.6052,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 53,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78365612,
+        "value": 0.7842475,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5999,6 +6005,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-05-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7160132457",
         "doi": "https://doi.org/10.18814/epiiugs/2026/026009"
@@ -6317,13 +6324,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.9636,
+      "fwci": 2.0426,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78095296,
+        "value": 0.78416486,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -7333,6 +7340,7 @@
       "alternate_titles": [],
       "publication_year": 2017,
       "publication_date": "2017-03-07",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2594487706",
         "doi": "https://doi.org/10.1017/s0016756817000061",
@@ -7852,13 +7860,13 @@
         "value_usd": 3550
       },
       "apc_paid": null,
-      "fwci": 1.7747,
+      "fwci": 1.7948,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 45,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80609702,
+        "value": 0.80740142,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8966,6 +8974,7 @@
       "alternate_titles": [],
       "publication_year": 2016,
       "publication_date": "2016-07-15",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2471286038",
         "doi": "https://doi.org/10.1080/00206814.2016.1207207",
@@ -9177,13 +9186,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0689,
+      "fwci": 2.0844,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 42,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82902968,
+        "value": 0.82982409,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10195,6 +10204,7 @@
       "alternate_titles": [],
       "publication_year": 2020,
       "publication_date": "2020-02-25",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3007461299",
         "doi": "https://doi.org/10.1016/j.oregeorev.2020.103429",
@@ -10323,13 +10333,13 @@
         "value_usd": 2600
       },
       "apc_paid": null,
-      "fwci": 2.0377,
+      "fwci": 2.1088,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 38,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84915092,
+        "value": 0.85215636,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10818,6 +10828,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-11-22",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2979223134",
         "doi": "https://doi.org/10.1144/jgs2018-125",
@@ -11283,13 +11294,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.6768,
+      "fwci": 1.6882,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79205733,
+        "value": 0.79263631,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12289,6 +12300,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-04-25",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4408303375",
         "doi": "https://doi.org/10.1144/sp550-2024-128"
@@ -12554,13 +12566,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0495,
+      "fwci": 2.0751,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84492233,
+        "value": 0.84686158,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13365,6 +13377,7 @@
       "alternate_titles": [],
       "publication_year": 2009,
       "publication_date": "2009-05-08",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2056057901",
         "doi": "https://doi.org/10.1007/s11270-009-0079-8",
@@ -13845,13 +13858,13 @@
         "value_usd": 3890
       },
       "apc_paid": null,
-      "fwci": 1.0626,
+      "fwci": 1.0678,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 40,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74012191,
+        "value": 0.74042187,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14198,13 +14211,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
+          "display_name": "Responsible consumption and production",
           "score": 0.7811999917030334
         },
         {
-          "display_name": "Life on land",
           "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land",
           "score": 0.4390000104904175
         }
       ],
@@ -14344,6 +14357,7 @@
       "alternate_titles": [],
       "publication_year": 2015,
       "publication_date": "2015-06-06",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W654973716",
         "doi": "https://doi.org/10.1016/j.precamres.2015.05.037",
@@ -14635,13 +14649,13 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 0.9079,
+      "fwci": 0.915,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68542252,
+        "value": 0.68603774,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15096,6 +15110,7 @@
       "alternate_titles": [],
       "publication_year": 2010,
       "publication_date": "2010-04-29",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2141742967",
         "doi": "https://doi.org/10.1007/s00410-010-0521-3",
@@ -15588,13 +15603,13 @@
         "value_usd": 3990
       },
       "apc_paid": null,
-      "fwci": 1.4481,
+      "fwci": 1.4535,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 36,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78065119,
+        "value": 0.78078242,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16157,6 +16172,7 @@
       "alternate_titles": [],
       "publication_year": 2014,
       "publication_date": "2014-04-23",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2093634178",
         "doi": "https://doi.org/10.1016/j.earscirev.2014.04.004",
@@ -16421,13 +16437,13 @@
         "value_usd": 5120
       },
       "apc_paid": null,
-      "fwci": 1.5953,
+      "fwci": 1.6052,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 30,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78365612,
+        "value": 0.7842475,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16689,8 +16705,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         }
       ],
@@ -16891,6 +16907,7 @@
       "alternate_titles": [],
       "publication_year": 1990,
       "publication_date": "1990-07-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2000435038",
         "doi": "https://doi.org/10.1111/j.1365-3121.1990.tb00086.x",
@@ -17241,7 +17258,7 @@
         "value_usd": 3720
       },
       "apc_paid": null,
-      "fwci": 2.0105,
+      "fwci": 2.01,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 30,
@@ -17948,6 +17965,7 @@
       "alternate_titles": [],
       "publication_year": 2013,
       "publication_date": "2013-12-05",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2053678930",
         "doi": "https://doi.org/10.1007/s12517-013-1189-6",
@@ -18180,7 +18198,7 @@
           "author_position": "last",
           "author": {
             "id": "https://openalex.org/A5112847090",
-            "display_name": "A. Al-Harthy",
+            "display_name": "Abdulrahman Al-Harthy",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -18218,13 +18236,13 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 1.0063,
+      "fwci": 1.0242,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 24,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71687414,
+        "value": 0.71778163,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18645,7 +18663,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -18656,6 +18674,7 @@
       "alternate_titles": [],
       "publication_year": 2016,
       "publication_date": "2016-08-07",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2522633957",
         "doi": "https://doi.org/10.1016/j.chemer.2016.08.002",
@@ -18782,13 +18801,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 0.6896,
+      "fwci": 0.6948,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 23,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63237056,
+        "value": 0.63319563,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19254,6 +19273,7 @@
       ],
       "publication_year": 2009,
       "publication_date": "2009-01-06",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1559635086",
         "doi": "https://doi.org/10.1007/s12517-008-0024-y",
@@ -19656,13 +19676,13 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 0.2591,
+      "fwci": 0.2594,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.54044004,
+        "value": 0.54053007,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20054,6 +20074,7 @@
       "alternate_titles": [],
       "publication_year": 2013,
       "publication_date": "2013-05-12",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2030597955",
         "doi": "https://doi.org/10.1007/s12517-013-0951-0",
@@ -20363,13 +20384,13 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 0.6038,
+      "fwci": 0.6076,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64100968,
+        "value": 0.64146764,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20786,6 +20807,7 @@
       "alternate_titles": [],
       "publication_year": 2021,
       "publication_date": "2021-07-31",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3188862868",
         "doi": "https://doi.org/10.1007/978-3-030-72995-0_24",
@@ -21080,7 +21102,7 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.2523,
+      "fwci": 3.2495,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 13,
@@ -21527,6 +21549,7 @@
       "alternate_titles": [],
       "publication_year": 2021,
       "publication_date": "2021-10-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W3174995639",
         "doi": "https://doi.org/10.1029/2021jb022363",
@@ -21730,13 +21753,13 @@
         "value_usd": 3500
       },
       "apc_paid": null,
-      "fwci": 0.8305,
+      "fwci": 0.8392,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61574793,
+        "value": 0.61691475,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -22737,6 +22760,7 @@
       "alternate_titles": [],
       "publication_year": 2017,
       "publication_date": "2017-09-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2771693883",
         "doi": "https://doi.org/10.1180/claymin.2017.052.3.01",
@@ -22978,13 +23002,13 @@
         "value_usd": 3550
       },
       "apc_paid": null,
-      "fwci": 0.1365,
+      "fwci": 0.1381,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.3475011,
+        "value": 0.3481166,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -24015,6 +24039,7 @@
       "alternate_titles": [],
       "publication_year": 2015,
       "publication_date": "2015-06-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2610540159",
         "doi": "https://doi.org/10.24200/squjs.vol20iss1pp39-54",
@@ -24175,13 +24200,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.2759,
+      "fwci": 0.2808,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59135969,
+        "value": 0.592089,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -25002,6 +25027,7 @@
       "alternate_titles": [],
       "publication_year": 2017,
       "publication_date": "2017-02-21",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2938872149",
         "doi": "https://doi.org/10.15344/2456-351x/2017/127",
@@ -25314,13 +25340,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6826,
+      "fwci": 0.6903,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59299428,
+        "value": 0.5935825,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -26473,6 +26499,7 @@
       ],
       "publication_year": 2003,
       "publication_date": "2003-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2327941769",
         "doi": "https://doi.org/10.5026/jgeography.112.5_732",
@@ -26493,7 +26520,7 @@
             "0022-135X",
             "1884-0884"
           ],
-          "is_oa": true,
+          "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
           "listed_in": [
@@ -26534,7 +26561,7 @@
       ],
       "open_access": {
         "is_oa": true,
-        "oa_status": "diamond",
+        "oa_status": "bronze",
         "oa_url": "https://www.jstage.jst.go.jp/article/jgeography1889/112/5/112_5_732/_pdf",
         "any_repository_has_fulltext": false
       },
@@ -27017,7 +27044,7 @@
               "0022-135X",
               "1884-0884"
             ],
-            "is_oa": true,
+            "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
             "listed_in": [
@@ -27060,7 +27087,7 @@
             "0022-135X",
             "1884-0884"
           ],
-          "is_oa": true,
+          "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
           "listed_in": [
@@ -27910,7 +27937,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -27921,6 +27948,7 @@
       "alternate_titles": [],
       "publication_year": 2018,
       "publication_date": "2018-10-10",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2896309226",
         "doi": "https://doi.org/10.1016/j.chemer.2018.09.003",
@@ -28340,13 +28368,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 0.1353,
+      "fwci": 0.1361,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.32996053,
+        "value": 0.33041104,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -28808,6 +28836,7 @@
       "alternate_titles": [],
       "publication_year": 2018,
       "publication_date": "2018-11-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2900888322",
         "doi": "https://doi.org/10.1007/s12517-018-3997-1",
@@ -29170,13 +29199,13 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 0.1508,
+      "fwci": 0.1511,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.37171899,
+        "value": 0.37176516,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -29530,6 +29559,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-12-20",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4403538850",
         "doi": "https://doi.org/10.1144/sp550-2024-40"
@@ -29809,13 +29839,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3391,
+      "fwci": 0.3454,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.39948063,
+        "value": 0.40040547,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30969,6 +30999,7 @@
       "alternate_titles": [],
       "publication_year": 2018,
       "publication_date": "2018-04-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W3114582657",
         "mag": "3114582657"
@@ -31071,18 +31102,18 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.6645,
+      "fwci": 2.6978,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83003953,
+        "value": 0.83235867,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 66,
+        "min": 67,
         "max": 70
       },
       "biblio": {
@@ -31305,6 +31336,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-05-21",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2946528701",
         "doi": "https://doi.org/10.24200/squjs.vol24iss1pp36-46",
@@ -31661,13 +31693,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.129,
+      "fwci": 0.1299,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.3139566,
+        "value": 0.3143317,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32777,6 +32809,7 @@
       "alternate_titles": [],
       "publication_year": 1992,
       "publication_date": "1992-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2315513079",
         "doi": "https://doi.org/10.4197/ear.5-1.3",
@@ -33782,6 +33815,7 @@
       "alternate_titles": [],
       "publication_year": 1987,
       "publication_date": "1987-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2278301637",
         "mag": "2278301637"
@@ -34965,6 +34999,7 @@
       "alternate_titles": [],
       "publication_year": 2015,
       "publication_date": "2015-09-16",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2327184118",
         "doi": "https://doi.org/10.1190/ice2015-2210934",
@@ -36528,6 +36563,7 @@
       "alternate_titles": [],
       "publication_year": 1982,
       "publication_date": "1982-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2463796432",
         "mag": "2463796432"
@@ -36866,6 +36902,7 @@
       "alternate_titles": [],
       "publication_year": 2007,
       "publication_date": "2007-07-25",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2785153234",
         "doi": "https://doi.org/10.1016/j.gca.2007.06.022",
@@ -37565,6 +37602,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-03-19",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4231050176",
         "doi": "https://doi.org/10.29173/ikc3254"
@@ -38376,6 +38414,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-03-19",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4249711171",
         "doi": "https://doi.org/10.29173/ikc3255"
@@ -39180,6 +39219,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4394361529",
         "doi": "https://doi.org/10.6084/m9.figshare.10265285"
@@ -39760,6 +39800,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4394388818",
         "doi": "https://doi.org/10.6084/m9.figshare.10265273"
@@ -40345,6 +40386,7 @@
       "alternate_titles": [],
       "publication_year": 2016,
       "publication_date": "2016-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4394416517",
         "doi": "https://doi.org/10.6084/m9.figshare.3487076"
@@ -41321,6 +41363,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4394481069",
         "doi": "https://doi.org/10.6084/m9.figshare.10265276"
@@ -41927,6 +41970,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4394483835",
         "doi": "https://doi.org/10.6084/m9.figshare.9918623"
@@ -42500,6 +42544,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4394512921",
         "doi": "https://doi.org/10.6084/m9.figshare.10265288"
@@ -43095,6 +43140,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4394540382",
         "doi": "https://doi.org/10.6084/m9.figshare.9918626"
@@ -43683,6 +43729,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4394546243",
         "doi": "https://doi.org/10.6084/m9.figshare.9918614"
@@ -44268,6 +44315,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4394562908",
         "doi": "https://doi.org/10.6084/m9.figshare.9918611"
@@ -44867,6 +44915,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-12-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4416921287",
         "doi": "https://doi.org/10.53539/2414-536x.1415"
@@ -46091,6 +46140,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W7130379539",
         "doi": "https://doi.org/10.6084/m9.figshare.28548547"
@@ -46618,6 +46668,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W7130398866",
         "doi": "https://doi.org/10.6084/m9.figshare.28548553"
@@ -47136,6 +47187,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W7155875033",
         "doi": "https://doi.org/10.2139/ssrn.6661796"
@@ -47943,6 +47995,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-04-29",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7160451049",
         "doi": "https://doi.org/10.53539/2414-536x.1427"
@@ -49066,6 +49119,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W7235155916",
         "doi": "https://doi.org/10.6084/m9.figshare.c.7707253"

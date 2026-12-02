@@ -21,7 +21,7 @@
     ],
     "full_name": "Geraint Wyn ap Gwilym Hughes",
     "works_count": 26,
-    "cited_by_count": 673,
+    "cited_by_count": 680,
     "summary_stats": {
       "2yr_mean_citedness": 2,
       "h_index": 13,
@@ -262,7 +262,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000163,
+        "value": 0.0000162,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -439,13 +439,13 @@
         "year": 2021,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 40
+        "cited_by_count": 43
       },
       {
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 76
+        "cited_by_count": 80
       },
       {
         "year": 2023,
@@ -487,7 +487,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5055315910",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5055315910",
-    "updated_date": "2026-11-30T11:46:03",
+    "updated_date": "2026-12-01T10:48:37",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -499,6 +499,7 @@
       "alternate_titles": [],
       "publication_year": 2004,
       "publication_date": "2004-07-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2944267028",
         "doi": "https://doi.org/10.2113/geoarabia090379",
@@ -589,13 +590,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2577,
+      "fwci": 1.2581,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 161,
+      "cited_by_count": 162,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.76956904,
+        "value": 0.76963696,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1936,7 +1937,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 24
+          "cited_by_count": 25
         },
         {
           "year": 2021,
@@ -1979,7 +1980,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2019-05-16T00:00:00"
     },
     {
@@ -1990,6 +1991,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-08-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W1978905410",
         "doi": "https://doi.org/10.1016/0264-8172(91)90088-i",
@@ -2165,13 +2167,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 4.4051,
+      "fwci": 4.4041,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 100,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93390299,
+        "value": 0.93361831,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2549,6 +2551,7 @@
       "alternate_titles": [],
       "publication_year": 2000,
       "publication_date": "2000-10-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2956369912",
         "doi": "https://doi.org/10.2113/geoarabia0504545",
@@ -2663,13 +2666,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.4117,
+      "fwci": 3.4113,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 85,
+      "cited_by_count": 86,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92458522,
+        "value": 0.92462312,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -3976,7 +3979,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2021,
@@ -4015,7 +4018,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2019-07-23T00:00:00"
     },
     {
@@ -4026,6 +4029,7 @@
       "alternate_titles": [],
       "publication_year": 2008,
       "publication_date": "2008-04-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2954735392",
         "doi": "https://doi.org/10.2113/geoarabia130215",
@@ -4152,13 +4156,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5637,
+      "fwci": 0.5662,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 65,
+      "cited_by_count": 67,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.58375256,
+        "value": 0.58418795,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5609,11 +5613,11 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 18
+          "cited_by_count": 19
         },
         {
           "year": 2021,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2020,
@@ -5636,7 +5640,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2019-07-12T00:00:00"
     },
     {
@@ -5647,6 +5651,7 @@
       "alternate_titles": [],
       "publication_year": 2008,
       "publication_date": "2008-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W1565182374",
         "mag": "1565182374"
@@ -5732,13 +5737,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7516,
+      "fwci": 0.7549,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 62,
+      "cited_by_count": 63,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64654369,
+        "value": 0.64702592,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6836,7 +6841,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2020,
@@ -6875,7 +6880,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -6886,6 +6891,7 @@
       "alternate_titles": [],
       "publication_year": 2018,
       "publication_date": "2018-12-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W4295035066",
         "doi": "https://doi.org/10.47894/mpal.64.6.02"
@@ -6983,13 +6989,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9156,
+      "fwci": 1.0466,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 33,
+      "cited_by_count": 35,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66641869,
+        "value": 0.70139923,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8102,11 +8108,11 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 12
+          "cited_by_count": 13
         },
         {
           "year": 2021,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2020,
@@ -8117,7 +8123,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2022-09-09T00:00:00"
     },
     {
@@ -8128,6 +8134,7 @@
       "alternate_titles": [],
       "publication_year": 2021,
       "publication_date": "2021-01-28",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3125192756",
         "doi": "https://doi.org/10.1016/j.gloplacha.2021.103424",
@@ -8655,13 +8662,13 @@
         "value_usd": 3150
       },
       "apc_paid": null,
-      "fwci": 2.4833,
+      "fwci": 2.4914,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 28,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89099189,
+        "value": 0.89183412,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8972,13 +8979,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.685699999332428,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -9185,6 +9192,7 @@
       "alternate_titles": [],
       "publication_year": 2014,
       "publication_date": "2014-10-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1531273367",
         "doi": "https://doi.org/10.2113/geoarabia190459",
@@ -9275,13 +9283,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6449,
+      "fwci": 0.6455,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 28,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59543446,
+        "value": 0.59502062,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9589,8 +9597,8 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         }
       ],
@@ -10889,6 +10897,7 @@
       "alternate_titles": [],
       "publication_year": 2013,
       "publication_date": "2013-01-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2286584084",
         "doi": "https://doi.org/10.2113/geoarabia180157",
@@ -10979,13 +10988,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5104,
+      "fwci": 0.5106,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 24,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.54574406,
+        "value": 0.54591541,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11313,8 +11322,8 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.7560999989509583,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         }
       ],
@@ -12111,6 +12120,7 @@
       "alternate_titles": [],
       "publication_year": 2010,
       "publication_date": "2010-01-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2984433358",
         "doi": "https://doi.org/10.2113/geoarabia150117",
@@ -12201,13 +12211,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1717,
+      "fwci": 0.1715,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.37491727,
+        "value": 0.3751448,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12955,6 +12965,7 @@
       "alternate_titles": [],
       "publication_year": 2005,
       "publication_date": "2005-11-25",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2980927449",
         "doi": "https://doi.org/10.1144/tms001.7",
@@ -13928,6 +13939,7 @@
       "alternate_titles": [],
       "publication_year": 1996,
       "publication_date": "1996-05-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W1972254595",
         "doi": "https://doi.org/10.1016/0899-5362(96)00035-8",
@@ -14096,13 +14108,13 @@
         "value_usd": 3370
       },
       "apc_paid": null,
-      "fwci": 0.3973,
+      "fwci": 0.3974,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.51627415,
+        "value": 0.51600106,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14391,8 +14403,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         }
       ],
@@ -14479,6 +14491,7 @@
       "alternate_titles": [],
       "publication_year": 1998,
       "publication_date": "1998-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2079191931",
         "doi": "https://doi.org/10.1016/s0016-6995(98)80073-9",
@@ -14605,13 +14618,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 0.9789,
+      "fwci": 0.9791,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71736205,
+        "value": 0.71751412,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14908,8 +14921,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         }
       ],
@@ -15004,6 +15017,7 @@
       "alternate_titles": [],
       "publication_year": 2004,
       "publication_date": "2004-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2106561307",
         "doi": "https://doi.org/10.4154/gc.2004.04",
@@ -15963,6 +15977,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-03-16",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4392895071",
         "doi": "https://doi.org/10.1201/9781003321415-23"
@@ -16079,13 +16094,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.1833,
+      "fwci": 3.1894,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87884615,
+        "value": 0.87907869,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16900,6 +16915,7 @@
       "alternate_titles": [],
       "publication_year": 2008,
       "publication_date": "2008-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W3021168380",
         "doi": "https://doi.org/10.3997/2214-4609-pdb.246.180",
@@ -17905,6 +17921,7 @@
       "alternate_titles": [],
       "publication_year": 2017,
       "publication_date": "2017-10-02",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2764087124",
         "doi": "https://doi.org/10.1144/tms6.12",
@@ -18882,6 +18899,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4288831739",
         "doi": "https://doi.org/10.47894/mpal.65.4.06"
@@ -18979,13 +18997,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.138,
+      "fwci": 0.1383,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.31201044,
+        "value": 0.31161103,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19258,8 +19276,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         }
       ],
@@ -20019,6 +20037,7 @@
       "alternate_titles": [],
       "publication_year": 2012,
       "publication_date": "2012-12-09",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2006020514",
         "doi": "https://doi.org/10.3997/2214-4609.20142775",
@@ -20827,6 +20846,7 @@
       "alternate_titles": [],
       "publication_year": 2004,
       "publication_date": "2004-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2309143216",
         "mag": "2309143216"
@@ -21231,8 +21251,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         }
       ],
@@ -21272,6 +21292,7 @@
       "alternate_titles": [],
       "publication_year": 2013,
       "publication_date": "2013-04-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2987449810",
         "doi": "https://doi.org/10.2113/geoarabia1802215",
@@ -22119,6 +22140,7 @@
       "alternate_titles": [],
       "publication_year": 2010,
       "publication_date": "2010-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W3021857390",
         "doi": "https://doi.org/10.3997/2214-4609-pdb.248.195",
@@ -23073,6 +23095,7 @@
       "alternate_titles": [],
       "publication_year": 2010,
       "publication_date": "2010-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W3022293227",
         "doi": "https://doi.org/10.3997/2214-4609-pdb.248.182",
@@ -24008,6 +24031,7 @@
       "alternate_titles": [],
       "publication_year": 2010,
       "publication_date": "2010-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W3023468867",
         "doi": "https://doi.org/10.3997/2214-4609-pdb.248.194",
@@ -24991,6 +25015,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-04-04",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3108917045",
         "doi": "https://doi.org/10.14293/s2199-1006.1.sor-earth.azsbmk.v1.rdriad",
@@ -25297,6 +25322,7 @@
       "alternate_titles": [],
       "publication_year": 2006,
       "publication_date": "2006-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W862223865",
         "mag": "862223865"

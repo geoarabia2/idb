@@ -17,7 +17,7 @@
     ],
     "full_name": "Sa’id A. Al-Hajri",
     "works_count": 33,
-    "cited_by_count": 1338,
+    "cited_by_count": 1340,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 16,
@@ -155,7 +155,7 @@
       {
         "id": "https://openalex.org/T10955",
         "display_name": "Paleontology and Evolutionary Biology",
-        "value": 0.0000468,
+        "value": 0.0000467,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -172,7 +172,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000405,
+        "value": 0.0000403,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -189,7 +189,7 @@
       {
         "id": "https://openalex.org/T11354",
         "display_name": "Evolution and Paleontology Studies",
-        "value": 0.0000221,
+        "value": 0.000022,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -223,7 +223,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000182,
+        "value": 0.0000181,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -371,7 +371,7 @@
         "year": 2020,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 63
+        "cited_by_count": 64
       },
       {
         "year": 2021,
@@ -383,7 +383,7 @@
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 80
+        "cited_by_count": 81
       },
       {
         "year": 2023,
@@ -423,7 +423,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5054134454",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5054134454",
-    "updated_date": "2026-11-29T11:03:34",
+    "updated_date": "2026-12-01T10:48:37",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -435,6 +435,7 @@
       "alternate_titles": [],
       "publication_year": 2001,
       "publication_date": "2001-07-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2939888277",
         "doi": "https://doi.org/10.2113/geoarabia0603407",
@@ -640,13 +641,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.9527,
+      "fwci": 7.945,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 605,
+      "cited_by_count": 607,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97165714,
+        "value": 0.97146119,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1913,7 +1914,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 45
+          "cited_by_count": 46
         },
         {
           "year": 2021,
@@ -1921,7 +1922,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 41
+          "cited_by_count": 42
         },
         {
           "year": 2019,
@@ -1956,7 +1957,7 @@
           "cited_by_count": 23
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -1967,6 +1968,7 @@
       "alternate_titles": [],
       "publication_year": 1996,
       "publication_date": "1996-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W1970514128",
         "doi": "https://doi.org/10.1130/0091-7613(1996)024<0055:neflpf>2.3.co;2",
@@ -2168,19 +2170,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.792,
+      "fwci": 2.7815,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 195,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88982827,
+        "value": 0.8899762,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 97,
-        "max": 99
+        "max": 98
       },
       "biblio": {
         "volume": "24",
@@ -2847,6 +2849,742 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
+      "id": "https://openalex.org/W2045808131",
+      "doi": "https://doi.org/10.1016/0034-6667(95)00042-v",
+      "title": "Biostratigraphy and palaeogeographic affinities of Early Silurian chitinozoans from central Saudi Arabia",
+      "display_name": "Biostratigraphy and palaeogeographic affinities of Early Silurian chitinozoans from central Saudi Arabia",
+      "alternate_titles": [],
+      "publication_year": 1995,
+      "publication_date": "1995-11-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W2045808131",
+        "doi": "https://doi.org/10.1016/0034-6667(95)00042-v",
+        "mag": "2045808131"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/0034-6667(95)00042-v",
+        "doi": "https://doi.org/10.1016/0034-6667(95)00042-v",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/0034-6667(95)00042-v",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S43762691",
+          "display_name": "Review of Palaeobotany and Palynology",
+          "issn_l": "0034-6667",
+          "issn": [
+            "0034-6667",
+            "1879-0615"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Review of Palaeobotany and Palynology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2045808131"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5111534349",
+            "display_name": "Florentin Paris",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405258264",
+              "display_name": "Université Rennes 1",
+              "ror": "https://ror.org/00crteh33",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405258264",
+                "https://openalex.org/I56067802"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Florentin Paris",
+          "raw_affiliation_strings": [
+            "URA 1364 du CNRS, Laboratoire de Paléontologie et Stratigraphie, Université de Rennes I, 35042 Rennes cedex, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "URA 1364 du CNRS, Laboratoire de Paléontologie et Stratigraphie, Université de Rennes I, 35042 Rennes cedex, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I4405258264"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5029025019",
+            "display_name": "Jacques Verniers",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2939-7684",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2939-7684"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I32597200",
+              "display_name": "Ghent University",
+              "ror": "https://ror.org/00cv9y106",
+              "country_code": "BE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I32597200"
+              ]
+            }
+          ],
+          "countries": [
+            "BE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jacques Verniers",
+          "raw_affiliation_strings": [
+            "Laboratorium voor Paleontologie, Geologisch Instituut, Universiteit Gent, Krijgslaan 281/S8, B-9000 Gent, Belgium"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laboratorium voor Paleontologie, Geologisch Instituut, Universiteit Gent, Krijgslaan 281/S8, B-9000 Gent, Belgium",
+              "institution_ids": [
+                "https://openalex.org/I32597200"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5054134454",
+            "display_name": "Sa’id A. Al-Hajri",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Said Al-Hajri",
+          "raw_affiliation_strings": [
+            "Saudi Arabian Oil Company (ARAMCO), Geological Department, Research and Development Division, Dhahran 31311, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Saudi Arabian Oil Company (ARAMCO), Geological Department, Research and Development Division, Dhahran 31311, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5059804579",
+            "display_name": "Haytham Al-Tayyar",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Haytham Al-Tayyar",
+          "raw_affiliation_strings": [
+            "Saudi Arabian Oil Company (ARAMCO), Geological Department, Research and Development Division, Dhahran 31311, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Saudi Arabian Oil Company (ARAMCO), Geological Department, Research and Development Division, Dhahran 31311, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 3,
+      "institutions_distinct_count": 4,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": {
+        "value": 3260,
+        "currency": "USD",
+        "value_usd": 3260
+      },
+      "apc_paid": null,
+      "fwci": 3.01,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 66,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.90293589,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 93,
+        "max": 94
+      },
+      "biblio": {
+        "volume": "89",
+        "issue": "1-2",
+        "first_page": "75",
+        "last_page": "90"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "score": 0.9994999766349792,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.9994999766349792,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11354",
+          "display_name": "Evolution and Paleontology Studies",
+          "score": 0.00019999999494757503,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10955",
+          "display_name": "Paleontology and Evolutionary Biology",
+          "score": 0.00009999999747378752,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/chitinozoans",
+          "display_name": "chitinozoans",
+          "score": 0.9860000014305115
+        },
+        {
+          "id": "https://openalex.org/keywords/early-silurian",
+          "display_name": "Early Silurian",
+          "score": 0.9100000262260437
+        },
+        {
+          "id": "https://openalex.org/keywords/llandovery",
+          "display_name": "Llandovery",
+          "score": 0.9819999933242798
+        },
+        {
+          "id": "https://openalex.org/keywords/biostratigraphy",
+          "display_name": "biostratigraphy",
+          "score": 0.8650000095367432
+        },
+        {
+          "id": "https://openalex.org/keywords/paleogeography",
+          "display_name": "paleogeography",
+          "score": 0.8169999718666077
+        },
+        {
+          "id": "https://openalex.org/keywords/north-gondwana",
+          "display_name": "North Gondwana",
+          "score": 0.7960000038146973
+        },
+        {
+          "id": "https://openalex.org/keywords/baltica",
+          "display_name": "Baltica",
+          "score": 0.8299999833106995
+        },
+        {
+          "id": "https://openalex.org/keywords/rheic-ocean",
+          "display_name": "Rheic Ocean",
+          "score": 0.9819999933242798
+        },
+        {
+          "id": "https://openalex.org/keywords/conochitina",
+          "display_name": "Conochitina",
+          "score": 0.8759999871253967
+        },
+        {
+          "id": "https://openalex.org/keywords/central-saudi-arabia",
+          "display_name": "central Saudi Arabia",
+          "score": 0.6850000023841858
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C164375970",
+          "wikidata": "https://www.wikidata.org/wiki/Q2110260",
+          "display_name": "Biozone",
+          "level": 3,
+          "score": 0.9530190229415894
+        },
+        {
+          "id": "https://openalex.org/C2777040169",
+          "wikidata": "https://www.wikidata.org/wiki/Q805735",
+          "display_name": "Baltica",
+          "level": 3,
+          "score": 0.9294010400772095
+        },
+        {
+          "id": "https://openalex.org/C2781148125",
+          "wikidata": "https://www.wikidata.org/wiki/Q80583",
+          "display_name": "Gondwana",
+          "level": 3,
+          "score": 0.8051186800003052
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.7862873077392578
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.7655476927757263
+        },
+        {
+          "id": "https://openalex.org/C169212394",
+          "wikidata": "https://www.wikidata.org/wiki/Q531953",
+          "display_name": "Outcrop",
+          "level": 2,
+          "score": 0.6800445914268494
+        },
+        {
+          "id": "https://openalex.org/C61721801",
+          "wikidata": "https://www.wikidata.org/wiki/Q864826",
+          "display_name": "Biostratigraphy",
+          "level": 2,
+          "score": 0.6661171913146973
+        },
+        {
+          "id": "https://openalex.org/C162501224",
+          "wikidata": "https://www.wikidata.org/wiki/Q212919",
+          "display_name": "Palynology",
+          "level": 3,
+          "score": 0.6373804211616516
+        },
+        {
+          "id": "https://openalex.org/C2780283098",
+          "wikidata": "https://www.wikidata.org/wiki/Q4688960",
+          "display_name": "Affinities",
+          "level": 2,
+          "score": 0.5734393000602722
+        },
+        {
+          "id": "https://openalex.org/C91442348",
+          "wikidata": "https://www.wikidata.org/wiki/Q62100",
+          "display_name": "Ordovician",
+          "level": 2,
+          "score": 0.19539999961853027
+        },
+        {
+          "id": "https://openalex.org/C2780618852",
+          "wikidata": "https://www.wikidata.org/wiki/Q79932",
+          "display_name": "Pollen",
+          "level": 2,
+          "score": 0.12321633100509644
+        },
+        {
+          "id": "https://openalex.org/C86803240",
+          "wikidata": "https://www.wikidata.org/wiki/Q420",
+          "display_name": "Biology",
+          "level": 0,
+          "score": 0.10446739196777344
+        },
+        {
+          "id": "https://openalex.org/C18903297",
+          "wikidata": "https://www.wikidata.org/wiki/Q7150",
+          "display_name": "Ecology",
+          "level": 1,
+          "score": 0.09914016723632812
+        },
+        {
+          "id": "https://openalex.org/C55493867",
+          "wikidata": "https://www.wikidata.org/wiki/Q7094",
+          "display_name": "Biochemistry",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 3,
+      "locations": [
+        {
+          "id": "doi:10.1016/0034-6667(95)00042-v",
+          "doi": "https://doi.org/10.1016/0034-6667(95)00042-v",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/0034-6667(95)00042-v",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S43762691",
+            "display_name": "Review of Palaeobotany and Palynology",
+            "issn_l": "0034-6667",
+            "issn": [
+              "0034-6667",
+              "1879-0615"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-b",
+              "jufo-1",
+              "norway-1",
+              "poland-70",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Review of Palaeobotany and Palynology",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:archive.ugent.be:196214",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "http://hdl.handle.net/1854/LU-196214",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306400478",
+            "display_name": "Ghent University Academic Bibliography (Ghent University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I32597200",
+            "host_organization_name": "Ghent University",
+            "host_organization_lineage": [
+              "https://openalex.org/I32597200"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "ISSN: 0034-6667",
+          "raw_type": "info:eu-repo/semantics/article"
+        },
+        {
+          "id": "pmh:oai:oma.vliz.be:231754",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "http://www.vliz.be/nl/open-marien-archief?module=ref&refid=231754",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306401706",
+            "display_name": "Platform voor marien onderzoek (Vlaams Instituut Voor De Zee)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I1293303778",
+            "host_organization_name": "Flanders Marine Institute",
+            "host_organization_lineage": [
+              "https://openalex.org/I1293303778"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "%3Ci%3ERev.+Palaeobot.+Palynol.+89%281-2%29%3C%2Fi%3E%3A+75-90.+%3Ca+href%3D%22https%3A%2F%2Fdx.doi.org%2F10.1016%2F0034-6667%2895%2900042-V%22+target%3D%22_blank%22%3Ehttps%3A%2F%2Fdx.doi.org%2F10.1016%2F0034-6667%2895%2900042-V%3C%2Fa%3E",
+          "raw_type": "info:eu-repo/semantics/article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 26,
+      "referenced_works": [
+        "https://openalex.org/W195523536",
+        "https://openalex.org/W387629427",
+        "https://openalex.org/W773289702",
+        "https://openalex.org/W1978038702",
+        "https://openalex.org/W2003217228",
+        "https://openalex.org/W2052213377",
+        "https://openalex.org/W2054563121",
+        "https://openalex.org/W2072333326",
+        "https://openalex.org/W2076570565",
+        "https://openalex.org/W2085526976",
+        "https://openalex.org/W2125021582",
+        "https://openalex.org/W2128500185",
+        "https://openalex.org/W2152224306",
+        "https://openalex.org/W2166039370",
+        "https://openalex.org/W2187679721",
+        "https://openalex.org/W2345626855",
+        "https://openalex.org/W2943315204",
+        "https://openalex.org/W2975121897",
+        "https://openalex.org/W3002222432",
+        "https://openalex.org/W4245465792",
+        "https://openalex.org/W4251205489",
+        "https://openalex.org/W4385617864",
+        "https://openalex.org/W6726808910",
+        "https://openalex.org/W6728909380",
+        "https://openalex.org/W7062000625",
+        "https://openalex.org/W7070938031"
+      ],
+      "related_works": [
+        "https://openalex.org/W2043876474",
+        "https://openalex.org/W2101376016",
+        "https://openalex.org/W2262636503",
+        "https://openalex.org/W2620415727",
+        "https://openalex.org/W2056293580",
+        "https://openalex.org/W1968596323",
+        "https://openalex.org/W2242798685",
+        "https://openalex.org/W3200997594"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2045808131",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 5
+        }
+      ],
+      "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W2003091363",
       "doi": "https://doi.org/10.1016/j.revpalbo.2014.10.005",
       "title": "Late Ordovician–earliest Silurian chitinozoans from the Qusaiba-1 core hole (North Central Saudi Arabia) and their relation to the Hirnantian glaciation",
@@ -2854,6 +3592,7 @@
       "alternate_titles": [],
       "publication_year": 2014,
       "publication_date": "2014-11-05",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2003091363",
         "doi": "https://doi.org/10.1016/j.revpalbo.2014.10.005",
@@ -3229,19 +3968,19 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 2.4361,
+      "fwci": 2.4206,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 42,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88387476,
+        "value": 0.88347083,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 92,
-        "max": 98
+        "min": 93,
+        "max": 94
       },
       "biblio": {
         "volume": "212",
@@ -3726,741 +4465,6 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
-      "id": "https://openalex.org/W2045808131",
-      "doi": "https://doi.org/10.1016/0034-6667(95)00042-v",
-      "title": "Biostratigraphy and palaeogeographic affinities of Early Silurian chitinozoans from central Saudi Arabia",
-      "display_name": "Biostratigraphy and palaeogeographic affinities of Early Silurian chitinozoans from central Saudi Arabia",
-      "alternate_titles": [],
-      "publication_year": 1995,
-      "publication_date": "1995-11-01",
-      "ids": {
-        "openalex": "https://openalex.org/W2045808131",
-        "doi": "https://doi.org/10.1016/0034-6667(95)00042-v",
-        "mag": "2045808131"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/0034-6667(95)00042-v",
-        "doi": "https://doi.org/10.1016/0034-6667(95)00042-v",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/0034-6667(95)00042-v",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S43762691",
-          "display_name": "Review of Palaeobotany and Palynology",
-          "issn_l": "0034-6667",
-          "issn": [
-            "0034-6667",
-            "1879-0615"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "anvur-scientific",
-            "cwts-core",
-            "dongbi-b",
-            "jufo-1",
-            "norway-1",
-            "poland-70",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Review of Palaeobotany and Palynology",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2045808131"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5111534349",
-            "display_name": "Florentin Paris",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4405258264",
-              "display_name": "Université Rennes 1",
-              "ror": "https://ror.org/00crteh33",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4405258264",
-                "https://openalex.org/I56067802"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Florentin Paris",
-          "raw_affiliation_strings": [
-            "URA 1364 du CNRS, Laboratoire de Paléontologie et Stratigraphie, Université de Rennes I, 35042 Rennes cedex, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "URA 1364 du CNRS, Laboratoire de Paléontologie et Stratigraphie, Université de Rennes I, 35042 Rennes cedex, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I4405258264"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5029025019",
-            "display_name": "Jacques Verniers",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2939-7684",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2939-7684"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I32597200",
-              "display_name": "Ghent University",
-              "ror": "https://ror.org/00cv9y106",
-              "country_code": "BE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I32597200"
-              ]
-            }
-          ],
-          "countries": [
-            "BE"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Jacques Verniers",
-          "raw_affiliation_strings": [
-            "Laboratorium voor Paleontologie, Geologisch Instituut, Universiteit Gent, Krijgslaan 281/S8, B-9000 Gent, Belgium"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Laboratorium voor Paleontologie, Geologisch Instituut, Universiteit Gent, Krijgslaan 281/S8, B-9000 Gent, Belgium",
-              "institution_ids": [
-                "https://openalex.org/I32597200"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5054134454",
-            "display_name": "Sa’id A. Al-Hajri",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Said Al-Hajri",
-          "raw_affiliation_strings": [
-            "Saudi Arabian Oil Company (ARAMCO), Geological Department, Research and Development Division, Dhahran 31311, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Saudi Arabian Oil Company (ARAMCO), Geological Department, Research and Development Division, Dhahran 31311, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5059804579",
-            "display_name": "Haytham Al-Tayyar",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Haytham Al-Tayyar",
-          "raw_affiliation_strings": [
-            "Saudi Arabian Oil Company (ARAMCO), Geological Department, Research and Development Division, Dhahran 31311, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Saudi Arabian Oil Company (ARAMCO), Geological Department, Research and Development Division, Dhahran 31311, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 3,
-      "institutions_distinct_count": 4,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": {
-        "value": 3260,
-        "currency": "USD",
-        "value_usd": 3260
-      },
-      "apc_paid": null,
-      "fwci": 3.0133,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 66,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.90296496,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 93,
-        "max": 94
-      },
-      "biblio": {
-        "volume": "89",
-        "issue": "1-2",
-        "first_page": "75",
-        "last_page": "90"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10109",
-        "display_name": "Paleontology and Stratigraphy of Fossils",
-        "score": 0.9994999766349792,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1911",
-          "display_name": "Paleontology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.9994999766349792,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11354",
-          "display_name": "Evolution and Paleontology Studies",
-          "score": 0.00019999999494757503,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10955",
-          "display_name": "Paleontology and Evolutionary Biology",
-          "score": 0.00009999999747378752,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/chitinozoans",
-          "display_name": "chitinozoans",
-          "score": 0.9860000014305115
-        },
-        {
-          "id": "https://openalex.org/keywords/early-silurian",
-          "display_name": "Early Silurian",
-          "score": 0.9100000262260437
-        },
-        {
-          "id": "https://openalex.org/keywords/llandovery",
-          "display_name": "Llandovery",
-          "score": 0.9819999933242798
-        },
-        {
-          "id": "https://openalex.org/keywords/biostratigraphy",
-          "display_name": "biostratigraphy",
-          "score": 0.8650000095367432
-        },
-        {
-          "id": "https://openalex.org/keywords/paleogeography",
-          "display_name": "paleogeography",
-          "score": 0.8169999718666077
-        },
-        {
-          "id": "https://openalex.org/keywords/north-gondwana",
-          "display_name": "North Gondwana",
-          "score": 0.7960000038146973
-        },
-        {
-          "id": "https://openalex.org/keywords/baltica",
-          "display_name": "Baltica",
-          "score": 0.8299999833106995
-        },
-        {
-          "id": "https://openalex.org/keywords/rheic-ocean",
-          "display_name": "Rheic Ocean",
-          "score": 0.9819999933242798
-        },
-        {
-          "id": "https://openalex.org/keywords/conochitina",
-          "display_name": "Conochitina",
-          "score": 0.8759999871253967
-        },
-        {
-          "id": "https://openalex.org/keywords/central-saudi-arabia",
-          "display_name": "central Saudi Arabia",
-          "score": 0.6850000023841858
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C164375970",
-          "wikidata": "https://www.wikidata.org/wiki/Q2110260",
-          "display_name": "Biozone",
-          "level": 3,
-          "score": 0.9530190229415894
-        },
-        {
-          "id": "https://openalex.org/C2777040169",
-          "wikidata": "https://www.wikidata.org/wiki/Q805735",
-          "display_name": "Baltica",
-          "level": 3,
-          "score": 0.9294010400772095
-        },
-        {
-          "id": "https://openalex.org/C2781148125",
-          "wikidata": "https://www.wikidata.org/wiki/Q80583",
-          "display_name": "Gondwana",
-          "level": 3,
-          "score": 0.8051186800003052
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.7862873077392578
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.7655476927757263
-        },
-        {
-          "id": "https://openalex.org/C169212394",
-          "wikidata": "https://www.wikidata.org/wiki/Q531953",
-          "display_name": "Outcrop",
-          "level": 2,
-          "score": 0.6800445914268494
-        },
-        {
-          "id": "https://openalex.org/C61721801",
-          "wikidata": "https://www.wikidata.org/wiki/Q864826",
-          "display_name": "Biostratigraphy",
-          "level": 2,
-          "score": 0.6661171913146973
-        },
-        {
-          "id": "https://openalex.org/C162501224",
-          "wikidata": "https://www.wikidata.org/wiki/Q212919",
-          "display_name": "Palynology",
-          "level": 3,
-          "score": 0.6373804211616516
-        },
-        {
-          "id": "https://openalex.org/C2780283098",
-          "wikidata": "https://www.wikidata.org/wiki/Q4688960",
-          "display_name": "Affinities",
-          "level": 2,
-          "score": 0.5734393000602722
-        },
-        {
-          "id": "https://openalex.org/C91442348",
-          "wikidata": "https://www.wikidata.org/wiki/Q62100",
-          "display_name": "Ordovician",
-          "level": 2,
-          "score": 0.19539999961853027
-        },
-        {
-          "id": "https://openalex.org/C2780618852",
-          "wikidata": "https://www.wikidata.org/wiki/Q79932",
-          "display_name": "Pollen",
-          "level": 2,
-          "score": 0.12321633100509644
-        },
-        {
-          "id": "https://openalex.org/C86803240",
-          "wikidata": "https://www.wikidata.org/wiki/Q420",
-          "display_name": "Biology",
-          "level": 0,
-          "score": 0.10446739196777344
-        },
-        {
-          "id": "https://openalex.org/C18903297",
-          "wikidata": "https://www.wikidata.org/wiki/Q7150",
-          "display_name": "Ecology",
-          "level": 1,
-          "score": 0.09914016723632812
-        },
-        {
-          "id": "https://openalex.org/C55493867",
-          "wikidata": "https://www.wikidata.org/wiki/Q7094",
-          "display_name": "Biochemistry",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 3,
-      "locations": [
-        {
-          "id": "doi:10.1016/0034-6667(95)00042-v",
-          "doi": "https://doi.org/10.1016/0034-6667(95)00042-v",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/0034-6667(95)00042-v",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S43762691",
-            "display_name": "Review of Palaeobotany and Palynology",
-            "issn_l": "0034-6667",
-            "issn": [
-              "0034-6667",
-              "1879-0615"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "anvur-scientific",
-              "cwts-core",
-              "dongbi-b",
-              "jufo-1",
-              "norway-1",
-              "poland-70",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Review of Palaeobotany and Palynology",
-          "raw_type": "journal-article"
-        },
-        {
-          "id": "pmh:oai:archive.ugent.be:196214",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "http://hdl.handle.net/1854/LU-196214",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306400478",
-            "display_name": "Ghent University Academic Bibliography (Ghent University)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I32597200",
-            "host_organization_name": "Ghent University",
-            "host_organization_lineage": [
-              "https://openalex.org/I32597200"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "ISSN: 0034-6667",
-          "raw_type": "info:eu-repo/semantics/article"
-        },
-        {
-          "id": "pmh:oai:oma.vliz.be:231754",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "http://www.vliz.be/nl/open-marien-archief?module=ref&refid=231754",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306401706",
-            "display_name": "Platform voor marien onderzoek (Vlaams Instituut Voor De Zee)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I1293303778",
-            "host_organization_name": "Flanders Marine Institute",
-            "host_organization_lineage": [
-              "https://openalex.org/I1293303778"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "%3Ci%3ERev.+Palaeobot.+Palynol.+89%281-2%29%3C%2Fi%3E%3A+75-90.+%3Ca+href%3D%22https%3A%2F%2Fdx.doi.org%2F10.1016%2F0034-6667%2895%2900042-V%22+target%3D%22_blank%22%3Ehttps%3A%2F%2Fdx.doi.org%2F10.1016%2F0034-6667%2895%2900042-V%3C%2Fa%3E",
-          "raw_type": "info:eu-repo/semantics/article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 26,
-      "referenced_works": [
-        "https://openalex.org/W195523536",
-        "https://openalex.org/W387629427",
-        "https://openalex.org/W773289702",
-        "https://openalex.org/W1978038702",
-        "https://openalex.org/W2003217228",
-        "https://openalex.org/W2052213377",
-        "https://openalex.org/W2054563121",
-        "https://openalex.org/W2072333326",
-        "https://openalex.org/W2076570565",
-        "https://openalex.org/W2085526976",
-        "https://openalex.org/W2125021582",
-        "https://openalex.org/W2128500185",
-        "https://openalex.org/W2152224306",
-        "https://openalex.org/W2166039370",
-        "https://openalex.org/W2187679721",
-        "https://openalex.org/W2345626855",
-        "https://openalex.org/W2943315204",
-        "https://openalex.org/W2975121897",
-        "https://openalex.org/W3002222432",
-        "https://openalex.org/W4245465792",
-        "https://openalex.org/W4251205489",
-        "https://openalex.org/W4385617864",
-        "https://openalex.org/W6726808910",
-        "https://openalex.org/W6728909380",
-        "https://openalex.org/W7062000625",
-        "https://openalex.org/W7070938031"
-      ],
-      "related_works": [
-        "https://openalex.org/W2043876474",
-        "https://openalex.org/W2101376016",
-        "https://openalex.org/W2262636503",
-        "https://openalex.org/W2620415727",
-        "https://openalex.org/W2056293580",
-        "https://openalex.org/W1968596323",
-        "https://openalex.org/W2242798685",
-        "https://openalex.org/W3200997594"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2045808131",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2012,
-          "cited_by_count": 5
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W2056293580",
       "doi": "https://doi.org/10.1016/0034-6667(95)00040-5",
       "title": "Biostratigraphy of the Ordovician chitinozoa of northwestern Saudi Arabia",
@@ -4468,6 +4472,7 @@
       "alternate_titles": [],
       "publication_year": 1995,
       "publication_date": "1995-11-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2056293580",
         "doi": "https://doi.org/10.1016/0034-6667(95)00040-5",
@@ -4594,13 +4599,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 0.4305,
+      "fwci": 0.43,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 62,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.5049416,
+        "value": 0.50449371,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5024,6 +5029,7 @@
       "alternate_titles": [],
       "publication_year": 1999,
       "publication_date": "1999-01-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3128695080",
         "doi": "https://doi.org/10.2113/geoarabia040153",
@@ -5257,7 +5263,7 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.7469,
+      "fwci": 1.7476,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 50,
@@ -6089,6 +6095,7 @@
       "alternate_titles": [],
       "publication_year": 1995,
       "publication_date": "1995-11-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2068101248",
         "doi": "https://doi.org/10.1016/0034-6667(95)00038-y",
@@ -6295,13 +6302,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 1.2914,
+      "fwci": 1.29,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 46,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75321953,
+        "value": 0.75284602,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6642,6 +6649,7 @@
       "alternate_titles": [],
       "publication_year": 2000,
       "publication_date": "2000-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2620415727",
         "doi": "https://doi.org/10.2113/9781733475709-03",
@@ -7711,6 +7719,7 @@
       "alternate_titles": [],
       "publication_year": 2000,
       "publication_date": "2000-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2303823290",
         "doi": "https://doi.org/10.2113/9781733475709-01",
@@ -8321,6 +8330,7 @@
       "alternate_titles": [],
       "publication_year": 2017,
       "publication_date": "2017-01-12",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2578994892",
         "doi": "https://doi.org/10.1016/j.revmic.2016.12.002",
@@ -8572,13 +8582,13 @@
         "value_usd": 2470
       },
       "apc_paid": null,
-      "fwci": 0.716,
+      "fwci": 0.7173,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 23,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59915427,
+        "value": 0.59938704,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8966,6 +8976,7 @@
       "alternate_titles": [],
       "publication_year": 1998,
       "publication_date": "1998-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2062313136",
         "doi": "https://doi.org/10.1016/s0016-6995(98)80091-0",
@@ -9160,13 +9171,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 1.9579,
+      "fwci": 1.9582,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 33,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85625841,
+        "value": 0.85606672,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9461,8 +9472,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -9561,6 +9572,7 @@
       "alternate_titles": [],
       "publication_year": 2014,
       "publication_date": "2014-09-16",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1973948464",
         "doi": "https://doi.org/10.1016/j.revpalbo.2014.08.013",
@@ -9840,13 +9852,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 1.1286,
+      "fwci": 1.1296,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72179676,
+        "value": 0.72186211,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10316,6 +10328,7 @@
       "alternate_titles": [],
       "publication_year": 2014,
       "publication_date": "2014-09-16",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2043876474",
         "doi": "https://doi.org/10.1016/j.revpalbo.2014.08.010",
@@ -10607,13 +10620,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 1.2898,
+      "fwci": 1.291,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75169367,
+        "value": 0.75206246,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11015,6 +11028,7 @@
       "alternate_titles": [],
       "publication_year": 2000,
       "publication_date": "2000-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W3103362397",
         "doi": "https://doi.org/10.2113/9781733475709-09",
@@ -11837,6 +11851,7 @@
       "alternate_titles": [],
       "publication_year": 2000,
       "publication_date": "2000-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W3150378705",
         "doi": "https://doi.org/10.2113/9781733475709-02",
@@ -12865,6 +12880,7 @@
       "alternate_titles": [],
       "publication_year": 2001,
       "publication_date": "2001-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4254331893",
         "doi": "https://doi.org/10.1306/m74775c24"
@@ -14293,6 +14309,7 @@
       "alternate_titles": [],
       "publication_year": 2000,
       "publication_date": "2000-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W3146536654",
         "doi": "https://doi.org/10.2113/9781733475709-10",
@@ -15137,6 +15154,7 @@
       "alternate_titles": [],
       "publication_year": 2017,
       "publication_date": "2017-03-31",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2233849553",
         "doi": "https://doi.org/10.1016/j.revmic.2017.02.002",
@@ -15552,13 +15570,13 @@
         "value_usd": 2470
       },
       "apc_paid": null,
-      "fwci": 0.2864,
+      "fwci": 0.2869,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.41294838,
+        "value": 0.41330998,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16130,6 +16148,7 @@
       "alternate_titles": [],
       "publication_year": 2014,
       "publication_date": "2014-09-16",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1994226798",
         "doi": "https://doi.org/10.1016/j.revpalbo.2014.08.015",
@@ -16700,6 +16719,7 @@
       "alternate_titles": [],
       "publication_year": 2008,
       "publication_date": "2008-09-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2262636503",
         "mag": "2262636503"
@@ -17988,6 +18008,7 @@
       "alternate_titles": [],
       "publication_year": 2009,
       "publication_date": "2009-09-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2242798685",
         "mag": "2242798685"
@@ -19158,6 +19179,7 @@
       "alternate_titles": [],
       "publication_year": 2017,
       "publication_date": "2017-07-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2766978595",
         "doi": "https://doi.org/10.1016/j.revmic.2017.09.001",
@@ -19700,6 +19722,7 @@
       "alternate_titles": [],
       "publication_year": 1998,
       "publication_date": "1998-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W132386466",
         "mag": "132386466"
@@ -20108,6 +20131,7 @@
       "alternate_titles": [],
       "publication_year": 2015,
       "publication_date": "2015-09-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2245420052",
         "mag": "2245420052"
@@ -20579,6 +20603,7 @@
       "alternate_titles": [],
       "publication_year": 1998,
       "publication_date": "1998-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2254075074",
         "mag": "2254075074"
@@ -20968,6 +20993,7 @@
       "alternate_titles": [],
       "publication_year": 2000,
       "publication_date": "2000-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2263524228",
         "mag": "2263524228"
@@ -22145,6 +22171,7 @@
       "alternate_titles": [],
       "publication_year": 2016,
       "publication_date": "2016-10-27",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2548034072",
         "mag": "2548034072"
@@ -22677,6 +22704,7 @@
       "alternate_titles": [],
       "publication_year": 2016,
       "publication_date": "2016-12-21",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2561168856",
         "mag": "2561168856"
@@ -23205,6 +23233,7 @@
       "alternate_titles": [],
       "publication_year": 2008,
       "publication_date": "2008-09-22",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2618687283",
         "mag": "2618687283"
@@ -23926,6 +23955,7 @@
       "alternate_titles": [],
       "publication_year": 2018,
       "publication_date": "2018-08-13",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2890573972",
         "mag": "2890573972"
@@ -24406,6 +24436,7 @@
       "alternate_titles": [],
       "publication_year": 2018,
       "publication_date": "2018-08-12",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3200997594",
         "mag": "3200997594"
@@ -24819,6 +24850,7 @@
       "alternate_titles": [],
       "publication_year": 2000,
       "publication_date": "2000-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W7167903877",
         "doi": "https://doi.org/10.2113/9781733475709-intro"

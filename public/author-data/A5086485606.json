@@ -23,7 +23,7 @@
     ],
     "full_name": "ZÜHLKE, RAINER",
     "works_count": 54,
-    "cited_by_count": 1147,
+    "cited_by_count": 1150,
     "summary_stats": {
       "2yr_mean_citedness": 7.833333333333333,
       "h_index": 17,
@@ -202,7 +202,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000532,
+        "value": 0.0000531,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -253,7 +253,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000355,
+        "value": 0.0000354,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -431,7 +431,7 @@
         "year": 2022,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 50
+        "cited_by_count": 53
       },
       {
         "year": 2023,
@@ -475,7 +475,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5086485606",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5086485606",
-    "updated_date": "2026-11-30T11:46:03",
+    "updated_date": "2026-12-01T10:48:37",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -487,6 +487,7 @@
       "alternate_titles": [],
       "publication_year": 2010,
       "publication_date": "2010-06-23",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2056353799",
         "doi": "https://doi.org/10.1016/j.marpetgeo.2010.06.007",
@@ -742,19 +743,19 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 8.1428,
+      "fwci": 8.1642,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 193,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97989569,
+        "value": 0.98017078,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
         "min": 98,
-        "max": 100
+        "max": 99
       },
       "biblio": {
         "volume": "27",
@@ -1321,6 +1322,7 @@
       "alternate_titles": [],
       "publication_year": 1993,
       "publication_date": "1993-12-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2008659547",
         "doi": "https://doi.org/10.1007/bf02539736",
@@ -1598,13 +1600,13 @@
         "value_usd": 2490
       },
       "apc_paid": null,
-      "fwci": 2.0356,
+      "fwci": 2.0338,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 151,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83909181,
+        "value": 0.83848684,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2012,6 +2014,7 @@
       "alternate_titles": [],
       "publication_year": 1999,
       "publication_date": "1999-09-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2073591847",
         "doi": "https://doi.org/10.1046/j.1365-3091.1999.00258.x",
@@ -2342,13 +2345,13 @@
         "value_usd": 4250
       },
       "apc_paid": null,
-      "fwci": 4.1734,
+      "fwci": 4.173,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 105,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92978525,
+        "value": 0.92977213,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -3265,6 +3268,996 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
+      "id": "https://openalex.org/W2037741551",
+      "doi": "https://doi.org/10.1046/j.1365-3121.2003.00366.x",
+      "title": "Sub‐Milankovitch and Milankovitch forcing on a model Mesozoic carbonate platform – the Latemar (Middle Triassic, Italy)",
+      "display_name": "Sub‐Milankovitch and Milankovitch forcing on a model Mesozoic carbonate platform – the Latemar (Middle Triassic, Italy)",
+      "alternate_titles": [],
+      "publication_year": 2003,
+      "publication_date": "2003-04-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W2037741551",
+        "doi": "https://doi.org/10.1046/j.1365-3121.2003.00366.x",
+        "mag": "2037741551"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1046/j.1365-3121.2003.00366.x",
+        "doi": "https://doi.org/10.1046/j.1365-3121.2003.00366.x",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1046/j.1365-3121.2003.00366.x",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S98592585",
+          "display_name": "Terra Nova",
+          "issn_l": "0954-4879",
+          "issn": [
+            "0954-4879",
+            "1365-3121"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Terra Nova",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2037741551"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5086485606",
+            "display_name": "Rainer Zühlke",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8629-983X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8629-983X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I223822909",
+              "display_name": "Heidelberg University",
+              "ror": "https://ror.org/038t36y30",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I223822909"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Rainer Zühlke",
+          "raw_affiliation_strings": [
+            "Institute of Geology and Palaeontology, Ruprecht Karl University, INF 234, D-69120 Heidelberg, Germany;"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute of Geology and Palaeontology, Ruprecht Karl University, INF 234, D-69120 Heidelberg, Germany;",
+              "institution_ids": [
+                "https://openalex.org/I223822909"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5086838587",
+            "display_name": "Thilo Bechstädt",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9898-0198",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9898-0198"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I223822909",
+              "display_name": "Heidelberg University",
+              "ror": "https://ror.org/038t36y30",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I223822909"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Thilo Bechstädt",
+          "raw_affiliation_strings": [
+            "Institute of Geology and Palaeontology, Ruprecht Karl University, INF 234, D-69120 Heidelberg, Germany;"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute of Geology and Palaeontology, Ruprecht Karl University, INF 234, D-69120 Heidelberg, Germany;",
+              "institution_ids": [
+                "https://openalex.org/I223822909"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5042881068",
+            "display_name": "Roland Mundil",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9349-6281",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9349-6281"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1325733142",
+              "display_name": "Berkeley Geochronology Center",
+              "ror": "https://ror.org/01jdekv92",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I1325733142"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Roland Mundil",
+          "raw_affiliation_strings": [
+            "Berkeley Geochronology Center, 2455 Ridge Road, Berkeley, CA 94709, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Berkeley Geochronology Center, 2455 Ridge Road, Berkeley, CA 94709, USA",
+              "institution_ids": [
+                "https://openalex.org/I1325733142"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5086485606"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I223822909"
+      ],
+      "apc_list": {
+        "value": 3720,
+        "currency": "USD",
+        "value_usd": 3720
+      },
+      "apc_paid": null,
+      "fwci": 5.8169,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 96,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.9666594,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 95,
+        "max": 96
+      },
+      "biblio": {
+        "volume": "15",
+        "issue": "2",
+        "first_page": "69",
+        "last_page": "80"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "score": 0.5708000063896179,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.5708000063896179,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10017",
+          "display_name": "Geology and Paleoclimatology Research",
+          "score": 0.36010000109672546,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1902",
+            "display_name": "Atmospheric Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.05889999866485596,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/middle-triassic",
+          "display_name": "Middle Triassic",
+          "score": 0.9350000023841858
+        },
+        {
+          "id": "https://openalex.org/keywords/orbital-forcing",
+          "display_name": "orbital forcing",
+          "score": 0.8009999990463257
+        },
+        {
+          "id": "https://openalex.org/keywords/precessional-forcing",
+          "display_name": "precessional forcing",
+          "score": 0.8629999756813049
+        },
+        {
+          "id": "https://openalex.org/keywords/obliquity-forcing",
+          "display_name": "obliquity forcing",
+          "score": 0.7279999852180481
+        },
+        {
+          "id": "https://openalex.org/keywords/megacycles",
+          "display_name": "megacycles",
+          "score": 0.8199999928474426
+        },
+        {
+          "id": "https://openalex.org/keywords/cyclostratigraphy",
+          "display_name": "cyclostratigraphy",
+          "score": 0.8360000252723694
+        },
+        {
+          "id": "https://openalex.org/keywords/spectral-analysis",
+          "display_name": "spectral analysis",
+          "score": 0.7289999723434448
+        },
+        {
+          "id": "https://openalex.org/keywords/greenhouse-climate",
+          "display_name": "greenhouse microclimate",
+          "score": 0.6019999980926514
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C178100555",
+          "wikidata": "https://www.wikidata.org/wiki/Q211446",
+          "display_name": "Milankovitch cycles",
+          "level": 3,
+          "score": 0.9930614233016968
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8751766681671143
+        },
+        {
+          "id": "https://openalex.org/C30860409",
+          "wikidata": "https://www.wikidata.org/wiki/Q867343",
+          "display_name": "Cyclostratigraphy",
+          "level": 3,
+          "score": 0.8578839302062988
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.7809414863586426
+        },
+        {
+          "id": "https://openalex.org/C197115733",
+          "wikidata": "https://www.wikidata.org/wiki/Q1003136",
+          "display_name": "Forcing (mathematics)",
+          "level": 2,
+          "score": 0.7303730249404907
+        },
+        {
+          "id": "https://openalex.org/C202783661",
+          "wikidata": "https://www.wikidata.org/wiki/Q83222",
+          "display_name": "Mesozoic",
+          "level": 3,
+          "score": 0.6362555623054504
+        },
+        {
+          "id": "https://openalex.org/C190538878",
+          "wikidata": "https://www.wikidata.org/wiki/Q50013",
+          "display_name": "Eccentricity (behavior)",
+          "level": 2,
+          "score": 0.5842767357826233
+        },
+        {
+          "id": "https://openalex.org/C81027334",
+          "wikidata": "https://www.wikidata.org/wiki/Q7100074",
+          "display_name": "Orbital forcing",
+          "level": 3,
+          "score": 0.45359960198402405
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.2886006236076355
+        },
+        {
+          "id": "https://openalex.org/C49204034",
+          "wikidata": "https://www.wikidata.org/wiki/Q52139",
+          "display_name": "Climatology",
+          "level": 1,
+          "score": 0.21196255087852478
+        },
+        {
+          "id": "https://openalex.org/C15739521",
+          "wikidata": "https://www.wikidata.org/wiki/Q602963",
+          "display_name": "Glacial period",
+          "level": 2,
+          "score": 0.12068432569503784
+        },
+        {
+          "id": "https://openalex.org/C199539241",
+          "wikidata": "https://www.wikidata.org/wiki/Q7748",
+          "display_name": "Law",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C17744445",
+          "wikidata": "https://www.wikidata.org/wiki/Q36442",
+          "display_name": "Political science",
+          "level": 0,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1046/j.1365-3121.2003.00366.x",
+          "doi": "https://doi.org/10.1046/j.1365-3121.2003.00366.x",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1046/j.1365-3121.2003.00366.x",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S98592585",
+            "display_name": "Terra Nova",
+            "issn_l": "0954-4879",
+            "issn": [
+              "0954-4879",
+              "1365-3121"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-b",
+              "jufo-1",
+              "norway-1",
+              "poland-100",
+              "russia-white-list-1"
+            ],
+            "host_organization": "https://openalex.org/P4310320595",
+            "host_organization_name": "Wiley",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320595"
+            ],
+            "host_organization_lineage_names": [
+              "Wiley"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Terra Nova",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 28,
+      "referenced_works": [
+        "https://openalex.org/W88001942",
+        "https://openalex.org/W1530377674",
+        "https://openalex.org/W1543246531",
+        "https://openalex.org/W1551620839",
+        "https://openalex.org/W1584140374",
+        "https://openalex.org/W1964281417",
+        "https://openalex.org/W1968721411",
+        "https://openalex.org/W1973227610",
+        "https://openalex.org/W1977641808",
+        "https://openalex.org/W1979052351",
+        "https://openalex.org/W2006652966",
+        "https://openalex.org/W2013469509",
+        "https://openalex.org/W2040105231",
+        "https://openalex.org/W2048022771",
+        "https://openalex.org/W2054515716",
+        "https://openalex.org/W2069299461",
+        "https://openalex.org/W2069472247",
+        "https://openalex.org/W2073591847",
+        "https://openalex.org/W2076390156",
+        "https://openalex.org/W2093158629",
+        "https://openalex.org/W2101372386",
+        "https://openalex.org/W2138782286",
+        "https://openalex.org/W2152668572",
+        "https://openalex.org/W2155722796",
+        "https://openalex.org/W2256610316",
+        "https://openalex.org/W2257890510",
+        "https://openalex.org/W2517942026",
+        "https://openalex.org/W4406748875"
+      ],
+      "related_works": [
+        "https://openalex.org/W2201314899",
+        "https://openalex.org/W1628544422",
+        "https://openalex.org/W2069299461",
+        "https://openalex.org/W1559293022",
+        "https://openalex.org/W2753681549",
+        "https://openalex.org/W2327746384",
+        "https://openalex.org/W2138782286",
+        "https://openalex.org/W2076390156",
+        "https://openalex.org/W2064280041",
+        "https://openalex.org/W2161996835"
+      ],
+      "abstract_inverted_index": {
+        "1": [
+          79,
+          111,
+          115
+        ],
+        "Basic": [
+          0
+        ],
+        "shallowing‐upward": [
+          1
+        ],
+        "cycles": [
+          2
+        ],
+        "(shu‐cycles)": [
+          3
+        ],
+        "and": [
+          4,
+          21,
+          58,
+          62,
+          114,
+          121,
+          127,
+          148
+        ],
+        "five‐bundled": [
+          5
+        ],
+        "megacycles": [
+          6
+        ],
+        "in": [
+          7,
+          24,
+          70,
+          103,
+          136
+        ],
+        "the": [
+          8,
+          25,
+          41,
+          71,
+          104
+        ],
+        "Latemar": [
+          9,
+          42,
+          72
+        ],
+        "platform": [
+          10
+        ],
+        "have": [
+          11
+        ],
+        "been": [
+          12
+        ],
+        "widely": [
+          13
+        ],
+        "regarded": [
+          14
+        ],
+        "as": [
+          15
+        ],
+        "a": [
+          16
+        ],
+        "model": [
+          17,
+          49
+        ],
+        "example": [
+          18
+        ],
+        "for": [
+          19
+        ],
+        "precessional": [
+          20,
+          86,
+          95
+        ],
+        "eccentricity": [
+          22,
+          92,
+          123
+        ],
+        "forcing": [
+          23,
+          39,
+          129
+        ],
+        "Mesozoic.": [
+          26
+        ],
+        "Based": [
+          27
+        ],
+        "on": [
+          28,
+          40,
+          94
+        ],
+        "bio‐/chronostratigraphic": [
+          29,
+          60
+        ],
+        "data,": [
+          30,
+          55
+        ],
+        "recent": [
+          31
+        ],
+        "studies": [
+          32
+        ],
+        "questioned": [
+          33
+        ],
+        "this": [
+          34
+        ],
+        "particular": [
+          35
+        ],
+        "type": [
+          36
+        ],
+        "of": [
+          37,
+          78,
+          110
+        ],
+        "Milankovitch": [
+          38,
+          128
+        ],
+        "cyclic": [
+          43
+        ],
+        "series.": [
+          44
+        ],
+        "We": [
+          45
+        ],
+        "present": [
+          46
+        ],
+        "an": [
+          47,
+          143
+        ],
+        "integrated": [
+          48,
+          144
+        ],
+        "that": [
+          50
+        ],
+        "incorporates": [
+          51
+        ],
+        "(i)": [
+          52
+        ],
+        "new": [
+          53,
+          57,
+          64
+        ],
+        "cyclostratigraphic": [
+          54
+        ],
+        "(ii)": [
+          56
+        ],
+        "existing": [
+          59
+        ],
+        "data": [
+          61
+        ],
+        "(iii)": [
+          63
+        ],
+        "spectral": [
+          65
+        ],
+        "analyses.": [
+          66
+        ],
+        "The": [
+          67
+        ],
+        "basic": [
+          68
+        ],
+        "shu‐cycles": [
+          69,
+          118
+        ],
+        "reflect": [
+          73,
+          91
+        ],
+        "sub‐Milankovitch": [
+          74,
+          126
+        ],
+        "control.": [
+          75
+        ],
+        "Cycle": [
+          76
+        ],
+        "bundles": [
+          77
+        ],
+        ":": [
+          80,
+          83,
+          112,
+          116
+        ],
+        "4–5": [
+          81
+        ],
+        "(megacycles": [
+          82
+        ],
+        "shu‐cycles)": [
+          84
+        ],
+        "indicate": [
+          85
+        ],
+        "forcing.": [
+          87,
+          96,
+          124
+        ],
+        "They": [
+          88
+        ],
+        "do": [
+          89
+        ],
+        "not": [
+          90
+        ],
+        "superimposed": [
+          93
+        ],
+        "Spectral": [
+          97
+        ],
+        "analyses": [
+          98
+        ],
+        "reveal": [
+          99
+        ],
+        "highly": [
+          100
+        ],
+        "significant": [
+          101
+        ],
+        "ratios": [
+          102
+        ],
+        "large‐scale": [
+          105
+        ],
+        "cycle": [
+          106
+        ],
+        "bundlings.": [
+          107
+        ],
+        "Stacking": [
+          108
+        ],
+        "patterns": [
+          109
+        ],
+        "9.9": [
+          113
+        ],
+        "24.0": [
+          117
+        ],
+        "represent": [
+          119
+        ],
+        "obliquity": [
+          120
+        ],
+        "short": [
+          122
+        ],
+        "Both": [
+          125
+        ],
+        "potentially": [
+          130
+        ],
+        "controlled": [
+          131
+        ],
+        "shallow": [
+          132
+        ],
+        "subtidal": [
+          133
+        ],
+        "carbonate": [
+          134
+        ],
+        "deposition": [
+          135
+        ],
+        "Mesozoic": [
+          137
+        ],
+        "greenhouse": [
+          138
+        ],
+        "times.": [
+          139
+        ],
+        "Cyclostratigraphic": [
+          140
+        ],
+        "models": [
+          141
+        ],
+        "require": [
+          142
+        ],
+        "approach": [
+          145
+        ],
+        "including": [
+          146
+        ],
+        "bio‐": [
+          147
+        ],
+        "chronostratigraphic": [
+          149
+        ],
+        "data.": [
+          150
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2037741551",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 6
+        }
+      ],
+      "updated_date": "2026-12-01T09:48:08.866793",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W2078052519",
       "doi": "https://doi.org/10.1016/j.marpetgeo.2003.11.014",
       "title": "Quantitative Meso-/Cenozoic development of the eastern Central Atlantic continental shelf, western High Atlas, Morocco",
@@ -3272,6 +4265,7 @@
       "alternate_titles": [],
       "publication_year": 2004,
       "publication_date": "2004-02-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2078052519",
         "doi": "https://doi.org/10.1016/j.marpetgeo.2003.11.014",
@@ -3567,13 +4561,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 1.8236,
+      "fwci": 1.8225,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 94,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84031752,
+        "value": 0.8401034,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4116,6 +5110,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-10-18",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4387747437",
         "doi": "https://doi.org/10.1016/j.marpetgeo.2023.106532"
@@ -4522,13 +5517,13 @@
         "currency": "USD",
         "value_usd": 3490
       },
-      "fwci": 4.143,
+      "fwci": 4.3169,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 32,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95158491,
+        "value": 0.95460382,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -5435,995 +6430,6 @@
       "created_date": "2023-10-19T00:00:00"
     },
     {
-      "id": "https://openalex.org/W2037741551",
-      "doi": "https://doi.org/10.1046/j.1365-3121.2003.00366.x",
-      "title": "Sub‐Milankovitch and Milankovitch forcing on a model Mesozoic carbonate platform – the Latemar (Middle Triassic, Italy)",
-      "display_name": "Sub‐Milankovitch and Milankovitch forcing on a model Mesozoic carbonate platform – the Latemar (Middle Triassic, Italy)",
-      "alternate_titles": [],
-      "publication_year": 2003,
-      "publication_date": "2003-04-01",
-      "ids": {
-        "openalex": "https://openalex.org/W2037741551",
-        "doi": "https://doi.org/10.1046/j.1365-3121.2003.00366.x",
-        "mag": "2037741551"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1046/j.1365-3121.2003.00366.x",
-        "doi": "https://doi.org/10.1046/j.1365-3121.2003.00366.x",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1046/j.1365-3121.2003.00366.x",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S98592585",
-          "display_name": "Terra Nova",
-          "issn_l": "0954-4879",
-          "issn": [
-            "0954-4879",
-            "1365-3121"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "anvur-scientific",
-            "cwts-core",
-            "dongbi-b",
-            "jufo-1",
-            "norway-1",
-            "poland-100",
-            "russia-white-list-1"
-          ],
-          "host_organization": "https://openalex.org/P4310320595",
-          "host_organization_name": "Wiley",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320595"
-          ],
-          "host_organization_lineage_names": [
-            "Wiley"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Terra Nova",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2037741551"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5086485606",
-            "display_name": "Rainer Zühlke",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-8629-983X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-8629-983X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I223822909",
-              "display_name": "Heidelberg University",
-              "ror": "https://ror.org/038t36y30",
-              "country_code": "DE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I223822909"
-              ]
-            }
-          ],
-          "countries": [
-            "DE"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Rainer Zühlke",
-          "raw_affiliation_strings": [
-            "Institute of Geology and Palaeontology, Ruprecht Karl University, INF 234, D-69120 Heidelberg, Germany;"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Institute of Geology and Palaeontology, Ruprecht Karl University, INF 234, D-69120 Heidelberg, Germany;",
-              "institution_ids": [
-                "https://openalex.org/I223822909"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5086838587",
-            "display_name": "Thilo Bechstädt",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-9898-0198",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-9898-0198"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I223822909",
-              "display_name": "Heidelberg University",
-              "ror": "https://ror.org/038t36y30",
-              "country_code": "DE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I223822909"
-              ]
-            }
-          ],
-          "countries": [
-            "DE"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Thilo Bechstädt",
-          "raw_affiliation_strings": [
-            "Institute of Geology and Palaeontology, Ruprecht Karl University, INF 234, D-69120 Heidelberg, Germany;"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Institute of Geology and Palaeontology, Ruprecht Karl University, INF 234, D-69120 Heidelberg, Germany;",
-              "institution_ids": [
-                "https://openalex.org/I223822909"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5042881068",
-            "display_name": "Roland Mundil",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-9349-6281",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-9349-6281"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1325733142",
-              "display_name": "Berkeley Geochronology Center",
-              "ror": "https://ror.org/01jdekv92",
-              "country_code": "US",
-              "type": "nonprofit",
-              "lineage": [
-                "https://openalex.org/I1325733142"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Roland Mundil",
-          "raw_affiliation_strings": [
-            "Berkeley Geochronology Center, 2455 Ridge Road, Berkeley, CA 94709, USA"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Berkeley Geochronology Center, 2455 Ridge Road, Berkeley, CA 94709, USA",
-              "institution_ids": [
-                "https://openalex.org/I1325733142"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 2,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5086485606"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I223822909"
-      ],
-      "apc_list": {
-        "value": 3720,
-        "currency": "USD",
-        "value_usd": 3720
-      },
-      "apc_paid": null,
-      "fwci": 5.8145,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 95,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.96667393,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 94,
-        "max": 95
-      },
-      "biblio": {
-        "volume": "15",
-        "issue": "2",
-        "first_page": "69",
-        "last_page": "80"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10109",
-        "display_name": "Paleontology and Stratigraphy of Fossils",
-        "score": 0.5708000063896179,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1911",
-          "display_name": "Paleontology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.5708000063896179,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10017",
-          "display_name": "Geology and Paleoclimatology Research",
-          "score": 0.36010000109672546,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1902",
-            "display_name": "Atmospheric Science"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.05889999866485596,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/middle-triassic",
-          "display_name": "Middle Triassic",
-          "score": 0.9350000023841858
-        },
-        {
-          "id": "https://openalex.org/keywords/orbital-forcing",
-          "display_name": "orbital forcing",
-          "score": 0.8009999990463257
-        },
-        {
-          "id": "https://openalex.org/keywords/precessional-forcing",
-          "display_name": "precessional forcing",
-          "score": 0.8629999756813049
-        },
-        {
-          "id": "https://openalex.org/keywords/obliquity-forcing",
-          "display_name": "obliquity forcing",
-          "score": 0.7279999852180481
-        },
-        {
-          "id": "https://openalex.org/keywords/megacycles",
-          "display_name": "megacycles",
-          "score": 0.8199999928474426
-        },
-        {
-          "id": "https://openalex.org/keywords/cyclostratigraphy",
-          "display_name": "cyclostratigraphy",
-          "score": 0.8360000252723694
-        },
-        {
-          "id": "https://openalex.org/keywords/spectral-analysis",
-          "display_name": "spectral analysis",
-          "score": 0.7289999723434448
-        },
-        {
-          "id": "https://openalex.org/keywords/greenhouse-climate",
-          "display_name": "greenhouse microclimate",
-          "score": 0.6019999980926514
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C178100555",
-          "wikidata": "https://www.wikidata.org/wiki/Q211446",
-          "display_name": "Milankovitch cycles",
-          "level": 3,
-          "score": 0.9930614233016968
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8751766681671143
-        },
-        {
-          "id": "https://openalex.org/C30860409",
-          "wikidata": "https://www.wikidata.org/wiki/Q867343",
-          "display_name": "Cyclostratigraphy",
-          "level": 3,
-          "score": 0.8578839302062988
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.7809414863586426
-        },
-        {
-          "id": "https://openalex.org/C197115733",
-          "wikidata": "https://www.wikidata.org/wiki/Q1003136",
-          "display_name": "Forcing (mathematics)",
-          "level": 2,
-          "score": 0.7303730249404907
-        },
-        {
-          "id": "https://openalex.org/C202783661",
-          "wikidata": "https://www.wikidata.org/wiki/Q83222",
-          "display_name": "Mesozoic",
-          "level": 3,
-          "score": 0.6362555623054504
-        },
-        {
-          "id": "https://openalex.org/C190538878",
-          "wikidata": "https://www.wikidata.org/wiki/Q50013",
-          "display_name": "Eccentricity (behavior)",
-          "level": 2,
-          "score": 0.5842767357826233
-        },
-        {
-          "id": "https://openalex.org/C81027334",
-          "wikidata": "https://www.wikidata.org/wiki/Q7100074",
-          "display_name": "Orbital forcing",
-          "level": 3,
-          "score": 0.45359960198402405
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.2886006236076355
-        },
-        {
-          "id": "https://openalex.org/C49204034",
-          "wikidata": "https://www.wikidata.org/wiki/Q52139",
-          "display_name": "Climatology",
-          "level": 1,
-          "score": 0.21196255087852478
-        },
-        {
-          "id": "https://openalex.org/C15739521",
-          "wikidata": "https://www.wikidata.org/wiki/Q602963",
-          "display_name": "Glacial period",
-          "level": 2,
-          "score": 0.12068432569503784
-        },
-        {
-          "id": "https://openalex.org/C199539241",
-          "wikidata": "https://www.wikidata.org/wiki/Q7748",
-          "display_name": "Law",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C17744445",
-          "wikidata": "https://www.wikidata.org/wiki/Q36442",
-          "display_name": "Political science",
-          "level": 0,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1046/j.1365-3121.2003.00366.x",
-          "doi": "https://doi.org/10.1046/j.1365-3121.2003.00366.x",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1046/j.1365-3121.2003.00366.x",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S98592585",
-            "display_name": "Terra Nova",
-            "issn_l": "0954-4879",
-            "issn": [
-              "0954-4879",
-              "1365-3121"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "anvur-scientific",
-              "cwts-core",
-              "dongbi-b",
-              "jufo-1",
-              "norway-1",
-              "poland-100",
-              "russia-white-list-1"
-            ],
-            "host_organization": "https://openalex.org/P4310320595",
-            "host_organization_name": "Wiley",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320595"
-            ],
-            "host_organization_lineage_names": [
-              "Wiley"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Terra Nova",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 28,
-      "referenced_works": [
-        "https://openalex.org/W88001942",
-        "https://openalex.org/W1530377674",
-        "https://openalex.org/W1543246531",
-        "https://openalex.org/W1551620839",
-        "https://openalex.org/W1584140374",
-        "https://openalex.org/W1964281417",
-        "https://openalex.org/W1968721411",
-        "https://openalex.org/W1973227610",
-        "https://openalex.org/W1977641808",
-        "https://openalex.org/W1979052351",
-        "https://openalex.org/W2006652966",
-        "https://openalex.org/W2013469509",
-        "https://openalex.org/W2040105231",
-        "https://openalex.org/W2048022771",
-        "https://openalex.org/W2054515716",
-        "https://openalex.org/W2069299461",
-        "https://openalex.org/W2069472247",
-        "https://openalex.org/W2073591847",
-        "https://openalex.org/W2076390156",
-        "https://openalex.org/W2093158629",
-        "https://openalex.org/W2101372386",
-        "https://openalex.org/W2138782286",
-        "https://openalex.org/W2152668572",
-        "https://openalex.org/W2155722796",
-        "https://openalex.org/W2256610316",
-        "https://openalex.org/W2257890510",
-        "https://openalex.org/W2517942026",
-        "https://openalex.org/W4406748875"
-      ],
-      "related_works": [
-        "https://openalex.org/W2201314899",
-        "https://openalex.org/W1628544422",
-        "https://openalex.org/W2069299461",
-        "https://openalex.org/W1559293022",
-        "https://openalex.org/W2753681549",
-        "https://openalex.org/W2327746384",
-        "https://openalex.org/W2138782286",
-        "https://openalex.org/W2076390156",
-        "https://openalex.org/W2064280041",
-        "https://openalex.org/W2161996835"
-      ],
-      "abstract_inverted_index": {
-        "1": [
-          79,
-          111,
-          115
-        ],
-        "Basic": [
-          0
-        ],
-        "shallowing‐upward": [
-          1
-        ],
-        "cycles": [
-          2
-        ],
-        "(shu‐cycles)": [
-          3
-        ],
-        "and": [
-          4,
-          21,
-          58,
-          62,
-          114,
-          121,
-          127,
-          148
-        ],
-        "five‐bundled": [
-          5
-        ],
-        "megacycles": [
-          6
-        ],
-        "in": [
-          7,
-          24,
-          70,
-          103,
-          136
-        ],
-        "the": [
-          8,
-          25,
-          41,
-          71,
-          104
-        ],
-        "Latemar": [
-          9,
-          42,
-          72
-        ],
-        "platform": [
-          10
-        ],
-        "have": [
-          11
-        ],
-        "been": [
-          12
-        ],
-        "widely": [
-          13
-        ],
-        "regarded": [
-          14
-        ],
-        "as": [
-          15
-        ],
-        "a": [
-          16
-        ],
-        "model": [
-          17,
-          49
-        ],
-        "example": [
-          18
-        ],
-        "for": [
-          19
-        ],
-        "precessional": [
-          20,
-          86,
-          95
-        ],
-        "eccentricity": [
-          22,
-          92,
-          123
-        ],
-        "forcing": [
-          23,
-          39,
-          129
-        ],
-        "Mesozoic.": [
-          26
-        ],
-        "Based": [
-          27
-        ],
-        "on": [
-          28,
-          40,
-          94
-        ],
-        "bio‐/chronostratigraphic": [
-          29,
-          60
-        ],
-        "data,": [
-          30,
-          55
-        ],
-        "recent": [
-          31
-        ],
-        "studies": [
-          32
-        ],
-        "questioned": [
-          33
-        ],
-        "this": [
-          34
-        ],
-        "particular": [
-          35
-        ],
-        "type": [
-          36
-        ],
-        "of": [
-          37,
-          78,
-          110
-        ],
-        "Milankovitch": [
-          38,
-          128
-        ],
-        "cyclic": [
-          43
-        ],
-        "series.": [
-          44
-        ],
-        "We": [
-          45
-        ],
-        "present": [
-          46
-        ],
-        "an": [
-          47,
-          143
-        ],
-        "integrated": [
-          48,
-          144
-        ],
-        "that": [
-          50
-        ],
-        "incorporates": [
-          51
-        ],
-        "(i)": [
-          52
-        ],
-        "new": [
-          53,
-          57,
-          64
-        ],
-        "cyclostratigraphic": [
-          54
-        ],
-        "(ii)": [
-          56
-        ],
-        "existing": [
-          59
-        ],
-        "data": [
-          61
-        ],
-        "(iii)": [
-          63
-        ],
-        "spectral": [
-          65
-        ],
-        "analyses.": [
-          66
-        ],
-        "The": [
-          67
-        ],
-        "basic": [
-          68
-        ],
-        "shu‐cycles": [
-          69,
-          118
-        ],
-        "reflect": [
-          73,
-          91
-        ],
-        "sub‐Milankovitch": [
-          74,
-          126
-        ],
-        "control.": [
-          75
-        ],
-        "Cycle": [
-          76
-        ],
-        "bundles": [
-          77
-        ],
-        ":": [
-          80,
-          83,
-          112,
-          116
-        ],
-        "4–5": [
-          81
-        ],
-        "(megacycles": [
-          82
-        ],
-        "shu‐cycles)": [
-          84
-        ],
-        "indicate": [
-          85
-        ],
-        "forcing.": [
-          87,
-          96,
-          124
-        ],
-        "They": [
-          88
-        ],
-        "do": [
-          89
-        ],
-        "not": [
-          90
-        ],
-        "superimposed": [
-          93
-        ],
-        "Spectral": [
-          97
-        ],
-        "analyses": [
-          98
-        ],
-        "reveal": [
-          99
-        ],
-        "highly": [
-          100
-        ],
-        "significant": [
-          101
-        ],
-        "ratios": [
-          102
-        ],
-        "large‐scale": [
-          105
-        ],
-        "cycle": [
-          106
-        ],
-        "bundlings.": [
-          107
-        ],
-        "Stacking": [
-          108
-        ],
-        "patterns": [
-          109
-        ],
-        "9.9": [
-          113
-        ],
-        "24.0": [
-          117
-        ],
-        "represent": [
-          119
-        ],
-        "obliquity": [
-          120
-        ],
-        "short": [
-          122
-        ],
-        "Both": [
-          125
-        ],
-        "potentially": [
-          130
-        ],
-        "controlled": [
-          131
-        ],
-        "shallow": [
-          132
-        ],
-        "subtidal": [
-          133
-        ],
-        "carbonate": [
-          134
-        ],
-        "deposition": [
-          135
-        ],
-        "Mesozoic": [
-          137
-        ],
-        "greenhouse": [
-          138
-        ],
-        "times.": [
-          139
-        ],
-        "Cyclostratigraphic": [
-          140
-        ],
-        "models": [
-          141
-        ],
-        "require": [
-          142
-        ],
-        "approach": [
-          145
-        ],
-        "including": [
-          146
-        ],
-        "bio‐": [
-          147
-        ],
-        "chronostratigraphic": [
-          149
-        ],
-        "data.": [
-          150
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2037741551",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 5
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 7
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2012,
-          "cited_by_count": 6
-        }
-      ],
-      "updated_date": "2026-11-27T09:11:17.138145",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W2076390156",
       "doi": "https://doi.org/10.1046/j.1365-3121.2003.00475.x",
       "title": "Cyclicities in Triassic platform carbonates: synchronizing radio‐isotopic and orbital clocks",
@@ -6431,6 +6437,7 @@
       "alternate_titles": [],
       "publication_year": 2003,
       "publication_date": "2003-04-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W2076390156",
         "doi": "https://doi.org/10.1046/j.1365-3121.2003.00475.x",
@@ -6925,13 +6932,13 @@
         "value_usd": 3720
       },
       "apc_paid": null,
-      "fwci": 4.8454,
+      "fwci": 4.8474,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 85,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95295143,
+        "value": 0.95293092,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7860,6 +7867,7 @@
       "alternate_titles": [],
       "publication_year": 2018,
       "publication_date": "2018-07-27",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3111467629",
         "doi": "https://doi.org/10.1144/cev2p.4",
@@ -8020,7 +8028,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 9.1456,
+      "fwci": 9.1347,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 48,
@@ -9231,6 +9239,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-06-23",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4375950791",
         "doi": "https://doi.org/10.2110/sepmmisc.26.114"
@@ -9582,13 +9591,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 24.5936,
+      "fwci": 24.5631,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 28,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99705015,
+        "value": 0.9970617,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -10974,6 +10983,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-07-10",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4400487005",
         "doi": "https://doi.org/10.1016/j.marpetgeo.2024.106998"
@@ -11276,13 +11286,13 @@
         "currency": "USD",
         "value_usd": 3590
       },
-      "fwci": 3.9307,
+      "fwci": 3.9928,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94150492,
+        "value": 0.94269723,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -12382,6 +12392,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-01-18",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7124737262",
         "doi": "https://doi.org/10.1016/j.geoen.2026.214374"
@@ -12797,13 +12808,13 @@
         "value_usd": 3640
       },
       "apc_paid": null,
-      "fwci": 1.2214,
+      "fwci": 1.2505,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70305182,
+        "value": 0.7063617,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13165,8 +13176,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -13281,6 +13292,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-05-17",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4376879793",
         "doi": "https://doi.org/10.1016/j.geoen.2023.211906"
@@ -13577,13 +13589,13 @@
         "value_usd": 3530
       },
       "apc_paid": null,
-      "fwci": 2.8986,
+      "fwci": 2.9376,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 21,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91598056,
+        "value": 0.91753809,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -14084,6 +14096,7 @@
       "alternate_titles": [],
       "publication_year": 1995,
       "publication_date": "1995-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W88001942",
         "doi": "https://doi.org/10.1007/978-94-015-8583-5_7",
@@ -14679,6 +14692,7 @@
       "alternate_titles": [],
       "publication_year": 2004,
       "publication_date": "2004-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2201314899",
         "doi": "https://doi.org/10.2110/pec.04.81.0183",
@@ -14798,7 +14812,7 @@
       "fwci": 0.6612,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 42,
+      "cited_by_count": 43,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0.64375,
@@ -14806,8 +14820,8 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 89,
-        "max": 90
+        "min": 90,
+        "max": 91
       },
       "biblio": {
         "volume": null,
@@ -16149,7 +16163,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2020,
@@ -16180,7 +16194,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -16191,6 +16205,7 @@
       "alternate_titles": [],
       "publication_year": 2005,
       "publication_date": "2005-03-08",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1994728886",
         "doi": "https://doi.org/10.1016/j.sedgeo.2004.09.004",
@@ -16443,13 +16458,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 2.1407,
+      "fwci": 2.1439,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84277724,
+        "value": 0.84287973,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16935,6 +16950,7 @@
       "alternate_titles": [],
       "publication_year": 2005,
       "publication_date": "2005-03-05",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1964921771",
         "doi": "https://doi.org/10.1016/j.sedgeo.2004.12.022",
@@ -17231,13 +17247,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 1.9884,
+      "fwci": 1.989,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 28,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8368004,
+        "value": 0.83702114,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -17745,6 +17761,7 @@
       "alternate_titles": [],
       "publication_year": 2011,
       "publication_date": "2011-11-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2142600636",
         "doi": "https://doi.org/10.3997/1365-2397.29.9.55668",
@@ -17897,13 +17914,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0265,
+      "fwci": 1.0333,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 21,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74202693,
+        "value": 0.74283941,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18367,6 +18384,7 @@
       "alternate_titles": [],
       "publication_year": 2016,
       "publication_date": "2016-08-09",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2518333663",
         "doi": "https://doi.org/10.1016/j.marpetgeo.2016.08.006",
@@ -18673,13 +18691,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 1.2359,
+      "fwci": 1.2588,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 18,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78532609,
+        "value": 0.78607795,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19116,6 +19134,7 @@
       "alternate_titles": [],
       "publication_year": 2017,
       "publication_date": "2017-12-21",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2757732133",
         "doi": "https://doi.org/10.1111/sed.12414",
@@ -19583,13 +19602,13 @@
         "value_usd": 4250
       },
       "apc_paid": null,
-      "fwci": 0.5963,
+      "fwci": 0.6012,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 16,
+      "cited_by_count": 17,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62705551,
+        "value": 0.62785409,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20732,7 +20751,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2021,
@@ -20747,7 +20766,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2017-10-06T00:00:00"
     },
     {
@@ -20758,6 +20777,7 @@
       "alternate_titles": [],
       "publication_year": 2017,
       "publication_date": "2017-11-20",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2742221252",
         "doi": "https://doi.org/10.1111/sed.12408",
@@ -20971,13 +20991,13 @@
         "value_usd": 4250
       },
       "apc_paid": null,
-      "fwci": 1.1926,
+      "fwci": 1.2025,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73716726,
+        "value": 0.7380151,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21832,6 +21852,7 @@
       "alternate_titles": [],
       "publication_year": 2021,
       "publication_date": "2021-11-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W3210145828",
         "doi": "https://doi.org/10.1111/bre.12624",
@@ -21999,13 +22020,13 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 1.1623,
+      "fwci": 1.1772,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70510101,
+        "value": 0.70679612,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -22975,6 +22996,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-09-22",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4386964722",
         "doi": "https://doi.org/10.1016/j.geoen.2023.212345"
@@ -23231,13 +23253,13 @@
         "value_usd": 3530
       },
       "apc_paid": null,
-      "fwci": 1.1042,
+      "fwci": 1.1191,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70032735,
+        "value": 0.70202171,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23565,8 +23587,8 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -23693,6 +23715,7 @@
       "alternate_titles": [],
       "publication_year": 2008,
       "publication_date": "2008-11-28",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1502840963",
         "doi": "https://doi.org/10.1002/9781444303131.ch1",
@@ -24540,6 +24563,7 @@
       "alternate_titles": [],
       "publication_year": 2008,
       "publication_date": "2008-11-28",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1596249279",
         "doi": "https://doi.org/10.1002/9781444303131.ch3",
@@ -24746,13 +24770,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.9333,
+      "fwci": 1.9354,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79180151,
+        "value": 0.79202586,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -25036,6 +25060,7 @@
       "alternate_titles": [],
       "publication_year": 2017,
       "publication_date": "2017-06-25",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2785371066",
         "mag": "2785371066"
@@ -25258,13 +25283,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.8363,
+      "fwci": 1.8359,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78943022,
+        "value": 0.78952954,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -25547,6 +25572,7 @@
       "alternate_titles": [],
       "publication_year": 2010,
       "publication_date": "2010-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W3022953079",
         "doi": "https://doi.org/10.3997/2214-4609-pdb.248.445",
@@ -25740,7 +25766,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.878,
+      "fwci": 0.8767,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
@@ -26752,6 +26778,7 @@
       "alternate_titles": [],
       "publication_year": 2017,
       "publication_date": "2017-11-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2769096285",
         "doi": "https://doi.org/10.1127/zdgg/2017/0141",
@@ -26908,13 +26935,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1988,
+      "fwci": 0.2004,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.46197874,
+        "value": 0.46256709,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -28029,6 +28056,7 @@
       "alternate_titles": [],
       "publication_year": 2011,
       "publication_date": "2011-11-08",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1977546504",
         "doi": "https://doi.org/10.3997/2214-4609.20144132",
@@ -28228,7 +28256,7 @@
       },
       "cited_by_percentile_year": {
         "min": 57,
-        "max": 66
+        "max": 65
       },
       "biblio": {
         "volume": null,
@@ -28578,6 +28606,7 @@
       "alternate_titles": [],
       "publication_year": 2011,
       "publication_date": "2011-11-08",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2086944217",
         "doi": "https://doi.org/10.3997/2214-4609.20144202",
@@ -28739,7 +28768,7 @@
       },
       "cited_by_percentile_year": {
         "min": 57,
-        "max": 66
+        "max": 65
       },
       "biblio": {
         "volume": null,
@@ -29018,13 +29047,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.875,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -29222,6 +29251,7 @@
       "alternate_titles": [],
       "publication_year": 2010,
       "publication_date": "2010-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2211243306",
         "doi": "https://doi.org/10.3997/2214-4609.201400878",
@@ -30193,6 +30223,7 @@
       "alternate_titles": [],
       "publication_year": 2001,
       "publication_date": "2001-03-31",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2753681549",
         "mag": "2753681549"
@@ -30293,13 +30324,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1926,
+      "fwci": 0.1927,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.44923046,
+        "value": 0.4493304,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30502,8 +30533,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -30542,6 +30573,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4285147384",
         "doi": "https://doi.org/10.3997/2214-4609.202210221"
@@ -30688,13 +30720,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2071,
+      "fwci": 1.2161,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70613797,
+        "value": 0.70851293,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31453,6 +31485,7 @@
       "alternate_titles": [],
       "publication_year": 2010,
       "publication_date": "2010-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W1506630614",
         "doi": "https://doi.org/10.3997/2214-4609.201401333",
@@ -32392,6 +32425,7 @@
       "alternate_titles": [],
       "publication_year": 2011,
       "publication_date": "2011-11-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W1515371129",
         "mag": "1515371129"
@@ -32903,6 +32937,7 @@
       "alternate_titles": [],
       "publication_year": 2011,
       "publication_date": "2011-01-14",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1544530319",
         "mag": "1544530319"
@@ -33449,6 +33484,7 @@
       "alternate_titles": [],
       "publication_year": 2012,
       "publication_date": "2012-06-04",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2091878469",
         "doi": "https://doi.org/10.3997/2214-4609.20148192",
@@ -34413,6 +34449,7 @@
       "alternate_titles": [],
       "publication_year": 2011,
       "publication_date": "2011-01-14",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2257218972",
         "mag": "2257218972"
@@ -35640,6 +35677,7 @@
       "alternate_titles": [],
       "publication_year": 1996,
       "publication_date": "1996-11-30",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2305307140",
         "doi": "https://doi.org/10.13130/2039-4942/5275",
@@ -36192,6 +36230,7 @@
       "alternate_titles": [],
       "publication_year": 2010,
       "publication_date": "2010-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2325932125",
         "doi": "https://doi.org/10.3997/2214-4609.201401353",
@@ -37115,6 +37154,7 @@
       "alternate_titles": [],
       "publication_year": 2011,
       "publication_date": "2011-05-23",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2330815650",
         "doi": "https://doi.org/10.3997/2214-4609.20149121",
@@ -37989,6 +38029,7 @@
       "alternate_titles": [],
       "publication_year": 2010,
       "publication_date": "2010-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2332027107",
         "doi": "https://doi.org/10.3997/2214-4609.201401351",
@@ -38711,6 +38752,7 @@
       "alternate_titles": [],
       "publication_year": 2018,
       "publication_date": "2018-11-12",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2900447501",
         "doi": "https://doi.org/10.2118/193044-ms",
@@ -40194,6 +40236,7 @@
       "alternate_titles": [],
       "publication_year": 2015,
       "publication_date": "2015-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2908719499",
         "mag": "2908719499"
@@ -40487,6 +40530,7 @@
       "alternate_titles": [],
       "publication_year": 2003,
       "publication_date": "2003-04-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W3012475910",
         "mag": "3012475910"
@@ -40954,6 +40998,7 @@
       "alternate_titles": [],
       "publication_year": 2017,
       "publication_date": "2017-04-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W3042754757",
         "mag": "3042754757"
@@ -41337,6 +41382,7 @@
       "alternate_titles": [],
       "publication_year": 2021,
       "publication_date": "2021-12-15",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4200187165",
         "doi": "https://doi.org/10.2118/204591-ms"
@@ -42699,6 +42745,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4399186169",
         "doi": "https://doi.org/10.3997/2214-4609.202410360"
@@ -43706,6 +43753,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4410225556",
         "doi": "https://doi.org/10.2139/ssrn.5243213"
@@ -44204,6 +44252,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-09-16",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4414226490",
         "doi": "https://doi.org/10.2118/227604-ms"
@@ -45697,6 +45746,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-11-21",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7106241920",
         "doi": "https://doi.org/10.1016/j.earscirev.2025.105339"
@@ -47073,6 +47123,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-02-10",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7147648611",
         "doi": "https://doi.org/10.1190/image2025-4305054.1"
@@ -47571,8 +47622,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],

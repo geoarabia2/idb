@@ -13,7 +13,7 @@
     ],
     "full_name": "Abdulaziz A. Al-Duaiji",
     "works_count": 9,
-    "cited_by_count": 83,
+    "cited_by_count": 84,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 3,
@@ -146,7 +146,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000166,
+        "value": 0.0000165,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -180,7 +180,7 @@
       {
         "id": "https://openalex.org/T13790",
         "display_name": "Waste Management and Environmental Impact",
-        "value": 0.0000124,
+        "value": 0.0000123,
         "subfield": {
           "id": "https://openalex.org/subfields/2311",
           "display_name": "Waste Management and Disposal"
@@ -197,7 +197,7 @@
       {
         "id": "https://openalex.org/T11284",
         "display_name": "Coal Properties and Utilization",
-        "value": 0.0000104,
+        "value": 0.0000103,
         "subfield": {
           "id": "https://openalex.org/subfields/2103",
           "display_name": "Fuel Technology"
@@ -214,7 +214,7 @@
       {
         "id": "https://openalex.org/T12218",
         "display_name": "Coal and Its By-products",
-        "value": 0.0000093,
+        "value": 0.0000092,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -344,7 +344,7 @@
         "year": 2020,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 4
+        "cited_by_count": 5
       },
       {
         "year": 2021,
@@ -392,7 +392,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5002859780",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5002859780",
-    "updated_date": "2026-11-26T10:23:11",
+    "updated_date": "2026-12-01T10:48:37",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -404,6 +404,7 @@
       "alternate_titles": [],
       "publication_year": 2001,
       "publication_date": "2001-04-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2991877883",
         "doi": "https://doi.org/10.2113/geoarabia0602233",
@@ -557,7 +558,7 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5248,
+      "fwci": 0.5247,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 69,
@@ -1738,6 +1739,7 @@
       "alternate_titles": [],
       "publication_year": 2014,
       "publication_date": "2014-01-22",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2042373016",
         "doi": "https://doi.org/10.1016/j.coal.2014.01.007",
@@ -1946,13 +1948,13 @@
         "value_usd": 4090
       },
       "apc_paid": null,
-      "fwci": 0.3156,
+      "fwci": 0.3225,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61244627,
+        "value": 0.61278342,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2309,6 +2311,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2991480490",
         "doi": "https://doi.org/10.1306/13642175m1183806",
@@ -2492,19 +2495,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6888,
+      "fwci": 1.3763,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64821764,
+        "value": 0.78537957,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 70,
-        "max": 73
+        "min": 73,
+        "max": 75
       },
       "biblio": {
         "volume": null,
@@ -4077,9 +4080,13 @@
         {
           "year": 2022,
           "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2019-12-05T00:00:00"
     },
     {
@@ -4090,6 +4097,7 @@
       "alternate_titles": [],
       "publication_year": 2008,
       "publication_date": "2008-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W3020833061",
         "doi": "https://doi.org/10.3997/2214-4609-pdb.246.31",
@@ -5209,6 +5217,7 @@
       "alternate_titles": [],
       "publication_year": 2014,
       "publication_date": "2014-09-22",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W1970024393",
         "doi": "https://doi.org/10.2118/170351-ms",
@@ -6260,6 +6269,7 @@
       "alternate_titles": [],
       "publication_year": 2010,
       "publication_date": "2010-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2587344789",
         "doi": "https://doi.org/10.3997/2214-4609-pdb.248.235",
@@ -7316,6 +7326,7 @@
       "alternate_titles": [],
       "publication_year": 2009,
       "publication_date": "2009-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2029365051",
         "doi": "https://doi.org/10.3997/2214-4609.20147151",
@@ -8151,6 +8162,7 @@
       "alternate_titles": [],
       "publication_year": 1991,
       "publication_date": "1991-01-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W2276535086",
         "mag": "2276535086"
@@ -8464,6 +8476,7 @@
       "alternate_titles": [],
       "publication_year": 2008,
       "publication_date": "2008-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4246415414",
         "doi": "https://doi.org/10.3997/2214-4609-pdb.246.32"

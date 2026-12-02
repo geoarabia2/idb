@@ -380,6 +380,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-04-14",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7154267272",
         "doi": "https://doi.org/10.3390/drones10040281"
@@ -762,19 +763,19 @@
         "currency": "CHF",
         "value_usd": 3137
       },
-      "fwci": 3.7485,
+      "fwci": 3.7152,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88806697,
+        "value": 0.88760565,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 93,
-        "max": 95
+        "min": 95,
+        "max": 97
       },
       "biblio": {
         "volume": "10",
@@ -1805,6 +1806,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-02-10",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7147633932",
         "doi": "https://doi.org/10.1190/image2025-4304762.1"
@@ -1996,13 +1998,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 17.6012,
+      "fwci": 16.9116,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95597898,
+        "value": 0.95457516,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2783,6 +2785,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-01-28",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4210484148",
         "doi": "https://doi.org/10.3390/s22031027",
@@ -3204,13 +3207,13 @@
         "currency": "CHF",
         "value_usd": 2513
       },
-      "fwci": 2.3918,
+      "fwci": 2.4008,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88799253,
+        "value": 0.88840686,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4232,6 +4235,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-10-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4387268437",
         "doi": "https://doi.org/10.1190/tle42100676.1"
@@ -4504,13 +4508,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2004,
+      "fwci": 1.2018,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73013923,
+        "value": 0.73009576,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5474,6 +5478,7 @@
       "alternate_titles": [],
       "publication_year": 2020,
       "publication_date": "2020-09-30",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3090541542",
         "doi": "https://doi.org/10.1190/segam2020-3419066.1",
@@ -5796,13 +5801,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.0509,
+      "fwci": 6.058,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96874143,
+        "value": 0.96878423,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6574,6 +6579,7 @@
       "alternate_titles": [],
       "publication_year": 2021,
       "publication_date": "2021-09-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3196463747",
         "doi": "https://doi.org/10.1190/segam2021-3576626.1",
@@ -6837,13 +6843,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.5305,
+      "fwci": 5.5552,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96328767,
+        "value": 0.96346119,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7609,6 +7615,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-08-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4401207399",
         "doi": "https://doi.org/10.1190/tle43080494.1"
@@ -7929,13 +7936,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0072,
+      "fwci": 1.0089,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66437785,
+        "value": 0.66445717,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8817,6 +8824,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4378176356",
         "doi": "https://doi.org/10.3997/2214-4609.202310168"
@@ -9049,13 +9057,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.3036,
+      "fwci": 4.3276,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93950572,
+        "value": 0.93990473,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -9672,6 +9680,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-04-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4409098305",
         "doi": "https://doi.org/10.1190/tle44040295.1"
@@ -9996,13 +10005,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3459,
+      "fwci": 0.3472,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.37601967,
+        "value": 0.3762025,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10290,8 +10299,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.8970999717712402,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -10710,6 +10719,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4412775537",
         "doi": "https://doi.org/10.3997/2214-4609.2025641005"
@@ -10899,13 +10909,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.5772,
+      "fwci": 3.5698,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82920051,
+        "value": 0.8295068,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11575,6 +11585,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-09-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4413944571",
         "doi": "https://doi.org/10.1190/tle44090676.1"
@@ -11894,13 +11905,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3459,
+      "fwci": 0.3472,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.37601967,
+        "value": 0.3762025,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12650,6 +12661,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-08-15",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4291755119",
         "doi": "https://doi.org/10.1190/image2022-3735875.1"
@@ -12864,13 +12876,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.2855,
+      "fwci": 2.3093,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83551402,
+        "value": 0.83733826,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13536,6 +13548,7 @@
       "alternate_titles": [],
       "publication_year": 2021,
       "publication_date": "2021-09-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3197378496",
         "doi": "https://doi.org/10.1190/segam2021-3579450.1",
@@ -13800,16 +13813,18 @@
       "countries_distinct_count": 2,
       "institutions_distinct_count": 2,
       "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I4210143841"
+      ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.7404,
+      "fwci": 4.7694,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95123288,
+        "value": 0.95136116,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -14441,7 +14456,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2021-09-13T00:00:00"
     },
     {
@@ -14452,6 +14467,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-04-26",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2942329208",
         "doi": "https://doi.org/10.4043/29433-ms",
@@ -14662,13 +14678,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.8222,
+      "fwci": 1.8223,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82753695,
+        "value": 0.82751945,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15743,6 +15759,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-12-16",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4405431602",
         "doi": "https://doi.org/10.1190/image2024-4087170.1"
@@ -16059,13 +16076,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.5442,
+      "fwci": 3.5784,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89623811,
+        "value": 0.89671362,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16253,8 +16270,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.7207000255584717,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -16645,6 +16662,7 @@
       "alternate_titles": [],
       "publication_year": 2016,
       "publication_date": "2016-09-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2517140832",
         "doi": "https://doi.org/10.1190/segam2016-13278544.1",
@@ -17472,6 +17490,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4378176523",
         "doi": "https://doi.org/10.3997/2214-4609.202310164"
@@ -17721,13 +17740,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1501,
+      "fwci": 0.1499,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.5193572,
+        "value": 0.51948644,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18065,8 +18084,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.4390000104904175,
-          "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],
@@ -18515,6 +18534,7 @@
       "alternate_titles": [],
       "publication_year": 2021,
       "publication_date": "2021-09-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3197016850",
         "doi": "https://doi.org/10.1190/segam2021-3567899.1",
@@ -18778,13 +18798,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5801,
+      "fwci": 1.5872,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74429224,
+        "value": 0.74550082,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19403,6 +19423,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4399160891",
         "doi": "https://doi.org/10.3997/2214-4609.202410091"
@@ -19652,13 +19673,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.3628,
+      "fwci": 2.3856,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81748656,
+        "value": 0.81955501,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20182,6 +20203,7 @@
       "alternate_titles": [],
       "publication_year": 2020,
       "publication_date": "2020-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W3023664507",
         "doi": "https://doi.org/10.3997/2214-4609.202030021",
@@ -20372,13 +20394,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3446,
+      "fwci": 1.3462,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72141486,
+        "value": 0.72179628,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21038,6 +21060,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4399188423",
         "doi": "https://doi.org/10.3997/2214-4609.202410324"
@@ -21239,13 +21262,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1814,
+      "fwci": 1.1928,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63269946,
+        "value": 0.63727291,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21509,8 +21532,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.4943999946117401,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -22038,6 +22061,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-08-15",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4291718825",
         "doi": "https://doi.org/10.1190/image2022-3735871.1"
@@ -22264,13 +22288,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5237,
+      "fwci": 1.5395,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74659546,
+        "value": 0.7491418,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -22540,8 +22564,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.7207000255584717,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -22999,6 +23023,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4378230838",
         "doi": "https://doi.org/10.3997/2214-4609.2023101437"
@@ -23231,13 +23256,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0492,
+      "fwci": 1.0599,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65464399,
+        "value": 0.65847348,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23941,6 +23966,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-04-26",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W2942423916",
         "doi": "https://doi.org/10.4043/29267-ms",
@@ -24192,13 +24218,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3644,
+      "fwci": 0.3645,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.38780278,
+        "value": 0.38792697,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -25385,6 +25411,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-12-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W3033999366",
         "mag": "3033999366"
@@ -25746,6 +25773,7 @@
       "alternate_titles": [],
       "publication_year": 2019,
       "publication_date": "2019-12-01",
+      "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W3037775980",
         "mag": "3037775980"
@@ -26096,6 +26124,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4285230658",
         "doi": "https://doi.org/10.3997/2214-4609.202210108"
@@ -26981,6 +27010,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4386545012",
         "doi": "https://doi.org/10.3997/2214-4609.2023629026"
@@ -27517,6 +27547,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4412775449",
         "doi": "https://doi.org/10.3997/2214-4609.2025641019"
@@ -28450,6 +28481,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-09-16",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4414226894",
         "doi": "https://doi.org/10.2118/227270-ms"
@@ -29801,6 +29833,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-09-16",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4414232848",
         "doi": "https://doi.org/10.2118/226896-ms"
@@ -30802,6 +30835,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-12-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7110425160",
         "doi": "https://doi.org/10.1190/tle44120965.1"
@@ -32040,6 +32074,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-02-10",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7147077673",
         "doi": "https://doi.org/10.1190/image2025-4307288.1"
@@ -33065,6 +33100,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-02-10",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7147299348",
         "doi": "https://doi.org/10.1190/image2025-4307277.1"
@@ -33632,8 +33668,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.75,
-          "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],
@@ -33815,6 +33851,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W7162315957",
         "doi": "https://doi.org/10.3997/2214-4609.202510370"
@@ -34535,6 +34572,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W7162318343",
         "doi": "https://doi.org/10.3997/2214-4609.202510368"
@@ -35253,6 +35291,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W7204890036",
         "doi": "https://doi.org/10.3997/2214-4609.202671028"
@@ -35694,13 +35733,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.5378999710083008,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
         },
         {
           "score": 0.4390000104904175,
-          "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],

@@ -307,6 +307,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-08-02",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7172210638",
         "doi": "https://doi.org/10.5281/zenodo.21758428"
@@ -456,6 +457,32 @@
         {
           "author_position": "middle",
           "author": {
+            "id": "https://openalex.org/A5120673169",
+            "display_name": "Ali Al Mahrooqi",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Al Mahrooqi, Ali",
+          "raw_affiliation_strings": [
+            "Ministry of Heritage and Tourism, Sultanate of Oman"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Ministry of Heritage and Tourism, Sultanate of Oman",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
             "id": "https://openalex.org/A5026691960",
             "display_name": "Michelle Rae Bebber",
             "type": null,
@@ -490,9 +517,30 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Metin, Eren",
+          "raw_author_name": "Eren, Metin I.",
           "raw_affiliation_strings": [],
           "raw_orcid": "https://orcid.org/0000-0003-0849-2049",
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5020527084",
+            "display_name": "Mathias Harzhauser",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4471-6655",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4471-6655"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Harzhauser, Mathias",
+          "raw_affiliation_strings": [],
+          "raw_orcid": "https://orcid.org/0000-0002-4471-6655",
           "affiliations": []
         },
         {
@@ -574,27 +622,6 @@
               ]
             }
           ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5020527084",
-            "display_name": "Mathias Harzhauser",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4471-6655",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4471-6655"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Harzhauser, Mathias",
-          "raw_affiliation_strings": [],
-          "raw_orcid": "https://orcid.org/0000-0002-4471-6655",
-          "affiliations": []
         },
         {
           "author_position": "last",
@@ -981,8 +1008,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Clean water and sanitation",
-          "score": 0.53329998254776,
-          "id": "https://metadata.un.org/sdg/6"
+          "id": "https://metadata.un.org/sdg/6",
+          "score": 0.53329998254776
         }
       ],
       "study_designs": [],
@@ -1326,7 +1353,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2026-08-03T00:00:00"
     },
     {
@@ -1337,6 +1364,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-07-22",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4396745839",
         "doi": "https://doi.org/10.1144/sp550-2024-7"
@@ -1440,13 +1468,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1818,
+      "fwci": 1.2232,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72384866,
+        "value": 0.72904747,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1818,13 +1846,13 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1
         },
         {
           "display_name": "Affordable and clean energy",
-          "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -2385,6 +2413,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-05-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W4410788205",
         "doi": "https://doi.org/10.1002/esp.70064"
@@ -2783,13 +2812,13 @@
         "currency": "USD",
         "value_usd": 5330
       },
-      "fwci": 1.247,
+      "fwci": 1.2546,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70512935,
+        "value": 0.70613051,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3952,6 +3981,7 @@
       "alternate_titles": [],
       "publication_year": 2020,
       "publication_date": "2020-12-04",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3107735373",
         "doi": "https://doi.org/10.3390/geosciences10120490",
@@ -4066,13 +4096,13 @@
         "currency": "CHF",
         "value_usd": 1267
       },
-      "fwci": 1.347,
+      "fwci": 1.3695,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.76762235,
+        "value": 0.76873113,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5315,6 +5345,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-06-20",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4396578111",
         "doi": "https://doi.org/10.1144/sp550-2023-220"
@@ -5487,13 +5518,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1792,
+      "fwci": 1.1978,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.739431,
+        "value": 0.74040512,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6393,6 +6424,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-08-25",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4386162512",
         "doi": "https://doi.org/10.3989/egeol.44974.631"
@@ -6669,13 +6701,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4505,
+      "fwci": 0.4509,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.4347193,
+        "value": 0.43394391,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -7201,6 +7233,7 @@
       "alternate_titles": [],
       "publication_year": 2020,
       "publication_date": "2020-03-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W3010622588",
         "doi": "https://doi.org/10.3390/geosciences10030095",
@@ -7315,13 +7348,13 @@
         "currency": "CHF",
         "value_usd": 1267
       },
-      "fwci": 0.1497,
+      "fwci": 0.1522,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.39335281,
+        "value": 0.39419998,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8568,6 +8601,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-04-18",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4366280974",
         "doi": "https://doi.org/10.1007/s12371-023-00827-8"
@@ -8708,13 +8742,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 0.8355,
+      "fwci": 0.8358,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72844828,
+        "value": 0.72898107,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9106,6 +9140,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-07-06",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4383343323",
         "doi": "https://doi.org/10.1007/s12517-023-11546-3"
@@ -9258,13 +9293,13 @@
         "value_usd": 2990
       },
       "apc_paid": null,
-      "fwci": 0.4178,
+      "fwci": 0.4179,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66421023,
+        "value": 0.66494989,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9505,8 +9540,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Responsible consumption and production",
-          "score": 0.6000000238418579,
-          "id": "https://metadata.un.org/sdg/12"
+          "id": "https://metadata.un.org/sdg/12",
+          "score": 0.6000000238418579
         }
       ],
       "study_designs": [],
@@ -9577,6 +9612,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-08-01",
+      "publication_date_precision": "month",
       "ids": {
         "openalex": "https://openalex.org/W4293212965",
         "doi": "https://doi.org/10.1007/s12517-022-10610-8"
@@ -10140,6 +10176,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-04-24",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7155508834",
         "doi": "https://doi.org/10.6084/m9.figshare.32095661"
@@ -11106,6 +11143,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-04-24",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7155534781",
         "doi": "https://doi.org/10.1080/17445647.2026.2649056"
@@ -11666,7 +11704,7 @@
       "apc_paid": {
         "value": 1244,
         "currency": "EUR",
-        "value_usd": 1440
+        "value_usd": 1434
       },
       "fwci": 0,
       "is_authors_truncated": false,
@@ -12533,7 +12571,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7155534781",
       "counts_by_year": [],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2026-04-25T00:00:00"
     },
     {
@@ -12544,6 +12582,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-05-28",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7162646169",
         "doi": "https://doi.org/10.1111/jpg.70078"
