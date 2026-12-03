@@ -23,7 +23,7 @@
     ],
     "full_name": "ZÜHLKE, RAINER",
     "works_count": 54,
-    "cited_by_count": 1150,
+    "cited_by_count": 1151,
     "summary_stats": {
       "2yr_mean_citedness": 7.833333333333333,
       "h_index": 17,
@@ -185,7 +185,7 @@
       {
         "id": "https://openalex.org/T12821",
         "display_name": "Geological Formations and Processes Exploration",
-        "value": 0.0000965,
+        "value": 0.0000964,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -202,7 +202,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000531,
+        "value": 0.0000532,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -253,7 +253,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000354,
+        "value": 0.0000355,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -431,13 +431,13 @@
         "year": 2022,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 53
+        "cited_by_count": 50
       },
       {
         "year": 2023,
         "works_count": 4,
         "oa_works_count": 3,
-        "cited_by_count": 45
+        "cited_by_count": 48
       },
       {
         "year": 2024,
@@ -449,7 +449,7 @@
         "year": 2025,
         "works_count": 3,
         "oa_works_count": 2,
-        "cited_by_count": 79
+        "cited_by_count": 80
       },
       {
         "year": 2026,
@@ -475,7 +475,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5086485606",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5086485606",
-    "updated_date": "2026-12-01T10:48:37",
+    "updated_date": "2026-12-03T09:59:31",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -743,13 +743,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 8.1642,
+      "fwci": 8.1872,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 193,
+      "cited_by_count": 194,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98017078,
+        "value": 0.98042011,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1256,7 +1256,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 10
+          "cited_by_count": 11
         },
         {
           "year": 2024,
@@ -1264,11 +1264,11 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 17
+          "cited_by_count": 19
         },
         {
           "year": 2022,
-          "cited_by_count": 16
+          "cited_by_count": 14
         },
         {
           "year": 2021,
@@ -1311,7 +1311,7 @@
           "cited_by_count": 11
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4561,13 +4561,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 1.8225,
+      "fwci": 1.8133,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 94,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8401034,
+        "value": 0.83931877,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4912,7 +4912,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 108,
+      "referenced_works_count": 97,
       "referenced_works": [
         "https://openalex.org/W9259548",
         "https://openalex.org/W26667863",
@@ -4998,10 +4998,8 @@
         "https://openalex.org/W2328921076",
         "https://openalex.org/W2329932465",
         "https://openalex.org/W2378092060",
-        "https://openalex.org/W2466718964",
         "https://openalex.org/W2489813515",
         "https://openalex.org/W2499049219",
-        "https://openalex.org/W2517289410",
         "https://openalex.org/W2525995279",
         "https://openalex.org/W2598173136",
         "https://openalex.org/W2625797804",
@@ -5011,17 +5009,8 @@
         "https://openalex.org/W2909323391",
         "https://openalex.org/W3145698902",
         "https://openalex.org/W3154788588",
-        "https://openalex.org/W6636691936",
-        "https://openalex.org/W6637179434",
-        "https://openalex.org/W6674092478",
-        "https://openalex.org/W6697131534",
-        "https://openalex.org/W6720564315",
-        "https://openalex.org/W6723412499",
-        "https://openalex.org/W6724679672",
-        "https://openalex.org/W6724690860",
-        "https://openalex.org/W6724719675",
-        "https://openalex.org/W6724829197",
-        "https://openalex.org/W6726516286"
+        "https://openalex.org/W4230381366",
+        "https://openalex.org/W7097712327"
       ],
       "related_works": [
         "https://openalex.org/W1669997484",
@@ -5099,7 +5088,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5517,13 +5506,13 @@
         "currency": "USD",
         "value_usd": 3490
       },
-      "fwci": 4.3169,
+      "fwci": 4.44,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 32,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95460382,
+        "value": 0.95659326,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6422,11 +6411,11 @@
           "cited_by_count": 13
         },
         {
-          "year": 2022,
+          "year": 2023,
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2023-10-19T00:00:00"
     },
     {
@@ -9591,13 +9580,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 24.5631,
+      "fwci": 24.566,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 28,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9970617,
+        "value": 0.99706458,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -10091,7 +10080,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 189,
+      "referenced_works_count": 188,
       "referenced_works": [
         "https://openalex.org/W86893661",
         "https://openalex.org/W94434984",
@@ -10278,7 +10267,6 @@
         "https://openalex.org/W4237651629",
         "https://openalex.org/W4309080722",
         "https://openalex.org/W4310296987",
-        "https://openalex.org/W6674639263",
         "https://openalex.org/W7005775319",
         "https://openalex.org/W7008362266",
         "https://openalex.org/W7083320841"
@@ -10972,7 +10960,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2023-05-10T00:00:00"
     },
     {
@@ -13175,8 +13163,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -14216,7 +14204,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5683,
+      "fwci": 1.566,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 50,
@@ -14617,7 +14605,7 @@
         "https://openalex.org/W3192669590",
         "https://openalex.org/W3202542717",
         "https://openalex.org/W3210527458",
-        "https://openalex.org/W6637400975",
+        "https://openalex.org/W4254347315",
         "https://openalex.org/W6929832195",
         "https://openalex.org/W7034221201"
       ],
@@ -14681,7 +14669,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -16458,13 +16446,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 2.1439,
+      "fwci": 2.1369,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84287973,
+        "value": 0.84232972,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16807,7 +16795,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 53,
+      "referenced_works_count": 52,
       "referenced_works": [
         "https://openalex.org/W20576222",
         "https://openalex.org/W66727471",
@@ -16860,8 +16848,7 @@
         "https://openalex.org/W2257890510",
         "https://openalex.org/W2260489687",
         "https://openalex.org/W2283441304",
-        "https://openalex.org/W2517942026",
-        "https://openalex.org/W6721399617"
+        "https://openalex.org/W2517942026"
       ],
       "related_works": [
         "https://openalex.org/W2625684061",
@@ -16939,7 +16926,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -18691,13 +18678,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 1.2588,
+      "fwci": 1.2562,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 18,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78607795,
+        "value": 0.78580849,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19018,7 +19005,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 46,
+      "referenced_works_count": 45,
       "referenced_works": [
         "https://openalex.org/W143050460",
         "https://openalex.org/W1530792096",
@@ -19064,7 +19051,6 @@
         "https://openalex.org/W2742504747",
         "https://openalex.org/W3002530565",
         "https://openalex.org/W4236168120",
-        "https://openalex.org/W6726516286",
         "https://openalex.org/W7038628160"
       ],
       "related_works": [
@@ -19123,7 +19109,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-09-16T00:00:00"
     },
     {
@@ -23253,13 +23239,13 @@
         "value_usd": 3530
       },
       "apc_paid": null,
-      "fwci": 1.1191,
+      "fwci": 1.1157,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70202171,
+        "value": 0.70042739,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23586,8 +23572,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "display_name": "Life below water",
+          "score": 1,
           "id": "https://metadata.un.org/sdg/14"
         }
       ],
@@ -23605,7 +23591,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 64,
+      "referenced_works_count": 62,
       "referenced_works": [
         "https://openalex.org/W659468049",
         "https://openalex.org/W1527101551",
@@ -23668,9 +23654,7 @@
         "https://openalex.org/W4304890564",
         "https://openalex.org/W4312058298",
         "https://openalex.org/W4321089659",
-        "https://openalex.org/W4383215455",
-        "https://openalex.org/W6644209654",
-        "https://openalex.org/W6669388412"
+        "https://openalex.org/W4383215455"
       ],
       "related_works": [
         "https://openalex.org/W7124737262",
@@ -23704,7 +23688,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2023-09-23T00:00:00"
     },
     {
@@ -29046,13 +29030,13 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.875,
           "display_name": "Affordable and clean energy",
+          "score": 0.875,
           "id": "https://metadata.un.org/sdg/7"
         },
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -30532,8 +30516,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -47621,8 +47605,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],

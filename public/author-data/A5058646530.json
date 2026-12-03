@@ -515,13 +515,13 @@
         "year": 2021,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 169
+        "cited_by_count": 168
       },
       {
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 148
+        "cited_by_count": 149
       },
       {
         "year": 2023,
@@ -563,7 +563,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5058646530",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5058646530",
-    "updated_date": "2026-12-01T10:48:37",
+    "updated_date": "2026-12-02T16:43:27",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -781,13 +781,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.945,
+      "fwci": 7.9023,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 607,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97146119,
+        "value": 0.97114724,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1203,7 +1203,7 @@
         "https://openalex.org/W3128695080",
         "https://openalex.org/W3128966218",
         "https://openalex.org/W4395044283",
-        "https://openalex.org/W6678618728"
+        "https://openalex.org/W7167724021"
       ],
       "related_works": [
         "https://openalex.org/W2188076273",
@@ -2054,11 +2054,11 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 46
+          "cited_by_count": 47
         },
         {
           "year": 2021,
-          "cited_by_count": 36
+          "cited_by_count": 35
         },
         {
           "year": 2020,
@@ -2097,7 +2097,7 @@
           "cited_by_count": 23
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -2553,13 +2553,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 9.9567,
+      "fwci": 9.9462,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 247,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98762737,
+        "value": 0.98775689,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2942,7 +2942,7 @@
         "pdf": "https://content.openalex.org/works/W2774779682.pdf",
         "grobid_xml": "https://content.openalex.org/works/W2774779682.grobid-xml"
       },
-      "referenced_works_count": 65,
+      "referenced_works_count": 62,
       "referenced_works": [
         "https://openalex.org/W1531564031",
         "https://openalex.org/W1553449577",
@@ -3004,11 +3004,8 @@
         "https://openalex.org/W2978645908",
         "https://openalex.org/W3153725362",
         "https://openalex.org/W3193718165",
-        "https://openalex.org/W6631408963",
-        "https://openalex.org/W6635232110",
-        "https://openalex.org/W6678618728",
-        "https://openalex.org/W6719003578",
-        "https://openalex.org/W7015159553"
+        "https://openalex.org/W7015159553",
+        "https://openalex.org/W7167724021"
       ],
       "related_works": [
         "https://openalex.org/W3165010074",
@@ -3934,7 +3931,7 @@
           "cited_by_count": 9
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2017-12-22T00:00:00"
     },
     {
@@ -7238,13 +7235,13 @@
         "value_usd": 4250
       },
       "apc_paid": null,
-      "fwci": 4.5258,
+      "fwci": 4.521,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 162,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92969432,
+        "value": 0.9296021,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7625,7 +7622,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 67,
+      "referenced_works_count": 64,
       "referenced_works": [
         "https://openalex.org/W92765703",
         "https://openalex.org/W1498877843",
@@ -7689,9 +7686,6 @@
         "https://openalex.org/W2978645908",
         "https://openalex.org/W3041817353",
         "https://openalex.org/W4243692214",
-        "https://openalex.org/W6635232110",
-        "https://openalex.org/W6678618728",
-        "https://openalex.org/W6719003578",
         "https://openalex.org/W6892085090",
         "https://openalex.org/W6948668687"
       ],
@@ -8143,7 +8137,7 @@
           "cited_by_count": 10
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -8452,13 +8446,13 @@
         "value_usd": 4250
       },
       "apc_paid": null,
-      "fwci": 7.5479,
+      "fwci": 7.5529,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 149,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9811352,
+        "value": 0.98127899,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8740,7 +8734,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 88,
+      "referenced_works_count": 86,
       "referenced_works": [
         "https://openalex.org/W33242584",
         "https://openalex.org/W101687161",
@@ -8825,8 +8819,6 @@
         "https://openalex.org/W4232328127",
         "https://openalex.org/W4236891624",
         "https://openalex.org/W4239402784",
-        "https://openalex.org/W6719003578",
-        "https://openalex.org/W6719899148",
         "https://openalex.org/W6926405249",
         "https://openalex.org/W7062598149",
         "https://openalex.org/W7167724021"
@@ -9719,7 +9711,7 @@
           "cited_by_count": 13
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11057,9 +11049,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -13515,13 +13507,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.932,
+      "fwci": 6.9088,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 114,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96819138,
+        "value": 0.9678736,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -13904,7 +13896,7 @@
         "pdf": "https://content.openalex.org/works/W2773138833.pdf",
         "grobid_xml": "https://content.openalex.org/works/W2773138833.grobid-xml"
       },
-      "referenced_works_count": 57,
+      "referenced_works_count": 56,
       "referenced_works": [
         "https://openalex.org/W1533729466",
         "https://openalex.org/W1926763478",
@@ -13959,10 +13951,9 @@
         "https://openalex.org/W4237630962",
         "https://openalex.org/W4298840606",
         "https://openalex.org/W4386405114",
-        "https://openalex.org/W6676331081",
-        "https://openalex.org/W6678618728",
         "https://openalex.org/W6996921606",
-        "https://openalex.org/W7015159553"
+        "https://openalex.org/W7015159553",
+        "https://openalex.org/W7167724021"
       ],
       "related_works": [
         "https://openalex.org/W4396707778",
@@ -15026,7 +15017,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2017-12-22T00:00:00"
     },
     {
@@ -17196,13 +17187,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.447,
+      "fwci": 5.4236,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 71,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94935301,
+        "value": 0.94902716,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -17555,7 +17546,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 21,
+      "referenced_works_count": 20,
       "referenced_works": [
         "https://openalex.org/W1560753261",
         "https://openalex.org/W1580687896",
@@ -17576,8 +17567,7 @@
         "https://openalex.org/W2277456822",
         "https://openalex.org/W2611829018",
         "https://openalex.org/W2971129218",
-        "https://openalex.org/W6602815515",
-        "https://openalex.org/W6678618728"
+        "https://openalex.org/W7167724021"
       ],
       "related_works": [
         "https://openalex.org/W2120411138",
@@ -18571,7 +18561,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2019-05-09T00:00:00"
     },
     {
@@ -21955,13 +21945,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.3651,
+      "fwci": 6.2697,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 73,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96076555,
+        "value": 0.95885167,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -22174,7 +22164,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 41,
+      "referenced_works_count": 40,
       "referenced_works": [
         "https://openalex.org/W1504424142",
         "https://openalex.org/W1580687896",
@@ -22215,8 +22205,7 @@
         "https://openalex.org/W2967069995",
         "https://openalex.org/W2969080625",
         "https://openalex.org/W2978645908",
-        "https://openalex.org/W3110609517",
-        "https://openalex.org/W6635232110"
+        "https://openalex.org/W3110609517"
       ],
       "related_works": [
         "https://openalex.org/W1560753261",
@@ -23689,7 +23678,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2025-05-14T00:00:00"
     },
     {
@@ -28836,7 +28825,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 13,
+      "referenced_works_count": 12,
       "referenced_works": [
         "https://openalex.org/W1580287752",
         "https://openalex.org/W1777895807",
@@ -28849,8 +28838,7 @@
         "https://openalex.org/W2136493303",
         "https://openalex.org/W2158051817",
         "https://openalex.org/W2184933203",
-        "https://openalex.org/W2271448319",
-        "https://openalex.org/W6620578880"
+        "https://openalex.org/W2271448319"
       ],
       "related_works": [
         "https://openalex.org/W2232373932",
@@ -29330,7 +29318,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -29537,13 +29525,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1711,
+      "fwci": 1.1675,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 36,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75716543,
+        "value": 0.75669567,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -29933,7 +29921,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 37,
+      "referenced_works_count": 32,
       "referenced_works": [
         "https://openalex.org/W168733791",
         "https://openalex.org/W275591149",
@@ -29966,12 +29954,7 @@
         "https://openalex.org/W2990128836",
         "https://openalex.org/W3153941480",
         "https://openalex.org/W4232328127",
-        "https://openalex.org/W4242085965",
-        "https://openalex.org/W6635232110",
-        "https://openalex.org/W6721702876",
-        "https://openalex.org/W6724794452",
-        "https://openalex.org/W6738728663",
-        "https://openalex.org/W6794028762"
+        "https://openalex.org/W4242085965"
       ],
       "related_works": [
         "https://openalex.org/W2595060668",
@@ -31011,7 +30994,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2019-07-23T00:00:00"
     },
     {
@@ -34285,9 +34268,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -47983,9 +47966,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.4399999976158142,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],

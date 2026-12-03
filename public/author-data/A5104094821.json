@@ -8,7 +8,6 @@
     "is_claimed": false,
     "raw_author_names": [
       "Khalid AL-RAMADAN",
-      "Khalid Al Ramadan",
       "Khalid Al-ramadan",
       "Khalid Al‐Ramadan"
     ],
@@ -331,7 +330,6 @@
     ],
     "display_name_alternatives": [
       "Khalid AL-RAMADAN",
-      "Khalid Al Ramadan",
       "Khalid Al-ramadan",
       "Khalid Al‐Ramadan"
     ],
@@ -339,7 +337,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5104094821",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5104094821",
-    "updated_date": "2026-11-30T11:46:03",
+    "updated_date": "2026-12-03T09:59:31",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1550,19 +1548,12 @@
           ],
           "is_corresponding": true,
           "contributor_roles": [],
-          "raw_author_name": "Sherif Hanafy",
+          "raw_author_name": "Sherif M. Hanafy",
           "raw_affiliation_strings": [
-            "KFUPM",
             "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
           ],
           "raw_orcid": "https://orcid.org/0000-0003-4568-2941",
           "affiliations": [
-            {
-              "raw_affiliation_string": "KFUPM",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
               "institution_ids": [
@@ -1603,17 +1594,10 @@
           "contributor_roles": [],
           "raw_author_name": "Pantelis Soupios",
           "raw_affiliation_strings": [
-            "KFUPM",
             "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
           ],
           "raw_orcid": "https://orcid.org/0000-0002-4153-3415",
           "affiliations": [
-            {
-              "raw_affiliation_string": "KFUPM",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
               "institution_ids": [
@@ -1653,17 +1637,10 @@
           "contributor_roles": [],
           "raw_author_name": "Alexandros Stampolidis",
           "raw_affiliation_strings": [
-            "Aristotle University",
             "School of Geology, Aristotle University of Thessaloniki, Thessaloniki, Greece"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "Aristotle University",
-              "institution_ids": [
-                "https://openalex.org/I21370196"
-              ]
-            },
             {
               "raw_affiliation_string": "School of Geology, Aristotle University of Thessaloniki, Thessaloniki, Greece",
               "institution_ids": [
@@ -1703,17 +1680,10 @@
           "contributor_roles": [],
           "raw_author_name": "Christian Bender Koch",
           "raw_affiliation_strings": [
-            "University of Copenhagen",
             "Department of Chemistry, University of Copenhagen, Copenhagen, Denmark"
           ],
-          "raw_orcid": null,
+          "raw_orcid": "https://orcid.org/0000-0002-7496-297X",
           "affiliations": [
-            {
-              "raw_affiliation_string": "University of Copenhagen",
-              "institution_ids": [
-                "https://openalex.org/I124055696"
-              ]
-            },
             {
               "raw_affiliation_string": "Department of Chemistry, University of Copenhagen, Copenhagen, Denmark",
               "institution_ids": [
@@ -1749,19 +1719,12 @@
           ],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Khalid Al Ramadan",
+          "raw_author_name": "Khalid Al‐Ramadan",
           "raw_affiliation_strings": [
-            "King Fahd University of Petroleum and Minerals",
             "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "King Fahd University of Petroleum and Minerals",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
               "institution_ids": [
@@ -1799,19 +1762,12 @@
           ],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Abdullatif Al-Shuhail",
+          "raw_author_name": "Abdullatif Al‐Shuhail",
           "raw_affiliation_strings": [
-            "King Fahd University of Peteroleum and Minerals",
             "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "King Fahd University of Peteroleum and Minerals",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
               "institution_ids": [
@@ -1851,17 +1807,10 @@
           "contributor_roles": [],
           "raw_author_name": "Theis Solling",
           "raw_affiliation_strings": [
-            "KFUPM",
             "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
           ],
-          "raw_orcid": null,
+          "raw_orcid": "https://orcid.org/0000-0003-1710-9072",
           "affiliations": [
-            {
-              "raw_affiliation_string": "KFUPM",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
               "institution_ids": [
@@ -1901,17 +1850,10 @@
           "contributor_roles": [],
           "raw_author_name": "Ignatius Argadestya",
           "raw_affiliation_strings": [
-            "KFUPM",
             "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
           ],
           "raw_orcid": "https://orcid.org/0000-0002-7540-3897",
           "affiliations": [
-            {
-              "raw_affiliation_string": "KFUPM",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
               "institution_ids": [
@@ -1940,13 +1882,13 @@
         "currency": "USD",
         "value_usd": 1800
       },
-      "fwci": 1.6083,
+      "fwci": 1.6065,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 17,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79820067,
+        "value": 0.79808594,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2970,7 +2912,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2021-02-15T00:00:00"
     },
     {

@@ -16,6 +16,7 @@
       "S. Khirbash",
       "SALAH AL-KHIRBASH",
       "Salah A. Al-Khirbash",
+      "Salah A. Al‐Khirbash",
       "Salah AL-KHIRBASH",
       "Salah Al Khirbash",
       "Salah Al- Khirbash",
@@ -192,7 +193,7 @@
       {
         "id": "https://openalex.org/T11740",
         "display_name": "Geochemistry and Elemental Analysis",
-        "value": 0.0000848,
+        "value": 0.0000849,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -485,6 +486,7 @@
       "S. Khirbash",
       "SALAH AL-KHIRBASH",
       "Salah A. Al-Khirbash",
+      "Salah A. Al‐Khirbash",
       "Salah AL-KHIRBASH",
       "Salah Al Khirbash",
       "Salah Al- Khirbash",
@@ -496,7 +498,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5081695998",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5081695998",
-    "updated_date": "2026-12-01T10:48:37",
+    "updated_date": "2026-12-03T09:59:31",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -2634,13 +2636,13 @@
         "value_usd": 3310
       },
       "apc_paid": null,
-      "fwci": 4.2227,
+      "fwci": 4.2409,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 128,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93521105,
+        "value": 0.93521324,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2985,7 +2987,7 @@
         "pdf": false
       },
       "content_urls": null,
-      "referenced_works_count": 65,
+      "referenced_works_count": 63,
       "referenced_works": [
         "https://openalex.org/W230004097",
         "https://openalex.org/W560472657",
@@ -3049,9 +3051,7 @@
         "https://openalex.org/W3081422581",
         "https://openalex.org/W3132760022",
         "https://openalex.org/W3174487190",
-        "https://openalex.org/W4242651478",
-        "https://openalex.org/W6635232110",
-        "https://openalex.org/W6683432648"
+        "https://openalex.org/W4242651478"
       ],
       "related_works": [
         "https://openalex.org/W2020911489",
@@ -3129,7 +3129,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4310,13 +4310,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 0.8366,
+      "fwci": 0.8341,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 102,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69083434,
+        "value": 0.68989757,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4686,7 +4686,7 @@
         "pdf": false
       },
       "content_urls": null,
-      "referenced_works_count": 50,
+      "referenced_works_count": 49,
       "referenced_works": [
         "https://openalex.org/W106035008",
         "https://openalex.org/W1549108222",
@@ -4736,8 +4736,7 @@
         "https://openalex.org/W2600917658",
         "https://openalex.org/W2603598170",
         "https://openalex.org/W2798724519",
-        "https://openalex.org/W2798851014",
-        "https://openalex.org/W6635232110"
+        "https://openalex.org/W2798851014"
       ],
       "related_works": [
         "https://openalex.org/W1579568896",
@@ -4814,7 +4813,7 @@
           "cited_by_count": 7
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5531,13 +5530,13 @@
         "value_usd": 3310
       },
       "apc_paid": null,
-      "fwci": 1.6052,
+      "fwci": 1.6112,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 53,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7842475,
+        "value": 0.78452067,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5863,7 +5862,7 @@
         "pdf": false
       },
       "content_urls": null,
-      "referenced_works_count": 64,
+      "referenced_works_count": 61,
       "referenced_works": [
         "https://openalex.org/W608765505",
         "https://openalex.org/W642264229",
@@ -5925,10 +5924,7 @@
         "https://openalex.org/W3094313808",
         "https://openalex.org/W3100735501",
         "https://openalex.org/W3138234010",
-        "https://openalex.org/W3201640375",
-        "https://openalex.org/W6635232110",
-        "https://openalex.org/W6718468226",
-        "https://openalex.org/W6726280601"
+        "https://openalex.org/W3201640375"
       ],
       "related_works": [
         "https://openalex.org/W2522633957",
@@ -5994,7 +5990,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11294,13 +11290,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.6882,
+      "fwci": 1.697,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79263631,
+        "value": 0.79326341,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11595,7 +11591,7 @@
         "pdf": false
       },
       "content_urls": null,
-      "referenced_works_count": 93,
+      "referenced_works_count": 92,
       "referenced_works": [
         "https://openalex.org/W654973716",
         "https://openalex.org/W1534530049",
@@ -11688,8 +11684,7 @@
         "https://openalex.org/W2945870834",
         "https://openalex.org/W3033506710",
         "https://openalex.org/W3042074080",
-        "https://openalex.org/W4238101477",
-        "https://openalex.org/W6803832689"
+        "https://openalex.org/W4238101477"
       ],
       "related_works": [
         "https://openalex.org/W6902273943",
@@ -12289,7 +12284,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2019-10-10T00:00:00"
     },
     {
@@ -13858,13 +13853,13 @@
         "value_usd": 3890
       },
       "apc_paid": null,
-      "fwci": 1.0678,
+      "fwci": 1.0675,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 40,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74042187,
+        "value": 0.74012638,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14211,13 +14206,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/12",
           "display_name": "Responsible consumption and production",
+          "id": "https://metadata.un.org/sdg/12",
           "score": 0.7811999917030334
         },
         {
-          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
+          "id": "https://metadata.un.org/sdg/15",
           "score": 0.4390000104904175
         }
       ],
@@ -14235,7 +14230,7 @@
         "pdf": false
       },
       "content_urls": null,
-      "referenced_works_count": 41,
+      "referenced_works_count": 40,
       "referenced_works": [
         "https://openalex.org/W12646806",
         "https://openalex.org/W113493982",
@@ -14276,8 +14271,7 @@
         "https://openalex.org/W2162500211",
         "https://openalex.org/W2327107178",
         "https://openalex.org/W2342963956",
-        "https://openalex.org/W2408660265",
-        "https://openalex.org/W2482697604"
+        "https://openalex.org/W2408660265"
       ],
       "related_works": [
         "https://openalex.org/W2075974225",
@@ -14346,7 +14340,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -14649,13 +14643,13 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 0.915,
+      "fwci": 0.9225,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68603774,
+        "value": 0.6862543,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14964,7 +14958,7 @@
         "pdf": false
       },
       "content_urls": null,
-      "referenced_works_count": 76,
+      "referenced_works_count": 75,
       "referenced_works": [
         "https://openalex.org/W1643709535",
         "https://openalex.org/W1950511920",
@@ -15040,8 +15034,7 @@
         "https://openalex.org/W2977307460",
         "https://openalex.org/W3031517411",
         "https://openalex.org/W4249152216",
-        "https://openalex.org/W4250688638",
-        "https://openalex.org/W6640237930"
+        "https://openalex.org/W4250688638"
       ],
       "related_works": [
         "https://openalex.org/W304288581",
@@ -15099,7 +15092,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -15320,7 +15313,7 @@
           "author_position": "middle",
           "author": {
             "id": "https://openalex.org/A5112847090",
-            "display_name": "A. Al-Harthy",
+            "display_name": "Abdulrahman Al-Harthy",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -15603,13 +15596,13 @@
         "value_usd": 3990
       },
       "apc_paid": null,
-      "fwci": 1.4535,
+      "fwci": 1.4579,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 36,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78078242,
+        "value": 0.78093306,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16161,7 +16154,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -16437,13 +16430,13 @@
         "value_usd": 5120
       },
       "apc_paid": null,
-      "fwci": 1.6052,
+      "fwci": 1.6112,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 30,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7842475,
+        "value": 0.78452067,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16705,8 +16698,8 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13",
           "score": 1
         }
       ],
@@ -16761,7 +16754,7 @@
         "pdf": false
       },
       "content_urls": null,
-      "referenced_works_count": 68,
+      "referenced_works_count": 67,
       "referenced_works": [
         "https://openalex.org/W586134430",
         "https://openalex.org/W1176534085",
@@ -16829,7 +16822,6 @@
         "https://openalex.org/W2429928063",
         "https://openalex.org/W2596760740",
         "https://openalex.org/W2626621837",
-        "https://openalex.org/W6635232110",
         "https://openalex.org/W6941290154"
       ],
       "related_works": [
@@ -16896,7 +16888,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -18801,13 +18793,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 0.6948,
+      "fwci": 0.6959,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 23,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63319563,
+        "value": 0.63303303,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19122,7 +19114,7 @@
         "pdf": false
       },
       "content_urls": null,
-      "referenced_works_count": 79,
+      "referenced_works_count": 77,
       "referenced_works": [
         "https://openalex.org/W642264229",
         "https://openalex.org/W1598578912",
@@ -19199,8 +19191,6 @@
         "https://openalex.org/W3111005246",
         "https://openalex.org/W3138234010",
         "https://openalex.org/W3201640375",
-        "https://openalex.org/W6718468226",
-        "https://openalex.org/W6726280601",
         "https://openalex.org/W6991958730",
         "https://openalex.org/W7115037405"
       ],
@@ -19260,7 +19250,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-09-30T00:00:00"
     },
     {
@@ -20384,13 +20374,13 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 0.6076,
+      "fwci": 0.6136,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64146764,
+        "value": 0.64174757,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20712,7 +20702,7 @@
         "pdf": false
       },
       "content_urls": null,
-      "referenced_works_count": 25,
+      "referenced_works_count": 24,
       "referenced_works": [
         "https://openalex.org/W101348917",
         "https://openalex.org/W1601779419",
@@ -20737,7 +20727,6 @@
         "https://openalex.org/W3136547615",
         "https://openalex.org/W4231820044",
         "https://openalex.org/W4250688638",
-        "https://openalex.org/W6816030541",
         "https://openalex.org/W7046409852"
       ],
       "related_works": [
@@ -20796,7 +20785,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -21648,19 +21637,12 @@
           ],
           "is_corresponding": true,
           "contributor_roles": [],
-          "raw_author_name": "Salah A. Al-Khirbash",
+          "raw_author_name": "Salah A. Al‐Khirbash",
           "raw_affiliation_strings": [
-            "Sultan Qaboos University",
             "Department of Earth Sciences, Sultan Qaboos University, Muscat, Oman"
           ],
           "raw_orcid": "https://orcid.org/0000-0001-8467-4528",
           "affiliations": [
-            {
-              "raw_affiliation_string": "Sultan Qaboos University",
-              "institution_ids": [
-                "https://openalex.org/I47818738"
-              ]
-            },
             {
               "raw_affiliation_string": "Department of Earth Sciences, Sultan Qaboos University, Muscat, Oman",
               "institution_ids": [
@@ -21711,18 +21693,11 @@
           "contributor_roles": [],
           "raw_author_name": "Ahmed H. Ahmed",
           "raw_affiliation_strings": [
-            "Faculty of Earth Sciences, KAU",
             "Department of Geology, Faculty of Science, Helwan University, Cairo, Egypt",
             "Faculty of Earth Science, King Abdulaziz University, Jeddah, Saudi Arabia"
           ],
           "raw_orcid": "https://orcid.org/0000-0003-4327-5330",
           "affiliations": [
-            {
-              "raw_affiliation_string": "Faculty of Earth Sciences, KAU",
-              "institution_ids": [
-                "https://openalex.org/I185163786"
-              ]
-            },
             {
               "raw_affiliation_string": "Department of Geology, Faculty of Science, Helwan University, Cairo, Egypt",
               "institution_ids": [
@@ -21753,13 +21728,13 @@
         "value_usd": 3500
       },
       "apc_paid": null,
-      "fwci": 0.8392,
+      "fwci": 0.8434,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61691475,
+        "value": 0.61692318,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -22749,7 +22724,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2021-07-05T00:00:00"
     },
     {
@@ -37100,7 +37075,7 @@
           "author_position": "middle",
           "author": {
             "id": "https://openalex.org/A5112847090",
-            "display_name": "A. Al-Harthy",
+            "display_name": "Abdulrahman Al-Harthy",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -37591,7 +37566,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2785153234",
       "counts_by_year": [],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2018-02-02T00:00:00"
     },
     {
@@ -37794,7 +37769,7 @@
           "author_position": "middle",
           "author": {
             "id": "https://openalex.org/A5112847090",
-            "display_name": "A. Al-Harthy",
+            "display_name": "Abdulrahman Al-Harthy",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -38015,8 +37990,7 @@
           "contributor_roles": [],
           "raw_author_name": "T. Theye",
           "raw_affiliation_strings": [
-            "Institut für Mineralogie und Kristallchemie, Universität Stuttgart, Germany",
-            "Directorate General of Minerals, Oman"
+            "Institut für Mineralogie und Kristallchemie, Universität Stuttgart, Germany"
           ],
           "raw_orcid": null,
           "affiliations": [
@@ -38025,10 +37999,6 @@
               "institution_ids": [
                 "https://openalex.org/I100066346"
               ]
-            },
-            {
-              "raw_affiliation_string": "Directorate General of Minerals, Oman",
-              "institution_ids": []
             }
           ]
         },
@@ -38403,7 +38373,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4231050176",
       "counts_by_year": [],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2022-05-11T00:00:00"
     },
     {
@@ -38606,7 +38576,7 @@
           "author_position": "middle",
           "author": {
             "id": "https://openalex.org/A5112847090",
-            "display_name": "A. Al-Harthy",
+            "display_name": "Abdulrahman Al-Harthy",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -39208,7 +39178,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4249711171",
       "counts_by_year": [],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2022-05-12T00:00:00"
     },
     {

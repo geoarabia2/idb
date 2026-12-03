@@ -16,7 +16,7 @@
     "works_count": 19,
     "cited_by_count": 209,
     "summary_stats": {
-      "2yr_mean_citedness": 3.857142857142857,
+      "2yr_mean_citedness": 4.25,
       "h_index": 9,
       "i10_index": 8
     },
@@ -294,15 +294,15 @@
       },
       {
         "year": 2022,
-        "works_count": 4,
-        "oa_works_count": 3,
-        "cited_by_count": 25
+        "works_count": 3,
+        "oa_works_count": 2,
+        "cited_by_count": 22
       },
       {
         "year": 2023,
-        "works_count": 2,
-        "oa_works_count": 0,
-        "cited_by_count": 20
+        "works_count": 3,
+        "oa_works_count": 1,
+        "cited_by_count": 23
       },
       {
         "year": 2024,
@@ -331,7 +331,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5009697450",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5009697450",
-    "updated_date": "2026-12-01T10:48:37",
+    "updated_date": "2026-12-02T16:43:27",
     "created_date": "2018-01-26T00:00:00"
   },
   "works": [
@@ -822,13 +822,13 @@
         "value_usd": 3300
       },
       "apc_paid": null,
-      "fwci": 6.545,
+      "fwci": 6.6436,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 48,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98074101,
+        "value": 0.98163545,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1147,7 +1147,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 67,
+      "referenced_works_count": 66,
       "referenced_works": [
         "https://openalex.org/W1489773112",
         "https://openalex.org/W1501535576",
@@ -1214,7 +1214,6 @@
         "https://openalex.org/W4309609812",
         "https://openalex.org/W4313367735",
         "https://openalex.org/W4313537603",
-        "https://openalex.org/W6632509500",
         "https://openalex.org/W7073995326"
       ],
       "related_works": [
@@ -1246,14 +1245,10 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 1
+          "cited_by_count": 7
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2023-02-09T00:00:00"
     },
     {
@@ -1946,9 +1941,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.8485000133514404,
-          "display_name": "Affordable and clean energy"
+          "score": 0.8485000133514404
         }
       ],
       "study_designs": [],
@@ -3049,13 +3044,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 4.4924,
+      "fwci": 4.5185,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 45,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95920098,
+        "value": 0.95931498,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -3493,14 +3488,14 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2022,
-          "cited_by_count": 5
+          "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2022-08-09T00:00:00"
     },
     {
@@ -4392,12 +4387,12 @@
     {
       "id": "https://openalex.org/W4365516011",
       "doi": "https://doi.org/10.3389/feart.2023.1105547",
-      "title": "Impact of Magmatic Intrusion on Diagenesis of Shallow Marine Sandstones: An Example from Qasim Formation, Northwest Saudi Arabia",
-      "display_name": "Impact of Magmatic Intrusion on Diagenesis of Shallow Marine Sandstones: An Example from Qasim Formation, Northwest Saudi Arabia",
+      "title": "Impact of magmatic intrusion on diagenesis of shallow marine sandstones: An example from Qasim Formation, Northwest Saudi Arabia",
+      "display_name": "Impact of magmatic intrusion on diagenesis of shallow marine sandstones: An example from Qasim Formation, Northwest Saudi Arabia",
       "alternate_titles": [],
-      "publication_year": 2022,
-      "publication_date": "2022-01-01",
-      "publication_date_precision": "year",
+      "publication_year": 2023,
+      "publication_date": "2023-04-14",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4365516011",
         "doi": "https://doi.org/10.3389/feart.2023.1105547"
@@ -4538,7 +4533,7 @@
           "countries": [
             "SA"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Khalid Al-Ramadan",
           "raw_affiliation_strings": [
@@ -4718,7 +4713,7 @@
           ],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Faisal M. AlGhamdi",
+          "raw_author_name": "Faisal Al-Ghamdi",
           "raw_affiliation_strings": [
             "Center for Integrative Petroleum Research, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
           ],
@@ -4780,34 +4775,35 @@
       "countries_distinct_count": 1,
       "institutions_distinct_count": 1,
       "corresponding_author_ids": [
-        "https://openalex.org/A5014657720"
+        "https://openalex.org/A5014657720",
+        "https://openalex.org/A5085007251"
       ],
       "corresponding_institution_ids": [
         "https://openalex.org/I134085113"
       ],
       "apc_list": {
-        "value": 2950,
+        "value": 3295,
         "currency": "USD",
-        "value_usd": 2950
+        "value_usd": 3295
       },
       "apc_paid": {
-        "value": 2950,
+        "value": 3295,
         "currency": "USD",
-        "value_usd": 2950
+        "value_usd": 3295
       },
-      "fwci": 1.9654,
+      "fwci": 2.6298,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84132667,
+        "value": 0.8935587,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 89,
-        "max": 90
+        "min": 91,
+        "max": 92
       },
       "biblio": {
         "volume": "11",
@@ -5081,9 +5077,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
           "raw_source_name": "SSRN Electronic Journal",
           "raw_type": "journal-article"
         },
@@ -5181,7 +5177,7 @@
         "pdf": "https://content.openalex.org/works/W4365516011.pdf",
         "grobid_xml": "https://content.openalex.org/works/W4365516011.grobid-xml"
       },
-      "referenced_works_count": 92,
+      "referenced_works_count": 90,
       "referenced_works": [
         "https://openalex.org/W195523536",
         "https://openalex.org/W1043182693",
@@ -5272,8 +5268,6 @@
         "https://openalex.org/W4313367735",
         "https://openalex.org/W4313537603",
         "https://openalex.org/W4319441783",
-        "https://openalex.org/W6630726673",
-        "https://openalex.org/W6632509500",
         "https://openalex.org/W7167724021"
       ],
       "related_works": [
@@ -6144,7 +6138,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2023-04-15T00:00:00"
     },
     {
@@ -6634,13 +6628,13 @@
         "value_usd": 3590
       },
       "apc_paid": null,
-      "fwci": 1.9679,
+      "fwci": 1.9639,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83352657,
+        "value": 0.83201237,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6871,7 +6865,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 118,
+      "referenced_works_count": 117,
       "referenced_works": [
         "https://openalex.org/W1513110486",
         "https://openalex.org/W1528850606",
@@ -6988,7 +6982,6 @@
         "https://openalex.org/W4319441783",
         "https://openalex.org/W4387760936",
         "https://openalex.org/W4399662683",
-        "https://openalex.org/W6639136611",
         "https://openalex.org/W7015307384",
         "https://openalex.org/W7073995326"
       ],
@@ -7020,7 +7013,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2024-07-27T00:00:00"
     },
     {
@@ -7429,13 +7422,13 @@
         "currency": "USD",
         "value_usd": 2950
       },
-      "fwci": 1.5443,
+      "fwci": 1.552,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7881843,
+        "value": 0.78887101,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -7813,7 +7806,7 @@
         "pdf": "https://content.openalex.org/works/W4309609812.pdf",
         "grobid_xml": "https://content.openalex.org/works/W4309609812.grobid-xml"
       },
-      "referenced_works_count": 75,
+      "referenced_works_count": 73,
       "referenced_works": [
         "https://openalex.org/W67243371",
         "https://openalex.org/W332523065",
@@ -7887,9 +7880,7 @@
         "https://openalex.org/W3123652700",
         "https://openalex.org/W4205896945",
         "https://openalex.org/W4246095992",
-        "https://openalex.org/W4281768127",
-        "https://openalex.org/W6670766651",
-        "https://openalex.org/W6723902710"
+        "https://openalex.org/W4281768127"
       ],
       "related_works": [
         "https://openalex.org/W2167042861",
@@ -8685,14 +8676,14 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2022,
-          "cited_by_count": 2
+          "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2022-11-28T00:00:00"
     },
     {
@@ -10849,13 +10840,13 @@
         "currency": "USD",
         "value_usd": 3600
       },
-      "fwci": 0.8364,
+      "fwci": 0.8328,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.60362625,
+        "value": 0.60163405,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11210,7 +11201,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 75,
+      "referenced_works_count": 72,
       "referenced_works": [
         "https://openalex.org/W128493259",
         "https://openalex.org/W1501217505",
@@ -11283,10 +11274,7 @@
         "https://openalex.org/W4392889256",
         "https://openalex.org/W4393031637",
         "https://openalex.org/W4396699327",
-        "https://openalex.org/W4401029303",
-        "https://openalex.org/W6602815515",
-        "https://openalex.org/W6629996660",
-        "https://openalex.org/W6678618728"
+        "https://openalex.org/W4401029303"
       ],
       "related_works": [
         "https://openalex.org/W7117478776",
@@ -11989,7 +11977,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -16546,7 +16534,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 15,
+      "referenced_works_count": 13,
       "referenced_works": [
         "https://openalex.org/W1923889407",
         "https://openalex.org/W1969920122",
@@ -16557,12 +16545,10 @@
         "https://openalex.org/W2464920582",
         "https://openalex.org/W2955574704",
         "https://openalex.org/W2998820729",
+        "https://openalex.org/W3004523161",
         "https://openalex.org/W3014422248",
         "https://openalex.org/W3092501519",
-        "https://openalex.org/W4392889256",
-        "https://openalex.org/W6602728057",
-        "https://openalex.org/W6602815515",
-        "https://openalex.org/W7043450906"
+        "https://openalex.org/W4392889256"
       ],
       "related_works": [
         "https://openalex.org/W4412018459",
@@ -17319,7 +17305,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4404013502",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2024-11-04T00:00:00"
     },
     {
@@ -17982,9 +17968,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.9853000044822693,
-          "display_name": "Affordable and clean energy"
+          "score": 0.9853000044822693
         }
       ],
       "study_designs": [],

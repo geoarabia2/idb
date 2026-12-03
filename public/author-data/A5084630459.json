@@ -21,7 +21,7 @@
     ],
     "full_name": "Énay, Raymond",
     "works_count": 117,
-    "cited_by_count": 1917,
+    "cited_by_count": 1922,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 25,
@@ -704,7 +704,7 @@
         "year": 2017,
         "works_count": 3,
         "oa_works_count": 2,
-        "cited_by_count": 79
+        "cited_by_count": 80
       },
       {
         "year": 2018,
@@ -734,13 +734,13 @@
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 99
+        "cited_by_count": 97
       },
       {
         "year": 2023,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 60
+        "cited_by_count": 62
       },
       {
         "year": 2024,
@@ -778,7 +778,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5084630459",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5084630459",
-    "updated_date": "2026-12-01T10:48:37",
+    "updated_date": "2026-12-03T09:59:31",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1072,13 +1072,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 1.3124,
+      "fwci": 1.3103,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 124,
+      "cited_by_count": 125,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77032923,
+        "value": 0.77027027,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1380,7 +1380,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 13
+          "cited_by_count": 14
         },
         {
           "year": 2016,
@@ -1399,7 +1399,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -3255,13 +3255,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 1.4121,
+      "fwci": 1.4075,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 67,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.76123235,
+        "value": 0.7607717,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3541,7 +3541,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 124,
+      "referenced_works_count": 120,
       "referenced_works": [
         "https://openalex.org/W16338655",
         "https://openalex.org/W19352064",
@@ -3638,16 +3638,12 @@
         "https://openalex.org/W2977387807",
         "https://openalex.org/W2991711505",
         "https://openalex.org/W3013047259",
-        "https://openalex.org/W3112687625",
         "https://openalex.org/W3196448013",
         "https://openalex.org/W4229493182",
         "https://openalex.org/W4237099256",
         "https://openalex.org/W4241222769",
         "https://openalex.org/W4247291004",
         "https://openalex.org/W4254995141",
-        "https://openalex.org/W6766916009",
-        "https://openalex.org/W6787668322",
-        "https://openalex.org/W6862240314",
         "https://openalex.org/W6892072144",
         "https://openalex.org/W6892245589",
         "https://openalex.org/W6893416580",
@@ -3720,7 +3716,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -3907,13 +3903,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 3.3687,
+      "fwci": 3.3575,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 81,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91659477,
+        "value": 0.91645059,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -4206,7 +4202,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 138,
+      "referenced_works_count": 125,
       "referenced_works": [
         "https://openalex.org/W19352064",
         "https://openalex.org/W136091652",
@@ -4300,6 +4296,8 @@
         "https://openalex.org/W2615168933",
         "https://openalex.org/W2725561985",
         "https://openalex.org/W2730199807",
+        "https://openalex.org/W2750970694",
+        "https://openalex.org/W2754354297",
         "https://openalex.org/W2767675644",
         "https://openalex.org/W2795718478",
         "https://openalex.org/W2990623451",
@@ -4318,22 +4316,6 @@
         "https://openalex.org/W4245191857",
         "https://openalex.org/W4248949931",
         "https://openalex.org/W4399287663",
-        "https://openalex.org/W6606727079",
-        "https://openalex.org/W6611240788",
-        "https://openalex.org/W6619279801",
-        "https://openalex.org/W6629940227",
-        "https://openalex.org/W6632248741",
-        "https://openalex.org/W6683185134",
-        "https://openalex.org/W6721423653",
-        "https://openalex.org/W6723883058",
-        "https://openalex.org/W6726494462",
-        "https://openalex.org/W6727437914",
-        "https://openalex.org/W6727800272",
-        "https://openalex.org/W6734515511",
-        "https://openalex.org/W6741357654",
-        "https://openalex.org/W6744040862",
-        "https://openalex.org/W6744178178",
-        "https://openalex.org/W6827667891",
         "https://openalex.org/W6888920567",
         "https://openalex.org/W6893432695",
         "https://openalex.org/W6893570146",
@@ -4345,7 +4327,8 @@
         "https://openalex.org/W7039559757",
         "https://openalex.org/W7046356177",
         "https://openalex.org/W7056770013",
-        "https://openalex.org/W7064456492"
+        "https://openalex.org/W7064456492",
+        "https://openalex.org/W7168057151"
       ],
       "related_works": [
         "https://openalex.org/W2084700225",
@@ -4419,7 +4402,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -6190,13 +6173,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3743,
+      "fwci": 0.3731,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 67,
+      "cited_by_count": 68,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.49467932,
+        "value": 0.49380582,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6926,7 +6909,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -10888,13 +10871,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8263,
+      "fwci": 0.8276,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 42,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66727801,
+        "value": 0.66738033,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13743,8 +13726,12 @@
           "cited_by_count": 1
         },
         {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
           "year": 2022,
-          "cited_by_count": 4
+          "cited_by_count": 3
         },
         {
           "year": 2021,
@@ -13787,7 +13774,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2021-07-05T00:00:00"
     },
     {
@@ -14526,13 +14513,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 0.2097,
+      "fwci": 0.2089,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 43,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.40308031,
+        "value": 0.40132304,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14748,11 +14735,10 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 30,
+      "referenced_works_count": 29,
       "referenced_works": [
         "https://openalex.org/W999285910",
         "https://openalex.org/W1924108983",
-        "https://openalex.org/W1949193441",
         "https://openalex.org/W1970940754",
         "https://openalex.org/W1981349632",
         "https://openalex.org/W2006966458",
@@ -14767,19 +14753,19 @@
         "https://openalex.org/W2166567214",
         "https://openalex.org/W2287546624",
         "https://openalex.org/W2607195796",
+        "https://openalex.org/W2754354297",
         "https://openalex.org/W2767675644",
         "https://openalex.org/W2990623451",
         "https://openalex.org/W3092424678",
         "https://openalex.org/W3157823777",
         "https://openalex.org/W3173235770",
         "https://openalex.org/W4245191857",
-        "https://openalex.org/W6727800272",
-        "https://openalex.org/W6744178178",
         "https://openalex.org/W6893347073",
         "https://openalex.org/W6949728227",
         "https://openalex.org/W6967385803",
         "https://openalex.org/W7052005973",
-        "https://openalex.org/W7062716959"
+        "https://openalex.org/W7062716959",
+        "https://openalex.org/W7067296822"
       ],
       "related_works": [
         "https://openalex.org/W2392568525",
@@ -14810,11 +14796,11 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2022,
-          "cited_by_count": 5
+          "cited_by_count": 4
         },
         {
           "year": 2021,
@@ -14853,7 +14839,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -15016,7 +15002,7 @@
       "cited_by_count": 35,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61210454,
+        "value": 0.61159553,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15374,7 +15360,7 @@
         "pdf": "https://content.openalex.org/works/W2982658177.pdf",
         "grobid_xml": "https://content.openalex.org/works/W2982658177.grobid-xml"
       },
-      "referenced_works_count": 44,
+      "referenced_works_count": 41,
       "referenced_works": [
         "https://openalex.org/W1114211",
         "https://openalex.org/W8606722",
@@ -15416,10 +15402,7 @@
         "https://openalex.org/W3127250646",
         "https://openalex.org/W3153888663",
         "https://openalex.org/W3160761443",
-        "https://openalex.org/W6678618728",
-        "https://openalex.org/W6724794452",
-        "https://openalex.org/W6727582689",
-        "https://openalex.org/W6728046567"
+        "https://openalex.org/W7167724021"
       ],
       "related_works": [
         "https://openalex.org/W7172343728",
@@ -16166,7 +16149,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2019-11-08T00:00:00"
     },
     {
@@ -16314,13 +16297,13 @@
         "currency": "USD",
         "value_usd": 3300
       },
-      "fwci": 1.6592,
+      "fwci": 1.6691,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 28,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80624093,
+        "value": 0.80681322,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16671,7 +16654,7 @@
         "pdf": "https://content.openalex.org/works/W2973012426.pdf",
         "grobid_xml": "https://content.openalex.org/works/W2973012426.grobid-xml"
       },
-      "referenced_works_count": 63,
+      "referenced_works_count": 60,
       "referenced_works": [
         "https://openalex.org/W4135134",
         "https://openalex.org/W160094295",
@@ -16726,9 +16709,6 @@
         "https://openalex.org/W2974291952",
         "https://openalex.org/W3113706813",
         "https://openalex.org/W4211104294",
-        "https://openalex.org/W6624670159",
-        "https://openalex.org/W6637132089",
-        "https://openalex.org/W6720258830",
         "https://openalex.org/W6910916698",
         "https://openalex.org/W6910924805",
         "https://openalex.org/W6912048066",
@@ -17215,7 +17195,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2019-09-19T00:00:00"
     },
     {
@@ -20547,9 +20527,9 @@
         "https://openalex.org/W2335753855",
         "https://openalex.org/W2560447650",
         "https://openalex.org/W2739630477",
+        "https://openalex.org/W2740889682",
         "https://openalex.org/W2918925344",
         "https://openalex.org/W3007046157",
-        "https://openalex.org/W6742361983",
         "https://openalex.org/W7126029280"
       ],
       "related_works": [
@@ -20596,7 +20576,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -22295,7 +22275,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 98,
+      "referenced_works_count": 91,
       "referenced_works": [
         "https://openalex.org/W579380658",
         "https://openalex.org/W588730671",
@@ -22358,6 +22338,8 @@
         "https://openalex.org/W2602164762",
         "https://openalex.org/W2607195796",
         "https://openalex.org/W2615168933",
+        "https://openalex.org/W2750970694",
+        "https://openalex.org/W2754354297",
         "https://openalex.org/W2767675644",
         "https://openalex.org/W2898701493",
         "https://openalex.org/W2979095443",
@@ -22375,16 +22357,6 @@
         "https://openalex.org/W4239267106",
         "https://openalex.org/W4245191857",
         "https://openalex.org/W4248949931",
-        "https://openalex.org/W6606727079",
-        "https://openalex.org/W6721252153",
-        "https://openalex.org/W6723728205",
-        "https://openalex.org/W6723883058",
-        "https://openalex.org/W6726494462",
-        "https://openalex.org/W6727437914",
-        "https://openalex.org/W6727800272",
-        "https://openalex.org/W6744040862",
-        "https://openalex.org/W6744178178",
-        "https://openalex.org/W6827667891",
         "https://openalex.org/W6888920567",
         "https://openalex.org/W6893432695",
         "https://openalex.org/W6929774224",
@@ -22394,7 +22366,8 @@
         "https://openalex.org/W7001680700",
         "https://openalex.org/W7039234975",
         "https://openalex.org/W7056770013",
-        "https://openalex.org/W7064456492"
+        "https://openalex.org/W7064456492",
+        "https://openalex.org/W7168057151"
       ],
       "related_works": [
         "https://openalex.org/W2006966458",
@@ -22460,7 +22433,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -23710,13 +23683,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 0.6202,
+      "fwci": 0.6178,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 33,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.60050251,
+        "value": 0.59924433,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23981,7 +23954,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 13,
+      "referenced_works_count": 7,
       "referenced_works": [
         "https://openalex.org/W1966048317",
         "https://openalex.org/W2006251522",
@@ -23989,13 +23962,7 @@
         "https://openalex.org/W2023467957",
         "https://openalex.org/W2056060833",
         "https://openalex.org/W2469918630",
-        "https://openalex.org/W2530852275",
-        "https://openalex.org/W3110830701",
-        "https://openalex.org/W6720579458",
-        "https://openalex.org/W6721309486",
-        "https://openalex.org/W6725853340",
-        "https://openalex.org/W6727205647",
-        "https://openalex.org/W6736332693"
+        "https://openalex.org/W2530852275"
       ],
       "related_works": [
         "https://openalex.org/W1975223992",
@@ -24057,7 +24024,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -31545,13 +31512,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 2.0677,
+      "fwci": 2.0641,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85426076,
+        "value": 0.85434258,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31797,14 +31764,13 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 9,
+      "referenced_works_count": 8,
       "referenced_works": [
         "https://openalex.org/W432709017",
         "https://openalex.org/W605454810",
         "https://openalex.org/W3108643419",
         "https://openalex.org/W3208391798",
         "https://openalex.org/W6929909769",
-        "https://openalex.org/W7009232316",
         "https://openalex.org/W7025077150",
         "https://openalex.org/W7043985085",
         "https://openalex.org/W7045320316"
@@ -31853,7 +31819,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -32158,13 +32124,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 1.5096,
+      "fwci": 1.5086,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79691851,
+        "value": 0.79732491,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32410,7 +32376,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 25,
+      "referenced_works_count": 21,
       "referenced_works": [
         "https://openalex.org/W565088466",
         "https://openalex.org/W619092151",
@@ -32424,7 +32390,6 @@
         "https://openalex.org/W2022942026",
         "https://openalex.org/W2094934562",
         "https://openalex.org/W2094937650",
-        "https://openalex.org/W2491660482",
         "https://openalex.org/W2491899367",
         "https://openalex.org/W2600930298",
         "https://openalex.org/W2729015048",
@@ -32433,10 +32398,7 @@
         "https://openalex.org/W3119767119",
         "https://openalex.org/W3170908931",
         "https://openalex.org/W3175545374",
-        "https://openalex.org/W3202380933",
-        "https://openalex.org/W6719037750",
-        "https://openalex.org/W6720170746",
-        "https://openalex.org/W6721702876"
+        "https://openalex.org/W3202380933"
       ],
       "related_works": [
         "https://openalex.org/W3121092184",
@@ -32478,7 +32440,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -33436,13 +33398,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 0.8271,
+      "fwci": 0.8256,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66726889,
+        "value": 0.66737033,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -33694,12 +33656,13 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 127,
+      "referenced_works_count": 120,
       "referenced_works": [
         "https://openalex.org/W37775056",
         "https://openalex.org/W43192922",
         "https://openalex.org/W119777211",
         "https://openalex.org/W131819430",
+        "https://openalex.org/W354490003",
         "https://openalex.org/W375267212",
         "https://openalex.org/W599681858",
         "https://openalex.org/W658722058",
@@ -33786,7 +33749,6 @@
         "https://openalex.org/W2500936786",
         "https://openalex.org/W2521130174",
         "https://openalex.org/W2523678606",
-        "https://openalex.org/W2526613439",
         "https://openalex.org/W2593988451",
         "https://openalex.org/W2595121911",
         "https://openalex.org/W2599391407",
@@ -33807,17 +33769,10 @@
         "https://openalex.org/W2980717476",
         "https://openalex.org/W3012732441",
         "https://openalex.org/W3023605613",
-        "https://openalex.org/W3112895420",
         "https://openalex.org/W3136506935",
         "https://openalex.org/W3208391798",
         "https://openalex.org/W4229493182",
         "https://openalex.org/W4256313693",
-        "https://openalex.org/W6606727079",
-        "https://openalex.org/W6611953690",
-        "https://openalex.org/W6628961054",
-        "https://openalex.org/W6719114457",
-        "https://openalex.org/W6720162068",
-        "https://openalex.org/W6721423653",
         "https://openalex.org/W6911954349",
         "https://openalex.org/W6930042592",
         "https://openalex.org/W6982979927",
@@ -33880,7 +33835,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -34822,13 +34777,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.531,
+      "fwci": 0.5299,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 21,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59193588,
+        "value": 0.5911965,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -35176,7 +35131,7 @@
         "pdf": "https://content.openalex.org/works/W2022942026.pdf",
         "grobid_xml": "https://content.openalex.org/works/W2022942026.grobid-xml"
       },
-      "referenced_works_count": 20,
+      "referenced_works_count": 18,
       "referenced_works": [
         "https://openalex.org/W1114211",
         "https://openalex.org/W72987390",
@@ -35194,8 +35149,6 @@
         "https://openalex.org/W2094937650",
         "https://openalex.org/W2320526590",
         "https://openalex.org/W2330501097",
-        "https://openalex.org/W2503263215",
-        "https://openalex.org/W2526623292",
         "https://openalex.org/W2600930298",
         "https://openalex.org/W6885070726"
       ],
@@ -35536,7 +35489,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -35930,13 +35883,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3981,
+      "fwci": 0.3976,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.50645099,
+        "value": 0.50597072,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -36246,7 +36199,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 17,
+      "referenced_works_count": 15,
       "referenced_works": [
         "https://openalex.org/W74446400",
         "https://openalex.org/W91456739",
@@ -36256,13 +36209,11 @@
         "https://openalex.org/W2080658117",
         "https://openalex.org/W2082169032",
         "https://openalex.org/W2335582579",
-        "https://openalex.org/W2496789224",
         "https://openalex.org/W3016228490",
         "https://openalex.org/W3108643419",
         "https://openalex.org/W3215902281",
         "https://openalex.org/W4232616564",
         "https://openalex.org/W4235102825",
-        "https://openalex.org/W6699053938",
         "https://openalex.org/W7052289542",
         "https://openalex.org/W7067038190"
       ],
@@ -36522,7 +36473,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -36849,6 +36800,639 @@
       "created_date": "2017-02-03T00:00:00"
     },
     {
+      "id": "https://openalex.org/W2028260604",
+      "doi": "https://doi.org/10.1016/s1251-8050(99)80214-6",
+      "title": "The first report of the Late Triassic-Early Jurassic passage beds in the Eastern Tethyan Himalaya",
+      "display_name": "The first report of the Late Triassic-Early Jurassic passage beds in the Eastern Tethyan Himalaya",
+      "alternate_titles": [],
+      "publication_year": 1999,
+      "publication_date": "1999-07-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W2028260604",
+        "doi": "https://doi.org/10.1016/s1251-8050(99)80214-6",
+        "mag": "2028260604"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/s1251-8050(99)80214-6",
+        "doi": "https://doi.org/10.1016/s1251-8050(99)80214-6",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/s1251-8050(99)80214-6",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306506706",
+          "display_name": "Comptes Rendus de l Académie des Sciences - Series IIA - Earth and Planetary Science",
+          "issn_l": "1251-8050",
+          "issn": [
+            "1251-8050",
+            "1778-4107"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2028260604"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5108387603",
+            "display_name": "Jiarun Yin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7185-0203",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7185-0203"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I3124059619",
+              "display_name": "China University of Geosciences",
+              "ror": "https://ror.org/04gcegc37",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3124059619"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I3125743391",
+              "display_name": "China University of Geosciences (Beijing)",
+              "ror": "https://ror.org/04q6c7p66",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3125743391"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Jiarun Yin",
+          "raw_affiliation_strings": [
+            "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, China",
+              "institution_ids": [
+                "https://openalex.org/I3124059619",
+                "https://openalex.org/I3125743391"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5084630459",
+            "display_name": "Raymond Énay",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I100532134",
+              "display_name": "Lyon 1 Université",
+              "ror": "https://ror.org/029brtt94",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I100532134",
+                "https://openalex.org/I203339264"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Raymond Enay",
+          "raw_affiliation_strings": [
+            "UFR des sciences de la Terre, université Claude-Bernard-Lyon-1, 27-43, bd du 11-Novembre 1918, 69622 Villeurbanne cedex, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UFR des sciences de la Terre, université Claude-Bernard-Lyon-1, 27-43, bd du 11-Novembre 1918, 69622 Villeurbanne cedex, France",
+              "institution_ids": [
+                "https://openalex.org/I100532134"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5112121713",
+            "display_name": "Xiaoqiao Wan",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I3124059619",
+              "display_name": "China University of Geosciences",
+              "ror": "https://ror.org/04gcegc37",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3124059619"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I3125743391",
+              "display_name": "China University of Geosciences (Beijing)",
+              "ror": "https://ror.org/04q6c7p66",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3125743391"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xiaoqiao Wan",
+          "raw_affiliation_strings": [
+            "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, China",
+              "institution_ids": [
+                "https://openalex.org/I3124059619",
+                "https://openalex.org/I3125743391"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 3,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5084630459",
+        "https://openalex.org/A5108387603"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I100532134",
+        "https://openalex.org/I3124059619",
+        "https://openalex.org/I3125743391"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0.8695,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 22,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.6849277,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 83,
+        "max": 84
+      },
+      "biblio": {
+        "volume": "329",
+        "issue": "2",
+        "first_page": "125",
+        "last_page": "133"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "score": 0.9901999831199646,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.9901999831199646,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10955",
+          "display_name": "Paleontology and Evolutionary Biology",
+          "score": 0.005200000014156103,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.0010999999940395355,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/triassic-jurassic-boundary",
+          "display_name": "Triassic-Jurassic boundary",
+          "score": 0.9010000228881836
+        },
+        {
+          "id": "https://openalex.org/keywords/late-triassic",
+          "display_name": "Late Triassic",
+          "score": 0.7099999785423279
+        },
+        {
+          "id": "https://openalex.org/keywords/early-jurassic",
+          "display_name": "Lower Jurassic",
+          "score": 0.968999981880188
+        },
+        {
+          "id": "https://openalex.org/keywords/ammonites",
+          "display_name": "ammonites",
+          "score": 0.7559999823570251
+        },
+        {
+          "id": "https://openalex.org/keywords/marine-transgression",
+          "display_name": "marine transgression",
+          "score": 0.8389999866485596
+        },
+        {
+          "id": "https://openalex.org/keywords/hettangian",
+          "display_name": "Hettangian",
+          "score": 0.7540000081062317
+        },
+        {
+          "id": "https://openalex.org/keywords/norian-rhaetian",
+          "display_name": "Norian-Rhaetian",
+          "score": 0.796999990940094
+        },
+        {
+          "id": "https://openalex.org/keywords/end-triassic-mass-extinction",
+          "display_name": "end-Triassic mass extinction",
+          "score": 0.8679999709129333
+        },
+        {
+          "id": "https://openalex.org/keywords/biotic-recovery",
+          "display_name": "biotic recovery",
+          "score": 0.9169999957084656
+        },
+        {
+          "id": "https://openalex.org/keywords/tethyan-himalaya",
+          "display_name": "Tethyan Himalaya",
+          "score": 0.7369999885559082
+        },
+        {
+          "id": "https://openalex.org/keywords/stratigraphy",
+          "display_name": "stratigraphy",
+          "score": 0.36800000071525574
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C2777060099",
+          "wikidata": "https://www.wikidata.org/wiki/Q134091",
+          "display_name": "Trias",
+          "level": 5,
+          "score": 0.8307247757911682
+        },
+        {
+          "id": "https://openalex.org/C77271252",
+          "wikidata": "https://www.wikidata.org/wiki/Q301920",
+          "display_name": "Marine transgression",
+          "level": 3,
+          "score": 0.8037829399108887
+        },
+        {
+          "id": "https://openalex.org/C2779032034",
+          "wikidata": "https://www.wikidata.org/wiki/Q279181",
+          "display_name": "Ammonite",
+          "level": 3,
+          "score": 0.7805294990539551
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.7731524705886841
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.6542311906814575
+        },
+        {
+          "id": "https://openalex.org/C2781229967",
+          "wikidata": "https://www.wikidata.org/wiki/Q1075885",
+          "display_name": "Early Triassic",
+          "level": 4,
+          "score": 0.5078487992286682
+        },
+        {
+          "id": "https://openalex.org/C202783661",
+          "wikidata": "https://www.wikidata.org/wiki/Q83222",
+          "display_name": "Mesozoic",
+          "level": 3,
+          "score": 0.47265779972076416
+        },
+        {
+          "id": "https://openalex.org/C35306142",
+          "wikidata": "https://www.wikidata.org/wiki/Q55814",
+          "display_name": "Extinction event",
+          "level": 4,
+          "score": 0.4404467046260834
+        },
+        {
+          "id": "https://openalex.org/C83365034",
+          "wikidata": "https://www.wikidata.org/wiki/Q76402",
+          "display_name": "Permian",
+          "level": 3,
+          "score": 0.35845595598220825
+        },
+        {
+          "id": "https://openalex.org/C15708023",
+          "wikidata": "https://www.wikidata.org/wiki/Q80083",
+          "display_name": "Humanities",
+          "level": 1,
+          "score": 0.32376229763031006
+        },
+        {
+          "id": "https://openalex.org/C167570900",
+          "wikidata": "https://www.wikidata.org/wiki/Q101313",
+          "display_name": "Phanerozoic",
+          "level": 4,
+          "score": 0.32109880447387695
+        },
+        {
+          "id": "https://openalex.org/C12294951",
+          "wikidata": "https://www.wikidata.org/wiki/Q44626",
+          "display_name": "Cretaceous",
+          "level": 2,
+          "score": 0.29914239048957825
+        },
+        {
+          "id": "https://openalex.org/C47559259",
+          "wikidata": "https://www.wikidata.org/wiki/Q778143",
+          "display_name": "Biological dispersal",
+          "level": 3,
+          "score": 0.1949869692325592
+        },
+        {
+          "id": "https://openalex.org/C73707237",
+          "wikidata": "https://www.wikidata.org/wiki/Q102416",
+          "display_name": "Cenozoic",
+          "level": 3,
+          "score": 0.0640789270401001
+        },
+        {
+          "id": "https://openalex.org/C142362112",
+          "wikidata": "https://www.wikidata.org/wiki/Q735",
+          "display_name": "Art",
+          "level": 0,
+          "score": 0.04514032602310181
+        },
+        {
+          "id": "https://openalex.org/C144024400",
+          "wikidata": "https://www.wikidata.org/wiki/Q21201",
+          "display_name": "Sociology",
+          "level": 0,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C2908647359",
+          "wikidata": "https://www.wikidata.org/wiki/Q2625603",
+          "display_name": "Population",
+          "level": 2,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C149923435",
+          "wikidata": "https://www.wikidata.org/wiki/Q37732",
+          "display_name": "Demography",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/s1251-8050(99)80214-6",
+          "doi": "https://doi.org/10.1016/s1251-8050(99)80214-6",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/s1251-8050(99)80214-6",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306506706",
+            "display_name": "Comptes Rendus de l Académie des Sciences - Series IIA - Earth and Planetary Science",
+            "issn_l": "1251-8050",
+            "issn": [
+              "1251-8050",
+              "1778-4107"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "norway-1"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 9,
+      "referenced_works": [
+        "https://openalex.org/W1972631340",
+        "https://openalex.org/W2003980483",
+        "https://openalex.org/W2006600342",
+        "https://openalex.org/W2023010402",
+        "https://openalex.org/W2154783288",
+        "https://openalex.org/W2750970694",
+        "https://openalex.org/W2995434193",
+        "https://openalex.org/W3022324199",
+        "https://openalex.org/W3185708365"
+      ],
+      "related_works": [
+        "https://openalex.org/W1987595873",
+        "https://openalex.org/W2073861986",
+        "https://openalex.org/W1969483030",
+        "https://openalex.org/W1981349632",
+        "https://openalex.org/W1563089998",
+        "https://openalex.org/W2377726514",
+        "https://openalex.org/W2392568525",
+        "https://openalex.org/W2377502969",
+        "https://openalex.org/W1988424634",
+        "https://openalex.org/W2048669985"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2028260604",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-03T09:09:56.398399",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W2001904440",
       "doi": "https://doi.org/10.1016/j.geobios.2004.01.001",
       "title": "La limite Kimméridgien–Tithonien et l'âge des formations du Jurassique supérieur de la Dorsale tunisienne, comparaisons avec l'Algérie et la Sicile",
@@ -37154,13 +37738,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 0.6498,
+      "fwci": 0.6497,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 18,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62003522,
+        "value": 0.61919687,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -37412,7 +37996,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 23,
+      "referenced_works_count": 22,
       "referenced_works": [
         "https://openalex.org/W1423797277",
         "https://openalex.org/W1975223992",
@@ -37432,7 +38016,6 @@
         "https://openalex.org/W2892156629",
         "https://openalex.org/W2898701493",
         "https://openalex.org/W3159633862",
-        "https://openalex.org/W6719380200",
         "https://openalex.org/W6967479955",
         "https://openalex.org/W7001724982",
         "https://openalex.org/W7025077150",
@@ -37486,7 +38069,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -38637,9 +39220,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -40480,639 +41063,6 @@
       "created_date": "2021-01-18T00:00:00"
     },
     {
-      "id": "https://openalex.org/W2028260604",
-      "doi": "https://doi.org/10.1016/s1251-8050(99)80214-6",
-      "title": "The first report of the Late Triassic-Early Jurassic passage beds in the Eastern Tethyan Himalaya",
-      "display_name": "The first report of the Late Triassic-Early Jurassic passage beds in the Eastern Tethyan Himalaya",
-      "alternate_titles": [],
-      "publication_year": 1999,
-      "publication_date": "1999-07-01",
-      "publication_date_precision": "month",
-      "ids": {
-        "openalex": "https://openalex.org/W2028260604",
-        "doi": "https://doi.org/10.1016/s1251-8050(99)80214-6",
-        "mag": "2028260604"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/s1251-8050(99)80214-6",
-        "doi": "https://doi.org/10.1016/s1251-8050(99)80214-6",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/s1251-8050(99)80214-6",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306506706",
-          "display_name": "Comptes Rendus de l Académie des Sciences - Series IIA - Earth and Planetary Science",
-          "issn_l": "1251-8050",
-          "issn": [
-            "1251-8050",
-            "1778-4107"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "norway-1"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2028260604"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5108387603",
-            "display_name": "Jiarun Yin",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-7185-0203",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-7185-0203"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I3124059619",
-              "display_name": "China University of Geosciences",
-              "ror": "https://ror.org/04gcegc37",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3124059619"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I3125743391",
-              "display_name": "China University of Geosciences (Beijing)",
-              "ror": "https://ror.org/04q6c7p66",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3125743391"
-              ]
-            }
-          ],
-          "countries": [
-            "CN"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Jiarun Yin",
-          "raw_affiliation_strings": [
-            "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, China"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, China",
-              "institution_ids": [
-                "https://openalex.org/I3124059619",
-                "https://openalex.org/I3125743391"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5084630459",
-            "display_name": "Raymond Énay",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I100532134",
-              "display_name": "Lyon 1 Université",
-              "ror": "https://ror.org/029brtt94",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I100532134",
-                "https://openalex.org/I203339264"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Raymond Enay",
-          "raw_affiliation_strings": [
-            "UFR des sciences de la Terre, université Claude-Bernard-Lyon-1, 27-43, bd du 11-Novembre 1918, 69622 Villeurbanne cedex, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "UFR des sciences de la Terre, université Claude-Bernard-Lyon-1, 27-43, bd du 11-Novembre 1918, 69622 Villeurbanne cedex, France",
-              "institution_ids": [
-                "https://openalex.org/I100532134"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5112121713",
-            "display_name": "Xiaoqiao Wan",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I3124059619",
-              "display_name": "China University of Geosciences",
-              "ror": "https://ror.org/04gcegc37",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3124059619"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I3125743391",
-              "display_name": "China University of Geosciences (Beijing)",
-              "ror": "https://ror.org/04q6c7p66",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3125743391"
-              ]
-            }
-          ],
-          "countries": [
-            "CN"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Xiaoqiao Wan",
-          "raw_affiliation_strings": [
-            "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, China"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, China",
-              "institution_ids": [
-                "https://openalex.org/I3124059619",
-                "https://openalex.org/I3125743391"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 3,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5084630459",
-        "https://openalex.org/A5108387603"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I100532134",
-        "https://openalex.org/I3124059619",
-        "https://openalex.org/I3125743391"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 0.8738,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 21,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.68772513,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 82,
-        "max": 83
-      },
-      "biblio": {
-        "volume": "329",
-        "issue": "2",
-        "first_page": "125",
-        "last_page": "133"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10109",
-        "display_name": "Paleontology and Stratigraphy of Fossils",
-        "score": 0.9901999831199646,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1911",
-          "display_name": "Paleontology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.9901999831199646,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10955",
-          "display_name": "Paleontology and Evolutionary Biology",
-          "score": 0.005200000014156103,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.0010999999940395355,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/triassic-jurassic-boundary",
-          "display_name": "Triassic-Jurassic boundary",
-          "score": 0.9010000228881836
-        },
-        {
-          "id": "https://openalex.org/keywords/late-triassic",
-          "display_name": "Late Triassic",
-          "score": 0.7099999785423279
-        },
-        {
-          "id": "https://openalex.org/keywords/early-jurassic",
-          "display_name": "Lower Jurassic",
-          "score": 0.968999981880188
-        },
-        {
-          "id": "https://openalex.org/keywords/ammonites",
-          "display_name": "ammonites",
-          "score": 0.7559999823570251
-        },
-        {
-          "id": "https://openalex.org/keywords/marine-transgression",
-          "display_name": "marine transgression",
-          "score": 0.8389999866485596
-        },
-        {
-          "id": "https://openalex.org/keywords/hettangian",
-          "display_name": "Hettangian",
-          "score": 0.7540000081062317
-        },
-        {
-          "id": "https://openalex.org/keywords/norian-rhaetian",
-          "display_name": "Norian-Rhaetian",
-          "score": 0.796999990940094
-        },
-        {
-          "id": "https://openalex.org/keywords/end-triassic-mass-extinction",
-          "display_name": "end-Triassic mass extinction",
-          "score": 0.8679999709129333
-        },
-        {
-          "id": "https://openalex.org/keywords/biotic-recovery",
-          "display_name": "biotic recovery",
-          "score": 0.9169999957084656
-        },
-        {
-          "id": "https://openalex.org/keywords/tethyan-himalaya",
-          "display_name": "Tethyan Himalaya",
-          "score": 0.7369999885559082
-        },
-        {
-          "id": "https://openalex.org/keywords/stratigraphy",
-          "display_name": "stratigraphy",
-          "score": 0.36800000071525574
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C2777060099",
-          "wikidata": "https://www.wikidata.org/wiki/Q134091",
-          "display_name": "Trias",
-          "level": 5,
-          "score": 0.8307247757911682
-        },
-        {
-          "id": "https://openalex.org/C77271252",
-          "wikidata": "https://www.wikidata.org/wiki/Q301920",
-          "display_name": "Marine transgression",
-          "level": 3,
-          "score": 0.8037829399108887
-        },
-        {
-          "id": "https://openalex.org/C2779032034",
-          "wikidata": "https://www.wikidata.org/wiki/Q279181",
-          "display_name": "Ammonite",
-          "level": 3,
-          "score": 0.7805294990539551
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.7731524705886841
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.6542311906814575
-        },
-        {
-          "id": "https://openalex.org/C2781229967",
-          "wikidata": "https://www.wikidata.org/wiki/Q1075885",
-          "display_name": "Early Triassic",
-          "level": 4,
-          "score": 0.5078487992286682
-        },
-        {
-          "id": "https://openalex.org/C202783661",
-          "wikidata": "https://www.wikidata.org/wiki/Q83222",
-          "display_name": "Mesozoic",
-          "level": 3,
-          "score": 0.47265779972076416
-        },
-        {
-          "id": "https://openalex.org/C35306142",
-          "wikidata": "https://www.wikidata.org/wiki/Q55814",
-          "display_name": "Extinction event",
-          "level": 4,
-          "score": 0.4404467046260834
-        },
-        {
-          "id": "https://openalex.org/C83365034",
-          "wikidata": "https://www.wikidata.org/wiki/Q76402",
-          "display_name": "Permian",
-          "level": 3,
-          "score": 0.35845595598220825
-        },
-        {
-          "id": "https://openalex.org/C15708023",
-          "wikidata": "https://www.wikidata.org/wiki/Q80083",
-          "display_name": "Humanities",
-          "level": 1,
-          "score": 0.32376229763031006
-        },
-        {
-          "id": "https://openalex.org/C167570900",
-          "wikidata": "https://www.wikidata.org/wiki/Q101313",
-          "display_name": "Phanerozoic",
-          "level": 4,
-          "score": 0.32109880447387695
-        },
-        {
-          "id": "https://openalex.org/C12294951",
-          "wikidata": "https://www.wikidata.org/wiki/Q44626",
-          "display_name": "Cretaceous",
-          "level": 2,
-          "score": 0.29914239048957825
-        },
-        {
-          "id": "https://openalex.org/C47559259",
-          "wikidata": "https://www.wikidata.org/wiki/Q778143",
-          "display_name": "Biological dispersal",
-          "level": 3,
-          "score": 0.1949869692325592
-        },
-        {
-          "id": "https://openalex.org/C73707237",
-          "wikidata": "https://www.wikidata.org/wiki/Q102416",
-          "display_name": "Cenozoic",
-          "level": 3,
-          "score": 0.0640789270401001
-        },
-        {
-          "id": "https://openalex.org/C142362112",
-          "wikidata": "https://www.wikidata.org/wiki/Q735",
-          "display_name": "Art",
-          "level": 0,
-          "score": 0.04514032602310181
-        },
-        {
-          "id": "https://openalex.org/C144024400",
-          "wikidata": "https://www.wikidata.org/wiki/Q21201",
-          "display_name": "Sociology",
-          "level": 0,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C2908647359",
-          "wikidata": "https://www.wikidata.org/wiki/Q2625603",
-          "display_name": "Population",
-          "level": 2,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C149923435",
-          "wikidata": "https://www.wikidata.org/wiki/Q37732",
-          "display_name": "Demography",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1016/s1251-8050(99)80214-6",
-          "doi": "https://doi.org/10.1016/s1251-8050(99)80214-6",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/s1251-8050(99)80214-6",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306506706",
-            "display_name": "Comptes Rendus de l Académie des Sciences - Series IIA - Earth and Planetary Science",
-            "issn_l": "1251-8050",
-            "issn": [
-              "1251-8050",
-              "1778-4107"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "cwts-core",
-              "norway-1"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 9,
-      "referenced_works": [
-        "https://openalex.org/W1972631340",
-        "https://openalex.org/W2003980483",
-        "https://openalex.org/W2006600342",
-        "https://openalex.org/W2023010402",
-        "https://openalex.org/W2154783288",
-        "https://openalex.org/W2750970694",
-        "https://openalex.org/W2995434193",
-        "https://openalex.org/W3022324199",
-        "https://openalex.org/W3185708365"
-      ],
-      "related_works": [
-        "https://openalex.org/W1987595873",
-        "https://openalex.org/W2073861986",
-        "https://openalex.org/W1969483030",
-        "https://openalex.org/W1981349632",
-        "https://openalex.org/W1563089998",
-        "https://openalex.org/W2377726514",
-        "https://openalex.org/W2392568525",
-        "https://openalex.org/W2377502969",
-        "https://openalex.org/W1988424634",
-        "https://openalex.org/W2048669985"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2028260604",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W2023467957",
       "doi": "https://doi.org/10.1016/s1251-8050(99)80247-x",
       "title": "L'Ammonitico Rosso (formation Zaress) de la dorsale tunisienne",
@@ -41421,13 +41371,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8738,
+      "fwci": 0.8695,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68772513,
+        "value": 0.6849277,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -41693,11 +41643,10 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 13,
+      "referenced_works_count": 11,
       "referenced_works": [
         "https://openalex.org/W564470252",
         "https://openalex.org/W1423797277",
-        "https://openalex.org/W1949193441",
         "https://openalex.org/W2035669545",
         "https://openalex.org/W2043826444",
         "https://openalex.org/W2056060833",
@@ -41705,9 +41654,8 @@
         "https://openalex.org/W2161457878",
         "https://openalex.org/W2751535284",
         "https://openalex.org/W2918925344",
-        "https://openalex.org/W6720427893",
-        "https://openalex.org/W6726430015",
-        "https://openalex.org/W6948677807"
+        "https://openalex.org/W6948677807",
+        "https://openalex.org/W7067296822"
       ],
       "related_works": [
         "https://openalex.org/W2056060833",
@@ -41748,7 +41696,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -42810,6 +42758,483 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
+      "id": "https://openalex.org/W2083588700",
+      "doi": "https://doi.org/10.1016/s1251-8050(99)80020-2",
+      "title": "Durangites, Protacanthodiscus (Ammonitina) et formes voisines du Tithonien supérieur — Berriasien dans la Téthys méditerranéenne (SE France, Espagne, Algérie et Tunisie)",
+      "display_name": "Durangites, Protacanthodiscus (Ammonitina) et formes voisines du Tithonien supérieur — Berriasien dans la Téthys méditerranéenne (SE France, Espagne, Algérie et Tunisie)",
+      "alternate_titles": [],
+      "publication_year": 1998,
+      "publication_date": "1998-09-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W2083588700",
+        "doi": "https://doi.org/10.1016/s1251-8050(99)80020-2",
+        "mag": "2083588700"
+      },
+      "language": "fr",
+      "primary_location": {
+        "id": "doi:10.1016/s1251-8050(99)80020-2",
+        "doi": "https://doi.org/10.1016/s1251-8050(99)80020-2",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/s1251-8050(99)80020-2",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306506706",
+          "display_name": "Comptes Rendus de l Académie des Sciences - Series IIA - Earth and Planetary Science",
+          "issn_l": "1251-8050",
+          "issn": [
+            "1251-8050",
+            "1778-4107"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2083588700"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5084630459",
+            "display_name": "Raymond Énay",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I100532134",
+              "display_name": "Lyon 1 Université",
+              "ror": "https://ror.org/029brtt94",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I100532134",
+                "https://openalex.org/I203339264"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Raymond Enay",
+          "raw_affiliation_strings": [
+            "UFR des sciences de la Terre, université Claude-Bernard-Lyon-1, 27-43, bd du 11-Novembre 1918, 69622 Villeurbanne cedex, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UFR des sciences de la Terre, université Claude-Bernard-Lyon-1, 27-43, bd du 11-Novembre 1918, 69622 Villeurbanne cedex, France",
+              "institution_ids": [
+                "https://openalex.org/I100532134"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5113097444",
+            "display_name": "Mabrouk Boughdiri",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0535-214X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0535-214X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I83259278",
+              "display_name": "Manouba University",
+              "ror": "https://ror.org/0503ejf32",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I83259278"
+              ]
+            }
+          ],
+          "countries": [
+            "TN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mabrouk Boughdiri",
+          "raw_affiliation_strings": [
+            "Département de géographie, faculté des lettres de Mannouba, 2063 La Mannouba, Tunisie"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Département de géographie, faculté des lettres de Mannouba, 2063 La Mannouba, Tunisie",
+              "institution_ids": [
+                "https://openalex.org/I83259278"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5074906714",
+            "display_name": "Gérard Le Hégarat",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I100532134",
+              "display_name": "Lyon 1 Université",
+              "ror": "https://ror.org/029brtt94",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I100532134",
+                "https://openalex.org/I203339264"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Gérard Le Hégarat",
+          "raw_affiliation_strings": [
+            "UFR des sciences de la Terre, université Claude-Bernard-Lyon-1, 27-43, bd du 11-Novembre 1918, 69622 Villeurbanne cedex, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UFR des sciences de la Terre, université Claude-Bernard-Lyon-1, 27-43, bd du 11-Novembre 1918, 69622 Villeurbanne cedex, France",
+              "institution_ids": [
+                "https://openalex.org/I100532134"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0.6507,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 17,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.62870221,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 81,
+        "max": 82
+      },
+      "biblio": {
+        "volume": "327",
+        "issue": "6",
+        "first_page": "425",
+        "last_page": "430"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "score": 0.9897000193595886,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.9897000193595886,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10955",
+          "display_name": "Paleontology and Evolutionary Biology",
+          "score": 0.004600000102072954,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11354",
+          "display_name": "Evolution and Paleontology Studies",
+          "score": 0.0026000000070780516,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/ammonitina",
+          "display_name": "Ammonitina",
+          "score": 0.9409999847412109
+        },
+        {
+          "id": "https://openalex.org/keywords/tithonian",
+          "display_name": "Tithonian",
+          "score": 0.656000018119812
+        },
+        {
+          "id": "https://openalex.org/keywords/berriasian",
+          "display_name": "Berriasian",
+          "score": 0.9660000205039978
+        },
+        {
+          "id": "https://openalex.org/keywords/ammonite-biostratigraphy",
+          "display_name": "ammonite biostratigraphy",
+          "score": 0.8090000152587891
+        },
+        {
+          "id": "https://openalex.org/keywords/microconchs",
+          "display_name": "microconchs",
+          "score": 0.699999988079071
+        },
+        {
+          "id": "https://openalex.org/keywords/macroconch",
+          "display_name": "macroconch",
+          "score": 0.9959999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/tethys-ocean",
+          "display_name": "Tethys",
+          "score": 0.5550000071525574
+        },
+        {
+          "id": "https://openalex.org/keywords/mesozoic-cephalopods",
+          "display_name": "Mesozoic cephalopods",
+          "score": 0.5849999785423279
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C17744445",
+          "wikidata": "https://www.wikidata.org/wiki/Q36442",
+          "display_name": "Political science",
+          "level": 0,
+          "score": 0.45860299468040466
+        },
+        {
+          "id": "https://openalex.org/C15708023",
+          "wikidata": "https://www.wikidata.org/wiki/Q80083",
+          "display_name": "Humanities",
+          "level": 1,
+          "score": 0.3293951153755188
+        },
+        {
+          "id": "https://openalex.org/C142362112",
+          "wikidata": "https://www.wikidata.org/wiki/Q735",
+          "display_name": "Art",
+          "level": 0,
+          "score": 0.21702036261558533
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/s1251-8050(99)80020-2",
+          "doi": "https://doi.org/10.1016/s1251-8050(99)80020-2",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/s1251-8050(99)80020-2",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306506706",
+            "display_name": "Comptes Rendus de l Académie des Sciences - Series IIA - Earth and Planetary Science",
+            "issn_l": "1251-8050",
+            "issn": [
+              "1251-8050",
+              "1778-4107"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "norway-1"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 8,
+      "referenced_works": [
+        "https://openalex.org/W641388318",
+        "https://openalex.org/W1543245081",
+        "https://openalex.org/W1805151950",
+        "https://openalex.org/W2017642047",
+        "https://openalex.org/W2022629927",
+        "https://openalex.org/W2058741710",
+        "https://openalex.org/W3157508501",
+        "https://openalex.org/W7067296822"
+      ],
+      "related_works": [
+        "https://openalex.org/W1805151950",
+        "https://openalex.org/W2269430849",
+        "https://openalex.org/W2059373649",
+        "https://openalex.org/W2069854206",
+        "https://openalex.org/W6922334644",
+        "https://openalex.org/W1986362233",
+        "https://openalex.org/W2494716677",
+        "https://openalex.org/W1974849890",
+        "https://openalex.org/W1970940754",
+        "https://openalex.org/W2563777222"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2083588700",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-03T09:09:56.398399",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W2048964144",
       "doi": "https://doi.org/10.1016/j.geobios.2009.01.001",
       "title": "Les Gregoryceras (Ammonitina) de l’Oxfordien moyen terminal et supérieur téthysien : révision systématique, biostratigraphie et évolution",
@@ -43088,7 +43513,7 @@
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61210454,
+        "value": 0.61159553,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -43334,7 +43759,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 36,
+      "referenced_works_count": 32,
       "referenced_works": [
         "https://openalex.org/W120652480",
         "https://openalex.org/W207745322",
@@ -43364,10 +43789,6 @@
         "https://openalex.org/W3033005535",
         "https://openalex.org/W3148993456",
         "https://openalex.org/W3215035079",
-        "https://openalex.org/W6629940227",
-        "https://openalex.org/W6724880280",
-        "https://openalex.org/W6749524653",
-        "https://openalex.org/W6786574147",
         "https://openalex.org/W6929790523",
         "https://openalex.org/W6948677807",
         "https://openalex.org/W7056359380",
@@ -43412,7 +43833,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -43985,483 +44406,6 @@
       ],
       "updated_date": "2026-11-27T09:11:17.138145",
       "created_date": "2020-04-24T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2083588700",
-      "doi": "https://doi.org/10.1016/s1251-8050(99)80020-2",
-      "title": "Durangites, Protacanthodiscus (Ammonitina) et formes voisines du Tithonien supérieur — Berriasien dans la Téthys méditerranéenne (SE France, Espagne, Algérie et Tunisie)",
-      "display_name": "Durangites, Protacanthodiscus (Ammonitina) et formes voisines du Tithonien supérieur — Berriasien dans la Téthys méditerranéenne (SE France, Espagne, Algérie et Tunisie)",
-      "alternate_titles": [],
-      "publication_year": 1998,
-      "publication_date": "1998-09-01",
-      "publication_date_precision": "month",
-      "ids": {
-        "openalex": "https://openalex.org/W2083588700",
-        "doi": "https://doi.org/10.1016/s1251-8050(99)80020-2",
-        "mag": "2083588700"
-      },
-      "language": "fr",
-      "primary_location": {
-        "id": "doi:10.1016/s1251-8050(99)80020-2",
-        "doi": "https://doi.org/10.1016/s1251-8050(99)80020-2",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/s1251-8050(99)80020-2",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306506706",
-          "display_name": "Comptes Rendus de l Académie des Sciences - Series IIA - Earth and Planetary Science",
-          "issn_l": "1251-8050",
-          "issn": [
-            "1251-8050",
-            "1778-4107"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "norway-1"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2083588700"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5084630459",
-            "display_name": "Raymond Énay",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I100532134",
-              "display_name": "Lyon 1 Université",
-              "ror": "https://ror.org/029brtt94",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I100532134",
-                "https://openalex.org/I203339264"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Raymond Enay",
-          "raw_affiliation_strings": [
-            "UFR des sciences de la Terre, université Claude-Bernard-Lyon-1, 27-43, bd du 11-Novembre 1918, 69622 Villeurbanne cedex, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "UFR des sciences de la Terre, université Claude-Bernard-Lyon-1, 27-43, bd du 11-Novembre 1918, 69622 Villeurbanne cedex, France",
-              "institution_ids": [
-                "https://openalex.org/I100532134"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5113097444",
-            "display_name": "Mabrouk Boughdiri",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-0535-214X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-0535-214X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I83259278",
-              "display_name": "Manouba University",
-              "ror": "https://ror.org/0503ejf32",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I83259278"
-              ]
-            }
-          ],
-          "countries": [
-            "TN"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mabrouk Boughdiri",
-          "raw_affiliation_strings": [
-            "Département de géographie, faculté des lettres de Mannouba, 2063 La Mannouba, Tunisie"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Département de géographie, faculté des lettres de Mannouba, 2063 La Mannouba, Tunisie",
-              "institution_ids": [
-                "https://openalex.org/I83259278"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5074906714",
-            "display_name": "Gérard Le Hégarat",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I100532134",
-              "display_name": "Lyon 1 Université",
-              "ror": "https://ror.org/029brtt94",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I100532134",
-                "https://openalex.org/I203339264"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Gérard Le Hégarat",
-          "raw_affiliation_strings": [
-            "UFR des sciences de la Terre, université Claude-Bernard-Lyon-1, 27-43, bd du 11-Novembre 1918, 69622 Villeurbanne cedex, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "UFR des sciences de la Terre, université Claude-Bernard-Lyon-1, 27-43, bd du 11-Novembre 1918, 69622 Villeurbanne cedex, France",
-              "institution_ids": [
-                "https://openalex.org/I100532134"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 2,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 0.6527,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 16,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.62927092,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 80,
-        "max": 81
-      },
-      "biblio": {
-        "volume": "327",
-        "issue": "6",
-        "first_page": "425",
-        "last_page": "430"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10109",
-        "display_name": "Paleontology and Stratigraphy of Fossils",
-        "score": 0.9897000193595886,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1911",
-          "display_name": "Paleontology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.9897000193595886,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10955",
-          "display_name": "Paleontology and Evolutionary Biology",
-          "score": 0.004600000102072954,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11354",
-          "display_name": "Evolution and Paleontology Studies",
-          "score": 0.0026000000070780516,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/ammonitina",
-          "display_name": "Ammonitina",
-          "score": 0.9409999847412109
-        },
-        {
-          "id": "https://openalex.org/keywords/tithonian",
-          "display_name": "Tithonian",
-          "score": 0.656000018119812
-        },
-        {
-          "id": "https://openalex.org/keywords/berriasian",
-          "display_name": "Berriasian",
-          "score": 0.9660000205039978
-        },
-        {
-          "id": "https://openalex.org/keywords/ammonite-biostratigraphy",
-          "display_name": "ammonite biostratigraphy",
-          "score": 0.8090000152587891
-        },
-        {
-          "id": "https://openalex.org/keywords/microconchs",
-          "display_name": "microconchs",
-          "score": 0.699999988079071
-        },
-        {
-          "id": "https://openalex.org/keywords/macroconch",
-          "display_name": "macroconch",
-          "score": 0.9959999918937683
-        },
-        {
-          "id": "https://openalex.org/keywords/tethys-ocean",
-          "display_name": "Tethys",
-          "score": 0.5550000071525574
-        },
-        {
-          "id": "https://openalex.org/keywords/mesozoic-cephalopods",
-          "display_name": "Mesozoic cephalopods",
-          "score": 0.5849999785423279
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C17744445",
-          "wikidata": "https://www.wikidata.org/wiki/Q36442",
-          "display_name": "Political science",
-          "level": 0,
-          "score": 0.45860299468040466
-        },
-        {
-          "id": "https://openalex.org/C15708023",
-          "wikidata": "https://www.wikidata.org/wiki/Q80083",
-          "display_name": "Humanities",
-          "level": 1,
-          "score": 0.3293951153755188
-        },
-        {
-          "id": "https://openalex.org/C142362112",
-          "wikidata": "https://www.wikidata.org/wiki/Q735",
-          "display_name": "Art",
-          "level": 0,
-          "score": 0.21702036261558533
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1016/s1251-8050(99)80020-2",
-          "doi": "https://doi.org/10.1016/s1251-8050(99)80020-2",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/s1251-8050(99)80020-2",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306506706",
-            "display_name": "Comptes Rendus de l Académie des Sciences - Series IIA - Earth and Planetary Science",
-            "issn_l": "1251-8050",
-            "issn": [
-              "1251-8050",
-              "1778-4107"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "cwts-core",
-              "norway-1"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 8,
-      "referenced_works": [
-        "https://openalex.org/W641388318",
-        "https://openalex.org/W1543245081",
-        "https://openalex.org/W1805151950",
-        "https://openalex.org/W1949193441",
-        "https://openalex.org/W2017642047",
-        "https://openalex.org/W2022629927",
-        "https://openalex.org/W2058741710",
-        "https://openalex.org/W3157508501"
-      ],
-      "related_works": [
-        "https://openalex.org/W1805151950",
-        "https://openalex.org/W2269430849",
-        "https://openalex.org/W2059373649",
-        "https://openalex.org/W2069854206",
-        "https://openalex.org/W6922334644",
-        "https://openalex.org/W1986362233",
-        "https://openalex.org/W2494716677",
-        "https://openalex.org/W1974849890",
-        "https://openalex.org/W1970940754",
-        "https://openalex.org/W2563777222"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2083588700",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2016-06-24T00:00:00"
     },
     {
       "id": "https://openalex.org/W40211962",
@@ -45163,11 +45107,11 @@
         "https://openalex.org/W2499392562",
         "https://openalex.org/W2593988451",
         "https://openalex.org/W2603528832",
+        "https://openalex.org/W2738626587",
         "https://openalex.org/W2759227314",
         "https://openalex.org/W2795718478",
         "https://openalex.org/W2909323391",
         "https://openalex.org/W4210940752",
-        "https://openalex.org/W6608634479",
         "https://openalex.org/W6912135904"
       ],
       "related_works": [
@@ -45214,7 +45158,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -46766,13 +46710,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 0.3101,
+      "fwci": 0.3089,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.46055276,
+        "value": 0.45894207,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -47090,7 +47034,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 28,
+      "referenced_works_count": 26,
       "referenced_works": [
         "https://openalex.org/W635144327",
         "https://openalex.org/W1581942403",
@@ -47113,8 +47057,6 @@
         "https://openalex.org/W3048144762",
         "https://openalex.org/W3153888663",
         "https://openalex.org/W3210784248",
-        "https://openalex.org/W6720427893",
-        "https://openalex.org/W6723728205",
         "https://openalex.org/W6893469121",
         "https://openalex.org/W6966764055",
         "https://openalex.org/W7049125761",
@@ -47157,7 +47099,506 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2048669985",
+      "doi": "https://doi.org/10.1016/s1251-8050(00)01453-1",
+      "title": "The Earliest Jurassic psiloceratids in the Eastern Tethyan Himalaya, South Tibet",
+      "display_name": "The Earliest Jurassic psiloceratids in the Eastern Tethyan Himalaya, South Tibet",
+      "alternate_titles": [],
+      "publication_year": 2000,
+      "publication_date": "2000-11-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W2048669985",
+        "doi": "https://doi.org/10.1016/s1251-8050(00)01453-1",
+        "mag": "2048669985"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/s1251-8050(00)01453-1",
+        "doi": "https://doi.org/10.1016/s1251-8050(00)01453-1",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/s1251-8050(00)01453-1",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306506706",
+          "display_name": "Comptes Rendus de l Académie des Sciences - Series IIA - Earth and Planetary Science",
+          "issn_l": "1251-8050",
+          "issn": [
+            "1251-8050",
+            "1778-4107"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2048669985"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5108387603",
+            "display_name": "Jiarun Yin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7185-0203",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7185-0203"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I3124059619",
+              "display_name": "China University of Geosciences",
+              "ror": "https://ror.org/04gcegc37",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3124059619"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I3125743391",
+              "display_name": "China University of Geosciences (Beijing)",
+              "ror": "https://ror.org/04q6c7p66",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3125743391"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jiarun Yin",
+          "raw_affiliation_strings": [
+            "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, People's Republic of China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, People's Republic of China",
+              "institution_ids": [
+                "https://openalex.org/I3124059619",
+                "https://openalex.org/I3125743391"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5084630459",
+            "display_name": "Raymond Énay",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I100532134",
+              "display_name": "Lyon 1 Université",
+              "ror": "https://ror.org/029brtt94",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I100532134",
+                "https://openalex.org/I203339264"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Raymond Enay",
+          "raw_affiliation_strings": [
+            "UFR des sciences de la Terre, université Claude-Bernard–Lyon-1, 27–43, bd du 11-Novembre-1918, 69622 Villeurbanne cedex, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UFR des sciences de la Terre, université Claude-Bernard–Lyon-1, 27–43, bd du 11-Novembre-1918, 69622 Villeurbanne cedex, France",
+              "institution_ids": [
+                "https://openalex.org/I100532134"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 3,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5084630459"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I100532134"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0.3089,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 13,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.45894207,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 79,
+        "max": 80
+      },
+      "biblio": {
+        "volume": "331",
+        "issue": "9",
+        "first_page": "601",
+        "last_page": "608"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "score": 0.9951000213623047,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.9951000213623047,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10955",
+          "display_name": "Paleontology and Evolutionary Biology",
+          "score": 0.0034000000450760126,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11354",
+          "display_name": "Evolution and Paleontology Studies",
+          "score": 0.00039999998989515007,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/jurassic-ammonites",
+          "display_name": "Jurassic ammonites",
+          "score": 0.8579999804496765
+        },
+        {
+          "id": "https://openalex.org/keywords/hettangian",
+          "display_name": "Hettangian",
+          "score": 0.9509999752044678
+        },
+        {
+          "id": "https://openalex.org/keywords/rhaetian",
+          "display_name": "Rhaetian",
+          "score": 0.8610000014305115
+        },
+        {
+          "id": "https://openalex.org/keywords/triassic-jurassic-boundary",
+          "display_name": "Triassic-Jurassic boundary",
+          "score": 0.9319999814033508
+        },
+        {
+          "id": "https://openalex.org/keywords/ammonite-biostratigraphy",
+          "display_name": "ammonite biostratigraphy",
+          "score": 0.7910000085830688
+        },
+        {
+          "id": "https://openalex.org/keywords/south-tibet",
+          "display_name": "South Tibet",
+          "score": 0.7429999709129333
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C2779032034",
+          "wikidata": "https://www.wikidata.org/wiki/Q279181",
+          "display_name": "Ammonite",
+          "level": 3,
+          "score": 0.8179984092712402
+        },
+        {
+          "id": "https://openalex.org/C150117547",
+          "wikidata": "https://www.wikidata.org/wiki/Q188230",
+          "display_name": "Ecological succession",
+          "level": 2,
+          "score": 0.6013702154159546
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.5586162209510803
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.5499231815338135
+        },
+        {
+          "id": "https://openalex.org/C2777060099",
+          "wikidata": "https://www.wikidata.org/wiki/Q134091",
+          "display_name": "Trias",
+          "level": 5,
+          "score": 0.4948968291282654
+        },
+        {
+          "id": "https://openalex.org/C2777029203",
+          "wikidata": "https://www.wikidata.org/wiki/Q228002",
+          "display_name": "Ammonoidea",
+          "level": 4,
+          "score": 0.43716496229171753
+        },
+        {
+          "id": "https://openalex.org/C202783661",
+          "wikidata": "https://www.wikidata.org/wiki/Q83222",
+          "display_name": "Mesozoic",
+          "level": 3,
+          "score": 0.40516072511672974
+        },
+        {
+          "id": "https://openalex.org/C86803240",
+          "wikidata": "https://www.wikidata.org/wiki/Q420",
+          "display_name": "Biology",
+          "level": 0,
+          "score": 0.33972322940826416
+        },
+        {
+          "id": "https://openalex.org/C167570900",
+          "wikidata": "https://www.wikidata.org/wiki/Q101313",
+          "display_name": "Phanerozoic",
+          "level": 4,
+          "score": 0.18012115359306335
+        },
+        {
+          "id": "https://openalex.org/C18903297",
+          "wikidata": "https://www.wikidata.org/wiki/Q7150",
+          "display_name": "Ecology",
+          "level": 1,
+          "score": 0.1260838806629181
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.10332444310188293
+        },
+        {
+          "id": "https://openalex.org/C12294951",
+          "wikidata": "https://www.wikidata.org/wiki/Q44626",
+          "display_name": "Cretaceous",
+          "level": 2,
+          "score": 0.09299644827842712
+        },
+        {
+          "id": "https://openalex.org/C73707237",
+          "wikidata": "https://www.wikidata.org/wiki/Q102416",
+          "display_name": "Cenozoic",
+          "level": 3,
+          "score": 0.058506160974502563
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/s1251-8050(00)01453-1",
+          "doi": "https://doi.org/10.1016/s1251-8050(00)01453-1",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/s1251-8050(00)01453-1",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306506706",
+            "display_name": "Comptes Rendus de l Académie des Sciences - Series IIA - Earth and Planetary Science",
+            "issn_l": "1251-8050",
+            "issn": [
+              "1251-8050",
+              "1778-4107"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "norway-1"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 13,
+      "referenced_works": [
+        "https://openalex.org/W564753320",
+        "https://openalex.org/W1972631340",
+        "https://openalex.org/W2006600342",
+        "https://openalex.org/W2028260604",
+        "https://openalex.org/W2091706554",
+        "https://openalex.org/W2154783288",
+        "https://openalex.org/W2518432352",
+        "https://openalex.org/W2605941204",
+        "https://openalex.org/W2792168856",
+        "https://openalex.org/W2909005005",
+        "https://openalex.org/W2909160706",
+        "https://openalex.org/W3022324199",
+        "https://openalex.org/W3173011640"
+      ],
+      "related_works": [
+        "https://openalex.org/W2392568525",
+        "https://openalex.org/W1969483030",
+        "https://openalex.org/W2070238748",
+        "https://openalex.org/W2909172604",
+        "https://openalex.org/W2484329914",
+        "https://openalex.org/W1975799571",
+        "https://openalex.org/W2048602385",
+        "https://openalex.org/W3119550156",
+        "https://openalex.org/W2003980483",
+        "https://openalex.org/W2006600342"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2048669985",
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -48431,13 +48872,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6527,
+      "fwci": 0.6507,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62927092,
+        "value": 0.62870221,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -48663,14 +49104,12 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 6,
+      "referenced_works_count": 4,
       "referenced_works": [
         "https://openalex.org/W564470252",
         "https://openalex.org/W2056060833",
         "https://openalex.org/W2161457878",
-        "https://openalex.org/W2471807674",
-        "https://openalex.org/W2751535284",
-        "https://openalex.org/W6725853340"
+        "https://openalex.org/W2751535284"
       ],
       "related_works": [
         "https://openalex.org/W2061025885",
@@ -48708,506 +49147,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2048669985",
-      "doi": "https://doi.org/10.1016/s1251-8050(00)01453-1",
-      "title": "The Earliest Jurassic psiloceratids in the Eastern Tethyan Himalaya, South Tibet",
-      "display_name": "The Earliest Jurassic psiloceratids in the Eastern Tethyan Himalaya, South Tibet",
-      "alternate_titles": [],
-      "publication_year": 2000,
-      "publication_date": "2000-11-01",
-      "publication_date_precision": "month",
-      "ids": {
-        "openalex": "https://openalex.org/W2048669985",
-        "doi": "https://doi.org/10.1016/s1251-8050(00)01453-1",
-        "mag": "2048669985"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/s1251-8050(00)01453-1",
-        "doi": "https://doi.org/10.1016/s1251-8050(00)01453-1",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/s1251-8050(00)01453-1",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306506706",
-          "display_name": "Comptes Rendus de l Académie des Sciences - Series IIA - Earth and Planetary Science",
-          "issn_l": "1251-8050",
-          "issn": [
-            "1251-8050",
-            "1778-4107"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "norway-1"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2048669985"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5108387603",
-            "display_name": "Jiarun Yin",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-7185-0203",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-7185-0203"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I3124059619",
-              "display_name": "China University of Geosciences",
-              "ror": "https://ror.org/04gcegc37",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3124059619"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I3125743391",
-              "display_name": "China University of Geosciences (Beijing)",
-              "ror": "https://ror.org/04q6c7p66",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3125743391"
-              ]
-            }
-          ],
-          "countries": [
-            "CN"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Jiarun Yin",
-          "raw_affiliation_strings": [
-            "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, People's Republic of China"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, People's Republic of China",
-              "institution_ids": [
-                "https://openalex.org/I3124059619",
-                "https://openalex.org/I3125743391"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5084630459",
-            "display_name": "Raymond Énay",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I100532134",
-              "display_name": "Lyon 1 Université",
-              "ror": "https://ror.org/029brtt94",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I100532134",
-                "https://openalex.org/I203339264"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Raymond Enay",
-          "raw_affiliation_strings": [
-            "UFR des sciences de la Terre, université Claude-Bernard–Lyon-1, 27–43, bd du 11-Novembre-1918, 69622 Villeurbanne cedex, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "UFR des sciences de la Terre, université Claude-Bernard–Lyon-1, 27–43, bd du 11-Novembre-1918, 69622 Villeurbanne cedex, France",
-              "institution_ids": [
-                "https://openalex.org/I100532134"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 3,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5084630459"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I100532134"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 0.3101,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 12,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.46055276,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 78,
-        "max": 79
-      },
-      "biblio": {
-        "volume": "331",
-        "issue": "9",
-        "first_page": "601",
-        "last_page": "608"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10109",
-        "display_name": "Paleontology and Stratigraphy of Fossils",
-        "score": 0.9951000213623047,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1911",
-          "display_name": "Paleontology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.9951000213623047,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10955",
-          "display_name": "Paleontology and Evolutionary Biology",
-          "score": 0.0034000000450760126,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11354",
-          "display_name": "Evolution and Paleontology Studies",
-          "score": 0.00039999998989515007,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/jurassic-ammonites",
-          "display_name": "Jurassic ammonites",
-          "score": 0.8579999804496765
-        },
-        {
-          "id": "https://openalex.org/keywords/hettangian",
-          "display_name": "Hettangian",
-          "score": 0.9509999752044678
-        },
-        {
-          "id": "https://openalex.org/keywords/rhaetian",
-          "display_name": "Rhaetian",
-          "score": 0.8610000014305115
-        },
-        {
-          "id": "https://openalex.org/keywords/triassic-jurassic-boundary",
-          "display_name": "Triassic-Jurassic boundary",
-          "score": 0.9319999814033508
-        },
-        {
-          "id": "https://openalex.org/keywords/ammonite-biostratigraphy",
-          "display_name": "ammonite biostratigraphy",
-          "score": 0.7910000085830688
-        },
-        {
-          "id": "https://openalex.org/keywords/south-tibet",
-          "display_name": "South Tibet",
-          "score": 0.7429999709129333
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C2779032034",
-          "wikidata": "https://www.wikidata.org/wiki/Q279181",
-          "display_name": "Ammonite",
-          "level": 3,
-          "score": 0.8179984092712402
-        },
-        {
-          "id": "https://openalex.org/C150117547",
-          "wikidata": "https://www.wikidata.org/wiki/Q188230",
-          "display_name": "Ecological succession",
-          "level": 2,
-          "score": 0.6013702154159546
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.5586162209510803
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.5499231815338135
-        },
-        {
-          "id": "https://openalex.org/C2777060099",
-          "wikidata": "https://www.wikidata.org/wiki/Q134091",
-          "display_name": "Trias",
-          "level": 5,
-          "score": 0.4948968291282654
-        },
-        {
-          "id": "https://openalex.org/C2777029203",
-          "wikidata": "https://www.wikidata.org/wiki/Q228002",
-          "display_name": "Ammonoidea",
-          "level": 4,
-          "score": 0.43716496229171753
-        },
-        {
-          "id": "https://openalex.org/C202783661",
-          "wikidata": "https://www.wikidata.org/wiki/Q83222",
-          "display_name": "Mesozoic",
-          "level": 3,
-          "score": 0.40516072511672974
-        },
-        {
-          "id": "https://openalex.org/C86803240",
-          "wikidata": "https://www.wikidata.org/wiki/Q420",
-          "display_name": "Biology",
-          "level": 0,
-          "score": 0.33972322940826416
-        },
-        {
-          "id": "https://openalex.org/C167570900",
-          "wikidata": "https://www.wikidata.org/wiki/Q101313",
-          "display_name": "Phanerozoic",
-          "level": 4,
-          "score": 0.18012115359306335
-        },
-        {
-          "id": "https://openalex.org/C18903297",
-          "wikidata": "https://www.wikidata.org/wiki/Q7150",
-          "display_name": "Ecology",
-          "level": 1,
-          "score": 0.1260838806629181
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.10332444310188293
-        },
-        {
-          "id": "https://openalex.org/C12294951",
-          "wikidata": "https://www.wikidata.org/wiki/Q44626",
-          "display_name": "Cretaceous",
-          "level": 2,
-          "score": 0.09299644827842712
-        },
-        {
-          "id": "https://openalex.org/C73707237",
-          "wikidata": "https://www.wikidata.org/wiki/Q102416",
-          "display_name": "Cenozoic",
-          "level": 3,
-          "score": 0.058506160974502563
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1016/s1251-8050(00)01453-1",
-          "doi": "https://doi.org/10.1016/s1251-8050(00)01453-1",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/s1251-8050(00)01453-1",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306506706",
-            "display_name": "Comptes Rendus de l Académie des Sciences - Series IIA - Earth and Planetary Science",
-            "issn_l": "1251-8050",
-            "issn": [
-              "1251-8050",
-              "1778-4107"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "cwts-core",
-              "norway-1"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 13,
-      "referenced_works": [
-        "https://openalex.org/W564753320",
-        "https://openalex.org/W1972631340",
-        "https://openalex.org/W2006600342",
-        "https://openalex.org/W2028260604",
-        "https://openalex.org/W2091706554",
-        "https://openalex.org/W2154783288",
-        "https://openalex.org/W2518432352",
-        "https://openalex.org/W2605941204",
-        "https://openalex.org/W2792168856",
-        "https://openalex.org/W2909005005",
-        "https://openalex.org/W2909160706",
-        "https://openalex.org/W3022324199",
-        "https://openalex.org/W3173011640"
-      ],
-      "related_works": [
-        "https://openalex.org/W2392568525",
-        "https://openalex.org/W1969483030",
-        "https://openalex.org/W2070238748",
-        "https://openalex.org/W2909172604",
-        "https://openalex.org/W2484329914",
-        "https://openalex.org/W1975799571",
-        "https://openalex.org/W2048602385",
-        "https://openalex.org/W3119550156",
-        "https://openalex.org/W2003980483",
-        "https://openalex.org/W2006600342"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2048669985",
-      "counts_by_year": [
-        {
-          "year": 2025,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -49849,13 +49789,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3974,
+      "fwci": 0.3965,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.51600106,
+        "value": 0.51508735,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -50092,9 +50032,8 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 18,
+      "referenced_works_count": 17,
       "referenced_works": [
-        "https://openalex.org/W204488468",
         "https://openalex.org/W605771189",
         "https://openalex.org/W630524888",
         "https://openalex.org/W1543245081",
@@ -50592,7 +50531,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -54149,13 +54088,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1606,
+      "fwci": 0.1611,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.35395538,
+        "value": 0.35319005,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -54547,9 +54486,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 1,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -54566,7 +54505,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 96,
+      "referenced_works_count": 93,
       "referenced_works": [
         "https://openalex.org/W1114211",
         "https://openalex.org/W58707520",
@@ -54657,13 +54596,10 @@
         "https://openalex.org/W4230120130",
         "https://openalex.org/W4237311343",
         "https://openalex.org/W4248215863",
-        "https://openalex.org/W6635232110",
-        "https://openalex.org/W6678618728",
-        "https://openalex.org/W6723525499",
-        "https://openalex.org/W6727437914",
         "https://openalex.org/W6893286304",
         "https://openalex.org/W6910976151",
-        "https://openalex.org/W7006227144"
+        "https://openalex.org/W7006227144",
+        "https://openalex.org/W7167724021"
       ],
       "related_works": [
         "https://openalex.org/W4319449612",
@@ -55191,7 +55127,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -56300,13 +56236,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 1.1921,
+      "fwci": 1.1895,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75852949,
+        "value": 0.75807305,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -56593,16 +56529,13 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 9,
+      "referenced_works_count": 6,
       "referenced_works": [
         "https://openalex.org/W645458160",
         "https://openalex.org/W2163099137",
         "https://openalex.org/W2725561985",
         "https://openalex.org/W2990797700",
         "https://openalex.org/W3153888663",
-        "https://openalex.org/W6619279801",
-        "https://openalex.org/W6743872464",
-        "https://openalex.org/W6825806390",
         "https://openalex.org/W7209417743"
       ],
       "related_works": [
@@ -56627,7 +56560,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -60938,12 +60871,24 @@
           "contributor_roles": [],
           "raw_author_name": "Énay, Raymond",
           "raw_affiliation_strings": [
-            "Université Claude Bernard-Lyon 1 , Département des Sciences de la Terre , Bâtiment Géode , 2 rue Raphaël Dubois , F-69622 Villeurbanne , France,"
+            "Université Claude Bernard-Lyon 1 , Département des Sciences de la Terre , Bâtiment Géode , 2 rue Raphaël Dubois , F-69622 Villeurbanne , France,",
+            ", Département des Sciences de la Terre, Bâtiment Géode, 2 rue Raphaël Dubois, F-69622 Villeurbanne, France,",
+            "Université Claude Bernard-Lyon"
           ],
           "raw_orcid": null,
           "affiliations": [
             {
               "raw_affiliation_string": "Université Claude Bernard-Lyon 1 , Département des Sciences de la Terre , Bâtiment Géode , 2 rue Raphaël Dubois , F-69622 Villeurbanne , France,",
+              "institution_ids": [
+                "https://openalex.org/I100532134"
+              ]
+            },
+            {
+              "raw_affiliation_string": ", Département des Sciences de la Terre, Bâtiment Géode, 2 rue Raphaël Dubois, F-69622 Villeurbanne, France,",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "Université Claude Bernard-Lyon",
               "institution_ids": [
                 "https://openalex.org/I100532134"
               ]
@@ -60979,12 +60924,12 @@
           "contributor_roles": [],
           "raw_author_name": "Howarth, Michael K.",
           "raw_affiliation_strings": [
-            "Department of Earth Sciences , The Natural History Museum , Cromwell Road , London SW7 5BD , England,"
+            "Department of Earth Sciences, The Natural History Museum, Cromwell Road, London SW7 5BD, England,"
           ],
           "raw_orcid": null,
           "affiliations": [
             {
-              "raw_affiliation_string": "Department of Earth Sciences , The Natural History Museum , Cromwell Road , London SW7 5BD , England,",
+              "raw_affiliation_string": "Department of Earth Sciences, The Natural History Museum, Cromwell Road, London SW7 5BD, England,",
               "institution_ids": [
                 "https://openalex.org/I1336856363"
               ]
@@ -60999,13 +60944,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.2869,
+      "fwci": 0.2881,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.41330998,
+        "value": 0.41320865,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -61504,7 +61449,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2017-04-07T00:00:00"
     },
     {
@@ -62694,7 +62639,7 @@
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.41440031,
+        "value": 0.41332027,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -62908,9 +62853,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.4390000104904175,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "score": 0.4390000104904175
         }
       ],
       "study_designs": [],
@@ -62921,7 +62866,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 13,
+      "referenced_works_count": 11,
       "referenced_works": [
         "https://openalex.org/W95989096",
         "https://openalex.org/W1968584894",
@@ -62933,9 +62878,7 @@
         "https://openalex.org/W2051375008",
         "https://openalex.org/W2094937650",
         "https://openalex.org/W2274672222",
-        "https://openalex.org/W2466727909",
-        "https://openalex.org/W2600930298",
-        "https://openalex.org/W6728046567"
+        "https://openalex.org/W2600930298"
       ],
       "related_works": [
         "https://openalex.org/W2051375008",
@@ -62961,7 +62904,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -66015,9 +65958,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -67616,9 +67559,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.4399999976158142,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
@@ -75714,9 +75657,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.685699999332428,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],

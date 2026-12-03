@@ -1008,8 +1008,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.53329998254776
+          "score": 0.53329998254776,
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -1846,13 +1846,13 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "score": 1,
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "score": 0.5690000057220459,
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -4096,13 +4096,13 @@
         "currency": "CHF",
         "value_usd": 1267
       },
-      "fwci": 1.3695,
+      "fwci": 1.3715,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.76873113,
+        "value": 0.76885756,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4481,7 +4481,7 @@
         "pdf": "https://content.openalex.org/works/W3107735373.pdf",
         "grobid_xml": "https://content.openalex.org/works/W3107735373.grobid-xml"
       },
-      "referenced_works_count": 49,
+      "referenced_works_count": 48,
       "referenced_works": [
         "https://openalex.org/W27077920",
         "https://openalex.org/W1508508756",
@@ -4530,8 +4530,7 @@
         "https://openalex.org/W2979898295",
         "https://openalex.org/W3010622588",
         "https://openalex.org/W3023068516",
-        "https://openalex.org/W3034129946",
-        "https://openalex.org/W6635232110"
+        "https://openalex.org/W3034129946"
       ],
       "related_works": [
         "https://openalex.org/W3042101374",
@@ -5334,7 +5333,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2020-12-07T00:00:00"
     },
     {
@@ -9540,8 +9539,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 0.6000000238418579
+          "score": 0.6000000238418579,
+          "id": "https://metadata.un.org/sdg/12"
         }
       ],
       "study_designs": [],

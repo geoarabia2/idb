@@ -4,8 +4,50 @@
     <title>Integrative Dashboard</title>
     <link>https://digitalgeosciences.github.io/dashboard3.2/</link>
     <description>Recent publications with OpenAlex abstracts and topics.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 16:45:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:00:46 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Terrane-scale screening of copper–pathfinder associations in Arabian Shield stream sediments: code and results</title>
+      <link>https://doi.org/10.5281/zenodo.24763799</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://openalex.org/W7242082405</guid>
+      <dc:creator>Kevin Alexander Gomez, Ardiansyah Ibnu Koeshidayatullah, Basem Zoheir, Hamed Gamaleldien</dc:creator>
+      <dc:publisher>Zenodo (CERN European Organization for Nuclear Research)</dc:publisher>
+      <category>Terrane</category>
+      <category>Shield</category>
+      <category>Geology</category>
+      <category>Precambrian</category>
+      <category>Block (permutation group theory)</category>
+      <description>Abstract: Jupyter notebook and results for the manuscript &quot;Terrane-scale screening of copper–pathfinder associations in Arabian Shield stream sediments: implications for Cu–Au exploration&quot;. The notebook reproduces every table, figure and number in the main text and supplementary material from the Geochemical Survey of the Arabian Shield (GSAS) stream-sediment data. Stage 1 screens Cu–pathfinder associations in nine Precambrian terranes (CLR Pearson correlation, spatial block bootstrap, range-restriction null model, partial correlations); Stage 2 follows up the Ar Rayn terrane at catchment scale. Input data from the Saudi Geological Survey and the Copernicus DEM are not redistributed. Code: MIT License. Results in the outputs folder: CC BY 4.0. This archive is release v1.0.0 of https://github.com/kevinalexandr19/geochemical_screening_arabia.&#10;Topics: Terrane, Shield, Geology, Precambrian, Block (permutation group theory)&#10;Venue: Zenodo (CERN European Organization for Nuclear Research)&#10;Year: 2026&#10;Citations: 0</description>
+    </item>
+    <item>
+      <title>Cycle-resolved quality control of RAD7 soil-gas radon measurements: a drift test and analysis-window reporting applied to a paired field study</title>
+      <link>https://doi.org/10.3389/fpubh.2026.2032683</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://openalex.org/W7242183009</guid>
+      <dc:creator>Mochamad Iqbal, Israa S. Abu‐Mahfouz, Rofiqul Umam, Rahmat Nawi Siregar</dc:creator>
+      <dc:publisher>Frontiers in Public Health</dc:publisher>
+      <category>Environmental science</category>
+      <category>Statistic</category>
+      <category>Radon</category>
+      <category>Benchmark (surveying)</category>
+      <category>Statistics</category>
+      <description>Abstract: Soil-gas radon-222 concentrations inform geogenic radon potential maps and building-site assessments. A short active RAD7 session produces a sequence of 5-min readings, and the reported concentration depends on the cycles selected for averaging. A common practitioner rule discards the first two Sniff-mode cycles and averages the next two, but does not test whether the sampled gas was stable. We describe an exploratory cycle-resolved diagnostic and reporting procedure using only routine cycle readings: (i) a constant-inlet benchmark derived from polonium-218 ingrowth; (ii) a drift statistic comparing cycles 3 and 4 against that benchmark; (iii) enumeration of contiguous analysis windows; and (iv) port-level inference. In simulations, the drift statistic flagged at most 2% of constant-inlet sessions but had little power below about 400 Bq m −3. We applied the procedure to nine newly installed ports in weathered tuff in South Lampung, Indonesia (three each at 0.5, 1.0 and 1.2 m), each measured immediately after installation and once after 3, 6 or 12 days. Under a constant inlet, cycle 4 should exceed cycle 3 by at least 5%; instead, the median cycle-4/cycle-3 ratio was 0.72, and 8 of 17 evaluable sessions declined beyond counting uncertainty under every sampling-train model examined. The pooled follow-up/immediate geometric mean ratio for cycles 3–4 was 1.40 (95% CI 0.996–1.98; Student t test p = 0.052). It ranged from 1.26 to 1.57 across the six post-transient windows, and from…&#10;Topics: Environmental science, Statistic, Radon, Benchmark (surveying), Statistics&#10;Venue: Frontiers in Public Health&#10;Year: 2026&#10;Citations: 0</description>
+    </item>
+    <item>
+      <title>Persistent Water Scarcity Across Saudi Arabia: Evidence from Spatiotemporal Agricultural Water Footprint Dynamics</title>
+      <link>https://doi.org/10.1007/s41748-026-01342-w</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://openalex.org/W7242003793</guid>
+      <dc:creator>Golden Odey, Gunho Cho, Mohammed Benaafi, Muhammad Zeeshan Ali, Mahfuzur Rahman</dc:creator>
+      <dc:publisher>Earth Systems and Environment</dc:publisher>
+      <category>Water scarcity</category>
+      <category>Environmental science</category>
+      <category>Farm water</category>
+      <category>Agriculture</category>
+      <category>Water resource management</category>
+      <description>Topics: Water scarcity, Environmental science, Farm water, Agriculture, Water resource management&#10;Venue: Earth Systems and Environment&#10;Year: 2026&#10;Citations: 0</description>
+    </item>
     <item>
       <title>Optimizing Mineral Exploration Workflows: A Quantitative Evaluation of the Agreement Between Handheld and Laboratory Geochemical and Petrophysical Instruments</title>
       <link>https://doi.org/10.64589/juri/231589</link>
@@ -436,9 +478,9 @@
       <description>Abstract: Sandstones, along with other siliciclastics, are major candidates for CO₂ storage globally. However, the microscale heterogeneity of sandstones poses significant challenges to understanding their properties and can impact CO₂ storage efficiency. This outcrop-based study investigates the textural and compositional heterogeneity of Upper Triassic siliciclastics in central Saudi Arabia and evaluates their mineralogical, geochemical, and pore-structural responses to exposure to supercritical CO₂–brine. CO₂ aging experiments were conducted on selected intact and powdered samples to evaluate their microscale heterogeneity. The studied intervals include Upper, Lower, and Pre-Minjur sequences. The Upper sequence is relatively more proximal and primarily consists of quartzarenites. The other sequences also contain quartzarenites, but with a higher amount of kaolinite and iron oxide (goethite and hematite) cement. The Upper sequence exhibits higher permeability, highlighting the influence of both compositional and textural heterogeneity on porosity and permeability distributions. The CO₂ aging experiments showed minimal changes in the intact samples, but the removal of clay minerals after the experiment destabilized some samples. Compositional analysis revealed a decrease in kaolinite and an increase in quartz content, along with minor fluctuations in iron oxide concentrations. While the same mineral phases were present after the experiment, they were observed in lower concentrations. …&#10;Topics: Microscale chemistry, Geology, Supercritical fluid, Kaolinite, Porosity&#10;Venue: AAPG Bulletin&#10;Year: 2026&#10;Citations: 0</description>
     </item>
     <item>
-      <title>The Largest Mountain Belt of the Last Billion Years: The East African Orogen, its tectono-topographic evolution and global significance</title>
+      <title>The largest mountain belt of the last billion years: the East African Orogen, its tectono-topographical evolution and global significance</title>
       <link>https://doi.org/10.1144/gslspecpub2026-51</link>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">https://openalex.org/W7214576215</guid>
       <dc:creator>Alan Stephen Collins, Morgan Blades, Derrick P. Hasterok, Flynn Cameron, Théodore Razakamanana, Andrew Merdith, John Foden, Chris Clark</dc:creator>
       <dc:publisher>Geological Society London Special Publications</dc:publisher>
@@ -447,7 +489,7 @@
       <category>Tectonics</category>
       <category>Biosphere</category>
       <category>Paleontology</category>
-      <description>Abstract: Hutton&apos;s Principle of Uniformitarianism suggests that the present is the key to the past, and in the present, Earth&apos;s topography is dominated by the Himalaya. The geological record clearly preserves past mountain ranges, but few have purported to have the effect on Earth&apos;s surface systems (such as the atmosphere, hydrosphere, biosphere and ocean chemistry) that the Himalaya does today. The Neoproterozoic East African Orogen is an exception. Not only is it the scale of the modern Himalaya, but it affected ocean chemistry in a similar manner to the Himalaya. Here we posit that the East African Orogen is the only other Himalayan-scale mountain range, and the only orogen that contends with the Himalaya as the largest mountain range of the last billion years. In this manuscript we review and reconstruct the orogen. We then use existing metamorphic data triaged to exclude subduction-zone metamorphism, to estimate the elevation-time evolution of the orogen. We demonstrate that the available metamorphic record supports our assertion that the East African Orogen is amongst the largest orogens in the geological record. We also integrate spatially-located metamorphic data with a full-plate tectonic reconstruction of the evolving orogen to show how different plate interactions created the evolving topography.&#10;Topics: Geology, Metamorphic rock, Tectonics, Biosphere, Paleontology&#10;Venue: Geological Society London Special Publications&#10;Year: 2026&#10;Citations: 2</description>
+      <description>Abstract: Hutton&apos;s Principle of Uniformitarianism suggests that the present is the key to the past; and in the present, Earth&apos;s topography is dominated by the Himalaya. The geological record clearly preserves past mountain ranges, but few have purported to have the effect on Earth&apos;s surface systems (such as the atmosphere, hydrosphere, biosphere and ocean chemistry) that the Himalaya does today. The Neoproterozoic East African Orogen is an exception. Not only is it the scale of the modern Himalaya, but it affected ocean chemistry in a similar manner to the Himalaya. Here we posit that the East African Orogen is the only other Himalayan-scale mountain range, and the only orogen that contends with the Himalaya as the largest mountain range of the last billion years. In this paper we review and reconstruct the orogen. We then use existing metamorphic data, triaged to exclude subduction-zone metamorphism, to estimate the elevation–time evolution of the orogen. We demonstrate that the available metamorphic record supports our assertion that the East African Orogen is amongst the largest orogens in the geological record. We also integrate spatially located metamorphic data with a full-plate tectonic reconstruction of the evolving orogen to show how different plate interactions created the evolving topography.&#10;Topics: Geology, Metamorphic rock, Tectonics, Biosphere, Paleontology&#10;Venue: Geological Society London Special Publications&#10;Year: 2026&#10;Citations: 3</description>
     </item>
     <item>
       <title>Hydrothermal alteration of volcaniclastic sediments: experimental insights into smectite authigenesis and its subsequent chloritization</title>
@@ -634,7 +676,7 @@
     <item>
       <title>Earliest record of the agglutinated foraminifer Gerochammina from the Middle Jurassic Dhruma Formation of Central Saudi Arabia: Biostratigraphic and sequence-stratigraphic implications</title>
       <link>https://doi.org/10.1016/j.geobios.2026.08.001</link>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">https://openalex.org/W7208736696</guid>
       <dc:creator>Chernoh Mohamed Jalloh, Michael A. Kaminski</dc:creator>
       <dc:publisher>Geobios</dc:publisher>
@@ -825,7 +867,7 @@
       <category>Identification (biology)</category>
       <category>Paleontology</category>
       <category>Planet</category>
-      <description>Abstract: The Arabian Shield is an extensive region of poorly understood, largely Neoproterozoic, volcanic arc-related rock systems with known metal mineralisation that is found mainly within Saudi Arabia. The volcanic arcs that were responsible for much of the formation of the region were also active during considerable turbulence in many Earth surface systems—the significance of which is presently unquantified. Here we propose that the Arabian Shield be divided into 14 terranes and systematically review the lithostratigraphy of each terrane, place the geology into a chronostratigraphic framework by reviewing the available geochronology and suggest a tectonic evolution of the region in the context of microplate formation, the subduction of the Mozambique Ocean and the formation of Gondwana. Two Tonian to early Cryogenian microplates developed: One in the east of the region consists of the Khida-Siham, Suwaj and Ha&apos;il terranes, with a second microplate consisting of the Jiddah, Bidah, An Nimas, Al Qarah-Malahah and Tathlith terranes (now found in the west of the Kingdom). This latter microplate was joined by the Hijaz and Midyan terranes in the Cryogenian and formed an Arabian-Nubian microplate that collided with the active margin of nascent Africa and the Khida-Siham, Suwaj, Ha&apos;il microplate by the beginning of the Ediacaran. The Ad Dawadmi terrane developed as a turbidite-dominated basin to the east of this amalgam and closed with the Ediacaran collision of the Ar Rayn terrane—the ea…&#10;Topics: Geology, Terrane, Identification (biology), Paleontology, Planet&#10;Venue: Earth-Science Reviews&#10;Year: 2026&#10;Citations: 2</description>
+      <description>Abstract: The Arabian Shield is an extensive region of poorly understood, largely Neoproterozoic, volcanic arc-related rock systems with known metal mineralisation that is found mainly within Saudi Arabia. The volcanic arcs that were responsible for much of the formation of the region were also active during considerable turbulence in many Earth surface systems—the significance of which is presently unquantified. Here we propose that the Arabian Shield be divided into 14 terranes and systematically review the lithostratigraphy of each terrane, place the geology into a chronostratigraphic framework by reviewing the available geochronology and suggest a tectonic evolution of the region in the context of microplate formation, the subduction of the Mozambique Ocean and the formation of Gondwana. Two Tonian to early Cryogenian microplates developed: One in the east of the region consists of the Khida-Siham, Suwaj and Ha&apos;il terranes, with a second microplate consisting of the Jiddah, Bidah, An Nimas, Al Qarah-Malahah and Tathlith terranes (now found in the west of the Kingdom). This latter microplate was joined by the Hijaz and Midyan terranes in the Cryogenian and formed an Arabian-Nubian microplate that collided with the active margin of nascent Africa and the Khida-Siham, Suwaj, Ha&apos;il microplate by the beginning of the Ediacaran. The Ad Dawadmi terrane developed as a turbidite-dominated basin to the east of this amalgam and closed with the Ediacaran collision of the Ar Rayn terrane—the ea…&#10;Topics: Geology, Terrane, Identification (biology), Paleontology, Planet&#10;Venue: Earth-Science Reviews&#10;Year: 2026&#10;Citations: 3</description>
     </item>
     <item>
       <title>Study of urban heat island regulation as a configuration problem</title>
@@ -1358,48 +1400,6 @@
       <category>Petrography</category>
       <category>Hydrothermal circulation</category>
       <description>Abstract: Rift-related faults are widely recognized as key structural pathways that facilitate fluid migration and promote barite mineralization within sedimentary successions. Fracture- and fault-controlled barite mineralization occurs within the Early Miocene Musayr Limestone of the Midyan Basin, northwestern Saudi Arabia; however, its origin and fluid evolution have remained poorly constrained. This study presents the first comprehensive investigation of these barite deposits, integrating field observations, petrography, scanning electron microscopy, X-ray diffraction, whole-rock geochemistry, sulfur isotope analysis, and fluid inclusion microthermometry to constrain the mineralogical characteristics, formation conditions, and genetic controls of the mineralization. Barite occurs predominantly as vein- and fracture-filling mineralization localized along NW–SE–trending faults and fractures associated with the extensional tectonic regime of the Red Sea rift, although local transpressional stresses have led to the development or reactivation of reverse faults that act as fluid pathways. Petrographic observations reveal at least two stages of barite precipitation. The first and most volumetrically significant stage is characterized by coarse, euhedral to subhedral bladed and lath-like crystals forming radiating, fan-shaped, and rosette aggregates that grow into open cavities, indicating open-space growth from hydrothermal fluids. Fluid inclusions trapped in these crystals are predominan…&#10;Topics: Geology, Geochemistry, Mineralization (soil science), Petrography, Hydrothermal circulation&#10;Venue: Ore Geology Reviews&#10;Year: 2026&#10;Citations: 0</description>
-    </item>
-    <item>
-      <title>The Unexpected Discovery of Paleocene? Coals in Outcrops Thought to Be Cambrian, Al Huqf, Oman</title>
-      <link>https://doi.org/10.1111/jpg.70078</link>
-      <pubDate>Thu, 28 May 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">https://openalex.org/W7162646169</guid>
-      <dc:creator>Mohammed H. Al Kindi, Alan P. Heward, Lorraine Buxton Eglinton, Steve R. Packer, Darrin T. Stead</dc:creator>
-      <dc:publisher>Journal of Petroleum Geology</dc:publisher>
-      <category>Geology</category>
-      <category>Outcrop</category>
-      <category>Petrography</category>
-      <category>Geochemistry</category>
-      <category>Vitrinite</category>
-      <description>Abstract: Two brown organic deposits were encountered whilst investigating kaolinitic claystones thought to occur at the base of a Cambrian formation at outcrop. The age of these organic deposits is probably Paleocene from palynology. Organic petrography shows that they are subbituminous coals with some oil source potential. Vitrinite reflectance measurements of 0.53–0.56% R o indicate a thermal maturity that is approaching the early oil window and imply burial to about 1600 m and subsequent uplift back to near surface. The kaolinitic claystones are interpreted to have been weathered from the outcrops of the Cambrian Thumaylah Formation and to have accumulated in small terrestrial basins along with organic matter of both allochthonous and autochthonous origin. These kaolinitic claystones and coals may be equivalent to terrestrial deposits which occur at the base of the early to middle Paleocene Shammar Member of the Umm er Radhuma Formation in northwest Oman. They may also be equivalent to kaolinite deposits of Paleocene age which occur on Masirah Island. It seems likely that further evidence of Paleocene organic deposits will be discovered in Oman where there are the conditions for preservation from erosion and oxidation.&#10;Topics: Geology, Outcrop, Petrography, Geochemistry, Vitrinite&#10;Venue: Journal of Petroleum Geology&#10;Year: 2026&#10;Citations: 0</description>
-    </item>
-    <item>
-      <title>Laser-engineered few layers graphitic encapsulation of cobalt catalysts for zero gap water electrolyzer</title>
-      <link>https://doi.org/10.1016/j.cej.2026.177778</link>
-      <pubDate>Wed, 27 May 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">https://openalex.org/W7162542501</guid>
-      <dc:creator>Sobia Dilpazir, Mohamed Ghazy, Yuda Prima Haridanto, Haider Ali, Mohd Yusuf Khan, Shafiqur Rehman, Abduljamiu Olalekan Amao, Abuzar Khan</dc:creator>
-      <dc:publisher>Chemical Engineering Journal</dc:publisher>
-      <category>Cobalt</category>
-      <category>Catalysis</category>
-      <category>Materials science</category>
-      <category>Encapsulation (networking)</category>
-      <category>Chemical engineering</category>
-      <description>Topics: Cobalt, Catalysis, Materials science, Encapsulation (networking), Chemical engineering&#10;Venue: Chemical Engineering Journal&#10;Year: 2026&#10;Citations: 1</description>
-    </item>
-    <item>
-      <title>Reply to discussion on ‘Energy transition geoscience is an urgent research need for Africa’ by Stephenson et al. 2025 (Geoenergy, 3, geoenergy2025-014) and ‘The need for joined-up thinking in critical raw materials research’ by Stephenson et al. 2023 (Geoenergy, 1, geoenergy2023-001)</title>
-      <link>https://doi.org/10.1144/geoenergy2026-004</link>
-      <pubDate>Wed, 27 May 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">https://openalex.org/W7154993656</guid>
-      <dc:creator>Michael H. Stephenson, John Ludden, Jennifer M. McKinley, Natarajan Ishwaran, Susan Smith Nash, David Leary, Yichuan Shi, Chengshan Wang, Hassina Mouri, Olugbenga Okunlola, Monica Chamussa, Li Cheng, M Wang, Yu Zhao, Liying Yang, Liping Gu, Shadrach Sheriff</dc:creator>
-      <dc:publisher>Geoenergy</dc:publisher>
-      <category>Raw material</category>
-      <category>Engineering ethics</category>
-      <category>Engineering</category>
-      <category>Transition (genetics)</category>
-      <category>Critical thinking</category>
-      <description>Topics: Raw material, Engineering ethics, Engineering, Transition (genetics), Critical thinking&#10;Venue: Geoenergy&#10;Year: 2026&#10;Citations: 0</description>
     </item>
   </channel>
 </rss>

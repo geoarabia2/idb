@@ -9,7 +9,6 @@
     "type": null,
     "is_claimed": false,
     "raw_author_names": [
-      "H Al-Kuwari",
       "H. A. Al‐Saad Al‐Kuwari",
       "H.A. Al-Kuwari",
       "HAS Al-Kuwari",
@@ -20,7 +19,8 @@
       "Hamad Al-Kuwari",
       "Hamad Al-Saad Al-Kuwari",
       "Hamad Al-kuwari",
-      "Hamad Alsaad Alkuwari"
+      "Hamad Alsaad Alkuwari",
+      "Hassan Al-Kuwari"
     ],
     "full_name": "Hamad A. Al Saad Al-Kuwari",
     "works_count": 54,
@@ -183,7 +183,7 @@
       {
         "id": "https://openalex.org/T12247",
         "display_name": "Microbial Applications in Construction Materials",
-        "value": 0.0001681,
+        "value": 0.0001679,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -217,7 +217,7 @@
       {
         "id": "https://openalex.org/T11278",
         "display_name": "Calcium Carbonate Crystallization and Inhibition",
-        "value": 0.0000766,
+        "value": 0.0000767,
         "subfield": {
           "id": "https://openalex.org/subfields/2502",
           "display_name": "Biomaterials"
@@ -373,7 +373,6 @@
       }
     ],
     "display_name_alternatives": [
-      "H Al-Kuwari",
       "H. A. Al‐Saad Al‐Kuwari",
       "H.A. Al-Kuwari",
       "HAS Al-Kuwari",
@@ -384,13 +383,14 @@
       "Hamad Al-Kuwari",
       "Hamad Al-Saad Al-Kuwari",
       "Hamad Al-kuwari",
-      "Hamad Alsaad Alkuwari"
+      "Hamad Alsaad Alkuwari",
+      "Hassan Al-Kuwari"
     ],
     "block_key": "h al-kuwari",
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5079669280",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5079669280",
-    "updated_date": "2026-12-01T10:48:37",
+    "updated_date": "2026-12-03T09:59:31",
     "created_date": "2016-10-28T00:00:00"
   },
   "works": [
@@ -814,13 +814,13 @@
         "currency": "EUR",
         "value_usd": 1856
       },
-      "fwci": 4.1913,
+      "fwci": 4.2133,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 107,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95598607,
+        "value": 0.95627052,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1350,9 +1350,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -1395,14 +1395,14 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3132684617.pdf",
         "grobid_xml": "https://content.openalex.org/works/W3132684617.grobid-xml"
       },
-      "referenced_works_count": 76,
+      "referenced_works_count": 75,
       "referenced_works": [
         "https://openalex.org/W1461657365",
         "https://openalex.org/W1481720155",
@@ -1478,8 +1478,7 @@
         "https://openalex.org/W3019464443",
         "https://openalex.org/W3032904597",
         "https://openalex.org/W3045787762",
-        "https://openalex.org/W3097586421",
-        "https://openalex.org/W6610659849"
+        "https://openalex.org/W3097586421"
       ],
       "related_works": [
         "https://openalex.org/W4224112652",
@@ -1959,7 +1958,7 @@
           "cited_by_count": 16
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2021-03-01T00:00:00"
     },
     {
@@ -2797,9 +2796,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -2825,8 +2824,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 59,
@@ -3768,19 +3767,19 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "id": "https://metadata.un.org/sdg/14"
         },
         {
+          "display_name": "Clean water and sanitation",
           "score": 0.965499997138977,
-          "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation"
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "display_name": "Climate action",
           "score": 0.4399999976158142,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -3811,8 +3810,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4386468571.pdf",
@@ -5423,8 +5422,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2583394094.pdf",
@@ -7482,8 +7481,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 89,
@@ -8471,14 +8470,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "id": "https://metadata.un.org/sdg/14"
         },
         {
+          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -8504,8 +8503,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 95,
@@ -9700,14 +9699,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "display_name": "Life below water",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -9781,8 +9780,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4406405554.pdf",
@@ -10744,13 +10743,13 @@
         "value_usd": 2710
       },
       "apc_paid": null,
-      "fwci": 2.2733,
+      "fwci": 2.2739,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 53,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86791679,
+        "value": 0.86797484,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11014,8 +11013,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 40,
@@ -11057,8 +11056,8 @@
         "https://openalex.org/W2941092999",
         "https://openalex.org/W3012690165",
         "https://openalex.org/W3089140590",
+        "https://openalex.org/W3198350258",
         "https://openalex.org/W4291208453",
-        "https://openalex.org/W6680243060",
         "https://openalex.org/W6958677869"
       ],
       "related_works": [
@@ -11101,7 +11100,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2020-12-07T00:00:00"
     },
     {
@@ -11991,9 +11990,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -12024,8 +12023,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3145666038.pdf",
@@ -12960,19 +12959,19 @@
         "currency": "USD",
         "value_usd": 2310
       },
-      "fwci": 0.5812,
+      "fwci": 0.5829,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.50144928,
+        "value": 0.50863214,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 94,
-        "max": 95
+        "min": 93,
+        "max": 94
       },
       "biblio": {
         "volume": "18",
@@ -13386,14 +13385,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "display_name": "Life on land",
           "score": 0.9599999785423279,
-          "id": "https://metadata.un.org/sdg/15",
-          "display_name": "Life on land"
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],
@@ -13421,11 +13420,11 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 72,
+      "referenced_works_count": 71,
       "referenced_works": [
         "https://openalex.org/W1586593985",
         "https://openalex.org/W1605331750",
@@ -13497,8 +13496,7 @@
         "https://openalex.org/W4402805460",
         "https://openalex.org/W4406091868",
         "https://openalex.org/W4406730868",
-        "https://openalex.org/W4409373054",
-        "https://openalex.org/W6812695058"
+        "https://openalex.org/W4409373054"
       ],
       "related_works": [
         "https://openalex.org/W4412434820",
@@ -14118,7 +14116,7 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2025-08-19T00:00:00"
     },
     {
@@ -15132,8 +15130,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4410781702.pdf",
@@ -16103,13 +16101,13 @@
         "value_usd": 3350
       },
       "apc_paid": null,
-      "fwci": 0.3505,
+      "fwci": 0.3447,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.28914505,
+        "value": 0.27978817,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16484,8 +16482,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 92,
@@ -17692,14 +17690,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "display_name": "Life below water",
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -17747,8 +17745,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4385602287.pdf",
@@ -19380,8 +19378,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2995331369.pdf",
@@ -21018,14 +21016,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "id": "https://metadata.un.org/sdg/14"
         },
         {
+          "display_name": "Climate action",
           "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -21087,8 +21085,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4407260658.pdf",
@@ -22623,8 +22621,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3150907985.pdf",
@@ -24213,8 +24211,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4385287273.pdf",
@@ -25596,8 +25594,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 81,
@@ -26871,8 +26869,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -27644,8 +27642,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 32,
@@ -28712,8 +28710,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -29310,8 +29308,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -30669,8 +30667,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 43,
@@ -31380,8 +31378,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -32243,8 +32241,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4291014806.pdf",
@@ -32960,8 +32958,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 36,
@@ -33441,13 +33439,13 @@
         "value_usd": 3350
       },
       "apc_paid": null,
-      "fwci": 1.1988,
+      "fwci": 1.2049,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.714682,
+        "value": 0.71489593,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -33797,11 +33795,11 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 53,
+      "referenced_works_count": 51,
       "referenced_works": [
         "https://openalex.org/W1758575395",
         "https://openalex.org/W1977598874",
@@ -33853,9 +33851,7 @@
         "https://openalex.org/W3006389712",
         "https://openalex.org/W3025450731",
         "https://openalex.org/W3044759966",
-        "https://openalex.org/W4229989261",
-        "https://openalex.org/W6727572041",
-        "https://openalex.org/W6772855771"
+        "https://openalex.org/W4229989261"
       ],
       "related_works": [
         "https://openalex.org/W2261566617",
@@ -33893,7 +33889,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2021-02-01T00:00:00"
     },
     {
@@ -34704,8 +34700,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 58,
@@ -35893,17 +35889,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -36986,8 +36982,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -37528,8 +37524,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -38510,8 +38506,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4295775983.pdf",
@@ -39170,7 +39166,7 @@
           ],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "J M AlJa'am",
+          "raw_author_name": "Jihad Mohamad AlJa'am",
           "raw_affiliation_strings": [
             "Department of Computer Science and Engineering, College of Engineering, Qatar University, Doha, Qatar"
           ],
@@ -39188,7 +39184,7 @@
           "author_position": "middle",
           "author": {
             "id": null,
-            "display_name": "M AlSaady",
+            "display_name": "Mahmoud AlSaady",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -39211,7 +39207,7 @@
           ],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "M AlSaady",
+          "raw_author_name": "Mahmoud AlSaady",
           "raw_affiliation_strings": [
             "Department of Computer Science and Engineering, College of Engineering, Qatar University, Doha, Qatar"
           ],
@@ -39252,7 +39248,7 @@
           ],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "M AlMarri",
+          "raw_author_name": "Mohammad AlMarri",
           "raw_affiliation_strings": [
             "Department of Computer Science and Engineering, College of Engineering, Qatar University, Doha, Qatar"
           ],
@@ -39295,7 +39291,7 @@
           ],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "H Al-Kuwari",
+          "raw_author_name": "Hassan Al-Kuwari",
           "raw_affiliation_strings": [
             "Department of Computer Science and Engineering, College of Engineering, Qatar University, Doha, Qatar"
           ],
@@ -39591,8 +39587,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -40129,7 +40125,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-10-28T00:00:00"
     },
     {
@@ -40920,8 +40916,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -43958,8 +43954,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3208964426.pdf",
@@ -45133,8 +45129,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3207614801.pdf",
@@ -46327,17 +46323,17 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -47962,8 +47958,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4312290890.pdf",
@@ -48552,8 +48548,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4312435439.pdf",
@@ -49097,8 +49093,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4389562204.pdf",
@@ -49682,8 +49678,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4408523099.pdf",
@@ -50258,8 +50254,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 60,
@@ -50968,8 +50964,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -51515,8 +51511,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 43,
@@ -52211,8 +52207,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -52866,8 +52862,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 65,
@@ -53575,8 +53571,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 83,
@@ -54169,8 +54165,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -54272,7 +54268,7 @@
         "is_oa": true,
         "oa_status": "gold",
         "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/dep2.70092",
-        "any_repository_has_fulltext": false
+        "any_repository_has_fulltext": true
       },
       "authorships": [
         {
@@ -55052,7 +55048,7 @@
         }
       ],
       "mesh": [],
-      "locations_count": 2,
+      "locations_count": 3,
       "locations": [
         {
           "id": "doi:10.1002/dep2.70092",
@@ -55096,6 +55092,37 @@
           "is_published": true,
           "raw_source_name": "The Depositional Record",
           "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:dora:eawag_37695",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://www.dora.lib4ri.ch/eawag/item/eawag:37695",
+          "pdf_url": "https://www.dora.lib4ri.ch/eawag/dload/eawag:37695/PDF/view",
+          "source": {
+            "id": "https://openalex.org/S4306400127",
+            "display_name": "DORA Eawag (Swiss Federal Institute of Aquatic Science and Technology (Eawag))",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I63664421",
+            "host_organization_name": "Swiss Federal Institute of Aquatic Science and Technology",
+            "host_organization_lineage": [
+              "https://openalex.org/I63664421"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "urn:ISSN:2055-4877",
+          "raw_type": "info:eu-repo/semantics/article"
         },
         {
           "id": "pmh:oai:doaj.org/article:deecfa984aa24bc2b6941e88fb0e41d2",
@@ -55225,14 +55252,14 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7236304434.pdf",
         "grobid_xml": "https://content.openalex.org/works/W7236304434.grobid-xml"
       },
-      "referenced_works_count": 96,
+      "referenced_works_count": 99,
       "referenced_works": [
         "https://openalex.org/W650200004",
         "https://openalex.org/W652290279",
@@ -55268,9 +55295,11 @@
         "https://openalex.org/W2148043751",
         "https://openalex.org/W2156850034",
         "https://openalex.org/W2189694045",
+        "https://openalex.org/W2246559164",
         "https://openalex.org/W2300963246",
         "https://openalex.org/W2329963495",
         "https://openalex.org/W2481310005",
+        "https://openalex.org/W2491197430",
         "https://openalex.org/W2508765924",
         "https://openalex.org/W2515577950",
         "https://openalex.org/W2612536447",
@@ -55329,7 +55358,8 @@
         "https://openalex.org/W4413306109",
         "https://openalex.org/W7011308305",
         "https://openalex.org/W7118193529",
-        "https://openalex.org/W7124224371"
+        "https://openalex.org/W7124224371",
+        "https://openalex.org/W7127454235"
       ],
       "related_works": [
         "https://openalex.org/W2788052048",
@@ -55975,7 +56005,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7236304434",
       "counts_by_year": [],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2026-11-19T00:00:00"
     }
   ]

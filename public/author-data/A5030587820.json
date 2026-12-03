@@ -927,7 +927,7 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 21.3182,
+      "fwci": 21.2934,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 152,
@@ -1243,11 +1243,11 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
-      "referenced_works_count": 51,
+      "referenced_works_count": 50,
       "referenced_works": [
         "https://openalex.org/W50307466",
         "https://openalex.org/W1538968647",
@@ -1298,7 +1298,6 @@
         "https://openalex.org/W2803000987",
         "https://openalex.org/W2982501932",
         "https://openalex.org/W4254012099",
-        "https://openalex.org/W6679103484",
         "https://openalex.org/W6943952378"
       ],
       "related_works": [
@@ -1377,7 +1376,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2017-04-28T00:00:00"
     },
     {
@@ -2067,8 +2066,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 72,
@@ -3034,13 +3033,13 @@
         "value_usd": 3100
       },
       "apc_paid": null,
-      "fwci": 1.6187,
+      "fwci": 1.6245,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78871937,
+        "value": 0.78926386,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3346,11 +3345,11 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
-      "referenced_works_count": 135,
+      "referenced_works_count": 134,
       "referenced_works": [
         "https://openalex.org/W126946498",
         "https://openalex.org/W136332873",
@@ -3485,8 +3484,7 @@
         "https://openalex.org/W3198018937",
         "https://openalex.org/W4231655501",
         "https://openalex.org/W4232635114",
-        "https://openalex.org/W4234645253",
-        "https://openalex.org/W6828316006"
+        "https://openalex.org/W4234645253"
       ],
       "related_works": [
         "https://openalex.org/W2915017519",
@@ -3524,7 +3522,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2021-02-01T00:00:00"
     },
     {
@@ -4125,8 +4123,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 94,
@@ -5668,8 +5666,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 100,
@@ -7443,8 +7441,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 119,
@@ -8911,8 +8909,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3005990354.pdf",
@@ -9744,13 +9742,13 @@
         "value_usd": 3050
       },
       "apc_paid": null,
-      "fwci": 0.1572,
+      "fwci": 0.1582,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.38904793,
+        "value": 0.38808597,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10041,11 +10039,11 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
-      "referenced_works_count": 118,
+      "referenced_works_count": 117,
       "referenced_works": [
         "https://openalex.org/W19943757",
         "https://openalex.org/W73772389",
@@ -10124,7 +10122,6 @@
         "https://openalex.org/W2177750610",
         "https://openalex.org/W2188720818",
         "https://openalex.org/W2195120551",
-        "https://openalex.org/W2196620403",
         "https://openalex.org/W2244098520",
         "https://openalex.org/W2271371742",
         "https://openalex.org/W2276786438",
@@ -10161,10 +10158,10 @@
         "https://openalex.org/W4249095096",
         "https://openalex.org/W4256425339",
         "https://openalex.org/W4406759426",
-        "https://openalex.org/W6781520877",
         "https://openalex.org/W6943952378",
         "https://openalex.org/W7024759976",
-        "https://openalex.org/W7167391170"
+        "https://openalex.org/W7167391170",
+        "https://openalex.org/W7167924677"
       ],
       "related_works": [
         "https://openalex.org/W6902925857",
@@ -10194,7 +10191,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2019-07-12T00:00:00"
     },
     {
@@ -10606,8 +10603,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

@@ -26,7 +26,7 @@
     ],
     "full_name": "Michael  Henry Stephenson",
     "works_count": 151,
-    "cited_by_count": 3284,
+    "cited_by_count": 3289,
     "summary_stats": {
       "2yr_mean_citedness": 2.2,
       "h_index": 33,
@@ -301,7 +301,7 @@
       {
         "id": "https://openalex.org/T13811",
         "display_name": "Earth Systems and Cosmic Evolution",
-        "value": 0.0001358,
+        "value": 0.0001357,
         "subfield": {
           "id": "https://openalex.org/subfields/2306",
           "display_name": "Global and Planetary Change"
@@ -318,7 +318,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.000129,
+        "value": 0.0001291,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -352,7 +352,7 @@
       {
         "id": "https://openalex.org/T12615",
         "display_name": "Climate Change and Geoengineering",
-        "value": 0.0001106,
+        "value": 0.0001105,
         "subfield": {
           "id": "https://openalex.org/subfields/2306",
           "display_name": "Global and Planetary Change"
@@ -369,7 +369,7 @@
       {
         "id": "https://openalex.org/T12218",
         "display_name": "Coal and Its By-products",
-        "value": 0.0000919,
+        "value": 0.000092,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -565,13 +565,13 @@
         "year": 2022,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 309
+        "cited_by_count": 306
       },
       {
         "year": 2023,
         "works_count": 6,
         "oa_works_count": 5,
-        "cited_by_count": 282
+        "cited_by_count": 286
       },
       {
         "year": 2024,
@@ -589,7 +589,7 @@
         "year": 2026,
         "works_count": 6,
         "oa_works_count": 4,
-        "cited_by_count": 365
+        "cited_by_count": 367
       }
     ],
     "display_name_alternatives": [
@@ -612,7 +612,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5040147688",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5040147688",
-    "updated_date": "2026-12-01T10:48:37",
+    "updated_date": "2026-12-03T09:59:31",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -681,7 +681,7 @@
       ],
       "child_works_count": 0,
       "pull_notice_works": [],
-      "type": "article",
+      "type": "review",
       "is_traditional": true,
       "indexed_in": [
         "crossref"
@@ -885,14 +885,14 @@
         "currency": "USD",
         "value_usd": 3750
       },
-      "fwci": 18.6686,
+      "fwci": 2.8701,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 354,
+      "cited_by_count": 356,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99852122,
-        "is_in_top_1_percent": true,
+        "value": 0.93333333,
+        "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
@@ -1443,7 +1443,7 @@
         "pdf": "https://content.openalex.org/works/W2969676768.pdf",
         "grobid_xml": "https://content.openalex.org/works/W2969676768.grobid-xml"
       },
-      "referenced_works_count": 148,
+      "referenced_works_count": 147,
       "referenced_works": [
         "https://openalex.org/W283784271",
         "https://openalex.org/W593860926",
@@ -1591,7 +1591,6 @@
         "https://openalex.org/W2958417197",
         "https://openalex.org/W3023480412",
         "https://openalex.org/W4205550164",
-        "https://openalex.org/W6606646751",
         "https://openalex.org/W7113136271"
       ],
       "related_works": [
@@ -2163,7 +2162,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 69
+          "cited_by_count": 70
         },
         {
           "year": 2025,
@@ -2175,11 +2174,11 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 49
+          "cited_by_count": 51
         },
         {
           "year": 2022,
-          "cited_by_count": 51
+          "cited_by_count": 50
         },
         {
           "year": 2021,
@@ -2194,7 +2193,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2019-08-29T00:00:00"
     },
     {
@@ -4364,13 +4363,13 @@
         "currency": "USD",
         "value_usd": 4090
       },
-      "fwci": 10.4341,
+      "fwci": 10.4676,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 132,
+      "cited_by_count": 133,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99273363,
+        "value": 0.99291107,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -5493,7 +5492,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 16
+          "cited_by_count": 17
         },
         {
           "year": 2025,
@@ -5528,7 +5527,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2018-03-29T00:00:00"
     },
     {
@@ -11631,13 +11630,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.925,
+      "fwci": 3.9247,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 101,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93672627,
+        "value": 0.93682117,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -11891,7 +11890,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 88,
+      "referenced_works_count": 87,
       "referenced_works": [
         "https://openalex.org/W171553444",
         "https://openalex.org/W287194770",
@@ -11964,7 +11963,6 @@
         "https://openalex.org/W2972436452",
         "https://openalex.org/W2986102651",
         "https://openalex.org/W2986225371",
-        "https://openalex.org/W3169506740",
         "https://openalex.org/W3194762583",
         "https://openalex.org/W3200669176",
         "https://openalex.org/W4232328127",
@@ -13025,11 +13023,11 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2022,
-          "cited_by_count": 2
+          "cited_by_count": 1
         },
         {
           "year": 2021,
@@ -13072,7 +13070,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -15521,13 +15519,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.7674,
+      "fwci": 2.7621,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 70,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90208644,
+        "value": 0.90195493,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -15827,7 +15825,7 @@
         "pdf": "https://content.openalex.org/works/W2560194642.pdf",
         "grobid_xml": "https://content.openalex.org/works/W2560194642.grobid-xml"
       },
-      "referenced_works_count": 137,
+      "referenced_works_count": 136,
       "referenced_works": [
         "https://openalex.org/W2826207",
         "https://openalex.org/W41502212",
@@ -15848,6 +15846,7 @@
         "https://openalex.org/W1485158149",
         "https://openalex.org/W1531840431",
         "https://openalex.org/W1580390132",
+        "https://openalex.org/W1600342071",
         "https://openalex.org/W1836774004",
         "https://openalex.org/W1903847998",
         "https://openalex.org/W1969190692",
@@ -15962,10 +15961,8 @@
         "https://openalex.org/W4296116100",
         "https://openalex.org/W4296116146",
         "https://openalex.org/W4376480185",
-        "https://openalex.org/W4406415571",
         "https://openalex.org/W6930644327",
-        "https://openalex.org/W6930719358",
-        "https://openalex.org/W7014367915"
+        "https://openalex.org/W6930719358"
       ],
       "related_works": [
         "https://openalex.org/W2267587667",
@@ -16375,7 +16372,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-12-16T00:00:00"
     },
     {
@@ -31515,7 +31512,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 13.7911,
+      "fwci": 13.5844,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 60,
@@ -35099,13 +35096,13 @@
         "value_usd": 4100
       },
       "apc_paid": null,
-      "fwci": 2.3758,
+      "fwci": 2.3698,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 41,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88746447,
+        "value": 0.88706969,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -35531,7 +35528,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 50,
+      "referenced_works_count": 47,
       "referenced_works": [
         "https://openalex.org/W1505402154",
         "https://openalex.org/W1526777193",
@@ -35578,9 +35575,6 @@
         "https://openalex.org/W2795614343",
         "https://openalex.org/W4243384190",
         "https://openalex.org/W4255988578",
-        "https://openalex.org/W6608158602",
-        "https://openalex.org/W6762151212",
-        "https://openalex.org/W6817004996",
         "https://openalex.org/W7042675494",
         "https://openalex.org/W7056131224"
       ],
@@ -35652,7 +35646,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -38213,15 +38207,15 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.6291,
+      "fwci": 3.1463,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 57,
+      "cited_by_count": 58,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86528497,
+        "value": 0.9015544,
         "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
+        "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
         "min": 91,
@@ -38801,7 +38795,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2021-05-24T00:00:00"
     },
     {
@@ -38941,13 +38935,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1895,
+      "fwci": 2.1868,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 47,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86866936,
+        "value": 0.86883667,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -39288,7 +39282,7 @@
         "pdf": "https://content.openalex.org/works/W1571958385.pdf",
         "grobid_xml": "https://content.openalex.org/works/W1571958385.grobid-xml"
       },
-      "referenced_works_count": 23,
+      "referenced_works_count": 21,
       "referenced_works": [
         "https://openalex.org/W191227277",
         "https://openalex.org/W1526883005",
@@ -39307,12 +39301,10 @@
         "https://openalex.org/W3144869475",
         "https://openalex.org/W3157716230",
         "https://openalex.org/W4242939688",
-        "https://openalex.org/W6678618728",
-        "https://openalex.org/W6719727274",
-        "https://openalex.org/W6739515650",
         "https://openalex.org/W6912296517",
         "https://openalex.org/W6930644327",
-        "https://openalex.org/W6949535532"
+        "https://openalex.org/W6949535532",
+        "https://openalex.org/W7167724021"
       ],
       "related_works": [
         "https://openalex.org/W3157716230",
@@ -40105,7 +40097,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -40357,13 +40349,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 1.0329,
+      "fwci": 1.0328,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 43,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71419838,
+        "value": 0.71363011,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -40710,7 +40702,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 25,
+      "referenced_works_count": 24,
       "referenced_works": [
         "https://openalex.org/W385577933",
         "https://openalex.org/W878004301",
@@ -40734,9 +40726,8 @@
         "https://openalex.org/W4296113621",
         "https://openalex.org/W4296116146",
         "https://openalex.org/W4300038909",
-        "https://openalex.org/W6631946651",
-        "https://openalex.org/W6720189415",
-        "https://openalex.org/W6930719358"
+        "https://openalex.org/W6930719358",
+        "https://openalex.org/W6986330232"
       ],
       "related_works": [
         "https://openalex.org/W3154314550",
@@ -40810,7 +40801,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -43628,13 +43619,13 @@
         "value_usd": 3700
       },
       "apc_paid": null,
-      "fwci": 0.7917,
+      "fwci": 0.7947,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63673074,
+        "value": 0.63693752,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -43969,7 +43960,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 23,
+      "referenced_works_count": 22,
       "referenced_works": [
         "https://openalex.org/W1485158149",
         "https://openalex.org/W1516006515",
@@ -43992,7 +43983,6 @@
         "https://openalex.org/W3136111501",
         "https://openalex.org/W3154179558",
         "https://openalex.org/W3160300026",
-        "https://openalex.org/W6631946651",
         "https://openalex.org/W7167936501"
       ],
       "related_works": [
@@ -44067,7 +44057,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -44263,13 +44253,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.4391,
+      "fwci": 1.4408,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 33,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78282227,
+        "value": 0.78324389,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -45119,11 +45109,11 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2022,
-          "cited_by_count": 4
+          "cited_by_count": 3
         },
         {
           "year": 2021,
@@ -45138,7 +45128,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2018-12-11T00:00:00"
     },
     {
@@ -47547,8 +47537,10 @@
             "id": "https://openalex.org/A5100948807",
             "display_name": "Quan-feng Zheng",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0000-0001-6442-6324",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6442-6324"
+            ]
           },
           "acted_on_behalf_of": [],
           "institutions": [
@@ -48610,13 +48602,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.8557,
+      "fwci": 2.8479,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91716648,
+        "value": 0.91722015,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -49663,7 +49655,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2023-11-02T00:00:00"
     },
     {
@@ -50156,13 +50148,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 0.4332,
+      "fwci": 0.4331,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 46,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.53335942,
+        "value": 0.53202742,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -50633,7 +50625,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 45,
+      "referenced_works_count": 44,
       "referenced_works": [
         "https://openalex.org/W854775835",
         "https://openalex.org/W1491158244",
@@ -50678,7 +50670,6 @@
         "https://openalex.org/W4240574248",
         "https://openalex.org/W4249514943",
         "https://openalex.org/W4384103600",
-        "https://openalex.org/W6836794446",
         "https://openalex.org/W7000543445"
       ],
       "related_works": [
@@ -50749,7 +50740,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -55582,13 +55573,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 1.635,
+      "fwci": 1.6335,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 28,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82883808,
+        "value": 0.82847261,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -56022,7 +56013,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 65,
+      "referenced_works_count": 64,
       "referenced_works": [
         "https://openalex.org/W40252084",
         "https://openalex.org/W643096477",
@@ -56087,8 +56078,7 @@
         "https://openalex.org/W3151578620",
         "https://openalex.org/W4205550164",
         "https://openalex.org/W4248112160",
-        "https://openalex.org/W4392702582",
-        "https://openalex.org/W6639033626"
+        "https://openalex.org/W4392702582"
       ],
       "related_works": [
         "https://openalex.org/W764126421",
@@ -56150,7 +56140,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -58698,7 +58688,7 @@
           "author_position": "middle",
           "author": {
             "id": "https://openalex.org/A5045906745",
-            "display_name": "Charles M. Henderson",
+            "display_name": "Charles Murray Henderson",
             "type": null,
             "orcid": "https://orcid.org/0000-0003-1916-3435",
             "observed_orcids": [
@@ -58849,13 +58839,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5804,
+      "fwci": 1.5921,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79685611,
+        "value": 0.7980303,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -59853,7 +59843,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2020-06-05T00:00:00"
     },
     {
@@ -60278,13 +60268,13 @@
         "currency": "USD",
         "value_usd": 3550
       },
-      "fwci": 1.6027,
+      "fwci": 1.6018,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 25,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80412077,
+        "value": 0.80408551,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -60791,7 +60781,7 @@
         "pdf": "https://content.openalex.org/works/W2759881585.pdf",
         "grobid_xml": "https://content.openalex.org/works/W2759881585.grobid-xml"
       },
-      "referenced_works_count": 60,
+      "referenced_works_count": 59,
       "referenced_works": [
         "https://openalex.org/W32001084",
         "https://openalex.org/W39618832",
@@ -60851,7 +60841,6 @@
         "https://openalex.org/W2798851014",
         "https://openalex.org/W4248112160",
         "https://openalex.org/W4386135598",
-        "https://openalex.org/W6639033626",
         "https://openalex.org/W6969325592"
       ],
       "related_works": [
@@ -61637,7 +61626,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2017-10-06T00:00:00"
     },
     {
@@ -62170,13 +62159,13 @@
         "currency": "USD",
         "value_usd": 3050
       },
-      "fwci": 1.3827,
+      "fwci": 1.3909,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 24,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75994194,
+        "value": 0.76095502,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -62688,7 +62677,7 @@
         "pdf": "https://content.openalex.org/works/W2987182603.pdf",
         "grobid_xml": "https://content.openalex.org/works/W2987182603.grobid-xml"
       },
-      "referenced_works_count": 166,
+      "referenced_works_count": 163,
       "referenced_works": [
         "https://openalex.org/W32001084",
         "https://openalex.org/W83991843",
@@ -62850,9 +62839,6 @@
         "https://openalex.org/W2955892120",
         "https://openalex.org/W4205550164",
         "https://openalex.org/W4299576109",
-        "https://openalex.org/W6633760832",
-        "https://openalex.org/W6639033626",
-        "https://openalex.org/W6825368984",
         "https://openalex.org/W6931809991",
         "https://openalex.org/W7001839430",
         "https://openalex.org/W7028545181"
@@ -63749,7 +63735,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2019-11-22T00:00:00"
     },
     {
@@ -67702,13 +67688,13 @@
         "value_usd": 3330
       },
       "apc_paid": null,
-      "fwci": 0.5106,
+      "fwci": 0.5116,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 21,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.54591541,
+        "value": 0.54553364,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -68068,7 +68054,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 78,
+      "referenced_works_count": 70,
       "referenced_works": [
         "https://openalex.org/W36253272",
         "https://openalex.org/W49064229",
@@ -68120,6 +68106,7 @@
         "https://openalex.org/W2129207496",
         "https://openalex.org/W2143103515",
         "https://openalex.org/W2159873629",
+        "https://openalex.org/W2174044996",
         "https://openalex.org/W2179599167",
         "https://openalex.org/W2240875318",
         "https://openalex.org/W2264130980",
@@ -68130,20 +68117,11 @@
         "https://openalex.org/W2997181101",
         "https://openalex.org/W3144869475",
         "https://openalex.org/W3185552061",
-        "https://openalex.org/W3185793039",
         "https://openalex.org/W3201166240",
         "https://openalex.org/W4211100411",
         "https://openalex.org/W4211234784",
         "https://openalex.org/W4300038909",
         "https://openalex.org/W4376480185",
-        "https://openalex.org/W6601146130",
-        "https://openalex.org/W6631946651",
-        "https://openalex.org/W6665266222",
-        "https://openalex.org/W6733640602",
-        "https://openalex.org/W6767856175",
-        "https://openalex.org/W6782154378",
-        "https://openalex.org/W6786814350",
-        "https://openalex.org/W6876865940",
         "https://openalex.org/W6892149808",
         "https://openalex.org/W6912049506",
         "https://openalex.org/W6912355533",
@@ -68209,7 +68187,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -72064,13 +72042,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4194,
+      "fwci": 0.4179,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 27,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.53817382,
+        "value": 0.53693495,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -72347,7 +72325,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 26,
+      "referenced_works_count": 25,
       "referenced_works": [
         "https://openalex.org/W355148658",
         "https://openalex.org/W655794572",
@@ -72370,7 +72348,6 @@
         "https://openalex.org/W2606172111",
         "https://openalex.org/W2912435595",
         "https://openalex.org/W2953623394",
-        "https://openalex.org/W6836794446",
         "https://openalex.org/W7024941490",
         "https://openalex.org/W7038083988",
         "https://openalex.org/W7048707175",
@@ -72860,7 +72837,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -76555,13 +76532,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 1.28,
+      "fwci": 1.2728,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7021021,
+        "value": 0.70106815,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -76890,6 +76867,7 @@
       "referenced_works_count": 35,
       "referenced_works": [
         "https://openalex.org/W1730369",
+        "https://openalex.org/W61267850",
         "https://openalex.org/W71239451",
         "https://openalex.org/W99032621",
         "https://openalex.org/W1516301787",
@@ -76902,6 +76880,7 @@
         "https://openalex.org/W2046322798",
         "https://openalex.org/W2073056365",
         "https://openalex.org/W2151820154",
+        "https://openalex.org/W2263440245",
         "https://openalex.org/W2319533937",
         "https://openalex.org/W2525807940",
         "https://openalex.org/W2800022324",
@@ -76916,13 +76895,11 @@
         "https://openalex.org/W3186057765",
         "https://openalex.org/W3206524552",
         "https://openalex.org/W4232445232",
+        "https://openalex.org/W4245196489",
         "https://openalex.org/W4311337940",
         "https://openalex.org/W4385331490",
         "https://openalex.org/W4405620412",
-        "https://openalex.org/W6602523084",
-        "https://openalex.org/W6630257080",
         "https://openalex.org/W6995775757",
-        "https://openalex.org/W7052523779",
         "https://openalex.org/W7071667358"
       ],
       "related_works": [
@@ -76949,7 +76926,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2025-04-22T00:00:00"
     },
     {
@@ -79566,13 +79543,13 @@
         "value_usd": 5120
       },
       "apc_paid": null,
-      "fwci": 1.083,
+      "fwci": 1.0828,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72275484,
+        "value": 0.72242899,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -79963,7 +79940,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 66,
+      "referenced_works_count": 64,
       "referenced_works": [
         "https://openalex.org/W223907960",
         "https://openalex.org/W563599048",
@@ -80027,8 +80004,6 @@
         "https://openalex.org/W2330066583",
         "https://openalex.org/W2606735477",
         "https://openalex.org/W2910189912",
-        "https://openalex.org/W6633894022",
-        "https://openalex.org/W6788569818",
         "https://openalex.org/W6981686252",
         "https://openalex.org/W6999810629"
       ],
@@ -80080,7 +80055,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -81187,7 +81162,7 @@
           "author_position": "middle",
           "author": {
             "id": "https://openalex.org/A5045906745",
-            "display_name": "Charles M. Henderson",
+            "display_name": "Charles Murray Henderson",
             "type": null,
             "orcid": "https://orcid.org/0000-0003-1916-3435",
             "observed_orcids": [
@@ -81652,13 +81627,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3527,
+      "fwci": 1.353,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7453396,
+        "value": 0.74534262,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -82443,7 +82418,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2023-06-17T00:00:00"
     },
     {
@@ -86776,13 +86751,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7173,
+      "fwci": 0.7198,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59938704,
+        "value": 0.5993571,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -87065,7 +87040,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "https://doi.org/10.1144/pygs2017-393",
-          "pdf_url": "https://nottingham-repository.worktribe.com/preview/873917/pygs2017-393.full.pdf",
+          "pdf_url": "https://nottingham-repository.worktribe.com/file/873893/1/pygs2017-393.full.pdf",
           "source": {
             "id": "https://openalex.org/S4306402483",
             "display_name": "Repository@Nottingham (University of Nottingham)",
@@ -87382,7 +87357,7 @@
         "pdf": "https://content.openalex.org/works/W2739257327.pdf",
         "grobid_xml": "https://content.openalex.org/works/W2739257327.grobid-xml"
       },
-      "referenced_works_count": 45,
+      "referenced_works_count": 44,
       "referenced_works": [
         "https://openalex.org/W583620600",
         "https://openalex.org/W586704792",
@@ -87423,7 +87398,6 @@
         "https://openalex.org/W2327638112",
         "https://openalex.org/W2373731445",
         "https://openalex.org/W2380054053",
-        "https://openalex.org/W2463138297",
         "https://openalex.org/W2885709248",
         "https://openalex.org/W2902359903",
         "https://openalex.org/W3138218237",
@@ -88035,7 +88009,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2017-07-31T00:00:00"
     },
     {
@@ -89725,39 +89699,19 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I3125743391",
-              "display_name": "China University of Geosciences (Beijing)",
-              "ror": "https://ror.org/04q6c7p66",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3125743391"
-              ]
-            }
-          ],
-          "countries": [
-            "CN"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Shadrach Sheriff",
           "raw_affiliation_strings": [
-            "DMW LOVOL Engineering Ltd, Lagos, Nigeria",
-            "China University of Geosciences Beijing"
+            "DMW LOVOL Engineering Ltd, Lagos, Nigeria"
           ],
           "raw_orcid": "https://orcid.org/0000-0003-1683-2365",
           "affiliations": [
             {
               "raw_affiliation_string": "DMW LOVOL Engineering Ltd, Lagos, Nigeria",
               "institution_ids": []
-            },
-            {
-              "raw_affiliation_string": "China University of Geosciences Beijing",
-              "institution_ids": [
-                "https://openalex.org/I3125743391"
-              ]
             }
           ]
         },
@@ -89832,13 +89786,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5431,
+      "fwci": 1.5355,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82050217,
+        "value": 0.81995079,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -90697,7 +90651,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -90838,13 +90792,13 @@
         "value_usd": 3370
       },
       "apc_paid": null,
-      "fwci": 0.9791,
+      "fwci": 1.3013,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 19,
+      "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71751412,
+        "value": 0.77463651,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -91146,7 +91100,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -92459,7 +92413,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 34,
+      "referenced_works_count": 33,
       "referenced_works": [
         "https://openalex.org/W31663",
         "https://openalex.org/W30981064",
@@ -92490,7 +92444,6 @@
         "https://openalex.org/W2490405083",
         "https://openalex.org/W2496328964",
         "https://openalex.org/W2498839811",
-        "https://openalex.org/W2603135860",
         "https://openalex.org/W2613330464",
         "https://openalex.org/W2904004977",
         "https://openalex.org/W2910189912",
@@ -92540,7 +92493,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -93167,13 +93120,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 0.4841,
+      "fwci": 0.4848,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.53756629,
+        "value": 0.53754241,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -93519,7 +93472,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 27,
+      "referenced_works_count": 26,
       "referenced_works": [
         "https://openalex.org/W421667689",
         "https://openalex.org/W563420437",
@@ -93544,7 +93497,6 @@
         "https://openalex.org/W3200669176",
         "https://openalex.org/W4296113613",
         "https://openalex.org/W4296115006",
-        "https://openalex.org/W6665443497",
         "https://openalex.org/W6986330232",
         "https://openalex.org/W7032984335",
         "https://openalex.org/W7167936501"
@@ -93593,7 +93545,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -93701,13 +93653,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.2086,
+      "fwci": 3.2034,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90170236,
+        "value": 0.90156293,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -94030,7 +93982,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 16,
+      "referenced_works_count": 15,
       "referenced_works": [
         "https://openalex.org/W1221993851",
         "https://openalex.org/W1772412108",
@@ -94046,7 +93998,6 @@
         "https://openalex.org/W2479525607",
         "https://openalex.org/W2765693573",
         "https://openalex.org/W4246022119",
-        "https://openalex.org/W6628601297",
         "https://openalex.org/W7001110482"
       ],
       "related_works": [
@@ -94085,7 +94036,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2018-04-06T00:00:00"
     },
     {
@@ -94799,13 +94750,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7515,
+      "fwci": 0.7495,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.56378668,
+        "value": 0.56261137,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -95087,6 +95038,37 @@
           "raw_type": "journal-article"
         },
         {
+          "id": "pmh:oai:ojs.riviste.unimi.it:article/17850",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://riviste.unimi.it/index.php/RIPS/article/view/17850",
+          "pdf_url": "https://riviste.unimi.it/index.php/RIPS/article/download/17850/17570",
+          "source": {
+            "id": "https://openalex.org/S4306402628",
+            "display_name": "Riviste UNIMI (Università degli studi di Milano)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I189158943",
+            "host_organization_name": "University of Milan",
+            "host_organization_lineage": [
+              "https://openalex.org/I189158943"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by-sa",
+          "license_id": "https://openalex.org/licenses/cc-by-sa",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "0035-6883",
+          "raw_type": "info:eu-repo/semantics/article"
+        },
+        {
           "id": "pmh:oai:nora.nerc.ac.uk:534518",
           "doi": null,
           "is_oa": true,
@@ -95116,37 +95098,6 @@
           "is_published": false,
           "raw_source_name": "",
           "raw_type": "Publication - Article"
-        },
-        {
-          "id": "pmh:oai:ojs.riviste.unimi.it:article/17850",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "https://riviste.unimi.it/index.php/RIPS/article/view/17850",
-          "pdf_url": "https://riviste.unimi.it/index.php/RIPS/article/download/17850/17570",
-          "source": {
-            "id": "https://openalex.org/S4306401627",
-            "display_name": "di/segni (Università degli Studi di Milano)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I189158943",
-            "host_organization_name": "University of Milan",
-            "host_organization_lineage": [
-              "https://openalex.org/I189158943"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": "cc-by-sa",
-          "license_id": "https://openalex.org/licenses/cc-by-sa",
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "RIVISTA ITALIANA DI PALEONTOLOGIA E STRATIGRAFIA ; Vol. 129 No. 1 (2023)",
-          "raw_type": "info:eu-repo/semantics/article"
         },
         {
           "id": "pmh:oai:doaj.org/article:4c6bfeb049a0493fa981d3f4326e6a6d",
@@ -95783,7 +95734,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2023-01-28T00:00:00"
     },
     {
@@ -99895,13 +99846,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1583,
+      "fwci": 0.1589,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.35277015,
+        "value": 0.35221755,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -100344,9 +100295,9 @@
         "https://openalex.org/W3157716230",
         "https://openalex.org/W4211234784",
         "https://openalex.org/W4238718930",
-        "https://openalex.org/W6678618728",
         "https://openalex.org/W6986330232",
-        "https://openalex.org/W7015846719"
+        "https://openalex.org/W7015846719",
+        "https://openalex.org/W7167724021"
       ],
       "related_works": [
         "https://openalex.org/W2968599283",
@@ -100885,7 +100836,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -106635,13 +106586,13 @@
         "value_usd": 3300
       },
       "apc_paid": null,
-      "fwci": 0.3981,
+      "fwci": 0.3983,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.50498056,
+        "value": 0.50418455,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -106923,7 +106874,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 38,
+      "referenced_works_count": 36,
       "referenced_works": [
         "https://openalex.org/W64953067",
         "https://openalex.org/W1569619314",
@@ -106959,8 +106910,6 @@
         "https://openalex.org/W4295746672",
         "https://openalex.org/W4296113621",
         "https://openalex.org/W4296116100",
-        "https://openalex.org/W6715040650",
-        "https://openalex.org/W6723924692",
         "https://openalex.org/W6884974469",
         "https://openalex.org/W6949850109"
       ],
@@ -107000,7 +106949,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2019-05-29T00:00:00"
     },
     {
@@ -114551,13 +114500,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3993,
+      "fwci": 0.3992,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.50781805,
+        "value": 0.50755421,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -114905,6 +114854,7 @@
         "https://openalex.org/W2365426764",
         "https://openalex.org/W2408658524",
         "https://openalex.org/W2414325292",
+        "https://openalex.org/W2502630517",
         "https://openalex.org/W2525297148",
         "https://openalex.org/W2527761648",
         "https://openalex.org/W2589120088",
@@ -114961,7 +114911,6 @@
         "https://openalex.org/W4388499237",
         "https://openalex.org/W4390791078",
         "https://openalex.org/W4391022615",
-        "https://openalex.org/W6724490686",
         "https://openalex.org/W7001839430"
       ],
       "related_works": [
@@ -115760,7 +115709,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2024-01-30T00:00:00"
     },
     {
@@ -116339,13 +116288,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.8408,
+      "fwci": 1.8211,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82503277,
+        "value": 0.82437746,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -116593,478 +116542,6 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2016-08-23T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2794465049",
-      "doi": "https://doi.org/10.1016/b978-0-12-812021-7.00003-8",
-      "title": "Artificial Global Warming: The ‘Fossil Economy’",
-      "display_name": "Artificial Global Warming: The ‘Fossil Economy’",
-      "alternate_titles": [],
-      "publication_year": 2018,
-      "publication_date": "2018-01-01",
-      "publication_date_precision": "year",
-      "ids": {
-        "openalex": "https://openalex.org/W2794465049",
-        "doi": "https://doi.org/10.1016/b978-0-12-812021-7.00003-8",
-        "mag": "2794465049"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/b978-0-12-812021-7.00003-8",
-        "doi": "https://doi.org/10.1016/b978-0-12-812021-7.00003-8",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/b978-0-12-812021-7.00003-8",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306463230",
-          "display_name": "Elsevier eBooks",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "ebook platform"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Energy and Climate Change",
-        "raw_type": "book-chapter"
-      },
-      "parent_works": [
-        {
-          "id": "https://openalex.org/W6884305052",
-          "display_name": "Energy and Climate Change",
-          "relationship": "volume",
-          "link_type": "volume"
-        }
-      ],
-      "lineage": [
-        "https://openalex.org/W2794465049",
-        "https://openalex.org/W6884305052"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "book-chapter",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5040147688",
-            "display_name": "Michael H. Stephenson",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-9881-1578",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-9881-1578"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Michael Stephenson",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5040147688"
-      ],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 0,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 2,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 61,
-        "max": 67
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": "47",
-        "last_page": "69"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T12639",
-        "display_name": "Global Energy and Sustainability Research",
-        "score": 0.8140000104904175,
-        "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T12639",
-          "display_name": "Global Energy and Sustainability Research",
-          "score": 0.8140000104904175,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2105",
-            "display_name": "Renewable Energy, Sustainability and the Environment"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/21",
-            "display_name": "Energy"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10471",
-          "display_name": "Climate Change Policy and Economics",
-          "score": 0.03180000185966492,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2002",
-            "display_name": "Economics and Econometrics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/20",
-            "display_name": "Economics, Econometrics and Finance"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/2",
-            "display_name": "Social Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13811",
-          "display_name": "Earth Systems and Cosmic Evolution",
-          "score": 0.02070000022649765,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2306",
-            "display_name": "Global and Planetary Change"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/global-warming",
-          "display_name": "global warming",
-          "score": 0.6710000038146973
-        },
-        {
-          "id": "https://openalex.org/keywords/carbon-cycle",
-          "display_name": "carbon cycle",
-          "score": 0.8320000171661377
-        },
-        {
-          "id": "https://openalex.org/keywords/anthropogenic-carbon-dioxide",
-          "display_name": "anthropogenic carbon dioxide",
-          "score": 0.7179999947547913
-        },
-        {
-          "id": "https://openalex.org/keywords/energy-transition",
-          "display_name": "energy transition",
-          "score": 0.7829999923706055
-        },
-        {
-          "id": "https://openalex.org/keywords/coal",
-          "display_name": "coal",
-          "score": 0.9079999923706055
-        },
-        {
-          "id": "https://openalex.org/keywords/industrial-revolution",
-          "display_name": "Industrial Revolution",
-          "score": 0.8199999928474426
-        },
-        {
-          "id": "https://openalex.org/keywords/prime-movers",
-          "display_name": "prime movers",
-          "score": 0.5120000243186951
-        },
-        {
-          "id": "https://openalex.org/keywords/unconventional-hydrocarbons",
-          "display_name": "unconventional hydrocarbon resources",
-          "score": 0.875
-        },
-        {
-          "id": "https://openalex.org/keywords/land-use-change",
-          "display_name": "land use change",
-          "score": 0.765999972820282
-        },
-        {
-          "id": "https://openalex.org/keywords/electricity-generation",
-          "display_name": "electricity generation",
-          "score": 0.7300000190734863
-        },
-        {
-          "id": "https://openalex.org/keywords/atmospheric-composition",
-          "display_name": "atmospheric composition",
-          "score": 0.41600000858306885
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C518851703",
-          "wikidata": "https://www.wikidata.org/wiki/Q24489",
-          "display_name": "Coal",
-          "level": 2,
-          "score": 0.7355058193206787
-        },
-        {
-          "id": "https://openalex.org/C68189081",
-          "wikidata": "https://www.wikidata.org/wiki/Q12748",
-          "display_name": "Fossil fuel",
-          "level": 2,
-          "score": 0.5849863290786743
-        },
-        {
-          "id": "https://openalex.org/C153875185",
-          "wikidata": "https://www.wikidata.org/wiki/Q3304552",
-          "display_name": "Prime mover",
-          "level": 2,
-          "score": 0.5518490076065063
-        },
-        {
-          "id": "https://openalex.org/C39432304",
-          "wikidata": "https://www.wikidata.org/wiki/Q188847",
-          "display_name": "Environmental science",
-          "level": 0,
-          "score": 0.5083364844322205
-        },
-        {
-          "id": "https://openalex.org/C59427239",
-          "wikidata": "https://www.wikidata.org/wiki/Q40858",
-          "display_name": "Natural gas",
-          "level": 2,
-          "score": 0.48651188611984253
-        },
-        {
-          "id": "https://openalex.org/C206658404",
-          "wikidata": "https://www.wikidata.org/wiki/Q12725",
-          "display_name": "Electricity",
-          "level": 2,
-          "score": 0.44288286566734314
-        },
-        {
-          "id": "https://openalex.org/C65440619",
-          "wikidata": "https://www.wikidata.org/wiki/Q177974",
-          "display_name": "Atmosphere (unit)",
-          "level": 2,
-          "score": 0.44229161739349365
-        },
-        {
-          "id": "https://openalex.org/C183237670",
-          "wikidata": "https://www.wikidata.org/wiki/Q16241204",
-          "display_name": "Clean coal technology",
-          "level": 3,
-          "score": 0.4235181212425232
-        },
-        {
-          "id": "https://openalex.org/C175605778",
-          "wikidata": "https://www.wikidata.org/wiki/Q3299701",
-          "display_name": "Natural resource economics",
-          "level": 1,
-          "score": 0.4153786301612854
-        },
-        {
-          "id": "https://openalex.org/C548081761",
-          "wikidata": "https://www.wikidata.org/wiki/Q180388",
-          "display_name": "Waste management",
-          "level": 1,
-          "score": 0.3779376745223999
-        },
-        {
-          "id": "https://openalex.org/C127413603",
-          "wikidata": "https://www.wikidata.org/wiki/Q11023",
-          "display_name": "Engineering",
-          "level": 0,
-          "score": 0.3046310544013977
-        },
-        {
-          "id": "https://openalex.org/C153294291",
-          "wikidata": "https://www.wikidata.org/wiki/Q25261",
-          "display_name": "Meteorology",
-          "level": 1,
-          "score": 0.1738513708114624
-        },
-        {
-          "id": "https://openalex.org/C205649164",
-          "wikidata": "https://www.wikidata.org/wiki/Q1071",
-          "display_name": "Geography",
-          "level": 0,
-          "score": 0.17141616344451904
-        },
-        {
-          "id": "https://openalex.org/C162324750",
-          "wikidata": "https://www.wikidata.org/wiki/Q8134",
-          "display_name": "Economics",
-          "level": 0,
-          "score": 0.13029849529266357
-        },
-        {
-          "id": "https://openalex.org/C78519656",
-          "wikidata": "https://www.wikidata.org/wiki/Q101333",
-          "display_name": "Mechanical engineering",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C119599485",
-          "wikidata": "https://www.wikidata.org/wiki/Q43035",
-          "display_name": "Electrical engineering",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1016/b978-0-12-812021-7.00003-8",
-          "doi": "https://doi.org/10.1016/b978-0-12-812021-7.00003-8",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/b978-0-12-812021-7.00003-8",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306463230",
-            "display_name": "Elsevier eBooks",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "ebook platform"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Energy and Climate Change",
-          "raw_type": "book-chapter"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
-        },
-        {
-          "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 14,
-      "referenced_works": [
-        "https://openalex.org/W113718512",
-        "https://openalex.org/W1987284431",
-        "https://openalex.org/W2139274755",
-        "https://openalex.org/W2159968487",
-        "https://openalex.org/W2161355391",
-        "https://openalex.org/W2235208287",
-        "https://openalex.org/W2278938776",
-        "https://openalex.org/W2415597115",
-        "https://openalex.org/W2480778134",
-        "https://openalex.org/W2795275314",
-        "https://openalex.org/W2971024008",
-        "https://openalex.org/W6605658137",
-        "https://openalex.org/W7052273901",
-        "https://openalex.org/W7052596314"
-      ],
-      "related_works": [
-        "https://openalex.org/W4250593173",
-        "https://openalex.org/W2794951188",
-        "https://openalex.org/W2603620864",
-        "https://openalex.org/W2108377484",
-        "https://openalex.org/W7127620913",
-        "https://openalex.org/W1028312727",
-        "https://openalex.org/W579278758",
-        "https://openalex.org/W4402723924",
-        "https://openalex.org/W2602565450",
-        "https://openalex.org/W2092407501"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2794465049",
-      "counts_by_year": [
-        {
-          "year": 2024,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2018-04-06T00:00:00"
     },
     {
       "id": "https://openalex.org/W2794963534",
@@ -117550,6 +117027,478 @@
         }
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2018-04-06T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2794465049",
+      "doi": "https://doi.org/10.1016/b978-0-12-812021-7.00003-8",
+      "title": "Artificial Global Warming: The ‘Fossil Economy’",
+      "display_name": "Artificial Global Warming: The ‘Fossil Economy’",
+      "alternate_titles": [],
+      "publication_year": 2018,
+      "publication_date": "2018-01-01",
+      "publication_date_precision": "year",
+      "ids": {
+        "openalex": "https://openalex.org/W2794465049",
+        "doi": "https://doi.org/10.1016/b978-0-12-812021-7.00003-8",
+        "mag": "2794465049"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/b978-0-12-812021-7.00003-8",
+        "doi": "https://doi.org/10.1016/b978-0-12-812021-7.00003-8",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/b978-0-12-812021-7.00003-8",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463230",
+          "display_name": "Elsevier eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Energy and Climate Change",
+        "raw_type": "book-chapter"
+      },
+      "parent_works": [
+        {
+          "id": "https://openalex.org/W6884305052",
+          "display_name": "Energy and Climate Change",
+          "relationship": "volume",
+          "link_type": "volume"
+        }
+      ],
+      "lineage": [
+        "https://openalex.org/W2794465049",
+        "https://openalex.org/W6884305052"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "book-chapter",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5040147688",
+            "display_name": "Michael H. Stephenson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9881-1578",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9881-1578"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Michael Stephenson",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5040147688"
+      ],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 2,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 61,
+        "max": 66
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "47",
+        "last_page": "69"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T12639",
+        "display_name": "Global Energy and Sustainability Research",
+        "score": 0.8140000104904175,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T12639",
+          "display_name": "Global Energy and Sustainability Research",
+          "score": 0.8140000104904175,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2105",
+            "display_name": "Renewable Energy, Sustainability and the Environment"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/21",
+            "display_name": "Energy"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10471",
+          "display_name": "Climate Change Policy and Economics",
+          "score": 0.03180000185966492,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2002",
+            "display_name": "Economics and Econometrics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13811",
+          "display_name": "Earth Systems and Cosmic Evolution",
+          "score": 0.02070000022649765,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2306",
+            "display_name": "Global and Planetary Change"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/global-warming",
+          "display_name": "global warming",
+          "score": 0.6710000038146973
+        },
+        {
+          "id": "https://openalex.org/keywords/carbon-cycle",
+          "display_name": "carbon cycle",
+          "score": 0.8320000171661377
+        },
+        {
+          "id": "https://openalex.org/keywords/anthropogenic-carbon-dioxide",
+          "display_name": "anthropogenic carbon dioxide",
+          "score": 0.7179999947547913
+        },
+        {
+          "id": "https://openalex.org/keywords/energy-transition",
+          "display_name": "energy transition",
+          "score": 0.7829999923706055
+        },
+        {
+          "id": "https://openalex.org/keywords/coal",
+          "display_name": "coal",
+          "score": 0.9079999923706055
+        },
+        {
+          "id": "https://openalex.org/keywords/industrial-revolution",
+          "display_name": "Industrial Revolution",
+          "score": 0.8199999928474426
+        },
+        {
+          "id": "https://openalex.org/keywords/prime-movers",
+          "display_name": "prime movers",
+          "score": 0.5120000243186951
+        },
+        {
+          "id": "https://openalex.org/keywords/unconventional-hydrocarbons",
+          "display_name": "unconventional hydrocarbon resources",
+          "score": 0.875
+        },
+        {
+          "id": "https://openalex.org/keywords/land-use-change",
+          "display_name": "land use change",
+          "score": 0.765999972820282
+        },
+        {
+          "id": "https://openalex.org/keywords/electricity-generation",
+          "display_name": "electricity generation",
+          "score": 0.7300000190734863
+        },
+        {
+          "id": "https://openalex.org/keywords/atmospheric-composition",
+          "display_name": "atmospheric composition",
+          "score": 0.41600000858306885
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C518851703",
+          "wikidata": "https://www.wikidata.org/wiki/Q24489",
+          "display_name": "Coal",
+          "level": 2,
+          "score": 0.7355058193206787
+        },
+        {
+          "id": "https://openalex.org/C68189081",
+          "wikidata": "https://www.wikidata.org/wiki/Q12748",
+          "display_name": "Fossil fuel",
+          "level": 2,
+          "score": 0.5849863290786743
+        },
+        {
+          "id": "https://openalex.org/C153875185",
+          "wikidata": "https://www.wikidata.org/wiki/Q3304552",
+          "display_name": "Prime mover",
+          "level": 2,
+          "score": 0.5518490076065063
+        },
+        {
+          "id": "https://openalex.org/C39432304",
+          "wikidata": "https://www.wikidata.org/wiki/Q188847",
+          "display_name": "Environmental science",
+          "level": 0,
+          "score": 0.5083364844322205
+        },
+        {
+          "id": "https://openalex.org/C59427239",
+          "wikidata": "https://www.wikidata.org/wiki/Q40858",
+          "display_name": "Natural gas",
+          "level": 2,
+          "score": 0.48651188611984253
+        },
+        {
+          "id": "https://openalex.org/C206658404",
+          "wikidata": "https://www.wikidata.org/wiki/Q12725",
+          "display_name": "Electricity",
+          "level": 2,
+          "score": 0.44288286566734314
+        },
+        {
+          "id": "https://openalex.org/C65440619",
+          "wikidata": "https://www.wikidata.org/wiki/Q177974",
+          "display_name": "Atmosphere (unit)",
+          "level": 2,
+          "score": 0.44229161739349365
+        },
+        {
+          "id": "https://openalex.org/C183237670",
+          "wikidata": "https://www.wikidata.org/wiki/Q16241204",
+          "display_name": "Clean coal technology",
+          "level": 3,
+          "score": 0.4235181212425232
+        },
+        {
+          "id": "https://openalex.org/C175605778",
+          "wikidata": "https://www.wikidata.org/wiki/Q3299701",
+          "display_name": "Natural resource economics",
+          "level": 1,
+          "score": 0.4153786301612854
+        },
+        {
+          "id": "https://openalex.org/C548081761",
+          "wikidata": "https://www.wikidata.org/wiki/Q180388",
+          "display_name": "Waste management",
+          "level": 1,
+          "score": 0.3779376745223999
+        },
+        {
+          "id": "https://openalex.org/C127413603",
+          "wikidata": "https://www.wikidata.org/wiki/Q11023",
+          "display_name": "Engineering",
+          "level": 0,
+          "score": 0.3046310544013977
+        },
+        {
+          "id": "https://openalex.org/C153294291",
+          "wikidata": "https://www.wikidata.org/wiki/Q25261",
+          "display_name": "Meteorology",
+          "level": 1,
+          "score": 0.1738513708114624
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.17141616344451904
+        },
+        {
+          "id": "https://openalex.org/C162324750",
+          "wikidata": "https://www.wikidata.org/wiki/Q8134",
+          "display_name": "Economics",
+          "level": 0,
+          "score": 0.13029849529266357
+        },
+        {
+          "id": "https://openalex.org/C78519656",
+          "wikidata": "https://www.wikidata.org/wiki/Q101333",
+          "display_name": "Mechanical engineering",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C119599485",
+          "wikidata": "https://www.wikidata.org/wiki/Q43035",
+          "display_name": "Electrical engineering",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/b978-0-12-812021-7.00003-8",
+          "doi": "https://doi.org/10.1016/b978-0-12-812021-7.00003-8",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/b978-0-12-812021-7.00003-8",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306463230",
+            "display_name": "Elsevier eBooks",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "ebook platform"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Energy and Climate Change",
+          "raw_type": "book-chapter"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "score": 1,
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
+        },
+        {
+          "score": 0.5690000057220459,
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 14,
+      "referenced_works": [
+        "https://openalex.org/W113718512",
+        "https://openalex.org/W1987284431",
+        "https://openalex.org/W2139274755",
+        "https://openalex.org/W2159968487",
+        "https://openalex.org/W2161355391",
+        "https://openalex.org/W2235208287",
+        "https://openalex.org/W2278938776",
+        "https://openalex.org/W2415597115",
+        "https://openalex.org/W2480778134",
+        "https://openalex.org/W2795275314",
+        "https://openalex.org/W2971024008",
+        "https://openalex.org/W4256588297",
+        "https://openalex.org/W7052273901",
+        "https://openalex.org/W7052596314"
+      ],
+      "related_works": [
+        "https://openalex.org/W4250593173",
+        "https://openalex.org/W2794951188",
+        "https://openalex.org/W2603620864",
+        "https://openalex.org/W2108377484",
+        "https://openalex.org/W7127620913",
+        "https://openalex.org/W1028312727",
+        "https://openalex.org/W579278758",
+        "https://openalex.org/W4402723924",
+        "https://openalex.org/W2602565450",
+        "https://openalex.org/W2092407501"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2794465049",
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2018-04-06T00:00:00"
     },
     {
@@ -119575,7 +119524,7 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 56,
+        "min": 55,
         "max": 64
       },
       "biblio": {
@@ -119890,12 +119839,11 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 4,
+      "referenced_works_count": 3,
       "referenced_works": [
         "https://openalex.org/W2077377887",
         "https://openalex.org/W2106176530",
-        "https://openalex.org/W2148258822",
-        "https://openalex.org/W6635922959"
+        "https://openalex.org/W2148258822"
       ],
       "related_works": [
         "https://openalex.org/W2022878502",
@@ -119917,7 +119865,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-08-23T00:00:00"
     },
     {
@@ -134905,7 +134853,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 15,
+      "referenced_works_count": 13,
       "referenced_works": [
         "https://openalex.org/W2037409667",
         "https://openalex.org/W2041482622",
@@ -134919,9 +134867,7 @@
         "https://openalex.org/W2148258822",
         "https://openalex.org/W2472640958",
         "https://openalex.org/W2492030161",
-        "https://openalex.org/W2536463572",
-        "https://openalex.org/W6635922959",
-        "https://openalex.org/W6789287891"
+        "https://openalex.org/W2536463572"
       ],
       "related_works": [
         "https://openalex.org/W7098443159",
@@ -134938,7 +134884,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2789540826",
       "counts_by_year": [],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2018-03-29T00:00:00"
     },
     {
@@ -135703,7 +135649,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 8,
+      "referenced_works_count": 7,
       "referenced_works": [
         "https://openalex.org/W1642398459",
         "https://openalex.org/W1910957211",
@@ -135711,8 +135657,7 @@
         "https://openalex.org/W2055698954",
         "https://openalex.org/W2171593406",
         "https://openalex.org/W2235208287",
-        "https://openalex.org/W2335907017",
-        "https://openalex.org/W6635922959"
+        "https://openalex.org/W2335907017"
       ],
       "related_works": [
         "https://openalex.org/W4410585222",
@@ -135729,7 +135674,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2794958447",
       "counts_by_year": [],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2018-04-06T00:00:00"
     },
     {
@@ -145946,7 +145891,7 @@
         {
           "author_position": "middle",
           "author": {
-            "id": null,
+            "id": "https://openalex.org/A5133281753",
             "display_name": "Li Cheng",
             "type": null,
             "orcid": "https://orcid.org/0009-0004-8898-4493",
@@ -146524,7 +146469,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7154993656",
       "counts_by_year": [],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2026-04-21T00:00:00"
     },
     {

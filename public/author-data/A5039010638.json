@@ -19,7 +19,7 @@
     ],
     "full_name": "Mohamed Omar Abouelresh",
     "works_count": 54,
-    "cited_by_count": 1205,
+    "cited_by_count": 1206,
     "summary_stats": {
       "2yr_mean_citedness": 7,
       "h_index": 19,
@@ -410,7 +410,7 @@
         "year": 2021,
         "works_count": 3,
         "oa_works_count": 2,
-        "cited_by_count": 149
+        "cited_by_count": 150
       },
       {
         "year": 2022,
@@ -439,7 +439,7 @@
       {
         "year": 2026,
         "works_count": 5,
-        "oa_works_count": 2,
+        "oa_works_count": 1,
         "cited_by_count": 156
       }
     ],
@@ -456,7 +456,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5039010638",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5039010638",
-    "updated_date": "2026-12-01T10:48:37",
+    "updated_date": "2026-12-03T09:59:31",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -2414,13 +2414,13 @@
         "value_usd": 4090
       },
       "apc_paid": null,
-      "fwci": 11.6265,
+      "fwci": 11.6128,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 200,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99325672,
+        "value": 0.99325416,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -2791,7 +2791,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 25,
+      "referenced_works_count": 24,
       "referenced_works": [
         "https://openalex.org/W594987929",
         "https://openalex.org/W1553756244",
@@ -2816,8 +2816,7 @@
         "https://openalex.org/W2256309802",
         "https://openalex.org/W2517794345",
         "https://openalex.org/W2555889613",
-        "https://openalex.org/W3092575608",
-        "https://openalex.org/W6730385118"
+        "https://openalex.org/W3092575608"
       ],
       "related_works": [
         "https://openalex.org/W2621384949",
@@ -2875,7 +2874,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2017-06-05T00:00:00"
     },
     {
@@ -4217,13 +4216,13 @@
         "value_usd": 2490
       },
       "apc_paid": null,
-      "fwci": 4.063,
+      "fwci": 4.0327,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90241583,
+        "value": 0.90178319,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -4596,7 +4595,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 43,
+      "referenced_works_count": 42,
       "referenced_works": [
         "https://openalex.org/W368438504",
         "https://openalex.org/W1244235618",
@@ -4639,7 +4638,6 @@
         "https://openalex.org/W4391847286",
         "https://openalex.org/W4392643134",
         "https://openalex.org/W4413982663",
-        "https://openalex.org/W6904037429",
         "https://openalex.org/W6998671254"
       ],
       "related_works": [
@@ -4660,7 +4658,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2026-07-28T00:00:00"
     },
     {
@@ -6659,9 +6657,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.7605999708175659,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "score": 0.7605999708175659
         }
       ],
       "study_designs": [],
@@ -7578,13 +7576,13 @@
         "value_usd": 3690
       },
       "apc_paid": null,
-      "fwci": 3.7931,
+      "fwci": 3.7925,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93736674,
+        "value": 0.93690011,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7894,9 +7892,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.4390000104904175,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "score": 0.4390000104904175
         }
       ],
       "study_designs": [],
@@ -7913,7 +7911,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 83,
+      "referenced_works_count": 82,
       "referenced_works": [
         "https://openalex.org/W77019426",
         "https://openalex.org/W630757218",
@@ -7996,8 +7994,7 @@
         "https://openalex.org/W4385606851",
         "https://openalex.org/W4386913287",
         "https://openalex.org/W4387404935",
-        "https://openalex.org/W4404010289",
-        "https://openalex.org/W6607052535"
+        "https://openalex.org/W4404010289"
       ],
       "related_works": [
         "https://openalex.org/W4392643134",
@@ -8026,7 +8023,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2024-02-16T00:00:00"
     },
     {
@@ -9096,14 +9093,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "score": 0.5769000053405762
         },
         {
-          "score": 0.4390000104904175,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "score": 0.4390000104904175
         }
       ],
       "study_designs": [],
@@ -11623,13 +11620,13 @@
         "currency": "USD",
         "value_usd": 3490
       },
-      "fwci": 3.2289,
+      "fwci": 3.2451,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 29,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92593989,
+        "value": 0.92618529,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -12160,7 +12157,7 @@
         "pdf": "https://content.openalex.org/works/W4296311853.pdf",
         "grobid_xml": "https://content.openalex.org/works/W4296311853.grobid-xml"
       },
-      "referenced_works_count": 100,
+      "referenced_works_count": 99,
       "referenced_works": [
         "https://openalex.org/W66535315",
         "https://openalex.org/W99476850",
@@ -12260,8 +12257,7 @@
         "https://openalex.org/W4221132153",
         "https://openalex.org/W4223471131",
         "https://openalex.org/W4280627044",
-        "https://openalex.org/W4293215550",
-        "https://openalex.org/W6676331081"
+        "https://openalex.org/W4293215550"
       ],
       "related_works": [
         "https://openalex.org/W4291718810",
@@ -12978,7 +12974,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2022-09-20T00:00:00"
     },
     {
@@ -14324,13 +14320,13 @@
         "currency": "EUR",
         "value_usd": 1469
       },
-      "fwci": 1.0333,
+      "fwci": 1.0368,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 43,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74283941,
+        "value": 0.74249956,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14782,14 +14778,14 @@
         "https://openalex.org/W2138666479",
         "https://openalex.org/W2139754427",
         "https://openalex.org/W2150922969",
+        "https://openalex.org/W2156037206",
         "https://openalex.org/W2161051067",
         "https://openalex.org/W2166476646",
         "https://openalex.org/W2201963629",
         "https://openalex.org/W2224832301",
         "https://openalex.org/W2597292903",
         "https://openalex.org/W2889438080",
-        "https://openalex.org/W2954418505",
-        "https://openalex.org/W6743428398"
+        "https://openalex.org/W2954418505"
       ],
       "related_works": [
         "https://openalex.org/W2166476646",
@@ -15552,7 +15548,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -16141,14 +16137,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.9786999821662903,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.9786999821662903
         },
         {
-          "score": 0.5690000057220459,
+          "id": "https://metadata.un.org/sdg/7",
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -17748,13 +17744,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 2.9244,
+      "fwci": 2.9066,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 21,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90966618,
+        "value": 0.90872545,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -18056,7 +18052,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 50,
+      "referenced_works_count": 49,
       "referenced_works": [
         "https://openalex.org/W46170465",
         "https://openalex.org/W53698349",
@@ -18106,7 +18102,6 @@
         "https://openalex.org/W4210924819",
         "https://openalex.org/W4250667253",
         "https://openalex.org/W4254191993",
-        "https://openalex.org/W6726145131",
         "https://openalex.org/W7096120483"
       ],
       "related_works": [
@@ -18140,7 +18135,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2023-06-25T00:00:00"
     },
     {
@@ -19519,9 +19514,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.4390000104904175,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "score": 0.4390000104904175
         }
       ],
       "study_designs": [],
@@ -20423,9 +20418,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.9786999821662903,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -23373,13 +23368,13 @@
         "currency": "USD",
         "value_usd": 750
       },
-      "fwci": 2.4347,
+      "fwci": 2.4408,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 29,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87411948,
+        "value": 0.87423341,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23795,7 +23790,7 @@
           "id": "pmh:oai:europepmc.org:6774136",
           "doi": null,
           "is_oa": true,
-          "landing_page_url": "http://europepmc.org/pmc/articles/PMC7864083",
+          "landing_page_url": "https://europepmc.org/articles/PMC7864083",
           "pdf_url": null,
           "source": {
             "id": "https://openalex.org/S4306400806",
@@ -24722,7 +24717,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-02T15:51:56.393564",
       "created_date": "2020-10-08T00:00:00"
     },
     {
@@ -26523,9 +26518,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.8518999814987183,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "score": 0.8518999814987183
         }
       ],
       "study_designs": [],
@@ -27997,9 +27992,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.8125,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "score": 0.8125
         }
       ],
       "study_designs": [],
@@ -28738,14 +28733,14 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.47999998927116394,
+          "id": "https://metadata.un.org/sdg/11",
           "display_name": "Sustainable cities and communities",
-          "id": "https://metadata.un.org/sdg/11"
+          "score": 0.47999998927116394
         },
         {
-          "score": 0.4390000104904175,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "score": 0.4390000104904175
         }
       ],
       "study_designs": [],
@@ -30082,13 +30077,13 @@
         "value_usd": 3370
       },
       "apc_paid": null,
-      "fwci": 1.3625,
+      "fwci": 1.3612,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80821279,
+        "value": 0.80744064,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30398,7 +30393,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 40,
+      "referenced_works_count": 37,
       "referenced_works": [
         "https://openalex.org/W180795613",
         "https://openalex.org/W577934742",
@@ -30436,10 +30431,7 @@
         "https://openalex.org/W2494068967",
         "https://openalex.org/W2495815464",
         "https://openalex.org/W3160516621",
-        "https://openalex.org/W4229658738",
-        "https://openalex.org/W6721030344",
-        "https://openalex.org/W6760064210",
-        "https://openalex.org/W6827245530"
+        "https://openalex.org/W4229658738"
       ],
       "related_works": [
         "https://openalex.org/W576717911",
@@ -30476,7 +30468,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -32533,9 +32525,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -37056,9 +37048,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -37989,9 +37981,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.75,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.75
         }
       ],
       "study_designs": [],
@@ -39376,9 +39368,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -53002,9 +52994,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -53831,9 +53823,9 @@
       "primary_location": {
         "id": "doi:10.1111/1440-1703.70118",
         "doi": "https://doi.org/10.1111/1440-1703.70118",
-        "is_oa": true,
+        "is_oa": false,
         "landing_page_url": "https://doi.org/10.1111/1440-1703.70118",
-        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1440-1703.70118",
+        "pdf_url": null,
         "source": {
           "id": "https://openalex.org/S56956558",
           "display_name": "Ecological Research",
@@ -53883,9 +53875,9 @@
         "crossref"
       ],
       "open_access": {
-        "is_oa": true,
-        "oa_status": "bronze",
-        "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1440-1703.70118",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
         "any_repository_has_fulltext": false
       },
       "authorships": [
@@ -54543,9 +54535,9 @@
         {
           "id": "doi:10.1111/1440-1703.70118",
           "doi": "https://doi.org/10.1111/1440-1703.70118",
-          "is_oa": true,
+          "is_oa": false,
           "landing_page_url": "https://doi.org/10.1111/1440-1703.70118",
-          "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1440-1703.70118",
+          "pdf_url": null,
           "source": {
             "id": "https://openalex.org/S56956558",
             "display_name": "Ecological Research",
@@ -54584,72 +54576,27 @@
           "raw_type": "journal-article"
         }
       ],
-      "best_oa_location": {
-        "id": "doi:10.1111/1440-1703.70118",
-        "doi": "https://doi.org/10.1111/1440-1703.70118",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1111/1440-1703.70118",
-        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1440-1703.70118",
-        "source": {
-          "id": "https://openalex.org/S56956558",
-          "display_name": "Ecological Research",
-          "issn_l": "0912-3814",
-          "issn": [
-            "0912-3814",
-            "1440-1703"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-b",
-            "jufo-1",
-            "norway-1",
-            "poland-70",
-            "russia-white-list-2"
-          ],
-          "host_organization": "https://openalex.org/P4310320595",
-          "host_organization_name": "Wiley",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320595"
-          ],
-          "host_organization_lineage_names": [
-            "Wiley"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Ecological Research",
-        "raw_type": "journal-article"
-      },
+      "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.9599999785423279,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "score": 0.9599999785423279
         },
         {
-          "score": 0.40450000762939453,
+          "id": "https://metadata.un.org/sdg/2",
           "display_name": "Zero hunger",
-          "id": "https://metadata.un.org/sdg/2"
+          "score": 0.40450000762939453
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "pdf": false,
+        "grobid_xml": false
       },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W7204596775.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W7204596775.grobid-xml"
-      },
+      "content_urls": null,
       "referenced_works_count": 141,
       "referenced_works": [
         "https://openalex.org/W119345078",
@@ -55397,7 +55344,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7204596775",
       "counts_by_year": [],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2026-08-29T00:00:00"
     },
     {
@@ -56100,9 +56047,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.8518999814987183,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "score": 0.8518999814987183
         }
       ],
       "study_designs": [],
@@ -57539,19 +57486,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 1
         },
         {
-          "score": 1,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "score": 1
         },
         {
-          "score": 0.7605999708175659,
+          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "score": 0.7605999708175659
         }
       ],
       "study_designs": [],

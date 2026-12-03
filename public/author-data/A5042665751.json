@@ -19,7 +19,7 @@
     ],
     "full_name": "Mohammed A. Al-Masrahy",
     "works_count": 18,
-    "cited_by_count": 311,
+    "cited_by_count": 312,
     "summary_stats": {
       "2yr_mean_citedness": 4,
       "h_index": 6,
@@ -49,6 +49,21 @@
           2022,
           2015,
           2013
+        ]
+      },
+      {
+        "institution": {
+          "id": "https://openalex.org/I134085113",
+          "ror": "https://ror.org/03yez3163",
+          "display_name": "King Fahd University of Petroleum and Minerals",
+          "country_code": "SA",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I134085113"
+          ]
+        },
+        "years": [
+          2011
         ]
       },
       {
@@ -176,7 +191,7 @@
       {
         "id": "https://openalex.org/T12383",
         "display_name": "Aeolian processes and effects",
-        "value": 0.0000878,
+        "value": 0.0000879,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -210,7 +225,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000222,
+        "value": 0.0000223,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -308,7 +323,7 @@
         "year": 2014,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 2
+        "cited_by_count": 1
       },
       {
         "year": 2015,
@@ -380,7 +395,7 @@
         "year": 2026,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 28
+        "cited_by_count": 30
       }
     ],
     "display_name_alternatives": [
@@ -396,7 +411,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5042665751",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5042665751",
-    "updated_date": "2026-12-01T10:48:37",
+    "updated_date": "2026-12-03T09:59:31",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -579,13 +594,13 @@
         "value_usd": 3840
       },
       "apc_paid": null,
-      "fwci": 10.3194,
+      "fwci": 10.3557,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 173,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99014863,
+        "value": 0.99029631,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -901,14 +916,14 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1999436875.pdf",
         "grobid_xml": "https://content.openalex.org/works/W1999436875.grobid-xml"
       },
-      "referenced_works_count": 96,
+      "referenced_works_count": 95,
       "referenced_works": [
         "https://openalex.org/W27219116",
         "https://openalex.org/W588146161",
@@ -1004,7 +1019,6 @@
         "https://openalex.org/W4234243155",
         "https://openalex.org/W4234867588",
         "https://openalex.org/W4241301645",
-        "https://openalex.org/W6731132686",
         "https://openalex.org/W7055719650"
       ],
       "related_works": [
@@ -1071,7 +1085,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -1253,13 +1267,13 @@
         "value_usd": 3840
       },
       "apc_paid": null,
-      "fwci": 2.8847,
+      "fwci": 2.5737,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 84,
+      "cited_by_count": 83,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87949686,
+        "value": 0.86394958,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1567,19 +1581,19 @@
       "sustainable_development_goals": [
         {
           "score": 0.4399999976158142,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 64,
+      "referenced_works_count": 63,
       "referenced_works": [
         "https://openalex.org/W81676812",
         "https://openalex.org/W85092935",
@@ -1642,7 +1656,6 @@
         "https://openalex.org/W4234867588",
         "https://openalex.org/W4238884877",
         "https://openalex.org/W4249886930",
-        "https://openalex.org/W6782130160",
         "https://openalex.org/W7011703985",
         "https://openalex.org/W7055719650"
       ],
@@ -1711,10 +1724,10 @@
         },
         {
           "year": 2014,
-          "cited_by_count": 2
+          "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -2054,15 +2067,15 @@
         "currency": "USD",
         "value_usd": 4250
       },
-      "fwci": 2.9275,
+      "fwci": 3.331,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 7,
+      "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8986626,
+        "value": 0.91946489,
         "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
+        "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
         "min": 93,
@@ -2485,8 +2498,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 128,
@@ -3383,14 +3396,14 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2025,
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2025-03-13T00:00:00"
     },
     {
@@ -3846,19 +3859,19 @@
         "value_usd": 3390
       },
       "apc_paid": null,
-      "fwci": 2.196,
+      "fwci": 2.3952,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 11,
+      "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86211798,
+        "value": 0.87522218,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 89,
-        "max": 90
+        "min": 90,
+        "max": 91
       },
       "biblio": {
         "volume": "49",
@@ -4160,8 +4173,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 62,
@@ -4246,7 +4259,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2025,
@@ -4257,7 +4270,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2024-01-03T00:00:00"
     },
     {
@@ -4389,13 +4402,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.6473,
+      "fwci": 5.6453,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93509128,
+        "value": 0.9351176,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -4632,11 +4645,11 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 34,
+      "referenced_works_count": 33,
       "referenced_works": [
         "https://openalex.org/W85408944",
         "https://openalex.org/W1520751961",
@@ -4670,7 +4683,6 @@
         "https://openalex.org/W2249912291",
         "https://openalex.org/W2485056805",
         "https://openalex.org/W4233054231",
-        "https://openalex.org/W6631596386",
         "https://openalex.org/W7167391170"
       ],
       "related_works": [
@@ -5513,7 +5525,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2017-06-09T00:00:00"
     },
     {
@@ -5941,8 +5953,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 45,
@@ -7339,8 +7351,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -8718,8 +8730,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -9857,8 +9869,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": false
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1591747868.pdf"
@@ -10729,23 +10741,47 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Al-Masrahy, Mohammed Ali",
-          "raw_affiliation_strings": [],
+          "raw_affiliation_strings": [
+            "King Fahd University of Petroleum and Minerals"
+          ],
           "raw_orcid": null,
-          "affiliations": []
+          "affiliations": [
+            {
+              "raw_affiliation_string": "King Fahd University of Petroleum and Minerals",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5042665751"
       ],
-      "corresponding_institution_ids": [],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
       "apc_list": null,
       "apc_paid": null,
       "fwci": null,
@@ -10968,8 +11004,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -11002,7 +11038,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-16T12:05:36.265796",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2026-07-05T00:00:00"
     },
     {
@@ -11652,8 +11688,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 111,
@@ -13105,8 +13141,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 1,
@@ -13974,8 +14010,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -15066,8 +15102,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -16159,8 +16195,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 26,
@@ -17722,8 +17758,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 22,
@@ -19284,8 +19320,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -19756,8 +19792,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W76048826.pdf",
