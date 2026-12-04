@@ -22,7 +22,7 @@
     ],
     "full_name": "Osman Mahmoud Abdullatif",
     "works_count": 150,
-    "cited_by_count": 1184,
+    "cited_by_count": 1185,
     "summary_stats": {
       "2yr_mean_citedness": 0.5,
       "h_index": 20,
@@ -474,7 +474,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5028390167",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5028390167",
-    "updated_date": "2026-12-03T09:59:31",
+    "updated_date": "2026-12-04T09:47:04",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1258,13 +1258,13 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 2.0639,
+      "fwci": 2.0709,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 48,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8326132,
+        "value": 0.8327991,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1538,7 +1538,7 @@
         {
           "id": "https://openalex.org/F4320309593",
           "display_name": "Utah Agricultural Experiment Station",
-          "ror": "https://ror.org/00h6set76"
+          "ror": "https://ror.org/02d5zdh33"
         },
         {
           "id": "https://openalex.org/F4320322323",
@@ -1648,7 +1648,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -1849,7 +1849,7 @@
       "fwci": 0,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 53,
+      "cited_by_count": 54,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0,
@@ -2287,7 +2287,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -25180,9 +25180,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.821399986743927,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -31881,9 +31881,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
+          "score": 0.8999000191688538,
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8999000191688538
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -39665,9 +39665,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -62297,9 +62297,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -71645,9 +71645,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
+          "score": 0.53329998254776,
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.53329998254776
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -79163,9 +79163,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.4399999976158142,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -79698,9 +79698,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
+          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -82118,9 +82118,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Quality education",
+          "score": 0.975600004196167,
           "id": "https://metadata.un.org/sdg/4",
-          "score": 0.975600004196167
+          "display_name": "Quality education"
         }
       ],
       "study_designs": [],
@@ -91986,9 +91986,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -101241,9 +101241,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
+          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -106812,9 +106812,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.46149998903274536,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.46149998903274536
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],

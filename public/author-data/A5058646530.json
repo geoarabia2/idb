@@ -21,7 +21,7 @@
     ],
     "full_name": "DROSTE, HENK, Shell Research B.V.,",
     "works_count": 52,
-    "cited_by_count": 2780,
+    "cited_by_count": 2782,
     "summary_stats": {
       "2yr_mean_citedness": 2.6666666666666665,
       "h_index": 22,
@@ -291,7 +291,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000457,
+        "value": 0.0000458,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -515,7 +515,7 @@
         "year": 2021,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 168
+        "cited_by_count": 169
       },
       {
         "year": 2022,
@@ -533,7 +533,7 @@
         "year": 2024,
         "works_count": 5,
         "oa_works_count": 5,
-        "cited_by_count": 202
+        "cited_by_count": 203
       },
       {
         "year": 2025,
@@ -563,7 +563,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5058646530",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5058646530",
-    "updated_date": "2026-12-02T16:43:27",
+    "updated_date": "2026-12-04T09:47:04",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1159,8 +1159,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2939888277.pdf",
@@ -2553,13 +2553,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 9.9462,
+      "fwci": 9.9402,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 247,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98775689,
+        "value": 0.9877551,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2859,18 +2859,18 @@
           "landing_page_url": "https://research.vu.nl/en/publications/96c12e70-7d30-4e0f-9797-7a04b220f6d7",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S4306401843",
-            "display_name": "Data Archiving and Networked Services (DANS)",
+            "id": "https://openalex.org/S4306401107",
+            "display_name": "VU Research Portal",
             "issn_l": null,
             "issn": null,
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
             "listed_in": [],
-            "host_organization": "https://openalex.org/I1322597698",
-            "host_organization_name": "Royal Netherlands Academy of Arts and Sciences",
+            "host_organization": "https://openalex.org/I865915315",
+            "host_organization_name": "Vrije Universiteit Amsterdam",
             "host_organization_lineage": [
-              "https://openalex.org/I1322597698"
+              "https://openalex.org/I865915315"
             ],
             "host_organization_lineage_names": [],
             "type": "repository"
@@ -2935,8 +2935,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2774779682.pdf",
@@ -3931,7 +3931,7 @@
           "cited_by_count": 9
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2017-12-22T00:00:00"
     },
     {
@@ -4394,8 +4394,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 120,
@@ -5887,8 +5887,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 66,
@@ -7618,8 +7618,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 64,
@@ -8730,8 +8730,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 86,
@@ -10127,8 +10127,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -11050,8 +11050,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -11064,8 +11064,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 79,
@@ -12164,13 +12164,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.7127,
+      "fwci": 4.692,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 135,
+      "cited_by_count": 136,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93570319,
+        "value": 0.93530787,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -12505,8 +12505,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -13016,7 +13016,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 7
+          "cited_by_count": 8
         },
         {
           "year": 2020,
@@ -13055,7 +13055,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -13889,8 +13889,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2773138833.pdf",
@@ -15688,8 +15688,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 409,
@@ -17542,8 +17542,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -19065,8 +19065,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -20757,8 +20757,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 79,
@@ -22160,8 +22160,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 40,
@@ -23817,13 +23817,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 10.8469,
+      "fwci": 10.125,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 53,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97289973,
+        "value": 0.97289157,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -24042,8 +24042,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -24596,8 +24596,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -25774,8 +25774,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 46,
@@ -26865,8 +26865,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -28821,8 +28821,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 12,
@@ -29917,8 +29917,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 32,
@@ -31759,8 +31759,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 61,
@@ -32879,8 +32879,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -33744,8 +33744,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -34269,16 +34269,16 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -34932,8 +34932,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -35826,8 +35826,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -36747,6 +36747,580 @@
       "created_date": "2022-05-12T00:00:00"
     },
     {
+      "id": "https://openalex.org/W1888245519",
+      "doi": null,
+      "title": "AAPG Memoir 74, Chapter 24: Paleozoic Stratigraphy and Hydrocarbon Habitat of the Arabian Plate",
+      "display_name": "AAPG Memoir 74, Chapter 24: Paleozoic Stratigraphy and Hydrocarbon Habitat of the Arabian Plate",
+      "alternate_titles": [],
+      "publication_year": 2001,
+      "publication_date": "2001-01-01",
+      "publication_date_precision": null,
+      "ids": {
+        "openalex": "https://openalex.org/W1888245519",
+        "mag": "1888245519"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "mag:1888245519",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "http://archives.datapages.com/data/specpubs/memoir74/m74ch24/images/m74ch24.pdf",
+        "pdf_url": null,
+        "source": null,
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": null
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W1888245519"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5058646530",
+            "display_name": "Henk Droste",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0008-1422-1783",
+            "observed_orcids": [
+              "https://orcid.org/0009-0008-1422-1783"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Henk Droste",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5058646530"
+      ],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 14,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 80,
+        "max": 81
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "483",
+        "last_page": "515"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10399",
+        "display_name": "Hydrocarbon exploration and reservoir analysis",
+        "score": 0.5976999998092651,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1907",
+          "display_name": "Geology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.5976999998092651,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0.3799000084400177,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.013500000350177288,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/paleozoic-stratigraphy",
+          "display_name": "Paleozoic stratigraphy",
+          "score": 0.9990000128746033
+        },
+        {
+          "id": "https://openalex.org/keywords/oil-reservoirs",
+          "display_name": "hydrocarbon reservoirs",
+          "score": 0.6970000267028809
+        },
+        {
+          "id": "https://openalex.org/keywords/arabian-plate",
+          "display_name": "Arabian Plate",
+          "score": 0.9269999861717224
+        },
+        {
+          "id": "https://openalex.org/keywords/khuff-formation",
+          "display_name": "Khuff Formation",
+          "score": 0.7059999704360962
+        },
+        {
+          "id": "https://openalex.org/keywords/frontier-based-exploration",
+          "display_name": "frontier exploration",
+          "score": 0.6150000095367432
+        },
+        {
+          "id": "https://openalex.org/keywords/zagros-region",
+          "display_name": "Zagros region",
+          "score": 0.6669999957084656
+        },
+        {
+          "id": "https://openalex.org/keywords/gulf-region",
+          "display_name": "Gulf region",
+          "score": 0.7070000171661377
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C13106087",
+          "wikidata": "https://www.wikidata.org/wiki/Q75507",
+          "display_name": "Paleozoic",
+          "level": 2,
+          "score": 0.9418278932571411
+        },
+        {
+          "id": "https://openalex.org/C83365034",
+          "wikidata": "https://www.wikidata.org/wiki/Q76402",
+          "display_name": "Permian",
+          "level": 3,
+          "score": 0.7863476872444153
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.7405750751495361
+        },
+        {
+          "id": "https://openalex.org/C68189081",
+          "wikidata": "https://www.wikidata.org/wiki/Q12748",
+          "display_name": "Fossil fuel",
+          "level": 2,
+          "score": 0.6131426692008972
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.5964016914367676
+        },
+        {
+          "id": "https://openalex.org/C109281948",
+          "wikidata": "https://www.wikidata.org/wiki/Q134783",
+          "display_name": "Stratigraphy",
+          "level": 3,
+          "score": 0.4974043667316437
+        },
+        {
+          "id": "https://openalex.org/C548895740",
+          "wikidata": "https://www.wikidata.org/wiki/Q22656",
+          "display_name": "Petroleum",
+          "level": 2,
+          "score": 0.49238836765289307
+        },
+        {
+          "id": "https://openalex.org/C2778571376",
+          "wikidata": "https://www.wikidata.org/wiki/Q1355821",
+          "display_name": "Frontier",
+          "level": 2,
+          "score": 0.4141646921634674
+        },
+        {
+          "id": "https://openalex.org/C166957645",
+          "wikidata": "https://www.wikidata.org/wiki/Q23498",
+          "display_name": "Archaeology",
+          "level": 1,
+          "score": 0.24493542313575745
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.18629056215286255
+        },
+        {
+          "id": "https://openalex.org/C77928131",
+          "wikidata": "https://www.wikidata.org/wiki/Q193343",
+          "display_name": "Tectonics",
+          "level": 2,
+          "score": 0.1078764796257019
+        },
+        {
+          "id": "https://openalex.org/C127413603",
+          "wikidata": "https://www.wikidata.org/wiki/Q11023",
+          "display_name": "Engineering",
+          "level": 0,
+          "score": 0.07159140706062317
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.06144434213638306
+        },
+        {
+          "id": "https://openalex.org/C548081761",
+          "wikidata": "https://www.wikidata.org/wiki/Q180388",
+          "display_name": "Waste management",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "mag:1888245519",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "http://archives.datapages.com/data/specpubs/memoir74/m74ch24/images/m74ch24.pdf",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": null
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W2939888277",
+        "https://openalex.org/W2188076273",
+        "https://openalex.org/W3204975332",
+        "https://openalex.org/W29339933",
+        "https://openalex.org/W2108453424",
+        "https://openalex.org/W2156954622",
+        "https://openalex.org/W4403075142",
+        "https://openalex.org/W4414232043",
+        "https://openalex.org/W159079554",
+        "https://openalex.org/W2273976181"
+      ],
+      "abstract_inverted_index": {
+        "The": [
+          0
+        ],
+        "Paleozoic": [
+          1,
+          40
+        ],
+        "section": [
+          2
+        ],
+        "became": [
+          3
+        ],
+        "prospective": [
+          4
+        ],
+        "during": [
+          5
+        ],
+        "the": [
+          6,
+          10,
+          15,
+          22,
+          39,
+          43,
+          48,
+          57
+        ],
+        "early": [
+          7
+        ],
+        "1970s": [
+          8
+        ],
+        "when": [
+          9
+        ],
+        "enormous": [
+          11
+        ],
+        "gas": [
+          12,
+          61
+        ],
+        "reserves": [
+          13,
+          62
+        ],
+        "in": [
+          14,
+          21,
+          31
+        ],
+        "Permian": [
+          16
+        ],
+        "Khuff": [
+          17
+        ],
+        "reservoirs": [
+          18
+        ],
+        "were": [
+          19
+        ],
+        "delineated": [
+          20
+        ],
+        "Gulf": [
+          23
+        ],
+        "and": [
+          24,
+          27,
+          68
+        ],
+        "Zagros": [
+          25
+        ],
+        "regions": [
+          26
+        ],
+        "oil": [
+          28,
+          52
+        ],
+        "was": [
+          29
+        ],
+        "discovered": [
+          30
+        ],
+        "Oman.": [
+          32
+        ],
+        "Since": [
+          33
+        ],
+        "then,": [
+          34
+        ],
+        "frontier": [
+          35
+        ],
+        "exploration": [
+          36
+        ],
+        "has": [
+          37
+        ],
+        "targeted": [
+          38
+        ],
+        "System": [
+          41
+        ],
+        "throughout": [
+          42
+        ],
+        "Middle": [
+          44
+        ],
+        "East,": [
+          45
+        ],
+        "driven": [
+          46
+        ],
+        "by": [
+          47
+        ],
+        "need": [
+          49,
+          58
+        ],
+        "to": [
+          50,
+          59,
+          63
+        ],
+        "replace": [
+          51
+        ],
+        "production": [
+          53
+        ],
+        "from": [
+          54
+        ],
+        "maturing": [
+          55
+        ],
+        "fields,": [
+          56
+        ],
+        "add": [
+          60
+        ],
+        "meet": [
+          64
+        ],
+        "local": [
+          65
+        ],
+        "energy": [
+          66
+        ],
+        "requirements,": [
+          67
+        ],
+        "other": [
+          69
+        ],
+        "economic": [
+          70
+        ],
+        "considerations.": [
+          71
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1888245519",
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        }
+      ],
+      "updated_date": "2026-12-04T08:57:22.847569",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W2051588678",
       "doi": "https://doi.org/10.3997/2214-4609.20145350",
       "title": "Stratigraphic Framework of the Natih Formation in the Sultanate of Oman",
@@ -37027,8 +37601,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -37456,8 +38030,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 1,
@@ -37717,13 +38291,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.2182,
+      "fwci": 3.9375,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95121951,
+        "value": 0.94879518,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -37940,8 +38514,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -37972,580 +38546,6 @@
       ],
       "updated_date": "2026-11-16T12:05:36.265796",
       "created_date": "2026-09-16T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W1888245519",
-      "doi": null,
-      "title": "AAPG Memoir 74, Chapter 24: Paleozoic Stratigraphy and Hydrocarbon Habitat of the Arabian Plate",
-      "display_name": "AAPG Memoir 74, Chapter 24: Paleozoic Stratigraphy and Hydrocarbon Habitat of the Arabian Plate",
-      "alternate_titles": [],
-      "publication_year": 2001,
-      "publication_date": "2001-01-01",
-      "publication_date_precision": null,
-      "ids": {
-        "openalex": "https://openalex.org/W1888245519",
-        "mag": "1888245519"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "mag:1888245519",
-        "doi": null,
-        "is_oa": false,
-        "landing_page_url": "http://archives.datapages.com/data/specpubs/memoir74/m74ch24/images/m74ch24.pdf",
-        "pdf_url": null,
-        "source": null,
-        "license": null,
-        "license_id": null,
-        "version": null,
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": null,
-        "raw_type": null
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W1888245519"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5058646530",
-            "display_name": "Henk Droste",
-            "type": null,
-            "orcid": "https://orcid.org/0009-0008-1422-1783",
-            "observed_orcids": [
-              "https://orcid.org/0009-0008-1422-1783"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Henk Droste",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5058646530"
-      ],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 0,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 13,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 79,
-        "max": 80
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": "483",
-        "last_page": "515"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10399",
-        "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "score": 0.5976999998092651,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1907",
-          "display_name": "Geology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.5976999998092651,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0.3799000084400177,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.013500000350177288,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/paleozoic-stratigraphy",
-          "display_name": "Paleozoic stratigraphy",
-          "score": 0.9990000128746033
-        },
-        {
-          "id": "https://openalex.org/keywords/oil-reservoirs",
-          "display_name": "hydrocarbon reservoirs",
-          "score": 0.6970000267028809
-        },
-        {
-          "id": "https://openalex.org/keywords/arabian-plate",
-          "display_name": "Arabian Plate",
-          "score": 0.9269999861717224
-        },
-        {
-          "id": "https://openalex.org/keywords/khuff-formation",
-          "display_name": "Khuff Formation",
-          "score": 0.7059999704360962
-        },
-        {
-          "id": "https://openalex.org/keywords/frontier-based-exploration",
-          "display_name": "frontier exploration",
-          "score": 0.6150000095367432
-        },
-        {
-          "id": "https://openalex.org/keywords/zagros-region",
-          "display_name": "Zagros region",
-          "score": 0.6669999957084656
-        },
-        {
-          "id": "https://openalex.org/keywords/gulf-region",
-          "display_name": "Gulf region",
-          "score": 0.7070000171661377
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C13106087",
-          "wikidata": "https://www.wikidata.org/wiki/Q75507",
-          "display_name": "Paleozoic",
-          "level": 2,
-          "score": 0.9418278932571411
-        },
-        {
-          "id": "https://openalex.org/C83365034",
-          "wikidata": "https://www.wikidata.org/wiki/Q76402",
-          "display_name": "Permian",
-          "level": 3,
-          "score": 0.7863476872444153
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.7405750751495361
-        },
-        {
-          "id": "https://openalex.org/C68189081",
-          "wikidata": "https://www.wikidata.org/wiki/Q12748",
-          "display_name": "Fossil fuel",
-          "level": 2,
-          "score": 0.6131426692008972
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.5964016914367676
-        },
-        {
-          "id": "https://openalex.org/C109281948",
-          "wikidata": "https://www.wikidata.org/wiki/Q134783",
-          "display_name": "Stratigraphy",
-          "level": 3,
-          "score": 0.4974043667316437
-        },
-        {
-          "id": "https://openalex.org/C548895740",
-          "wikidata": "https://www.wikidata.org/wiki/Q22656",
-          "display_name": "Petroleum",
-          "level": 2,
-          "score": 0.49238836765289307
-        },
-        {
-          "id": "https://openalex.org/C2778571376",
-          "wikidata": "https://www.wikidata.org/wiki/Q1355821",
-          "display_name": "Frontier",
-          "level": 2,
-          "score": 0.4141646921634674
-        },
-        {
-          "id": "https://openalex.org/C166957645",
-          "wikidata": "https://www.wikidata.org/wiki/Q23498",
-          "display_name": "Archaeology",
-          "level": 1,
-          "score": 0.24493542313575745
-        },
-        {
-          "id": "https://openalex.org/C205649164",
-          "wikidata": "https://www.wikidata.org/wiki/Q1071",
-          "display_name": "Geography",
-          "level": 0,
-          "score": 0.18629056215286255
-        },
-        {
-          "id": "https://openalex.org/C77928131",
-          "wikidata": "https://www.wikidata.org/wiki/Q193343",
-          "display_name": "Tectonics",
-          "level": 2,
-          "score": 0.1078764796257019
-        },
-        {
-          "id": "https://openalex.org/C127413603",
-          "wikidata": "https://www.wikidata.org/wiki/Q11023",
-          "display_name": "Engineering",
-          "level": 0,
-          "score": 0.07159140706062317
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.06144434213638306
-        },
-        {
-          "id": "https://openalex.org/C548081761",
-          "wikidata": "https://www.wikidata.org/wiki/Q180388",
-          "display_name": "Waste management",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "mag:1888245519",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "http://archives.datapages.com/data/specpubs/memoir74/m74ch24/images/m74ch24.pdf",
-          "pdf_url": null,
-          "source": null,
-          "license": null,
-          "license_id": null,
-          "version": null,
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": null
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W2939888277",
-        "https://openalex.org/W2188076273",
-        "https://openalex.org/W3204975332",
-        "https://openalex.org/W29339933",
-        "https://openalex.org/W2108453424",
-        "https://openalex.org/W2156954622",
-        "https://openalex.org/W4403075142",
-        "https://openalex.org/W4414232043",
-        "https://openalex.org/W159079554",
-        "https://openalex.org/W2273976181"
-      ],
-      "abstract_inverted_index": {
-        "The": [
-          0
-        ],
-        "Paleozoic": [
-          1,
-          40
-        ],
-        "section": [
-          2
-        ],
-        "became": [
-          3
-        ],
-        "prospective": [
-          4
-        ],
-        "during": [
-          5
-        ],
-        "the": [
-          6,
-          10,
-          15,
-          22,
-          39,
-          43,
-          48,
-          57
-        ],
-        "early": [
-          7
-        ],
-        "1970s": [
-          8
-        ],
-        "when": [
-          9
-        ],
-        "enormous": [
-          11
-        ],
-        "gas": [
-          12,
-          61
-        ],
-        "reserves": [
-          13,
-          62
-        ],
-        "in": [
-          14,
-          21,
-          31
-        ],
-        "Permian": [
-          16
-        ],
-        "Khuff": [
-          17
-        ],
-        "reservoirs": [
-          18
-        ],
-        "were": [
-          19
-        ],
-        "delineated": [
-          20
-        ],
-        "Gulf": [
-          23
-        ],
-        "and": [
-          24,
-          27,
-          68
-        ],
-        "Zagros": [
-          25
-        ],
-        "regions": [
-          26
-        ],
-        "oil": [
-          28,
-          52
-        ],
-        "was": [
-          29
-        ],
-        "discovered": [
-          30
-        ],
-        "Oman.": [
-          32
-        ],
-        "Since": [
-          33
-        ],
-        "then,": [
-          34
-        ],
-        "frontier": [
-          35
-        ],
-        "exploration": [
-          36
-        ],
-        "has": [
-          37
-        ],
-        "targeted": [
-          38
-        ],
-        "System": [
-          41
-        ],
-        "throughout": [
-          42
-        ],
-        "Middle": [
-          44
-        ],
-        "East,": [
-          45
-        ],
-        "driven": [
-          46
-        ],
-        "by": [
-          47
-        ],
-        "need": [
-          49,
-          58
-        ],
-        "to": [
-          50,
-          59,
-          63
-        ],
-        "replace": [
-          51
-        ],
-        "production": [
-          53
-        ],
-        "from": [
-          54
-        ],
-        "maturing": [
-          55
-        ],
-        "fields,": [
-          56
-        ],
-        "add": [
-          60
-        ],
-        "meet": [
-          64
-        ],
-        "local": [
-          65
-        ],
-        "energy": [
-          66
-        ],
-        "requirements,": [
-          67
-        ],
-        "other": [
-          69
-        ],
-        "economic": [
-          70
-        ],
-        "considerations.": [
-          71
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1888245519",
-      "counts_by_year": [
-        {
-          "year": 2025,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 2
-        }
-      ],
-      "updated_date": "2026-11-22T12:46:00.618207",
-      "created_date": "2016-06-24T00:00:00"
     },
     {
       "id": "https://openalex.org/W4234571733",
@@ -38832,8 +38832,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -39207,8 +39207,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -40532,8 +40532,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -41670,8 +41670,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -42146,8 +42146,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -43270,8 +43270,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -43755,8 +43755,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -44642,8 +44642,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2314467085.pdf",
@@ -45745,8 +45745,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -46443,8 +46443,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -47332,8 +47332,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -47967,16 +47967,16 @@
       "sustainable_development_goals": [
         {
           "score": 0.4399999976158142,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -49024,8 +49024,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -50229,8 +50229,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

@@ -523,7 +523,7 @@
       {
         "year": 2010,
         "works_count": 6,
-        "oa_works_count": 0,
+        "oa_works_count": 1,
         "cited_by_count": 0
       },
       {
@@ -639,7 +639,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5102809672",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5102809672",
-    "updated_date": "2026-12-03T09:59:31",
+    "updated_date": "2026-12-04T09:47:04",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -4319,9 +4319,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.46149998903274536,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.46149998903274536
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -13191,9 +13191,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -15813,9 +15813,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.8999999761581421,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8999999761581421
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -17128,9 +17128,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -18238,14 +18238,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.7811999917030334,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 0.7811999917030334
+          "id": "https://metadata.un.org/sdg/12"
         }
       ],
       "study_designs": [],
@@ -29252,9 +29252,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -33101,9 +33101,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -43595,9 +43595,9 @@
       "primary_location": {
         "id": "mag:2187754093",
         "doi": null,
-        "is_oa": false,
+        "is_oa": true,
         "landing_page_url": "http://jjees.hu.edu.jo/files/v3n1/Lithostratigraphy%20and%20Microfacies%20modified.pdf",
-        "pdf_url": null,
+        "pdf_url": "http://jjees.hu.edu.jo/files/v3n1/Lithostratigraphy%20and%20Microfacies%20modified.pdf",
         "source": null,
         "license": null,
         "license_id": null,
@@ -43617,10 +43617,10 @@
       "is_traditional": true,
       "indexed_in": [],
       "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "http://jjees.hu.edu.jo/files/v3n1/Lithostratigraphy%20and%20Microfacies%20modified.pdf",
+        "any_repository_has_fulltext": true
       },
       "authorships": [
         {
@@ -43704,7 +43704,7 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 73,
+        "min": 72,
         "max": 75
       },
       "biblio": {
@@ -43989,9 +43989,9 @@
         {
           "id": "mag:2187754093",
           "doi": null,
-          "is_oa": false,
+          "is_oa": true,
           "landing_page_url": "http://jjees.hu.edu.jo/files/v3n1/Lithostratigraphy%20and%20Microfacies%20modified.pdf",
-          "pdf_url": null,
+          "pdf_url": "http://jjees.hu.edu.jo/files/v3n1/Lithostratigraphy%20and%20Microfacies%20modified.pdf",
           "source": null,
           "license": null,
           "license_id": null,
@@ -44002,16 +44002,33 @@
           "raw_type": null
         }
       ],
-      "best_oa_location": null,
+      "best_oa_location": {
+        "id": "mag:2187754093",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "http://jjees.hu.edu.jo/files/v3n1/Lithostratigraphy%20and%20Microfacies%20modified.pdf",
+        "pdf_url": "http://jjees.hu.edu.jo/files/v3n1/Lithostratigraphy%20and%20Microfacies%20modified.pdf",
+        "source": null,
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": null
+      },
       "sustainable_development_goals": [],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "pdf": true,
+        "grobid_xml": true
       },
-      "content_urls": null,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W2187754093.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W2187754093.grobid-xml"
+      },
       "referenced_works_count": 11,
       "referenced_works": [
         "https://openalex.org/W625558410",
@@ -44453,7 +44470,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -46302,9 +46319,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -48467,7 +48484,7 @@
       },
       "language": "en",
       "primary_location": {
-        "id": "mag:582958366",
+        "id": "pmh:ncid:BA23399274",
         "doi": null,
         "is_oa": false,
         "landing_page_url": "https://ci.nii.ac.jp/ncid/BA23399274",
@@ -48492,8 +48509,8 @@
         "version": null,
         "is_accepted": false,
         "is_published": false,
-        "raw_source_name": "VSP eBooks",
-        "raw_type": null
+        "raw_source_name": null,
+        "raw_type": "book"
       },
       "parent_works": [],
       "lineage": [
@@ -48525,7 +48542,7 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Azuma Iijima",
+          "raw_author_name": "A. Iijima",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -48546,7 +48563,7 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Abdulkader M. Abed",
+          "raw_author_name": "A.M. Abed",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -48565,7 +48582,7 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Robert E. Garrison",
+          "raw_author_name": "R.E. Garrison",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -48589,7 +48606,7 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 58,
+        "min": 57,
         "max": 62
       },
       "biblio": {
@@ -48920,7 +48937,7 @@
       "locations_count": 1,
       "locations": [
         {
-          "id": "mag:582958366",
+          "id": "pmh:ncid:BA23399274",
           "doi": null,
           "is_oa": false,
           "landing_page_url": "https://ci.nii.ac.jp/ncid/BA23399274",
@@ -48945,8 +48962,8 @@
           "version": null,
           "is_accepted": false,
           "is_published": false,
-          "raw_source_name": "VSP eBooks",
-          "raw_type": null
+          "raw_source_name": null,
+          "raw_type": "book"
         }
       ],
       "best_oa_location": null,
@@ -49573,7 +49590,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2016-06-24T00:00:00"
     },
     {

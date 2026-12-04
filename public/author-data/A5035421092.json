@@ -1175,9 +1175,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/9",
+          "score": 0.428600013256073,
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.428600013256073
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -2533,13 +2533,13 @@
         "value_usd": 3350
       },
       "apc_paid": null,
-      "fwci": 1.8784,
+      "fwci": 1.8557,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72538019,
+        "value": 0.72364194,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },

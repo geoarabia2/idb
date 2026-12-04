@@ -668,13 +668,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 8.3713,
+      "fwci": 8.1034,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 404,
       "reviewed_by_count": 1,
       "citation_normalized_percentile": {
-        "value": 0.97413793,
+        "value": 0.97008547,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -23029,12 +23029,12 @@
         "openalex": "https://openalex.org/W564464517",
         "mag": "564464517"
       },
-      "language": "fr",
+      "language": "en",
       "primary_location": {
-        "id": "mag:564464517",
+        "id": "pmh:ncid:BA78398157",
         "doi": null,
         "is_oa": false,
-        "landing_page_url": "http://ci.nii.ac.jp/ncid/BA78398157",
+        "landing_page_url": "https://ci.nii.ac.jp/ncid/BA78398157",
         "pdf_url": null,
         "source": {
           "id": "https://openalex.org/S4306463040",
@@ -23062,8 +23062,8 @@
         "version": null,
         "is_accepted": false,
         "is_published": false,
-        "raw_source_name": "Centre national de la recherche scientifique eBooks",
-        "raw_type": null
+        "raw_source_name": null,
+        "raw_type": "book"
       },
       "parent_works": [],
       "lineage": [
@@ -23104,7 +23104,7 @@
           "author_position": "last",
           "author": {
             "id": null,
-            "display_name": "Jim Greenwood",
+            "display_name": "J. E. G. W. Greenwood",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -23114,7 +23114,7 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Jim Greenwood",
+          "raw_author_name": "J. E. G. W. Greenwood",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -23127,13 +23127,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.2195,
+      "fwci": 2.1039,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83560209,
+        "value": 0.83846971,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23283,8 +23283,43 @@
         }
       ],
       "mesh": [],
-      "locations_count": 1,
+      "locations_count": 2,
       "locations": [
+        {
+          "id": "pmh:ncid:BA78398157",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://ci.nii.ac.jp/ncid/BA78398157",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306463040",
+            "display_name": "CNRS Éditions eBooks",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4310320087",
+            "host_organization_name": "CNRS Éditions",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320087",
+              "https://openalex.org/P4310311411"
+            ],
+            "host_organization_lineage_names": [
+              "CNRS Éditions",
+              "National Center for Scientific Research"
+            ],
+            "type": "ebook platform"
+          },
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "book"
+        },
         {
           "id": "mag:564464517",
           "doi": null,
@@ -23373,7 +23408,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -44293,10 +44328,10 @@
       },
       "language": "en",
       "primary_location": {
-        "id": "mag:435123580",
+        "id": "pmh:ncid:BB08285608",
         "doi": null,
         "is_oa": false,
-        "landing_page_url": "http://ci.nii.ac.jp/ncid/BB08285608",
+        "landing_page_url": "https://ci.nii.ac.jp/ncid/BB08285608",
         "pdf_url": null,
         "source": null,
         "license": null,
@@ -44305,7 +44340,7 @@
         "is_accepted": false,
         "is_published": false,
         "raw_source_name": null,
-        "raw_type": null
+        "raw_type": "book"
       },
       "parent_works": [],
       "lineage": [
@@ -44513,8 +44548,23 @@
         }
       ],
       "mesh": [],
-      "locations_count": 1,
+      "locations_count": 2,
       "locations": [
+        {
+          "id": "pmh:ncid:BB08285608",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://ci.nii.ac.jp/ncid/BB08285608",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "book"
+        },
         {
           "id": "mag:435123580",
           "doi": null,
@@ -44557,7 +44607,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W435123580",
       "counts_by_year": [],
-      "updated_date": "2026-11-14T11:04:58.165337",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2016-06-24T00:00:00"
     },
     {

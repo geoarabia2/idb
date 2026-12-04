@@ -26,7 +26,7 @@
     ],
     "full_name": "Michael  Henry Stephenson",
     "works_count": 151,
-    "cited_by_count": 3289,
+    "cited_by_count": 3290,
     "summary_stats": {
       "2yr_mean_citedness": 2.2,
       "h_index": 33,
@@ -301,7 +301,7 @@
       {
         "id": "https://openalex.org/T13811",
         "display_name": "Earth Systems and Cosmic Evolution",
-        "value": 0.0001357,
+        "value": 0.0001356,
         "subfield": {
           "id": "https://openalex.org/subfields/2306",
           "display_name": "Global and Planetary Change"
@@ -352,7 +352,7 @@
       {
         "id": "https://openalex.org/T12615",
         "display_name": "Climate Change and Geoengineering",
-        "value": 0.0001105,
+        "value": 0.0001104,
         "subfield": {
           "id": "https://openalex.org/subfields/2306",
           "display_name": "Global and Planetary Change"
@@ -576,14 +576,14 @@
       {
         "year": 2024,
         "works_count": 4,
-        "oa_works_count": 1,
+        "oa_works_count": 2,
         "cited_by_count": 302
       },
       {
         "year": 2025,
         "works_count": 7,
         "oa_works_count": 4,
-        "cited_by_count": 363
+        "cited_by_count": 364
       },
       {
         "year": 2026,
@@ -612,7 +612,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5040147688",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5040147688",
-    "updated_date": "2026-12-03T09:59:31",
+    "updated_date": "2026-12-04T09:47:04",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -5844,13 +5844,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.9626,
+      "fwci": 3.9599,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 133,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94449601,
+        "value": 0.94445477,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -5862,7 +5862,7 @@
         "volume": "35",
         "issue": "12",
         "first_page": "1071",
-        "last_page": "1071"
+        "last_page": "1074"
       },
       "is_retracted": false,
       "is_pulled": false,
@@ -6139,8 +6139,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5351999998092651,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -6612,7 +6612,7 @@
           "cited_by_count": 9
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -9130,8 +9130,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.9786999821662903,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -15136,13 +15136,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.6710000038146973,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         },
         {
           "score": 0.5351999998092651,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -17189,13 +17189,13 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.9090999960899353,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -21543,8 +21543,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -22184,6 +22184,1935 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
+      "id": "https://openalex.org/W2730765521",
+      "doi": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
+      "title": "The prospectivity of a potential shale gas play: An example from the southern Pennine Basin (central England, UK)",
+      "display_name": "The prospectivity of a potential shale gas play: An example from the southern Pennine Basin (central England, UK)",
+      "alternate_titles": [],
+      "publication_year": 2017,
+      "publication_date": "2017-06-27",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W2730765521",
+        "doi": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
+        "mag": "2730765521"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/j.marpetgeo.2017.06.033",
+        "doi": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0264817217302404/pdf",
+        "source": {
+          "id": "https://openalex.org/S93565542",
+          "display_name": "Marine and Petroleum Geology",
+          "issn_l": "0264-8172",
+          "issn": [
+            "0264-8172",
+            "1873-4073"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Marine and Petroleum Geology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2730765521"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://www.sciencedirect.com/science/article/pii/S0264817217302404/pdf",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5039480290",
+            "display_name": "Jan A.I. Hennissen",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0435-3343",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0435-3343"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139290333",
+              "display_name": "British Geological Survey",
+              "ror": "https://ror.org/04a7gbp98",
+              "country_code": "GB",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I139290333",
+                "https://openalex.org/I141816643",
+                "https://openalex.org/I4210087105"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Jan A.I. Hennissen",
+          "raw_affiliation_strings": [
+            "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I139290333"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5046775739",
+            "display_name": "Edward Hough",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2555-3969",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2555-3969"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139290333",
+              "display_name": "British Geological Survey",
+              "ror": "https://ror.org/04a7gbp98",
+              "country_code": "GB",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I139290333",
+                "https://openalex.org/I141816643",
+                "https://openalex.org/I4210087105"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Edward Hough",
+          "raw_affiliation_strings": [
+            "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I139290333"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5059413560",
+            "display_name": "Christopher H. Vane",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8150-3640",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8150-3640"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139290333",
+              "display_name": "British Geological Survey",
+              "ror": "https://ror.org/04a7gbp98",
+              "country_code": "GB",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I139290333",
+                "https://openalex.org/I141816643",
+                "https://openalex.org/I4210087105"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Christopher H. Vane",
+          "raw_affiliation_strings": [
+            "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I139290333"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5004366843",
+            "display_name": "Melanie J. Leng",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1115-5166",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1115-5166"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139290333",
+              "display_name": "British Geological Survey",
+              "ror": "https://ror.org/04a7gbp98",
+              "country_code": "GB",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I139290333",
+                "https://openalex.org/I141816643",
+                "https://openalex.org/I4210087105"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I142263535",
+              "display_name": "University of Nottingham",
+              "ror": "https://ror.org/01ee9ar58",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I142263535"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Melanie J. Leng",
+          "raw_affiliation_strings": [
+            "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom",
+            "Centre for Environmental Geochemistry, University of Nottingham NG7 2DD, United Kingdom",
+            "NERC Isotope Geosciences Facilities, British Geological Survey, Keyworth, Nottingham NG12 5GG, United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I139290333"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Centre for Environmental Geochemistry, University of Nottingham NG7 2DD, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I142263535"
+              ]
+            },
+            {
+              "raw_affiliation_string": "NERC Isotope Geosciences Facilities, British Geological Survey, Keyworth, Nottingham NG12 5GG, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I139290333"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5080505752",
+            "display_name": "Simon J. Kemp",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4604-0927",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4604-0927"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139290333",
+              "display_name": "British Geological Survey",
+              "ror": "https://ror.org/04a7gbp98",
+              "country_code": "GB",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I139290333",
+                "https://openalex.org/I141816643",
+                "https://openalex.org/I4210087105"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Simon J. Kemp",
+          "raw_affiliation_strings": [
+            "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-4604-0927",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I139290333"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5040147688",
+            "display_name": "Michael H. Stephenson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9881-1578",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9881-1578"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139290333",
+              "display_name": "British Geological Survey",
+              "ror": "https://ror.org/04a7gbp98",
+              "country_code": "GB",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I139290333",
+                "https://openalex.org/I141816643",
+                "https://openalex.org/I4210087105"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michael H. Stephenson",
+          "raw_affiliation_strings": [
+            "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I139290333"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 2,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5039480290"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I139290333"
+      ],
+      "apc_list": {
+        "value": 3440,
+        "currency": "USD",
+        "value_usd": 3440
+      },
+      "apc_paid": {
+        "value": 3440,
+        "currency": "USD",
+        "value_usd": 3440
+      },
+      "fwci": 3.4028,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 48,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.91164735,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 94,
+        "max": 95
+      },
+      "biblio": {
+        "volume": "86",
+        "issue": null,
+        "first_page": "1047",
+        "last_page": "1066"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10399",
+        "display_name": "Hydrocarbon exploration and reservoir analysis",
+        "score": 0.9994999766349792,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1907",
+          "display_name": "Geology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.9994999766349792,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0.00009999999747378752,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12218",
+          "display_name": "Coal and Its By-products",
+          "score": 0.00009999999747378752,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/pennine-basin",
+          "display_name": "Pennine Basin",
+          "score": 0.8679999709129333
+        },
+        {
+          "id": "https://openalex.org/keywords/serpukhovian",
+          "display_name": "Serpukhovian",
+          "score": 0.8519999980926514
+        },
+        {
+          "id": "https://openalex.org/keywords/source-rock-evaluation",
+          "display_name": "source rock evaluation",
+          "score": 0.550000011920929
+        },
+        {
+          "id": "https://openalex.org/keywords/delta13c",
+          "display_name": "δ13C",
+          "score": 0.4909999966621399
+        },
+        {
+          "id": "https://openalex.org/keywords/amorphous-organic-matter",
+          "display_name": "amorphous organic matter",
+          "score": 0.7409999966621399
+        },
+        {
+          "id": "https://openalex.org/keywords/palynology",
+          "display_name": "palynology",
+          "score": 0.6389999985694885
+        },
+        {
+          "id": "https://openalex.org/keywords/pyrolysis",
+          "display_name": "pyrolysis",
+          "score": 0.5509999990463257
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8963995575904846
+        },
+        {
+          "id": "https://openalex.org/C2779196632",
+          "wikidata": "https://www.wikidata.org/wiki/Q938398",
+          "display_name": "Kerogen",
+          "level": 4,
+          "score": 0.8796427249908447
+        },
+        {
+          "id": "https://openalex.org/C164375970",
+          "wikidata": "https://www.wikidata.org/wiki/Q2110260",
+          "display_name": "Biozone",
+          "level": 3,
+          "score": 0.7844419479370117
+        },
+        {
+          "id": "https://openalex.org/C55358776",
+          "wikidata": "https://www.wikidata.org/wiki/Q7250848",
+          "display_name": "Prospectivity mapping",
+          "level": 3,
+          "score": 0.6758852005004883
+        },
+        {
+          "id": "https://openalex.org/C162501224",
+          "wikidata": "https://www.wikidata.org/wiki/Q212919",
+          "display_name": "Palynology",
+          "level": 3,
+          "score": 0.572762668132782
+        },
+        {
+          "id": "https://openalex.org/C153127940",
+          "wikidata": "https://www.wikidata.org/wiki/Q221378",
+          "display_name": "Oil shale",
+          "level": 2,
+          "score": 0.559879720211029
+        },
+        {
+          "id": "https://openalex.org/C126559015",
+          "wikidata": "https://www.wikidata.org/wiki/Q1988844",
+          "display_name": "Source rock",
+          "level": 3,
+          "score": 0.5517458915710449
+        },
+        {
+          "id": "https://openalex.org/C122792734",
+          "wikidata": "https://www.wikidata.org/wiki/Q6538759",
+          "display_name": "Lithology",
+          "level": 2,
+          "score": 0.5457973480224609
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.5129770636558533
+        },
+        {
+          "id": "https://openalex.org/C199285206",
+          "wikidata": "https://www.wikidata.org/wiki/Q749602",
+          "display_name": "Terrigenous sediment",
+          "level": 3,
+          "score": 0.5060266852378845
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.5030037760734558
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.47674569487571716
+        },
+        {
+          "id": "https://openalex.org/C2780618852",
+          "wikidata": "https://www.wikidata.org/wiki/Q79932",
+          "display_name": "Pollen",
+          "level": 2,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C86803240",
+          "wikidata": "https://www.wikidata.org/wiki/Q420",
+          "display_name": "Biology",
+          "level": 0,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C18903297",
+          "wikidata": "https://www.wikidata.org/wiki/Q7150",
+          "display_name": "Ecology",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 5,
+      "locations": [
+        {
+          "id": "doi:10.1016/j.marpetgeo.2017.06.033",
+          "doi": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
+          "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0264817217302404/pdf",
+          "source": {
+            "id": "https://openalex.org/S93565542",
+            "display_name": "Marine and Petroleum Geology",
+            "issn_l": "0264-8172",
+            "issn": [
+              "0264-8172",
+              "1873-4073"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-b",
+              "jufo-1",
+              "norway-1",
+              "poland-140",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Marine and Petroleum Geology",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:nora.nerc.ac.uk:517371",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/517371/1/1-s2.0-S0264817217302404-main.pdf",
+          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/517371/1/1-s2.0-S0264817217302404-main.pdf",
+          "source": {
+            "id": "https://openalex.org/S4306400758",
+            "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I141816643",
+            "host_organization_name": "Natural Environment Research Council",
+            "host_organization_lineage": [
+              "https://openalex.org/I141816643"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "acceptedVersion",
+          "is_accepted": true,
+          "is_published": false,
+          "raw_source_name": "",
+          "raw_type": "Publication - Article"
+        },
+        {
+          "id": "pmh:oai:https://nottingham-repository.worktribe.com/:868160",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306402483",
+            "display_name": "Repository@Nottingham (University of Nottingham)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I142263535",
+            "host_organization_name": "University of Nottingham",
+            "host_organization_lineage": [
+              "https://openalex.org/I142263535"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "license_id": "https://openalex.org/licenses/other-oa",
+          "version": "acceptedVersion",
+          "is_accepted": true,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Journal Article"
+        },
+        {
+          "id": "pmh:oai:nottingham-repository.worktribe.com:868160",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://nottingham-repository.worktribe.com/output/868160",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306402483",
+            "display_name": "Repository@Nottingham (University of Nottingham)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I142263535",
+            "host_organization_name": "University of Nottingham",
+            "host_organization_lineage": [
+              "https://openalex.org/I142263535"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "acceptedVersion",
+          "is_accepted": true,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Journal Article"
+        },
+        {
+          "id": "pmh:oai:eprints.nottingham.ac.uk:43897",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "http://www.sciencedirect.com/science/article/pii/S0264817217302404",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306402014",
+            "display_name": "Nottingham ePrints (University of Nottingham)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I142263535",
+            "host_organization_name": "University of Nottingham",
+            "host_organization_lineage": [
+              "https://openalex.org/I142263535"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "",
+          "raw_type": "Article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.1016/j.marpetgeo.2017.06.033",
+        "doi": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0264817217302404/pdf",
+        "source": {
+          "id": "https://openalex.org/S93565542",
+          "display_name": "Marine and Petroleum Geology",
+          "issn_l": "0264-8172",
+          "issn": [
+            "0264-8172",
+            "1873-4073"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Marine and Petroleum Geology",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G4811044190",
+          "display_name": null,
+          "funder_award_id": "bgs05017",
+          "funder_id": "https://openalex.org/F4320334631",
+          "funder_display_name": "Natural Environment Research Council"
+        },
+        {
+          "id": "https://openalex.org/G6231553600",
+          "display_name": null,
+          "funder_award_id": "nigl010001",
+          "funder_id": "https://openalex.org/F4320334631",
+          "funder_display_name": "Natural Environment Research Council"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320321464",
+          "display_name": "British Geological Survey",
+          "ror": "https://ror.org/04a7gbp98"
+        },
+        {
+          "id": "https://openalex.org/F4320334631",
+          "display_name": "Natural Environment Research Council",
+          "ror": "https://ror.org/02b5d8509"
+        }
+      ],
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W2730765521.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W2730765521.grobid-xml"
+      },
+      "referenced_works_count": 65,
+      "referenced_works": [
+        "https://openalex.org/W32001084",
+        "https://openalex.org/W319663532",
+        "https://openalex.org/W1525507326",
+        "https://openalex.org/W1533099123",
+        "https://openalex.org/W1578801450",
+        "https://openalex.org/W1584140374",
+        "https://openalex.org/W1601843412",
+        "https://openalex.org/W1607284882",
+        "https://openalex.org/W1825260807",
+        "https://openalex.org/W1840043040",
+        "https://openalex.org/W1894782951",
+        "https://openalex.org/W1936621467",
+        "https://openalex.org/W1949206175",
+        "https://openalex.org/W1959254241",
+        "https://openalex.org/W1971122384",
+        "https://openalex.org/W1980616643",
+        "https://openalex.org/W1981188779",
+        "https://openalex.org/W1982096284",
+        "https://openalex.org/W1984313792",
+        "https://openalex.org/W1988402397",
+        "https://openalex.org/W1990783861",
+        "https://openalex.org/W1995237399",
+        "https://openalex.org/W1996792353",
+        "https://openalex.org/W2003278240",
+        "https://openalex.org/W2003708109",
+        "https://openalex.org/W2005261384",
+        "https://openalex.org/W2008150785",
+        "https://openalex.org/W2010763757",
+        "https://openalex.org/W2016124986",
+        "https://openalex.org/W2023262389",
+        "https://openalex.org/W2045076267",
+        "https://openalex.org/W2059749598",
+        "https://openalex.org/W2063397742",
+        "https://openalex.org/W2065145775",
+        "https://openalex.org/W2065274584",
+        "https://openalex.org/W2069792062",
+        "https://openalex.org/W2077443801",
+        "https://openalex.org/W2078737177",
+        "https://openalex.org/W2079639213",
+        "https://openalex.org/W2098108672",
+        "https://openalex.org/W2108639531",
+        "https://openalex.org/W2134098201",
+        "https://openalex.org/W2141625253",
+        "https://openalex.org/W2143732493",
+        "https://openalex.org/W2152632663",
+        "https://openalex.org/W2153901413",
+        "https://openalex.org/W2154028801",
+        "https://openalex.org/W2159888412",
+        "https://openalex.org/W2161051067",
+        "https://openalex.org/W2161219510",
+        "https://openalex.org/W2166469808",
+        "https://openalex.org/W2166476646",
+        "https://openalex.org/W2169490959",
+        "https://openalex.org/W2170995602",
+        "https://openalex.org/W2171297535",
+        "https://openalex.org/W2264130980",
+        "https://openalex.org/W2301249138",
+        "https://openalex.org/W2404962173",
+        "https://openalex.org/W2494927262",
+        "https://openalex.org/W2495771092",
+        "https://openalex.org/W2586355911",
+        "https://openalex.org/W2899897057",
+        "https://openalex.org/W3125366256",
+        "https://openalex.org/W7001839430",
+        "https://openalex.org/W7100221745"
+      ],
+      "related_works": [
+        "https://openalex.org/W4283745602",
+        "https://openalex.org/W7211986525",
+        "https://openalex.org/W2037383054",
+        "https://openalex.org/W4323923056",
+        "https://openalex.org/W4387737418",
+        "https://openalex.org/W2917568678",
+        "https://openalex.org/W3186382250",
+        "https://openalex.org/W2984559078",
+        "https://openalex.org/W4408342704",
+        "https://openalex.org/W4309028582"
+      ],
+      "abstract_inverted_index": {
+        "1": [
+          73,
+          170,
+          297
+        ],
+        "465": [
+          288
+        ],
+        "504": [
+          313
+        ],
+        "During": [
+          0
+        ],
+        "the": [
+          1,
+          6,
+          27,
+          32,
+          37,
+          43,
+          51,
+          55,
+          61,
+          71,
+          85,
+          107,
+          121,
+          131,
+          136,
+          143,
+          160,
+          164,
+          177,
+          184,
+          219,
+          224,
+          241,
+          244,
+          262,
+          323,
+          350,
+          365,
+          369,
+          372,
+          379,
+          389,
+          395
+        ],
+        "Serpukhovian": [
+          2
+        ],
+        "(late": [
+          3
+        ],
+        "Mississippian)": [
+          4
+        ],
+        "Stage,": [
+          5
+        ],
+        "Pennine": [
+          7,
+          56,
+          263,
+          373
+        ],
+        "Basin,": [
+          8,
+          374
+        ],
+        "now": [
+          9
+        ],
+        "underlying": [
+          10
+        ],
+        "much": [
+          11,
+          383
+        ],
+        "of": [
+          12,
+          16,
+          19,
+          31,
+          42,
+          54,
+          98,
+          112,
+          123,
+          135,
+          148,
+          163,
+          246,
+          261,
+          269,
+          281,
+          287,
+          295,
+          306,
+          312,
+          371,
+          408
+        ],
+        "northern": [
+          13
+        ],
+        "England,": [
+          14
+        ],
+        "consisted": [
+          15
+        ],
+        "a": [
+          17,
+          110,
+          205,
+          329,
+          393
+        ],
+        "series": [
+          18
+        ],
+        "interlinked": [
+          20
+        ],
+        "sub-basins": [
+          21,
+          48
+        ],
+        "that": [
+          22,
+          82,
+          142,
+          211,
+          222,
+          322,
+          342
+        ],
+        "developed": [
+          23
+        ],
+        "in": [
+          24,
+          50,
+          130,
+          176,
+          199,
+          378,
+          416
+        ],
+        "response": [
+          25
+        ],
+        "to": [
+          26,
+          119,
+          325,
+          368,
+          413
+        ],
+        "crustal": [
+          28
+        ],
+        "extension": [
+          29
+        ],
+        "north": [
+          30
+        ],
+        "Hercynic": [
+          33
+        ],
+        "orogenic": [
+          34
+        ],
+        "zone.": [
+          35
+        ],
+        "For": [
+          36
+        ],
+        "current": [
+          38
+        ],
+        "study,": [
+          39
+        ],
+        "mudstone": [
+          40
+        ],
+        "samples": [
+          41,
+          201,
+          232
+        ],
+        "Morridge": [
+          44
+        ],
+        "Formation": [
+          45
+        ],
+        "from": [
+          46,
+          60,
+          84,
+          202,
+          364
+        ],
+        "two": [
+          47
+        ],
+        "located": [
+          49
+        ],
+        "south-eastern": [
+          52
+        ],
+        "part": [
+          53,
+          145,
+          162,
+          179,
+          186,
+          268,
+          294
+        ],
+        "Basin": [
+          57
+        ],
+        "were": [
+          58,
+          117,
+          345,
+          354
+        ],
+        "collected": [
+          59
+        ],
+        "Carsington": [
+          62,
+          149,
+          270
+        ],
+        "Dam": [
+          63,
+          271
+        ],
+        "Reconstruction": [
+          64,
+          272
+        ],
+        "C3": [
+          65,
+          151,
+          273
+        ],
+        "Borehole": [
+          66,
+          74
+        ],
+        "(Widmerpool": [
+          67
+        ],
+        "Gulf": [
+          68,
+          76
+        ],
+        "sub-basin)": [
+          69
+        ],
+        "and": [
+          70,
+          101,
+          114,
+          252,
+          283,
+          308,
+          337,
+          353,
+          403
+        ],
+        "Karenight": [
+          72,
+          169,
+          296
+        ],
+        "(Edale": [
+          75
+        ],
+        "sub-basin).": [
+          77
+        ],
+        "Detailed": [
+          78
+        ],
+        "palynological": [
+          79,
+          108
+        ],
+        "analyses": [
+          80
+        ],
+        "indicate": [
+          81,
+          341
+        ],
+        "aside": [
+          83
+        ],
+        "dominant": [
+          86
+        ],
+        "(often": [
+          87
+        ],
+        "90%": [
+          88
+        ],
+        "or": [
+          89
+        ],
+        "more)": [
+          90
+        ],
+        "heterogeneous": [
+          91
+        ],
+        "amorphous": [
+          92
+        ],
+        "organic": [
+          93,
+          138,
+          255,
+          386
+        ],
+        "matter": [
+          94,
+          387
+        ],
+        "(AOM),": [
+          95
+        ],
+        "variable": [
+          96,
+          331
+        ],
+        "abundances": [
+          97
+        ],
+        "homogeneous": [
+          99
+        ],
+        "AOM": [
+          100
+        ],
+        "phytoclasts": [
+          102
+        ],
+        "are": [
+          103,
+          398
+        ],
+        "present.": [
+          104
+        ],
+        "To": [
+          105
+        ],
+        "complement": [
+          106
+        ],
+        "dataset,": [
+          109
+        ],
+        "suite": [
+          111
+        ],
+        "geochemical": [
+          113,
+          336
+        ],
+        "mineralogical": [
+          115,
+          338
+        ],
+        "techniques": [
+          116
+        ],
+        "applied": [
+          118
+        ],
+        "evaluate": [
+          120
+        ],
+        "prospectivity": [
+          122
+        ],
+        "these": [
+          124,
+          409,
+          419
+        ],
+        "potentially": [
+          125
+        ],
+        "important": [
+          126
+        ],
+        "source": [
+          127
+        ],
+        "rocks.": [
+          128
+        ],
+        "Changes": [
+          129
+        ],
+        "carbon": [
+          132,
+          256
+        ],
+        "isotope": [
+          133
+        ],
+        "composition": [
+          134
+        ],
+        "bulk": [
+          137
+        ],
+        "fraction": [
+          139,
+          227
+        ],
+        "(δ13COM)": [
+          140
+        ],
+        "suggest": [
+          141
+        ],
+        "lower": [
+          144,
+          178
+        ],
+        "(Biozone": [
+          146
+        ],
+        "E2a)": [
+          147
+        ],
+        "DR": [
+          150
+        ],
+        "is": [
+          152,
+          228,
+          300,
+          411
+        ],
+        "markedly": [
+          153
+        ],
+        "more": [
+          154,
+          173
+        ],
+        "influenced": [
+          155
+        ],
+        "by": [
+          156,
+          208,
+          302,
+          356
+        ],
+        "terrigenous": [
+          157,
+          385
+        ],
+        "kerogen": [
+          158,
+          175,
+          226,
+          237
+        ],
+        "than": [
+          159,
+          183
+        ],
+        "upper": [
+          161,
+          185
+        ],
+        "core": [
+          165,
+          171
+        ],
+        "(Biozones": [
+          166
+        ],
+        "E2a3–E2b1).": [
+          167
+        ],
+        "The": [
+          168,
+          236,
+          265,
+          291,
+          334,
+          360
+        ],
+        "yielded": [
+          172
+        ],
+        "marine": [
+          174,
+          343
+        ],
+        "(Marine": [
+          180,
+          187
+        ],
+        "Bands": [
+          181
+        ],
+        "E1–E2b)": [
+          182
+        ],
+        "Band": [
+          188
+        ],
+        "E2b).": [
+          189
+        ],
+        "Present": [
+          190
+        ],
+        "day": [
+          191
+        ],
+        "Rock-Eval™": [
+          192
+        ],
+        "Total": [
+          193
+        ],
+        "Organic": [
+          194
+        ],
+        "Carbon": [
+          195
+        ],
+        "(TOCpd)": [
+          196
+        ],
+        "surpasses": [
+          197
+        ],
+        "2%": [
+          198
+        ],
+        "most": [
+          200,
+          266,
+          292
+        ],
+        "both": [
+          203
+        ],
+        "cores,": [
+          204
+        ],
+        "proportion": [
+          206
+        ],
+        "suggested": [
+          207
+        ],
+        "Jarvie": [
+          209
+        ],
+        "(2012)": [
+          210
+        ],
+        "defines": [
+          212
+        ],
+        "prospective": [
+          213,
+          267,
+          293,
+          396
+        ],
+        "shale": [
+          214
+        ],
+        "gas": [
+          215
+        ],
+        "reservoirs.": [
+          216
+        ],
+        "However,": [
+          217
+        ],
+        "when": [
+          218
+        ],
+        "pyrolysable": [
+          220
+        ],
+        "component": [
+          221
+        ],
+        "reflects": [
+          223
+        ],
+        "generative": [
+          225
+        ],
+        "considered,": [
+          229
+        ],
+        "very": [
+          230
+        ],
+        "few": [
+          231
+        ],
+        "reach": [
+          233
+        ],
+        "this": [
+          234
+        ],
+        "threshold.": [
+          235
+        ],
+        "typing": [
+          238
+        ],
+        "permits": [
+          239
+        ],
+        "for": [
+          240,
+          258
+        ],
+        "first": [
+          242
+        ],
+        "time": [
+          243
+        ],
+        "calculation": [
+          245
+        ],
+        "an": [
+          247,
+          278,
+          284,
+          303,
+          309
+        ],
+        "original": [
+          248,
+          253
+        ],
+        "hydrogen": [
+          249
+        ],
+        "index": [
+          250
+        ],
+        "(HIo)": [
+          251
+        ],
+        "total": [
+          254
+        ],
+        "(TOCo)": [
+          257
+        ],
+        "Carboniferous": [
+          259
+        ],
+        "mudstones": [
+          260,
+          327
+        ],
+        "Basin.": [
+          264
+        ],
+        "(marine": [
+          274
+        ],
+        "bands": [
+          275
+        ],
+        "E2b1–E2a3)": [
+          276
+        ],
+        "has": [
+          277
+        ],
+        "average": [
+          279,
+          285,
+          304,
+          310
+        ],
+        "TOCo": [
+          280,
+          305
+        ],
+        "3.2%": [
+          282
+        ],
+        "HIo": [
+          286,
+          311
+        ],
+        "mg/g": [
+          289,
+          314
+        ],
+        "TOCo.": [
+          290,
+          315
+        ],
+        "(242.80–251.89": [
+          298
+        ],
+        "m)": [
+          299
+        ],
+        "characterized": [
+          301
+        ],
+        "9.3%": [
+          307
+        ],
+        "Lastly,": [
+          316
+        ],
+        "X-ray": [
+          317
+        ],
+        "diffraction": [
+          318
+        ],
+        "(XRD)": [
+          319
+        ],
+        "analysis": [
+          320
+        ],
+        "confirms": [
+          321
+        ],
+        "siliceous": [
+          324
+        ],
+        "argillaceous": [
+          326
+        ],
+        "contain": [
+          328
+        ],
+        "highly": [
+          330
+        ],
+        "carbonate": [
+          332
+        ],
+        "content.": [
+          333
+        ],
+        "palynological,": [
+          335
+        ],
+        "proxies": [
+          339
+        ],
+        "combined": [
+          340
+        ],
+        "sediments": [
+          344
+        ],
+        "continuously": [
+          346
+        ],
+        "being": [
+          347
+        ],
+        "deposited": [
+          348,
+          377
+        ],
+        "throughout": [
+          349
+        ],
+        "sampled": [
+          351
+        ],
+        "intervals": [
+          352,
+          397,
+          410
+        ],
+        "punctuated": [
+          355
+        ],
+        "episodic": [
+          357
+        ],
+        "turbiditic": [
+          358
+        ],
+        "events.": [
+          359
+        ],
+        "terrestrial": [
+          361
+        ],
+        "material,": [
+          362
+        ],
+        "originating": [
+          363
+        ],
+        "Wales-Brabant": [
+          366
+        ],
+        "High": [
+          367
+        ],
+        "south": [
+          370
+        ],
+        "was": [
+          375
+        ],
+        "principally": [
+          376
+        ],
+        "Widmerpool": [
+          380
+        ],
+        "Gulf,": [
+          381
+        ],
+        "with": [
+          382
+        ],
+        "less": [
+          384
+        ],
+        "reaching": [
+          388
+        ],
+        "Edale": [
+          390
+        ],
+        "Gulf.": [
+          391
+        ],
+        "As": [
+          392
+        ],
+        "consequence,": [
+          394
+        ],
+        "relatively": [
+          399
+        ],
+        "thin,": [
+          400
+        ],
+        "decimetre-to": [
+          401
+        ],
+        "meter-scale,": [
+          402
+        ],
+        "further": [
+          404
+        ],
+        "high": [
+          405
+        ],
+        "resolution": [
+          406
+        ],
+        "characterization": [
+          407
+        ],
+        "required": [
+          412
+        ],
+        "understand": [
+          414
+        ],
+        "variability": [
+          415
+        ],
+        "prospectivitiy": [
+          417
+        ],
+        "over": [
+          418
+        ],
+        "limited": [
+          420
+        ],
+        "intervals.": [
+          421
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2730765521",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 10
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 10
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 4
+        }
+      ],
+      "updated_date": "2026-12-04T08:57:22.847569",
+      "created_date": "2017-07-14T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W7135175316",
       "doi": "https://doi.org/10.5194/egusphere-egu26-7510",
       "title": "Palaeotemperature calibration of palynological assemblages and palaeovegetation through the last stage of the Late Palaeozoic Ice Age",
@@ -22791,8 +24720,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.75,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -25415,8 +27344,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5769000053405762,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -26233,1935 +28162,6 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2016-06-24T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2730765521",
-      "doi": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
-      "title": "The prospectivity of a potential shale gas play: An example from the southern Pennine Basin (central England, UK)",
-      "display_name": "The prospectivity of a potential shale gas play: An example from the southern Pennine Basin (central England, UK)",
-      "alternate_titles": [],
-      "publication_year": 2017,
-      "publication_date": "2017-06-27",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W2730765521",
-        "doi": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
-        "mag": "2730765521"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/j.marpetgeo.2017.06.033",
-        "doi": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
-        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0264817217302404/pdf",
-        "source": {
-          "id": "https://openalex.org/S93565542",
-          "display_name": "Marine and Petroleum Geology",
-          "issn_l": "0264-8172",
-          "issn": [
-            "0264-8172",
-            "1873-4073"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-b",
-            "jufo-1",
-            "norway-1",
-            "poland-140",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Marine and Petroleum Geology",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2730765521"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "hybrid",
-        "oa_url": "https://www.sciencedirect.com/science/article/pii/S0264817217302404/pdf",
-        "any_repository_has_fulltext": true
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5039480290",
-            "display_name": "Jan A.I. Hennissen",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-0435-3343",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-0435-3343"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I139290333",
-              "display_name": "British Geological Survey",
-              "ror": "https://ror.org/04a7gbp98",
-              "country_code": "GB",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I139290333",
-                "https://openalex.org/I141816643",
-                "https://openalex.org/I4210087105"
-              ]
-            }
-          ],
-          "countries": [
-            "GB"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Jan A.I. Hennissen",
-          "raw_affiliation_strings": [
-            "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom",
-              "institution_ids": [
-                "https://openalex.org/I139290333"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5046775739",
-            "display_name": "Edward Hough",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2555-3969",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2555-3969"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I139290333",
-              "display_name": "British Geological Survey",
-              "ror": "https://ror.org/04a7gbp98",
-              "country_code": "GB",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I139290333",
-                "https://openalex.org/I141816643",
-                "https://openalex.org/I4210087105"
-              ]
-            }
-          ],
-          "countries": [
-            "GB"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Edward Hough",
-          "raw_affiliation_strings": [
-            "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom",
-              "institution_ids": [
-                "https://openalex.org/I139290333"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5059413560",
-            "display_name": "Christopher H. Vane",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-8150-3640",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-8150-3640"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I139290333",
-              "display_name": "British Geological Survey",
-              "ror": "https://ror.org/04a7gbp98",
-              "country_code": "GB",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I139290333",
-                "https://openalex.org/I141816643",
-                "https://openalex.org/I4210087105"
-              ]
-            }
-          ],
-          "countries": [
-            "GB"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Christopher H. Vane",
-          "raw_affiliation_strings": [
-            "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom",
-              "institution_ids": [
-                "https://openalex.org/I139290333"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5004366843",
-            "display_name": "Melanie J. Leng",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-1115-5166",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-1115-5166"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I139290333",
-              "display_name": "British Geological Survey",
-              "ror": "https://ror.org/04a7gbp98",
-              "country_code": "GB",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I139290333",
-                "https://openalex.org/I141816643",
-                "https://openalex.org/I4210087105"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I142263535",
-              "display_name": "University of Nottingham",
-              "ror": "https://ror.org/01ee9ar58",
-              "country_code": "GB",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I142263535"
-              ]
-            }
-          ],
-          "countries": [
-            "GB"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Melanie J. Leng",
-          "raw_affiliation_strings": [
-            "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom",
-            "Centre for Environmental Geochemistry, University of Nottingham NG7 2DD, United Kingdom",
-            "NERC Isotope Geosciences Facilities, British Geological Survey, Keyworth, Nottingham NG12 5GG, United Kingdom"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom",
-              "institution_ids": [
-                "https://openalex.org/I139290333"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Centre for Environmental Geochemistry, University of Nottingham NG7 2DD, United Kingdom",
-              "institution_ids": [
-                "https://openalex.org/I142263535"
-              ]
-            },
-            {
-              "raw_affiliation_string": "NERC Isotope Geosciences Facilities, British Geological Survey, Keyworth, Nottingham NG12 5GG, United Kingdom",
-              "institution_ids": [
-                "https://openalex.org/I139290333"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5080505752",
-            "display_name": "Simon J. Kemp",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4604-0927",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4604-0927"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I139290333",
-              "display_name": "British Geological Survey",
-              "ror": "https://ror.org/04a7gbp98",
-              "country_code": "GB",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I139290333",
-                "https://openalex.org/I141816643",
-                "https://openalex.org/I4210087105"
-              ]
-            }
-          ],
-          "countries": [
-            "GB"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Simon J. Kemp",
-          "raw_affiliation_strings": [
-            "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0002-4604-0927",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom",
-              "institution_ids": [
-                "https://openalex.org/I139290333"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5040147688",
-            "display_name": "Michael H. Stephenson",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-9881-1578",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-9881-1578"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I139290333",
-              "display_name": "British Geological Survey",
-              "ror": "https://ror.org/04a7gbp98",
-              "country_code": "GB",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I139290333",
-                "https://openalex.org/I141816643",
-                "https://openalex.org/I4210087105"
-              ]
-            }
-          ],
-          "countries": [
-            "GB"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Michael H. Stephenson",
-          "raw_affiliation_strings": [
-            "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "British Geological Survey, Environmental Science Centre, Nicker Hill, Keyworth, Nottingham, NG12 5GG, United Kingdom",
-              "institution_ids": [
-                "https://openalex.org/I139290333"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 2,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5039480290"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I139290333"
-      ],
-      "apc_list": {
-        "value": 3440,
-        "currency": "USD",
-        "value_usd": 3440
-      },
-      "apc_paid": {
-        "value": 3440,
-        "currency": "USD",
-        "value_usd": 3440
-      },
-      "fwci": 3.4058,
-      "is_authors_truncated": false,
-      "has_fulltext": true,
-      "cited_by_count": 47,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.91150779,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 93,
-        "max": 94
-      },
-      "biblio": {
-        "volume": "86",
-        "issue": null,
-        "first_page": "1047",
-        "last_page": "1066"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10399",
-        "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "score": 0.9994999766349792,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1907",
-          "display_name": "Geology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.9994999766349792,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0.00009999999747378752,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T12218",
-          "display_name": "Coal and Its By-products",
-          "score": 0.00009999999747378752,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/pennine-basin",
-          "display_name": "Pennine Basin",
-          "score": 0.8679999709129333
-        },
-        {
-          "id": "https://openalex.org/keywords/serpukhovian",
-          "display_name": "Serpukhovian",
-          "score": 0.8519999980926514
-        },
-        {
-          "id": "https://openalex.org/keywords/source-rock-evaluation",
-          "display_name": "source rock evaluation",
-          "score": 0.550000011920929
-        },
-        {
-          "id": "https://openalex.org/keywords/delta13c",
-          "display_name": "δ13C",
-          "score": 0.4909999966621399
-        },
-        {
-          "id": "https://openalex.org/keywords/amorphous-organic-matter",
-          "display_name": "amorphous organic matter",
-          "score": 0.7409999966621399
-        },
-        {
-          "id": "https://openalex.org/keywords/palynology",
-          "display_name": "palynology",
-          "score": 0.6389999985694885
-        },
-        {
-          "id": "https://openalex.org/keywords/pyrolysis",
-          "display_name": "pyrolysis",
-          "score": 0.5509999990463257
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8963995575904846
-        },
-        {
-          "id": "https://openalex.org/C2779196632",
-          "wikidata": "https://www.wikidata.org/wiki/Q938398",
-          "display_name": "Kerogen",
-          "level": 4,
-          "score": 0.8796427249908447
-        },
-        {
-          "id": "https://openalex.org/C164375970",
-          "wikidata": "https://www.wikidata.org/wiki/Q2110260",
-          "display_name": "Biozone",
-          "level": 3,
-          "score": 0.7844419479370117
-        },
-        {
-          "id": "https://openalex.org/C55358776",
-          "wikidata": "https://www.wikidata.org/wiki/Q7250848",
-          "display_name": "Prospectivity mapping",
-          "level": 3,
-          "score": 0.6758852005004883
-        },
-        {
-          "id": "https://openalex.org/C162501224",
-          "wikidata": "https://www.wikidata.org/wiki/Q212919",
-          "display_name": "Palynology",
-          "level": 3,
-          "score": 0.572762668132782
-        },
-        {
-          "id": "https://openalex.org/C153127940",
-          "wikidata": "https://www.wikidata.org/wiki/Q221378",
-          "display_name": "Oil shale",
-          "level": 2,
-          "score": 0.559879720211029
-        },
-        {
-          "id": "https://openalex.org/C126559015",
-          "wikidata": "https://www.wikidata.org/wiki/Q1988844",
-          "display_name": "Source rock",
-          "level": 3,
-          "score": 0.5517458915710449
-        },
-        {
-          "id": "https://openalex.org/C122792734",
-          "wikidata": "https://www.wikidata.org/wiki/Q6538759",
-          "display_name": "Lithology",
-          "level": 2,
-          "score": 0.5457973480224609
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.5129770636558533
-        },
-        {
-          "id": "https://openalex.org/C199285206",
-          "wikidata": "https://www.wikidata.org/wiki/Q749602",
-          "display_name": "Terrigenous sediment",
-          "level": 3,
-          "score": 0.5060266852378845
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.5030037760734558
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.47674569487571716
-        },
-        {
-          "id": "https://openalex.org/C2780618852",
-          "wikidata": "https://www.wikidata.org/wiki/Q79932",
-          "display_name": "Pollen",
-          "level": 2,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C86803240",
-          "wikidata": "https://www.wikidata.org/wiki/Q420",
-          "display_name": "Biology",
-          "level": 0,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C18903297",
-          "wikidata": "https://www.wikidata.org/wiki/Q7150",
-          "display_name": "Ecology",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 5,
-      "locations": [
-        {
-          "id": "doi:10.1016/j.marpetgeo.2017.06.033",
-          "doi": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
-          "is_oa": true,
-          "landing_page_url": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
-          "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0264817217302404/pdf",
-          "source": {
-            "id": "https://openalex.org/S93565542",
-            "display_name": "Marine and Petroleum Geology",
-            "issn_l": "0264-8172",
-            "issn": [
-              "0264-8172",
-              "1873-4073"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-b",
-              "jufo-1",
-              "norway-1",
-              "poland-140",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": "cc-by",
-          "license_id": "https://openalex.org/licenses/cc-by",
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Marine and Petroleum Geology",
-          "raw_type": "journal-article"
-        },
-        {
-          "id": "pmh:oai:nora.nerc.ac.uk:517371",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "http://nora.nerc.ac.uk/id/eprint/517371/1/1-s2.0-S0264817217302404-main.pdf",
-          "pdf_url": "https://nora.nerc.ac.uk/id/eprint/517371/1/1-s2.0-S0264817217302404-main.pdf",
-          "source": {
-            "id": "https://openalex.org/S4306400758",
-            "display_name": "NERC Open Research Archive (Natural Environment Research Council)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I141816643",
-            "host_organization_name": "Natural Environment Research Council",
-            "host_organization_lineage": [
-              "https://openalex.org/I141816643"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "acceptedVersion",
-          "is_accepted": true,
-          "is_published": false,
-          "raw_source_name": "",
-          "raw_type": "Publication - Article"
-        },
-        {
-          "id": "pmh:oai:https://nottingham-repository.worktribe.com/:868160",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306402483",
-            "display_name": "Repository@Nottingham (University of Nottingham)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I142263535",
-            "host_organization_name": "University of Nottingham",
-            "host_organization_lineage": [
-              "https://openalex.org/I142263535"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": "other-oa",
-          "license_id": "https://openalex.org/licenses/other-oa",
-          "version": "acceptedVersion",
-          "is_accepted": true,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": "Journal Article"
-        },
-        {
-          "id": "pmh:oai:nottingham-repository.worktribe.com:868160",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "https://nottingham-repository.worktribe.com/output/868160",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306402483",
-            "display_name": "Repository@Nottingham (University of Nottingham)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I142263535",
-            "host_organization_name": "University of Nottingham",
-            "host_organization_lineage": [
-              "https://openalex.org/I142263535"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": "cc-by",
-          "license_id": "https://openalex.org/licenses/cc-by",
-          "version": "acceptedVersion",
-          "is_accepted": true,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": "Journal Article"
-        },
-        {
-          "id": "pmh:oai:eprints.nottingham.ac.uk:43897",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "http://www.sciencedirect.com/science/article/pii/S0264817217302404",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306402014",
-            "display_name": "Nottingham ePrints (University of Nottingham)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I142263535",
-            "host_organization_name": "University of Nottingham",
-            "host_organization_lineage": [
-              "https://openalex.org/I142263535"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": "cc-by",
-          "license_id": "https://openalex.org/licenses/cc-by",
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "",
-          "raw_type": "Article"
-        }
-      ],
-      "best_oa_location": {
-        "id": "doi:10.1016/j.marpetgeo.2017.06.033",
-        "doi": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1016/j.marpetgeo.2017.06.033",
-        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0264817217302404/pdf",
-        "source": {
-          "id": "https://openalex.org/S93565542",
-          "display_name": "Marine and Petroleum Geology",
-          "issn_l": "0264-8172",
-          "issn": [
-            "0264-8172",
-            "1873-4073"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-b",
-            "jufo-1",
-            "norway-1",
-            "poland-140",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Marine and Petroleum Geology",
-        "raw_type": "journal-article"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [
-        {
-          "id": "https://openalex.org/G4811044190",
-          "display_name": null,
-          "funder_award_id": "bgs05017",
-          "funder_id": "https://openalex.org/F4320334631",
-          "funder_display_name": "Natural Environment Research Council"
-        },
-        {
-          "id": "https://openalex.org/G6231553600",
-          "display_name": null,
-          "funder_award_id": "nigl010001",
-          "funder_id": "https://openalex.org/F4320334631",
-          "funder_display_name": "Natural Environment Research Council"
-        }
-      ],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320321464",
-          "display_name": "British Geological Survey",
-          "ror": "https://ror.org/04a7gbp98"
-        },
-        {
-          "id": "https://openalex.org/F4320334631",
-          "display_name": "Natural Environment Research Council",
-          "ror": "https://ror.org/02b5d8509"
-        }
-      ],
-      "has_content": {
-        "pdf": true,
-        "grobid_xml": true
-      },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W2730765521.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W2730765521.grobid-xml"
-      },
-      "referenced_works_count": 65,
-      "referenced_works": [
-        "https://openalex.org/W32001084",
-        "https://openalex.org/W319663532",
-        "https://openalex.org/W1525507326",
-        "https://openalex.org/W1533099123",
-        "https://openalex.org/W1578801450",
-        "https://openalex.org/W1584140374",
-        "https://openalex.org/W1601843412",
-        "https://openalex.org/W1607284882",
-        "https://openalex.org/W1825260807",
-        "https://openalex.org/W1840043040",
-        "https://openalex.org/W1894782951",
-        "https://openalex.org/W1936621467",
-        "https://openalex.org/W1949206175",
-        "https://openalex.org/W1959254241",
-        "https://openalex.org/W1971122384",
-        "https://openalex.org/W1980616643",
-        "https://openalex.org/W1981188779",
-        "https://openalex.org/W1982096284",
-        "https://openalex.org/W1984313792",
-        "https://openalex.org/W1988402397",
-        "https://openalex.org/W1990783861",
-        "https://openalex.org/W1995237399",
-        "https://openalex.org/W1996792353",
-        "https://openalex.org/W2003278240",
-        "https://openalex.org/W2003708109",
-        "https://openalex.org/W2005261384",
-        "https://openalex.org/W2008150785",
-        "https://openalex.org/W2010763757",
-        "https://openalex.org/W2016124986",
-        "https://openalex.org/W2023262389",
-        "https://openalex.org/W2045076267",
-        "https://openalex.org/W2059749598",
-        "https://openalex.org/W2063397742",
-        "https://openalex.org/W2065145775",
-        "https://openalex.org/W2065274584",
-        "https://openalex.org/W2069792062",
-        "https://openalex.org/W2077443801",
-        "https://openalex.org/W2078737177",
-        "https://openalex.org/W2079639213",
-        "https://openalex.org/W2098108672",
-        "https://openalex.org/W2108639531",
-        "https://openalex.org/W2134098201",
-        "https://openalex.org/W2141625253",
-        "https://openalex.org/W2143732493",
-        "https://openalex.org/W2152632663",
-        "https://openalex.org/W2153901413",
-        "https://openalex.org/W2154028801",
-        "https://openalex.org/W2159888412",
-        "https://openalex.org/W2161051067",
-        "https://openalex.org/W2161219510",
-        "https://openalex.org/W2166469808",
-        "https://openalex.org/W2166476646",
-        "https://openalex.org/W2169490959",
-        "https://openalex.org/W2170995602",
-        "https://openalex.org/W2171297535",
-        "https://openalex.org/W2264130980",
-        "https://openalex.org/W2301249138",
-        "https://openalex.org/W2404962173",
-        "https://openalex.org/W2494927262",
-        "https://openalex.org/W2495771092",
-        "https://openalex.org/W2586355911",
-        "https://openalex.org/W2899897057",
-        "https://openalex.org/W3125366256",
-        "https://openalex.org/W7001839430",
-        "https://openalex.org/W7100221745"
-      ],
-      "related_works": [
-        "https://openalex.org/W4283745602",
-        "https://openalex.org/W7211986525",
-        "https://openalex.org/W2037383054",
-        "https://openalex.org/W4323923056",
-        "https://openalex.org/W4387737418",
-        "https://openalex.org/W2917568678",
-        "https://openalex.org/W3186382250",
-        "https://openalex.org/W2984559078",
-        "https://openalex.org/W4408342704",
-        "https://openalex.org/W4309028582"
-      ],
-      "abstract_inverted_index": {
-        "1": [
-          73,
-          170,
-          297
-        ],
-        "465": [
-          288
-        ],
-        "504": [
-          313
-        ],
-        "During": [
-          0
-        ],
-        "the": [
-          1,
-          6,
-          27,
-          32,
-          37,
-          43,
-          51,
-          55,
-          61,
-          71,
-          85,
-          107,
-          121,
-          131,
-          136,
-          143,
-          160,
-          164,
-          177,
-          184,
-          219,
-          224,
-          241,
-          244,
-          262,
-          323,
-          350,
-          365,
-          369,
-          372,
-          379,
-          389,
-          395
-        ],
-        "Serpukhovian": [
-          2
-        ],
-        "(late": [
-          3
-        ],
-        "Mississippian)": [
-          4
-        ],
-        "Stage,": [
-          5
-        ],
-        "Pennine": [
-          7,
-          56,
-          263,
-          373
-        ],
-        "Basin,": [
-          8,
-          374
-        ],
-        "now": [
-          9
-        ],
-        "underlying": [
-          10
-        ],
-        "much": [
-          11,
-          383
-        ],
-        "of": [
-          12,
-          16,
-          19,
-          31,
-          42,
-          54,
-          98,
-          112,
-          123,
-          135,
-          148,
-          163,
-          246,
-          261,
-          269,
-          281,
-          287,
-          295,
-          306,
-          312,
-          371,
-          408
-        ],
-        "northern": [
-          13
-        ],
-        "England,": [
-          14
-        ],
-        "consisted": [
-          15
-        ],
-        "a": [
-          17,
-          110,
-          205,
-          329,
-          393
-        ],
-        "series": [
-          18
-        ],
-        "interlinked": [
-          20
-        ],
-        "sub-basins": [
-          21,
-          48
-        ],
-        "that": [
-          22,
-          82,
-          142,
-          211,
-          222,
-          322,
-          342
-        ],
-        "developed": [
-          23
-        ],
-        "in": [
-          24,
-          50,
-          130,
-          176,
-          199,
-          378,
-          416
-        ],
-        "response": [
-          25
-        ],
-        "to": [
-          26,
-          119,
-          325,
-          368,
-          413
-        ],
-        "crustal": [
-          28
-        ],
-        "extension": [
-          29
-        ],
-        "north": [
-          30
-        ],
-        "Hercynic": [
-          33
-        ],
-        "orogenic": [
-          34
-        ],
-        "zone.": [
-          35
-        ],
-        "For": [
-          36
-        ],
-        "current": [
-          38
-        ],
-        "study,": [
-          39
-        ],
-        "mudstone": [
-          40
-        ],
-        "samples": [
-          41,
-          201,
-          232
-        ],
-        "Morridge": [
-          44
-        ],
-        "Formation": [
-          45
-        ],
-        "from": [
-          46,
-          60,
-          84,
-          202,
-          364
-        ],
-        "two": [
-          47
-        ],
-        "located": [
-          49
-        ],
-        "south-eastern": [
-          52
-        ],
-        "part": [
-          53,
-          145,
-          162,
-          179,
-          186,
-          268,
-          294
-        ],
-        "Basin": [
-          57
-        ],
-        "were": [
-          58,
-          117,
-          345,
-          354
-        ],
-        "collected": [
-          59
-        ],
-        "Carsington": [
-          62,
-          149,
-          270
-        ],
-        "Dam": [
-          63,
-          271
-        ],
-        "Reconstruction": [
-          64,
-          272
-        ],
-        "C3": [
-          65,
-          151,
-          273
-        ],
-        "Borehole": [
-          66,
-          74
-        ],
-        "(Widmerpool": [
-          67
-        ],
-        "Gulf": [
-          68,
-          76
-        ],
-        "sub-basin)": [
-          69
-        ],
-        "and": [
-          70,
-          101,
-          114,
-          252,
-          283,
-          308,
-          337,
-          353,
-          403
-        ],
-        "Karenight": [
-          72,
-          169,
-          296
-        ],
-        "(Edale": [
-          75
-        ],
-        "sub-basin).": [
-          77
-        ],
-        "Detailed": [
-          78
-        ],
-        "palynological": [
-          79,
-          108
-        ],
-        "analyses": [
-          80
-        ],
-        "indicate": [
-          81,
-          341
-        ],
-        "aside": [
-          83
-        ],
-        "dominant": [
-          86
-        ],
-        "(often": [
-          87
-        ],
-        "90%": [
-          88
-        ],
-        "or": [
-          89
-        ],
-        "more)": [
-          90
-        ],
-        "heterogeneous": [
-          91
-        ],
-        "amorphous": [
-          92
-        ],
-        "organic": [
-          93,
-          138,
-          255,
-          386
-        ],
-        "matter": [
-          94,
-          387
-        ],
-        "(AOM),": [
-          95
-        ],
-        "variable": [
-          96,
-          331
-        ],
-        "abundances": [
-          97
-        ],
-        "homogeneous": [
-          99
-        ],
-        "AOM": [
-          100
-        ],
-        "phytoclasts": [
-          102
-        ],
-        "are": [
-          103,
-          398
-        ],
-        "present.": [
-          104
-        ],
-        "To": [
-          105
-        ],
-        "complement": [
-          106
-        ],
-        "dataset,": [
-          109
-        ],
-        "suite": [
-          111
-        ],
-        "geochemical": [
-          113,
-          336
-        ],
-        "mineralogical": [
-          115,
-          338
-        ],
-        "techniques": [
-          116
-        ],
-        "applied": [
-          118
-        ],
-        "evaluate": [
-          120
-        ],
-        "prospectivity": [
-          122
-        ],
-        "these": [
-          124,
-          409,
-          419
-        ],
-        "potentially": [
-          125
-        ],
-        "important": [
-          126
-        ],
-        "source": [
-          127
-        ],
-        "rocks.": [
-          128
-        ],
-        "Changes": [
-          129
-        ],
-        "carbon": [
-          132,
-          256
-        ],
-        "isotope": [
-          133
-        ],
-        "composition": [
-          134
-        ],
-        "bulk": [
-          137
-        ],
-        "fraction": [
-          139,
-          227
-        ],
-        "(δ13COM)": [
-          140
-        ],
-        "suggest": [
-          141
-        ],
-        "lower": [
-          144,
-          178
-        ],
-        "(Biozone": [
-          146
-        ],
-        "E2a)": [
-          147
-        ],
-        "DR": [
-          150
-        ],
-        "is": [
-          152,
-          228,
-          300,
-          411
-        ],
-        "markedly": [
-          153
-        ],
-        "more": [
-          154,
-          173
-        ],
-        "influenced": [
-          155
-        ],
-        "by": [
-          156,
-          208,
-          302,
-          356
-        ],
-        "terrigenous": [
-          157,
-          385
-        ],
-        "kerogen": [
-          158,
-          175,
-          226,
-          237
-        ],
-        "than": [
-          159,
-          183
-        ],
-        "upper": [
-          161,
-          185
-        ],
-        "core": [
-          165,
-          171
-        ],
-        "(Biozones": [
-          166
-        ],
-        "E2a3–E2b1).": [
-          167
-        ],
-        "The": [
-          168,
-          236,
-          265,
-          291,
-          334,
-          360
-        ],
-        "yielded": [
-          172
-        ],
-        "marine": [
-          174,
-          343
-        ],
-        "(Marine": [
-          180,
-          187
-        ],
-        "Bands": [
-          181
-        ],
-        "E1–E2b)": [
-          182
-        ],
-        "Band": [
-          188
-        ],
-        "E2b).": [
-          189
-        ],
-        "Present": [
-          190
-        ],
-        "day": [
-          191
-        ],
-        "Rock-Eval™": [
-          192
-        ],
-        "Total": [
-          193
-        ],
-        "Organic": [
-          194
-        ],
-        "Carbon": [
-          195
-        ],
-        "(TOCpd)": [
-          196
-        ],
-        "surpasses": [
-          197
-        ],
-        "2%": [
-          198
-        ],
-        "most": [
-          200,
-          266,
-          292
-        ],
-        "both": [
-          203
-        ],
-        "cores,": [
-          204
-        ],
-        "proportion": [
-          206
-        ],
-        "suggested": [
-          207
-        ],
-        "Jarvie": [
-          209
-        ],
-        "(2012)": [
-          210
-        ],
-        "defines": [
-          212
-        ],
-        "prospective": [
-          213,
-          267,
-          293,
-          396
-        ],
-        "shale": [
-          214
-        ],
-        "gas": [
-          215
-        ],
-        "reservoirs.": [
-          216
-        ],
-        "However,": [
-          217
-        ],
-        "when": [
-          218
-        ],
-        "pyrolysable": [
-          220
-        ],
-        "component": [
-          221
-        ],
-        "reflects": [
-          223
-        ],
-        "generative": [
-          225
-        ],
-        "considered,": [
-          229
-        ],
-        "very": [
-          230
-        ],
-        "few": [
-          231
-        ],
-        "reach": [
-          233
-        ],
-        "this": [
-          234
-        ],
-        "threshold.": [
-          235
-        ],
-        "typing": [
-          238
-        ],
-        "permits": [
-          239
-        ],
-        "for": [
-          240,
-          258
-        ],
-        "first": [
-          242
-        ],
-        "time": [
-          243
-        ],
-        "calculation": [
-          245
-        ],
-        "an": [
-          247,
-          278,
-          284,
-          303,
-          309
-        ],
-        "original": [
-          248,
-          253
-        ],
-        "hydrogen": [
-          249
-        ],
-        "index": [
-          250
-        ],
-        "(HIo)": [
-          251
-        ],
-        "total": [
-          254
-        ],
-        "(TOCo)": [
-          257
-        ],
-        "Carboniferous": [
-          259
-        ],
-        "mudstones": [
-          260,
-          327
-        ],
-        "Basin.": [
-          264
-        ],
-        "(marine": [
-          274
-        ],
-        "bands": [
-          275
-        ],
-        "E2b1–E2a3)": [
-          276
-        ],
-        "has": [
-          277
-        ],
-        "average": [
-          279,
-          285,
-          304,
-          310
-        ],
-        "TOCo": [
-          280,
-          305
-        ],
-        "3.2%": [
-          282
-        ],
-        "HIo": [
-          286,
-          311
-        ],
-        "mg/g": [
-          289,
-          314
-        ],
-        "TOCo.": [
-          290,
-          315
-        ],
-        "(242.80–251.89": [
-          298
-        ],
-        "m)": [
-          299
-        ],
-        "characterized": [
-          301
-        ],
-        "9.3%": [
-          307
-        ],
-        "Lastly,": [
-          316
-        ],
-        "X-ray": [
-          317
-        ],
-        "diffraction": [
-          318
-        ],
-        "(XRD)": [
-          319
-        ],
-        "analysis": [
-          320
-        ],
-        "confirms": [
-          321
-        ],
-        "siliceous": [
-          324
-        ],
-        "argillaceous": [
-          326
-        ],
-        "contain": [
-          328
-        ],
-        "highly": [
-          330
-        ],
-        "carbonate": [
-          332
-        ],
-        "content.": [
-          333
-        ],
-        "palynological,": [
-          335
-        ],
-        "proxies": [
-          339
-        ],
-        "combined": [
-          340
-        ],
-        "sediments": [
-          344
-        ],
-        "continuously": [
-          346
-        ],
-        "being": [
-          347
-        ],
-        "deposited": [
-          348,
-          377
-        ],
-        "throughout": [
-          349
-        ],
-        "sampled": [
-          351
-        ],
-        "intervals": [
-          352,
-          397,
-          410
-        ],
-        "punctuated": [
-          355
-        ],
-        "episodic": [
-          357
-        ],
-        "turbiditic": [
-          358
-        ],
-        "events.": [
-          359
-        ],
-        "terrestrial": [
-          361
-        ],
-        "material,": [
-          362
-        ],
-        "originating": [
-          363
-        ],
-        "Wales-Brabant": [
-          366
-        ],
-        "High": [
-          367
-        ],
-        "south": [
-          370
-        ],
-        "was": [
-          375
-        ],
-        "principally": [
-          376
-        ],
-        "Widmerpool": [
-          380
-        ],
-        "Gulf,": [
-          381
-        ],
-        "with": [
-          382
-        ],
-        "less": [
-          384
-        ],
-        "reaching": [
-          388
-        ],
-        "Edale": [
-          390
-        ],
-        "Gulf.": [
-          391
-        ],
-        "As": [
-          392
-        ],
-        "consequence,": [
-          394
-        ],
-        "relatively": [
-          399
-        ],
-        "thin,": [
-          400
-        ],
-        "decimetre-to": [
-          401
-        ],
-        "meter-scale,": [
-          402
-        ],
-        "further": [
-          404
-        ],
-        "high": [
-          405
-        ],
-        "resolution": [
-          406
-        ],
-        "characterization": [
-          407
-        ],
-        "required": [
-          412
-        ],
-        "understand": [
-          414
-        ],
-        "variability": [
-          415
-        ],
-        "prospectivitiy": [
-          417
-        ],
-        "over": [
-          418
-        ],
-        "limited": [
-          420
-        ],
-        "intervals.": [
-          421
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2730765521",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 10
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 8
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 10
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 4
-        }
-      ],
-      "updated_date": "2026-11-29T10:15:13.290424",
-      "created_date": "2017-07-14T00:00:00"
     },
     {
       "id": "https://openalex.org/W2955892120",
@@ -30659,13 +30659,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.75,
-          "display_name": "Partnerships for the goals",
-          "id": "https://metadata.un.org/sdg/17"
+          "id": "https://metadata.un.org/sdg/17",
+          "display_name": "Partnerships for the goals"
         },
         {
           "score": 0.5378999710083008,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -35502,8 +35502,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5351999998092651,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -41413,8 +41413,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5351999998092651,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -42872,8 +42872,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5769000053405762,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -52510,8 +52510,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.7540000081062317,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -54455,8 +54455,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5769000053405762,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -56794,8 +56794,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.821399986743927,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -67224,8 +67224,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5351999998092651,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -73603,8 +73603,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.41499999165534973,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -79909,8 +79909,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.4399999976158142,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -88634,13 +88634,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 0.8533,
+      "fwci": 0.8468,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.57792793,
+        "value": 0.57574846,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -89107,7 +89107,7 @@
         {
           "id": "https://openalex.org/F4320322930",
           "display_name": "Ministerio de Ciencia e Innovación",
-          "ror": null
+          "ror": "https://ror.org/05r0vyz12"
         },
         {
           "id": "https://openalex.org/F4320324852",
@@ -89234,7 +89234,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2025-04-06T00:00:00"
     },
     {
@@ -90092,23 +90092,23 @@
       "sustainable_development_goals": [
         {
           "score": 0.685699999332428,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.47189998626708984,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
           "score": 0.428600013256073,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
         },
         {
           "score": 0.4000000059604645,
-          "display_name": "Reduced inequalities",
-          "id": "https://metadata.un.org/sdg/10"
+          "id": "https://metadata.un.org/sdg/10",
+          "display_name": "Reduced inequalities"
         }
       ],
       "study_designs": [],
@@ -91344,7 +91344,7 @@
         "volume": "48",
         "issue": "3",
         "first_page": "222",
-        "last_page": "222"
+        "last_page": "228"
       },
       "is_retracted": false,
       "is_pulled": false,
@@ -92070,7 +92070,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -92916,13 +92916,13 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.8485000133514404,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -93965,13 +93965,13 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.75,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -96146,13 +96146,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.8485000133514404,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
           "score": 0.651199996471405,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -98284,13 +98284,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.9786999821662903,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.9090999960899353,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -100226,8 +100226,8 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -104448,13 +104448,13 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.571399986743927,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -108977,8 +108977,8 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -110665,8 +110665,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.4390000104904175,
-          "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],
@@ -111210,13 +111210,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.9853000044822693,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
           "score": 0.75,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -116130,18 +116130,18 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.9090999960899353,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
           "score": 0.8970999717712402,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -116493,13 +116493,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.75,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -116957,18 +116957,18 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.9090999960899353,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
           "score": 0.7811999917030334,
-          "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12"
+          "id": "https://metadata.un.org/sdg/12",
+          "display_name": "Responsible consumption and production"
         }
       ],
       "study_designs": [],
@@ -117440,13 +117440,13 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -118264,13 +118264,13 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.9853000044822693,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -118693,8 +118693,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.75,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -118757,9 +118757,9 @@
       "primary_location": {
         "id": "doi:10.1144/sp534",
         "doi": "https://doi.org/10.1144/sp534",
-        "is_oa": false,
+        "is_oa": true,
         "landing_page_url": "https://doi.org/10.1144/sp534",
-        "pdf_url": null,
+        "pdf_url": "https://www.lyellcollection.org/doi/pdf/10.1144/SP534?download=true",
         "source": {
           "id": "https://openalex.org/S29311329",
           "display_name": "Geological Society London Special Publications",
@@ -118808,9 +118808,9 @@
         "crossref"
       ],
       "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://www.lyellcollection.org/doi/pdf/10.1144/SP534?download=true",
         "any_repository_has_fulltext": false
       },
       "authorships": [
@@ -118964,13 +118964,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1996,
+      "fwci": 0.199,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.3797086,
+        "value": 0.37904373,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -119204,9 +119204,9 @@
         {
           "id": "doi:10.1144/sp534",
           "doi": "https://doi.org/10.1144/sp534",
-          "is_oa": false,
+          "is_oa": true,
           "landing_page_url": "https://doi.org/10.1144/sp534",
-          "pdf_url": null,
+          "pdf_url": "https://www.lyellcollection.org/doi/pdf/10.1144/SP534?download=true",
           "source": {
             "id": "https://openalex.org/S29311329",
             "display_name": "Geological Society London Special Publications",
@@ -119244,16 +119244,59 @@
           "raw_type": "journal-article"
         }
       ],
-      "best_oa_location": null,
+      "best_oa_location": {
+        "id": "doi:10.1144/sp534",
+        "doi": "https://doi.org/10.1144/sp534",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1144/sp534",
+        "pdf_url": "https://www.lyellcollection.org/doi/pdf/10.1144/SP534?download=true",
+        "source": {
+          "id": "https://openalex.org/S29311329",
+          "display_name": "Geological Society London Special Publications",
+          "issn_l": "0305-8719",
+          "issn": [
+            "0305-8719",
+            "2041-4927"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310311650",
+          "host_organization_name": "Geological Society of London",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311650"
+          ],
+          "host_organization_lineage_names": [
+            "Geological Society of London"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Geological Society, London, Special Publications",
+        "raw_type": "journal-article"
+      },
       "sustainable_development_goals": [],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
+        "pdf": true,
         "grobid_xml": false
       },
-      "content_urls": null,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4307457952.pdf"
+      },
       "referenced_works_count": 0,
       "referenced_works": [],
       "related_works": [
@@ -119405,7 +119448,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-20T13:11:24.684918",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2022-11-01T00:00:00"
     },
     {
@@ -119822,13 +119865,13 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.4000000059604645,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -120288,8 +120331,8 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -121924,8 +121967,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -123857,13 +123900,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.9786999821662903,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.5378999710083008,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -124459,8 +124502,8 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -126744,13 +126787,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.9853000044822693,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
           "score": 0.8970999717712402,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -128997,13 +129040,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.571399986743927,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
           "score": 0.46149998903274536,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -130674,8 +130717,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.9786999821662903,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -132454,8 +132497,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5769000053405762,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -134841,8 +134884,8 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -135637,8 +135680,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.9786999821662903,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -136121,13 +136164,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.9786999821662903,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6"
+          "id": "https://metadata.un.org/sdg/6",
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -136669,8 +136712,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.4399999976158142,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -137122,8 +137165,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5769000053405762,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -137641,8 +137684,8 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -138978,8 +139021,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.47620001435279846,
-          "display_name": "Peace, justice, and strong institutions",
-          "id": "https://metadata.un.org/sdg/16"
+          "id": "https://metadata.un.org/sdg/16",
+          "display_name": "Peace, justice, and strong institutions"
         }
       ],
       "study_designs": [],
@@ -143625,8 +143668,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.4399999976158142,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -144486,13 +144529,13 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
           "score": 0.9090999960899353,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -146431,13 +146474,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.75,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         },
         {
           "score": 0.5351999998092651,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],

@@ -36,7 +36,7 @@
     ],
     "full_name": "Abdullatif Abdulrahman Al-Shuhail",
     "works_count": 179,
-    "cited_by_count": 1685,
+    "cited_by_count": 1686,
     "summary_stats": {
       "2yr_mean_citedness": 4.2105263157894735,
       "h_index": 23,
@@ -522,7 +522,7 @@
         "year": 2026,
         "works_count": 3,
         "oa_works_count": 3,
-        "cited_by_count": 229
+        "cited_by_count": 230
       }
     ],
     "display_name_alternatives": [
@@ -555,7 +555,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5054922583",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5054922583",
-    "updated_date": "2026-12-02T16:43:27",
+    "updated_date": "2026-12-04T09:47:04",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1935,9 +1935,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.9786999821662903
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -2512,13 +2512,13 @@
         "value_usd": 4150
       },
       "apc_paid": null,
-      "fwci": 1.9535,
+      "fwci": 1.9338,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87091226,
+        "value": 0.86871012,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3623,13 +3623,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7671,
+      "fwci": 0.7449,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 67,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7706422,
+        "value": 0.76605505,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6399,9 +6399,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 1
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -7085,9 +7085,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.9786999821662903
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -7888,14 +7888,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.75,
           "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy",
-          "score": 0.75
+          "display_name": "Affordable and clean energy"
         },
         {
+          "score": 0.4399999976158142,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.4399999976158142
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -11991,9 +11991,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.46149998903274536,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.46149998903274536
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -13576,24 +13576,24 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.8999999761581421,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.8999999761581421
+          "display_name": "Clean water and sanitation"
         },
         {
+          "score": 0.8518999814987183,
           "id": "https://metadata.un.org/sdg/15",
-          "display_name": "Life on land",
-          "score": 0.8518999814987183
+          "display_name": "Life on land"
         },
         {
+          "score": 0.821399986743927,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.821399986743927
+          "display_name": "Climate action"
         },
         {
+          "score": 0.7250000238418579,
           "id": "https://metadata.un.org/sdg/11",
-          "display_name": "Sustainable cities and communities",
-          "score": 0.7250000238418579
+          "display_name": "Sustainable cities and communities"
         }
       ],
       "study_designs": [],
@@ -20957,13 +20957,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.5285,
+      "fwci": 5.4516,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94674556,
+        "value": 0.94642857,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -25863,9 +25863,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.4399999976158142,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.4399999976158142
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -26546,9 +26546,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.685699999332428,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.685699999332428
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -28683,13 +28683,13 @@
         "currency": "USD",
         "value_usd": 2650
       },
-      "fwci": 1.7358,
+      "fwci": 1.7176,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7994228,
+        "value": 0.79694271,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -33073,9 +33073,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.5351999998092651
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -36359,13 +36359,13 @@
         "value_usd": 2290
       },
       "apc_paid": null,
-      "fwci": 1.1671,
+      "fwci": 1.1708,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 23,
+      "cited_by_count": 24,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73170496,
+        "value": 0.7324162,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -36720,9 +36720,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.685699999332428,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.685699999332428
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -36828,7 +36828,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2025,
@@ -36859,7 +36859,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2018-07-10T00:00:00"
     },
     {
@@ -58072,9 +58072,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 1
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -58883,13 +58883,13 @@
         "currency": "USD",
         "value_usd": 1940
       },
-      "fwci": 0.6943,
+      "fwci": 0.687,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.54172679,
+        "value": 0.53809581,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -74427,9 +74427,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.428600013256073,
           "id": "https://metadata.un.org/sdg/9",
-          "display_name": "Industry, innovation and infrastructure",
-          "score": 0.428600013256073
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -78501,13 +78501,13 @@
         "currency": "USD",
         "value_usd": 2690
       },
-      "fwci": 0.3472,
+      "fwci": 0.3435,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.3762025,
+        "value": 0.37355561,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -78939,9 +78939,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5142999887466431,
           "id": "https://metadata.un.org/sdg/11",
-          "display_name": "Sustainable cities and communities",
-          "score": 0.5142999887466431
+          "display_name": "Sustainable cities and communities"
         }
       ],
       "study_designs": [],
@@ -80975,13 +80975,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.5698,
+      "fwci": 3.5221,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8295068,
+        "value": 0.82774002,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -84512,9 +84512,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.9786999821662903
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -86477,9 +86477,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.7822999954223633,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.7822999954223633
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -112889,9 +112889,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.8999999761581421,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.8999999761581421
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -123114,9 +123114,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.9786999821662903
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -126604,9 +126604,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5378999710083008,
           "id": "https://metadata.un.org/sdg/9",
-          "display_name": "Industry, innovation and infrastructure",
-          "score": 0.5378999710083008
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -139806,9 +139806,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 1
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -149387,14 +149387,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.9786999821662903
+          "display_name": "Climate action"
         },
         {
+          "score": 0.5690000057220459,
           "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy",
-          "score": 0.5690000057220459
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -155004,9 +155004,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.4943999946117401,
           "id": "https://metadata.un.org/sdg/9",
-          "display_name": "Industry, innovation and infrastructure",
-          "score": 0.4943999946117401
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -158695,9 +158695,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.9786999821662903
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -161153,9 +161153,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.685699999332428,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.685699999332428
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],

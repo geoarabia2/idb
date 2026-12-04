@@ -1070,8 +1070,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -1859,8 +1859,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 65,
@@ -2678,8 +2678,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 119,
@@ -3640,8 +3640,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4387996609.pdf",
@@ -4989,8 +4989,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 119,
@@ -6212,8 +6212,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4307414375.pdf",
@@ -7581,8 +7581,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 134,
@@ -8322,8 +8322,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -9498,8 +9498,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 68,
@@ -10231,8 +10231,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 142,
@@ -11012,8 +11012,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1997639027.pdf",
@@ -11853,8 +11853,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -12980,8 +12980,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -13407,10 +13407,10 @@
       },
       "cited_by_percentile_year": null,
       "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
+        "volume": "73",
+        "issue": "7",
+        "first_page": "2755",
+        "last_page": "2792"
       },
       "is_retracted": false,
       "is_pulled": false,
@@ -13898,11 +13898,11 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 171,
+      "referenced_works_count": 181,
       "referenced_works": [
         "https://openalex.org/W152667042",
         "https://openalex.org/W165353188",
@@ -13910,14 +13910,17 @@
         "https://openalex.org/W583387922",
         "https://openalex.org/W635102324",
         "https://openalex.org/W952709063",
+        "https://openalex.org/W1495179065",
         "https://openalex.org/W1499977049",
         "https://openalex.org/W1512726750",
         "https://openalex.org/W1534364884",
         "https://openalex.org/W1540714975",
         "https://openalex.org/W1543249196",
+        "https://openalex.org/W1543635099",
         "https://openalex.org/W1544050387",
         "https://openalex.org/W1545782877",
         "https://openalex.org/W1563897524",
+        "https://openalex.org/W1589334338",
         "https://openalex.org/W1606236701",
         "https://openalex.org/W1616219670",
         "https://openalex.org/W1697955550",
@@ -13967,11 +13970,13 @@
         "https://openalex.org/W2069724073",
         "https://openalex.org/W2074869794",
         "https://openalex.org/W2076460306",
+        "https://openalex.org/W2078663414",
         "https://openalex.org/W2080631024",
         "https://openalex.org/W2081373096",
         "https://openalex.org/W2087125749",
         "https://openalex.org/W2088171225",
         "https://openalex.org/W2088381531",
+        "https://openalex.org/W2091371574",
         "https://openalex.org/W2093096996",
         "https://openalex.org/W2094581504",
         "https://openalex.org/W2103160195",
@@ -13998,6 +14003,7 @@
         "https://openalex.org/W2127197151",
         "https://openalex.org/W2127372790",
         "https://openalex.org/W2128776046",
+        "https://openalex.org/W2129111648",
         "https://openalex.org/W2133698218",
         "https://openalex.org/W2135058165",
         "https://openalex.org/W2135341036",
@@ -14015,13 +14021,14 @@
         "https://openalex.org/W2158731534",
         "https://openalex.org/W2160117286",
         "https://openalex.org/W2160804234",
+        "https://openalex.org/W2162357213",
         "https://openalex.org/W2165291453",
         "https://openalex.org/W2166147180",
         "https://openalex.org/W2168445714",
         "https://openalex.org/W2171167339",
         "https://openalex.org/W2176235024",
-        "https://openalex.org/W2177075022",
         "https://openalex.org/W2211570012",
+        "https://openalex.org/W2246878247",
         "https://openalex.org/W2249170896",
         "https://openalex.org/W2263369699",
         "https://openalex.org/W2263564766",
@@ -14059,17 +14066,20 @@
         "https://openalex.org/W3083328540",
         "https://openalex.org/W3089286319",
         "https://openalex.org/W3103064985",
+        "https://openalex.org/W3106582581",
         "https://openalex.org/W3107515838",
+        "https://openalex.org/W3112941121",
         "https://openalex.org/W3128006731",
         "https://openalex.org/W3160139912",
         "https://openalex.org/W4210965562",
+        "https://openalex.org/W4211153382",
         "https://openalex.org/W4221130486",
         "https://openalex.org/W4225942738",
         "https://openalex.org/W4231576331",
         "https://openalex.org/W4235390421",
         "https://openalex.org/W4244042899",
-        "https://openalex.org/W4250980847",
         "https://openalex.org/W4283741218",
+        "https://openalex.org/W4292714544",
         "https://openalex.org/W4390675128",
         "https://openalex.org/W4401033391",
         "https://openalex.org/W4402519990",
@@ -14730,7 +14740,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7204230483",
       "counts_by_year": [],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2026-08-27T00:00:00"
     },
     {
@@ -15573,7 +15583,7 @@
         {
           "id": "https://openalex.org/F4320322930",
           "display_name": "Ministerio de Ciencia e Innovación",
-          "ror": null
+          "ror": "https://ror.org/05r0vyz12"
         },
         {
           "id": "https://openalex.org/F4320326754",
@@ -15587,8 +15597,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7218853228.pdf",
@@ -16065,7 +16075,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7218853228",
       "counts_by_year": [],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2026-10-04T00:00:00"
     }
   ]

@@ -24,7 +24,7 @@
     ],
     "full_name": "Scott Andrew Whattam",
     "works_count": 197,
-    "cited_by_count": 3916,
+    "cited_by_count": 3919,
     "summary_stats": {
       "2yr_mean_citedness": 3.6296296296296298,
       "h_index": 29,
@@ -323,7 +323,7 @@
       {
         "id": "https://openalex.org/T11740",
         "display_name": "Geochemistry and Elemental Analysis",
-        "value": 0.0001513,
+        "value": 0.0001512,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -564,7 +564,7 @@
         "year": 2026,
         "works_count": 9,
         "oa_works_count": 4,
-        "cited_by_count": 494
+        "cited_by_count": 497
       }
     ],
     "display_name_alternatives": [
@@ -585,7 +585,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5011750653",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5011750653",
-    "updated_date": "2026-12-03T09:59:31",
+    "updated_date": "2026-12-04T09:47:04",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -15208,13 +15208,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 5.3317,
+      "fwci": 5.5718,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 44,
+      "cited_by_count": 46,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97711346,
+        "value": 0.97954478,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -15732,7 +15732,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 22
+          "cited_by_count": 24
         },
         {
           "year": 2025,
@@ -15747,7 +15747,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2023-06-15T00:00:00"
     },
     {
@@ -20310,13 +20310,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.7568,
+      "fwci": 3.7114,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88638713,
+        "value": 0.88412675,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21916,13 +21916,13 @@
         "value_usd": 3350
       },
       "apc_paid": null,
-      "fwci": 3.7568,
+      "fwci": 3.7114,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88638713,
+        "value": 0.88412675,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31697,13 +31697,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.75,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
           "score": 0.4399999976158142,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -34600,13 +34600,13 @@
         "value_usd": 3350
       },
       "apc_paid": null,
-      "fwci": 1.8784,
+      "fwci": 1.8557,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72538019,
+        "value": 0.72364194,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -36081,13 +36081,13 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -45898,8 +45898,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.875,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -49833,13 +49833,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.697,
+      "fwci": 1.6967,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 38,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79326341,
+        "value": 0.79312895,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -50243,6 +50243,37 @@
           "raw_type": "Article"
         },
         {
+          "id": "pmh:a3670290-56de-4c0e-8779-9d8a492b1ecb",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://avesis.ktu.edu.tr/publication/details/a3670290-56de-4c0e-8779-9d8a492b1ecb/oai",
+          "pdf_url": "https://avesis.ktu.edu.tr/publication/details/a3670290-56de-4c0e-8779-9d8a492b1ecb/oai/document.pdf",
+          "source": {
+            "id": "https://openalex.org/S7407155110",
+            "display_name": "Karadeniz Technical University - AVESIS",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I162720556",
+            "host_organization_name": "Karadeniz Technical University",
+            "host_organization_lineage": [
+              "https://openalex.org/I162720556"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by-nc-nd",
+          "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "info:eu-repo/semantics/article"
+        },
+        {
           "id": "pmh:oai:oceanrep.geomar.de:48495",
           "doi": null,
           "is_oa": false,
@@ -50272,37 +50303,6 @@
           "is_published": false,
           "raw_source_name": null,
           "raw_type": "Article"
-        },
-        {
-          "id": "pmh:a3670290-56de-4c0e-8779-9d8a492b1ecb",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "https://avesis.ktu.edu.tr/publication/details/a3670290-56de-4c0e-8779-9d8a492b1ecb/oai",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S7407155110",
-            "display_name": "Karadeniz Technical University - AVESIS",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I162720556",
-            "host_organization_name": "Karadeniz Technical University",
-            "host_organization_lineage": [
-              "https://openalex.org/I162720556"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": "cc-by-nc-nd",
-          "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": "info:eu-repo/semantics/article"
         }
       ],
       "best_oa_location": {
@@ -51176,7 +51176,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2019-10-25T00:00:00"
     },
     {
@@ -52141,13 +52141,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0979,
+      "fwci": 1.1067,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 34,
+      "cited_by_count": 35,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71506003,
+        "value": 0.71505155,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -53456,7 +53456,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2025,
@@ -53499,7 +53499,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -68840,13 +68840,13 @@
         "value_usd": 3180
       },
       "apc_paid": null,
-      "fwci": 1.7358,
+      "fwci": 1.7176,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7994228,
+        "value": 0.79694271,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -84733,7 +84733,7 @@
         {
           "id": "https://openalex.org/F4320332330",
           "display_name": "Lamont-Doherty Earth Observatory, Columbia University",
-          "ror": "https://ror.org/00hj8s172"
+          "ror": "https://ror.org/02e2tgs60"
         }
       ],
       "has_content": {
@@ -86093,7 +86093,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-04T08:57:22.847569",
       "created_date": "2016-10-14T00:00:00"
     },
     {
@@ -92175,8 +92175,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -109416,8 +109416,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.571399986743927,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -110443,13 +110443,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.5698,
+      "fwci": 3.5221,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8295068,
+        "value": 0.82774002,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -112119,13 +112119,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5527,
+      "fwci": 1.5373,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71166667,
+        "value": 0.71085568,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -112436,13 +112436,13 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -127268,8 +127268,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.8371999859809875,
-          "id": "https://metadata.un.org/sdg/3",
-          "display_name": "Good health and well-being"
+          "display_name": "Good health and well-being",
+          "id": "https://metadata.un.org/sdg/3"
         }
       ],
       "study_designs": [],
@@ -135430,8 +135430,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -206943,13 +206943,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -209357,8 +209357,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -210476,13 +210476,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.9853000044822693,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
           "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -211568,8 +211568,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.571399986743927,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -217602,8 +217602,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
