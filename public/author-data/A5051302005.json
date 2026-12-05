@@ -368,6 +368,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -925,6 +926,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -967,6 +969,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I71999127",
             "host_organization_name": "Universitat de Barcelona",
@@ -998,6 +1001,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I4210090028",
             "host_organization_name": "Consorci de Serveis Universitaris de Catalunya",
@@ -1033,6 +1037,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -1063,9 +1068,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -1900,6 +1905,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-c",
@@ -2602,6 +2608,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-c",
@@ -2643,6 +2650,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I71999127",
             "host_organization_name": "Universitat de Barcelona",
@@ -2674,6 +2682,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I4210090028",
             "host_organization_name": "Consorci de Serveis Universitaris de Catalunya",
@@ -3596,6 +3605,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -4202,6 +4212,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -4248,6 +4259,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1318003438",
             "host_organization_name": "RELX Group (Netherlands)",
@@ -4279,6 +4291,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -4311,6 +4324,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -5353,6 +5367,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -5943,6 +5958,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -5984,6 +6000,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -6016,6 +6033,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -6978,6 +6996,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -7605,6 +7624,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -7821,6 +7841,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -8452,6 +8473,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -8496,6 +8518,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -8528,6 +8551,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -9492,6 +9516,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -10035,6 +10060,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -10074,6 +10100,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -10107,6 +10134,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -10860,6 +10888,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "dongbi-d",
             "jufo-1",
@@ -11519,6 +11548,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "dongbi-d",
               "jufo-1",
@@ -11562,6 +11592,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "dongbi-d",
             "jufo-1",
@@ -11589,9 +11620,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -12170,6 +12201,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -12813,6 +12845,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -12858,6 +12891,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -13715,6 +13749,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -14441,6 +14476,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -14484,6 +14520,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1318003438",
             "host_organization_name": "RELX Group (Netherlands)",
@@ -14518,6 +14555,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I1318003438",
           "host_organization_name": "RELX Group (Netherlands)",
@@ -14731,6 +14769,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -15162,6 +15201,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-d",
@@ -15192,9 +15232,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -15359,6 +15399,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -15944,6 +15985,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -16175,6 +16217,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -16591,6 +16634,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -17183,6 +17227,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-c",
@@ -17889,6 +17934,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-c",
@@ -18066,6 +18112,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-a",
@@ -18486,6 +18533,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-a",
@@ -18665,6 +18713,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -19119,6 +19168,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -19163,6 +19213,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I223464139",
             "host_organization_name": "Linnaeus University",
@@ -19194,6 +19245,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -19227,6 +19279,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -19259,9 +19312,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -20010,6 +20063,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -20403,6 +20457,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -20446,6 +20501,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1318003438",
             "host_organization_name": "RELX Group (Netherlands)",
@@ -20481,6 +20537,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -21406,6 +21463,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -21893,6 +21951,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-d",
@@ -21925,9 +21984,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -22121,6 +22180,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -22672,6 +22732,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -22699,9 +22760,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.4399999976158142,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -23559,6 +23620,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -24199,6 +24261,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310313756",
             "host_organization_name": "Copernicus Publications",
@@ -24233,6 +24296,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -25083,6 +25147,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319845",
           "host_organization_name": "Geological Society of America",
@@ -25664,6 +25729,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310319845",
             "host_organization_name": "Geological Society of America",
@@ -25741,6 +25807,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -26238,6 +26305,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -26257,9 +26325,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -27033,6 +27101,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -27707,6 +27776,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -27955,6 +28025,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4322614974",
           "host_organization_name": "Society of Petroleum Engineers",
@@ -28541,6 +28612,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4322614974",
             "host_organization_name": "Society of Petroleum Engineers",
@@ -29373,6 +29445,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4322614974",
           "host_organization_name": "Society of Petroleum Engineers",
@@ -29914,6 +29987,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4322614974",
             "host_organization_name": "Society of Petroleum Engineers",
@@ -30605,6 +30679,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4322614974",
           "host_organization_name": "Society of Petroleum Engineers",
@@ -31182,6 +31257,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4322614974",
             "host_organization_name": "Society of Petroleum Engineers",
@@ -31990,6 +32066,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -32651,6 +32728,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -32683,9 +32761,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -32881,6 +32959,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -33469,6 +33548,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -33518,6 +33598,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -33549,6 +33630,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -33578,6 +33660,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I114017466",
             "host_organization_name": "University of Technology Sydney",
@@ -33612,6 +33695,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -34576,6 +34660,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -35157,6 +35242,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -35376,6 +35462,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -36121,6 +36208,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -36748,6 +36836,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-a",
@@ -37611,6 +37700,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-a",
@@ -37651,6 +37741,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I124055696",
             "host_organization_name": "University of Copenhagen",
@@ -37924,6 +38015,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -38672,6 +38764,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -39215,6 +39308,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -39841,6 +39935,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -39871,9 +39966,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],

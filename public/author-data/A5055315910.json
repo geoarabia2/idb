@@ -522,6 +522,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -903,6 +904,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -939,6 +941,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -974,8 +977,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2944267028.pdf",
@@ -2014,6 +2017,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -2371,6 +2375,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -2412,6 +2417,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I149218525",
             "host_organization_name": "Ankara University",
@@ -2442,8 +2448,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -2573,6 +2579,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -2971,6 +2978,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -3007,6 +3015,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -3037,8 +3046,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 56,
@@ -4051,6 +4060,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -4472,6 +4482,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -4508,6 +4519,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -4538,8 +4550,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -5671,6 +5683,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core"
           ],
@@ -6055,6 +6068,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core"
             ],
@@ -6079,8 +6093,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -6912,6 +6926,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -7318,6 +7333,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -7351,8 +7367,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -8156,6 +8172,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -8945,6 +8962,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -8977,14 +8995,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 1
         },
         {
-          "score": 0.685699999332428,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],
@@ -9012,8 +9030,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 117,
@@ -9210,6 +9228,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -9535,6 +9554,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -9571,6 +9591,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -9592,9 +9613,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -9617,8 +9638,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1531273367.pdf",
@@ -10914,6 +10935,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -11259,6 +11281,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -11295,6 +11318,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -11316,9 +11340,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.7560999989509583,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 0.7560999989509583
         }
       ],
       "study_designs": [],
@@ -11331,8 +11355,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -12136,6 +12160,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -12449,6 +12474,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -12485,6 +12511,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -12525,8 +12552,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2984433358.pdf",
@@ -12978,6 +13005,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -13343,6 +13371,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -13365,8 +13394,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -13956,6 +13985,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -14363,6 +14393,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-d",
@@ -14395,17 +14426,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -14506,6 +14537,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -14882,6 +14914,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-d",
@@ -14912,9 +14945,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -14927,8 +14960,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 32,
@@ -15032,6 +15065,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -15494,6 +15528,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -15538,6 +15573,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I181343428",
             "host_organization_name": "University of Zagreb",
@@ -15569,6 +15605,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -15602,6 +15639,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -15643,8 +15681,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2106561307.pdf",
@@ -15988,6 +16026,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310320584",
           "host_organization_name": "CRC Press",
@@ -16383,6 +16422,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310320584",
             "host_organization_name": "CRC Press",
@@ -16413,8 +16453,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -16927,6 +16967,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4404685331",
           "host_organization_name": "EAGE Publications bv",
@@ -17314,6 +17355,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4404685331",
             "host_organization_name": "EAGE Publications bv",
@@ -17340,8 +17382,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -17933,6 +17975,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310311785",
           "host_organization_name": "Zoological Society of London",
@@ -18302,6 +18345,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310311785",
             "host_organization_name": "Zoological Society of London",
@@ -18328,8 +18372,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 86,
@@ -18913,6 +18957,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -19237,6 +19282,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -19267,17 +19313,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -20051,6 +20097,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -20440,6 +20487,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -20462,8 +20510,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -21242,17 +21290,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 1
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -21306,6 +21354,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -21688,6 +21737,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -21724,6 +21774,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -21748,8 +21799,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -22152,6 +22203,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4404685331",
           "host_organization_name": "EAGE Publications bv",
@@ -22503,6 +22555,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4404685331",
             "host_organization_name": "EAGE Publications bv",
@@ -22529,8 +22582,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -23107,6 +23160,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4404685331",
           "host_organization_name": "EAGE Publications bv",
@@ -23483,6 +23537,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4404685331",
             "host_organization_name": "EAGE Publications bv",
@@ -23509,8 +23564,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -24043,6 +24098,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4404685331",
           "host_organization_name": "EAGE Publications bv",
@@ -24450,6 +24506,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4404685331",
             "host_organization_name": "EAGE Publications bv",
@@ -24476,8 +24533,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -25281,8 +25338,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -25335,6 +25392,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core"
           ],
@@ -25635,6 +25693,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core"
             ],
@@ -25659,8 +25718,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

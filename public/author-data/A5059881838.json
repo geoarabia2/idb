@@ -484,6 +484,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -1049,6 +1050,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -1098,6 +1100,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1303153112",
             "host_organization_name": "European Bioinformatics Institute",
@@ -1129,6 +1132,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -1160,6 +1164,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -1193,6 +1198,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I4402554005",
             "host_organization_name": "arXiv",
@@ -1224,6 +1230,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -1256,6 +1263,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -1307,8 +1315,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4409086284.pdf",
@@ -2083,6 +2091,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -2649,6 +2658,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -2691,6 +2701,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I4402554005",
             "host_organization_name": "arXiv",
@@ -2722,6 +2733,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -2754,6 +2766,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -2791,8 +2804,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7126246412.pdf",
@@ -3587,6 +3600,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -4157,6 +4171,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -4198,6 +4213,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I2801248553",
             "host_organization_name": "California Digital Library",
@@ -4229,6 +4245,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I60060512",
             "host_organization_name": "Trinity University",
@@ -4260,6 +4277,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I201324441",
             "host_organization_name": "University of Ferrara",
@@ -4291,6 +4309,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I2799848540",
             "host_organization_name": "Center for Open Science",
@@ -4322,6 +4341,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I2799848540",
             "host_organization_name": "Center for Open Science",
@@ -4353,6 +4373,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I2799848540",
             "host_organization_name": "Center for Open Science",
@@ -4385,6 +4406,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I2801248553",
           "host_organization_name": "California Digital Library",
@@ -4418,8 +4440,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3081524168.pdf",
@@ -4596,6 +4618,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -5121,6 +5144,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -5165,6 +5189,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -5197,6 +5222,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -5229,9 +5255,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Affordable and clean energy",
+          "score": 0.878000020980835,
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.878000020980835
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -5249,8 +5275,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4406289730.pdf",
@@ -5892,6 +5918,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -6574,6 +6601,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -6617,6 +6645,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I4402554005",
             "host_organization_name": "arXiv",
@@ -6648,6 +6677,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -6680,6 +6710,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -6723,8 +6754,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7117782240.pdf",
@@ -7544,6 +7575,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -8152,6 +8184,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -8193,6 +8226,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I99464096",
             "host_organization_name": "KU Leuven",
@@ -8228,8 +8262,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 77,
@@ -8408,6 +8442,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -9100,6 +9135,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -9142,6 +9178,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I28407311",
             "host_organization_name": "University of Manchester",
@@ -9173,6 +9210,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -9202,6 +9240,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I7882870",
             "host_organization_name": "University of Glasgow",
@@ -9238,6 +9277,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -9312,8 +9352,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3010966532.pdf",
@@ -10238,6 +10278,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -10804,6 +10845,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -10846,6 +10888,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I28407311",
             "host_organization_name": "University of Manchester",
@@ -10877,6 +10920,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I7882870",
             "host_organization_name": "University of Glasgow",
@@ -10912,6 +10956,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -10991,8 +11036,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3025546462.pdf",
@@ -11831,6 +11876,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -12376,6 +12422,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -12420,6 +12467,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -12452,6 +12500,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -12498,8 +12547,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4301395778.pdf",
@@ -13349,6 +13398,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-c",
@@ -14081,6 +14131,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-c",
@@ -14126,8 +14177,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 66,
@@ -14264,6 +14315,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -14608,6 +14660,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -14652,6 +14705,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -14684,6 +14738,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -14733,8 +14788,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 31,
@@ -15435,6 +15490,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -16224,6 +16280,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-d",
@@ -16266,6 +16323,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I4402554005",
             "host_organization_name": "arXiv",
@@ -16300,6 +16358,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -16342,8 +16401,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4417279471.pdf",
@@ -17141,6 +17200,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -17730,6 +17790,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -17752,8 +17813,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -18206,6 +18267,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -18738,6 +18800,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -18760,8 +18823,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 2,
@@ -19305,6 +19368,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -19923,6 +19987,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310313756",
             "host_organization_name": "Copernicus Publications",
@@ -19957,6 +20022,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -19981,8 +20047,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -20412,6 +20478,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -21048,6 +21115,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -21098,8 +21166,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 85,
@@ -21259,6 +21327,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -21686,6 +21755,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -21730,6 +21800,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -21762,6 +21833,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -21816,8 +21888,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4388953038.pdf",
@@ -22497,6 +22569,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I4402554005",
           "host_organization_name": "arXiv",
@@ -23104,6 +23177,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I4402554005",
             "host_organization_name": "arXiv",
@@ -23138,6 +23212,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I4402554005",
           "host_organization_name": "arXiv",
@@ -23171,8 +23246,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7160381236.pdf",
@@ -23838,6 +23913,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I1318003438",
           "host_organization_name": "RELX Group (Netherlands)",
@@ -24423,6 +24499,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1318003438",
             "host_organization_name": "RELX Group (Netherlands)",
@@ -24457,6 +24534,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I1318003438",
           "host_organization_name": "RELX Group (Netherlands)",
@@ -24479,8 +24557,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -24539,6 +24617,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -25235,6 +25314,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -25277,6 +25357,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I28407311",
             "host_organization_name": "University of Manchester",
@@ -25301,8 +25382,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 91,
@@ -26058,6 +26139,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -26547,6 +26629,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -26596,6 +26679,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -26627,6 +26711,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -26660,6 +26745,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I4402554005",
             "host_organization_name": "arXiv",
@@ -26691,6 +26777,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -26720,6 +26807,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -26749,6 +26837,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -26781,6 +26870,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -26852,8 +26942,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4288081119.pdf",
@@ -27606,6 +27696,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -28122,6 +28213,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -28163,6 +28255,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I2800616092",
             "host_organization_name": "White Rose University Consortium",
@@ -28195,6 +28288,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I2800616092",
           "host_organization_name": "White Rose University Consortium",
@@ -28243,8 +28337,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 50,
@@ -28395,6 +28489,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-c",
@@ -28925,6 +29020,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-c",
@@ -28969,8 +29065,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 17,
@@ -29843,6 +29939,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -30400,6 +30497,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -30440,6 +30538,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I28407311",
             "host_organization_name": "University of Manchester",
@@ -30475,6 +30574,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -30535,8 +30635,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3039313537.pdf",
@@ -31411,6 +31511,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -31900,6 +32001,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -31949,6 +32051,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -31980,6 +32083,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -32011,6 +32115,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -32043,6 +32148,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -32109,8 +32215,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4386136950.pdf",
@@ -33030,6 +33136,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -33455,6 +33562,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -33501,6 +33609,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I4402554005",
             "host_organization_name": "arXiv",
@@ -33532,6 +33641,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -33564,6 +33674,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -33605,8 +33716,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4382998613.pdf",
@@ -34455,6 +34566,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -35018,6 +35130,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -35059,8 +35172,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 60,
@@ -35188,6 +35301,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -35865,6 +35979,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-d",
@@ -35897,17 +36012,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 51,
@@ -36725,6 +36840,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -37282,6 +37398,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -37324,6 +37441,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I71999127",
             "host_organization_name": "Universitat de Barcelona",
@@ -37355,6 +37473,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I4210090028",
             "host_organization_name": "Consorci de Serveis Universitaris de Catalunya",
@@ -37390,6 +37509,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -37420,9 +37540,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -37637,8 +37757,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 53,
@@ -38255,6 +38375,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -38732,6 +38853,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -38771,6 +38893,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -38803,6 +38926,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -38830,22 +38954,22 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Sustainable cities and communities",
+          "score": 0.761900007724762,
           "id": "https://metadata.un.org/sdg/11",
-          "score": 0.761900007724762
+          "display_name": "Sustainable cities and communities"
         },
         {
-          "display_name": "Life on land",
+          "score": 0.7605999708175659,
           "id": "https://metadata.un.org/sdg/15",
-          "score": 0.7605999708175659
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7166877348.pdf",
@@ -39527,6 +39651,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -40199,6 +40324,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-d",
@@ -40238,8 +40364,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 67,
@@ -41118,6 +41244,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-c",
@@ -41681,6 +41808,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-c",
@@ -41728,8 +41856,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 56,
@@ -42657,6 +42785,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -43305,6 +43434,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -43347,6 +43477,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I60060512",
             "host_organization_name": "Trinity University",
@@ -43378,6 +43509,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I201324441",
             "host_organization_name": "University of Ferrara",
@@ -43399,17 +43531,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
+          "score": 1,
           "id": "https://metadata.un.org/sdg/14",
-          "score": 1
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 58,
@@ -44199,6 +44331,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "poland-20"
@@ -44574,6 +44707,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "poland-20"
@@ -44622,8 +44756,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -44728,6 +44862,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -45158,6 +45293,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -45222,8 +45358,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 55,
@@ -45345,6 +45481,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-c",
@@ -46058,6 +46195,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-c",
@@ -46103,8 +46241,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 59,
@@ -46232,6 +46370,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-c",
@@ -46934,6 +47073,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-c",
@@ -46975,6 +47115,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I71999127",
             "host_organization_name": "Universitat de Barcelona",
@@ -47006,6 +47147,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I4210090028",
             "host_organization_name": "Consorci de Serveis Universitaris de Catalunya",
@@ -47030,8 +47172,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 90,
@@ -47930,6 +48072,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -48465,6 +48608,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -48508,8 +48652,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 34,
@@ -48631,6 +48775,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-c",
@@ -49136,6 +49281,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-c",
@@ -49201,8 +49347,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 52,
@@ -49325,6 +49471,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -50133,6 +50280,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -50180,6 +50328,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I28407311",
             "host_organization_name": "University of Manchester",
@@ -50211,6 +50360,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I141816643",
             "host_organization_name": "Natural Environment Research Council",
@@ -50242,6 +50392,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -50271,6 +50422,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I165779595",
             "host_organization_name": "The University of Melbourne",
@@ -50305,6 +50457,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -50391,8 +50544,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4399651515.pdf",
@@ -50939,6 +51092,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -51408,6 +51562,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -51449,6 +51604,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -51481,6 +51637,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -51510,9 +51667,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.5378999710083008,
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.5378999710083008
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -51525,8 +51682,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 58,
@@ -52367,6 +52524,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -53026,6 +53184,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -53068,6 +53227,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I28407311",
             "host_organization_name": "University of Manchester",
@@ -53100,6 +53260,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I28407311",
           "host_organization_name": "University of Manchester",
@@ -53128,8 +53289,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 78,
@@ -53276,6 +53437,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-a",
@@ -53699,6 +53861,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-a",
@@ -53740,6 +53903,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I28407311",
             "host_organization_name": "University of Manchester",
@@ -53772,6 +53936,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I28407311",
           "host_organization_name": "University of Manchester",
@@ -53800,8 +53965,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 109,
@@ -53989,6 +54154,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -54595,6 +54761,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -54641,6 +54808,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1318003438",
             "host_organization_name": "RELX Group (Netherlands)",
@@ -54672,6 +54840,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -54704,6 +54873,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -54745,8 +54915,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4365516011.pdf",
@@ -55748,6 +55918,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -56253,6 +56424,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-d",
@@ -56292,8 +56464,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 47,
@@ -56993,6 +57165,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -57477,6 +57650,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -57519,6 +57693,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I99043593",
             "host_organization_name": "Macquarie University",
@@ -57562,8 +57737,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 65,
@@ -57701,6 +57876,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -58291,6 +58467,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -58332,6 +58509,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -58364,6 +58542,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -58422,8 +58601,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4414373385.pdf",
@@ -59327,6 +59506,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -59973,6 +60153,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -60008,8 +60189,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 112,
@@ -60752,6 +60933,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -61396,6 +61578,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -61441,8 +61624,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 117,
@@ -61627,6 +61810,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -62243,6 +62427,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -62284,6 +62469,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -62317,6 +62503,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -62349,8 +62536,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4407393621.pdf",
@@ -63037,6 +63224,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -63798,6 +63986,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -63847,6 +64036,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1303153112",
             "host_organization_name": "European Bioinformatics Institute",
@@ -63878,6 +64068,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -63909,6 +64100,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -63940,6 +64132,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -63972,6 +64165,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -64012,8 +64206,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4411984658.pdf",
@@ -64480,6 +64674,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -65241,6 +65436,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -65290,6 +65486,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -65319,6 +65516,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -65350,6 +65548,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -65381,6 +65580,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -65413,6 +65613,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -65498,8 +65699,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4307414375.pdf",
@@ -66280,6 +66481,7 @@
           "is_oa": false,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -66842,6 +67044,7 @@
             "is_oa": false,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -66887,6 +67090,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I122411786",
             "host_organization_name": "California Institute of Technology",
@@ -66908,17 +67112,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
+          "score": 1,
           "id": "https://metadata.un.org/sdg/14",
-          "score": 1
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 101,
@@ -67452,6 +67656,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -68172,6 +68377,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -68221,6 +68427,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -68252,6 +68459,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -68283,6 +68491,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I28407311",
             "host_organization_name": "University of Manchester",
@@ -68314,6 +68523,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I7882870",
             "host_organization_name": "University of Glasgow",
@@ -68345,6 +68555,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -68377,6 +68588,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -68441,8 +68653,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4281768127.pdf",
@@ -69297,6 +69509,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -69924,6 +70137,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -69991,8 +70205,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -70142,6 +70356,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -70855,6 +71070,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -70916,8 +71132,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 90,
@@ -71689,6 +71905,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -72320,6 +72537,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -72364,6 +72582,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -72396,6 +72615,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -72442,8 +72662,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4309609812.pdf",
@@ -73360,6 +73580,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -73903,6 +74124,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -73942,6 +74164,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -73975,6 +74198,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -74024,8 +74248,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 41,
@@ -74727,6 +74951,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -75218,6 +75443,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-d",
@@ -75257,8 +75483,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 79,
@@ -75405,6 +75631,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-c",
@@ -75915,6 +76142,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-c",
@@ -75963,8 +76191,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 62,
@@ -76086,6 +76314,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -76513,6 +76742,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -76561,8 +76791,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 81,
@@ -77367,6 +77597,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-c",
@@ -78102,6 +78333,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-c",
@@ -78143,6 +78375,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I190397597",
             "host_organization_name": "University of Urbino",
@@ -78191,8 +78424,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 93,
@@ -78359,6 +78592,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -78900,6 +79134,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-d",
@@ -78941,8 +79176,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -79057,6 +79292,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -79524,6 +79760,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -79564,8 +79801,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 79,
@@ -79712,6 +79949,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -80252,6 +80490,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -80295,6 +80534,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -80358,8 +80598,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 83,
@@ -81034,6 +81274,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4322614974",
           "host_organization_name": "Society of Petroleum Engineers",
@@ -81515,6 +81756,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4322614974",
             "host_organization_name": "Society of Petroleum Engineers",
@@ -81541,8 +81783,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -82227,6 +82469,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -82870,6 +83113,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -82915,6 +83159,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -82958,8 +83203,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 72,
@@ -83769,6 +84014,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4322614974",
           "host_organization_name": "Society of Petroleum Engineers",
@@ -84139,6 +84385,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4322614974",
             "host_organization_name": "Society of Petroleum Engineers",
@@ -84165,8 +84412,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 29,
@@ -84913,6 +85160,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -85344,6 +85592,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-d",
@@ -85374,9 +85623,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -85397,8 +85646,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 75,
@@ -85542,6 +85791,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -86119,6 +86369,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -86163,6 +86414,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -86194,6 +86446,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -86225,6 +86478,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -86257,6 +86511,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -86298,8 +86553,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4401646659.pdf",
@@ -87151,6 +87406,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -87736,6 +87992,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -87781,8 +88038,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 121,
@@ -87968,6 +88225,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "dongbi-d",
             "jufo-1",
@@ -88341,6 +88599,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "dongbi-d",
               "jufo-1",
@@ -88384,6 +88643,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "dongbi-d",
             "jufo-1",
@@ -88411,17 +88671,17 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
+          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2156981346.pdf",
@@ -89008,6 +89268,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -89570,6 +89831,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -89589,22 +89851,22 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "display_name": "Climate action"
         },
         {
-          "display_name": "Affordable and clean energy",
+          "score": 0.571399986743927,
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.571399986743927
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -90137,6 +90399,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -90553,6 +90816,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -90586,8 +90850,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -91145,6 +91409,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-c",
@@ -91851,6 +92116,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-c",
@@ -91891,8 +92157,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 68,
@@ -92024,6 +92290,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -92566,6 +92833,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -92588,8 +92856,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -93068,6 +93336,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -93480,6 +93749,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310313756",
             "host_organization_name": "Copernicus Publications",
@@ -93514,6 +93784,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -93538,8 +93809,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -94046,6 +94317,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -94380,6 +94652,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -94402,8 +94675,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -94468,6 +94741,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -94975,6 +95249,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -95016,6 +95291,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -95048,6 +95324,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -95111,8 +95388,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -95929,6 +96206,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -96336,6 +96614,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -96358,8 +96637,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 10,
@@ -96682,6 +96961,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -97310,6 +97590,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-d",
@@ -97352,6 +97633,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I28407311",
             "host_organization_name": "University of Manchester",
@@ -97388,6 +97670,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -97432,8 +97715,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 119,
@@ -98568,6 +98851,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "dongbi-d",
             "jufo-1",
@@ -99062,6 +99346,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "dongbi-d",
               "jufo-1",
@@ -99105,6 +99390,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "dongbi-d",
             "jufo-1",
@@ -99141,8 +99427,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1997639027.pdf",
@@ -99650,6 +99936,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -100016,6 +100303,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -100038,8 +100326,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -100670,6 +100958,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -101265,6 +101554,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310313756",
             "host_organization_name": "Copernicus Publications",
@@ -101299,6 +101589,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -101323,8 +101614,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -101979,6 +102270,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310316678",
           "host_organization_name": "Society of Exploration Geophysicists",
@@ -102321,6 +102613,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310316678",
             "host_organization_name": "Society of Exploration Geophysicists",
@@ -102354,6 +102647,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I71920554",
             "host_organization_name": "King Abdullah University of Science and Technology",
@@ -102378,8 +102672,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -102926,6 +103220,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -103372,6 +103667,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310313756",
             "host_organization_name": "Copernicus Publications",
@@ -103406,6 +103702,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -103430,8 +103727,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -104009,6 +104306,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -104349,6 +104647,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310313756",
             "host_organization_name": "Copernicus Publications",
@@ -104383,6 +104682,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -104407,8 +104707,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -105024,6 +105324,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -105477,6 +105778,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -105499,8 +105801,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -106042,6 +106344,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -106545,6 +106848,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -106567,8 +106871,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -106784,6 +107088,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -107290,6 +107595,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -107312,8 +107618,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -107846,6 +108152,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-c",
@@ -108462,6 +108769,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-c",
@@ -108496,8 +108804,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 99,
@@ -109362,6 +109670,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -109849,6 +110158,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-d",
@@ -109881,9 +110191,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
+          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -109935,8 +110245,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 76,
@@ -110072,6 +110382,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I28407311",
           "host_organization_name": "University of Manchester",
@@ -110377,6 +110688,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I28407311",
             "host_organization_name": "University of Manchester",
@@ -110401,8 +110713,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -111191,6 +111503,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -111742,6 +112055,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -111769,17 +112083,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.4399999976158142,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -112629,6 +112943,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -112961,6 +113276,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -112983,8 +113299,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -113040,6 +113356,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310316678",
           "host_organization_name": "Society of Exploration Geophysicists",
@@ -113417,6 +113734,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310316678",
             "host_organization_name": "Society of Exploration Geophysicists",
@@ -113443,8 +113761,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -114114,6 +114432,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -114502,6 +114821,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -114524,8 +114844,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -115346,8 +115666,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -115980,6 +116300,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -116358,6 +116679,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -116380,8 +116702,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -116432,6 +116754,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core"
           ],
@@ -116745,6 +117068,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core"
             ],
@@ -116769,8 +117093,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -116821,6 +117145,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -117152,6 +117477,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310313756",
             "host_organization_name": "Copernicus Publications",
@@ -117178,8 +117504,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -117233,6 +117559,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319845",
           "host_organization_name": "Geological Society of America",
@@ -117739,6 +118066,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310319845",
             "host_organization_name": "Geological Society of America",
@@ -117765,8 +118093,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -118305,6 +118633,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319845",
           "host_organization_name": "Geological Society of America",
@@ -118713,6 +119042,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310319845",
             "host_organization_name": "Geological Society of America",
@@ -118739,8 +119069,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -119420,6 +119750,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319845",
           "host_organization_name": "Geological Society of America",
@@ -119914,6 +120245,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310319845",
             "host_organization_name": "Geological Society of America",
@@ -119940,8 +120272,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -120794,6 +121126,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -121091,6 +121424,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-b",
@@ -121125,8 +121459,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -121534,6 +121868,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I2799848540",
             "host_organization_name": "Center for Open Science",
@@ -121565,6 +121900,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I2799848540",
             "host_organization_name": "Center for Open Science",
@@ -121603,8 +121939,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -122771,6 +123107,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319845",
           "host_organization_name": "Geological Society of America",
@@ -123223,6 +123560,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310319845",
             "host_organization_name": "Geological Society of America",
@@ -123246,17 +123584,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
+          "score": 1,
           "id": "https://metadata.un.org/sdg/14",
-          "score": 1
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -123931,6 +124269,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -124571,6 +124910,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310313756",
             "host_organization_name": "Copernicus Publications",
@@ -124605,6 +124945,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -124629,8 +124970,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -125457,6 +125798,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -125824,6 +126166,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -125873,6 +126216,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -125904,6 +126248,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -125935,6 +126280,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -125967,6 +126313,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -126026,8 +126373,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4388521610.pdf",
@@ -126136,6 +126483,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319845",
           "host_organization_name": "Geological Society of America",
@@ -126575,6 +126923,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310319845",
             "host_organization_name": "Geological Society of America",
@@ -126601,8 +126950,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -126655,6 +127004,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319845",
           "host_organization_name": "Geological Society of America",
@@ -127221,6 +127571,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310319845",
             "host_organization_name": "Geological Society of America",
@@ -127247,8 +127598,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -127301,6 +127652,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319845",
           "host_organization_name": "Geological Society of America",
@@ -127882,6 +128234,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310319845",
             "host_organization_name": "Geological Society of America",
@@ -127908,8 +128261,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -127959,6 +128312,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310316678",
           "host_organization_name": "Society of Exploration Geophysicists",
@@ -128499,6 +128853,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310316678",
             "host_organization_name": "Society of Exploration Geophysicists",
@@ -128532,6 +128887,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I134820265",
             "host_organization_name": "Consejo Superior de Investigaciones Científicas",
@@ -128556,8 +128912,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -128982,6 +129338,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -129581,6 +129938,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -129640,8 +129998,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 11,
@@ -129704,6 +130062,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -130126,6 +130485,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -130148,8 +130508,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -130532,6 +130892,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -131004,6 +131365,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -131026,8 +131388,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -131542,6 +131904,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -132039,6 +132402,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -132058,17 +132422,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
+          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -132834,6 +133198,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -133508,6 +133873,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -133530,8 +133896,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -133756,6 +134122,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -134150,6 +134517,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -134172,8 +134540,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -134631,6 +134999,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -134974,6 +135343,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -134993,17 +135363,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.821399986743927,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -135054,6 +135424,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4322614974",
           "host_organization_name": "Society of Petroleum Engineers",
@@ -135640,6 +136011,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4322614974",
             "host_organization_name": "Society of Petroleum Engineers",
@@ -135666,8 +136038,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 13,
@@ -136472,6 +136844,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -136917,6 +137290,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310313756",
             "host_organization_name": "Copernicus Publications",
@@ -136951,6 +137325,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -136975,8 +137350,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -137752,6 +138127,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4322614974",
           "host_organization_name": "Society of Petroleum Engineers",
@@ -138264,6 +138640,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4322614974",
             "host_organization_name": "Society of Petroleum Engineers",
@@ -138290,8 +138667,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 28,
@@ -138984,6 +139361,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4322614974",
           "host_organization_name": "Society of Petroleum Engineers",
@@ -139525,6 +139903,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4322614974",
             "host_organization_name": "Society of Petroleum Engineers",
@@ -139551,8 +139930,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 25,
@@ -140216,6 +140595,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4322614974",
           "host_organization_name": "Society of Petroleum Engineers",
@@ -140793,6 +141173,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4322614974",
             "host_organization_name": "Society of Petroleum Engineers",
@@ -140819,8 +141200,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 18,
@@ -141597,6 +141978,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -142246,6 +142628,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -142268,8 +142651,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -142469,6 +142852,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -142817,6 +143201,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -142836,22 +143221,22 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Quality education",
+          "score": 0.6164000034332275,
           "id": "https://metadata.un.org/sdg/4",
-          "score": 0.6164000034332275
+          "display_name": "Quality education"
         },
         {
-          "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -142904,6 +143289,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319845",
           "host_organization_name": "Geological Society of America",
@@ -143329,6 +143715,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310319845",
             "host_organization_name": "Geological Society of America",
@@ -143355,8 +143742,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -143970,6 +144357,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -144523,6 +144911,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310313756",
             "host_organization_name": "Copernicus Publications",
@@ -144557,6 +144946,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -144578,27 +144968,27 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903
+          "display_name": "Climate action"
         },
         {
-          "display_name": "Sustainable cities and communities",
+          "score": 0.7321000099182129,
           "id": "https://metadata.un.org/sdg/11",
-          "score": 0.7321000099182129
+          "display_name": "Sustainable cities and communities"
         },
         {
-          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.4943999946117401,
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.4943999946117401
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -145851,6 +146241,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I4402554005",
           "host_organization_name": "arXiv",
@@ -146427,6 +146818,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I4402554005",
             "host_organization_name": "arXiv",
@@ -146461,6 +146853,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I4402554005",
           "host_organization_name": "arXiv",
@@ -146494,8 +146887,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7160389428.pdf",
@@ -146953,6 +147346,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -147322,6 +147716,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -147361,6 +147756,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -147393,6 +147789,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -147429,8 +147826,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 59,
@@ -148183,6 +148580,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -148844,6 +149242,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -148876,9 +149275,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -148896,8 +149295,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 122,
@@ -149074,6 +149473,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -149662,6 +150062,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -149711,6 +150112,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -149742,6 +150144,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -149771,6 +150174,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I114017466",
             "host_organization_name": "University of Technology Sydney",
@@ -149805,6 +150209,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -149856,8 +150261,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 93,
@@ -150769,6 +151174,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-a",
@@ -151567,6 +151973,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-a",
@@ -151608,6 +152015,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -151637,6 +152045,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -151667,6 +152076,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -151742,8 +152152,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 96,
@@ -151893,6 +152303,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I1318003438",
           "host_organization_name": "RELX Group (Netherlands)",
@@ -152372,6 +152783,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1318003438",
             "host_organization_name": "RELX Group (Netherlands)",
@@ -152406,6 +152818,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I1318003438",
           "host_organization_name": "RELX Group (Netherlands)",
@@ -152428,8 +152841,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 56,
@@ -152540,6 +152953,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -153121,6 +153535,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -153175,8 +153590,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 112,
@@ -153340,6 +153755,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -154085,6 +154501,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -154107,8 +154524,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -154709,6 +155126,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -155468,6 +155886,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -155490,8 +155909,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -156006,6 +156425,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I67311998",
           "host_organization_name": "European Organization for Nuclear Research",
@@ -156494,6 +156914,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I67311998",
             "host_organization_name": "European Organization for Nuclear Research",
@@ -156525,6 +156946,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I67311998",
             "host_organization_name": "European Organization for Nuclear Research",
@@ -156557,6 +156979,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I67311998",
           "host_organization_name": "European Organization for Nuclear Research",
@@ -156579,8 +157002,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -156778,6 +157201,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-a",
@@ -157641,6 +158065,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-a",
@@ -157681,6 +158106,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I124055696",
             "host_organization_name": "University of Copenhagen",
@@ -157743,8 +158169,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 159,
@@ -157957,6 +158383,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-c",
@@ -158650,6 +159077,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-c",
@@ -158696,6 +159124,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-c",
@@ -158726,9 +159155,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
+          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -158780,8 +159209,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7218853228.pdf",
@@ -159289,6 +159718,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I67311998",
           "host_organization_name": "European Organization for Nuclear Research",
@@ -159826,6 +160256,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I67311998",
             "host_organization_name": "European Organization for Nuclear Research",
@@ -159857,6 +160288,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I67311998",
             "host_organization_name": "European Organization for Nuclear Research",
@@ -159889,6 +160321,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I67311998",
           "host_organization_name": "European Organization for Nuclear Research",
@@ -159908,22 +160341,22 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.685699999332428,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.685699999332428
+          "display_name": "Climate action"
         },
         {
-          "display_name": "Sustainable cities and communities",
+          "score": 0.5142999887466431,
           "id": "https://metadata.un.org/sdg/11",
-          "score": 0.5142999887466431
+          "display_name": "Sustainable cities and communities"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -160713,6 +161146,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I67311998",
           "host_organization_name": "European Organization for Nuclear Research",
@@ -161231,6 +161665,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I67311998",
             "host_organization_name": "European Organization for Nuclear Research",
@@ -161262,6 +161697,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I67311998",
             "host_organization_name": "European Organization for Nuclear Research",
@@ -161294,6 +161730,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I67311998",
           "host_organization_name": "European Organization for Nuclear Research",
@@ -161313,22 +161750,22 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903
+          "display_name": "Climate action"
         },
         {
-          "display_name": "Sustainable cities and communities",
+          "score": 0.7646999955177307,
           "id": "https://metadata.un.org/sdg/11",
-          "score": 0.7646999955177307
+          "display_name": "Sustainable cities and communities"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -162169,6 +162606,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -162753,6 +163191,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -162797,6 +163236,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -162829,6 +163269,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -162861,22 +163302,22 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
+          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [
         {
-          "display_name": "Systematic Review",
-          "id": "https://openalex.org/study-designs/systematic-review"
+          "id": "https://openalex.org/study-designs/systematic-review",
+          "display_name": "Systematic Review"
         }
       ],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 63,
@@ -163628,6 +164069,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -163976,6 +164418,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -164028,6 +164471,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -164092,8 +164536,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7225225196.pdf",
@@ -164811,6 +165255,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-d",
@@ -165328,6 +165773,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "dongbi-d",
@@ -165360,17 +165806,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
+          "score": 0.7778000235557556,
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.7778000235557556
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 39,
@@ -165460,6 +165906,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I67311998",
           "host_organization_name": "European Organization for Nuclear Research",
@@ -165955,6 +166402,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I67311998",
             "host_organization_name": "European Organization for Nuclear Research",
@@ -165986,6 +166434,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I67311998",
             "host_organization_name": "European Organization for Nuclear Research",
@@ -166018,6 +166467,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I67311998",
           "host_organization_name": "European Organization for Nuclear Research",
@@ -166037,17 +166487,17 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -166211,6 +166661,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -166859,6 +167310,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -166907,6 +167359,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -166939,17 +167392,17 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
+          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -167544,6 +167997,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -168044,6 +168498,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "doaj",
@@ -168085,6 +168540,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -168117,6 +168573,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -168160,8 +168617,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 47,
@@ -168880,6 +169337,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I67311998",
           "host_organization_name": "European Organization for Nuclear Research",
@@ -169473,6 +169931,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I67311998",
             "host_organization_name": "European Organization for Nuclear Research",
@@ -169504,6 +169963,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I67311998",
             "host_organization_name": "European Organization for Nuclear Research",
@@ -169536,6 +169996,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I67311998",
           "host_organization_name": "European Organization for Nuclear Research",
@@ -169555,22 +170016,22 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
+          "score": 0.821399986743927,
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927
+          "display_name": "Climate action"
         },
         {
-          "display_name": "Sustainable cities and communities",
+          "score": 0.47999998927116394,
           "id": "https://metadata.un.org/sdg/11",
-          "score": 0.47999998927116394
+          "display_name": "Sustainable cities and communities"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -170971,6 +171432,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -171309,6 +171771,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -171350,8 +171813,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 41,
@@ -171448,6 +171911,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-scientific",
             "cwts-core",
@@ -171890,6 +172354,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-scientific",
               "cwts-core",
@@ -171934,6 +172399,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I1299303238",
             "host_organization_name": "National Institutes of Health",
@@ -171955,22 +172421,22 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
+          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [
         {
-          "display_name": "Systematic Review",
-          "id": "https://openalex.org/study-designs/systematic-review"
+          "id": "https://openalex.org/study-designs/systematic-review",
+          "display_name": "Systematic Review"
         }
       ],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 188,
@@ -172210,6 +172676,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I67311998",
           "host_organization_name": "European Organization for Nuclear Research",
@@ -172667,6 +173134,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I67311998",
             "host_organization_name": "European Organization for Nuclear Research",
@@ -172698,6 +173166,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I67311998",
             "host_organization_name": "European Organization for Nuclear Research",
@@ -172730,6 +173199,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I67311998",
           "host_organization_name": "European Organization for Nuclear Research",
@@ -172752,8 +173222,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

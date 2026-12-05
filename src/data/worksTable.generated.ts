@@ -905,44 +905,6 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W4412493990",
-    "doi": "https://doi.org/10.1371/journal.pone.0327738",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5006844997",
-    "allAuthorOpenAlexIds": [
-      "A5006844997",
-      "A5028675144",
-      "A5082388493",
-      "A5119014020",
-      "A5083600826",
-      "A5119014021"
-    ],
-    "firstAuthorLastName": "Abdlmutalib",
-    "allAuthors": [
-      "Ammar J. Abdlmutalib",
-      "Korhan Ayrancı",
-      "Umair bin Waheed",
-      "Hamad D Alhajri",
-      "James A. MacEachern",
-      "Mohammed N Al-Khabbaz"
-    ],
-    "title": "Automated identification of sedimentary structures in core images using object detection algorithms",
-    "publicationDate": "2025-07-18",
-    "year": 2025,
-    "venue": "PLoS ONE",
-    "citations": 6,
-    "fwci": 1.0528,
-    "topics": [
-      "Advanced Neural Network Applications",
-      "Geological formations and processes",
-      "Geochemistry and Geologic Mapping"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals",
-      "Simon Fraser University"
-    ]
-  },
-  {
     "workId": "https://openalex.org/W2767607556",
     "doi": "https://doi.org/10.1016/j.marpetgeo.2017.11.010",
     "program": "",
@@ -1016,6 +978,44 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "King Fahd University of Petroleum and Minerals",
       "King Faisal University"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W4412493990",
+    "doi": "https://doi.org/10.1371/journal.pone.0327738",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5006844997",
+    "allAuthorOpenAlexIds": [
+      "A5006844997",
+      "A5028675144",
+      "A5082388493",
+      "A5119014020",
+      "A5083600826",
+      "A5119014021"
+    ],
+    "firstAuthorLastName": "Abdlmutalib",
+    "allAuthors": [
+      "Ammar J. Abdlmutalib",
+      "Korhan Ayrancı",
+      "Umair bin Waheed",
+      "Hamad D Alhajri",
+      "James A. MacEachern",
+      "Mohammed N Al-Khabbaz"
+    ],
+    "title": "Automated identification of sedimentary structures in core images using object detection algorithms",
+    "publicationDate": "2025-07-18",
+    "year": 2025,
+    "venue": "PLoS ONE",
+    "citations": 6,
+    "fwci": 1.0415,
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Geological formations and processes",
+      "Geochemistry and Geologic Mapping"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals",
+      "Simon Fraser University"
     ]
   },
   {
@@ -19381,7 +19381,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2012,
     "venue": "",
     "citations": 125,
-    "fwci": 7.8185,
+    "fwci": 7.7368,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -20541,7 +20541,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "Earth-Science Reviews",
     "citations": 12,
-    "fwci": 0.705,
+    "fwci": 0.7027,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -27151,7 +27151,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2026,
     "venue": "International Journal of Concrete Structures and Materials",
     "citations": 11,
-    "fwci": 16.6115,
+    "fwci": 16.4446,
     "topics": [
       "Concrete and Cement Materials Research",
       "Concrete Corrosion and Durability",
@@ -27610,7 +27610,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2026,
     "venue": "Minerals Engineering",
     "citations": 2,
-    "fwci": 0.6285,
+    "fwci": 0.6202,
     "topics": [
       "Extraction and Separation Processes",
       "Metal Extraction and Bioleaching",
@@ -27744,7 +27744,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2026,
     "venue": "Chemical Engineering Journal",
     "citations": 1,
-    "fwci": 0.6469,
+    "fwci": 0.6402,
     "topics": [
       "Electrocatalysts for Energy Conversion",
       "CO2 Reduction Techniques and Catalysts",
@@ -29306,7 +29306,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Micropaleontology",
     "citations": 2,
-    "fwci": 1.5431,
+    "fwci": 1.5177,
     "topics": [
       "scientometrics and bibliometrics research",
       "Marine Biology and Ecology Research",
@@ -72903,7 +72903,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2005,
     "venue": "International Biodeterioration & Biodegradation",
     "citations": 55,
-    "fwci": 18.3835,
+    "fwci": 18.17,
     "topics": [
       "Wood Treatment and Properties",
       "Lignin and Wood Chemistry",
@@ -74718,7 +74718,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Geoenergy",
     "citations": 2,
-    "fwci": 1.5355,
+    "fwci": 1.5177,
     "topics": [
       "scientometrics and bibliometrics research",
       "Research, Science, and Academia",
@@ -77720,7 +77720,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Marine and Petroleum Geology",
     "citations": 2,
-    "fwci": 0.6943,
+    "fwci": 0.687,
     "topics": [
       "Geophysical and Geoelectrical Methods",
       "Hydrocarbon exploration and reservoir analysis",
@@ -82089,7 +82089,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "Advances in Science, Technology & Innovation/Advances in science, technology & innovation",
     "citations": 1,
-    "fwci": 1.612,
+    "fwci": 1.5945,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -105308,7 +105308,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Scientific Reports",
     "citations": 5,
-    "fwci": 1.7358,
+    "fwci": 1.7176,
     "topics": [
       "Seismic Imaging and Inversion Techniques",
       "Seismic Waves and Analysis",
@@ -117066,44 +117066,6 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W7117237644",
-    "doi": "https://doi.org/10.1016/j.jece.2025.120900",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5070411489",
-    "allAuthorOpenAlexIds": [
-      "A5070411489",
-      "A5085989529",
-      "A5069824368",
-      "A5019107354",
-      "A5121284928",
-      "A5079669280"
-    ],
-    "firstAuthorLastName": "Disi",
-    "allAuthors": [
-      "Zulfa Ali Al Disi",
-      "Tomaso R. R. Bontognali",
-      "Sara H. Al-Hadidi",
-      "Ahmad Hamza",
-      "Fadhil Sadooni",
-      "Hamad Al-Saad Al-Kuwari"
-    ],
-    "title": "Halophilic pathways of microbial carbonate precipitation and their environmental relevance: A mini review",
-    "publicationDate": "2025-12-25",
-    "year": 2025,
-    "venue": "Journal of environmental chemical engineering",
-    "citations": 6,
-    "fwci": 0.3447,
-    "topics": [
-      "Microbial Applications in Construction Materials",
-      "Calcium Carbonate Crystallization and Inhibition",
-      "CO2 Sequestration and Geologic Interactions"
-    ],
-    "institutions": [
-      "Qatar University",
-      "University of Basel"
-    ]
-  },
-  {
     "workId": "https://openalex.org/W2006565332",
     "doi": "https://doi.org/10.1111/j.1747-5457.2010.00480.x",
     "program": "",
@@ -117217,6 +117179,44 @@ export const worksTable: WorkTableRecord[] = [
       "Qatar University",
       "University of Toronto",
       "University of Toronto Scarborough"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W7117237644",
+    "doi": "https://doi.org/10.1016/j.jece.2025.120900",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5070411489",
+    "allAuthorOpenAlexIds": [
+      "A5070411489",
+      "A5085989529",
+      "A5069824368",
+      "A5019107354",
+      "A5121284928",
+      "A5079669280"
+    ],
+    "firstAuthorLastName": "Disi",
+    "allAuthors": [
+      "Zulfa Ali Al Disi",
+      "Tomaso R. R. Bontognali",
+      "Sara H. Al-Hadidi",
+      "Ahmad Hamza",
+      "Fadhil Sadooni",
+      "Hamad Al-Saad Al-Kuwari"
+    ],
+    "title": "Halophilic pathways of microbial carbonate precipitation and their environmental relevance: A mini review",
+    "publicationDate": "2025-12-25",
+    "year": 2025,
+    "venue": "Journal of environmental chemical engineering",
+    "citations": 6,
+    "fwci": 0.3411,
+    "topics": [
+      "Microbial Applications in Construction Materials",
+      "Calcium Carbonate Crystallization and Inhibition",
+      "CO2 Sequestration and Geologic Interactions"
+    ],
+    "institutions": [
+      "Qatar University",
+      "University of Basel"
     ]
   },
   {
