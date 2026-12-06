@@ -38,7 +38,6 @@
           ]
         },
         "years": [
-          2010,
           2008
         ]
       },
@@ -459,7 +458,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5051221143",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5051221143",
-    "updated_date": "2026-12-04T09:47:04",
+    "updated_date": "2026-12-05T11:58:10",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1673,16 +1672,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
-            {
               "id": "https://openalex.org/I63596082",
               "display_name": "Tunis El Manar University",
               "ror": "https://ror.org/029cgt552",
@@ -1707,7 +1696,6 @@
             {
               "raw_affiliation_string": "UR-GAMM, Université Tunis El Manar, Faculté des Sciences de Tunis, 1060 Tunis, Tunisia",
               "institution_ids": [
-                "https://openalex.org/I108714496",
                 "https://openalex.org/I63596082"
               ]
             }
@@ -1724,16 +1712,6 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [
-            {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
             {
               "id": "https://openalex.org/I63596082",
               "display_name": "Tunis El Manar University",
@@ -1759,7 +1737,6 @@
             {
               "raw_affiliation_string": "UR-GAMM, Université Tunis El Manar, Faculté des Sciences de Tunis, 1060 Tunis, Tunisia",
               "institution_ids": [
-                "https://openalex.org/I108714496",
                 "https://openalex.org/I63596082"
               ]
             }
@@ -1776,16 +1753,6 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [
-            {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
             {
               "id": "https://openalex.org/I63596082",
               "display_name": "Tunis El Manar University",
@@ -1811,7 +1778,6 @@
             {
               "raw_affiliation_string": "UR-GAMM, Université Tunis El Manar, Faculté des Sciences de Tunis, 1060 Tunis, Tunisia",
               "institution_ids": [
-                "https://openalex.org/I108714496",
                 "https://openalex.org/I63596082"
               ]
             }
@@ -1828,16 +1794,6 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [
-            {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
             {
               "id": "https://openalex.org/I63596082",
               "display_name": "Tunis El Manar University",
@@ -1863,7 +1819,6 @@
             {
               "raw_affiliation_string": "UR-GAMM, Université Tunis El Manar, Faculté des Sciences de Tunis, 1060 Tunis, Tunisia",
               "institution_ids": [
-                "https://openalex.org/I108714496",
                 "https://openalex.org/I63596082"
               ]
             }
@@ -1898,12 +1853,11 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 2,
+      "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5113092818"
       ],
       "corresponding_institution_ids": [
-        "https://openalex.org/I108714496",
         "https://openalex.org/I63596082"
       ],
       "apc_list": {
@@ -1912,13 +1866,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 4.6145,
+      "fwci": 4.6236,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 53,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9341556,
+        "value": 0.93432183,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2381,7 +2335,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -2654,13 +2608,13 @@
         "currency": "USD",
         "value_usd": 1630
       },
-      "fwci": 1.2891,
+      "fwci": 1.2853,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 41,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78734445,
+        "value": 0.78661444,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2885,7 +2839,7 @@
         }
       ],
       "mesh": [],
-      "locations_count": 5,
+      "locations_count": 4,
       "locations": [
         {
           "id": "doi:10.1155/2016/1259094",
@@ -2931,38 +2885,6 @@
           "is_published": true,
           "raw_source_name": "International Journal of Analytical Chemistry",
           "raw_type": "journal-article"
-        },
-        {
-          "id": "pmh:oai:europepmc.org:3875078",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/4897671",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306400806",
-            "display_name": "Europe PMC (PubMed Central)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I1303153112",
-            "host_organization_name": "European Bioinformatics Institute",
-            "host_organization_lineage": [
-              "https://openalex.org/I1303153112"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": "cc-by",
-          "license_id": "https://openalex.org/licenses/cc-by",
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": null,
-          "raw_type": "Text"
         },
         {
           "id": "pmh:oai:pubmedcentral.nih.gov:4897671",
@@ -3531,7 +3453,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5828,18 +5750,18 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/12",
           "display_name": "Responsible consumption and production",
+          "id": "https://metadata.un.org/sdg/12",
           "score": 1
         },
         {
-          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6",
           "score": 0.6618000268936157
         },
         {
-          "id": "https://metadata.un.org/sdg/9",
           "display_name": "Industry, innovation and infrastructure",
+          "id": "https://metadata.un.org/sdg/9",
           "score": 0.4943999946117401
         }
       ],
@@ -11623,16 +11545,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
-            {
               "id": "https://openalex.org/I179097149",
               "display_name": "University of Carthage",
               "ror": "https://ror.org/057x6za15",
@@ -11676,7 +11588,6 @@
             {
               "raw_affiliation_string": "Faculty of Sciences of Tunis, LR18ES07, University of Tunis El Manar, 2092, Tunis, Tunisia",
               "institution_ids": [
-                "https://openalex.org/I108714496",
                 "https://openalex.org/I63596082"
               ]
             },
@@ -11689,7 +11600,6 @@
             {
               "raw_affiliation_string": "Faculty of Sciences of Tunis, LR18ES07, University of Tunis El Manar, Tunis, Tunisia",
               "institution_ids": [
-                "https://openalex.org/I108714496",
                 "https://openalex.org/I63596082"
               ]
             }
@@ -11757,16 +11667,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
-            {
               "id": "https://openalex.org/I63596082",
               "display_name": "Tunis El Manar University",
               "ror": "https://ror.org/029cgt552",
@@ -11792,14 +11692,12 @@
             {
               "raw_affiliation_string": "Faculty of Sciences of Tunis, LR18ES07, University of Tunis El Manar, 2092, Tunis, Tunisia",
               "institution_ids": [
-                "https://openalex.org/I108714496",
                 "https://openalex.org/I63596082"
               ]
             },
             {
               "raw_affiliation_string": "Faculty of Sciences of Tunis, LR18ES07, University of Tunis El Manar, Tunis, Tunisia",
               "institution_ids": [
-                "https://openalex.org/I108714496",
                 "https://openalex.org/I63596082"
               ]
             }
@@ -11858,7 +11756,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 3,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5113097444"
       ],
@@ -11871,13 +11769,13 @@
         "value_usd": 2890
       },
       "apc_paid": null,
-      "fwci": 0.4509,
+      "fwci": 0.4479,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.43394391,
+        "value": 0.43142023,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12956,7 +12854,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2023-08-18T00:00:00"
     },
     {
@@ -14657,7 +14555,7 @@
         "volume": "10",
         "issue": "1",
         "first_page": "15",
-        "last_page": "15"
+        "last_page": null
       },
       "is_retracted": false,
       "is_pulled": false,
@@ -15335,7 +15233,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3140554541",
       "counts_by_year": [],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2021-04-13T00:00:00"
     },
     {
@@ -16189,16 +16087,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
-            {
               "id": "https://openalex.org/I179097149",
               "display_name": "University of Carthage",
               "ror": "https://ror.org/057x6za15",
@@ -16240,7 +16128,6 @@
             {
               "raw_affiliation_string": "Faculty of Sciences of Tunis, LR18ES07, University of Tunis El Manar, 2092, Tunis, Tunisia",
               "institution_ids": [
-                "https://openalex.org/I108714496",
                 "https://openalex.org/I63596082"
               ]
             }
@@ -16301,16 +16188,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
-            {
               "id": "https://openalex.org/I63596082",
               "display_name": "Tunis El Manar University",
               "ror": "https://ror.org/029cgt552",
@@ -16335,7 +16212,6 @@
             {
               "raw_affiliation_string": "Faculty of Sciences of Tunis, LR18ES07, University of Tunis El Manar, 2092, Tunis, Tunisia",
               "institution_ids": [
-                "https://openalex.org/I108714496",
                 "https://openalex.org/I63596082"
               ]
             }
@@ -16387,7 +16263,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 3,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5113097444"
       ],
@@ -16699,7 +16575,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4386418130",
       "counts_by_year": [],
-      "updated_date": "2026-11-20T13:11:24.684918",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2023-09-05T00:00:00"
     },
     {
@@ -17737,14 +17613,36 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I179097149",
+              "display_name": "University of Carthage",
+              "ror": "https://ror.org/057x6za15",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I179097149"
+              ]
+            }
+          ],
+          "countries": [
+            "TN"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Rabah Alouani",
-          "raw_affiliation_strings": [],
+          "raw_affiliation_strings": [
+            "Département des sciences de la terre , faculté des sciences de Bizerte , Université de Carthage"
+          ],
           "raw_orcid": null,
-          "affiliations": []
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Département des sciences de la terre , faculté des sciences de Bizerte , Université de Carthage",
+              "institution_ids": [
+                "https://openalex.org/I179097149"
+              ]
+            }
+          ]
         },
         {
           "author_position": "last",
@@ -18666,7 +18564,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7124470295",
       "counts_by_year": [],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2026-01-17T00:00:00"
     },
     {
@@ -19386,8 +19284,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/12",
           "display_name": "Responsible consumption and production",
+          "id": "https://metadata.un.org/sdg/12",
           "score": 0.7811999917030334
         }
       ],

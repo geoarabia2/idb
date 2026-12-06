@@ -200,7 +200,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000222,
+        "value": 0.0000223,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -333,7 +333,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5051302005",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5051302005",
-    "updated_date": "2026-12-02T16:43:27",
+    "updated_date": "2026-12-05T11:58:10",
     "created_date": "2021-01-18T00:00:00"
   },
   "works": [
@@ -617,13 +617,13 @@
         "currency": "USD",
         "value_usd": 3120
       },
-      "fwci": 1.9919,
+      "fwci": 1.9965,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73518938,
+        "value": 0.73627075,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -907,7 +907,7 @@
         }
       ],
       "mesh": [],
-      "locations_count": 3,
+      "locations_count": 2,
       "locations": [
         {
           "id": "doi:10.1016/j.gloplacha.2026.105497",
@@ -975,38 +975,6 @@
             "host_organization_name": "Universitat de Barcelona",
             "host_organization_lineage": [
               "https://openalex.org/I71999127"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": "cc-by",
-          "license_id": "https://openalex.org/licenses/cc-by",
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Articles publicats en revistes (Mineralogia, Petrologia i Geologia Aplicada)",
-          "raw_type": "info:eu-repo/semantics/article"
-        },
-        {
-          "id": "pmh:oai:recercat.cat:2445/230286",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "https://hdl.handle.net/2445/230286",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306402147",
-            "display_name": "RECERCAT (Consorci de Serveis Universitaris de Catalunya)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I4210090028",
-            "host_organization_name": "Consorci de Serveis Universitaris de Catalunya",
-            "host_organization_lineage": [
-              "https://openalex.org/I4210090028"
             ],
             "host_organization_lineage_names": [],
             "type": "repository"
@@ -1870,7 +1838,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-04T08:57:22.847569",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2026-04-28T00:00:00"
     },
     {
@@ -2331,18 +2299,18 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.9866,
+      "fwci": 2.95,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91036036,
+        "value": 0.90818784,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 93,
+        "min": 92,
         "max": 94
       },
       "biblio": {
@@ -2588,7 +2556,7 @@
         }
       ],
       "mesh": [],
-      "locations_count": 3,
+      "locations_count": 2,
       "locations": [
         {
           "id": "doi:10.2110/jsr.2024.124",
@@ -2656,38 +2624,6 @@
             "host_organization_name": "Universitat de Barcelona",
             "host_organization_lineage": [
               "https://openalex.org/I71999127"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "acceptedVersion",
-          "is_accepted": true,
-          "is_published": false,
-          "raw_source_name": "Articles publicats en revistes (Mineralogia, Petrologia i Geologia Aplicada)",
-          "raw_type": "info:eu-repo/semantics/article"
-        },
-        {
-          "id": "pmh:oai:recercat.cat:2445/220674",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://hdl.handle.net/2445/220674",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306402147",
-            "display_name": "RECERCAT (Consorci de Serveis Universitaris de Catalunya)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I4210090028",
-            "host_organization_name": "Consorci de Serveis Universitaris de Catalunya",
-            "host_organization_lineage": [
-              "https://openalex.org/I4210090028"
             ],
             "host_organization_lineage_names": [],
             "type": "repository"
@@ -3572,7 +3508,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2025-02-27T00:00:00"
     },
     {
@@ -5619,13 +5555,13 @@
         "currency": "USD",
         "value_usd": 2400
       },
-      "fwci": 1.9632,
+      "fwci": 1.9349,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8284089,
+        "value": 0.82580535,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11263,13 +11199,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.28,
+      "fwci": 1.2643,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7021021,
+        "value": 0.69987959,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14063,18 +13999,18 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 0.7853,
+      "fwci": 0.7739,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63771438,
+        "value": 0.63303221,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 79,
+        "min": 78,
         "max": 84
       },
       "biblio": {
@@ -20215,13 +20151,13 @@
         "currency": "USD",
         "value_usd": 3490
       },
-      "fwci": 0.2785,
+      "fwci": 0.2754,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.41801174,
+        "value": 0.414806,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -22499,13 +22435,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0724,
+      "fwci": 1.0602,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64039884,
+        "value": 0.63723917,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -33012,7 +32948,7 @@
         "is_oa": true,
         "oa_status": "gold",
         "oa_url": "https://doi.org/10.1038/s41598-026-56404-w",
-        "any_repository_has_fulltext": false
+        "any_repository_has_fulltext": true
       },
       "authorships": [
         {
@@ -33649,7 +33585,7 @@
         {
           "id": "pmh:oai:opus.lib.uts.edu.au:10453/197583",
           "doi": null,
-          "is_oa": false,
+          "is_oa": true,
           "landing_page_url": "http://hdl.handle.net/10453/197583",
           "pdf_url": null,
           "source": {
@@ -33670,8 +33606,8 @@
             "host_organization_lineage_names": [],
             "type": "repository"
           },
-          "license": null,
-          "license_id": null,
+          "license": "cc-by-nc-nd",
+          "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
           "version": "submittedVersion",
           "is_accepted": false,
           "is_published": false,
@@ -34626,7 +34562,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7165752919",
       "counts_by_year": [],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2026-06-25T00:00:00"
     },
     {
@@ -37363,16 +37299,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I3124059619",
-              "display_name": "China University of Geosciences",
-              "ror": "https://ror.org/04gcegc37",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3124059619"
-              ]
-            },
-            {
               "id": "https://openalex.org/I3125743391",
               "display_name": "China University of Geosciences (Beijing)",
               "ror": "https://ror.org/04q6c7p66",
@@ -37397,7 +37323,6 @@
             {
               "raw_affiliation_string": "Frontier Science Center for Deep-time Digital Earth, State Key Laboratory of Geomicrobiology and Environmental Changes, China University of Geosciences, Beijing, 100083, China",
               "institution_ids": [
-                "https://openalex.org/I3124059619",
                 "https://openalex.org/I3125743391"
               ]
             }
@@ -37406,7 +37331,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 5,
-      "institutions_distinct_count": 13,
+      "institutions_distinct_count": 12,
       "corresponding_author_ids": [
         "https://openalex.org/A5037670462"
       ],
@@ -37984,7 +37909,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7212177385",
       "counts_by_year": [],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2026-09-11T00:00:00"
     },
     {

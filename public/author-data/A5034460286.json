@@ -2860,13 +2860,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 1.9632,
+      "fwci": 1.9349,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8284089,
+        "value": 0.82580535,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3795,13 +3795,13 @@
         "currency": "CHF",
         "value_usd": 2160
       },
-      "fwci": 1.7192,
+      "fwci": 1.7156,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80999911,
+        "value": 0.80957057,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3813,7 +3813,7 @@
         "volume": "11",
         "issue": "11",
         "first_page": "5019",
-        "last_page": "5019"
+        "last_page": null
       },
       "is_retracted": false,
       "is_pulled": false,
@@ -5093,7 +5093,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-12-04T08:57:22.847569",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2021-06-22T00:00:00"
     },
     {
@@ -9127,19 +9127,19 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 0.3926,
+      "fwci": 0.387,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.48310409,
+        "value": 0.4791205,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 69,
-        "max": 79
+        "max": 78
       },
       "biblio": {
         "volume": "176",
@@ -9861,19 +9861,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4182,
+      "fwci": 0.4125,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.44026569,
+        "value": 0.43665138,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 69,
-        "max": 79
+        "max": 78
       },
       "biblio": {
         "volume": "32",
@@ -11230,19 +11230,19 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 0.3926,
+      "fwci": 0.387,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.48310409,
+        "value": 0.4791205,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 69,
-        "max": 79
+        "max": 78
       },
       "biblio": {
         "volume": "51",
@@ -12052,19 +12052,19 @@
         "currency": "USD",
         "value_usd": 1400
       },
-      "fwci": 0.3926,
+      "fwci": 0.387,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.48310409,
+        "value": 0.4791205,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 69,
-        "max": 79
+        "max": 78
       },
       "biblio": {
         "volume": "41",
@@ -25118,23 +25118,23 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "display_name": "Industry, innovation and infrastructure",
+          "score": 1,
           "id": "https://metadata.un.org/sdg/9"
         },
         {
-          "score": 0.9786999821662903,
           "display_name": "Climate action",
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "score": 0.8799999952316284,
           "display_name": "Responsible consumption and production",
+          "score": 0.8799999952316284,
           "id": "https://metadata.un.org/sdg/12"
         },
         {
-          "score": 0.75,
           "display_name": "Affordable and clean energy",
+          "score": 0.75,
           "id": "https://metadata.un.org/sdg/7"
         }
       ],

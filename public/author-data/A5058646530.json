@@ -21,7 +21,7 @@
     ],
     "full_name": "DROSTE, HENK, Shell Research B.V.,",
     "works_count": 52,
-    "cited_by_count": 2782,
+    "cited_by_count": 2783,
     "summary_stats": {
       "2yr_mean_citedness": 2.6666666666666665,
       "h_index": 22,
@@ -545,7 +545,7 @@
         "year": 2026,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 125
+        "cited_by_count": 126
       }
     ],
     "display_name_alternatives": [
@@ -563,7 +563,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5058646530",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5058646530",
-    "updated_date": "2026-12-04T09:47:04",
+    "updated_date": "2026-12-05T11:58:10",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -11069,9 +11069,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -15415,13 +15415,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.3558,
+      "fwci": 5.5308,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 25,
+      "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98161406,
+        "value": 0.98384728,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -16985,7 +16985,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 7
+          "cited_by_count": 8
         },
         {
           "year": 2025,
@@ -16996,7 +16996,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2024-06-05T00:00:00"
     },
     {
@@ -34319,9 +34319,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -48048,9 +48048,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.4399999976158142,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],

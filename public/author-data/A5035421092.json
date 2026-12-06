@@ -1178,8 +1178,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.428600013256073,
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "score": 0.428600013256073
         }
       ],
       "study_designs": [],
@@ -3596,18 +3596,18 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.4209,
+      "fwci": 2.3907,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8773257,
+        "value": 0.87527293,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 93,
+        "min": 92,
         "max": 94
       },
       "biblio": {
@@ -5273,18 +5273,18 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 2.7485,
+      "fwci": 2.7088,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88784174,
+        "value": 0.88546105,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 93,
+        "min": 92,
         "max": 94
       },
       "biblio": {
@@ -7768,13 +7768,13 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 1.7292,
+      "fwci": 1.7077,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80515232,
+        "value": 0.80260644,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10925,666 +10925,6 @@
       "created_date": "2016-11-30T00:00:00"
     },
     {
-      "id": "https://openalex.org/W4413026559",
-      "doi": "https://doi.org/10.1007/s43217-025-00248-3",
-      "title": "Organic geochemistry and petrology of organic-rich shales within Eocene evaporite sequences in the Kohat Basin, Pakistan",
-      "display_name": "Organic geochemistry and petrology of organic-rich shales within Eocene evaporite sequences in the Kohat Basin, Pakistan",
-      "alternate_titles": [],
-      "publication_year": 2025,
-      "publication_date": "2025-08-06",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4413026559",
-        "doi": "https://doi.org/10.1007/s43217-025-00248-3"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1007/s43217-025-00248-3",
-        "doi": "https://doi.org/10.1007/s43217-025-00248-3",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1007/s43217-025-00248-3",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4210212961",
-          "display_name": "Journal of Sedimentary Environments",
-          "issn_l": "2447-9462",
-          "issn": [
-            "2447-9462",
-            "2662-5571"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-c",
-            "jufo-1",
-            "norway-1",
-            "poland-20",
-            "russia-white-list-3"
-          ],
-          "host_organization": "https://openalex.org/P4310319900",
-          "host_organization_name": "Springer Science+Business Media",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319900",
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Springer Science+Business Media",
-            "Springer Nature"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Journal of Sedimentary Environments",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4413026559"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5119235609",
-            "display_name": "Naqib-Ullah",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I33849332",
-              "display_name": "University of Malaya",
-              "ror": "https://ror.org/00rzspn62",
-              "country_code": "MY",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I33849332"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4387156092",
-              "display_name": "Khushal Khan Khattak University Karak",
-              "ror": "https://ror.org/006knb923",
-              "country_code": "PK",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4387156092"
-              ]
-            }
-          ],
-          "countries": [
-            "MY",
-            "PK"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Naqib-Ullah",
-          "raw_affiliation_strings": [
-            "Department of Geology, Faculty of Science, Universiti Malaya, 50603, Kuala Lumpur, Malaysia",
-            "Department of Geology, Khushal Khan Khattak University Karak, Karak, Pakistan"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geology, Faculty of Science, Universiti Malaya, 50603, Kuala Lumpur, Malaysia",
-              "institution_ids": [
-                "https://openalex.org/I33849332"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Department of Geology, Khushal Khan Khattak University Karak, Karak, Pakistan",
-              "institution_ids": [
-                "https://openalex.org/I4387156092"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5061703841",
-            "display_name": "Khairul Azlan Mustapha",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-9768-9219",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-9768-9219"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I33849332",
-              "display_name": "University of Malaya",
-              "ror": "https://ror.org/00rzspn62",
-              "country_code": "MY",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I33849332"
-              ]
-            }
-          ],
-          "countries": [
-            "MY"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Khairul Azlan Mustapha",
-          "raw_affiliation_strings": [
-            "Department of Geology, Faculty of Science, Universiti Malaya, 50603, Kuala Lumpur, Malaysia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geology, Faculty of Science, Universiti Malaya, 50603, Kuala Lumpur, Malaysia",
-              "institution_ids": [
-                "https://openalex.org/I33849332"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5113450594",
-            "display_name": "Nimat Ullah Khattak",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I36001604",
-              "display_name": "University of Peshawar",
-              "ror": "https://ror.org/02t2qwf81",
-              "country_code": "PK",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I36001604"
-              ]
-            }
-          ],
-          "countries": [
-            "PK"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Nimat Ullah Khattak",
-          "raw_affiliation_strings": [
-            "National Centre of Excellence in Geology, University of Peshawar, Peshawar, Pakistan"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "National Centre of Excellence in Geology, University of Peshawar, Peshawar, Pakistan",
-              "institution_ids": [
-                "https://openalex.org/I36001604"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5035421092",
-            "display_name": "Mutasim Sami Osman",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-6344-9257",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-6344-9257"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mutasim Sami Osman",
-          "raw_affiliation_strings": [
-            "Geosciences Department, King Fahd University of Petroleum & Minerals, Dhahran, 34464, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geosciences Department, King Fahd University of Petroleum & Minerals, Dhahran, 34464, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5036234778",
-            "display_name": "Nasar Khan",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4895-6269",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4895-6269"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I68649149",
-              "display_name": "University of Malakand",
-              "ror": "https://ror.org/012xdha97",
-              "country_code": "PK",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I68649149"
-              ]
-            }
-          ],
-          "countries": [
-            "PK"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Nasar Khan",
-          "raw_affiliation_strings": [
-            "Department of Geology, University of Malakand, Chakdara, 18800, Pakistan"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geology, University of Malakand, Chakdara, 18800, Pakistan",
-              "institution_ids": [
-                "https://openalex.org/I68649149"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 3,
-      "institutions_distinct_count": 5,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5061703841"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I33849332"
-      ],
-      "apc_list": {
-        "value": 3190,
-        "currency": "USD",
-        "value_usd": 3190
-      },
-      "apc_paid": null,
-      "fwci": 0.3926,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 1,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.48310409,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 69,
-        "max": 79
-      },
-      "biblio": {
-        "volume": "10",
-        "issue": "4",
-        "first_page": "925",
-        "last_page": "946"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10399",
-        "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "score": 0.9955999851226807,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1907",
-          "display_name": "Geology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.9955999851226807,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.0017000000225380063,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11740",
-          "display_name": "Geochemistry and Elemental Analysis",
-          "score": 0.0010000000474974513,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/organic-rich-shale",
-          "display_name": "organic-rich shale",
-          "score": 0.9860000014305115
-        },
-        {
-          "id": "https://openalex.org/keywords/source-rock-potential",
-          "display_name": "source rock potential",
-          "score": 0.7360000014305115
-        },
-        {
-          "id": "https://openalex.org/keywords/kerogen-type",
-          "display_name": "kerogen type",
-          "score": 0.8059999942779541
-        },
-        {
-          "id": "https://openalex.org/keywords/thermal-maturity",
-          "display_name": "thermal maturity",
-          "score": 0.9760000109672546
-        },
-        {
-          "id": "https://openalex.org/keywords/vitrinite-reflectance",
-          "display_name": "vitrinite reflectance",
-          "score": 0.8799999952316284
-        },
-        {
-          "id": "https://openalex.org/keywords/anoxic-depositional-environment",
-          "display_name": "anoxic depositional environment",
-          "score": 0.8320000171661377
-        },
-        {
-          "id": "https://openalex.org/keywords/palynofacies",
-          "display_name": "palynofacies",
-          "score": 0.8479999899864197
-        },
-        {
-          "id": "https://openalex.org/keywords/pabdeh-formation",
-          "display_name": "Pabdeh Formation",
-          "score": 0.7749999761581421
-        },
-        {
-          "id": "https://openalex.org/keywords/organic-matter-preservation",
-          "display_name": "organic matter preservation",
-          "score": 0.6629999876022339
-        },
-        {
-          "id": "https://openalex.org/keywords/petroleum-source-potential",
-          "display_name": "petroleum source potential",
-          "score": 0.4180000126361847
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C34221334",
-          "wikidata": "https://www.wikidata.org/wiki/Q491689",
-          "display_name": "Evaporite",
-          "level": 3,
-          "score": 0.9138690829277039
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8289766907691956
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.6679100394248962
-        },
-        {
-          "id": "https://openalex.org/C5900021",
-          "wikidata": "https://www.wikidata.org/wiki/Q163082",
-          "display_name": "Petrology",
-          "level": 1,
-          "score": 0.5763233304023743
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.5741065740585327
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.2785447835922241
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1007/s43217-025-00248-3",
-          "doi": "https://doi.org/10.1007/s43217-025-00248-3",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1007/s43217-025-00248-3",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4210212961",
-            "display_name": "Journal of Sedimentary Environments",
-            "issn_l": "2447-9462",
-            "issn": [
-              "2447-9462",
-              "2662-5571"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-c",
-              "jufo-1",
-              "norway-1",
-              "poland-20",
-              "russia-white-list-3"
-            ],
-            "host_organization": "https://openalex.org/P4310319900",
-            "host_organization_name": "Springer Science+Business Media",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310319900",
-              "https://openalex.org/P4310319965"
-            ],
-            "host_organization_lineage_names": [
-              "Springer Science+Business Media",
-              "Springer Nature"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Journal of Sedimentary Environments",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 61,
-      "referenced_works": [
-        "https://openalex.org/W129659292",
-        "https://openalex.org/W560220578",
-        "https://openalex.org/W561050184",
-        "https://openalex.org/W561070540",
-        "https://openalex.org/W1578727128",
-        "https://openalex.org/W1810586828",
-        "https://openalex.org/W1841190071",
-        "https://openalex.org/W1968530320",
-        "https://openalex.org/W1975264113",
-        "https://openalex.org/W1986870633",
-        "https://openalex.org/W1995575035",
-        "https://openalex.org/W2010503332",
-        "https://openalex.org/W2013293921",
-        "https://openalex.org/W2013820873",
-        "https://openalex.org/W2032390382",
-        "https://openalex.org/W2039400796",
-        "https://openalex.org/W2039705335",
-        "https://openalex.org/W2041396316",
-        "https://openalex.org/W2053436060",
-        "https://openalex.org/W2060904494",
-        "https://openalex.org/W2066980677",
-        "https://openalex.org/W2073063864",
-        "https://openalex.org/W2080223857",
-        "https://openalex.org/W2082655314",
-        "https://openalex.org/W2084956055",
-        "https://openalex.org/W2088765570",
-        "https://openalex.org/W2103633126",
-        "https://openalex.org/W2107580469",
-        "https://openalex.org/W2108356947",
-        "https://openalex.org/W2110901672",
-        "https://openalex.org/W2113772667",
-        "https://openalex.org/W2119215839",
-        "https://openalex.org/W2141800415",
-        "https://openalex.org/W2142767192",
-        "https://openalex.org/W2144393012",
-        "https://openalex.org/W2152214737",
-        "https://openalex.org/W2169514216",
-        "https://openalex.org/W2189593013",
-        "https://openalex.org/W2277177031",
-        "https://openalex.org/W2330961882",
-        "https://openalex.org/W2495771092",
-        "https://openalex.org/W2612881818",
-        "https://openalex.org/W2723293108",
-        "https://openalex.org/W2746903463",
-        "https://openalex.org/W2792239411",
-        "https://openalex.org/W2888906552",
-        "https://openalex.org/W3045083363",
-        "https://openalex.org/W3083424670",
-        "https://openalex.org/W3153612799",
-        "https://openalex.org/W3196990585",
-        "https://openalex.org/W4200370666",
-        "https://openalex.org/W4205550164",
-        "https://openalex.org/W4220837535",
-        "https://openalex.org/W4243680864",
-        "https://openalex.org/W4255526734",
-        "https://openalex.org/W4292377265",
-        "https://openalex.org/W4382202466",
-        "https://openalex.org/W4391068727",
-        "https://openalex.org/W4399924198",
-        "https://openalex.org/W4400896123",
-        "https://openalex.org/W4403116518"
-      ],
-      "related_works": [
-        "https://openalex.org/W4392858758",
-        "https://openalex.org/W2978053550",
-        "https://openalex.org/W3029576979",
-        "https://openalex.org/W7160502683",
-        "https://openalex.org/W2084920456",
-        "https://openalex.org/W6954881122",
-        "https://openalex.org/W7222222037",
-        "https://openalex.org/W7211986525",
-        "https://openalex.org/W2138320774",
-        "https://openalex.org/W7154968974"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4413026559",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2025-10-10T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W4200526577",
       "doi": "https://doi.org/10.1017/s0016756821001217",
       "title": "Rus detachment in Dammam Dome, Eastern Saudi Arabia: a new soft-sediment structure as a ‘sensitive stress sensor’ for the Zagros collision",
@@ -12674,6 +12014,666 @@
       ],
       "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2021-12-31T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4413026559",
+      "doi": "https://doi.org/10.1007/s43217-025-00248-3",
+      "title": "Organic geochemistry and petrology of organic-rich shales within Eocene evaporite sequences in the Kohat Basin, Pakistan",
+      "display_name": "Organic geochemistry and petrology of organic-rich shales within Eocene evaporite sequences in the Kohat Basin, Pakistan",
+      "alternate_titles": [],
+      "publication_year": 2025,
+      "publication_date": "2025-08-06",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4413026559",
+        "doi": "https://doi.org/10.1007/s43217-025-00248-3"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1007/s43217-025-00248-3",
+        "doi": "https://doi.org/10.1007/s43217-025-00248-3",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/s43217-025-00248-3",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210212961",
+          "display_name": "Journal of Sedimentary Environments",
+          "issn_l": "2447-9462",
+          "issn": [
+            "2447-9462",
+            "2662-5571"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-20",
+            "russia-white-list-3"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Sedimentary Environments",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4413026559"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5119235609",
+            "display_name": "Naqib-Ullah",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I33849332",
+              "display_name": "University of Malaya",
+              "ror": "https://ror.org/00rzspn62",
+              "country_code": "MY",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I33849332"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4387156092",
+              "display_name": "Khushal Khan Khattak University Karak",
+              "ror": "https://ror.org/006knb923",
+              "country_code": "PK",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4387156092"
+              ]
+            }
+          ],
+          "countries": [
+            "MY",
+            "PK"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Naqib-Ullah",
+          "raw_affiliation_strings": [
+            "Department of Geology, Faculty of Science, Universiti Malaya, 50603, Kuala Lumpur, Malaysia",
+            "Department of Geology, Khushal Khan Khattak University Karak, Karak, Pakistan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geology, Faculty of Science, Universiti Malaya, 50603, Kuala Lumpur, Malaysia",
+              "institution_ids": [
+                "https://openalex.org/I33849332"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Geology, Khushal Khan Khattak University Karak, Karak, Pakistan",
+              "institution_ids": [
+                "https://openalex.org/I4387156092"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5061703841",
+            "display_name": "Khairul Azlan Mustapha",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9768-9219",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9768-9219"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I33849332",
+              "display_name": "University of Malaya",
+              "ror": "https://ror.org/00rzspn62",
+              "country_code": "MY",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I33849332"
+              ]
+            }
+          ],
+          "countries": [
+            "MY"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Khairul Azlan Mustapha",
+          "raw_affiliation_strings": [
+            "Department of Geology, Faculty of Science, Universiti Malaya, 50603, Kuala Lumpur, Malaysia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geology, Faculty of Science, Universiti Malaya, 50603, Kuala Lumpur, Malaysia",
+              "institution_ids": [
+                "https://openalex.org/I33849332"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5113450594",
+            "display_name": "Nimat Ullah Khattak",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I36001604",
+              "display_name": "University of Peshawar",
+              "ror": "https://ror.org/02t2qwf81",
+              "country_code": "PK",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I36001604"
+              ]
+            }
+          ],
+          "countries": [
+            "PK"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nimat Ullah Khattak",
+          "raw_affiliation_strings": [
+            "National Centre of Excellence in Geology, University of Peshawar, Peshawar, Pakistan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "National Centre of Excellence in Geology, University of Peshawar, Peshawar, Pakistan",
+              "institution_ids": [
+                "https://openalex.org/I36001604"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035421092",
+            "display_name": "Mutasim Sami Osman",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6344-9257",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6344-9257"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mutasim Sami Osman",
+          "raw_affiliation_strings": [
+            "Geosciences Department, King Fahd University of Petroleum & Minerals, Dhahran, 34464, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geosciences Department, King Fahd University of Petroleum & Minerals, Dhahran, 34464, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5036234778",
+            "display_name": "Nasar Khan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4895-6269",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4895-6269"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I68649149",
+              "display_name": "University of Malakand",
+              "ror": "https://ror.org/012xdha97",
+              "country_code": "PK",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I68649149"
+              ]
+            }
+          ],
+          "countries": [
+            "PK"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nasar Khan",
+          "raw_affiliation_strings": [
+            "Department of Geology, University of Malakand, Chakdara, 18800, Pakistan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geology, University of Malakand, Chakdara, 18800, Pakistan",
+              "institution_ids": [
+                "https://openalex.org/I68649149"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 3,
+      "institutions_distinct_count": 5,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5061703841"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I33849332"
+      ],
+      "apc_list": {
+        "value": 3190,
+        "currency": "USD",
+        "value_usd": 3190
+      },
+      "apc_paid": null,
+      "fwci": 0.387,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.4791205,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 69,
+        "max": 78
+      },
+      "biblio": {
+        "volume": "10",
+        "issue": "4",
+        "first_page": "925",
+        "last_page": "946"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10399",
+        "display_name": "Hydrocarbon exploration and reservoir analysis",
+        "score": 0.9955999851226807,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1907",
+          "display_name": "Geology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.9955999851226807,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.0017000000225380063,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11740",
+          "display_name": "Geochemistry and Elemental Analysis",
+          "score": 0.0010000000474974513,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/organic-rich-shale",
+          "display_name": "organic-rich shale",
+          "score": 0.9860000014305115
+        },
+        {
+          "id": "https://openalex.org/keywords/source-rock-potential",
+          "display_name": "source rock potential",
+          "score": 0.7360000014305115
+        },
+        {
+          "id": "https://openalex.org/keywords/kerogen-type",
+          "display_name": "kerogen type",
+          "score": 0.8059999942779541
+        },
+        {
+          "id": "https://openalex.org/keywords/thermal-maturity",
+          "display_name": "thermal maturity",
+          "score": 0.9760000109672546
+        },
+        {
+          "id": "https://openalex.org/keywords/vitrinite-reflectance",
+          "display_name": "vitrinite reflectance",
+          "score": 0.8799999952316284
+        },
+        {
+          "id": "https://openalex.org/keywords/anoxic-depositional-environment",
+          "display_name": "anoxic depositional environment",
+          "score": 0.8320000171661377
+        },
+        {
+          "id": "https://openalex.org/keywords/palynofacies",
+          "display_name": "palynofacies",
+          "score": 0.8479999899864197
+        },
+        {
+          "id": "https://openalex.org/keywords/pabdeh-formation",
+          "display_name": "Pabdeh Formation",
+          "score": 0.7749999761581421
+        },
+        {
+          "id": "https://openalex.org/keywords/organic-matter-preservation",
+          "display_name": "organic matter preservation",
+          "score": 0.6629999876022339
+        },
+        {
+          "id": "https://openalex.org/keywords/petroleum-source-potential",
+          "display_name": "petroleum source potential",
+          "score": 0.4180000126361847
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C34221334",
+          "wikidata": "https://www.wikidata.org/wiki/Q491689",
+          "display_name": "Evaporite",
+          "level": 3,
+          "score": 0.9138690829277039
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8289766907691956
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.6679100394248962
+        },
+        {
+          "id": "https://openalex.org/C5900021",
+          "wikidata": "https://www.wikidata.org/wiki/Q163082",
+          "display_name": "Petrology",
+          "level": 1,
+          "score": 0.5763233304023743
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.5741065740585327
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.2785447835922241
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1007/s43217-025-00248-3",
+          "doi": "https://doi.org/10.1007/s43217-025-00248-3",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/s43217-025-00248-3",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4210212961",
+            "display_name": "Journal of Sedimentary Environments",
+            "issn_l": "2447-9462",
+            "issn": [
+              "2447-9462",
+              "2662-5571"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-c",
+              "jufo-1",
+              "norway-1",
+              "poland-20",
+              "russia-white-list-3"
+            ],
+            "host_organization": "https://openalex.org/P4310319900",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319900",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Science+Business Media",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of Sedimentary Environments",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 61,
+      "referenced_works": [
+        "https://openalex.org/W129659292",
+        "https://openalex.org/W560220578",
+        "https://openalex.org/W561050184",
+        "https://openalex.org/W561070540",
+        "https://openalex.org/W1578727128",
+        "https://openalex.org/W1810586828",
+        "https://openalex.org/W1841190071",
+        "https://openalex.org/W1968530320",
+        "https://openalex.org/W1975264113",
+        "https://openalex.org/W1986870633",
+        "https://openalex.org/W1995575035",
+        "https://openalex.org/W2010503332",
+        "https://openalex.org/W2013293921",
+        "https://openalex.org/W2013820873",
+        "https://openalex.org/W2032390382",
+        "https://openalex.org/W2039400796",
+        "https://openalex.org/W2039705335",
+        "https://openalex.org/W2041396316",
+        "https://openalex.org/W2053436060",
+        "https://openalex.org/W2060904494",
+        "https://openalex.org/W2066980677",
+        "https://openalex.org/W2073063864",
+        "https://openalex.org/W2080223857",
+        "https://openalex.org/W2082655314",
+        "https://openalex.org/W2084956055",
+        "https://openalex.org/W2088765570",
+        "https://openalex.org/W2103633126",
+        "https://openalex.org/W2107580469",
+        "https://openalex.org/W2108356947",
+        "https://openalex.org/W2110901672",
+        "https://openalex.org/W2113772667",
+        "https://openalex.org/W2119215839",
+        "https://openalex.org/W2141800415",
+        "https://openalex.org/W2142767192",
+        "https://openalex.org/W2144393012",
+        "https://openalex.org/W2152214737",
+        "https://openalex.org/W2169514216",
+        "https://openalex.org/W2189593013",
+        "https://openalex.org/W2277177031",
+        "https://openalex.org/W2330961882",
+        "https://openalex.org/W2495771092",
+        "https://openalex.org/W2612881818",
+        "https://openalex.org/W2723293108",
+        "https://openalex.org/W2746903463",
+        "https://openalex.org/W2792239411",
+        "https://openalex.org/W2888906552",
+        "https://openalex.org/W3045083363",
+        "https://openalex.org/W3083424670",
+        "https://openalex.org/W3153612799",
+        "https://openalex.org/W3196990585",
+        "https://openalex.org/W4200370666",
+        "https://openalex.org/W4205550164",
+        "https://openalex.org/W4220837535",
+        "https://openalex.org/W4243680864",
+        "https://openalex.org/W4255526734",
+        "https://openalex.org/W4292377265",
+        "https://openalex.org/W4382202466",
+        "https://openalex.org/W4391068727",
+        "https://openalex.org/W4399924198",
+        "https://openalex.org/W4400896123",
+        "https://openalex.org/W4403116518"
+      ],
+      "related_works": [
+        "https://openalex.org/W4392858758",
+        "https://openalex.org/W2978053550",
+        "https://openalex.org/W3029576979",
+        "https://openalex.org/W7160502683",
+        "https://openalex.org/W2084920456",
+        "https://openalex.org/W6954881122",
+        "https://openalex.org/W7222222037",
+        "https://openalex.org/W7211986525",
+        "https://openalex.org/W2138320774",
+        "https://openalex.org/W7154968974"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4413026559",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2025-10-10T00:00:00"
     },
     {
       "id": "https://openalex.org/W2734653569",

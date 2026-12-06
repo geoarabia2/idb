@@ -16,7 +16,7 @@
     ],
     "full_name": "Abdulkarim AL-HUSSAINI",
     "works_count": 15,
-    "cited_by_count": 156,
+    "cited_by_count": 157,
     "summary_stats": {
       "2yr_mean_citedness": 5.666666666666667,
       "h_index": 8,
@@ -201,7 +201,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000186,
+        "value": 0.0000185,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -235,7 +235,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000135,
+        "value": 0.0000134,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -269,7 +269,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000073,
+        "value": 0.0000072,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -375,7 +375,7 @@
         "year": 2026,
         "works_count": 2,
         "oa_works_count": 2,
-        "cited_by_count": 44
+        "cited_by_count": 45
       }
     ],
     "display_name_alternatives": [
@@ -388,7 +388,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5080748045",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5080748045",
-    "updated_date": "2026-11-29T11:03:34",
+    "updated_date": "2026-12-05T11:58:10",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1967,6 +1967,1673 @@
       "created_date": "2024-05-29T00:00:00"
     },
     {
+      "id": "https://openalex.org/W7204230483",
+      "doi": "https://doi.org/10.1111/sed.70150",
+      "title": "Drowned carbonate‐rimmed margin controlling shelf‐edge delta progradation and sedimentation dynamics: Upper Cretaceous Woodbine Formation, Texas, USA",
+      "display_name": "Drowned carbonate‐rimmed margin controlling shelf‐edge delta progradation and sedimentation dynamics: Upper Cretaceous Woodbine Formation, Texas, USA",
+      "alternate_titles": [],
+      "publication_year": 2026,
+      "publication_date": "2026-08-25",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W7204230483",
+        "doi": "https://doi.org/10.1111/sed.70150"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1111/sed.70150",
+        "doi": "https://doi.org/10.1111/sed.70150",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1111/sed.70150",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S42573498",
+          "display_name": "Sedimentology",
+          "issn_l": "0037-0746",
+          "issn": [
+            "0037-0746",
+            "1365-3091",
+            "1469-3496"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-2",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc-nd",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Sedimentology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W7204230483"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://doi.org/10.1111/sed.70150",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5080748045",
+            "display_name": "Abdulkarim Al-Hussaini",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2730-4672",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2730-4672"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "SA",
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Abdulkarim Al‐Hussaini",
+          "raw_affiliation_strings": [
+            "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA",
+            "Saudi Aramco  Dhahran 31311 Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-2730-4672",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Saudi Aramco  Dhahran 31311 Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5055054874",
+            "display_name": "Cornel Olariu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2837-4664",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2837-4664"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Cornel Olariu",
+          "raw_affiliation_strings": [
+            "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-2837-4664",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5054443651",
+            "display_name": "Charles Kerans",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3544-9006",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3544-9006"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4403928371",
+              "display_name": "Bureau of Economic Geology",
+              "ror": "https://ror.org/034bxn811",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4403928371",
+                "https://openalex.org/I86519309"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Charles Kerans",
+          "raw_affiliation_strings": [
+            "Bureau of Economic Geology, Jackson School of Geosciences The University of Texas at Austin  10100 Burnet Rd., Bldg. 130 Austin Texas 78758‐4445 USA",
+            "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-3544-9006",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Bureau of Economic Geology, Jackson School of Geosciences The University of Texas at Austin  10100 Burnet Rd., Bldg. 130 Austin Texas 78758‐4445 USA",
+              "institution_ids": [
+                "https://openalex.org/I4403928371",
+                "https://openalex.org/I86519309"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5010680677",
+            "display_name": "Ronald J. Steel",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6846-7788",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6846-7788"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ronald Steel",
+          "raw_affiliation_strings": [
+            "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-6846-7788",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 3,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5080748045"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I4210143841",
+        "https://openalex.org/I86519309"
+      ],
+      "apc_list": {
+        "value": 4250,
+        "currency": "USD",
+        "value_usd": 4250
+      },
+      "apc_paid": {
+        "value": 4250,
+        "currency": "USD",
+        "value_usd": 4250
+      },
+      "fwci": 2.0511,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.76773526,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 90,
+        "max": 95
+      },
+      "biblio": {
+        "volume": "73",
+        "issue": "7",
+        "first_page": "2755",
+        "last_page": "2792"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10965",
+        "display_name": "Geological formations and processes",
+        "score": 1,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1904",
+          "display_name": "Earth-Surface Processes"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 1,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11740",
+          "display_name": "Geochemistry and Elemental Analysis",
+          "score": 0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/shelf-edge-delta",
+          "display_name": "shelf-edge delta",
+          "score": 0.9610000252723694
+        },
+        {
+          "id": "https://openalex.org/keywords/woodbine-formation",
+          "display_name": "Woodbine Formation",
+          "score": 0.9179999828338623
+        },
+        {
+          "id": "https://openalex.org/keywords/cenomanian",
+          "display_name": "Cenomanian",
+          "score": 0.8349999785423279
+        },
+        {
+          "id": "https://openalex.org/keywords/upper-cretaceous",
+          "display_name": "Upper Cretaceous",
+          "score": 0.7749999761581421
+        },
+        {
+          "id": "https://openalex.org/keywords/east-texas-basin",
+          "display_name": "East Texas Basin",
+          "score": 0.7639999985694885
+        },
+        {
+          "id": "https://openalex.org/keywords/delta-progradation",
+          "display_name": "delta progradation",
+          "score": 0.8019999861717224
+        },
+        {
+          "id": "https://openalex.org/keywords/tidal-currents",
+          "display_name": "tidal currents",
+          "score": 0.6819999814033508
+        },
+        {
+          "id": "https://openalex.org/keywords/gravity-driven-flow",
+          "display_name": "gravity-driven flow",
+          "score": 0.6949999928474426
+        },
+        {
+          "id": "https://openalex.org/keywords/sediment-dispersal",
+          "display_name": "sediment dispersal",
+          "score": 0.7229999899864197
+        },
+        {
+          "id": "https://openalex.org/keywords/stratigraphic-architecture",
+          "display_name": "stratigraphic architecture",
+          "score": 0.6179999709129333
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.9495999813079834
+        },
+        {
+          "id": "https://openalex.org/C16565575",
+          "wikidata": "https://www.wikidata.org/wiki/Q3922753",
+          "display_name": "Progradation",
+          "level": 4,
+          "score": 0.9103000164031982
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.6340000033378601
+        },
+        {
+          "id": "https://openalex.org/C146588470",
+          "wikidata": "https://www.wikidata.org/wiki/Q742139",
+          "display_name": "Facies",
+          "level": 3,
+          "score": 0.5976999998092651
+        },
+        {
+          "id": "https://openalex.org/C174943157",
+          "wikidata": "https://www.wikidata.org/wiki/Q810826",
+          "display_name": "Bathymetry",
+          "level": 2,
+          "score": 0.5943999886512756
+        },
+        {
+          "id": "https://openalex.org/C12294951",
+          "wikidata": "https://www.wikidata.org/wiki/Q44626",
+          "display_name": "Cretaceous",
+          "level": 2,
+          "score": 0.5543000102043152
+        },
+        {
+          "id": "https://openalex.org/C77044568",
+          "wikidata": "https://www.wikidata.org/wiki/Q184358",
+          "display_name": "Reef",
+          "level": 2,
+          "score": 0.5212000012397766
+        },
+        {
+          "id": "https://openalex.org/C193298577",
+          "wikidata": "https://www.wikidata.org/wiki/Q1934351",
+          "display_name": "Isopach map",
+          "level": 4,
+          "score": 0.4821000099182129
+        },
+        {
+          "id": "https://openalex.org/C126753816",
+          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
+          "display_name": "Sedimentary depositional environment",
+          "level": 3,
+          "score": 0.4812999963760376
+        },
+        {
+          "id": "https://openalex.org/C104873425",
+          "wikidata": "https://www.wikidata.org/wiki/Q205768",
+          "display_name": "Sedimentology",
+          "level": 2,
+          "score": 0.4717000126838684
+        },
+        {
+          "id": "https://openalex.org/C70004062",
+          "wikidata": "https://www.wikidata.org/wiki/Q1756774",
+          "display_name": "Turbidity current",
+          "level": 4,
+          "score": 0.4489000141620636
+        },
+        {
+          "id": "https://openalex.org/C114793014",
+          "wikidata": "https://www.wikidata.org/wiki/Q52109",
+          "display_name": "Geomorphology",
+          "level": 1,
+          "score": 0.40639999508857727
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.39430001378059387
+        },
+        {
+          "id": "https://openalex.org/C5072461",
+          "wikidata": "https://www.wikidata.org/wiki/Q49506",
+          "display_name": "Delta",
+          "level": 2,
+          "score": 0.388700008392334
+        },
+        {
+          "id": "https://openalex.org/C138845058",
+          "wikidata": "https://www.wikidata.org/wiki/Q2915844",
+          "display_name": "Bathymetric chart",
+          "level": 3,
+          "score": 0.384799987077713
+        },
+        {
+          "id": "https://openalex.org/C93257316",
+          "wikidata": "https://www.wikidata.org/wiki/Q7514925",
+          "display_name": "Siliciclastic",
+          "level": 4,
+          "score": 0.3765000104904175
+        },
+        {
+          "id": "https://openalex.org/C201867031",
+          "wikidata": "https://www.wikidata.org/wiki/Q3290577",
+          "display_name": "Continental margin",
+          "level": 3,
+          "score": 0.375900000333786
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.37139999866485596
+        },
+        {
+          "id": "https://openalex.org/C201633675",
+          "wikidata": "https://www.wikidata.org/wiki/Q1918464",
+          "display_name": "Passive margin",
+          "level": 4,
+          "score": 0.3646000027656555
+        },
+        {
+          "id": "https://openalex.org/C2778609275",
+          "wikidata": "https://www.wikidata.org/wiki/Q691831",
+          "display_name": "Carbonate platform",
+          "level": 4,
+          "score": 0.35510000586509705
+        },
+        {
+          "id": "https://openalex.org/C117485682",
+          "wikidata": "https://www.wikidata.org/wiki/Q215920",
+          "display_name": "Seafloor spreading",
+          "level": 2,
+          "score": 0.3111000061035156
+        },
+        {
+          "id": "https://openalex.org/C65589250",
+          "wikidata": "https://www.wikidata.org/wiki/Q7445303",
+          "display_name": "Sediment transport",
+          "level": 3,
+          "score": 0.30869999527931213
+        },
+        {
+          "id": "https://openalex.org/C199285206",
+          "wikidata": "https://www.wikidata.org/wiki/Q749602",
+          "display_name": "Terrigenous sediment",
+          "level": 3,
+          "score": 0.3052999973297119
+        },
+        {
+          "id": "https://openalex.org/C121327165",
+          "wikidata": "https://www.wikidata.org/wiki/Q2811",
+          "display_name": "Submarine",
+          "level": 2,
+          "score": 0.30149999260902405
+        },
+        {
+          "id": "https://openalex.org/C92927620",
+          "wikidata": "https://www.wikidata.org/wiki/Q184053",
+          "display_name": "Marl",
+          "level": 3,
+          "score": 0.2874999940395355
+        },
+        {
+          "id": "https://openalex.org/C27543578",
+          "wikidata": "https://www.wikidata.org/wiki/Q185567",
+          "display_name": "Cenomanian",
+          "level": 3,
+          "score": 0.28200000524520874
+        },
+        {
+          "id": "https://openalex.org/C138170599",
+          "wikidata": "https://www.wikidata.org/wiki/Q612133",
+          "display_name": "Clastic rock",
+          "level": 3,
+          "score": 0.27869999408721924
+        },
+        {
+          "id": "https://openalex.org/C83877588",
+          "wikidata": "https://www.wikidata.org/wiki/Q28337",
+          "display_name": "Shoal",
+          "level": 2,
+          "score": 0.2702000141143799
+        },
+        {
+          "id": "https://openalex.org/C29941650",
+          "wikidata": "https://www.wikidata.org/wiki/Q635485",
+          "display_name": "Sedimentation",
+          "level": 3,
+          "score": 0.26969999074935913
+        },
+        {
+          "id": "https://openalex.org/C2816523",
+          "wikidata": "https://www.wikidata.org/wiki/Q180184",
+          "display_name": "Sediment",
+          "level": 2,
+          "score": 0.26840001344680786
+        },
+        {
+          "id": "https://openalex.org/C107385308",
+          "wikidata": "https://www.wikidata.org/wiki/Q43521",
+          "display_name": "Geologic time scale",
+          "level": 3,
+          "score": 0.2637999951839447
+        },
+        {
+          "id": "https://openalex.org/C74501621",
+          "wikidata": "https://www.wikidata.org/wiki/Q125465",
+          "display_name": "Sea level",
+          "level": 2,
+          "score": 0.259799987077713
+        },
+        {
+          "id": "https://openalex.org/C113215200",
+          "wikidata": "https://www.wikidata.org/wiki/Q1845437",
+          "display_name": "Petroleum reservoir",
+          "level": 2,
+          "score": 0.25920000672340393
+        },
+        {
+          "id": "https://openalex.org/C157954998",
+          "wikidata": "https://www.wikidata.org/wiki/Q1501943",
+          "display_name": "Turbidite",
+          "level": 3,
+          "score": 0.25540000200271606
+        },
+        {
+          "id": "https://openalex.org/C84983702",
+          "wikidata": "https://www.wikidata.org/wiki/Q2361456",
+          "display_name": "Subaerial",
+          "level": 2,
+          "score": 0.2542000114917755
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1111/sed.70150",
+          "doi": "https://doi.org/10.1111/sed.70150",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1111/sed.70150",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S42573498",
+            "display_name": "Sedimentology",
+            "issn_l": "0037-0746",
+            "issn": [
+              "0037-0746",
+              "1365-3091",
+              "1469-3496"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-a",
+              "jufo-2",
+              "norway-2",
+              "poland-140",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320595",
+            "host_organization_name": "Wiley",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320595"
+            ],
+            "host_organization_lineage_names": [
+              "Wiley"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by-nc-nd",
+          "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Sedimentology",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.1111/sed.70150",
+        "doi": "https://doi.org/10.1111/sed.70150",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1111/sed.70150",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S42573498",
+          "display_name": "Sedimentology",
+          "issn_l": "0037-0746",
+          "issn": [
+            "0037-0746",
+            "1365-3091",
+            "1469-3496"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-2",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc-nd",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Sedimentology",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [
+        {
+          "display_name": "Life below water",
+          "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320310620",
+          "display_name": "University of Texas at Austin",
+          "ror": "https://ror.org/00hj54h04"
+        }
+      ],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 181,
+      "referenced_works": [
+        "https://openalex.org/W152667042",
+        "https://openalex.org/W165353188",
+        "https://openalex.org/W560571033",
+        "https://openalex.org/W583387922",
+        "https://openalex.org/W635102324",
+        "https://openalex.org/W952709063",
+        "https://openalex.org/W1495179065",
+        "https://openalex.org/W1499977049",
+        "https://openalex.org/W1512726750",
+        "https://openalex.org/W1534364884",
+        "https://openalex.org/W1540714975",
+        "https://openalex.org/W1543249196",
+        "https://openalex.org/W1543635099",
+        "https://openalex.org/W1544050387",
+        "https://openalex.org/W1545782877",
+        "https://openalex.org/W1563897524",
+        "https://openalex.org/W1589334338",
+        "https://openalex.org/W1606236701",
+        "https://openalex.org/W1616219670",
+        "https://openalex.org/W1697955550",
+        "https://openalex.org/W1715274300",
+        "https://openalex.org/W1722922023",
+        "https://openalex.org/W1748081891",
+        "https://openalex.org/W1801922951",
+        "https://openalex.org/W1873771214",
+        "https://openalex.org/W1909835793",
+        "https://openalex.org/W1938432132",
+        "https://openalex.org/W1945322499",
+        "https://openalex.org/W1962439564",
+        "https://openalex.org/W1963412119",
+        "https://openalex.org/W1967557077",
+        "https://openalex.org/W1974317411",
+        "https://openalex.org/W1975298088",
+        "https://openalex.org/W1983704770",
+        "https://openalex.org/W1995185494",
+        "https://openalex.org/W1999167541",
+        "https://openalex.org/W2008841345",
+        "https://openalex.org/W2012016270",
+        "https://openalex.org/W2013515780",
+        "https://openalex.org/W2015705847",
+        "https://openalex.org/W2020401678",
+        "https://openalex.org/W2021308874",
+        "https://openalex.org/W2025729671",
+        "https://openalex.org/W2026205017",
+        "https://openalex.org/W2026425563",
+        "https://openalex.org/W2027556134",
+        "https://openalex.org/W2029540335",
+        "https://openalex.org/W2032488099",
+        "https://openalex.org/W2034023444",
+        "https://openalex.org/W2035899050",
+        "https://openalex.org/W2041545121",
+        "https://openalex.org/W2043135464",
+        "https://openalex.org/W2043680455",
+        "https://openalex.org/W2045622541",
+        "https://openalex.org/W2049749401",
+        "https://openalex.org/W2050641239",
+        "https://openalex.org/W2052914477",
+        "https://openalex.org/W2053191935",
+        "https://openalex.org/W2055580850",
+        "https://openalex.org/W2061006377",
+        "https://openalex.org/W2061092212",
+        "https://openalex.org/W2062036609",
+        "https://openalex.org/W2069081247",
+        "https://openalex.org/W2069724073",
+        "https://openalex.org/W2074869794",
+        "https://openalex.org/W2076460306",
+        "https://openalex.org/W2078663414",
+        "https://openalex.org/W2080631024",
+        "https://openalex.org/W2081373096",
+        "https://openalex.org/W2087125749",
+        "https://openalex.org/W2088171225",
+        "https://openalex.org/W2088381531",
+        "https://openalex.org/W2091371574",
+        "https://openalex.org/W2093096996",
+        "https://openalex.org/W2094581504",
+        "https://openalex.org/W2103160195",
+        "https://openalex.org/W2105173435",
+        "https://openalex.org/W2107694080",
+        "https://openalex.org/W2107960291",
+        "https://openalex.org/W2108260877",
+        "https://openalex.org/W2108748613",
+        "https://openalex.org/W2108826571",
+        "https://openalex.org/W2109882557",
+        "https://openalex.org/W2112115793",
+        "https://openalex.org/W2114182320",
+        "https://openalex.org/W2115305977",
+        "https://openalex.org/W2116207180",
+        "https://openalex.org/W2116457089",
+        "https://openalex.org/W2117501227",
+        "https://openalex.org/W2119253142",
+        "https://openalex.org/W2120162798",
+        "https://openalex.org/W2120501196",
+        "https://openalex.org/W2121709557",
+        "https://openalex.org/W2122257592",
+        "https://openalex.org/W2125279311",
+        "https://openalex.org/W2125719097",
+        "https://openalex.org/W2127197151",
+        "https://openalex.org/W2127372790",
+        "https://openalex.org/W2128776046",
+        "https://openalex.org/W2129111648",
+        "https://openalex.org/W2133698218",
+        "https://openalex.org/W2135058165",
+        "https://openalex.org/W2135341036",
+        "https://openalex.org/W2137065576",
+        "https://openalex.org/W2138666479",
+        "https://openalex.org/W2139229820",
+        "https://openalex.org/W2140466158",
+        "https://openalex.org/W2146490062",
+        "https://openalex.org/W2148682501",
+        "https://openalex.org/W2149684808",
+        "https://openalex.org/W2153739256",
+        "https://openalex.org/W2154845383",
+        "https://openalex.org/W2158091870",
+        "https://openalex.org/W2158300544",
+        "https://openalex.org/W2158731534",
+        "https://openalex.org/W2160117286",
+        "https://openalex.org/W2160804234",
+        "https://openalex.org/W2162357213",
+        "https://openalex.org/W2165291453",
+        "https://openalex.org/W2166147180",
+        "https://openalex.org/W2168445714",
+        "https://openalex.org/W2171167339",
+        "https://openalex.org/W2176235024",
+        "https://openalex.org/W2211570012",
+        "https://openalex.org/W2246878247",
+        "https://openalex.org/W2249170896",
+        "https://openalex.org/W2263369699",
+        "https://openalex.org/W2263564766",
+        "https://openalex.org/W2266737399",
+        "https://openalex.org/W2276415307",
+        "https://openalex.org/W2290769746",
+        "https://openalex.org/W2300459009",
+        "https://openalex.org/W2315562516",
+        "https://openalex.org/W2337957734",
+        "https://openalex.org/W2341905429",
+        "https://openalex.org/W2342809482",
+        "https://openalex.org/W2473741549",
+        "https://openalex.org/W2484082277",
+        "https://openalex.org/W2484992047",
+        "https://openalex.org/W2492861622",
+        "https://openalex.org/W2502580782",
+        "https://openalex.org/W2505957119",
+        "https://openalex.org/W2567641592",
+        "https://openalex.org/W2615969074",
+        "https://openalex.org/W2624736403",
+        "https://openalex.org/W2746173567",
+        "https://openalex.org/W2778372570",
+        "https://openalex.org/W2788821500",
+        "https://openalex.org/W2793891645",
+        "https://openalex.org/W2807575648",
+        "https://openalex.org/W2889865660",
+        "https://openalex.org/W2913016865",
+        "https://openalex.org/W2945118348",
+        "https://openalex.org/W2972661237",
+        "https://openalex.org/W2993540452",
+        "https://openalex.org/W3003804349",
+        "https://openalex.org/W3012377573",
+        "https://openalex.org/W3019331186",
+        "https://openalex.org/W3036662502",
+        "https://openalex.org/W3083328540",
+        "https://openalex.org/W3089286319",
+        "https://openalex.org/W3103064985",
+        "https://openalex.org/W3106582581",
+        "https://openalex.org/W3107515838",
+        "https://openalex.org/W3112941121",
+        "https://openalex.org/W3128006731",
+        "https://openalex.org/W3160139912",
+        "https://openalex.org/W4210965562",
+        "https://openalex.org/W4211153382",
+        "https://openalex.org/W4221130486",
+        "https://openalex.org/W4225942738",
+        "https://openalex.org/W4231576331",
+        "https://openalex.org/W4235390421",
+        "https://openalex.org/W4244042899",
+        "https://openalex.org/W4283741218",
+        "https://openalex.org/W4292714544",
+        "https://openalex.org/W4390675128",
+        "https://openalex.org/W4401033391",
+        "https://openalex.org/W4402519990",
+        "https://openalex.org/W6946322071",
+        "https://openalex.org/W7062595222"
+      ],
+      "related_works": [
+        "https://openalex.org/W3107515838",
+        "https://openalex.org/W1980891301",
+        "https://openalex.org/W2156588757",
+        "https://openalex.org/W2034023444",
+        "https://openalex.org/W2945118348",
+        "https://openalex.org/W2290769746",
+        "https://openalex.org/W2036930236",
+        "https://openalex.org/W2041955148",
+        "https://openalex.org/W2353646857",
+        "https://openalex.org/W2144604717"
+      ],
+      "abstract_inverted_index": {
+        "Shelf‐edge": [
+          0
+        ],
+        "deltas": [
+          1,
+          66,
+          93,
+          168,
+          265,
+          277
+        ],
+        "are": [
+          2
+        ],
+        "commonly": [
+          3
+        ],
+        "interpreted": [
+          4
+        ],
+        "to": [
+          5,
+          156
+        ],
+        "record": [
+          6
+        ],
+        "basinward": [
+          7
+        ],
+        "facies": [
+          8,
+          88
+        ],
+        "migration": [
+          9
+        ],
+        "across": [
+          10,
+          68,
+          257
+        ],
+        "uninterrupted,": [
+          11
+        ],
+        "gently": [
+          12
+        ],
+        "dipping": [
+          13
+        ],
+        "shelf": [
+          14,
+          39
+        ],
+        "margins;": [
+          15
+        ],
+        "however,": [
+          16
+        ],
+        "examples": [
+          17
+        ],
+        "from": [
+          18,
+          106
+        ],
+        "mixed": [
+          19,
+          34
+        ],
+        "siliciclastic‐carbonate": [
+          20,
+          35
+        ],
+        "margins": [
+          21,
+          36
+        ],
+        "reveal": [
+          22
+        ],
+        "more": [
+          23
+        ],
+        "complex": [
+          24
+        ],
+        "depositional": [
+          25
+        ],
+        "dynamics.": [
+          26
+        ],
+        "Periods": [
+          27
+        ],
+        "and": [
+          28,
+          82,
+          87,
+          102,
+          111,
+          163,
+          173,
+          182,
+          196,
+          211,
+          238,
+          247,
+          254
+        ],
+        "areas": [
+          29,
+          218
+        ],
+        "of": [
+          30,
+          56,
+          64,
+          73,
+          90,
+          116,
+          125,
+          149,
+          198,
+          220,
+          227,
+          250,
+          266
+        ],
+        "carbonate": [
+          31,
+          58
+        ],
+        "sedimentation": [
+          32,
+          216
+        ],
+        "within": [
+          33
+        ],
+        "can": [
+          37
+        ],
+        "modify": [
+          38
+        ],
+        "morphology": [
+          40
+        ],
+        "by": [
+          41
+        ],
+        "producing": [
+          42
+        ],
+        "irregularities": [
+          43
+        ],
+        "that": [
+          44,
+          121,
+          189,
+          278
+        ],
+        "persist": [
+          45
+        ],
+        "as": [
+          46,
+          176,
+          269
+        ],
+        "positive": [
+          47
+        ],
+        "seafloor": [
+          48
+        ],
+        "bathymetric": [
+          49,
+          75,
+          123,
+          194
+        ],
+        "features,": [
+          50
+        ],
+        "even": [
+          51
+        ],
+        "long": [
+          52
+        ],
+        "after": [
+          53
+        ],
+        "the": [
+          54,
+          57,
+          61,
+          71,
+          84,
+          107,
+          122,
+          126,
+          136,
+          146,
+          150,
+          165,
+          170,
+          190,
+          199,
+          221,
+          225,
+          228,
+          263
+        ],
+        "cessation": [
+          55
+        ],
+        "factory.": [
+          59
+        ],
+        "Despite": [
+          60
+        ],
+        "widespread": [
+          62
+        ],
+        "documentation": [
+          63
+        ],
+        "shelf‐edge": [
+          65,
+          92,
+          139,
+          251,
+          276
+        ],
+        "advancing": [
+          67
+        ],
+        "carbonate‐modified": [
+          69
+        ],
+        "shelves,": [
+          70
+        ],
+        "role": [
+          72,
+          160
+        ],
+        "carbonate‐related": [
+          74
+        ],
+        "relief": [
+          76,
+          124,
+          197
+        ],
+        "in": [
+          77,
+          161,
+          174,
+          217
+        ],
+        "modulating": [
+          78
+        ],
+        "siliciclastic": [
+          79
+        ],
+        "sediment": [
+          80,
+          180,
+          255
+        ],
+        "transport": [
+          81
+        ],
+        "controlling": [
+          83,
+          143
+        ],
+        "stratigraphic": [
+          85,
+          248
+        ],
+        "architecture": [
+          86
+        ],
+        "partitioning": [
+          89
+        ],
+        "younger": [
+          91
+        ],
+        "remains": [
+          94
+        ],
+        "insufficiently": [
+          95
+        ],
+        "documented.": [
+          96
+        ],
+        "Subsurface": [
+          97
+        ],
+        "cores,": [
+          98
+        ],
+        "two‐dimensional": [
+          99
+        ],
+        "(2D)": [
+          100
+        ],
+        "seismic": [
+          101,
+          237
+        ],
+        "wireline": [
+          103,
+          239
+        ],
+        "log": [
+          104,
+          240
+        ],
+        "data": [
+          105
+        ],
+        "East": [
+          108,
+          267
+        ],
+        "Texas": [
+          109,
+          268
+        ],
+        "Basin": [
+          110
+        ],
+        "its": [
+          112
+        ],
+        "adjoining": [
+          113
+        ],
+        "northern": [
+          114
+        ],
+        "Gulf": [
+          115
+        ],
+        "Mexico": [
+          117
+        ],
+        "(GOM)": [
+          118
+        ],
+        "margin": [
+          119,
+          154,
+          202,
+          223
+        ],
+        "demonstrate": [
+          120
+        ],
+        "Albian": [
+          127
+        ],
+        "Stuart": [
+          128,
+          151,
+          200
+        ],
+        "City": [
+          129,
+          152,
+          201
+        ],
+        "reef": [
+          130,
+          153
+        ],
+        "exerted": [
+          131
+        ],
+        "a": [
+          132,
+          158,
+          177,
+          245,
+          258,
+          270
+        ],
+        "primary": [
+          133
+        ],
+        "control": [
+          134
+        ],
+        "on": [
+          135
+        ],
+        "Cenomanian": [
+          137
+        ],
+        "Woodbine": [
+          138,
+          167,
+          229,
+          264
+        ],
+        "delta": [
+          140,
+          252
+        ],
+        "system.": [
+          141
+        ],
+        "Beyond": [
+          142
+        ],
+        "thickness": [
+          144
+        ],
+        "variations,": [
+          145
+        ],
+        "inherited": [
+          147
+        ],
+        "bathymetry": [
+          148
+        ],
+        "continued": [
+          155
+        ],
+        "play": [
+          157
+        ],
+        "major": [
+          159
+        ],
+        "routing": [
+          162
+        ],
+        "redirecting": [
+          164
+        ],
+        "overlying": [
+          166
+        ],
+        "into": [
+          169
+        ],
+        "GOM": [
+          171
+        ],
+        "deepwater": [
+          172
+        ],
+        "acting": [
+          175
+        ],
+        "locus": [
+          178
+        ],
+        "for": [
+          179,
+          274
+        ],
+        "instability": [
+          181
+        ],
+        "gravity‐flow": [
+          183
+        ],
+        "initiation.": [
+          184
+        ],
+        "Core‐based": [
+          185
+        ],
+        "observations": [
+          186,
+          235
+        ],
+        "further": [
+          187
+        ],
+        "suggest": [
+          188
+        ],
+        "subdued": [
+          191
+        ],
+        "but": [
+          192
+        ],
+        "persistent": [
+          193
+        ],
+        "irregularity": [
+          195
+        ],
+        "may": [
+          203
+        ],
+        "have": [
+          204
+        ],
+        "dampened": [
+          205
+        ],
+        "wave": [
+          206
+        ],
+        "action,": [
+          207
+        ],
+        "amplified": [
+          208
+        ],
+        "tidal": [
+          209
+        ],
+        "currents": [
+          210
+        ],
+        "hence": [
+          212
+        ],
+        "sustained": [
+          213
+        ],
+        "river": [
+          214
+        ],
+        "hyperpycnal": [
+          215
+        ],
+        "landward": [
+          219
+        ],
+        "paleo‐reef": [
+          222
+        ],
+        "during": [
+          224
+        ],
+        "progradation": [
+          226
+        ],
+        "deltas.": [
+          230
+        ],
+        "By": [
+          231
+        ],
+        "integrating": [
+          232
+        ],
+        "core‐calibrated": [
+          233
+        ],
+        "sedimentological": [
+          234,
+          246
+        ],
+        "with": [
+          236
+        ],
+        "data,": [
+          241
+        ],
+        "this": [
+          242
+        ],
+        "study": [
+          243
+        ],
+        "develops": [
+          244
+        ],
+        "synthesis": [
+          249
+        ],
+        "evolution": [
+          253
+        ],
+        "dispersal": [
+          256
+        ],
+        "drowned": [
+          259,
+          281
+        ],
+        "carbonate‐rimmed": [
+          260
+        ],
+        "margin,": [
+          261
+        ],
+        "positioning": [
+          262
+        ],
+        "potential": [
+          271
+        ],
+        "process‐based": [
+          272
+        ],
+        "analogue": [
+          273
+        ],
+        "other": [
+          275
+        ],
+        "advanced": [
+          279
+        ],
+        "over": [
+          280
+        ],
+        "rimmed": [
+          282
+        ],
+        "margins.": [
+          283
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7204230483",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-05T11:01:43.913822",
+      "created_date": "2026-08-27T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W4390201985",
       "doi": "https://doi.org/10.1016/j.marpetgeo.2023.106670",
       "title": "Sedimentology and carbon isotope stratigraphy from the Late Jurassic – Early Cretaceous of the Arabian plate: The Weissert event and the VOICE in the Tethys Realm?",
@@ -2656,9 +4323,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -13126,1665 +14793,6 @@
       "created_date": "2025-10-10T00:00:00"
     },
     {
-      "id": "https://openalex.org/W7204230483",
-      "doi": "https://doi.org/10.1111/sed.70150",
-      "title": "Drowned carbonate‐rimmed margin controlling shelf‐edge delta progradation and sedimentation dynamics: Upper Cretaceous Woodbine Formation, Texas, USA",
-      "display_name": "Drowned carbonate‐rimmed margin controlling shelf‐edge delta progradation and sedimentation dynamics: Upper Cretaceous Woodbine Formation, Texas, USA",
-      "alternate_titles": [],
-      "publication_year": 2026,
-      "publication_date": "2026-08-25",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W7204230483",
-        "doi": "https://doi.org/10.1111/sed.70150"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1111/sed.70150",
-        "doi": "https://doi.org/10.1111/sed.70150",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1111/sed.70150",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S42573498",
-          "display_name": "Sedimentology",
-          "issn_l": "0037-0746",
-          "issn": [
-            "0037-0746",
-            "1365-3091",
-            "1469-3496"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "anvur-scientific",
-            "cwts-core",
-            "dongbi-a",
-            "jufo-2",
-            "norway-2",
-            "poland-140",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320595",
-          "host_organization_name": "Wiley",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320595"
-          ],
-          "host_organization_lineage_names": [
-            "Wiley"
-          ],
-          "type": "journal"
-        },
-        "license": "cc-by-nc-nd",
-        "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Sedimentology",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W7204230483"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "hybrid",
-        "oa_url": "https://doi.org/10.1111/sed.70150",
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5080748045",
-            "display_name": "Abdulkarim Al-Hussaini",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-2730-4672",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-2730-4672"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I86519309",
-              "display_name": "The University of Texas at Austin",
-              "ror": "https://ror.org/00hj54h04",
-              "country_code": "US",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I86519309"
-              ]
-            }
-          ],
-          "countries": [
-            "SA",
-            "US"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Abdulkarim Al‐Hussaini",
-          "raw_affiliation_strings": [
-            "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA",
-            "Saudi Aramco  Dhahran 31311 Saudi Arabia"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0003-2730-4672",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA",
-              "institution_ids": [
-                "https://openalex.org/I86519309"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Saudi Aramco  Dhahran 31311 Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5055054874",
-            "display_name": "Cornel Olariu",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-2837-4664",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-2837-4664"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I86519309",
-              "display_name": "The University of Texas at Austin",
-              "ror": "https://ror.org/00hj54h04",
-              "country_code": "US",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I86519309"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Cornel Olariu",
-          "raw_affiliation_strings": [
-            "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0003-2837-4664",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA",
-              "institution_ids": [
-                "https://openalex.org/I86519309"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5054443651",
-            "display_name": "Charles Kerans",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-3544-9006",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-3544-9006"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4403928371",
-              "display_name": "Bureau of Economic Geology",
-              "ror": "https://ror.org/034bxn811",
-              "country_code": "US",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I4403928371",
-                "https://openalex.org/I86519309"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I86519309",
-              "display_name": "The University of Texas at Austin",
-              "ror": "https://ror.org/00hj54h04",
-              "country_code": "US",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I86519309"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Charles Kerans",
-          "raw_affiliation_strings": [
-            "Bureau of Economic Geology, Jackson School of Geosciences The University of Texas at Austin  10100 Burnet Rd., Bldg. 130 Austin Texas 78758‐4445 USA",
-            "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0002-3544-9006",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Bureau of Economic Geology, Jackson School of Geosciences The University of Texas at Austin  10100 Burnet Rd., Bldg. 130 Austin Texas 78758‐4445 USA",
-              "institution_ids": [
-                "https://openalex.org/I4403928371",
-                "https://openalex.org/I86519309"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA",
-              "institution_ids": [
-                "https://openalex.org/I86519309"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5010680677",
-            "display_name": "Ronald J. Steel",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-6846-7788",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-6846-7788"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I86519309",
-              "display_name": "The University of Texas at Austin",
-              "ror": "https://ror.org/00hj54h04",
-              "country_code": "US",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I86519309"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Ronald Steel",
-          "raw_affiliation_strings": [
-            "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0002-6846-7788",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Earth and Planetary Sciences, Jackson School of Geosciences The University of Texas at Austin  2305 Speedway, Stop C1160 Austin Texas 78712‐1692 USA",
-              "institution_ids": [
-                "https://openalex.org/I86519309"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 3,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5080748045"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I4210143841",
-        "https://openalex.org/I86519309"
-      ],
-      "apc_list": {
-        "value": 4250,
-        "currency": "USD",
-        "value_usd": 4250
-      },
-      "apc_paid": {
-        "value": 4250,
-        "currency": "USD",
-        "value_usd": 4250
-      },
-      "fwci": 0,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 0,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": null,
-      "biblio": {
-        "volume": "73",
-        "issue": "7",
-        "first_page": "2755",
-        "last_page": "2792"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10965",
-        "display_name": "Geological formations and processes",
-        "score": 1,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 1,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11740",
-          "display_name": "Geochemistry and Elemental Analysis",
-          "score": 0,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/shelf-edge-delta",
-          "display_name": "shelf-edge delta",
-          "score": 0.9610000252723694
-        },
-        {
-          "id": "https://openalex.org/keywords/woodbine-formation",
-          "display_name": "Woodbine Formation",
-          "score": 0.9179999828338623
-        },
-        {
-          "id": "https://openalex.org/keywords/cenomanian",
-          "display_name": "Cenomanian",
-          "score": 0.8349999785423279
-        },
-        {
-          "id": "https://openalex.org/keywords/upper-cretaceous",
-          "display_name": "Upper Cretaceous",
-          "score": 0.7749999761581421
-        },
-        {
-          "id": "https://openalex.org/keywords/east-texas-basin",
-          "display_name": "East Texas Basin",
-          "score": 0.7639999985694885
-        },
-        {
-          "id": "https://openalex.org/keywords/delta-progradation",
-          "display_name": "delta progradation",
-          "score": 0.8019999861717224
-        },
-        {
-          "id": "https://openalex.org/keywords/tidal-currents",
-          "display_name": "tidal currents",
-          "score": 0.6819999814033508
-        },
-        {
-          "id": "https://openalex.org/keywords/gravity-driven-flow",
-          "display_name": "gravity-driven flow",
-          "score": 0.6949999928474426
-        },
-        {
-          "id": "https://openalex.org/keywords/sediment-dispersal",
-          "display_name": "sediment dispersal",
-          "score": 0.7229999899864197
-        },
-        {
-          "id": "https://openalex.org/keywords/stratigraphic-architecture",
-          "display_name": "stratigraphic architecture",
-          "score": 0.6179999709129333
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.9495999813079834
-        },
-        {
-          "id": "https://openalex.org/C16565575",
-          "wikidata": "https://www.wikidata.org/wiki/Q3922753",
-          "display_name": "Progradation",
-          "level": 4,
-          "score": 0.9103000164031982
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.6340000033378601
-        },
-        {
-          "id": "https://openalex.org/C146588470",
-          "wikidata": "https://www.wikidata.org/wiki/Q742139",
-          "display_name": "Facies",
-          "level": 3,
-          "score": 0.5976999998092651
-        },
-        {
-          "id": "https://openalex.org/C174943157",
-          "wikidata": "https://www.wikidata.org/wiki/Q810826",
-          "display_name": "Bathymetry",
-          "level": 2,
-          "score": 0.5943999886512756
-        },
-        {
-          "id": "https://openalex.org/C12294951",
-          "wikidata": "https://www.wikidata.org/wiki/Q44626",
-          "display_name": "Cretaceous",
-          "level": 2,
-          "score": 0.5543000102043152
-        },
-        {
-          "id": "https://openalex.org/C77044568",
-          "wikidata": "https://www.wikidata.org/wiki/Q184358",
-          "display_name": "Reef",
-          "level": 2,
-          "score": 0.5212000012397766
-        },
-        {
-          "id": "https://openalex.org/C193298577",
-          "wikidata": "https://www.wikidata.org/wiki/Q1934351",
-          "display_name": "Isopach map",
-          "level": 4,
-          "score": 0.4821000099182129
-        },
-        {
-          "id": "https://openalex.org/C126753816",
-          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
-          "display_name": "Sedimentary depositional environment",
-          "level": 3,
-          "score": 0.4812999963760376
-        },
-        {
-          "id": "https://openalex.org/C104873425",
-          "wikidata": "https://www.wikidata.org/wiki/Q205768",
-          "display_name": "Sedimentology",
-          "level": 2,
-          "score": 0.4717000126838684
-        },
-        {
-          "id": "https://openalex.org/C70004062",
-          "wikidata": "https://www.wikidata.org/wiki/Q1756774",
-          "display_name": "Turbidity current",
-          "level": 4,
-          "score": 0.4489000141620636
-        },
-        {
-          "id": "https://openalex.org/C114793014",
-          "wikidata": "https://www.wikidata.org/wiki/Q52109",
-          "display_name": "Geomorphology",
-          "level": 1,
-          "score": 0.40639999508857727
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.39430001378059387
-        },
-        {
-          "id": "https://openalex.org/C5072461",
-          "wikidata": "https://www.wikidata.org/wiki/Q49506",
-          "display_name": "Delta",
-          "level": 2,
-          "score": 0.388700008392334
-        },
-        {
-          "id": "https://openalex.org/C138845058",
-          "wikidata": "https://www.wikidata.org/wiki/Q2915844",
-          "display_name": "Bathymetric chart",
-          "level": 3,
-          "score": 0.384799987077713
-        },
-        {
-          "id": "https://openalex.org/C93257316",
-          "wikidata": "https://www.wikidata.org/wiki/Q7514925",
-          "display_name": "Siliciclastic",
-          "level": 4,
-          "score": 0.3765000104904175
-        },
-        {
-          "id": "https://openalex.org/C201867031",
-          "wikidata": "https://www.wikidata.org/wiki/Q3290577",
-          "display_name": "Continental margin",
-          "level": 3,
-          "score": 0.375900000333786
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.37139999866485596
-        },
-        {
-          "id": "https://openalex.org/C201633675",
-          "wikidata": "https://www.wikidata.org/wiki/Q1918464",
-          "display_name": "Passive margin",
-          "level": 4,
-          "score": 0.3646000027656555
-        },
-        {
-          "id": "https://openalex.org/C2778609275",
-          "wikidata": "https://www.wikidata.org/wiki/Q691831",
-          "display_name": "Carbonate platform",
-          "level": 4,
-          "score": 0.35510000586509705
-        },
-        {
-          "id": "https://openalex.org/C117485682",
-          "wikidata": "https://www.wikidata.org/wiki/Q215920",
-          "display_name": "Seafloor spreading",
-          "level": 2,
-          "score": 0.3111000061035156
-        },
-        {
-          "id": "https://openalex.org/C65589250",
-          "wikidata": "https://www.wikidata.org/wiki/Q7445303",
-          "display_name": "Sediment transport",
-          "level": 3,
-          "score": 0.30869999527931213
-        },
-        {
-          "id": "https://openalex.org/C199285206",
-          "wikidata": "https://www.wikidata.org/wiki/Q749602",
-          "display_name": "Terrigenous sediment",
-          "level": 3,
-          "score": 0.3052999973297119
-        },
-        {
-          "id": "https://openalex.org/C121327165",
-          "wikidata": "https://www.wikidata.org/wiki/Q2811",
-          "display_name": "Submarine",
-          "level": 2,
-          "score": 0.30149999260902405
-        },
-        {
-          "id": "https://openalex.org/C92927620",
-          "wikidata": "https://www.wikidata.org/wiki/Q184053",
-          "display_name": "Marl",
-          "level": 3,
-          "score": 0.2874999940395355
-        },
-        {
-          "id": "https://openalex.org/C27543578",
-          "wikidata": "https://www.wikidata.org/wiki/Q185567",
-          "display_name": "Cenomanian",
-          "level": 3,
-          "score": 0.28200000524520874
-        },
-        {
-          "id": "https://openalex.org/C138170599",
-          "wikidata": "https://www.wikidata.org/wiki/Q612133",
-          "display_name": "Clastic rock",
-          "level": 3,
-          "score": 0.27869999408721924
-        },
-        {
-          "id": "https://openalex.org/C83877588",
-          "wikidata": "https://www.wikidata.org/wiki/Q28337",
-          "display_name": "Shoal",
-          "level": 2,
-          "score": 0.2702000141143799
-        },
-        {
-          "id": "https://openalex.org/C29941650",
-          "wikidata": "https://www.wikidata.org/wiki/Q635485",
-          "display_name": "Sedimentation",
-          "level": 3,
-          "score": 0.26969999074935913
-        },
-        {
-          "id": "https://openalex.org/C2816523",
-          "wikidata": "https://www.wikidata.org/wiki/Q180184",
-          "display_name": "Sediment",
-          "level": 2,
-          "score": 0.26840001344680786
-        },
-        {
-          "id": "https://openalex.org/C107385308",
-          "wikidata": "https://www.wikidata.org/wiki/Q43521",
-          "display_name": "Geologic time scale",
-          "level": 3,
-          "score": 0.2637999951839447
-        },
-        {
-          "id": "https://openalex.org/C74501621",
-          "wikidata": "https://www.wikidata.org/wiki/Q125465",
-          "display_name": "Sea level",
-          "level": 2,
-          "score": 0.259799987077713
-        },
-        {
-          "id": "https://openalex.org/C113215200",
-          "wikidata": "https://www.wikidata.org/wiki/Q1845437",
-          "display_name": "Petroleum reservoir",
-          "level": 2,
-          "score": 0.25920000672340393
-        },
-        {
-          "id": "https://openalex.org/C157954998",
-          "wikidata": "https://www.wikidata.org/wiki/Q1501943",
-          "display_name": "Turbidite",
-          "level": 3,
-          "score": 0.25540000200271606
-        },
-        {
-          "id": "https://openalex.org/C84983702",
-          "wikidata": "https://www.wikidata.org/wiki/Q2361456",
-          "display_name": "Subaerial",
-          "level": 2,
-          "score": 0.2542000114917755
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1111/sed.70150",
-          "doi": "https://doi.org/10.1111/sed.70150",
-          "is_oa": true,
-          "landing_page_url": "https://doi.org/10.1111/sed.70150",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S42573498",
-            "display_name": "Sedimentology",
-            "issn_l": "0037-0746",
-            "issn": [
-              "0037-0746",
-              "1365-3091",
-              "1469-3496"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "anvur-scientific",
-              "cwts-core",
-              "dongbi-a",
-              "jufo-2",
-              "norway-2",
-              "poland-140",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310320595",
-            "host_organization_name": "Wiley",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320595"
-            ],
-            "host_organization_lineage_names": [
-              "Wiley"
-            ],
-            "type": "journal"
-          },
-          "license": "cc-by-nc-nd",
-          "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Sedimentology",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": {
-        "id": "doi:10.1111/sed.70150",
-        "doi": "https://doi.org/10.1111/sed.70150",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1111/sed.70150",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S42573498",
-          "display_name": "Sedimentology",
-          "issn_l": "0037-0746",
-          "issn": [
-            "0037-0746",
-            "1365-3091",
-            "1469-3496"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "anvur-scientific",
-            "cwts-core",
-            "dongbi-a",
-            "jufo-2",
-            "norway-2",
-            "poland-140",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320595",
-          "host_organization_name": "Wiley",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320595"
-          ],
-          "host_organization_lineage_names": [
-            "Wiley"
-          ],
-          "type": "journal"
-        },
-        "license": "cc-by-nc-nd",
-        "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Sedimentology",
-        "raw_type": "journal-article"
-      },
-      "sustainable_development_goals": [
-        {
-          "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320310620",
-          "display_name": "University of Texas at Austin",
-          "ror": "https://ror.org/00hj54h04"
-        }
-      ],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 181,
-      "referenced_works": [
-        "https://openalex.org/W152667042",
-        "https://openalex.org/W165353188",
-        "https://openalex.org/W560571033",
-        "https://openalex.org/W583387922",
-        "https://openalex.org/W635102324",
-        "https://openalex.org/W952709063",
-        "https://openalex.org/W1495179065",
-        "https://openalex.org/W1499977049",
-        "https://openalex.org/W1512726750",
-        "https://openalex.org/W1534364884",
-        "https://openalex.org/W1540714975",
-        "https://openalex.org/W1543249196",
-        "https://openalex.org/W1543635099",
-        "https://openalex.org/W1544050387",
-        "https://openalex.org/W1545782877",
-        "https://openalex.org/W1563897524",
-        "https://openalex.org/W1589334338",
-        "https://openalex.org/W1606236701",
-        "https://openalex.org/W1616219670",
-        "https://openalex.org/W1697955550",
-        "https://openalex.org/W1715274300",
-        "https://openalex.org/W1722922023",
-        "https://openalex.org/W1748081891",
-        "https://openalex.org/W1801922951",
-        "https://openalex.org/W1873771214",
-        "https://openalex.org/W1909835793",
-        "https://openalex.org/W1938432132",
-        "https://openalex.org/W1945322499",
-        "https://openalex.org/W1962439564",
-        "https://openalex.org/W1963412119",
-        "https://openalex.org/W1967557077",
-        "https://openalex.org/W1974317411",
-        "https://openalex.org/W1975298088",
-        "https://openalex.org/W1983704770",
-        "https://openalex.org/W1995185494",
-        "https://openalex.org/W1999167541",
-        "https://openalex.org/W2008841345",
-        "https://openalex.org/W2012016270",
-        "https://openalex.org/W2013515780",
-        "https://openalex.org/W2015705847",
-        "https://openalex.org/W2020401678",
-        "https://openalex.org/W2021308874",
-        "https://openalex.org/W2025729671",
-        "https://openalex.org/W2026205017",
-        "https://openalex.org/W2026425563",
-        "https://openalex.org/W2027556134",
-        "https://openalex.org/W2029540335",
-        "https://openalex.org/W2032488099",
-        "https://openalex.org/W2034023444",
-        "https://openalex.org/W2035899050",
-        "https://openalex.org/W2041545121",
-        "https://openalex.org/W2043135464",
-        "https://openalex.org/W2043680455",
-        "https://openalex.org/W2045622541",
-        "https://openalex.org/W2049749401",
-        "https://openalex.org/W2050641239",
-        "https://openalex.org/W2052914477",
-        "https://openalex.org/W2053191935",
-        "https://openalex.org/W2055580850",
-        "https://openalex.org/W2061006377",
-        "https://openalex.org/W2061092212",
-        "https://openalex.org/W2062036609",
-        "https://openalex.org/W2069081247",
-        "https://openalex.org/W2069724073",
-        "https://openalex.org/W2074869794",
-        "https://openalex.org/W2076460306",
-        "https://openalex.org/W2078663414",
-        "https://openalex.org/W2080631024",
-        "https://openalex.org/W2081373096",
-        "https://openalex.org/W2087125749",
-        "https://openalex.org/W2088171225",
-        "https://openalex.org/W2088381531",
-        "https://openalex.org/W2091371574",
-        "https://openalex.org/W2093096996",
-        "https://openalex.org/W2094581504",
-        "https://openalex.org/W2103160195",
-        "https://openalex.org/W2105173435",
-        "https://openalex.org/W2107694080",
-        "https://openalex.org/W2107960291",
-        "https://openalex.org/W2108260877",
-        "https://openalex.org/W2108748613",
-        "https://openalex.org/W2108826571",
-        "https://openalex.org/W2109882557",
-        "https://openalex.org/W2112115793",
-        "https://openalex.org/W2114182320",
-        "https://openalex.org/W2115305977",
-        "https://openalex.org/W2116207180",
-        "https://openalex.org/W2116457089",
-        "https://openalex.org/W2117501227",
-        "https://openalex.org/W2119253142",
-        "https://openalex.org/W2120162798",
-        "https://openalex.org/W2120501196",
-        "https://openalex.org/W2121709557",
-        "https://openalex.org/W2122257592",
-        "https://openalex.org/W2125279311",
-        "https://openalex.org/W2125719097",
-        "https://openalex.org/W2127197151",
-        "https://openalex.org/W2127372790",
-        "https://openalex.org/W2128776046",
-        "https://openalex.org/W2129111648",
-        "https://openalex.org/W2133698218",
-        "https://openalex.org/W2135058165",
-        "https://openalex.org/W2135341036",
-        "https://openalex.org/W2137065576",
-        "https://openalex.org/W2138666479",
-        "https://openalex.org/W2139229820",
-        "https://openalex.org/W2140466158",
-        "https://openalex.org/W2146490062",
-        "https://openalex.org/W2148682501",
-        "https://openalex.org/W2149684808",
-        "https://openalex.org/W2153739256",
-        "https://openalex.org/W2154845383",
-        "https://openalex.org/W2158091870",
-        "https://openalex.org/W2158300544",
-        "https://openalex.org/W2158731534",
-        "https://openalex.org/W2160117286",
-        "https://openalex.org/W2160804234",
-        "https://openalex.org/W2162357213",
-        "https://openalex.org/W2165291453",
-        "https://openalex.org/W2166147180",
-        "https://openalex.org/W2168445714",
-        "https://openalex.org/W2171167339",
-        "https://openalex.org/W2176235024",
-        "https://openalex.org/W2211570012",
-        "https://openalex.org/W2246878247",
-        "https://openalex.org/W2249170896",
-        "https://openalex.org/W2263369699",
-        "https://openalex.org/W2263564766",
-        "https://openalex.org/W2266737399",
-        "https://openalex.org/W2276415307",
-        "https://openalex.org/W2290769746",
-        "https://openalex.org/W2300459009",
-        "https://openalex.org/W2315562516",
-        "https://openalex.org/W2337957734",
-        "https://openalex.org/W2341905429",
-        "https://openalex.org/W2342809482",
-        "https://openalex.org/W2473741549",
-        "https://openalex.org/W2484082277",
-        "https://openalex.org/W2484992047",
-        "https://openalex.org/W2492861622",
-        "https://openalex.org/W2502580782",
-        "https://openalex.org/W2505957119",
-        "https://openalex.org/W2567641592",
-        "https://openalex.org/W2615969074",
-        "https://openalex.org/W2624736403",
-        "https://openalex.org/W2746173567",
-        "https://openalex.org/W2778372570",
-        "https://openalex.org/W2788821500",
-        "https://openalex.org/W2793891645",
-        "https://openalex.org/W2807575648",
-        "https://openalex.org/W2889865660",
-        "https://openalex.org/W2913016865",
-        "https://openalex.org/W2945118348",
-        "https://openalex.org/W2972661237",
-        "https://openalex.org/W2993540452",
-        "https://openalex.org/W3003804349",
-        "https://openalex.org/W3012377573",
-        "https://openalex.org/W3019331186",
-        "https://openalex.org/W3036662502",
-        "https://openalex.org/W3083328540",
-        "https://openalex.org/W3089286319",
-        "https://openalex.org/W3103064985",
-        "https://openalex.org/W3106582581",
-        "https://openalex.org/W3107515838",
-        "https://openalex.org/W3112941121",
-        "https://openalex.org/W3128006731",
-        "https://openalex.org/W3160139912",
-        "https://openalex.org/W4210965562",
-        "https://openalex.org/W4211153382",
-        "https://openalex.org/W4221130486",
-        "https://openalex.org/W4225942738",
-        "https://openalex.org/W4231576331",
-        "https://openalex.org/W4235390421",
-        "https://openalex.org/W4244042899",
-        "https://openalex.org/W4283741218",
-        "https://openalex.org/W4292714544",
-        "https://openalex.org/W4390675128",
-        "https://openalex.org/W4401033391",
-        "https://openalex.org/W4402519990",
-        "https://openalex.org/W6946322071",
-        "https://openalex.org/W7062595222"
-      ],
-      "related_works": [
-        "https://openalex.org/W3107515838",
-        "https://openalex.org/W1980891301",
-        "https://openalex.org/W2156588757",
-        "https://openalex.org/W2034023444",
-        "https://openalex.org/W2945118348",
-        "https://openalex.org/W2290769746",
-        "https://openalex.org/W2036930236",
-        "https://openalex.org/W2041955148",
-        "https://openalex.org/W2353646857",
-        "https://openalex.org/W2144604717"
-      ],
-      "abstract_inverted_index": {
-        "Shelf‐edge": [
-          0
-        ],
-        "deltas": [
-          1,
-          66,
-          93,
-          168,
-          265,
-          277
-        ],
-        "are": [
-          2
-        ],
-        "commonly": [
-          3
-        ],
-        "interpreted": [
-          4
-        ],
-        "to": [
-          5,
-          156
-        ],
-        "record": [
-          6
-        ],
-        "basinward": [
-          7
-        ],
-        "facies": [
-          8,
-          88
-        ],
-        "migration": [
-          9
-        ],
-        "across": [
-          10,
-          68,
-          257
-        ],
-        "uninterrupted,": [
-          11
-        ],
-        "gently": [
-          12
-        ],
-        "dipping": [
-          13
-        ],
-        "shelf": [
-          14,
-          39
-        ],
-        "margins;": [
-          15
-        ],
-        "however,": [
-          16
-        ],
-        "examples": [
-          17
-        ],
-        "from": [
-          18,
-          106
-        ],
-        "mixed": [
-          19,
-          34
-        ],
-        "siliciclastic‐carbonate": [
-          20,
-          35
-        ],
-        "margins": [
-          21,
-          36
-        ],
-        "reveal": [
-          22
-        ],
-        "more": [
-          23
-        ],
-        "complex": [
-          24
-        ],
-        "depositional": [
-          25
-        ],
-        "dynamics.": [
-          26
-        ],
-        "Periods": [
-          27
-        ],
-        "and": [
-          28,
-          82,
-          87,
-          102,
-          111,
-          163,
-          173,
-          182,
-          196,
-          211,
-          238,
-          247,
-          254
-        ],
-        "areas": [
-          29,
-          218
-        ],
-        "of": [
-          30,
-          56,
-          64,
-          73,
-          90,
-          116,
-          125,
-          149,
-          198,
-          220,
-          227,
-          250,
-          266
-        ],
-        "carbonate": [
-          31,
-          58
-        ],
-        "sedimentation": [
-          32,
-          216
-        ],
-        "within": [
-          33
-        ],
-        "can": [
-          37
-        ],
-        "modify": [
-          38
-        ],
-        "morphology": [
-          40
-        ],
-        "by": [
-          41
-        ],
-        "producing": [
-          42
-        ],
-        "irregularities": [
-          43
-        ],
-        "that": [
-          44,
-          121,
-          189,
-          278
-        ],
-        "persist": [
-          45
-        ],
-        "as": [
-          46,
-          176,
-          269
-        ],
-        "positive": [
-          47
-        ],
-        "seafloor": [
-          48
-        ],
-        "bathymetric": [
-          49,
-          75,
-          123,
-          194
-        ],
-        "features,": [
-          50
-        ],
-        "even": [
-          51
-        ],
-        "long": [
-          52
-        ],
-        "after": [
-          53
-        ],
-        "the": [
-          54,
-          57,
-          61,
-          71,
-          84,
-          107,
-          122,
-          126,
-          136,
-          146,
-          150,
-          165,
-          170,
-          190,
-          199,
-          221,
-          225,
-          228,
-          263
-        ],
-        "cessation": [
-          55
-        ],
-        "factory.": [
-          59
-        ],
-        "Despite": [
-          60
-        ],
-        "widespread": [
-          62
-        ],
-        "documentation": [
-          63
-        ],
-        "shelf‐edge": [
-          65,
-          92,
-          139,
-          251,
-          276
-        ],
-        "advancing": [
-          67
-        ],
-        "carbonate‐modified": [
-          69
-        ],
-        "shelves,": [
-          70
-        ],
-        "role": [
-          72,
-          160
-        ],
-        "carbonate‐related": [
-          74
-        ],
-        "relief": [
-          76,
-          124,
-          197
-        ],
-        "in": [
-          77,
-          161,
-          174,
-          217
-        ],
-        "modulating": [
-          78
-        ],
-        "siliciclastic": [
-          79
-        ],
-        "sediment": [
-          80,
-          180,
-          255
-        ],
-        "transport": [
-          81
-        ],
-        "controlling": [
-          83,
-          143
-        ],
-        "stratigraphic": [
-          85,
-          248
-        ],
-        "architecture": [
-          86
-        ],
-        "partitioning": [
-          89
-        ],
-        "younger": [
-          91
-        ],
-        "remains": [
-          94
-        ],
-        "insufficiently": [
-          95
-        ],
-        "documented.": [
-          96
-        ],
-        "Subsurface": [
-          97
-        ],
-        "cores,": [
-          98
-        ],
-        "two‐dimensional": [
-          99
-        ],
-        "(2D)": [
-          100
-        ],
-        "seismic": [
-          101,
-          237
-        ],
-        "wireline": [
-          103,
-          239
-        ],
-        "log": [
-          104,
-          240
-        ],
-        "data": [
-          105
-        ],
-        "East": [
-          108,
-          267
-        ],
-        "Texas": [
-          109,
-          268
-        ],
-        "Basin": [
-          110
-        ],
-        "its": [
-          112
-        ],
-        "adjoining": [
-          113
-        ],
-        "northern": [
-          114
-        ],
-        "Gulf": [
-          115
-        ],
-        "Mexico": [
-          117
-        ],
-        "(GOM)": [
-          118
-        ],
-        "margin": [
-          119,
-          154,
-          202,
-          223
-        ],
-        "demonstrate": [
-          120
-        ],
-        "Albian": [
-          127
-        ],
-        "Stuart": [
-          128,
-          151,
-          200
-        ],
-        "City": [
-          129,
-          152,
-          201
-        ],
-        "reef": [
-          130,
-          153
-        ],
-        "exerted": [
-          131
-        ],
-        "a": [
-          132,
-          158,
-          177,
-          245,
-          258,
-          270
-        ],
-        "primary": [
-          133
-        ],
-        "control": [
-          134
-        ],
-        "on": [
-          135
-        ],
-        "Cenomanian": [
-          137
-        ],
-        "Woodbine": [
-          138,
-          167,
-          229,
-          264
-        ],
-        "delta": [
-          140,
-          252
-        ],
-        "system.": [
-          141
-        ],
-        "Beyond": [
-          142
-        ],
-        "thickness": [
-          144
-        ],
-        "variations,": [
-          145
-        ],
-        "inherited": [
-          147
-        ],
-        "bathymetry": [
-          148
-        ],
-        "continued": [
-          155
-        ],
-        "play": [
-          157
-        ],
-        "major": [
-          159
-        ],
-        "routing": [
-          162
-        ],
-        "redirecting": [
-          164
-        ],
-        "overlying": [
-          166
-        ],
-        "into": [
-          169
-        ],
-        "GOM": [
-          171
-        ],
-        "deepwater": [
-          172
-        ],
-        "acting": [
-          175
-        ],
-        "locus": [
-          178
-        ],
-        "for": [
-          179,
-          274
-        ],
-        "instability": [
-          181
-        ],
-        "gravity‐flow": [
-          183
-        ],
-        "initiation.": [
-          184
-        ],
-        "Core‐based": [
-          185
-        ],
-        "observations": [
-          186,
-          235
-        ],
-        "further": [
-          187
-        ],
-        "suggest": [
-          188
-        ],
-        "subdued": [
-          191
-        ],
-        "but": [
-          192
-        ],
-        "persistent": [
-          193
-        ],
-        "irregularity": [
-          195
-        ],
-        "may": [
-          203
-        ],
-        "have": [
-          204
-        ],
-        "dampened": [
-          205
-        ],
-        "wave": [
-          206
-        ],
-        "action,": [
-          207
-        ],
-        "amplified": [
-          208
-        ],
-        "tidal": [
-          209
-        ],
-        "currents": [
-          210
-        ],
-        "hence": [
-          212
-        ],
-        "sustained": [
-          213
-        ],
-        "river": [
-          214
-        ],
-        "hyperpycnal": [
-          215
-        ],
-        "landward": [
-          219
-        ],
-        "paleo‐reef": [
-          222
-        ],
-        "during": [
-          224
-        ],
-        "progradation": [
-          226
-        ],
-        "deltas.": [
-          230
-        ],
-        "By": [
-          231
-        ],
-        "integrating": [
-          232
-        ],
-        "core‐calibrated": [
-          233
-        ],
-        "sedimentological": [
-          234,
-          246
-        ],
-        "with": [
-          236
-        ],
-        "data,": [
-          241
-        ],
-        "this": [
-          242
-        ],
-        "study": [
-          243
-        ],
-        "develops": [
-          244
-        ],
-        "synthesis": [
-          249
-        ],
-        "evolution": [
-          253
-        ],
-        "dispersal": [
-          256
-        ],
-        "drowned": [
-          259,
-          281
-        ],
-        "carbonate‐rimmed": [
-          260
-        ],
-        "margin,": [
-          261
-        ],
-        "positioning": [
-          262
-        ],
-        "potential": [
-          271
-        ],
-        "process‐based": [
-          272
-        ],
-        "analogue": [
-          273
-        ],
-        "other": [
-          275
-        ],
-        "advanced": [
-          279
-        ],
-        "over": [
-          280
-        ],
-        "rimmed": [
-          282
-        ],
-        "margins.": [
-          283
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7204230483",
-      "counts_by_year": [],
-      "updated_date": "2026-12-04T08:57:22.847569",
-      "created_date": "2026-08-27T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W7218853228",
       "doi": "https://doi.org/10.1007/s10347-026-00746-4",
       "title": "Ichnofabric variability and palaeoenvironmental changes during the Toarcian on the Arabian Plate (Marrat Formation, Saudi Arabia): incidence of the Jenkyns Event",
@@ -15587,9 +15595,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],

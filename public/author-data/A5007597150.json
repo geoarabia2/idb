@@ -1011,9 +1011,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.53329998254776,
+          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6"
+          "score": 0.53329998254776
         }
       ],
       "study_designs": [],
@@ -1046,8 +1046,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -1379,7 +1379,7 @@
         "doi": "https://doi.org/10.1144/sp550-2024-7",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1144/sp550-2024-7",
-        "pdf_url": null,
+        "pdf_url": "https://www.lyellcollection.org/doi/pdf/10.1144/SP550-2024-7",
         "source": {
           "id": "https://openalex.org/S29311329",
           "display_name": "Geological Society London Special Publications",
@@ -1431,7 +1431,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "hybrid",
-        "oa_url": "https://doi.org/10.1144/sp550-2024-7",
+        "oa_url": "https://www.lyellcollection.org/doi/pdf/10.1144/SP550-2024-7",
         "any_repository_has_fulltext": false
       },
       "authorships": [
@@ -1473,19 +1473,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2232,
+      "fwci": 1.2187,
       "is_authors_truncated": false,
-      "has_fulltext": false,
+      "has_fulltext": true,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72904747,
+        "value": 0.7273076,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 91,
-        "max": 92
+        "min": 90,
+        "max": 91
       },
       "biblio": {
         "volume": "550",
@@ -1768,7 +1768,7 @@
           "doi": "https://doi.org/10.1144/sp550-2024-7",
           "is_oa": true,
           "landing_page_url": "https://doi.org/10.1144/sp550-2024-7",
-          "pdf_url": null,
+          "pdf_url": "https://www.lyellcollection.org/doi/pdf/10.1144/SP550-2024-7",
           "source": {
             "id": "https://openalex.org/S29311329",
             "display_name": "Geological Society London Special Publications",
@@ -1812,7 +1812,7 @@
         "doi": "https://doi.org/10.1144/sp550-2024-7",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1144/sp550-2024-7",
-        "pdf_url": null,
+        "pdf_url": "https://www.lyellcollection.org/doi/pdf/10.1144/SP550-2024-7",
         "source": {
           "id": "https://openalex.org/S29311329",
           "display_name": "Geological Society London Special Publications",
@@ -1852,24 +1852,27 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 1,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 1
         },
         {
-          "score": 0.5690000057220459,
+          "id": "https://metadata.un.org/sdg/7",
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": true,
+        "pdf": true
       },
-      "content_urls": null,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4396745839.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W4396745839.grobid-xml"
+      },
       "referenced_works_count": 63,
       "referenced_works": [
         "https://openalex.org/W5762793",
@@ -2409,7 +2412,7 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2024-05-09T00:00:00"
     },
     {
@@ -2820,13 +2823,13 @@
         "currency": "USD",
         "value_usd": 5330
       },
-      "fwci": 1.2546,
+      "fwci": 1.2376,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70613051,
+        "value": 0.70200522,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3161,8 +3164,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 71,
@@ -3984,6 +3987,1091 @@
       "created_date": "2025-05-28T00:00:00"
     },
     {
+      "id": "https://openalex.org/W4396578111",
+      "doi": "https://doi.org/10.1144/sp550-2023-220",
+      "title": "The search for petroleum in the Sultanate of Oman – the first 120 years",
+      "display_name": "The search for petroleum in the Sultanate of Oman – the first 120 years",
+      "alternate_titles": [],
+      "publication_year": 2024,
+      "publication_date": "2024-06-20",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4396578111",
+        "doi": "https://doi.org/10.1144/sp550-2023-220"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1144/sp550-2023-220",
+        "doi": "https://doi.org/10.1144/sp550-2023-220",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1144/sp550-2023-220",
+        "pdf_url": "https://www.lyellcollection.org/doi/pdf/10.1144/SP550-2023-220",
+        "source": {
+          "id": "https://openalex.org/S29311329",
+          "display_name": "Geological Society London Special Publications",
+          "issn_l": "0305-8719",
+          "issn": [
+            "0305-8719",
+            "2041-4927"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310311650",
+          "host_organization_name": "Geological Society of London",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311650"
+          ],
+          "host_organization_lineage_names": [
+            "Geological Society of London"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Geological Society, London, Special Publications",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4396578111"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://www.lyellcollection.org/doi/pdf/10.1144/SP550-2023-220",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5012623177",
+            "display_name": "Alan P. Heward",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7154-3123",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7154-3123"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Alan Peter Heward",
+          "raw_affiliation_strings": [
+            "23 Croftdown Court, Malvern, UK",
+            "23 Croftdown Court, Malvern, Worcestershire WR14 3HZ, UK"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-7154-3123",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "23 Croftdown Court, Malvern, UK",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "23 Croftdown Court, Malvern, Worcestershire WR14 3HZ, UK",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5096114208",
+            "display_name": "M. Quentin Morton",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "M. Quentin Morton",
+          "raw_affiliation_strings": [
+            "Green Mountain Press, Aylesford, UK",
+            "Green Mountain Press, P.O. Box 348, Aylesford, Kent, ME6 9AP, U.K"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Green Mountain Press, Aylesford, UK",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "Green Mountain Press, P.O. Box 348, Aylesford, Kent, ME6 9AP, U.K",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5007597150",
+            "display_name": "Mohammed H. Al Kindi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8456-158X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8456-158X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mohammed Al-Kindi",
+          "raw_affiliation_strings": [
+            "Earth Sciences Consultancy Centre, Muscat, Sultanate of Oman",
+            "Earth Sciences Consultancy Centre, P.O. Box 979, PC. 611, Muscat, Sultanate of Oman"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-8456-158X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Earth Sciences Consultancy Centre, Muscat, Sultanate of Oman",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "Earth Sciences Consultancy Centre, P.O. Box 979, PC. 611, Muscat, Sultanate of Oman",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5012623177"
+      ],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 1.1884,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 6,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.73852598,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 81,
+        "max": 83
+      },
+      "biblio": {
+        "volume": "550",
+        "issue": "1",
+        "first_page": "403",
+        "last_page": "447"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T13193",
+        "display_name": "Geological Studies and Exploration",
+        "score": 0.9775000214576721,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1907",
+          "display_name": "Geology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0.9775000214576721,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.017100000753998756,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13177",
+          "display_name": "Geological and Geophysical Studies",
+          "score": 0.0010999999940395355,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/history-of-petroleum-exploration",
+          "display_name": "petroleum exploration history",
+          "score": 0.8930000066757202
+        },
+        {
+          "id": "https://openalex.org/keywords/dhofar",
+          "display_name": "Dhofar",
+          "score": 0.8360000252723694
+        },
+        {
+          "id": "https://openalex.org/keywords/offshore-oil-exploration",
+          "display_name": "offshore oil exploration",
+          "score": 0.6650000214576721
+        },
+        {
+          "id": "https://openalex.org/keywords/geological-exploration",
+          "display_name": "geological exploration",
+          "score": 0.4300000071525574
+        },
+        {
+          "id": "https://openalex.org/keywords/exploration-geophysics",
+          "display_name": "exploration geophysics",
+          "score": 0.703000009059906
+        },
+        {
+          "id": "https://openalex.org/keywords/economic-diversification",
+          "display_name": "economic diversification",
+          "score": 0.6389999985694885
+        },
+        {
+          "id": "https://openalex.org/keywords/decarbonization",
+          "display_name": "decarbonization",
+          "score": 0.9279999732971191
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C2779628136",
+          "wikidata": "https://www.wikidata.org/wiki/Q621206",
+          "display_name": "Disappointment",
+          "level": 2,
+          "score": 0.7868213653564453
+        },
+        {
+          "id": "https://openalex.org/C548895740",
+          "wikidata": "https://www.wikidata.org/wiki/Q22656",
+          "display_name": "Petroleum",
+          "level": 2,
+          "score": 0.5807454586029053
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.5631745457649231
+        },
+        {
+          "id": "https://openalex.org/C68189081",
+          "wikidata": "https://www.wikidata.org/wiki/Q12748",
+          "display_name": "Fossil fuel",
+          "level": 2,
+          "score": 0.5187497138977051
+        },
+        {
+          "id": "https://openalex.org/C162284963",
+          "wikidata": "https://www.wikidata.org/wiki/Q17106102",
+          "display_name": "Submarine pipeline",
+          "level": 2,
+          "score": 0.4786173701286316
+        },
+        {
+          "id": "https://openalex.org/C526740375",
+          "wikidata": "https://www.wikidata.org/wiki/Q862571",
+          "display_name": "Petroleum industry",
+          "level": 2,
+          "score": 0.4570815861225128
+        },
+        {
+          "id": "https://openalex.org/C25197100",
+          "wikidata": "https://www.wikidata.org/wiki/Q890886",
+          "display_name": "Drilling",
+          "level": 2,
+          "score": 0.42288535833358765
+        },
+        {
+          "id": "https://openalex.org/C1965285",
+          "wikidata": "https://www.wikidata.org/wiki/Q8008",
+          "display_name": "Earth science",
+          "level": 1,
+          "score": 0.3489581346511841
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.25016552209854126
+        },
+        {
+          "id": "https://openalex.org/C127413603",
+          "wikidata": "https://www.wikidata.org/wiki/Q11023",
+          "display_name": "Engineering",
+          "level": 0,
+          "score": 0.2139151692390442
+        },
+        {
+          "id": "https://openalex.org/C111368507",
+          "wikidata": "https://www.wikidata.org/wiki/Q43518",
+          "display_name": "Oceanography",
+          "level": 1,
+          "score": 0.16717511415481567
+        },
+        {
+          "id": "https://openalex.org/C548081761",
+          "wikidata": "https://www.wikidata.org/wiki/Q180388",
+          "display_name": "Waste management",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C15744967",
+          "wikidata": "https://www.wikidata.org/wiki/Q9418",
+          "display_name": "Psychology",
+          "level": 0,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C78519656",
+          "wikidata": "https://www.wikidata.org/wiki/Q101333",
+          "display_name": "Mechanical engineering",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C77805123",
+          "wikidata": "https://www.wikidata.org/wiki/Q161272",
+          "display_name": "Social psychology",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1144/sp550-2023-220",
+          "doi": "https://doi.org/10.1144/sp550-2023-220",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1144/sp550-2023-220",
+          "pdf_url": "https://www.lyellcollection.org/doi/pdf/10.1144/SP550-2023-220",
+          "source": {
+            "id": "https://openalex.org/S29311329",
+            "display_name": "Geological Society London Special Publications",
+            "issn_l": "0305-8719",
+            "issn": [
+              "0305-8719",
+              "2041-4927"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "jufo-1",
+              "norway-1",
+              "poland-70",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310311650",
+            "host_organization_name": "Geological Society of London",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310311650"
+            ],
+            "host_organization_lineage_names": [
+              "Geological Society of London"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Geological Society, London, Special Publications",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.1144/sp550-2023-220",
+        "doi": "https://doi.org/10.1144/sp550-2023-220",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1144/sp550-2023-220",
+        "pdf_url": "https://www.lyellcollection.org/doi/pdf/10.1144/SP550-2023-220",
+        "source": {
+          "id": "https://openalex.org/S29311329",
+          "display_name": "Geological Society London Special Publications",
+          "issn_l": "0305-8719",
+          "issn": [
+            "0305-8719",
+            "2041-4927"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310311650",
+          "host_organization_name": "Geological Society of London",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311650"
+          ],
+          "host_organization_lineage_names": [
+            "Geological Society of London"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Geological Society, London, Special Publications",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": true,
+        "pdf": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4396578111.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W4396578111.grobid-xml"
+      },
+      "referenced_works_count": 70,
+      "referenced_works": [
+        "https://openalex.org/W129587241",
+        "https://openalex.org/W131303653",
+        "https://openalex.org/W575412826",
+        "https://openalex.org/W612494449",
+        "https://openalex.org/W643068591",
+        "https://openalex.org/W1507916402",
+        "https://openalex.org/W1531587811",
+        "https://openalex.org/W1542046198",
+        "https://openalex.org/W1572495630",
+        "https://openalex.org/W1963803326",
+        "https://openalex.org/W1975754535",
+        "https://openalex.org/W1980096862",
+        "https://openalex.org/W1985748982",
+        "https://openalex.org/W1992985873",
+        "https://openalex.org/W1994181705",
+        "https://openalex.org/W1994788357",
+        "https://openalex.org/W1996304308",
+        "https://openalex.org/W1997806358",
+        "https://openalex.org/W2014140493",
+        "https://openalex.org/W2023273466",
+        "https://openalex.org/W2026416412",
+        "https://openalex.org/W2035862951",
+        "https://openalex.org/W2068451724",
+        "https://openalex.org/W2073297172",
+        "https://openalex.org/W2080088198",
+        "https://openalex.org/W2081949219",
+        "https://openalex.org/W2085188216",
+        "https://openalex.org/W2087043430",
+        "https://openalex.org/W2089762325",
+        "https://openalex.org/W2092406316",
+        "https://openalex.org/W2094017768",
+        "https://openalex.org/W2114016266",
+        "https://openalex.org/W2145995786",
+        "https://openalex.org/W2146480283",
+        "https://openalex.org/W2146586425",
+        "https://openalex.org/W2151933828",
+        "https://openalex.org/W2151947712",
+        "https://openalex.org/W2160421053",
+        "https://openalex.org/W2165090300",
+        "https://openalex.org/W2165493724",
+        "https://openalex.org/W2166730905",
+        "https://openalex.org/W2284894460",
+        "https://openalex.org/W2313411240",
+        "https://openalex.org/W2320029521",
+        "https://openalex.org/W2320807207",
+        "https://openalex.org/W2321741277",
+        "https://openalex.org/W2501674867",
+        "https://openalex.org/W2732874933",
+        "https://openalex.org/W2790739284",
+        "https://openalex.org/W2795304344",
+        "https://openalex.org/W2938243655",
+        "https://openalex.org/W2944058958",
+        "https://openalex.org/W2960608112",
+        "https://openalex.org/W2967069995",
+        "https://openalex.org/W2992005560",
+        "https://openalex.org/W2992820450",
+        "https://openalex.org/W3000198898",
+        "https://openalex.org/W3004259856",
+        "https://openalex.org/W3106505032",
+        "https://openalex.org/W3151831994",
+        "https://openalex.org/W3186318625",
+        "https://openalex.org/W4210479303",
+        "https://openalex.org/W4210694078",
+        "https://openalex.org/W4234969817",
+        "https://openalex.org/W4237186795",
+        "https://openalex.org/W4241978057",
+        "https://openalex.org/W4248854731",
+        "https://openalex.org/W6893461676",
+        "https://openalex.org/W7038122752",
+        "https://openalex.org/W7070125064"
+      ],
+      "related_works": [
+        "https://openalex.org/W2137508228",
+        "https://openalex.org/W2501674867",
+        "https://openalex.org/W2325301901",
+        "https://openalex.org/W2004621326",
+        "https://openalex.org/W1572495630",
+        "https://openalex.org/W2037764316",
+        "https://openalex.org/W1982245349",
+        "https://openalex.org/W2333757726",
+        "https://openalex.org/W3004259856",
+        "https://openalex.org/W2018027899"
+      ],
+      "abstract_inverted_index": {
+        "20": [
+          100
+        ],
+        "1984": [
+          146
+        ],
+        "This": [
+          0
+        ],
+        "is": [
+          1
+        ],
+        "a": [
+          2,
+          14,
+          83,
+          134
+        ],
+        "story": [
+          3
+        ],
+        "of": [
+          4,
+          8,
+          26,
+          37,
+          44,
+          47,
+          53,
+          74,
+          136,
+          162,
+          178
+        ],
+        "failure": [
+          5
+        ],
+        "and": [
+          6,
+          10,
+          20,
+          40,
+          42,
+          56,
+          71,
+          89,
+          111,
+          123,
+          164,
+          186
+        ],
+        "success,": [
+          7
+        ],
+        "disappointment": [
+          9
+        ],
+        "elation.": [
+          11
+        ],
+        "World": [
+          12
+        ],
+        "wars,": [
+          13
+        ],
+        "market": [
+          15
+        ],
+        "glutted": [
+          16
+        ],
+        "with": [
+          17
+        ],
+        "cheap": [
+          18
+        ],
+        "oil": [
+          19,
+          76,
+          80,
+          137
+        ],
+        "geologists": [
+          21
+        ],
+        "unable": [
+          22
+        ],
+        "to": [
+          23,
+          66,
+          174,
+          184
+        ],
+        "access": [
+          24
+        ],
+        "areas": [
+          25
+        ],
+        "interest": [
+          27,
+          118
+        ],
+        "hampered": [
+          28
+        ],
+        "the": [
+          29,
+          34,
+          38,
+          45,
+          48,
+          63,
+          67,
+          72,
+          98,
+          152,
+          176,
+          179,
+          194
+        ],
+        "search.": [
+          30
+        ],
+        "Early": [
+          31,
+          107
+        ],
+        "expeditions": [
+          32
+        ],
+        "provided": [
+          33
+        ],
+        "first": [
+          35,
+          68
+        ],
+        "maps": [
+          36
+        ],
+        "mountains": [
+          39
+        ],
+        "Dhofar,": [
+          41
+        ],
+        "glimpses": [
+          43
+        ],
+        "geology": [
+          46
+        ],
+        "interior,": [
+          49
+        ],
+        "but": [
+          50
+        ],
+        "no": [
+          51
+        ],
+        "evidence": [
+          52
+        ],
+        "oil.": [
+          54
+        ],
+        "Geological": [
+          55
+        ],
+        "geophysical": [
+          57
+        ],
+        "surveys": [
+          58
+        ],
+        "began": [
+          59
+        ],
+        "in": [
+          60,
+          62,
+          120,
+          169
+        ],
+        "earnest": [
+          61
+        ],
+        "1950s,": [
+          64
+        ],
+        "leading": [
+          65
+        ],
+        "exploratory": [
+          69
+        ],
+        "drilling": [
+          70
+        ],
+        "discovery": [
+          73
+        ],
+        "heavy": [
+          75
+        ],
+        "at": [
+          77,
+          87
+        ],
+        "Marmul.": [
+          78
+        ],
+        "Commercial": [
+          79
+        ],
+        "was": [
+          81,
+          126,
+          131
+        ],
+        "discovered": [
+          82,
+          168
+        ],
+        "few": [
+          84
+        ],
+        "years": [
+          85,
+          101
+        ],
+        "later": [
+          86
+        ],
+        "Fahud": [
+          88
+        ],
+        "Natih.": [
+          90
+        ],
+        "All": [
+          91
+        ],
+        "Oman's": [
+          92
+        ],
+        "largest": [
+          93
+        ],
+        "oilfields": [
+          94
+        ],
+        "were": [
+          95,
+          109,
+          155,
+          166
+        ],
+        "found": [
+          96
+        ],
+        "over": [
+          97
+        ],
+        "next": [
+          99
+        ],
+        "based": [
+          102
+        ],
+        "on": [
+          103
+        ],
+        "2D": [
+          104
+        ],
+        "seismic": [
+          105
+        ],
+        "data.": [
+          106
+        ],
+        "concessions": [
+          108
+        ],
+        "large": [
+          110
+        ],
+        "ill-defined.": [
+          112
+        ],
+        "More": [
+          113
+        ],
+        "companies": [
+          114
+        ],
+        "became": [
+          115,
+          149
+        ],
+        "involved": [
+          116
+        ],
+        "as": [
+          117,
+          124,
+          133,
+          181
+        ],
+        "grew": [
+          119
+        ],
+        "exploration": [
+          121,
+          139
+        ],
+        "offshore": [
+          122
+        ],
+        "acreage": [
+          125
+        ],
+        "relinquished": [
+          127
+        ],
+        "onshore.": [
+          128
+        ],
+        "Although": [
+          129
+        ],
+        "gas": [
+          130,
+          141,
+          163
+        ],
+        "encountered": [
+          132
+        ],
+        "byproduct": [
+          135
+        ],
+        "activities,": [
+          138
+        ],
+        "for": [
+          140,
+          157
+        ],
+        "did": [
+          142
+        ],
+        "not": [
+          143
+        ],
+        "begin": [
+          144
+        ],
+        "until": [
+          145
+        ],
+        "when": [
+          147
+        ],
+        "it": [
+          148,
+          182
+        ],
+        "apparent": [
+          150
+        ],
+        "that": [
+          151
+        ],
+        "known": [
+          153
+        ],
+        "accumulations": [
+          154,
+          161
+        ],
+        "insufficient": [
+          156
+        ],
+        "future": [
+          158
+        ],
+        "needs.": [
+          159
+        ],
+        "Large": [
+          160
+        ],
+        "condensate": [
+          165
+        ],
+        "subsequently": [
+          167
+        ],
+        "central": [
+          170
+        ],
+        "Oman.": [
+          171
+        ],
+        "Petroleum": [
+          172
+        ],
+        "continues": [
+          173
+        ],
+        "underpin": [
+          175
+        ],
+        "economy": [
+          177
+        ],
+        "Sultanate": [
+          180
+        ],
+        "strives": [
+          183
+        ],
+        "diversify": [
+          185
+        ],
+        "decarbonize.": [
+          187
+        ],
+        "Useful": [
+          188
+        ],
+        "lessons": [
+          189
+        ],
+        "can": [
+          190
+        ],
+        "be": [
+          191
+        ],
+        "learned": [
+          192
+        ],
+        "from": [
+          193
+        ],
+        "search": [
+          195
+        ],
+        "so": [
+          196
+        ],
+        "far.": [
+          197
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4396578111",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 5
+        }
+      ],
+      "updated_date": "2026-12-05T11:01:43.913822",
+      "created_date": "2024-05-03T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W3107735373",
       "doi": "https://doi.org/10.3390/geosciences10120490",
       "title": "Understanding the Relationship between Large-Scale Fold Structures and Small-Scale Fracture Patterns: A Case Study from the Oman Mountains",
@@ -4107,25 +5195,25 @@
         "currency": "CHF",
         "value_usd": 1267
       },
-      "fwci": 1.3715,
+      "fwci": 1.3694,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.76885756,
+        "value": 0.76855415,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 82,
-        "max": 83
+        "min": 81,
+        "max": 82
       },
       "biblio": {
         "volume": "10",
         "issue": "12",
         "first_page": "490",
-        "last_page": "490"
+        "last_page": null
       },
       "is_retracted": false,
       "is_pulled": false,
@@ -4488,8 +5576,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3107735373.pdf",
@@ -5347,1090 +6435,8 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2020-12-07T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W4396578111",
-      "doi": "https://doi.org/10.1144/sp550-2023-220",
-      "title": "The search for petroleum in the Sultanate of Oman – the first 120 years",
-      "display_name": "The search for petroleum in the Sultanate of Oman – the first 120 years",
-      "alternate_titles": [],
-      "publication_year": 2024,
-      "publication_date": "2024-06-20",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4396578111",
-        "doi": "https://doi.org/10.1144/sp550-2023-220"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1144/sp550-2023-220",
-        "doi": "https://doi.org/10.1144/sp550-2023-220",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1144/sp550-2023-220",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S29311329",
-          "display_name": "Geological Society London Special Publications",
-          "issn_l": "0305-8719",
-          "issn": [
-            "0305-8719",
-            "2041-4927"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "jufo-1",
-            "norway-1",
-            "poland-70",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310311650",
-          "host_organization_name": "Geological Society of London",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310311650"
-          ],
-          "host_organization_lineage_names": [
-            "Geological Society of London"
-          ],
-          "type": "journal"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Geological Society, London, Special Publications",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4396578111"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "hybrid",
-        "oa_url": "https://doi.org/10.1144/sp550-2023-220",
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5012623177",
-            "display_name": "Alan P. Heward",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-7154-3123",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-7154-3123"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Alan Peter Heward",
-          "raw_affiliation_strings": [
-            "23 Croftdown Court, Malvern, UK",
-            "23 Croftdown Court, Malvern, Worcestershire WR14 3HZ, UK"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0001-7154-3123",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "23 Croftdown Court, Malvern, UK",
-              "institution_ids": []
-            },
-            {
-              "raw_affiliation_string": "23 Croftdown Court, Malvern, Worcestershire WR14 3HZ, UK",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5096114208",
-            "display_name": "M. Quentin Morton",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "M. Quentin Morton",
-          "raw_affiliation_strings": [
-            "Green Mountain Press, Aylesford, UK",
-            "Green Mountain Press, P.O. Box 348, Aylesford, Kent, ME6 9AP, U.K"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Green Mountain Press, Aylesford, UK",
-              "institution_ids": []
-            },
-            {
-              "raw_affiliation_string": "Green Mountain Press, P.O. Box 348, Aylesford, Kent, ME6 9AP, U.K",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5007597150",
-            "display_name": "Mohammed H. Al Kindi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-8456-158X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-8456-158X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mohammed Al-Kindi",
-          "raw_affiliation_strings": [
-            "Earth Sciences Consultancy Centre, Muscat, Sultanate of Oman",
-            "Earth Sciences Consultancy Centre, P.O. Box 979, PC. 611, Muscat, Sultanate of Oman"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0002-8456-158X",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Earth Sciences Consultancy Centre, Muscat, Sultanate of Oman",
-              "institution_ids": []
-            },
-            {
-              "raw_affiliation_string": "Earth Sciences Consultancy Centre, P.O. Box 979, PC. 611, Muscat, Sultanate of Oman",
-              "institution_ids": []
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5012623177"
-      ],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 1.1978,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 6,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.74040512,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 81,
-        "max": 83
-      },
-      "biblio": {
-        "volume": "550",
-        "issue": "1",
-        "first_page": "403",
-        "last_page": "447"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T13193",
-        "display_name": "Geological Studies and Exploration",
-        "score": 0.9775000214576721,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1907",
-          "display_name": "Geology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0.9775000214576721,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.017100000753998756,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13177",
-          "display_name": "Geological and Geophysical Studies",
-          "score": 0.0010999999940395355,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/history-of-petroleum-exploration",
-          "display_name": "petroleum exploration history",
-          "score": 0.8930000066757202
-        },
-        {
-          "id": "https://openalex.org/keywords/dhofar",
-          "display_name": "Dhofar",
-          "score": 0.8360000252723694
-        },
-        {
-          "id": "https://openalex.org/keywords/offshore-oil-exploration",
-          "display_name": "offshore oil exploration",
-          "score": 0.6650000214576721
-        },
-        {
-          "id": "https://openalex.org/keywords/geological-exploration",
-          "display_name": "geological exploration",
-          "score": 0.4300000071525574
-        },
-        {
-          "id": "https://openalex.org/keywords/exploration-geophysics",
-          "display_name": "exploration geophysics",
-          "score": 0.703000009059906
-        },
-        {
-          "id": "https://openalex.org/keywords/economic-diversification",
-          "display_name": "economic diversification",
-          "score": 0.6389999985694885
-        },
-        {
-          "id": "https://openalex.org/keywords/decarbonization",
-          "display_name": "decarbonization",
-          "score": 0.9279999732971191
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C2779628136",
-          "wikidata": "https://www.wikidata.org/wiki/Q621206",
-          "display_name": "Disappointment",
-          "level": 2,
-          "score": 0.7868213653564453
-        },
-        {
-          "id": "https://openalex.org/C548895740",
-          "wikidata": "https://www.wikidata.org/wiki/Q22656",
-          "display_name": "Petroleum",
-          "level": 2,
-          "score": 0.5807454586029053
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.5631745457649231
-        },
-        {
-          "id": "https://openalex.org/C68189081",
-          "wikidata": "https://www.wikidata.org/wiki/Q12748",
-          "display_name": "Fossil fuel",
-          "level": 2,
-          "score": 0.5187497138977051
-        },
-        {
-          "id": "https://openalex.org/C162284963",
-          "wikidata": "https://www.wikidata.org/wiki/Q17106102",
-          "display_name": "Submarine pipeline",
-          "level": 2,
-          "score": 0.4786173701286316
-        },
-        {
-          "id": "https://openalex.org/C526740375",
-          "wikidata": "https://www.wikidata.org/wiki/Q862571",
-          "display_name": "Petroleum industry",
-          "level": 2,
-          "score": 0.4570815861225128
-        },
-        {
-          "id": "https://openalex.org/C25197100",
-          "wikidata": "https://www.wikidata.org/wiki/Q890886",
-          "display_name": "Drilling",
-          "level": 2,
-          "score": 0.42288535833358765
-        },
-        {
-          "id": "https://openalex.org/C1965285",
-          "wikidata": "https://www.wikidata.org/wiki/Q8008",
-          "display_name": "Earth science",
-          "level": 1,
-          "score": 0.3489581346511841
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.25016552209854126
-        },
-        {
-          "id": "https://openalex.org/C127413603",
-          "wikidata": "https://www.wikidata.org/wiki/Q11023",
-          "display_name": "Engineering",
-          "level": 0,
-          "score": 0.2139151692390442
-        },
-        {
-          "id": "https://openalex.org/C111368507",
-          "wikidata": "https://www.wikidata.org/wiki/Q43518",
-          "display_name": "Oceanography",
-          "level": 1,
-          "score": 0.16717511415481567
-        },
-        {
-          "id": "https://openalex.org/C548081761",
-          "wikidata": "https://www.wikidata.org/wiki/Q180388",
-          "display_name": "Waste management",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C15744967",
-          "wikidata": "https://www.wikidata.org/wiki/Q9418",
-          "display_name": "Psychology",
-          "level": 0,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C78519656",
-          "wikidata": "https://www.wikidata.org/wiki/Q101333",
-          "display_name": "Mechanical engineering",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C77805123",
-          "wikidata": "https://www.wikidata.org/wiki/Q161272",
-          "display_name": "Social psychology",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1144/sp550-2023-220",
-          "doi": "https://doi.org/10.1144/sp550-2023-220",
-          "is_oa": true,
-          "landing_page_url": "https://doi.org/10.1144/sp550-2023-220",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S29311329",
-            "display_name": "Geological Society London Special Publications",
-            "issn_l": "0305-8719",
-            "issn": [
-              "0305-8719",
-              "2041-4927"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "jufo-1",
-              "norway-1",
-              "poland-70",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310311650",
-            "host_organization_name": "Geological Society of London",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310311650"
-            ],
-            "host_organization_lineage_names": [
-              "Geological Society of London"
-            ],
-            "type": "journal"
-          },
-          "license": "cc-by",
-          "license_id": "https://openalex.org/licenses/cc-by",
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Geological Society, London, Special Publications",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": {
-        "id": "doi:10.1144/sp550-2023-220",
-        "doi": "https://doi.org/10.1144/sp550-2023-220",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1144/sp550-2023-220",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S29311329",
-          "display_name": "Geological Society London Special Publications",
-          "issn_l": "0305-8719",
-          "issn": [
-            "0305-8719",
-            "2041-4927"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "jufo-1",
-            "norway-1",
-            "poland-70",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310311650",
-          "host_organization_name": "Geological Society of London",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310311650"
-          ],
-          "host_organization_lineage_names": [
-            "Geological Society of London"
-          ],
-          "type": "journal"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Geological Society, London, Special Publications",
-        "raw_type": "journal-article"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 70,
-      "referenced_works": [
-        "https://openalex.org/W129587241",
-        "https://openalex.org/W131303653",
-        "https://openalex.org/W575412826",
-        "https://openalex.org/W612494449",
-        "https://openalex.org/W643068591",
-        "https://openalex.org/W1507916402",
-        "https://openalex.org/W1531587811",
-        "https://openalex.org/W1542046198",
-        "https://openalex.org/W1572495630",
-        "https://openalex.org/W1963803326",
-        "https://openalex.org/W1975754535",
-        "https://openalex.org/W1980096862",
-        "https://openalex.org/W1985748982",
-        "https://openalex.org/W1992985873",
-        "https://openalex.org/W1994181705",
-        "https://openalex.org/W1994788357",
-        "https://openalex.org/W1996304308",
-        "https://openalex.org/W1997806358",
-        "https://openalex.org/W2014140493",
-        "https://openalex.org/W2023273466",
-        "https://openalex.org/W2026416412",
-        "https://openalex.org/W2035862951",
-        "https://openalex.org/W2068451724",
-        "https://openalex.org/W2073297172",
-        "https://openalex.org/W2080088198",
-        "https://openalex.org/W2081949219",
-        "https://openalex.org/W2085188216",
-        "https://openalex.org/W2087043430",
-        "https://openalex.org/W2089762325",
-        "https://openalex.org/W2092406316",
-        "https://openalex.org/W2094017768",
-        "https://openalex.org/W2114016266",
-        "https://openalex.org/W2145995786",
-        "https://openalex.org/W2146480283",
-        "https://openalex.org/W2146586425",
-        "https://openalex.org/W2151933828",
-        "https://openalex.org/W2151947712",
-        "https://openalex.org/W2160421053",
-        "https://openalex.org/W2165090300",
-        "https://openalex.org/W2165493724",
-        "https://openalex.org/W2166730905",
-        "https://openalex.org/W2284894460",
-        "https://openalex.org/W2313411240",
-        "https://openalex.org/W2320029521",
-        "https://openalex.org/W2320807207",
-        "https://openalex.org/W2321741277",
-        "https://openalex.org/W2501674867",
-        "https://openalex.org/W2732874933",
-        "https://openalex.org/W2790739284",
-        "https://openalex.org/W2795304344",
-        "https://openalex.org/W2938243655",
-        "https://openalex.org/W2944058958",
-        "https://openalex.org/W2960608112",
-        "https://openalex.org/W2967069995",
-        "https://openalex.org/W2992005560",
-        "https://openalex.org/W2992820450",
-        "https://openalex.org/W3000198898",
-        "https://openalex.org/W3004259856",
-        "https://openalex.org/W3106505032",
-        "https://openalex.org/W3151831994",
-        "https://openalex.org/W3186318625",
-        "https://openalex.org/W4210479303",
-        "https://openalex.org/W4210694078",
-        "https://openalex.org/W4234969817",
-        "https://openalex.org/W4237186795",
-        "https://openalex.org/W4241978057",
-        "https://openalex.org/W4248854731",
-        "https://openalex.org/W6893461676",
-        "https://openalex.org/W7038122752",
-        "https://openalex.org/W7070125064"
-      ],
-      "related_works": [
-        "https://openalex.org/W2137508228",
-        "https://openalex.org/W2501674867",
-        "https://openalex.org/W2325301901",
-        "https://openalex.org/W2004621326",
-        "https://openalex.org/W1572495630",
-        "https://openalex.org/W2037764316",
-        "https://openalex.org/W1982245349",
-        "https://openalex.org/W2333757726",
-        "https://openalex.org/W3004259856",
-        "https://openalex.org/W2018027899"
-      ],
-      "abstract_inverted_index": {
-        "20": [
-          100
-        ],
-        "1984": [
-          146
-        ],
-        "This": [
-          0
-        ],
-        "is": [
-          1
-        ],
-        "a": [
-          2,
-          14,
-          83,
-          134
-        ],
-        "story": [
-          3
-        ],
-        "of": [
-          4,
-          8,
-          26,
-          37,
-          44,
-          47,
-          53,
-          74,
-          136,
-          162,
-          178
-        ],
-        "failure": [
-          5
-        ],
-        "and": [
-          6,
-          10,
-          20,
-          40,
-          42,
-          56,
-          71,
-          89,
-          111,
-          123,
-          164,
-          186
-        ],
-        "success,": [
-          7
-        ],
-        "disappointment": [
-          9
-        ],
-        "elation.": [
-          11
-        ],
-        "World": [
-          12
-        ],
-        "wars,": [
-          13
-        ],
-        "market": [
-          15
-        ],
-        "glutted": [
-          16
-        ],
-        "with": [
-          17
-        ],
-        "cheap": [
-          18
-        ],
-        "oil": [
-          19,
-          76,
-          80,
-          137
-        ],
-        "geologists": [
-          21
-        ],
-        "unable": [
-          22
-        ],
-        "to": [
-          23,
-          66,
-          174,
-          184
-        ],
-        "access": [
-          24
-        ],
-        "areas": [
-          25
-        ],
-        "interest": [
-          27,
-          118
-        ],
-        "hampered": [
-          28
-        ],
-        "the": [
-          29,
-          34,
-          38,
-          45,
-          48,
-          63,
-          67,
-          72,
-          98,
-          152,
-          176,
-          179,
-          194
-        ],
-        "search.": [
-          30
-        ],
-        "Early": [
-          31,
-          107
-        ],
-        "expeditions": [
-          32
-        ],
-        "provided": [
-          33
-        ],
-        "first": [
-          35,
-          68
-        ],
-        "maps": [
-          36
-        ],
-        "mountains": [
-          39
-        ],
-        "Dhofar,": [
-          41
-        ],
-        "glimpses": [
-          43
-        ],
-        "geology": [
-          46
-        ],
-        "interior,": [
-          49
-        ],
-        "but": [
-          50
-        ],
-        "no": [
-          51
-        ],
-        "evidence": [
-          52
-        ],
-        "oil.": [
-          54
-        ],
-        "Geological": [
-          55
-        ],
-        "geophysical": [
-          57
-        ],
-        "surveys": [
-          58
-        ],
-        "began": [
-          59
-        ],
-        "in": [
-          60,
-          62,
-          120,
-          169
-        ],
-        "earnest": [
-          61
-        ],
-        "1950s,": [
-          64
-        ],
-        "leading": [
-          65
-        ],
-        "exploratory": [
-          69
-        ],
-        "drilling": [
-          70
-        ],
-        "discovery": [
-          73
-        ],
-        "heavy": [
-          75
-        ],
-        "at": [
-          77,
-          87
-        ],
-        "Marmul.": [
-          78
-        ],
-        "Commercial": [
-          79
-        ],
-        "was": [
-          81,
-          126,
-          131
-        ],
-        "discovered": [
-          82,
-          168
-        ],
-        "few": [
-          84
-        ],
-        "years": [
-          85,
-          101
-        ],
-        "later": [
-          86
-        ],
-        "Fahud": [
-          88
-        ],
-        "Natih.": [
-          90
-        ],
-        "All": [
-          91
-        ],
-        "Oman's": [
-          92
-        ],
-        "largest": [
-          93
-        ],
-        "oilfields": [
-          94
-        ],
-        "were": [
-          95,
-          109,
-          155,
-          166
-        ],
-        "found": [
-          96
-        ],
-        "over": [
-          97
-        ],
-        "next": [
-          99
-        ],
-        "based": [
-          102
-        ],
-        "on": [
-          103
-        ],
-        "2D": [
-          104
-        ],
-        "seismic": [
-          105
-        ],
-        "data.": [
-          106
-        ],
-        "concessions": [
-          108
-        ],
-        "large": [
-          110
-        ],
-        "ill-defined.": [
-          112
-        ],
-        "More": [
-          113
-        ],
-        "companies": [
-          114
-        ],
-        "became": [
-          115,
-          149
-        ],
-        "involved": [
-          116
-        ],
-        "as": [
-          117,
-          124,
-          133,
-          181
-        ],
-        "grew": [
-          119
-        ],
-        "exploration": [
-          121,
-          139
-        ],
-        "offshore": [
-          122
-        ],
-        "acreage": [
-          125
-        ],
-        "relinquished": [
-          127
-        ],
-        "onshore.": [
-          128
-        ],
-        "Although": [
-          129
-        ],
-        "gas": [
-          130,
-          141,
-          163
-        ],
-        "encountered": [
-          132
-        ],
-        "byproduct": [
-          135
-        ],
-        "activities,": [
-          138
-        ],
-        "for": [
-          140,
-          157
-        ],
-        "did": [
-          142
-        ],
-        "not": [
-          143
-        ],
-        "begin": [
-          144
-        ],
-        "until": [
-          145
-        ],
-        "when": [
-          147
-        ],
-        "it": [
-          148,
-          182
-        ],
-        "apparent": [
-          150
-        ],
-        "that": [
-          151
-        ],
-        "known": [
-          153
-        ],
-        "accumulations": [
-          154,
-          161
-        ],
-        "insufficient": [
-          156
-        ],
-        "future": [
-          158
-        ],
-        "needs.": [
-          159
-        ],
-        "Large": [
-          160
-        ],
-        "condensate": [
-          165
-        ],
-        "subsequently": [
-          167
-        ],
-        "central": [
-          170
-        ],
-        "Oman.": [
-          171
-        ],
-        "Petroleum": [
-          172
-        ],
-        "continues": [
-          173
-        ],
-        "underpin": [
-          175
-        ],
-        "economy": [
-          177
-        ],
-        "Sultanate": [
-          180
-        ],
-        "strives": [
-          183
-        ],
-        "diversify": [
-          185
-        ],
-        "decarbonize.": [
-          187
-        ],
-        "Useful": [
-          188
-        ],
-        "lessons": [
-          189
-        ],
-        "can": [
-          190
-        ],
-        "be": [
-          191
-        ],
-        "learned": [
-          192
-        ],
-        "from": [
-          193
-        ],
-        "search": [
-          195
-        ],
-        "so": [
-          196
-        ],
-        "far.": [
-          197
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4396578111",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 5
-        }
-      ],
-      "updated_date": "2026-11-27T09:11:17.138145",
-      "created_date": "2024-05-03T00:00:00"
     },
     {
       "id": "https://openalex.org/W4386162512",
@@ -7053,8 +7059,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4386162512.pdf",
@@ -7376,7 +7382,7 @@
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.39419998,
+        "value": 0.39325637,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -7388,7 +7394,7 @@
         "volume": "10",
         "issue": "3",
         "first_page": "95",
-        "last_page": "95"
+        "last_page": null
       },
       "is_retracted": false,
       "is_pulled": false,
@@ -7810,8 +7816,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3010622588.pdf",
@@ -8615,7 +8621,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2020-03-13T00:00:00"
     },
     {
@@ -8768,13 +8774,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 0.8358,
+      "fwci": 0.8275,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72898107,
+        "value": 0.72662771,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9093,8 +9099,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 36,
@@ -9568,9 +9574,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.6000000238418579,
+          "id": "https://metadata.un.org/sdg/12",
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12"
+          "score": 0.6000000238418579
         }
       ],
       "study_designs": [],
@@ -9583,8 +9589,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -10150,8 +10156,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 24,
@@ -10781,8 +10787,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -12165,8 +12171,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7155534781.pdf",
@@ -13237,8 +13243,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 22,

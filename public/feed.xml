@@ -4,7 +4,7 @@
     <title>Integrative Dashboard</title>
     <link>https://digitalgeosciences.github.io/dashboard3.2/</link>
     <description>Recent publications with OpenAlex abstracts and topics.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 02:53:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:16:11 GMT</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>Terrane-scale screening of copper–pathfinder associations in Arabian Shield stream sediments: code and results</title>
@@ -769,7 +769,7 @@
       <category>Paleontology</category>
       <category>Facies</category>
       <category>Bathymetry</category>
-      <description>Abstract: Shelf‐edge deltas are commonly interpreted to record basinward facies migration across uninterrupted, gently dipping shelf margins; however, examples from mixed siliciclastic‐carbonate margins reveal more complex depositional dynamics. Periods and areas of carbonate sedimentation within mixed siliciclastic‐carbonate margins can modify shelf morphology by producing irregularities that persist as positive seafloor bathymetric features, even long after the cessation of the carbonate factory. Despite the widespread documentation of shelf‐edge deltas advancing across carbonate‐modified shelves, the role of carbonate‐related bathymetric relief in modulating siliciclastic sediment transport and controlling the stratigraphic architecture and facies partitioning of younger shelf‐edge deltas remains insufficiently documented. Subsurface cores, two‐dimensional (2D) seismic and wireline log data from the East Texas Basin and its adjoining northern Gulf of Mexico (GOM) margin demonstrate that the bathymetric relief of the Albian Stuart City reef exerted a primary control on the Cenomanian Woodbine shelf‐edge delta system. Beyond controlling thickness variations, the inherited bathymetry of the Stuart City reef margin continued to play a major role in routing and redirecting the overlying Woodbine deltas into the GOM deepwater and in acting as a locus for sediment instability and gravity‐flow initiation. Core‐based observations further suggest that the subdued but persistent bathymetric ir…&#10;Topics: Geology, Progradation, Paleontology, Facies, Bathymetry&#10;Venue: Sedimentology&#10;Year: 2026&#10;Citations: 0</description>
+      <description>Abstract: Shelf‐edge deltas are commonly interpreted to record basinward facies migration across uninterrupted, gently dipping shelf margins; however, examples from mixed siliciclastic‐carbonate margins reveal more complex depositional dynamics. Periods and areas of carbonate sedimentation within mixed siliciclastic‐carbonate margins can modify shelf morphology by producing irregularities that persist as positive seafloor bathymetric features, even long after the cessation of the carbonate factory. Despite the widespread documentation of shelf‐edge deltas advancing across carbonate‐modified shelves, the role of carbonate‐related bathymetric relief in modulating siliciclastic sediment transport and controlling the stratigraphic architecture and facies partitioning of younger shelf‐edge deltas remains insufficiently documented. Subsurface cores, two‐dimensional (2D) seismic and wireline log data from the East Texas Basin and its adjoining northern Gulf of Mexico (GOM) margin demonstrate that the bathymetric relief of the Albian Stuart City reef exerted a primary control on the Cenomanian Woodbine shelf‐edge delta system. Beyond controlling thickness variations, the inherited bathymetry of the Stuart City reef margin continued to play a major role in routing and redirecting the overlying Woodbine deltas into the GOM deepwater and in acting as a locus for sediment instability and gravity‐flow initiation. Core‐based observations further suggest that the subdued but persistent bathymetric ir…&#10;Topics: Geology, Progradation, Paleontology, Facies, Bathymetry&#10;Venue: Sedimentology&#10;Year: 2026&#10;Citations: 1</description>
     </item>
     <item>
       <title>Mineralogy and geochemistry of ophiolitic mafic-ultramafic rocks in the Southern Eastern Desert of Egypt: Constraints on low-T metasomatism by CO2-rich fluids</title>
@@ -938,6 +938,20 @@
       <category>Archaeology</category>
       <category>Raw data</category>
       <description>Abstract: Data and analytical code supporting Dellmour et al. (2026), &quot;Stone and water governed early human settlement of the desert&quot;. The repository contains field documentation from a 1,300 km geoarchaeological transect through the central Rub&apos; al Khali, a georeferenced compilation of Middle Palaeolithic and Middle Stone Age sites across the Arabian Peninsula, raw material occurrence records from 44 archaeological survey campaigns in Oman, geological and hydrological source layers, and the complete R workflow used to model human occupation potential from water proximity and lithic raw material availability. Code is released under the MIT Licence; data are released under CC-BY 4.0. See README.txt for folder structure, system requirements and reproduction instructions.&#10;Topics: Documentation, Georeference, Transect, Archaeology, Raw data&#10;Venue: Zenodo (CERN European Organization for Nuclear Research)&#10;Year: 2026&#10;Citations: 1</description>
+    </item>
+    <item>
+      <title>Data and reproducibility files for &quot;Statistical admissibility and long-wavelength structural convergence determine representative support in granular materials&quot;</title>
+      <link>https://doi.org/10.5281/zenodo.21717612</link>
+      <pubDate>Fri, 31 Jul 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://openalex.org/W7171974740</guid>
+      <dc:creator>Christian Tantardini, Fernando Alonso-Marroquín, Abdullah Alqubalee, Eduardo Garzanti</dc:creator>
+      <dc:publisher>Zenodo (CERN European Organization for Nuclear Research)</dc:publisher>
+      <category>Computer science</category>
+      <category>Visualization</category>
+      <category>Software</category>
+      <category>Covariance</category>
+      <category>Algorithm</category>
+      <description>Abstract: This dataset contains the image data, numerical material-property maps, statistical-admissibility masks, reference calculation outputs, manuscript figures, and software used in the study “Statistical admissibility and long-wavelength structural convergence determine representative support in granular materials”. The BSE archive contains seven full-resolution backscattered-electron images of Arabian dune-sand polished sections. These images support the identification of statistically admissible structural domains and the determination of representative support through persistent convergence of the apparent gray-level mean and the low-wavenumber covariance spectrum. The QEMSCAN archive contains numerical two-dimensional thermal-conductivity, Young’s-modulus, and Poisson-ratio maps derived from mineralogical classification. These maps preserve the physical values required for periodic thermal and elastic homogenization. Intensity-rescaled visualization images cannot substitute for these numerical inputs. The reference-output archive contains the statistical-admissibility masks, window-level diagnostics, structural statistics and spectra, property-homogenization results, uncertainty and parameter-sensitivity analyses, and execution logs. It also includes the assembled manuscript Figures 1–3, the scripts and plotting data used to generate them, and a complete software snapshot. Under the documented study protocol, the selected structural support has a side length of 1536 BSE pixel…&#10;Topics: Computer science, Visualization, Software, Covariance, Algorithm&#10;Venue: Zenodo (CERN European Organization for Nuclear Research)&#10;Year: 2026&#10;Citations: 0</description>
     </item>
     <item>
       <title>Production-seismicity relationship in the Groningen field, NL: a multi-scale statistical and hazard assessment</title>
@@ -1280,7 +1294,7 @@
       <link>https://doi.org/10.1038/s41598-026-57307-6</link>
       <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">https://openalex.org/W7164180042</guid>
-      <dc:creator>Abdirizak Omar, Mouadh Addassi, Niccolò Menegoni, Serguey Arkadakskiy, Jakub Fedorik, Zeyad Ahmed, Noushad Kunnummal, Thomas Finkbeiner, Sigurdur R. Gislason, Abdulkader M. Afifi, Hussein Hoteit, Éric H. Oelkers</dc:creator>
+      <dc:creator>Abdirizak Omar, Mouadh Addassi, Niccolò Menegoni, Serguey Arkadakskiy, Jakub Fedorik, Zeyad Tareq Ahmed, Noushad Kunnummal, Thomas Finkbeiner, Sigurdur Reynir Gislason, Abdulkader M. Afifi, Hussein Hoteit, Éric H. Oelkers</dc:creator>
       <dc:publisher>Scientific Reports</dc:publisher>
       <category>Trace element</category>
       <category>Mineralization (soil science)</category>
@@ -1386,20 +1400,6 @@
       <category>Residual</category>
       <category>Workflow</category>
       <description>Abstract: Representative elementary areas and volumes provide the scale bridge between resolved granular microstructure and continuum-scale material properties, yet they are still commonly selected from the apparent stabilization of a single scalar observable. Such plateaus can be false indicators of representativeness when statistically incompatible regions are averaged together or when long-wavelength structural correlations remain unresolved. We introduce a general representative-support framework for granular materials based on three sequential requirements: statistical admissibility of the sampled domain, persistent convergence of the apparent field mean and the low-wavenumber covariance spectrum, and validation against independent effective properties. The concept is tested on seven large-area backscattered-electron images of Arabian dune sands and mineral-resolved QEMSCAN maps. The structure-only criterion identifies a representative elementary area of $1536$ pixels, corresponding to approximately $2.01~\mathrm{mm}$. Without property-specific fitting or recalibration, the same physical scale transferred to the QEMSCAN grid $(\approx 2.04~\mathrm{mm})$ coincides with the onset of weak size dependence in apparent thermal conductivity, elastic stiffness, and directional Young&apos;s moduli. Thus, the representative scale inferred from long-wavelength granular organization independently predicts the convergence of distinct constitutive responses. The results show that representative supp…&#10;Topics: Homogenization (climate), Sizing, Pixel, Residual, Workflow&#10;Venue: arXiv&#10;Year: 2026&#10;Citations: 0</description>
-    </item>
-    <item>
-      <title>Origin of rift-induced sediment-hosted barite mineralization in the Early Miocene Musayr Formation, Midyan Basin, northwestern Saudi Arabia</title>
-      <link>https://doi.org/10.1016/j.oregeorev.2026.107344</link>
-      <pubDate>Sat, 30 May 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">https://openalex.org/W7162865535</guid>
-      <dc:creator>Abdulwahab Muhammad Bello, Anas Muhammad Salisu, Muhammad Hammad Malik, Abduljamiu Olalekan Amao, Khalid A. Al-Ramadan</dc:creator>
-      <dc:publisher>Ore Geology Reviews</dc:publisher>
-      <category>Geology</category>
-      <category>Geochemistry</category>
-      <category>Mineralization (soil science)</category>
-      <category>Petrography</category>
-      <category>Hydrothermal circulation</category>
-      <description>Abstract: Rift-related faults are widely recognized as key structural pathways that facilitate fluid migration and promote barite mineralization within sedimentary successions. Fracture- and fault-controlled barite mineralization occurs within the Early Miocene Musayr Limestone of the Midyan Basin, northwestern Saudi Arabia; however, its origin and fluid evolution have remained poorly constrained. This study presents the first comprehensive investigation of these barite deposits, integrating field observations, petrography, scanning electron microscopy, X-ray diffraction, whole-rock geochemistry, sulfur isotope analysis, and fluid inclusion microthermometry to constrain the mineralogical characteristics, formation conditions, and genetic controls of the mineralization. Barite occurs predominantly as vein- and fracture-filling mineralization localized along NW–SE–trending faults and fractures associated with the extensional tectonic regime of the Red Sea rift, although local transpressional stresses have led to the development or reactivation of reverse faults that act as fluid pathways. Petrographic observations reveal at least two stages of barite precipitation. The first and most volumetrically significant stage is characterized by coarse, euhedral to subhedral bladed and lath-like crystals forming radiating, fan-shaped, and rosette aggregates that grow into open cavities, indicating open-space growth from hydrothermal fluids. Fluid inclusions trapped in these crystals are predominan…&#10;Topics: Geology, Geochemistry, Mineralization (soil science), Petrography, Hydrothermal circulation&#10;Venue: Ore Geology Reviews&#10;Year: 2026&#10;Citations: 0</description>
     </item>
   </channel>
 </rss>

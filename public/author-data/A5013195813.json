@@ -248,7 +248,7 @@
       {
         "id": "https://openalex.org/T10955",
         "display_name": "Paleontology and Evolutionary Biology",
-        "value": 0.0002334,
+        "value": 0.0002333,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -265,7 +265,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0001385,
+        "value": 0.0001384,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -481,7 +481,7 @@
       {
         "year": 2021,
         "works_count": 12,
-        "oa_works_count": 4,
+        "oa_works_count": 3,
         "cited_by_count": 292
       },
       {
@@ -528,7 +528,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5013195813",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5013195813",
-    "updated_date": "2026-12-04T09:47:04",
+    "updated_date": "2026-12-05T11:58:10",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -5763,8 +5763,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Life below water",
-          "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -11661,8 +11661,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Life below water",
-          "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -30006,8 +30006,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Life below water",
-          "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -37587,13 +37587,13 @@
         "value_usd": 4940
       },
       "apc_paid": null,
-      "fwci": 0.7027,
+      "fwci": 0.7001,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.57142857,
+        "value": 0.56043956,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -37865,8 +37865,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Life below water",
-          "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -49967,16 +49967,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I3124059619",
-              "display_name": "China University of Geosciences",
-              "ror": "https://ror.org/04gcegc37",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3124059619"
-              ]
-            },
-            {
               "id": "https://openalex.org/I3125743391",
               "display_name": "China University of Geosciences (Beijing)",
               "ror": "https://ror.org/04q6c7p66",
@@ -50001,7 +49991,6 @@
             {
               "raw_affiliation_string": "School of the Earth Sciences and Resources, China University of Geosciences, Beijing, China",
               "institution_ids": [
-                "https://openalex.org/I3124059619",
                 "https://openalex.org/I3125743391"
               ]
             }
@@ -50233,16 +50222,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I3124059619",
-              "display_name": "China University of Geosciences",
-              "ror": "https://ror.org/04gcegc37",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3124059619"
-              ]
-            },
-            {
               "id": "https://openalex.org/I3125743391",
               "display_name": "China University of Geosciences (Beijing)",
               "ror": "https://ror.org/04q6c7p66",
@@ -50267,7 +50246,6 @@
             {
               "raw_affiliation_string": "School of the Earth Sciences and Resources, China University of Geosciences, Beijing, China",
               "institution_ids": [
-                "https://openalex.org/I3124059619",
                 "https://openalex.org/I3125743391"
               ]
             }
@@ -50330,7 +50308,7 @@
           ],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "W. Scott Persons",
+          "raw_author_name": "W. Scott Persons IV",
           "raw_affiliation_strings": [
             "Department of Biological Sciences, University of Alberta, Edmonton, Alberta, Canada"
           ],
@@ -50347,23 +50325,22 @@
       ],
       "institutions": [],
       "countries_distinct_count": 4,
-      "institutions_distinct_count": 8,
+      "institutions_distinct_count": 7,
       "corresponding_author_ids": [
         "https://openalex.org/A5076374858"
       ],
       "corresponding_institution_ids": [
-        "https://openalex.org/I3124059619",
         "https://openalex.org/I3125743391"
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3075,
+      "fwci": 0.3061,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.45037258,
+        "value": 0.44870838,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -51164,7 +51141,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2016-11-30T00:00:00"
     },
     {
@@ -51387,18 +51364,18 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8533,
+      "fwci": 0.8428,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.57792793,
+        "value": 0.57390126,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 79,
+        "min": 78,
         "max": 84
       },
       "biblio": {
@@ -63306,541 +63283,6 @@
       "created_date": "2022-05-12T00:00:00"
     },
     {
-      "id": "https://openalex.org/W4412174859",
-      "doi": "https://doi.org/10.1007/s10347-025-00707-3",
-      "title": "Bioerosion of the upper Jurassic lithographic limestone of Solnhofen (Germany) by mycorrhizal roots during the Cenozoic karstification",
-      "display_name": "Bioerosion of the upper Jurassic lithographic limestone of Solnhofen (Germany) by mycorrhizal roots during the Cenozoic karstification",
-      "alternate_titles": [],
-      "publication_year": 2025,
-      "publication_date": "2025-07-10",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4412174859",
-        "doi": "https://doi.org/10.1007/s10347-025-00707-3"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1007/s10347-025-00707-3",
-        "doi": "https://doi.org/10.1007/s10347-025-00707-3",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1007/s10347-025-00707-3",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S197058623",
-          "display_name": "Facies",
-          "issn_l": "0172-9179",
-          "issn": [
-            "0172-9179",
-            "1612-4820"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-c",
-            "jufo-1",
-            "norway-1",
-            "poland-70",
-            "russia-white-list-1"
-          ],
-          "host_organization": "https://openalex.org/P4310319900",
-          "host_organization_name": "Springer Science+Business Media",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319900",
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Springer Science+Business Media",
-            "Springer Nature"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Facies",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4412174859"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5013195813",
-            "display_name": "Dirk Knaust",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-1698-2489",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-1698-2489"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I49324905",
-              "display_name": "Equinor (Norway)",
-              "ror": "https://ror.org/017mte255",
-              "country_code": "NO",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I49324905"
-              ]
-            }
-          ],
-          "countries": [
-            "NO"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Dirk Knaust",
-          "raw_affiliation_strings": [
-            "Equinor ASA, N-4035, Stavanger, Norway"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0002-1698-2489",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Equinor ASA, N-4035, Stavanger, Norway",
-              "institution_ids": [
-                "https://openalex.org/I49324905"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5013751176",
-            "display_name": "Max Wisshak",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-7531-3317",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-7531-3317"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210141534",
-              "display_name": "Senckenberg am Meer",
-              "ror": "https://ror.org/03sd3yf61",
-              "country_code": "DE",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I2802697327",
-                "https://openalex.org/I315704651",
-                "https://openalex.org/I4210141534"
-              ]
-            }
-          ],
-          "countries": [
-            "DE"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Max Wisshak",
-          "raw_affiliation_strings": [
-            "Marine Research Department, Senckenberg Am Meer, Südstrand 40–44, 26382, Wilhelmshaven, Germany"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0001-7531-3317",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Marine Research Department, Senckenberg Am Meer, Südstrand 40–44, 26382, Wilhelmshaven, Germany",
-              "institution_ids": [
-                "https://openalex.org/I4210141534"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 2,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5013195813"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I49324905"
-      ],
-      "apc_list": {
-        "value": 2490,
-        "currency": "USD",
-        "value_usd": 2490
-      },
-      "apc_paid": null,
-      "fwci": 0.4267,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 1,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.40900901,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 69,
-        "max": 79
-      },
-      "biblio": {
-        "volume": "71",
-        "issue": "4",
-        "first_page": "15",
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10109",
-        "display_name": "Paleontology and Stratigraphy of Fossils",
-        "score": 0.9018999934196472,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1911",
-          "display_name": "Paleontology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.9018999934196472,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10955",
-          "display_name": "Paleontology and Evolutionary Biology",
-          "score": 0.02979999966919422,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T12083",
-          "display_name": "Karst Systems and Hydrogeology",
-          "score": 0.011099999770522118,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/bioerosion",
-          "display_name": "bioerosion",
-          "score": 0.9670000076293945
-        },
-        {
-          "id": "https://openalex.org/keywords/trace-fossils",
-          "display_name": "trace fossils",
-          "score": 0.7300000190734863
-        },
-        {
-          "id": "https://openalex.org/keywords/mycorrhizal-roots",
-          "display_name": "mycorrhizal roots",
-          "score": 0.8799999952316284
-        },
-        {
-          "id": "https://openalex.org/keywords/karstification",
-          "display_name": "karstification",
-          "score": 0.7919999957084656
-        },
-        {
-          "id": "https://openalex.org/keywords/lithographic-limestone",
-          "display_name": "lithographic limestone",
-          "score": 0.9399999976158142
-        },
-        {
-          "id": "https://openalex.org/keywords/solnhofen",
-          "display_name": "Solnhofen",
-          "score": 0.8640000224113464
-        },
-        {
-          "id": "https://openalex.org/keywords/tithonian",
-          "display_name": "Tithonian",
-          "score": 0.8159999847412109
-        },
-        {
-          "id": "https://openalex.org/keywords/plant-fungus-symbiosis",
-          "display_name": "plant-fungal symbiosis",
-          "score": 0.7369999885559082
-        },
-        {
-          "id": "https://openalex.org/keywords/iron-minerals",
-          "display_name": "iron minerals",
-          "score": 0.47600001096725464
-        },
-        {
-          "id": "https://openalex.org/keywords/bedding-planes",
-          "display_name": "bedding planes",
-          "score": 0.45500001311302185
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C104873425",
-          "wikidata": "https://www.wikidata.org/wiki/Q205768",
-          "display_name": "Sedimentology",
-          "level": 2,
-          "score": 0.8557876348495483
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.7217073440551758
-        },
-        {
-          "id": "https://openalex.org/C73707237",
-          "wikidata": "https://www.wikidata.org/wiki/Q102416",
-          "display_name": "Cenozoic",
-          "level": 3,
-          "score": 0.6630628108978271
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.6101220846176147
-        },
-        {
-          "id": "https://openalex.org/C156137136",
-          "wikidata": "https://www.wikidata.org/wiki/Q4120531",
-          "display_name": "Bioerosion",
-          "level": 3,
-          "score": 0.5100381970405579
-        },
-        {
-          "id": "https://openalex.org/C7251660",
-          "wikidata": "https://www.wikidata.org/wiki/Q334823",
-          "display_name": "Structural geology",
-          "level": 2,
-          "score": 0.5077284574508667
-        },
-        {
-          "id": "https://openalex.org/C2776797426",
-          "wikidata": "https://www.wikidata.org/wiki/Q15755805",
-          "display_name": "Biogeosciences",
-          "level": 2,
-          "score": 0.42498892545700073
-        },
-        {
-          "id": "https://openalex.org/C177882397",
-          "wikidata": "https://www.wikidata.org/wiki/Q1337995",
-          "display_name": "Paleoecology",
-          "level": 2,
-          "score": 0.414573609828949
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.3696756958961487
-        },
-        {
-          "id": "https://openalex.org/C1965285",
-          "wikidata": "https://www.wikidata.org/wiki/Q8008",
-          "display_name": "Earth science",
-          "level": 1,
-          "score": 0.30354389548301697
-        },
-        {
-          "id": "https://openalex.org/C111368507",
-          "wikidata": "https://www.wikidata.org/wiki/Q43518",
-          "display_name": "Oceanography",
-          "level": 1,
-          "score": 0.15279319882392883
-        },
-        {
-          "id": "https://openalex.org/C77044568",
-          "wikidata": "https://www.wikidata.org/wiki/Q184358",
-          "display_name": "Reef",
-          "level": 2,
-          "score": 0.08960095047950745
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1007/s10347-025-00707-3",
-          "doi": "https://doi.org/10.1007/s10347-025-00707-3",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1007/s10347-025-00707-3",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S197058623",
-            "display_name": "Facies",
-            "issn_l": "0172-9179",
-            "issn": [
-              "0172-9179",
-              "1612-4820"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-c",
-              "jufo-1",
-              "norway-1",
-              "poland-70",
-              "russia-white-list-1"
-            ],
-            "host_organization": "https://openalex.org/P4310319900",
-            "host_organization_name": "Springer Science+Business Media",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310319900",
-              "https://openalex.org/P4310319965"
-            ],
-            "host_organization_lineage_names": [
-              "Springer Science+Business Media",
-              "Springer Nature"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Facies",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 29,
-      "referenced_works": [
-        "https://openalex.org/W199967141",
-        "https://openalex.org/W1971521027",
-        "https://openalex.org/W1986968192",
-        "https://openalex.org/W1991149510",
-        "https://openalex.org/W2020355470",
-        "https://openalex.org/W2029068730",
-        "https://openalex.org/W2045974214",
-        "https://openalex.org/W2104772988",
-        "https://openalex.org/W2116311563",
-        "https://openalex.org/W2133980345",
-        "https://openalex.org/W2142172814",
-        "https://openalex.org/W2144815987",
-        "https://openalex.org/W2153345015",
-        "https://openalex.org/W2168845333",
-        "https://openalex.org/W2318381613",
-        "https://openalex.org/W2599363749",
-        "https://openalex.org/W2604285004",
-        "https://openalex.org/W2725412284",
-        "https://openalex.org/W2779447339",
-        "https://openalex.org/W2792645927",
-        "https://openalex.org/W2922171298",
-        "https://openalex.org/W2925674569",
-        "https://openalex.org/W3006377205",
-        "https://openalex.org/W3173740096",
-        "https://openalex.org/W4200129614",
-        "https://openalex.org/W4210685001",
-        "https://openalex.org/W4213248497",
-        "https://openalex.org/W4306871357",
-        "https://openalex.org/W4389127842"
-      ],
-      "related_works": [
-        "https://openalex.org/W2045974214",
-        "https://openalex.org/W4283707588",
-        "https://openalex.org/W2010740734",
-        "https://openalex.org/W2031776068",
-        "https://openalex.org/W4406613890",
-        "https://openalex.org/W2725412284",
-        "https://openalex.org/W2121345905",
-        "https://openalex.org/W7215043493",
-        "https://openalex.org/W2053909176"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4412174859",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2025-10-10T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W3107653007",
       "doi": "https://doi.org/10.1016/j.marpetgeo.2020.104841",
       "title": "Bay-head deltas as hydrocarbon reservoirs: The Middle Jurassic Hugin Formation in Block 15/3 of the South Viking Graben, Norway",
@@ -65568,8 +65010,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Life below water",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -66833,6 +66275,541 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2023-12-17T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4412174859",
+      "doi": "https://doi.org/10.1007/s10347-025-00707-3",
+      "title": "Bioerosion of the upper Jurassic lithographic limestone of Solnhofen (Germany) by mycorrhizal roots during the Cenozoic karstification",
+      "display_name": "Bioerosion of the upper Jurassic lithographic limestone of Solnhofen (Germany) by mycorrhizal roots during the Cenozoic karstification",
+      "alternate_titles": [],
+      "publication_year": 2025,
+      "publication_date": "2025-07-10",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4412174859",
+        "doi": "https://doi.org/10.1007/s10347-025-00707-3"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1007/s10347-025-00707-3",
+        "doi": "https://doi.org/10.1007/s10347-025-00707-3",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/s10347-025-00707-3",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S197058623",
+          "display_name": "Facies",
+          "issn_l": "0172-9179",
+          "issn": [
+            "0172-9179",
+            "1612-4820"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Facies",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4412174859"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5013195813",
+            "display_name": "Dirk Knaust",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1698-2489",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1698-2489"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I49324905",
+              "display_name": "Equinor (Norway)",
+              "ror": "https://ror.org/017mte255",
+              "country_code": "NO",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I49324905"
+              ]
+            }
+          ],
+          "countries": [
+            "NO"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Dirk Knaust",
+          "raw_affiliation_strings": [
+            "Equinor ASA, N-4035, Stavanger, Norway"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-1698-2489",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Equinor ASA, N-4035, Stavanger, Norway",
+              "institution_ids": [
+                "https://openalex.org/I49324905"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5013751176",
+            "display_name": "Max Wisshak",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7531-3317",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7531-3317"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210141534",
+              "display_name": "Senckenberg am Meer",
+              "ror": "https://ror.org/03sd3yf61",
+              "country_code": "DE",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I2802697327",
+                "https://openalex.org/I315704651",
+                "https://openalex.org/I4210141534"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Max Wisshak",
+          "raw_affiliation_strings": [
+            "Marine Research Department, Senckenberg Am Meer, Südstrand 40–44, 26382, Wilhelmshaven, Germany"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-7531-3317",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Marine Research Department, Senckenberg Am Meer, Südstrand 40–44, 26382, Wilhelmshaven, Germany",
+              "institution_ids": [
+                "https://openalex.org/I4210141534"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5013195813"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I49324905"
+      ],
+      "apc_list": {
+        "value": 2490,
+        "currency": "USD",
+        "value_usd": 2490
+      },
+      "apc_paid": null,
+      "fwci": 0.4214,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.40593016,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 69,
+        "max": 78
+      },
+      "biblio": {
+        "volume": "71",
+        "issue": "4",
+        "first_page": "15",
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "score": 0.9018999934196472,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.9018999934196472,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10955",
+          "display_name": "Paleontology and Evolutionary Biology",
+          "score": 0.02979999966919422,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12083",
+          "display_name": "Karst Systems and Hydrogeology",
+          "score": 0.011099999770522118,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/bioerosion",
+          "display_name": "bioerosion",
+          "score": 0.9670000076293945
+        },
+        {
+          "id": "https://openalex.org/keywords/trace-fossils",
+          "display_name": "trace fossils",
+          "score": 0.7300000190734863
+        },
+        {
+          "id": "https://openalex.org/keywords/mycorrhizal-roots",
+          "display_name": "mycorrhizal roots",
+          "score": 0.8799999952316284
+        },
+        {
+          "id": "https://openalex.org/keywords/karstification",
+          "display_name": "karstification",
+          "score": 0.7919999957084656
+        },
+        {
+          "id": "https://openalex.org/keywords/lithographic-limestone",
+          "display_name": "lithographic limestone",
+          "score": 0.9399999976158142
+        },
+        {
+          "id": "https://openalex.org/keywords/solnhofen",
+          "display_name": "Solnhofen",
+          "score": 0.8640000224113464
+        },
+        {
+          "id": "https://openalex.org/keywords/tithonian",
+          "display_name": "Tithonian",
+          "score": 0.8159999847412109
+        },
+        {
+          "id": "https://openalex.org/keywords/plant-fungus-symbiosis",
+          "display_name": "plant-fungal symbiosis",
+          "score": 0.7369999885559082
+        },
+        {
+          "id": "https://openalex.org/keywords/iron-minerals",
+          "display_name": "iron minerals",
+          "score": 0.47600001096725464
+        },
+        {
+          "id": "https://openalex.org/keywords/bedding-planes",
+          "display_name": "bedding planes",
+          "score": 0.45500001311302185
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C104873425",
+          "wikidata": "https://www.wikidata.org/wiki/Q205768",
+          "display_name": "Sedimentology",
+          "level": 2,
+          "score": 0.8557876348495483
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.7217073440551758
+        },
+        {
+          "id": "https://openalex.org/C73707237",
+          "wikidata": "https://www.wikidata.org/wiki/Q102416",
+          "display_name": "Cenozoic",
+          "level": 3,
+          "score": 0.6630628108978271
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.6101220846176147
+        },
+        {
+          "id": "https://openalex.org/C156137136",
+          "wikidata": "https://www.wikidata.org/wiki/Q4120531",
+          "display_name": "Bioerosion",
+          "level": 3,
+          "score": 0.5100381970405579
+        },
+        {
+          "id": "https://openalex.org/C7251660",
+          "wikidata": "https://www.wikidata.org/wiki/Q334823",
+          "display_name": "Structural geology",
+          "level": 2,
+          "score": 0.5077284574508667
+        },
+        {
+          "id": "https://openalex.org/C2776797426",
+          "wikidata": "https://www.wikidata.org/wiki/Q15755805",
+          "display_name": "Biogeosciences",
+          "level": 2,
+          "score": 0.42498892545700073
+        },
+        {
+          "id": "https://openalex.org/C177882397",
+          "wikidata": "https://www.wikidata.org/wiki/Q1337995",
+          "display_name": "Paleoecology",
+          "level": 2,
+          "score": 0.414573609828949
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.3696756958961487
+        },
+        {
+          "id": "https://openalex.org/C1965285",
+          "wikidata": "https://www.wikidata.org/wiki/Q8008",
+          "display_name": "Earth science",
+          "level": 1,
+          "score": 0.30354389548301697
+        },
+        {
+          "id": "https://openalex.org/C111368507",
+          "wikidata": "https://www.wikidata.org/wiki/Q43518",
+          "display_name": "Oceanography",
+          "level": 1,
+          "score": 0.15279319882392883
+        },
+        {
+          "id": "https://openalex.org/C77044568",
+          "wikidata": "https://www.wikidata.org/wiki/Q184358",
+          "display_name": "Reef",
+          "level": 2,
+          "score": 0.08960095047950745
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1007/s10347-025-00707-3",
+          "doi": "https://doi.org/10.1007/s10347-025-00707-3",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/s10347-025-00707-3",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S197058623",
+            "display_name": "Facies",
+            "issn_l": "0172-9179",
+            "issn": [
+              "0172-9179",
+              "1612-4820"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-c",
+              "jufo-1",
+              "norway-1",
+              "poland-70",
+              "russia-white-list-1"
+            ],
+            "host_organization": "https://openalex.org/P4310319900",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319900",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Science+Business Media",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Facies",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 29,
+      "referenced_works": [
+        "https://openalex.org/W199967141",
+        "https://openalex.org/W1971521027",
+        "https://openalex.org/W1986968192",
+        "https://openalex.org/W1991149510",
+        "https://openalex.org/W2020355470",
+        "https://openalex.org/W2029068730",
+        "https://openalex.org/W2045974214",
+        "https://openalex.org/W2104772988",
+        "https://openalex.org/W2116311563",
+        "https://openalex.org/W2133980345",
+        "https://openalex.org/W2142172814",
+        "https://openalex.org/W2144815987",
+        "https://openalex.org/W2153345015",
+        "https://openalex.org/W2168845333",
+        "https://openalex.org/W2318381613",
+        "https://openalex.org/W2599363749",
+        "https://openalex.org/W2604285004",
+        "https://openalex.org/W2725412284",
+        "https://openalex.org/W2779447339",
+        "https://openalex.org/W2792645927",
+        "https://openalex.org/W2922171298",
+        "https://openalex.org/W2925674569",
+        "https://openalex.org/W3006377205",
+        "https://openalex.org/W3173740096",
+        "https://openalex.org/W4200129614",
+        "https://openalex.org/W4210685001",
+        "https://openalex.org/W4213248497",
+        "https://openalex.org/W4306871357",
+        "https://openalex.org/W4389127842"
+      ],
+      "related_works": [
+        "https://openalex.org/W2045974214",
+        "https://openalex.org/W4283707588",
+        "https://openalex.org/W2010740734",
+        "https://openalex.org/W2031776068",
+        "https://openalex.org/W4406613890",
+        "https://openalex.org/W2725412284",
+        "https://openalex.org/W2121345905",
+        "https://openalex.org/W7215043493",
+        "https://openalex.org/W2053909176"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4412174859",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2025-10-10T00:00:00"
     },
     {
       "id": "https://openalex.org/W3117208990",
@@ -74448,8 +74425,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Life below water",
-          "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -78445,7 +78422,7 @@
         "doi": "https://doi.org/10.18261/let.57.3.8",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.18261/let.57.3.8",
-        "pdf_url": null,
+        "pdf_url": "https://www.scup.com/doi/pdf/10.18261/let.57.3.8",
         "source": {
           "id": "https://openalex.org/S162783176",
           "display_name": "Lethaia",
@@ -78503,7 +78480,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "gold",
-        "oa_url": "https://doi.org/10.18261/let.57.3.8",
+        "oa_url": "https://www.scup.com/doi/pdf/10.18261/let.57.3.8",
         "any_repository_has_fulltext": false
       },
       "authorships": [
@@ -78570,13 +78547,13 @@
         "currency": "USD",
         "value_usd": 3300
       },
-      "fwci": 0.2142,
+      "fwci": 0.2127,
       "is_authors_truncated": false,
-      "has_fulltext": false,
+      "has_fulltext": true,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.31923202,
+        "value": 0.31799641,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -78787,7 +78764,7 @@
           "doi": "https://doi.org/10.18261/let.57.3.8",
           "is_oa": true,
           "landing_page_url": "https://doi.org/10.18261/let.57.3.8",
-          "pdf_url": null,
+          "pdf_url": "https://www.scup.com/doi/pdf/10.18261/let.57.3.8",
           "source": {
             "id": "https://openalex.org/S162783176",
             "display_name": "Lethaia",
@@ -78837,7 +78814,7 @@
         "doi": "https://doi.org/10.18261/let.57.3.8",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.18261/let.57.3.8",
-        "pdf_url": null,
+        "pdf_url": "https://www.scup.com/doi/pdf/10.18261/let.57.3.8",
         "source": {
           "id": "https://openalex.org/S162783176",
           "display_name": "Lethaia",
@@ -78886,10 +78863,13 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "pdf": true,
+        "grobid_xml": true
       },
-      "content_urls": null,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4403472756.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W4403472756.grobid-xml"
+      },
       "referenced_works_count": 51,
       "referenced_works": [
         "https://openalex.org/W374924198",
@@ -79560,7 +79540,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2024-10-17T00:00:00"
     },
     {
@@ -79751,14 +79731,14 @@
       "reviewed_by_count": 0,
       "citation_normalized_percentile": null,
       "cited_by_percentile_year": {
-        "min": 54,
+        "min": 53,
         "max": 63
       },
       "biblio": {
         "volume": "166",
         "issue": null,
         "first_page": "299",
-        "last_page": "299"
+        "last_page": null
       },
       "is_retracted": false,
       "is_pulled": false,
@@ -79996,7 +79976,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2017-03-16T00:00:00"
     },
     {
@@ -92815,7 +92795,7 @@
       "primary_location": {
         "id": "pmh:oai:ruj.uj.edu.pl:item/306841",
         "doi": null,
-        "is_oa": true,
+        "is_oa": false,
         "landing_page_url": "https://ruj.uj.edu.pl/xmlui/handle/item/306841",
         "pdf_url": null,
         "source": {
@@ -92836,8 +92816,8 @@
           "host_organization_lineage_names": [],
           "type": "repository"
         },
-        "license": "other-oa",
-        "license_id": "https://openalex.org/licenses/other-oa",
+        "license": null,
+        "license_id": null,
         "version": "submittedVersion",
         "is_accepted": false,
         "is_published": false,
@@ -92854,10 +92834,10 @@
       "is_traditional": false,
       "indexed_in": [],
       "open_access": {
-        "is_oa": true,
-        "oa_status": "green",
-        "oa_url": "https://ruj.uj.edu.pl/xmlui/handle/item/306841",
-        "any_repository_has_fulltext": true
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
       },
       "authorships": [
         {
@@ -93062,7 +93042,7 @@
         {
           "id": "pmh:oai:ruj.uj.edu.pl:item/306841",
           "doi": null,
-          "is_oa": true,
+          "is_oa": false,
           "landing_page_url": "https://ruj.uj.edu.pl/xmlui/handle/item/306841",
           "pdf_url": null,
           "source": {
@@ -93083,8 +93063,8 @@
             "host_organization_lineage_names": [],
             "type": "repository"
           },
-          "license": "other-oa",
-          "license_id": "https://openalex.org/licenses/other-oa",
+          "license": null,
+          "license_id": null,
           "version": "submittedVersion",
           "is_accepted": false,
           "is_published": false,
@@ -93092,38 +93072,7 @@
           "raw_type": "info:eu-repo/semantics/bookpart"
         }
       ],
-      "best_oa_location": {
-        "id": "pmh:oai:ruj.uj.edu.pl:item/306841",
-        "doi": null,
-        "is_oa": true,
-        "landing_page_url": "https://ruj.uj.edu.pl/xmlui/handle/item/306841",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306401249",
-          "display_name": "Jagiellonian University Repository (Jagiellonian University)",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/I126596746",
-          "host_organization_name": "Jagiellonian University",
-          "host_organization_lineage": [
-            "https://openalex.org/I126596746"
-          ],
-          "host_organization_lineage_names": [],
-          "type": "repository"
-        },
-        "license": "other-oa",
-        "license_id": "https://openalex.org/licenses/other-oa",
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": null,
-        "raw_type": "info:eu-repo/semantics/bookpart"
-      },
+      "best_oa_location": null,
       "sustainable_development_goals": [],
       "study_designs": [],
       "awards": [],
@@ -93150,7 +93099,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7139483570",
       "counts_by_year": [],
-      "updated_date": "2026-11-14T11:04:58.165337",
+      "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2026-03-20T00:00:00"
     },
     {
@@ -93645,8 +93594,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Life below water",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 1
         }
       ],
       "study_designs": [],
