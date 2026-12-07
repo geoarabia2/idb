@@ -23,7 +23,7 @@
     ],
     "full_name": "ZÜHLKE, RAINER",
     "works_count": 54,
-    "cited_by_count": 1154,
+    "cited_by_count": 1155,
     "summary_stats": {
       "2yr_mean_citedness": 7.833333333333333,
       "h_index": 17,
@@ -185,7 +185,7 @@
       {
         "id": "https://openalex.org/T12821",
         "display_name": "Geological Formations and Processes Exploration",
-        "value": 0.0000964,
+        "value": 0.0000939,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -202,7 +202,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000532,
+        "value": 0.000053,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -219,7 +219,7 @@
       {
         "id": "https://openalex.org/T13067",
         "display_name": "Geological Modeling and Analysis",
-        "value": 0.0000505,
+        "value": 0.0000503,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -455,7 +455,7 @@
         "year": 2026,
         "works_count": 2,
         "oa_works_count": 0,
-        "cited_by_count": 87
+        "cited_by_count": 88
       }
     ],
     "display_name_alternatives": [
@@ -475,7 +475,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5086485606",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5086485606",
-    "updated_date": "2026-12-05T11:58:10",
+    "updated_date": "2026-12-06T13:59:19",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1120,8 +1120,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 81,
@@ -1836,8 +1836,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 59,
@@ -2609,8 +2609,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 38,
@@ -3758,8 +3758,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 28,
@@ -4889,8 +4889,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 97,
@@ -5871,8 +5871,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 71,
@@ -7234,8 +7234,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 23,
@@ -8268,8 +8268,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -10069,8 +10069,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 188,
@@ -11631,8 +11631,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 105,
@@ -13162,9 +13162,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -13177,8 +13177,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 64,
@@ -14005,8 +14005,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 39,
@@ -14210,13 +14210,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.566,
+      "fwci": 1.6188,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 50,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73358349,
+        "value": 0.74228675,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14564,8 +14564,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 45,
@@ -15082,8 +15082,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 62,
@@ -16802,8 +16802,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 52,
@@ -17631,8 +17631,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 65,
@@ -18209,8 +18209,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 17,
@@ -19020,8 +19020,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 45,
@@ -19944,8 +19944,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 70,
@@ -20778,1083 +20778,6 @@
       "created_date": "2017-10-06T00:00:00"
     },
     {
-      "id": "https://openalex.org/W2742221252",
-      "doi": "https://doi.org/10.1111/sed.12408",
-      "title": "The palaeo‐valley infilling glaciogenic Sarah Formation, an example from Rahal Dhab palaeo‐valley, Saudi Arabia",
-      "display_name": "The palaeo‐valley infilling glaciogenic Sarah Formation, an example from Rahal Dhab palaeo‐valley, Saudi Arabia",
-      "alternate_titles": [],
-      "publication_year": 2017,
-      "publication_date": "2017-11-20",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W2742221252",
-        "doi": "https://doi.org/10.1111/sed.12408",
-        "mag": "2742221252"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1111/sed.12408",
-        "doi": "https://doi.org/10.1111/sed.12408",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1111/sed.12408",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S42573498",
-          "display_name": "Sedimentology",
-          "issn_l": "0037-0746",
-          "issn": [
-            "0037-0746",
-            "1365-3091",
-            "1469-3496"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "anvur-scientific",
-            "cwts-core",
-            "dongbi-a",
-            "jufo-2",
-            "norway-2",
-            "poland-140",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320595",
-          "host_organization_name": "Wiley",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320595"
-          ],
-          "host_organization_lineage_names": [
-            "Wiley"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Sedimentology",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2742221252"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5002041459",
-            "display_name": "Nikolaos A. Michael",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-6113-9589",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-6113-9589"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Nikolaos A. Michael",
-          "raw_affiliation_strings": [
-            "Geology Technology Team, Saudi Aramco, EXPEC ARC, Dhahran, 31311 Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geology Technology Team, Saudi Aramco, EXPEC ARC, Dhahran, 31311 Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5086485606",
-            "display_name": "Rainer Zühlke",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-8629-983X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-8629-983X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Rainer ZÜhlke",
-          "raw_affiliation_strings": [
-            "Geology Technology Team, Saudi Aramco, EXPEC ARC, Dhahran, 31311 Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geology Technology Team, Saudi Aramco, EXPEC ARC, Dhahran, 31311 Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5026497777",
-            "display_name": "Shaun Hayton",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Shaun Hayton",
-          "raw_affiliation_strings": [
-            "Geology Technology Team, Saudi Aramco, EXPEC ARC, Dhahran, 31311 Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geology Technology Team, Saudi Aramco, EXPEC ARC, Dhahran, 31311 Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5002041459"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I4210143841"
-      ],
-      "apc_list": {
-        "value": 4250,
-        "currency": "USD",
-        "value_usd": 4250
-      },
-      "apc_paid": null,
-      "fwci": 1.2025,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 13,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.7380151,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 83,
-        "max": 84
-      },
-      "biblio": {
-        "volume": "65",
-        "issue": "3",
-        "first_page": "851",
-        "last_page": "876"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10965",
-        "display_name": "Geological formations and processes",
-        "score": 0.9907000064849854,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.9907000064849854,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0.007000000216066837,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.0005000000237487257,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/glacial-deposits",
-          "display_name": "glacial deposits",
-          "score": 0.8330000042915344
-        },
-        {
-          "id": "https://openalex.org/keywords/proglacial-deposits",
-          "display_name": "proglacial deposits",
-          "score": 0.5680000185966492
-        },
-        {
-          "id": "https://openalex.org/keywords/depositional-architecture",
-          "display_name": "depositional architecture",
-          "score": 0.9200000166893005
-        },
-        {
-          "id": "https://openalex.org/keywords/reservoir-quality",
-          "display_name": "reservoir quality",
-          "score": 0.9190000295639038
-        },
-        {
-          "id": "https://openalex.org/keywords/petroleum-exploration",
-          "display_name": "petroleum exploration",
-          "score": 0.5849999785423279
-        },
-        {
-          "id": "https://openalex.org/keywords/ordovician-glaciation",
-          "display_name": "Ordovician glaciation",
-          "score": 0.7459999918937683
-        },
-        {
-          "id": "https://openalex.org/keywords/gondwana-margin",
-          "display_name": "Gondwana margin",
-          "score": 0.953000009059906
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8738808035850525
-        },
-        {
-          "id": "https://openalex.org/C169212394",
-          "wikidata": "https://www.wikidata.org/wiki/Q531953",
-          "display_name": "Outcrop",
-          "level": 2,
-          "score": 0.8286147117614746
-        },
-        {
-          "id": "https://openalex.org/C126753816",
-          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
-          "display_name": "Sedimentary depositional environment",
-          "level": 3,
-          "score": 0.7283108830451965
-        },
-        {
-          "id": "https://openalex.org/C77271252",
-          "wikidata": "https://www.wikidata.org/wiki/Q301920",
-          "display_name": "Marine transgression",
-          "level": 3,
-          "score": 0.7172869443893433
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.5953376889228821
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.5228186845779419
-        },
-        {
-          "id": "https://openalex.org/C146588470",
-          "wikidata": "https://www.wikidata.org/wiki/Q742139",
-          "display_name": "Facies",
-          "level": 3,
-          "score": 0.466942697763443
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.16452789306640625
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1111/sed.12408",
-          "doi": "https://doi.org/10.1111/sed.12408",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1111/sed.12408",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S42573498",
-            "display_name": "Sedimentology",
-            "issn_l": "0037-0746",
-            "issn": [
-              "0037-0746",
-              "1365-3091",
-              "1469-3496"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "anvur-scientific",
-              "cwts-core",
-              "dongbi-a",
-              "jufo-2",
-              "norway-2",
-              "poland-140",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310320595",
-            "host_organization_name": "Wiley",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320595"
-            ],
-            "host_organization_lineage_names": [
-              "Wiley"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Sedimentology",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320324706",
-          "display_name": "Saudi Aramco",
-          "ror": "https://ror.org/03ypap427"
-        }
-      ],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 34,
-      "referenced_works": [
-        "https://openalex.org/W195523536",
-        "https://openalex.org/W1964578975",
-        "https://openalex.org/W1967191496",
-        "https://openalex.org/W1967307262",
-        "https://openalex.org/W1970995000",
-        "https://openalex.org/W1971928833",
-        "https://openalex.org/W1973929441",
-        "https://openalex.org/W1999473536",
-        "https://openalex.org/W2006803785",
-        "https://openalex.org/W2007218904",
-        "https://openalex.org/W2012477890",
-        "https://openalex.org/W2025672249",
-        "https://openalex.org/W2032788942",
-        "https://openalex.org/W2056293580",
-        "https://openalex.org/W2067071233",
-        "https://openalex.org/W2076340378",
-        "https://openalex.org/W2089539728",
-        "https://openalex.org/W2094801005",
-        "https://openalex.org/W2104121056",
-        "https://openalex.org/W2105785448",
-        "https://openalex.org/W2112850090",
-        "https://openalex.org/W2119050110",
-        "https://openalex.org/W2139992053",
-        "https://openalex.org/W2171233292",
-        "https://openalex.org/W2171665987",
-        "https://openalex.org/W2188771065",
-        "https://openalex.org/W2313468971",
-        "https://openalex.org/W2435033076",
-        "https://openalex.org/W2517057392",
-        "https://openalex.org/W2565598957",
-        "https://openalex.org/W2939888277",
-        "https://openalex.org/W2974207299",
-        "https://openalex.org/W4243034119",
-        "https://openalex.org/W7167665245"
-      ],
-      "related_works": [
-        "https://openalex.org/W1967307262",
-        "https://openalex.org/W2934075027",
-        "https://openalex.org/W2988120526",
-        "https://openalex.org/W6922785524",
-        "https://openalex.org/W2807631896",
-        "https://openalex.org/W2007207820",
-        "https://openalex.org/W3133254179",
-        "https://openalex.org/W2185557194",
-        "https://openalex.org/W4414227740",
-        "https://openalex.org/W7167157425"
-      ],
-      "abstract_inverted_index": {
-        "24": [
-          123
-        ],
-        "100": [
-          113
-        ],
-        "The": [
-          0,
-          107
-        ],
-        "Sarah": [
-          1,
-          42,
-          68,
-          77,
-          101,
-          146,
-          171,
-          175,
-          209
-        ],
-        "Formation": [
-          2,
-          36,
-          69,
-          78,
-          102,
-          147
-        ],
-        "is": [
-          3,
-          163
-        ],
-        "a": [
-          4,
-          21,
-          112,
-          151
-        ],
-        "glaciogenic": [
-          5
-        ],
-        "sedimentary": [
-          6,
-          126
-        ],
-        "unit": [
-          7
-        ],
-        "deposited": [
-          8,
-          149
-        ],
-        "along": [
-          9
-        ],
-        "the": [
-          10,
-          14,
-          34,
-          41,
-          47,
-          52,
-          55,
-          67,
-          76,
-          91,
-          100,
-          141,
-          145,
-          170,
-          174,
-          179,
-          185,
-          204,
-          208,
-          212,
-          217
-        ],
-        "Gondwana": [
-          11
-        ],
-        "margin": [
-          12
-        ],
-        "during": [
-          13
-        ],
-        "latest": [
-          15
-        ],
-        "Ordovician": [
-          16
-        ],
-        "ice": [
-          17
-        ],
-        "age": [
-          18
-        ],
-        "and": [
-          19,
-          37,
-          59,
-          93,
-          134,
-          162,
-          177,
-          191,
-          211
-        ],
-        "represents": [
-          20
-        ],
-        "major": [
-          22
-        ],
-        "hydrocarbon": [
-          23,
-          226
-        ],
-        "reservoir": [
-          24,
-          195
-        ],
-        "in": [
-          25,
-          46,
-          51,
-          84,
-          96,
-          103,
-          150,
-          197,
-          228
-        ],
-        "northern": [
-          26
-        ],
-        "Saudi": [
-          27,
-          85,
-          105
-        ],
-        "Arabia.": [
-          28,
-          86,
-          106
-        ],
-        "Large‐scale": [
-          29
-        ],
-        "glacial": [
-          30
-        ],
-        "palaeo‐valleys": [
-          31
-        ],
-        "cut": [
-          32
-        ],
-        "into": [
-          33
-        ],
-        "Qasim": [
-          35
-        ],
-        "were": [
-          38
-        ],
-        "infilled": [
-          39,
-          70
-        ],
-        "by": [
-          40,
-          122,
-          135
-        ],
-        "Formation.": [
-          43
-        ],
-        "Post‐glacial": [
-          44
-        ],
-        "transgression": [
-          45
-        ],
-        "earliest": [
-          48
-        ],
-        "Silurian": [
-          49
-        ],
-        "resulted": [
-          50
-        ],
-        "deposition": [
-          53
-        ],
-        "of": [
-          54,
-          99,
-          166,
-          207,
-          216
-        ],
-        "Qusaiba": [
-          56
-        ],
-        "Shale": [
-          57
-        ],
-        "Member": [
-          58
-        ],
-        "associated": [
-          60
-        ],
-        "organic‐rich": [
-          61
-        ],
-        "basal": [
-          62
-        ],
-        "source": [
-          63
-        ],
-        "rocks,": [
-          64
-        ],
-        "which": [
-          65,
-          118
-        ],
-        "cap": [
-          66
-        ],
-        "palaeo‐valleys.": [
-          71
-        ],
-        "This": [
-          72,
-          87,
-          182,
-          200
-        ],
-        "unique": [
-          73
-        ],
-        "setting": [
-          74,
-          153
-        ],
-        "makes": [
-          75
-        ],
-        "an": [
-          79,
-          222
-        ],
-        "important": [
-          80
-        ],
-        "emerging": [
-          81
-        ],
-        "exploration": [
-          82,
-          227
-        ],
-        "target": [
-          83
-        ],
-        "study": [
-          88,
-          183
-        ],
-        "focuses": [
-          89
-        ],
-        "on": [
-          90,
-          194
-        ],
-        "facies": [
-          92
-        ],
-        "depositional": [
-          94,
-          214
-        ],
-        "architecture": [
-          95
-        ],
-        "seismic‐scale": [
-          97
-        ],
-        "outcrops": [
-          98
-        ],
-        "north‐western": [
-          104
-        ],
-        "Rahal": [
-          108,
-          142,
-          218
-        ],
-        "Dhab": [
-          109,
-          143,
-          219
-        ],
-        "palaeo‐valley": [
-          110,
-          220
-        ],
-        "provides": [
-          111,
-          221
-        ],
-        "km": [
-          114
-        ],
-        "long": [
-          115
-        ],
-        "dip‐oriented": [
-          116
-        ],
-        "cross‐section": [
-          117
-        ],
-        "has": [
-          119
-        ],
-        "been": [
-          120
-        ],
-        "covered": [
-          121
-        ],
-        "vertical": [
-          124
-        ],
-        "sections,": [
-          125
-        ],
-        "architectural": [
-          127,
-          192
-        ],
-        "analyses": [
-          128
-        ],
-        "at": [
-          129
-        ],
-        "metre": [
-          130
-        ],
-        "to": [
-          131,
-          159,
-          203
-        ],
-        "kilometre": [
-          132
-        ],
-        "scale": [
-          133
-        ],
-        "three": [
-          136,
-          167,
-          189
-        ],
-        "cored": [
-          137
-        ],
-        "shallow": [
-          138
-        ],
-        "boreholes.": [
-          139
-        ],
-        "In": [
-          140
-        ],
-        "palaeo‐valley,": [
-          144
-        ],
-        "was": [
-          148
-        ],
-        "proglacial": [
-          152
-        ],
-        "that": [
-          154
-        ],
-        "ranged": [
-          155
-        ],
-        "from": [
-          156
-        ],
-        "marginal": [
-          157
-        ],
-        "marine": [
-          158
-        ],
-        "offshore": [
-          160
-        ],
-        "prodelta": [
-          161
-        ],
-        "made": [
-          164
-        ],
-        "up": [
-          165
-        ],
-        "units:": [
-          168
-        ],
-        "(i)": [
-          169
-        ],
-        "Sandstone;": [
-          172
-        ],
-        "(ii)": [
-          173
-        ],
-        "Shale;": [
-          176
-        ],
-        "(iii)": [
-          178
-        ],
-        "Uqlah": [
-          180
-        ],
-        "Member.": [
-          181
-        ],
-        "shows": [
-          184
-        ],
-        "relationships": [
-          186
-        ],
-        "between": [
-          187
-        ],
-        "these": [
-          188
-        ],
-        "units": [
-          190
-        ],
-        "controls": [
-          193
-        ],
-        "quality": [
-          196
-        ],
-        "this": [
-          198
-        ],
-        "system.": [
-          199
-        ],
-        "paper": [
-          201
-        ],
-        "contributes": [
-          202
-        ],
-        "regional": [
-          205
-        ],
-        "understanding": [
-          206
-        ],
-        "Formation,": [
-          210
-        ],
-        "new": [
-          213
-        ],
-        "model": [
-          215
-        ],
-        "outcrop‐reservoir": [
-          223
-        ],
-        "analogue": [
-          224
-        ],
-        "for": [
-          225
-        ],
-        "adjacent": [
-          229
-        ],
-        "areas.": [
-          230
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2742221252",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-29T10:15:13.290424",
-      "created_date": "2017-08-17T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W3210145828",
       "doi": "https://doi.org/10.1111/bre.12624",
       "title": "Source‐to‐sink: Regional grain size trends to reconstruct sediment budgets and catchment areas",
@@ -22031,13 +20954,13 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 1.1772,
+      "fwci": 1.1793,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 13,
+      "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70679612,
+        "value": 0.70630798,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -22325,8 +21248,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 37,
@@ -22978,7 +21901,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2025,
@@ -22997,8 +21920,1085 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2021-11-08T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2742221252",
+      "doi": "https://doi.org/10.1111/sed.12408",
+      "title": "The palaeo‐valley infilling glaciogenic Sarah Formation, an example from Rahal Dhab palaeo‐valley, Saudi Arabia",
+      "display_name": "The palaeo‐valley infilling glaciogenic Sarah Formation, an example from Rahal Dhab palaeo‐valley, Saudi Arabia",
+      "alternate_titles": [],
+      "publication_year": 2017,
+      "publication_date": "2017-11-20",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W2742221252",
+        "doi": "https://doi.org/10.1111/sed.12408",
+        "mag": "2742221252"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1111/sed.12408",
+        "doi": "https://doi.org/10.1111/sed.12408",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1111/sed.12408",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S42573498",
+          "display_name": "Sedimentology",
+          "issn_l": "0037-0746",
+          "issn": [
+            "0037-0746",
+            "1365-3091",
+            "1469-3496"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-2",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Sedimentology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2742221252"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5002041459",
+            "display_name": "Nikolaos A. Michael",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6113-9589",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6113-9589"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Nikolaos A. Michael",
+          "raw_affiliation_strings": [
+            "Geology Technology Team, Saudi Aramco, EXPEC ARC, Dhahran, 31311 Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geology Technology Team, Saudi Aramco, EXPEC ARC, Dhahran, 31311 Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5086485606",
+            "display_name": "Rainer Zühlke",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8629-983X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8629-983X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Rainer ZÜhlke",
+          "raw_affiliation_strings": [
+            "Geology Technology Team, Saudi Aramco, EXPEC ARC, Dhahran, 31311 Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geology Technology Team, Saudi Aramco, EXPEC ARC, Dhahran, 31311 Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5026497777",
+            "display_name": "Shaun Hayton",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Shaun Hayton",
+          "raw_affiliation_strings": [
+            "Geology Technology Team, Saudi Aramco, EXPEC ARC, Dhahran, 31311 Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geology Technology Team, Saudi Aramco, EXPEC ARC, Dhahran, 31311 Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5002041459"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I4210143841"
+      ],
+      "apc_list": {
+        "value": 4250,
+        "currency": "USD",
+        "value_usd": 4250
+      },
+      "apc_paid": null,
+      "fwci": 1.2025,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 13,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.7380151,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 83,
+        "max": 84
+      },
+      "biblio": {
+        "volume": "65",
+        "issue": "3",
+        "first_page": "851",
+        "last_page": "876"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10965",
+        "display_name": "Geological formations and processes",
+        "score": 0.9907000064849854,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1904",
+          "display_name": "Earth-Surface Processes"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.9907000064849854,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0.007000000216066837,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.0005000000237487257,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/glacial-deposits",
+          "display_name": "glacial deposits",
+          "score": 0.8330000042915344
+        },
+        {
+          "id": "https://openalex.org/keywords/proglacial-deposits",
+          "display_name": "proglacial deposits",
+          "score": 0.5680000185966492
+        },
+        {
+          "id": "https://openalex.org/keywords/depositional-architecture",
+          "display_name": "depositional architecture",
+          "score": 0.9200000166893005
+        },
+        {
+          "id": "https://openalex.org/keywords/reservoir-quality",
+          "display_name": "reservoir quality",
+          "score": 0.9190000295639038
+        },
+        {
+          "id": "https://openalex.org/keywords/petroleum-exploration",
+          "display_name": "petroleum exploration",
+          "score": 0.5849999785423279
+        },
+        {
+          "id": "https://openalex.org/keywords/ordovician-glaciation",
+          "display_name": "Ordovician glaciation",
+          "score": 0.7459999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/gondwana-margin",
+          "display_name": "Gondwana margin",
+          "score": 0.953000009059906
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8738808035850525
+        },
+        {
+          "id": "https://openalex.org/C169212394",
+          "wikidata": "https://www.wikidata.org/wiki/Q531953",
+          "display_name": "Outcrop",
+          "level": 2,
+          "score": 0.8286147117614746
+        },
+        {
+          "id": "https://openalex.org/C126753816",
+          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
+          "display_name": "Sedimentary depositional environment",
+          "level": 3,
+          "score": 0.7283108830451965
+        },
+        {
+          "id": "https://openalex.org/C77271252",
+          "wikidata": "https://www.wikidata.org/wiki/Q301920",
+          "display_name": "Marine transgression",
+          "level": 3,
+          "score": 0.7172869443893433
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.5953376889228821
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.5228186845779419
+        },
+        {
+          "id": "https://openalex.org/C146588470",
+          "wikidata": "https://www.wikidata.org/wiki/Q742139",
+          "display_name": "Facies",
+          "level": 3,
+          "score": 0.466942697763443
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.16452789306640625
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1111/sed.12408",
+          "doi": "https://doi.org/10.1111/sed.12408",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1111/sed.12408",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S42573498",
+            "display_name": "Sedimentology",
+            "issn_l": "0037-0746",
+            "issn": [
+              "0037-0746",
+              "1365-3091",
+              "1469-3496"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-a",
+              "jufo-2",
+              "norway-2",
+              "poland-140",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320595",
+            "host_organization_name": "Wiley",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320595"
+            ],
+            "host_organization_lineage_names": [
+              "Wiley"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Sedimentology",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320324706",
+          "display_name": "Saudi Aramco",
+          "ror": "https://ror.org/03ypap427"
+        }
+      ],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 34,
+      "referenced_works": [
+        "https://openalex.org/W195523536",
+        "https://openalex.org/W1964578975",
+        "https://openalex.org/W1967191496",
+        "https://openalex.org/W1967307262",
+        "https://openalex.org/W1970995000",
+        "https://openalex.org/W1971928833",
+        "https://openalex.org/W1973929441",
+        "https://openalex.org/W1999473536",
+        "https://openalex.org/W2006803785",
+        "https://openalex.org/W2007218904",
+        "https://openalex.org/W2012477890",
+        "https://openalex.org/W2025672249",
+        "https://openalex.org/W2032788942",
+        "https://openalex.org/W2056293580",
+        "https://openalex.org/W2067071233",
+        "https://openalex.org/W2076340378",
+        "https://openalex.org/W2089539728",
+        "https://openalex.org/W2094801005",
+        "https://openalex.org/W2104121056",
+        "https://openalex.org/W2105785448",
+        "https://openalex.org/W2112850090",
+        "https://openalex.org/W2119050110",
+        "https://openalex.org/W2139992053",
+        "https://openalex.org/W2171233292",
+        "https://openalex.org/W2171665987",
+        "https://openalex.org/W2188771065",
+        "https://openalex.org/W2313468971",
+        "https://openalex.org/W2435033076",
+        "https://openalex.org/W2517057392",
+        "https://openalex.org/W2565598957",
+        "https://openalex.org/W2939888277",
+        "https://openalex.org/W2974207299",
+        "https://openalex.org/W4243034119",
+        "https://openalex.org/W7167665245"
+      ],
+      "related_works": [
+        "https://openalex.org/W1967307262",
+        "https://openalex.org/W2934075027",
+        "https://openalex.org/W2988120526",
+        "https://openalex.org/W6922785524",
+        "https://openalex.org/W2807631896",
+        "https://openalex.org/W2007207820",
+        "https://openalex.org/W3133254179",
+        "https://openalex.org/W2185557194",
+        "https://openalex.org/W4414227740",
+        "https://openalex.org/W7167157425"
+      ],
+      "abstract_inverted_index": {
+        "24": [
+          123
+        ],
+        "100": [
+          113
+        ],
+        "The": [
+          0,
+          107
+        ],
+        "Sarah": [
+          1,
+          42,
+          68,
+          77,
+          101,
+          146,
+          171,
+          175,
+          209
+        ],
+        "Formation": [
+          2,
+          36,
+          69,
+          78,
+          102,
+          147
+        ],
+        "is": [
+          3,
+          163
+        ],
+        "a": [
+          4,
+          21,
+          112,
+          151
+        ],
+        "glaciogenic": [
+          5
+        ],
+        "sedimentary": [
+          6,
+          126
+        ],
+        "unit": [
+          7
+        ],
+        "deposited": [
+          8,
+          149
+        ],
+        "along": [
+          9
+        ],
+        "the": [
+          10,
+          14,
+          34,
+          41,
+          47,
+          52,
+          55,
+          67,
+          76,
+          91,
+          100,
+          141,
+          145,
+          170,
+          174,
+          179,
+          185,
+          204,
+          208,
+          212,
+          217
+        ],
+        "Gondwana": [
+          11
+        ],
+        "margin": [
+          12
+        ],
+        "during": [
+          13
+        ],
+        "latest": [
+          15
+        ],
+        "Ordovician": [
+          16
+        ],
+        "ice": [
+          17
+        ],
+        "age": [
+          18
+        ],
+        "and": [
+          19,
+          37,
+          59,
+          93,
+          134,
+          162,
+          177,
+          191,
+          211
+        ],
+        "represents": [
+          20
+        ],
+        "major": [
+          22
+        ],
+        "hydrocarbon": [
+          23,
+          226
+        ],
+        "reservoir": [
+          24,
+          195
+        ],
+        "in": [
+          25,
+          46,
+          51,
+          84,
+          96,
+          103,
+          150,
+          197,
+          228
+        ],
+        "northern": [
+          26
+        ],
+        "Saudi": [
+          27,
+          85,
+          105
+        ],
+        "Arabia.": [
+          28,
+          86,
+          106
+        ],
+        "Large‐scale": [
+          29
+        ],
+        "glacial": [
+          30
+        ],
+        "palaeo‐valleys": [
+          31
+        ],
+        "cut": [
+          32
+        ],
+        "into": [
+          33
+        ],
+        "Qasim": [
+          35
+        ],
+        "were": [
+          38
+        ],
+        "infilled": [
+          39,
+          70
+        ],
+        "by": [
+          40,
+          122,
+          135
+        ],
+        "Formation.": [
+          43
+        ],
+        "Post‐glacial": [
+          44
+        ],
+        "transgression": [
+          45
+        ],
+        "earliest": [
+          48
+        ],
+        "Silurian": [
+          49
+        ],
+        "resulted": [
+          50
+        ],
+        "deposition": [
+          53
+        ],
+        "of": [
+          54,
+          99,
+          166,
+          207,
+          216
+        ],
+        "Qusaiba": [
+          56
+        ],
+        "Shale": [
+          57
+        ],
+        "Member": [
+          58
+        ],
+        "associated": [
+          60
+        ],
+        "organic‐rich": [
+          61
+        ],
+        "basal": [
+          62
+        ],
+        "source": [
+          63
+        ],
+        "rocks,": [
+          64
+        ],
+        "which": [
+          65,
+          118
+        ],
+        "cap": [
+          66
+        ],
+        "palaeo‐valleys.": [
+          71
+        ],
+        "This": [
+          72,
+          87,
+          182,
+          200
+        ],
+        "unique": [
+          73
+        ],
+        "setting": [
+          74,
+          153
+        ],
+        "makes": [
+          75
+        ],
+        "an": [
+          79,
+          222
+        ],
+        "important": [
+          80
+        ],
+        "emerging": [
+          81
+        ],
+        "exploration": [
+          82,
+          227
+        ],
+        "target": [
+          83
+        ],
+        "study": [
+          88,
+          183
+        ],
+        "focuses": [
+          89
+        ],
+        "on": [
+          90,
+          194
+        ],
+        "facies": [
+          92
+        ],
+        "depositional": [
+          94,
+          214
+        ],
+        "architecture": [
+          95
+        ],
+        "seismic‐scale": [
+          97
+        ],
+        "outcrops": [
+          98
+        ],
+        "north‐western": [
+          104
+        ],
+        "Rahal": [
+          108,
+          142,
+          218
+        ],
+        "Dhab": [
+          109,
+          143,
+          219
+        ],
+        "palaeo‐valley": [
+          110,
+          220
+        ],
+        "provides": [
+          111,
+          221
+        ],
+        "km": [
+          114
+        ],
+        "long": [
+          115
+        ],
+        "dip‐oriented": [
+          116
+        ],
+        "cross‐section": [
+          117
+        ],
+        "has": [
+          119
+        ],
+        "been": [
+          120
+        ],
+        "covered": [
+          121
+        ],
+        "vertical": [
+          124
+        ],
+        "sections,": [
+          125
+        ],
+        "architectural": [
+          127,
+          192
+        ],
+        "analyses": [
+          128
+        ],
+        "at": [
+          129
+        ],
+        "metre": [
+          130
+        ],
+        "to": [
+          131,
+          159,
+          203
+        ],
+        "kilometre": [
+          132
+        ],
+        "scale": [
+          133
+        ],
+        "three": [
+          136,
+          167,
+          189
+        ],
+        "cored": [
+          137
+        ],
+        "shallow": [
+          138
+        ],
+        "boreholes.": [
+          139
+        ],
+        "In": [
+          140
+        ],
+        "palaeo‐valley,": [
+          144
+        ],
+        "was": [
+          148
+        ],
+        "proglacial": [
+          152
+        ],
+        "that": [
+          154
+        ],
+        "ranged": [
+          155
+        ],
+        "from": [
+          156
+        ],
+        "marginal": [
+          157
+        ],
+        "marine": [
+          158
+        ],
+        "offshore": [
+          160
+        ],
+        "prodelta": [
+          161
+        ],
+        "made": [
+          164
+        ],
+        "up": [
+          165
+        ],
+        "units:": [
+          168
+        ],
+        "(i)": [
+          169
+        ],
+        "Sandstone;": [
+          172
+        ],
+        "(ii)": [
+          173
+        ],
+        "Shale;": [
+          176
+        ],
+        "(iii)": [
+          178
+        ],
+        "Uqlah": [
+          180
+        ],
+        "Member.": [
+          181
+        ],
+        "shows": [
+          184
+        ],
+        "relationships": [
+          186
+        ],
+        "between": [
+          187
+        ],
+        "these": [
+          188
+        ],
+        "units": [
+          190
+        ],
+        "controls": [
+          193
+        ],
+        "quality": [
+          196
+        ],
+        "this": [
+          198
+        ],
+        "system.": [
+          199
+        ],
+        "paper": [
+          201
+        ],
+        "contributes": [
+          202
+        ],
+        "regional": [
+          205
+        ],
+        "understanding": [
+          206
+        ],
+        "Formation,": [
+          210
+        ],
+        "new": [
+          213
+        ],
+        "model": [
+          215
+        ],
+        "outcrop‐reservoir": [
+          223
+        ],
+        "analogue": [
+          224
+        ],
+        "for": [
+          225
+        ],
+        "adjacent": [
+          229
+        ],
+        "areas.": [
+          230
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2742221252",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "created_date": "2017-08-17T00:00:00"
     },
     {
       "id": "https://openalex.org/W4386964722",
@@ -23600,9 +23600,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/14"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -23615,8 +23615,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 62,
@@ -24465,8 +24465,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -24990,8 +24990,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -25550,8 +25550,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -25786,13 +25786,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8767,
+      "fwci": 0.8892,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75031793,
+        "value": 0.75354462,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -26064,8 +26064,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -27252,8 +27252,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -28496,8 +28496,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -29074,22 +29074,22 @@
       },
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/7",
           "display_name": "Affordable and clean energy",
-          "score": 0.875,
-          "id": "https://metadata.un.org/sdg/7"
+          "score": 0.875
         },
         {
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2086944217.pdf",
@@ -29770,8 +29770,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -30564,17 +30564,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -30753,13 +30753,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2161,
+      "fwci": 1.2414,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70851293,
+        "value": 0.7150368,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31043,8 +31043,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -31958,8 +31958,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -32834,8 +32834,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -33490,8 +33490,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -34009,8 +34009,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -34989,8 +34989,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -36243,8 +36243,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -36727,8 +36727,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -37555,8 +37555,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -38531,8 +38531,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -39289,8 +39289,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -40552,8 +40552,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -41021,8 +41021,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -41407,8 +41407,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -41925,8 +41925,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -43400,8 +43400,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -44285,8 +44285,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -45008,8 +45008,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 11,
@@ -46414,8 +46414,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 132,
@@ -47693,17 +47693,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 5,

@@ -23,7 +23,7 @@
     ],
     "full_name": "Abdulrahman S. Alsharhan",
     "works_count": 176,
-    "cited_by_count": 4547,
+    "cited_by_count": 4544,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 37,
@@ -206,7 +206,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0001773,
+        "value": 0.0001769,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -223,7 +223,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0001553,
+        "value": 0.0001551,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -240,7 +240,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0001076,
+        "value": 0.0001073,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -257,7 +257,7 @@
       {
         "id": "https://openalex.org/T12083",
         "display_name": "Karst Systems and Hydrogeology",
-        "value": 0.0000934,
+        "value": 0.0000921,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -274,7 +274,7 @@
       {
         "id": "https://openalex.org/T14178",
         "display_name": "Environmental Science and Water Management",
-        "value": 0.0000695,
+        "value": 0.0000693,
         "subfield": {
           "id": "https://openalex.org/subfields/2312",
           "display_name": "Water Science and Technology"
@@ -482,7 +482,7 @@
         "year": 2014,
         "works_count": 5,
         "oa_works_count": 0,
-        "cited_by_count": 151
+        "cited_by_count": 150
       },
       {
         "year": 2015,
@@ -518,7 +518,7 @@
         "year": 2020,
         "works_count": 34,
         "oa_works_count": 0,
-        "cited_by_count": 306
+        "cited_by_count": 305
       },
       {
         "year": 2021,
@@ -542,19 +542,19 @@
         "year": 2024,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 352
+        "cited_by_count": 353
       },
       {
         "year": 2025,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 353
+        "cited_by_count": 354
       },
       {
         "year": 2026,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 256
+        "cited_by_count": 257
       }
     ],
     "display_name_alternatives": [
@@ -576,7 +576,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5010401681",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5010401681",
-    "updated_date": "2026-12-03T09:59:31",
+    "updated_date": "2026-12-06T13:59:19",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -756,13 +756,13 @@
         "value_usd": 5120
       },
       "apc_paid": null,
-      "fwci": 4.339,
+      "fwci": 4.343,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 347,
+      "cited_by_count": 348,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92540541,
+        "value": 0.92542556,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1062,8 +1062,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14"
         }
       ],
@@ -1169,7 +1169,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 25
+          "cited_by_count": 26
         },
         {
           "year": 2024,
@@ -1224,7 +1224,7 @@
           "cited_by_count": 11
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -1365,13 +1365,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.005,
+      "fwci": 2.0074,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 298,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85046027,
+        "value": 0.85065666,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2601,7 +2601,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 26
+          "cited_by_count": 27
         },
         {
           "year": 2023,
@@ -2617,7 +2617,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 17
+          "cited_by_count": 16
         },
         {
           "year": 2019,
@@ -2652,7 +2652,7 @@
           "cited_by_count": 7
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11027,13 +11027,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.5392,
+      "fwci": 3.2136,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 88,
+      "cited_by_count": 87,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91623447,
+        "value": 0.9062959,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -12369,10 +12369,10 @@
         },
         {
           "year": 2014,
-          "cited_by_count": 2
+          "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -13497,8 +13497,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 1,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -14041,13 +14041,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14"
         },
         {
-          "display_name": "Climate action",
           "score": 0.4399999976158142,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -15982,8 +15982,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.6618000268936157,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -27317,13 +27317,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.0979,
+      "fwci": 3.0839,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 64,
+      "cited_by_count": 63,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88185552,
+        "value": 0.88181158,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -28462,7 +28462,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -32022,13 +32022,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 1.2199,
+      "fwci": 1.2207,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 50,
+      "cited_by_count": 49,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77343371,
+        "value": 0.77337867,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32472,7 +32472,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -34096,8 +34096,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.6618000268936157,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -36402,8 +36402,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -37426,8 +37426,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.7778000235557556,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -46320,8 +46320,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14"
         }
       ],
@@ -47188,13 +47188,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.1289,
+      "fwci": 4.1961,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 22,
+      "cited_by_count": 23,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93252109,
+        "value": 0.93351801,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -47468,8 +47468,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -47549,7 +47549,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2025,
@@ -47576,7 +47576,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2019-08-13T00:00:00"
     },
     {
@@ -49501,8 +49501,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14"
         }
       ],
@@ -52725,8 +52725,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.965499997138977,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -61081,13 +61081,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14"
         },
         {
-          "display_name": "Climate action",
           "score": 0.4399999976158142,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -62348,8 +62348,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.4399999976158142,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -64078,8 +64078,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.965499997138977,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -66377,8 +66377,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.7778000235557556,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -66917,8 +66917,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.46149998903274536,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -68473,8 +68473,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.965499997138977,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -69945,18 +69945,18 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 1,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "display_name": "Responsible consumption and production",
           "score": 0.833299994468689,
+          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12"
         },
         {
-          "display_name": "Sustainable cities and communities",
           "score": 0.5142999887466431,
+          "display_name": "Sustainable cities and communities",
           "id": "https://metadata.un.org/sdg/11"
         }
       ],
@@ -72347,8 +72347,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14"
         }
       ],
@@ -73405,321 +73405,6 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
-      "id": "https://openalex.org/W3213973408",
-      "doi": null,
-      "title": "A stratigraphic lacuna within the Eocene of Qatar: an example of the interior platform of the Arabian Peninsula",
-      "display_name": "A stratigraphic lacuna within the Eocene of Qatar: an example of the interior platform of the Arabian Peninsula",
-      "alternate_titles": [],
-      "publication_year": 1998,
-      "publication_date": "1998-01-01",
-      "publication_date_precision": null,
-      "ids": {
-        "openalex": "https://openalex.org/W3213973408",
-        "mag": "3213973408"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "mag:3213973408",
-        "doi": null,
-        "is_oa": false,
-        "landing_page_url": "https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=14724473",
-        "pdf_url": null,
-        "source": null,
-        "license": null,
-        "license_id": null,
-        "version": null,
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": null,
-        "raw_type": null
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W3213973408"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5110689173",
-            "display_name": "Mohamed Boukhary",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-8094-5746",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-8094-5746"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mohamed Boukhary",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5010401681",
-            "display_name": "Abdulrahman S. Alsharhan",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdulrahman S. Alsharhan",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 0,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 11,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 77,
-        "max": 78
-      },
-      "biblio": {
-        "volume": "17",
-        "issue": "1",
-        "first_page": "49",
-        "last_page": "68"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10965",
-        "display_name": "Geological formations and processes",
-        "score": 0.4083999991416931,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.4083999991416931,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0.305400013923645,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13177",
-          "display_name": "Geological and Geophysical Studies",
-          "score": 0.16349999606609344,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/eocene",
-          "display_name": "Eocene",
-          "score": 0.9890000224113464
-        },
-        {
-          "id": "https://openalex.org/keywords/carbonate-platform",
-          "display_name": "carbonate platform",
-          "score": 0.5299999713897705
-        },
-        {
-          "id": "https://openalex.org/keywords/stratigraphic-gaps",
-          "display_name": "stratigraphic gaps",
-          "score": 0.531000018119812
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8405312895774841
-        },
-        {
-          "id": "https://openalex.org/C123588078",
-          "wikidata": "https://www.wikidata.org/wiki/Q34763",
-          "display_name": "Peninsula",
-          "level": 2,
-          "score": 0.8104320168495178
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.6789473295211792
-        },
-        {
-          "id": "https://openalex.org/C205649164",
-          "wikidata": "https://www.wikidata.org/wiki/Q1071",
-          "display_name": "Geography",
-          "level": 0,
-          "score": 0.18745890259742737
-        },
-        {
-          "id": "https://openalex.org/C166957645",
-          "wikidata": "https://www.wikidata.org/wiki/Q23498",
-          "display_name": "Archaeology",
-          "level": 1,
-          "score": 0.15936341881752014
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "mag:3213973408",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=14724473",
-          "pdf_url": null,
-          "source": null,
-          "license": null,
-          "license_id": null,
-          "version": null,
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": null
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W1506488239",
-        "https://openalex.org/W6941182181",
-        "https://openalex.org/W4210683153",
-        "https://openalex.org/W2741546258",
-        "https://openalex.org/W3033677812",
-        "https://openalex.org/W2778555098",
-        "https://openalex.org/W2943543865",
-        "https://openalex.org/W2623277417",
-        "https://openalex.org/W2188088257",
-        "https://openalex.org/W7028705520"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3213973408",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2021-11-22T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W2023307825",
       "doi": "https://doi.org/10.1016/0899-5362(87)90047-9",
       "title": "Petrography and stable isotope composition of baroque dolomite from the Shuaiba formation (lower cretaceous), Abu Dhabi, United Arab Emirates",
@@ -74746,13 +74431,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.9786999821662903,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "display_name": "Life on land",
           "score": 0.4390000104904175,
+          "display_name": "Life on land",
           "id": "https://metadata.un.org/sdg/15"
         }
       ],
@@ -75961,69 +75646,43 @@
       "created_date": "2019-01-11T00:00:00"
     },
     {
-      "id": "https://openalex.org/W2139833750",
-      "doi": "https://doi.org/10.2110/pec.00.69.0003",
-      "title": "Middle East Models of Jurassic/Cretaceous Carbonate Systems",
-      "display_name": "Middle East Models of Jurassic/Cretaceous Carbonate Systems",
+      "id": "https://openalex.org/W3213973408",
+      "doi": null,
+      "title": "A stratigraphic lacuna within the Eocene of Qatar: an example of the interior platform of the Arabian Peninsula",
+      "display_name": "A stratigraphic lacuna within the Eocene of Qatar: an example of the interior platform of the Arabian Peninsula",
       "alternate_titles": [],
-      "publication_year": 2000,
-      "publication_date": "2000-01-01",
-      "publication_date_precision": "year",
+      "publication_year": 1998,
+      "publication_date": "1998-01-01",
+      "publication_date_precision": null,
       "ids": {
-        "openalex": "https://openalex.org/W2139833750",
-        "doi": "https://doi.org/10.2110/pec.00.69.0003",
-        "mag": "2139833750"
+        "openalex": "https://openalex.org/W3213973408",
+        "mag": "3213973408"
       },
       "language": "en",
       "primary_location": {
-        "id": "doi:10.2110/pec.00.69.0003",
-        "doi": "https://doi.org/10.2110/pec.00.69.0003",
+        "id": "mag:3213973408",
+        "doi": null,
         "is_oa": false,
-        "landing_page_url": "https://doi.org/10.2110/pec.00.69.0003",
+        "landing_page_url": "https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=14724473",
         "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306463896",
-          "display_name": "SEPM (Society for Sedimentary Geology) eBooks",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
-          "type": "ebook platform"
-        },
+        "source": null,
         "license": null,
         "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Middle East Models of Jurassic/Cretaceous Carbonate Systems",
-        "raw_type": "book-chapter"
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": null
       },
-      "parent_works": [
-        {
-          "id": "https://openalex.org/W4242811202",
-          "display_name": "Middle East Models of Jurassic/Cretaceous Carbonate Systems",
-          "relationship": "volume",
-          "link_type": "volume"
-        }
-      ],
+      "parent_works": [],
       "lineage": [
-        "https://openalex.org/W2139833750",
-        "https://openalex.org/W4242811202"
+        "https://openalex.org/W3213973408"
       ],
       "child_works_count": 0,
       "pull_notice_works": [],
-      "type": "book-chapter",
+      "type": "article",
       "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
+      "indexed_in": [],
       "open_access": {
         "is_oa": false,
         "oa_status": "closed",
@@ -76034,54 +75693,12 @@
         {
           "author_position": "first",
           "author": {
-            "id": "https://openalex.org/A5010401681",
-            "display_name": "Abdulrahman S. Alsharhan",
+            "id": "https://openalex.org/A5110689173",
+            "display_name": "Mohamed Boukhary",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I201726411",
-              "display_name": "United Arab Emirates University",
-              "ror": "https://ror.org/01km6p862",
-              "country_code": "AE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I201726411"
-              ]
-            }
-          ],
-          "countries": [
-            "AE"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdulrahman S. Alsharhan",
-          "raw_affiliation_strings": [
-            "Faculty of Science, United Arab Emirates University, P.O. Box 17551, Al Ain, U.A.E"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Faculty of Science, United Arab Emirates University, P.O. Box 17551, Al Ain, U.A.E",
-              "institution_ids": [
-                "https://openalex.org/I201726411"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5044171145",
-            "display_name": "Robert W. Scott",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-5578-1575",
+            "orcid": "https://orcid.org/0000-0002-8094-5746",
             "observed_orcids": [
-              "https://orcid.org/0000-0002-5578-1575",
-              "https://orcid.org/0009-0008-6408-7084"
+              "https://orcid.org/0000-0002-8094-5746"
             ]
           },
           "acted_on_behalf_of": [],
@@ -76089,33 +75706,45 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Robert W. Scott",
-          "raw_affiliation_strings": [
-            "Precision Stratigraphy Associates, RR3 Box 103–3, Cleveland, OK 74020, U.S.A"
-          ],
+          "raw_author_name": "Mohamed Boukhary",
+          "raw_affiliation_strings": [],
           "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Precision Stratigraphy Associates, RR3 Box 103–3, Cleveland, OK 74020, U.S.A",
-              "institution_ids": []
-            }
-          ]
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5010401681",
+            "display_name": "Abdulrahman S. Alsharhan",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdulrahman S. Alsharhan",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0507,
+      "fwci": 0,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 9,
+      "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.647343,
+        "value": 0,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -76124,10 +75753,10 @@
         "max": 77
       },
       "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": "3",
-        "last_page": "6"
+        "volume": "17",
+        "issue": "1",
+        "first_page": "49",
+        "last_page": "68"
       },
       "is_retracted": false,
       "is_pulled": false,
@@ -76136,7 +75765,7 @@
       "primary_topic": {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "score": 0.8461999893188477,
+        "score": 0.4083999991416931,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -76154,7 +75783,7 @@
         {
           "id": "https://openalex.org/T10965",
           "display_name": "Geological formations and processes",
-          "score": 0.8461999893188477,
+          "score": 0.4083999991416931,
           "subfield": {
             "id": "https://openalex.org/subfields/1904",
             "display_name": "Earth-Surface Processes"
@@ -76171,7 +75800,7 @@
         {
           "id": "https://openalex.org/T13193",
           "display_name": "Geological Studies and Exploration",
-          "score": 0.0697999969124794,
+          "score": 0.305400013923645,
           "subfield": {
             "id": "https://openalex.org/subfields/1907",
             "display_name": "Geology"
@@ -76186,9 +75815,9 @@
           }
         },
         {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.035999998450279236,
+          "id": "https://openalex.org/T13177",
+          "display_name": "Geological and Geophysical Studies",
+          "score": 0.16349999606609344,
           "subfield": {
             "id": "https://openalex.org/subfields/1907",
             "display_name": "Geology"
@@ -76205,39 +75834,19 @@
       ],
       "keywords": [
         {
-          "id": "https://openalex.org/keywords/jurassic-carbonate-platform",
-          "display_name": "Jurassic carbonate platform",
-          "score": 0.6980000138282776
+          "id": "https://openalex.org/keywords/eocene",
+          "display_name": "Eocene",
+          "score": 0.9890000224113464
         },
         {
-          "id": "https://openalex.org/keywords/cretaceous-carbonate-platform",
-          "display_name": "Cretaceous carbonate platform",
-          "score": 0.9330000281333923
+          "id": "https://openalex.org/keywords/carbonate-platform",
+          "display_name": "carbonate platform",
+          "score": 0.5299999713897705
         },
         {
-          "id": "https://openalex.org/keywords/tethyan-realm",
-          "display_name": "Tethyan Realm",
-          "score": 0.7929999828338623
-        },
-        {
-          "id": "https://openalex.org/keywords/sabkha",
-          "display_name": "sabkha",
-          "score": 0.7279999852180481
-        },
-        {
-          "id": "https://openalex.org/keywords/persian-gulf",
-          "display_name": "Persian Gulf",
-          "score": 0.800000011920929
-        },
-        {
-          "id": "https://openalex.org/keywords/carbonate-sedimentology",
-          "display_name": "carbonate sedimentology",
-          "score": 0.46799999475479126
-        },
-        {
-          "id": "https://openalex.org/keywords/petroleum-exploration",
-          "display_name": "petroleum exploration",
-          "score": 0.4480000138282776
+          "id": "https://openalex.org/keywords/stratigraphic-gaps",
+          "display_name": "stratigraphic gaps",
+          "score": 0.531000018119812
         }
       ],
       "concepts": [
@@ -76246,187 +75855,45 @@
           "wikidata": "https://www.wikidata.org/wiki/Q1069",
           "display_name": "Geology",
           "level": 0,
-          "score": 0.8529618978500366
+          "score": 0.8405312895774841
         },
         {
-          "id": "https://openalex.org/C30860409",
-          "wikidata": "https://www.wikidata.org/wiki/Q867343",
-          "display_name": "Cyclostratigraphy",
-          "level": 3,
-          "score": 0.7864106893539429
-        },
-        {
-          "id": "https://openalex.org/C192797867",
-          "wikidata": "https://www.wikidata.org/wiki/Q973297",
-          "display_name": "Chronostratigraphy",
-          "level": 3,
-          "score": 0.7444339394569397
+          "id": "https://openalex.org/C123588078",
+          "wikidata": "https://www.wikidata.org/wiki/Q34763",
+          "display_name": "Peninsula",
+          "level": 2,
+          "score": 0.8104320168495178
         },
         {
           "id": "https://openalex.org/C151730666",
           "wikidata": "https://www.wikidata.org/wiki/Q7205",
           "display_name": "Paleontology",
           "level": 1,
-          "score": 0.7052887082099915
+          "score": 0.6789473295211792
         },
         {
-          "id": "https://openalex.org/C126753816",
-          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
-          "display_name": "Sedimentary depositional environment",
-          "level": 3,
-          "score": 0.6687427163124084
-        },
-        {
-          "id": "https://openalex.org/C12294951",
-          "wikidata": "https://www.wikidata.org/wiki/Q44626",
-          "display_name": "Cretaceous",
-          "level": 2,
-          "score": 0.6074599027633667
-        },
-        {
-          "id": "https://openalex.org/C77928131",
-          "wikidata": "https://www.wikidata.org/wiki/Q193343",
-          "display_name": "Tectonics",
-          "level": 2,
-          "score": 0.5878231525421143
-        },
-        {
-          "id": "https://openalex.org/C2780659211",
-          "wikidata": "https://www.wikidata.org/wiki/Q181699",
-          "display_name": "Carbonate",
-          "level": 2,
-          "score": 0.5485123991966248
-        },
-        {
-          "id": "https://openalex.org/C2778609275",
-          "wikidata": "https://www.wikidata.org/wiki/Q691831",
-          "display_name": "Carbonate platform",
-          "level": 4,
-          "score": 0.5309362411499023
-        },
-        {
-          "id": "https://openalex.org/C42907665",
-          "wikidata": "https://www.wikidata.org/wiki/Q1732190",
-          "display_name": "Sequence stratigraphy",
-          "level": 4,
-          "score": 0.5285980701446533
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.5234262943267822
-        },
-        {
-          "id": "https://openalex.org/C130452526",
-          "wikidata": "https://www.wikidata.org/wiki/Q180621",
-          "display_name": "Diagenesis",
-          "level": 2,
-          "score": 0.5211622714996338
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.4852752387523651
-        },
-        {
-          "id": "https://openalex.org/C200646496",
-          "wikidata": "https://www.wikidata.org/wiki/Q785020",
-          "display_name": "Sedimentary basin",
-          "level": 3,
-          "score": 0.449641615152359
-        },
-        {
-          "id": "https://openalex.org/C187930136",
-          "wikidata": "https://www.wikidata.org/wiki/Q4867503",
-          "display_name": "Basin modelling",
-          "level": 4,
-          "score": 0.4343033730983734
-        },
-        {
-          "id": "https://openalex.org/C2778112365",
-          "wikidata": "https://www.wikidata.org/wiki/Q3511065",
-          "display_name": "Sequence (biology)",
-          "level": 2,
-          "score": 0.4263908863067627
-        },
-        {
-          "id": "https://openalex.org/C109281948",
-          "wikidata": "https://www.wikidata.org/wiki/Q134783",
-          "display_name": "Stratigraphy",
-          "level": 3,
-          "score": 0.4246121346950531
-        },
-        {
-          "id": "https://openalex.org/C191897082",
-          "wikidata": "https://www.wikidata.org/wiki/Q11467",
-          "display_name": "Metallurgy",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C54355233",
-          "wikidata": "https://www.wikidata.org/wiki/Q7162",
-          "display_name": "Genetics",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C192562407",
-          "wikidata": "https://www.wikidata.org/wiki/Q228736",
-          "display_name": "Materials science",
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
           "level": 0,
-          "score": 0
+          "score": 0.18745890259742737
         },
         {
-          "id": "https://openalex.org/C86803240",
-          "wikidata": "https://www.wikidata.org/wiki/Q420",
-          "display_name": "Biology",
-          "level": 0,
-          "score": 0
+          "id": "https://openalex.org/C166957645",
+          "wikidata": "https://www.wikidata.org/wiki/Q23498",
+          "display_name": "Archaeology",
+          "level": 1,
+          "score": 0.15936341881752014
         }
       ],
       "mesh": [],
-      "locations_count": 2,
+      "locations_count": 1,
       "locations": [
         {
-          "id": "doi:10.2110/pec.00.69.0003",
-          "doi": "https://doi.org/10.2110/pec.00.69.0003",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.2110/pec.00.69.0003",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306463896",
-            "display_name": "SEPM (Society for Sedimentary Geology) eBooks",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
-            "type": "ebook platform"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Middle East Models of Jurassic/Cretaceous Carbonate Systems",
-          "raw_type": "book-chapter"
-        },
-        {
-          "id": "mag:2139833750",
+          "id": "mag:3213973408",
           "doi": null,
           "is_oa": false,
-          "landing_page_url": "http://ci.nii.ac.jp/ncid/BA60070948",
+          "landing_page_url": "https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=14724473",
           "pdf_url": null,
           "source": null,
           "license": null,
@@ -76448,418 +75915,25 @@
         "pdf": false
       },
       "content_urls": null,
-      "referenced_works_count": 4,
-      "referenced_works": [
-        "https://openalex.org/W645289727",
-        "https://openalex.org/W2121126365",
-        "https://openalex.org/W2973294836",
-        "https://openalex.org/W7015159553"
-      ],
+      "referenced_works_count": 0,
+      "referenced_works": [],
       "related_works": [
-        "https://openalex.org/W2126610414",
-        "https://openalex.org/W1821590157",
-        "https://openalex.org/W6962641765",
-        "https://openalex.org/W1567684566",
-        "https://openalex.org/W3126698648",
-        "https://openalex.org/W2263693701",
-        "https://openalex.org/W3110609517",
-        "https://openalex.org/W1606695885",
-        "https://openalex.org/W3127769633",
-        "https://openalex.org/W2007306180"
+        "https://openalex.org/W1506488239",
+        "https://openalex.org/W6941182181",
+        "https://openalex.org/W4210683153",
+        "https://openalex.org/W2741546258",
+        "https://openalex.org/W3033677812",
+        "https://openalex.org/W2778555098",
+        "https://openalex.org/W2943543865",
+        "https://openalex.org/W2623277417",
+        "https://openalex.org/W2188088257",
+        "https://openalex.org/W7028705520"
       ],
-      "abstract_inverted_index": {
-        "1988": [
-          74
-        ],
-        "1997": [
-          22,
-          87
-        ],
-        "This": [
-          0
-        ],
-        "volume": [
-          1
-        ],
-        "is": [
-          2
-        ],
-        "the": [
-          3,
-          6,
-          31,
-          37,
-          56,
-          62,
-          83,
-          86,
-          106,
-          114,
-          118,
-          123,
-          129,
-          135,
-          143,
-          151
-        ],
-        "product": [
-          4
-        ],
-        "of": [
-          5,
-          40,
-          49,
-          61,
-          102,
-          117,
-          128,
-          153,
-          163
-        ],
-        "international": [
-          7
-        ],
-        "conference": [
-          8,
-          88
-        ],
-        "on": [
-          9,
-          97
-        ],
-        "“Jurassic/Cretaceous": [
-          10
-        ],
-        "Carbonate": [
-          11,
-          57
-        ],
-        "Platform-Basin": [
-          12
-        ],
-        "Systems,": [
-          13
-        ],
-        "Middle": [
-          14
-        ],
-        "East": [
-          15
-        ],
-        "Models”": [
-          16
-        ],
-        "that": [
-          17
-        ],
-        "was": [
-          18
-        ],
-        "convened": [
-          19,
-          72
-        ],
-        "in": [
-          20,
-          36,
-          55,
-          73,
-          105,
-          142
-        ],
-        "December": [
-          21
-        ],
-        "jointly": [
-          23
-        ],
-        "by": [
-          24
-        ],
-        "SEPM": [
-          25
-        ],
-        "(Society": [
-          26
-        ],
-        "for": [
-          27
-        ],
-        "Sedimentary": [
-          28
-        ],
-        "Geology)": [
-          29
-        ],
-        "and": [
-          30,
-          66,
-          76,
-          94,
-          99,
-          122,
-          139,
-          145,
-          147,
-          156
-        ],
-        "United": [
-          32,
-          43
-        ],
-        "Arab": [
-          33,
-          44
-        ],
-        "Emirates": [
-          34,
-          45
-        ],
-        "University": [
-          35
-        ],
-        "oasis": [
-          38
-        ],
-        "city": [
-          39
-        ],
-        "Al": [
-          41
-        ],
-        "Ain,": [
-          42
-        ],
-        "(U.A.E.).": [
-          46
-        ],
-        "The": [
-          47
-        ],
-        "concept": [
-          48
-        ],
-        "this": [
-          50
-        ],
-        "meeting": [
-          51
-        ],
-        "had": [
-          52
-        ],
-        "its": [
-          53
-        ],
-        "roots": [
-          54
-        ],
-        "Platform": [
-          58
-        ],
-        "Working": [
-          59
-        ],
-        "Group": [
-          60
-        ],
-        "Cretaceous": [
-          63
-        ],
-        "Resources,": [
-          64
-        ],
-        "Events": [
-          65
-        ],
-        "Rhythms": [
-          67
-        ],
-        "Project": [
-          68
-        ],
-        "(CRER),": [
-          69
-        ],
-        "which": [
-          70
-        ],
-        "first": [
-          71
-        ],
-        "(Ginsburg": [
-          75
-        ],
-        "Beaudoin,": [
-          77
-        ],
-        "1990).": [
-          78
-        ],
-        "In": [
-          79
-        ],
-        "order": [
-          80
-        ],
-        "to": [
-          81,
-          92,
-          110,
-          113,
-          133,
-          149
-        ],
-        "pursue": [
-          82
-        ],
-        "CRER": [
-          84
-        ],
-        "goals,": [
-          85
-        ],
-        "objectives": [
-          89
-        ],
-        "were:": [
-          90
-        ],
-        "(1)": [
-          91
-        ],
-        "promote": [
-          93,
-          134
-        ],
-        "disseminate": [
-          95
-        ],
-        "research": [
-          96,
-          138
-        ],
-        "geological": [
-          98
-        ],
-        "geophysical": [
-          100
-        ],
-        "studies": [
-          101
-        ],
-        "carbonate": [
-          103
-        ],
-        "platforms": [
-          104,
-          121
-        ],
-        "Tethyan": [
-          107
-        ],
-        "Realm;": [
-          108
-        ],
-        "(2)": [
-          109
-        ],
-        "provide": [
-          111
-        ],
-        "access": [
-          112
-        ],
-        "superb": [
-          115
-        ],
-        "outcrops": [
-          116
-        ],
-        "famous": [
-          119
-        ],
-        "Jurassic-Cretaceous": [
-          120
-        ],
-        "classic": [
-          124
-        ],
-        "Holocene": [
-          125
-        ],
-        "coastal": [
-          126
-        ],
-        "sabkha": [
-          127
-        ],
-        "Arabian": [
-          130
-        ],
-        "Gulf;": [
-          131
-        ],
-        "(3)": [
-          132
-        ],
-        "interaction": [
-          136,
-          152
-        ],
-        "between": [
-          137
-        ],
-        "exploration/production": [
-          140
-        ],
-        "geoscientists": [
-          141
-        ],
-        "region": [
-          144
-        ],
-        "worldwide;": [
-          146
-        ],
-        "(4)": [
-          148
-        ],
-        "demonstrate": [
-          150
-        ],
-        "SEPM,": [
-          154
-        ],
-        "academia,": [
-          155
-        ],
-        "industry": [
-          157
-        ],
-        "personnel": [
-          158
-        ],
-        "as": [
-          159
-        ],
-        "a": [
-          160
-        ],
-        "global": [
-          161
-        ],
-        "community": [
-          162
-        ],
-        "geoscientists.": [
-          164
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2139833750",
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3213973408",
       "counts_by_year": [
         {
-          "year": 2024,
+          "year": 2026,
           "cited_by_count": 1
         },
         {
@@ -76867,7 +75941,15 @@
           "cited_by_count": 1
         },
         {
-          "year": 2017,
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
           "cited_by_count": 1
         },
         {
@@ -76875,8 +75957,8 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
-      "created_date": "2016-06-24T00:00:00"
+      "updated_date": "2026-12-06T13:09:03.798945",
+      "created_date": "2021-11-22T00:00:00"
     },
     {
       "id": "https://openalex.org/W2206982502",
@@ -77523,8 +76605,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.53329998254776,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -78413,6 +77495,924 @@
       ],
       "updated_date": "2026-11-30T10:53:49.223530",
       "created_date": "2022-05-12T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2139833750",
+      "doi": "https://doi.org/10.2110/pec.00.69.0003",
+      "title": "Middle East Models of Jurassic/Cretaceous Carbonate Systems",
+      "display_name": "Middle East Models of Jurassic/Cretaceous Carbonate Systems",
+      "alternate_titles": [],
+      "publication_year": 2000,
+      "publication_date": "2000-01-01",
+      "publication_date_precision": "year",
+      "ids": {
+        "openalex": "https://openalex.org/W2139833750",
+        "doi": "https://doi.org/10.2110/pec.00.69.0003",
+        "mag": "2139833750"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.2110/pec.00.69.0003",
+        "doi": "https://doi.org/10.2110/pec.00.69.0003",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.2110/pec.00.69.0003",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463896",
+          "display_name": "SEPM (Society for Sedimentary Geology) eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Middle East Models of Jurassic/Cretaceous Carbonate Systems",
+        "raw_type": "book-chapter"
+      },
+      "parent_works": [
+        {
+          "id": "https://openalex.org/W4242811202",
+          "display_name": "Middle East Models of Jurassic/Cretaceous Carbonate Systems",
+          "relationship": "volume",
+          "link_type": "volume"
+        }
+      ],
+      "lineage": [
+        "https://openalex.org/W2139833750",
+        "https://openalex.org/W4242811202"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "book-chapter",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5010401681",
+            "display_name": "Abdulrahman S. Alsharhan",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I201726411",
+              "display_name": "United Arab Emirates University",
+              "ror": "https://ror.org/01km6p862",
+              "country_code": "AE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I201726411"
+              ]
+            }
+          ],
+          "countries": [
+            "AE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdulrahman S. Alsharhan",
+          "raw_affiliation_strings": [
+            "Faculty of Science, United Arab Emirates University, P.O. Box 17551, Al Ain, U.A.E"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculty of Science, United Arab Emirates University, P.O. Box 17551, Al Ain, U.A.E",
+              "institution_ids": [
+                "https://openalex.org/I201726411"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5044171145",
+            "display_name": "Robert W. Scott",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5578-1575",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5578-1575",
+              "https://orcid.org/0009-0008-6408-7084"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Robert W. Scott",
+          "raw_affiliation_strings": [
+            "Precision Stratigraphy Associates, RR3 Box 103–3, Cleveland, OK 74020, U.S.A"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Precision Stratigraphy Associates, RR3 Box 103–3, Cleveland, OK 74020, U.S.A",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 1.0588,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 8,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.6518283,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 75,
+        "max": 76
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "3",
+        "last_page": "6"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10965",
+        "display_name": "Geological formations and processes",
+        "score": 0.8461999893188477,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1904",
+          "display_name": "Earth-Surface Processes"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.8461999893188477,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0.0697999969124794,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.035999998450279236,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/jurassic-carbonate-platform",
+          "display_name": "Jurassic carbonate platform",
+          "score": 0.6980000138282776
+        },
+        {
+          "id": "https://openalex.org/keywords/cretaceous-carbonate-platform",
+          "display_name": "Cretaceous carbonate platform",
+          "score": 0.9330000281333923
+        },
+        {
+          "id": "https://openalex.org/keywords/tethyan-realm",
+          "display_name": "Tethyan Realm",
+          "score": 0.7929999828338623
+        },
+        {
+          "id": "https://openalex.org/keywords/sabkha",
+          "display_name": "sabkha",
+          "score": 0.7279999852180481
+        },
+        {
+          "id": "https://openalex.org/keywords/persian-gulf",
+          "display_name": "Persian Gulf",
+          "score": 0.800000011920929
+        },
+        {
+          "id": "https://openalex.org/keywords/carbonate-sedimentology",
+          "display_name": "carbonate sedimentology",
+          "score": 0.46799999475479126
+        },
+        {
+          "id": "https://openalex.org/keywords/petroleum-exploration",
+          "display_name": "petroleum exploration",
+          "score": 0.4480000138282776
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8529618978500366
+        },
+        {
+          "id": "https://openalex.org/C30860409",
+          "wikidata": "https://www.wikidata.org/wiki/Q867343",
+          "display_name": "Cyclostratigraphy",
+          "level": 3,
+          "score": 0.7864106893539429
+        },
+        {
+          "id": "https://openalex.org/C192797867",
+          "wikidata": "https://www.wikidata.org/wiki/Q973297",
+          "display_name": "Chronostratigraphy",
+          "level": 3,
+          "score": 0.7444339394569397
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.7052887082099915
+        },
+        {
+          "id": "https://openalex.org/C126753816",
+          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
+          "display_name": "Sedimentary depositional environment",
+          "level": 3,
+          "score": 0.6687427163124084
+        },
+        {
+          "id": "https://openalex.org/C12294951",
+          "wikidata": "https://www.wikidata.org/wiki/Q44626",
+          "display_name": "Cretaceous",
+          "level": 2,
+          "score": 0.6074599027633667
+        },
+        {
+          "id": "https://openalex.org/C77928131",
+          "wikidata": "https://www.wikidata.org/wiki/Q193343",
+          "display_name": "Tectonics",
+          "level": 2,
+          "score": 0.5878231525421143
+        },
+        {
+          "id": "https://openalex.org/C2780659211",
+          "wikidata": "https://www.wikidata.org/wiki/Q181699",
+          "display_name": "Carbonate",
+          "level": 2,
+          "score": 0.5485123991966248
+        },
+        {
+          "id": "https://openalex.org/C2778609275",
+          "wikidata": "https://www.wikidata.org/wiki/Q691831",
+          "display_name": "Carbonate platform",
+          "level": 4,
+          "score": 0.5309362411499023
+        },
+        {
+          "id": "https://openalex.org/C42907665",
+          "wikidata": "https://www.wikidata.org/wiki/Q1732190",
+          "display_name": "Sequence stratigraphy",
+          "level": 4,
+          "score": 0.5285980701446533
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.5234262943267822
+        },
+        {
+          "id": "https://openalex.org/C130452526",
+          "wikidata": "https://www.wikidata.org/wiki/Q180621",
+          "display_name": "Diagenesis",
+          "level": 2,
+          "score": 0.5211622714996338
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.4852752387523651
+        },
+        {
+          "id": "https://openalex.org/C200646496",
+          "wikidata": "https://www.wikidata.org/wiki/Q785020",
+          "display_name": "Sedimentary basin",
+          "level": 3,
+          "score": 0.449641615152359
+        },
+        {
+          "id": "https://openalex.org/C187930136",
+          "wikidata": "https://www.wikidata.org/wiki/Q4867503",
+          "display_name": "Basin modelling",
+          "level": 4,
+          "score": 0.4343033730983734
+        },
+        {
+          "id": "https://openalex.org/C2778112365",
+          "wikidata": "https://www.wikidata.org/wiki/Q3511065",
+          "display_name": "Sequence (biology)",
+          "level": 2,
+          "score": 0.4263908863067627
+        },
+        {
+          "id": "https://openalex.org/C109281948",
+          "wikidata": "https://www.wikidata.org/wiki/Q134783",
+          "display_name": "Stratigraphy",
+          "level": 3,
+          "score": 0.4246121346950531
+        },
+        {
+          "id": "https://openalex.org/C191897082",
+          "wikidata": "https://www.wikidata.org/wiki/Q11467",
+          "display_name": "Metallurgy",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C54355233",
+          "wikidata": "https://www.wikidata.org/wiki/Q7162",
+          "display_name": "Genetics",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C192562407",
+          "wikidata": "https://www.wikidata.org/wiki/Q228736",
+          "display_name": "Materials science",
+          "level": 0,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C86803240",
+          "wikidata": "https://www.wikidata.org/wiki/Q420",
+          "display_name": "Biology",
+          "level": 0,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.2110/pec.00.69.0003",
+          "doi": "https://doi.org/10.2110/pec.00.69.0003",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.2110/pec.00.69.0003",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306463896",
+            "display_name": "SEPM (Society for Sedimentary Geology) eBooks",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "ebook platform"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Middle East Models of Jurassic/Cretaceous Carbonate Systems",
+          "raw_type": "book-chapter"
+        },
+        {
+          "id": "mag:2139833750",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "http://ci.nii.ac.jp/ncid/BA60070948",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": null
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 4,
+      "referenced_works": [
+        "https://openalex.org/W645289727",
+        "https://openalex.org/W2121126365",
+        "https://openalex.org/W2973294836",
+        "https://openalex.org/W7015159553"
+      ],
+      "related_works": [
+        "https://openalex.org/W2126610414",
+        "https://openalex.org/W1821590157",
+        "https://openalex.org/W6962641765",
+        "https://openalex.org/W1567684566",
+        "https://openalex.org/W3126698648",
+        "https://openalex.org/W2263693701",
+        "https://openalex.org/W3110609517",
+        "https://openalex.org/W1606695885",
+        "https://openalex.org/W3127769633",
+        "https://openalex.org/W2007306180"
+      ],
+      "abstract_inverted_index": {
+        "1988": [
+          74
+        ],
+        "1997": [
+          22,
+          87
+        ],
+        "This": [
+          0
+        ],
+        "volume": [
+          1
+        ],
+        "is": [
+          2
+        ],
+        "the": [
+          3,
+          6,
+          31,
+          37,
+          56,
+          62,
+          83,
+          86,
+          106,
+          114,
+          118,
+          123,
+          129,
+          135,
+          143,
+          151
+        ],
+        "product": [
+          4
+        ],
+        "of": [
+          5,
+          40,
+          49,
+          61,
+          102,
+          117,
+          128,
+          153,
+          163
+        ],
+        "international": [
+          7
+        ],
+        "conference": [
+          8,
+          88
+        ],
+        "on": [
+          9,
+          97
+        ],
+        "“Jurassic/Cretaceous": [
+          10
+        ],
+        "Carbonate": [
+          11,
+          57
+        ],
+        "Platform-Basin": [
+          12
+        ],
+        "Systems,": [
+          13
+        ],
+        "Middle": [
+          14
+        ],
+        "East": [
+          15
+        ],
+        "Models”": [
+          16
+        ],
+        "that": [
+          17
+        ],
+        "was": [
+          18
+        ],
+        "convened": [
+          19,
+          72
+        ],
+        "in": [
+          20,
+          36,
+          55,
+          73,
+          105,
+          142
+        ],
+        "December": [
+          21
+        ],
+        "jointly": [
+          23
+        ],
+        "by": [
+          24
+        ],
+        "SEPM": [
+          25
+        ],
+        "(Society": [
+          26
+        ],
+        "for": [
+          27
+        ],
+        "Sedimentary": [
+          28
+        ],
+        "Geology)": [
+          29
+        ],
+        "and": [
+          30,
+          66,
+          76,
+          94,
+          99,
+          122,
+          139,
+          145,
+          147,
+          156
+        ],
+        "United": [
+          32,
+          43
+        ],
+        "Arab": [
+          33,
+          44
+        ],
+        "Emirates": [
+          34,
+          45
+        ],
+        "University": [
+          35
+        ],
+        "oasis": [
+          38
+        ],
+        "city": [
+          39
+        ],
+        "Al": [
+          41
+        ],
+        "Ain,": [
+          42
+        ],
+        "(U.A.E.).": [
+          46
+        ],
+        "The": [
+          47
+        ],
+        "concept": [
+          48
+        ],
+        "this": [
+          50
+        ],
+        "meeting": [
+          51
+        ],
+        "had": [
+          52
+        ],
+        "its": [
+          53
+        ],
+        "roots": [
+          54
+        ],
+        "Platform": [
+          58
+        ],
+        "Working": [
+          59
+        ],
+        "Group": [
+          60
+        ],
+        "Cretaceous": [
+          63
+        ],
+        "Resources,": [
+          64
+        ],
+        "Events": [
+          65
+        ],
+        "Rhythms": [
+          67
+        ],
+        "Project": [
+          68
+        ],
+        "(CRER),": [
+          69
+        ],
+        "which": [
+          70
+        ],
+        "first": [
+          71
+        ],
+        "(Ginsburg": [
+          75
+        ],
+        "Beaudoin,": [
+          77
+        ],
+        "1990).": [
+          78
+        ],
+        "In": [
+          79
+        ],
+        "order": [
+          80
+        ],
+        "to": [
+          81,
+          92,
+          110,
+          113,
+          133,
+          149
+        ],
+        "pursue": [
+          82
+        ],
+        "CRER": [
+          84
+        ],
+        "goals,": [
+          85
+        ],
+        "objectives": [
+          89
+        ],
+        "were:": [
+          90
+        ],
+        "(1)": [
+          91
+        ],
+        "promote": [
+          93,
+          134
+        ],
+        "disseminate": [
+          95
+        ],
+        "research": [
+          96,
+          138
+        ],
+        "geological": [
+          98
+        ],
+        "geophysical": [
+          100
+        ],
+        "studies": [
+          101
+        ],
+        "carbonate": [
+          103
+        ],
+        "platforms": [
+          104,
+          121
+        ],
+        "Tethyan": [
+          107
+        ],
+        "Realm;": [
+          108
+        ],
+        "(2)": [
+          109
+        ],
+        "provide": [
+          111
+        ],
+        "access": [
+          112
+        ],
+        "superb": [
+          115
+        ],
+        "outcrops": [
+          116
+        ],
+        "famous": [
+          119
+        ],
+        "Jurassic-Cretaceous": [
+          120
+        ],
+        "classic": [
+          124
+        ],
+        "Holocene": [
+          125
+        ],
+        "coastal": [
+          126
+        ],
+        "sabkha": [
+          127
+        ],
+        "Arabian": [
+          130
+        ],
+        "Gulf;": [
+          131
+        ],
+        "(3)": [
+          132
+        ],
+        "interaction": [
+          136,
+          152
+        ],
+        "between": [
+          137
+        ],
+        "exploration/production": [
+          140
+        ],
+        "geoscientists": [
+          141
+        ],
+        "region": [
+          144
+        ],
+        "worldwide;": [
+          146
+        ],
+        "(4)": [
+          148
+        ],
+        "demonstrate": [
+          150
+        ],
+        "SEPM,": [
+          154
+        ],
+        "academia,": [
+          155
+        ],
+        "industry": [
+          157
+        ],
+        "personnel": [
+          158
+        ],
+        "as": [
+          159
+        ],
+        "a": [
+          160
+        ],
+        "global": [
+          161
+        ],
+        "community": [
+          162
+        ],
+        "geoscientists.": [
+          164
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2139833750",
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-06T13:09:03.798945",
+      "created_date": "2016-06-24T00:00:00"
     },
     {
       "id": "https://openalex.org/W2203198157",
@@ -80020,8 +80020,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.6618000268936157,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -80577,13 +80577,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.9090999960899353,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "display_name": "Climate action",
           "score": 0.4399999976158142,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -82917,8 +82917,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 1,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -86192,8 +86192,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.7778000235557556,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -86836,8 +86836,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.9878000020980835,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -87976,13 +87976,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.8571000099182129,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "display_name": "Peace, justice, and strong institutions",
           "score": 0.6601999998092651,
+          "display_name": "Peace, justice, and strong institutions",
           "id": "https://metadata.un.org/sdg/16"
         }
       ],
@@ -88528,8 +88528,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 1,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -89114,13 +89114,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.965499997138977,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "display_name": "Climate action",
           "score": 0.46149998903274536,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -91867,8 +91867,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.46149998903274536,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -92448,8 +92448,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 1,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -93024,13 +93024,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 1,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.6618000268936157,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -93532,8 +93532,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.965499997138977,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -93989,8 +93989,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.6618000268936157,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -94492,8 +94492,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.896399974822998,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -96370,8 +96370,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.8571000099182129,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -99480,8 +99480,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.8999999761581421,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -100074,18 +100074,18 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Zero hunger",
           "score": 0.9208999872207642,
+          "display_name": "Zero hunger",
           "id": "https://metadata.un.org/sdg/2"
         },
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.8999999761581421,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "display_name": "Life on land",
           "score": 0.4390000104904175,
+          "display_name": "Life on land",
           "id": "https://metadata.un.org/sdg/15"
         }
       ],
@@ -100608,8 +100608,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 1,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -101157,13 +101157,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.965499997138977,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "display_name": "Climate action",
           "score": 0.4399999976158142,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -101615,8 +101615,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.965499997138977,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -103565,8 +103565,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.8571000099182129,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -106309,8 +106309,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 1,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -106778,13 +106778,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 1,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "display_name": "Peace, justice, and strong institutions",
           "score": 0.8999999761581421,
+          "display_name": "Peace, justice, and strong institutions",
           "id": "https://metadata.un.org/sdg/16"
         }
       ],
@@ -107929,8 +107929,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.6618000268936157,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -108928,13 +108928,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.965499997138977,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -109454,8 +109454,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.6618000268936157,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -109992,8 +109992,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.6618000268936157,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -110523,8 +110523,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.965499997138977,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -111037,8 +111037,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.8571000099182129,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -114916,8 +114916,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -117563,8 +117563,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.4555000066757202,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -120385,8 +120385,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.965499997138977,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -122914,8 +122914,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.965499997138977,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -123456,8 +123456,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.6618000268936157,
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -125086,8 +125086,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14"
         }
       ],
@@ -129199,8 +129199,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13"
         }
       ],

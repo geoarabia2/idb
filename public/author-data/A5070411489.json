@@ -21,7 +21,7 @@
     ],
     "full_name": "Fadhil Nomas Sadooni",
     "works_count": 127,
-    "cited_by_count": 2077,
+    "cited_by_count": 2080,
     "summary_stats": {
       "2yr_mean_citedness": 2.9565217391304346,
       "h_index": 24,
@@ -301,7 +301,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0001134,
+        "value": 0.0001132,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -318,7 +318,7 @@
       {
         "id": "https://openalex.org/T12316",
         "display_name": "Oil Spill Detection and Mitigation",
-        "value": 0.000084,
+        "value": 0.0000836,
         "subfield": {
           "id": "https://openalex.org/subfields/2310",
           "display_name": "Pollution"
@@ -335,7 +335,7 @@
       {
         "id": "https://openalex.org/T12247",
         "display_name": "Microbial Applications in Construction Materials",
-        "value": 0.0000719,
+        "value": 0.0000718,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -352,7 +352,7 @@
       {
         "id": "https://openalex.org/T11278",
         "display_name": "Calcium Carbonate Crystallization and Inhibition",
-        "value": 0.0000671,
+        "value": 0.0000669,
         "subfield": {
           "id": "https://openalex.org/subfields/2502",
           "display_name": "Biomaterials"
@@ -369,7 +369,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.000065,
+        "value": 0.0000649,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -583,7 +583,7 @@
         "year": 2022,
         "works_count": 10,
         "oa_works_count": 7,
-        "cited_by_count": 186
+        "cited_by_count": 188
       },
       {
         "year": 2023,
@@ -625,7 +625,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5070411489",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5070411489",
-    "updated_date": "2026-12-04T09:47:04",
+    "updated_date": "2026-12-06T13:59:19",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1595,9 +1595,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -1640,8 +1640,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3132684617.pdf",
@@ -3186,20 +3186,20 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [
         {
-          "id": "https://openalex.org/study-designs/systematic-review",
-          "display_name": "Systematic Review"
+          "display_name": "Systematic Review",
+          "id": "https://openalex.org/study-designs/systematic-review"
         }
       ],
       "awards": [],
@@ -3221,8 +3221,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4412083068.pdf",
@@ -4891,8 +4891,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7127454235.pdf",
@@ -6410,9 +6410,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -6438,8 +6438,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 59,
@@ -7388,19 +7388,19 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         },
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.965499997138977,
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.4399999976158142,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -7431,8 +7431,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4386468571.pdf",
@@ -9422,8 +9422,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7124224371.pdf",
@@ -10274,13 +10274,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0507,
+      "fwci": 1.0588,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 130,
+      "cited_by_count": 131,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.647343,
+        "value": 0.6518283,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10568,8 +10568,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -11443,7 +11443,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 15
+          "cited_by_count": 16
         },
         {
           "year": 2021,
@@ -11486,7 +11486,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11989,8 +11989,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -12670,13 +12670,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6982,
+      "fwci": 0.6968,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 110,
+      "cited_by_count": 111,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62483251,
+        "value": 0.62455357,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12966,8 +12966,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -13442,7 +13442,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 8
+          "cited_by_count": 9
         },
         {
           "year": 2021,
@@ -13481,7 +13481,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -14342,8 +14342,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -15692,8 +15692,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 89,
@@ -16782,14 +16782,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.9853000044822693,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -16810,8 +16810,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3129310095.pdf",
@@ -18248,14 +18248,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -18281,8 +18281,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 95,
@@ -19484,14 +19484,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -19565,8 +19565,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4406405554.pdf",
@@ -20614,8 +20614,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 18,
@@ -21290,8 +21290,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 40,
@@ -22136,25 +22136,25 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/4",
           "score": 0.6164000034332275,
-          "display_name": "Quality education"
+          "display_name": "Quality education",
+          "id": "https://metadata.un.org/sdg/4"
         },
         {
-          "id": "https://metadata.un.org/sdg/9",
           "score": 0.5378999710083008,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "id": "https://metadata.un.org/sdg/9"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.46149998903274536,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [
         {
-          "id": "https://openalex.org/study-designs/systematic-review",
-          "display_name": "Systematic Review"
+          "display_name": "Systematic Review",
+          "id": "https://openalex.org/study-designs/systematic-review"
         }
       ],
       "awards": [
@@ -22215,8 +22215,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 199,
@@ -23874,9 +23874,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -23907,8 +23907,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3145666038.pdf",
@@ -24958,8 +24958,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 24,
@@ -26531,8 +26531,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2057879200.pdf",
@@ -27251,13 +27251,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.8587,
+      "fwci": 1.8504,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 63,
+      "cited_by_count": 64,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82532013,
+        "value": 0.82441269,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -27568,8 +27568,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -27978,7 +27978,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-16T12:05:36.265796",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -28621,8 +28621,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 29,
@@ -29785,8 +29785,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -30949,14 +30949,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -31004,8 +31004,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4385602287.pdf",
@@ -32542,8 +32542,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4410781702.pdf",
@@ -33896,8 +33896,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 92,
@@ -34635,9 +34635,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -34650,8 +34650,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2966398131.pdf",
@@ -36210,14 +36210,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -36279,8 +36279,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4407260658.pdf",
@@ -37420,8 +37420,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -38833,8 +38833,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 24,
@@ -39767,8 +39767,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3150907985.pdf",
@@ -41399,14 +41399,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
           "score": 0.8125,
-          "display_name": "Life on land"
+          "display_name": "Life on land",
+          "id": "https://metadata.un.org/sdg/15"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.685699999332428,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -41432,8 +41432,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 91,
@@ -42417,8 +42417,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4385287273.pdf",
@@ -43804,8 +43804,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 81,
@@ -44944,8 +44944,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -45708,8 +45708,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -46708,8 +46708,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 45,
@@ -47945,8 +47945,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -48671,17 +48671,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -50178,8 +50178,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 32,
@@ -51404,8 +51404,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 11,
@@ -52490,19 +52490,19 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         },
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.7778000235557556,
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -52550,8 +52550,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4297143848.pdf",
@@ -53789,8 +53789,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -54800,8 +54800,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3214716846.pdf",
@@ -56044,8 +56044,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 11,
@@ -56996,8 +56996,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -57862,8 +57862,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -59226,8 +59226,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 43,
@@ -59863,8 +59863,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -60978,8 +60978,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -61845,8 +61845,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4291014806.pdf",
@@ -62565,8 +62565,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 36,
@@ -63406,8 +63406,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 51,
@@ -64104,8 +64104,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 28,
@@ -65139,8 +65139,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 39,
@@ -65950,8 +65950,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -67711,9 +67711,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -67744,8 +67744,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4393006178.pdf",
@@ -69141,8 +69141,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 58,
@@ -70322,8 +70322,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 23,
@@ -70917,8 +70917,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -71810,8 +71810,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -72720,17 +72720,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -74141,17 +74141,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -75930,17 +75930,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -76649,444 +76649,6 @@
       "created_date": "2025-01-07T00:00:00"
     },
     {
-      "id": "https://openalex.org/W4414525693",
-      "doi": "https://doi.org/10.1007/978-3-031-94394-2",
-      "title": "Geological Evolution of Qatar and the Arabian Peninsula",
-      "display_name": "Geological Evolution of Qatar and the Arabian Peninsula",
-      "alternate_titles": [],
-      "publication_year": 2025,
-      "publication_date": "2025-01-01",
-      "publication_date_precision": "year",
-      "ids": {
-        "openalex": "https://openalex.org/W4414525693",
-        "doi": "https://doi.org/10.1007/978-3-031-94394-2"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1007/978-3-031-94394-2",
-        "doi": "https://doi.org/10.1007/978-3-031-94394-2",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1007/978-3-031-94394-2",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4210176705",
-          "display_name": "Regional geology reviews",
-          "issn_l": "2364-6446",
-          "issn": [
-            "2364-6446",
-            "2364-6438"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "norway-1"
-          ],
-          "host_organization": "https://openalex.org/P4310319972",
-          "host_organization_name": "Springer International Publishing",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319972",
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Springer International Publishing",
-            "Springer Nature"
-          ],
-          "type": "book series"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Regional Geology Reviews",
-        "raw_type": "book"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4414525693"
-      ],
-      "child_works_count": 9,
-      "pull_notice_works": [],
-      "type": "book",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5070411489",
-            "display_name": "Fadhil Sadooni",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-5027-0648",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-5027-0648"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Fadhil N. Sadooni",
-          "raw_affiliation_strings": [
-            "Environmental Science Center, Qatar University, Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Environmental Science Center, Qatar University, Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5079669280",
-            "display_name": "Hamad Al-Saad Al-Kuwari",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6787-3533",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6787-3533"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Hamad Al-Saad Al-Kuwari",
-          "raw_affiliation_strings": [
-            "Environmental Science Center, Qatar University, Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Environmental Science Center, Qatar University, Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I60342839"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 1.2798,
-      "is_authors_truncated": false,
-      "has_fulltext": true,
-      "cited_by_count": 1,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.72897196,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 69,
-        "max": 79
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T13193",
-        "display_name": "Geological Studies and Exploration",
-        "score": 0.5917999744415283,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1907",
-          "display_name": "Geology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0.5917999744415283,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13177",
-          "display_name": "Geological and Geophysical Studies",
-          "score": 0.3156999945640564,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10001",
-          "display_name": "Geological and Geochemical Analysis",
-          "score": 0.03680000081658363,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/geological-evolution",
-          "display_name": "geological evolution",
-          "score": 0.8889999985694885
-        },
-        {
-          "id": "https://openalex.org/keywords/stratigraphy",
-          "display_name": "stratigraphy",
-          "score": 0.7960000038146973
-        },
-        {
-          "id": "https://openalex.org/keywords/tectonics",
-          "display_name": "tectonics",
-          "score": 0.7979999780654907
-        },
-        {
-          "id": "https://openalex.org/keywords/sedimentary-basins",
-          "display_name": "sedimentary basins",
-          "score": 0.6740000247955322
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.6629999876022339
-        },
-        {
-          "id": "https://openalex.org/C123588078",
-          "wikidata": "https://www.wikidata.org/wiki/Q34763",
-          "display_name": "Peninsula",
-          "level": 2,
-          "score": 0.6047999858856201
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.374099999666214
-        },
-        {
-          "id": "https://openalex.org/C205649164",
-          "wikidata": "https://www.wikidata.org/wiki/Q1071",
-          "display_name": "Geography",
-          "level": 0,
-          "score": 0.2727999985218048
-        },
-        {
-          "id": "https://openalex.org/C100970517",
-          "wikidata": "https://www.wikidata.org/wiki/Q52107",
-          "display_name": "Physical geography",
-          "level": 1,
-          "score": 0.24310000240802765
-        },
-        {
-          "id": "https://openalex.org/C166957645",
-          "wikidata": "https://www.wikidata.org/wiki/Q23498",
-          "display_name": "Archaeology",
-          "level": 1,
-          "score": 0.2361000031232834
-        },
-        {
-          "id": "https://openalex.org/C2776505523",
-          "wikidata": "https://www.wikidata.org/wiki/Q4785468",
-          "display_name": "Plan (archaeology)",
-          "level": 2,
-          "score": 0.22300000488758087
-        },
-        {
-          "id": "https://openalex.org/C2908647359",
-          "wikidata": "https://www.wikidata.org/wiki/Q2625603",
-          "display_name": "Population",
-          "level": 2,
-          "score": 0.21709999442100525
-        },
-        {
-          "id": "https://openalex.org/C160464908",
-          "wikidata": "https://www.wikidata.org/wiki/Q26185",
-          "display_name": "Quaternary",
-          "level": 2,
-          "score": 0.20739999413490295
-        },
-        {
-          "id": "https://openalex.org/C111368507",
-          "wikidata": "https://www.wikidata.org/wiki/Q43518",
-          "display_name": "Oceanography",
-          "level": 1,
-          "score": 0.2062000036239624
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1007/978-3-031-94394-2",
-          "doi": "https://doi.org/10.1007/978-3-031-94394-2",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1007/978-3-031-94394-2",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4210176705",
-            "display_name": "Regional geology reviews",
-            "issn_l": "2364-6446",
-            "issn": [
-              "2364-6446",
-              "2364-6438"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "norway-1"
-            ],
-            "host_organization": "https://openalex.org/P4310319972",
-            "host_organization_name": "Springer International Publishing",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310319972",
-              "https://openalex.org/P4310319965"
-            ],
-            "host_organization_lineage_names": [
-              "Springer International Publishing",
-              "Springer Nature"
-            ],
-            "type": "book series"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Regional Geology Reviews",
-          "raw_type": "book"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W2329021473",
-        "https://openalex.org/W4241854385",
-        "https://openalex.org/W4294636483",
-        "https://openalex.org/W627249346",
-        "https://openalex.org/W2188088257",
-        "https://openalex.org/W4249605102",
-        "https://openalex.org/W4396585202",
-        "https://openalex.org/W4309776840",
-        "https://openalex.org/W7019250275"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414525693",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-14T11:04:58.165337",
-      "created_date": "2025-10-10T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W4414526211",
       "doi": "https://doi.org/10.1007/978-3-031-94394-2_6",
       "title": "The Late Permian-Early Triassic",
@@ -77602,8 +77164,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -78122,8 +77684,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 21,
@@ -78718,8 +78280,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -78773,6 +78335,444 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4414525693",
+      "doi": "https://doi.org/10.1007/978-3-031-94394-2",
+      "title": "Geological Evolution of Qatar and the Arabian Peninsula",
+      "display_name": "Geological Evolution of Qatar and the Arabian Peninsula",
+      "alternate_titles": [],
+      "publication_year": 2025,
+      "publication_date": "2025-01-01",
+      "publication_date_precision": "year",
+      "ids": {
+        "openalex": "https://openalex.org/W4414525693",
+        "doi": "https://doi.org/10.1007/978-3-031-94394-2"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1007/978-3-031-94394-2",
+        "doi": "https://doi.org/10.1007/978-3-031-94394-2",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/978-3-031-94394-2",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210176705",
+          "display_name": "Regional geology reviews",
+          "issn_l": "2364-6446",
+          "issn": [
+            "2364-6446",
+            "2364-6438"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319972",
+          "host_organization_name": "Springer International Publishing",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319972",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer International Publishing",
+            "Springer Nature"
+          ],
+          "type": "book series"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Regional Geology Reviews",
+        "raw_type": "book"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4414525693"
+      ],
+      "child_works_count": 9,
+      "pull_notice_works": [],
+      "type": "book",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5070411489",
+            "display_name": "Fadhil Sadooni",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5027-0648",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5027-0648"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Fadhil N. Sadooni",
+          "raw_affiliation_strings": [
+            "Environmental Science Center, Qatar University, Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Environmental Science Center, Qatar University, Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5079669280",
+            "display_name": "Hamad Al-Saad Al-Kuwari",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6787-3533",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6787-3533"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hamad Al-Saad Al-Kuwari",
+          "raw_affiliation_strings": [
+            "Environmental Science Center, Qatar University, Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Environmental Science Center, Qatar University, Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I60342839"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 1.2959,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.73394495,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 69,
+        "max": 78
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T13193",
+        "display_name": "Geological Studies and Exploration",
+        "score": 0.5917999744415283,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1907",
+          "display_name": "Geology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0.5917999744415283,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13177",
+          "display_name": "Geological and Geophysical Studies",
+          "score": 0.3156999945640564,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10001",
+          "display_name": "Geological and Geochemical Analysis",
+          "score": 0.03680000081658363,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/geological-evolution",
+          "display_name": "geological evolution",
+          "score": 0.8889999985694885
+        },
+        {
+          "id": "https://openalex.org/keywords/stratigraphy",
+          "display_name": "stratigraphy",
+          "score": 0.7960000038146973
+        },
+        {
+          "id": "https://openalex.org/keywords/tectonics",
+          "display_name": "tectonics",
+          "score": 0.7979999780654907
+        },
+        {
+          "id": "https://openalex.org/keywords/sedimentary-basins",
+          "display_name": "sedimentary basins",
+          "score": 0.6740000247955322
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.6629999876022339
+        },
+        {
+          "id": "https://openalex.org/C123588078",
+          "wikidata": "https://www.wikidata.org/wiki/Q34763",
+          "display_name": "Peninsula",
+          "level": 2,
+          "score": 0.6047999858856201
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.374099999666214
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.2727999985218048
+        },
+        {
+          "id": "https://openalex.org/C100970517",
+          "wikidata": "https://www.wikidata.org/wiki/Q52107",
+          "display_name": "Physical geography",
+          "level": 1,
+          "score": 0.24310000240802765
+        },
+        {
+          "id": "https://openalex.org/C166957645",
+          "wikidata": "https://www.wikidata.org/wiki/Q23498",
+          "display_name": "Archaeology",
+          "level": 1,
+          "score": 0.2361000031232834
+        },
+        {
+          "id": "https://openalex.org/C2776505523",
+          "wikidata": "https://www.wikidata.org/wiki/Q4785468",
+          "display_name": "Plan (archaeology)",
+          "level": 2,
+          "score": 0.22300000488758087
+        },
+        {
+          "id": "https://openalex.org/C2908647359",
+          "wikidata": "https://www.wikidata.org/wiki/Q2625603",
+          "display_name": "Population",
+          "level": 2,
+          "score": 0.21709999442100525
+        },
+        {
+          "id": "https://openalex.org/C160464908",
+          "wikidata": "https://www.wikidata.org/wiki/Q26185",
+          "display_name": "Quaternary",
+          "level": 2,
+          "score": 0.20739999413490295
+        },
+        {
+          "id": "https://openalex.org/C111368507",
+          "wikidata": "https://www.wikidata.org/wiki/Q43518",
+          "display_name": "Oceanography",
+          "level": 1,
+          "score": 0.2062000036239624
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1007/978-3-031-94394-2",
+          "doi": "https://doi.org/10.1007/978-3-031-94394-2",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/978-3-031-94394-2",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4210176705",
+            "display_name": "Regional geology reviews",
+            "issn_l": "2364-6446",
+            "issn": [
+              "2364-6446",
+              "2364-6438"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "norway-1"
+            ],
+            "host_organization": "https://openalex.org/P4310319972",
+            "host_organization_name": "Springer International Publishing",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319972",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Springer International Publishing",
+              "Springer Nature"
+            ],
+            "type": "book series"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Regional Geology Reviews",
+          "raw_type": "book"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W2329021473",
+        "https://openalex.org/W4241854385",
+        "https://openalex.org/W4294636483",
+        "https://openalex.org/W627249346",
+        "https://openalex.org/W2188088257",
+        "https://openalex.org/W4249605102",
+        "https://openalex.org/W4396585202",
+        "https://openalex.org/W4309776840",
+        "https://openalex.org/W7019250275"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414525693",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-14T11:04:58.165337",
+      "created_date": "2025-10-10T00:00:00"
     },
     {
       "id": "https://openalex.org/W2508018119",
@@ -79308,8 +79308,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -80702,32 +80702,32 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.9853000044822693,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.965499997138977,
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.821399986743927,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/9",
           "score": 0.4943999946117401,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -81613,8 +81613,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 12,
@@ -82133,17 +82133,17 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
           "score": 0.8518999814987183,
-          "display_name": "Life on land"
+          "display_name": "Life on land",
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2126440970.pdf",
@@ -83786,8 +83786,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4389947940.pdf",
@@ -85358,8 +85358,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4295775983.pdf",
@@ -85914,1956 +85914,6 @@
       ],
       "updated_date": "2026-11-27T09:11:17.138145",
       "created_date": "2022-09-15T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2796282768",
-      "doi": "https://doi.org/10.5339/qfarc.2018.eepd470",
-      "title": "Environmental Evaluation Risk Assessment and Management options of Abu Nakhla Treated Sewage Effluent TSE Unlined Pond Doha Qatar",
-      "display_name": "Environmental Evaluation Risk Assessment and Management options of Abu Nakhla Treated Sewage Effluent TSE Unlined Pond Doha Qatar",
-      "alternate_titles": [],
-      "publication_year": 2018,
-      "publication_date": "2018-01-01",
-      "publication_date_precision": "year",
-      "ids": {
-        "openalex": "https://openalex.org/W2796282768",
-        "doi": "https://doi.org/10.5339/qfarc.2018.eepd470",
-        "mag": "2796282768"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.5339/qfarc.2018.eepd470",
-        "doi": "https://doi.org/10.5339/qfarc.2018.eepd470",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.5339/qfarc.2018.eepd470",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306525075",
-          "display_name": "Qatar Foundation Annual Research Conference (ARC)",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/P4310320064",
-          "host_organization_name": "HBKU Press",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320064"
-          ],
-          "host_organization_lineage_names": [
-            "HBKU Press"
-          ],
-          "type": "conference"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Qatar Foundation Annual Research Conference Proceedings Volume 2018 Issue 1",
-        "raw_type": "proceedings-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2796282768"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "conference-paper",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "green",
-        "oa_url": "https://qspace.qu.edu.qa/bitstream/10576/27662/1/Environmental%20Evaluation%20Risk%20Assessment%20and%20Management%20options%20of%20Abu%20Nakhla%20Treated%20Sewage%20Effluent%20TSE%20Unlined%20Pond%20Doha%20Qatar.pdf",
-        "any_repository_has_fulltext": true
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5034062095",
-            "display_name": "Elnaiem Ali Elobaid",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-9139-9966",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-9139-9966"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Elnaiem Ali Elobaid",
-          "raw_affiliation_strings": [
-            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5070411489",
-            "display_name": "Fadhil Sadooni",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-5027-0648",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-5027-0648"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Fadhil Nomas Sadooni",
-          "raw_affiliation_strings": [
-            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5112273434",
-            "display_name": "Luc C. Lebbe",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Luc Lebbe",
-          "raw_affiliation_strings": [
-            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5037409368",
-            "display_name": "Jasper Claus",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Jasper Claus",
-          "raw_affiliation_strings": [
-            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5072329737",
-            "display_name": "Charlotte Boeckaert",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Charlottee Boeckaert",
-          "raw_affiliation_strings": [
-            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5053895833",
-            "display_name": "Koenraad Muylaert",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-9645-4063",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-9645-4063"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Koenraad Muylaert",
-          "raw_affiliation_strings": [
-            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5037194934",
-            "display_name": "Willem Van Colen",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-7523-5379",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-7523-5379",
-              "https://orcid.org/0000-0003-0863-7404"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Willem Van Colen",
-          "raw_affiliation_strings": [
-            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": null,
-            "display_name": "Stephan Van Damme",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Stephan Van Damme",
-          "raw_affiliation_strings": [
-            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5103599333",
-            "display_name": "Fathelrahman Mohamed",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Fathelrahman DafaAlla Mohamed",
-          "raw_affiliation_strings": [
-            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I60342839"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 1.8199,
-      "is_authors_truncated": false,
-      "has_fulltext": true,
-      "cited_by_count": 4,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.81942078,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 70,
-        "max": 73
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T12773",
-        "display_name": "Water Quality and Resources Studies",
-        "score": 0.18359999358654022,
-        "subfield": {
-          "id": "https://openalex.org/subfields/2312",
-          "display_name": "Water Science and Technology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T12773",
-          "display_name": "Water Quality and Resources Studies",
-          "score": 0.18359999358654022,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2312",
-            "display_name": "Water Science and Technology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11781",
-          "display_name": "Wastewater Treatment and Reuse",
-          "score": 0.17520000040531158,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2311",
-            "display_name": "Waste Management and Disposal"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11634",
-          "display_name": "Water Quality and Pollution Assessment",
-          "score": 0.15309999883174896,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2312",
-            "display_name": "Water Science and Technology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/treated-sewage-effluent",
-          "display_name": "treated sewage effluent",
-          "score": 0.9610000252723694
-        },
-        {
-          "id": "https://openalex.org/keywords/doha",
-          "display_name": "Doha",
-          "score": 0.6700000166893005
-        },
-        {
-          "id": "https://openalex.org/keywords/groundwater-recharge",
-          "display_name": "groundwater recharge",
-          "score": 0.5690000057220459
-        },
-        {
-          "id": "https://openalex.org/keywords/dammam-formation",
-          "display_name": "Dammam Formation",
-          "score": 0.7710000276565552
-        },
-        {
-          "id": "https://openalex.org/keywords/hydrogeology",
-          "display_name": "hydrogeology",
-          "score": 0.5809999704360962
-        },
-        {
-          "id": "https://openalex.org/keywords/water-chemistry",
-          "display_name": "water chemistry",
-          "score": 0.7049999833106995
-        },
-        {
-          "id": "https://openalex.org/keywords/heavy-metals",
-          "display_name": "heavy metals",
-          "score": 0.7450000047683716
-        },
-        {
-          "id": "https://openalex.org/keywords/groundwater-contamination",
-          "display_name": "groundwater contamination",
-          "score": 0.3790000081062317
-        },
-        {
-          "id": "https://openalex.org/keywords/groundwater-level-rise",
-          "display_name": "groundwater level rise",
-          "score": 0.3190000057220459
-        },
-        {
-          "id": "https://openalex.org/keywords/environmental-risk-assessment",
-          "display_name": "environmental risk assessment",
-          "score": 0.45100000500679016
-        },
-        {
-          "id": "https://openalex.org/keywords/wetlands",
-          "display_name": "wetlands",
-          "score": 0.3490000069141388
-        },
-        {
-          "id": "https://openalex.org/keywords/greater-flamingo",
-          "display_name": "greater flamingo",
-          "score": 0.6200000047683716
-        },
-        {
-          "id": "https://openalex.org/keywords/phragmites",
-          "display_name": "Phragmites",
-          "score": 0.7860000133514404
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C76177295",
-          "wikidata": "https://www.wikidata.org/wiki/Q161598",
-          "display_name": "Groundwater",
-          "level": 2,
-          "score": 0.6348601579666138
-        },
-        {
-          "id": "https://openalex.org/C75622301",
-          "wikidata": "https://www.wikidata.org/wiki/Q208791",
-          "display_name": "Aquifer",
-          "level": 3,
-          "score": 0.6110567450523376
-        },
-        {
-          "id": "https://openalex.org/C58790150",
-          "wikidata": "https://www.wikidata.org/wiki/Q10966166",
-          "display_name": "Sewage",
-          "level": 2,
-          "score": 0.5316401720046997
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.49097517132759094
-        },
-        {
-          "id": "https://openalex.org/C33556824",
-          "wikidata": "https://www.wikidata.org/wiki/Q179509",
-          "display_name": "Hydrogeology",
-          "level": 2,
-          "score": 0.4861464202404022
-        },
-        {
-          "id": "https://openalex.org/C2908647359",
-          "wikidata": "https://www.wikidata.org/wiki/Q2625603",
-          "display_name": "Population",
-          "level": 2,
-          "score": 0.44012120366096497
-        },
-        {
-          "id": "https://openalex.org/C147455438",
-          "wikidata": "https://www.wikidata.org/wiki/Q1057706",
-          "display_name": "Effluent",
-          "level": 2,
-          "score": 0.43540048599243164
-        },
-        {
-          "id": "https://openalex.org/C76886044",
-          "wikidata": "https://www.wikidata.org/wiki/Q2883300",
-          "display_name": "Hydrology (agriculture)",
-          "level": 2,
-          "score": 0.37208467721939087
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.371337890625
-        },
-        {
-          "id": "https://openalex.org/C39432304",
-          "wikidata": "https://www.wikidata.org/wiki/Q188847",
-          "display_name": "Environmental science",
-          "level": 0,
-          "score": 0.3282371163368225
-        },
-        {
-          "id": "https://openalex.org/C87717796",
-          "wikidata": "https://www.wikidata.org/wiki/Q146326",
-          "display_name": "Environmental engineering",
-          "level": 1,
-          "score": 0.19017192721366882
-        },
-        {
-          "id": "https://openalex.org/C149923435",
-          "wikidata": "https://www.wikidata.org/wiki/Q37732",
-          "display_name": "Demography",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C144024400",
-          "wikidata": "https://www.wikidata.org/wiki/Q21201",
-          "display_name": "Sociology",
-          "level": 0,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C187320778",
-          "wikidata": "https://www.wikidata.org/wiki/Q1349130",
-          "display_name": "Geotechnical engineering",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 2,
-      "locations": [
-        {
-          "id": "doi:10.5339/qfarc.2018.eepd470",
-          "doi": "https://doi.org/10.5339/qfarc.2018.eepd470",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.5339/qfarc.2018.eepd470",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306525075",
-            "display_name": "Qatar Foundation Annual Research Conference (ARC)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/P4310320064",
-            "host_organization_name": "HBKU Press",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320064"
-            ],
-            "host_organization_lineage_names": [
-              "HBKU Press"
-            ],
-            "type": "conference"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Qatar Foundation Annual Research Conference Proceedings Volume 2018 Issue 1",
-          "raw_type": "proceedings-article"
-        },
-        {
-          "id": "pmh:oai:qspace.qu.edu.qa:10576/27662",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "http://hdl.handle.net/10576/27662",
-          "pdf_url": "https://qspace.qu.edu.qa/bitstream/10576/27662/1/Environmental%20Evaluation%20Risk%20Assessment%20and%20Management%20options%20of%20Abu%20Nakhla%20Treated%20Sewage%20Effluent%20TSE%20Unlined%20Pond%20Doha%20Qatar.pdf",
-          "source": {
-            "id": "https://openalex.org/S4306400014",
-            "display_name": "Qatar University QSpace (Qatar University)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I60342839",
-            "host_organization_name": "Qatar University",
-            "host_organization_lineage": [
-              "https://openalex.org/I60342839"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "",
-          "raw_type": "Conference"
-        }
-      ],
-      "best_oa_location": {
-        "id": "pmh:oai:qspace.qu.edu.qa:10576/27662",
-        "doi": null,
-        "is_oa": true,
-        "landing_page_url": "http://hdl.handle.net/10576/27662",
-        "pdf_url": "https://qspace.qu.edu.qa/bitstream/10576/27662/1/Environmental%20Evaluation%20Risk%20Assessment%20and%20Management%20options%20of%20Abu%20Nakhla%20Treated%20Sewage%20Effluent%20TSE%20Unlined%20Pond%20Doha%20Qatar.pdf",
-        "source": {
-          "id": "https://openalex.org/S4306400014",
-          "display_name": "Qatar University QSpace (Qatar University)",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/I60342839",
-          "host_organization_name": "Qatar University",
-          "host_organization_lineage": [
-            "https://openalex.org/I60342839"
-          ],
-          "host_organization_lineage_names": [],
-          "type": "repository"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": "",
-        "raw_type": "Conference"
-      },
-      "sustainable_development_goals": [
-        {
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": true,
-        "pdf": true
-      },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W2796282768.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W2796282768.grobid-xml"
-      },
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W3019476251",
-        "https://openalex.org/W2750753776",
-        "https://openalex.org/W2903909885",
-        "https://openalex.org/W6903660898",
-        "https://openalex.org/W2282499834",
-        "https://openalex.org/W2783889778",
-        "https://openalex.org/W1005513654",
-        "https://openalex.org/W4243623573",
-        "https://openalex.org/W3108071927",
-        "https://openalex.org/W4239595956"
-      ],
-      "abstract_inverted_index": {
-        "2": [
-          73
-        ],
-        "3": [
-          75
-        ],
-        "10": [
-          420
-        ],
-        "24": [
-          163
-        ],
-        "100": [
-          400
-        ],
-        "200": [
-          390
-        ],
-        "260": [
-          278
-        ],
-        "2014": [
-          136,
-          361
-        ],
-        "5000": [
-          410
-        ],
-        "The": [
-          0,
-          53,
-          104,
-          234,
-          264,
-          422,
-          460,
-          468
-        ],
-        "rapid": [
-          1
-        ],
-        "economic": [
-          2
-        ],
-        "and": [
-          3,
-          60,
-          95,
-          117,
-          137,
-          145,
-          152,
-          155,
-          196,
-          251,
-          269,
-          274,
-          324,
-          326,
-          342,
-          446,
-          499
-        ],
-        "population": [
-          4,
-          271
-        ],
-        "growth": [
-          5
-        ],
-        "of": [
-          6,
-          16,
-          19,
-          26,
-          38,
-          51,
-          55,
-          71,
-          85,
-          108,
-          127,
-          148,
-          158,
-          177,
-          181,
-          187,
-          191,
-          200,
-          212,
-          237,
-          256,
-          293,
-          317,
-          322,
-          335,
-          351,
-          365,
-          424,
-          433,
-          436,
-          453,
-          470,
-          482
-        ],
-        "Qatar": [
-          7
-        ],
-        "during": [
-          8,
-          63,
-          135
-        ],
-        "the": [
-          9,
-          36,
-          49,
-          83,
-          100,
-          109,
-          115,
-          118,
-          122,
-          149,
-          168,
-          174,
-          178,
-          182,
-          192,
-          201,
-          208,
-          217,
-          222,
-          227,
-          230,
-          238,
-          245,
-          257,
-          262,
-          294,
-          311,
-          314,
-          349,
-          352,
-          366,
-          372,
-          431,
-          437,
-          451,
-          457,
-          483,
-          492
-        ],
-        "last": [
-          10
-        ],
-        "few": [
-          11
-        ],
-        "decades": [
-          12
-        ],
-        "led": [
-          13
-        ],
-        "to": [
-          14,
-          260,
-          332,
-          443
-        ],
-        "generation": [
-          15
-        ],
-        "substantial": [
-          17
-        ],
-        "volume": [
-          18
-        ],
-        "municipal": [
-          20
-        ],
-        "treated": [
-          21
-        ],
-        "sewage": [
-          22
-        ],
-        "effluent": [
-          23
-        ],
-        "(TSE).": [
-          24
-        ],
-        "Most": [
-          25
-        ],
-        "this": [
-          27,
-          80
-        ],
-        "water": [
-          28,
-          69,
-          111,
-          159,
-          259,
-          312,
-          350,
-          378,
-          439,
-          454
-        ],
-        "was": [
-          29,
-          82,
-          112,
-          132,
-          316,
-          354,
-          384,
-          394,
-          404,
-          414
-        ],
-        "disposed": [
-          30,
-          110
-        ],
-        "into": [
-          31,
-          494
-        ],
-        "Abu": [
-          32,
-          43
-        ],
-        "Nakhla": [
-          33,
-          44
-        ],
-        "depression": [
-          34,
-          45
-        ],
-        "at": [
-          35,
-          48
-        ],
-        "outskirt": [
-          37
-        ],
-        "Doha": [
-          39
-        ],
-        "city": [
-          40
-        ],
-        "since": [
-          41
-        ],
-        "1985.": [
-          42
-        ],
-        "is": [
-          46,
-          185,
-          205,
-          229,
-          242,
-          330,
-          389,
-          399,
-          409,
-          419
-        ],
-        "situated": [
-          47
-        ],
-        "south-west": [
-          50
-        ],
-        "Doha.": [
-          52
-        ],
-        "mixture": [
-          54
-        ],
-        "these": [
-          56
-        ],
-        "effluents": [
-          57
-        ],
-        "with": [
-          58,
-          340
-        ],
-        "surface": [
-          59
-        ],
-        "ground": [
-          61,
-          465
-        ],
-        "waters": [
-          62
-        ],
-        "rainy": [
-          64
-        ],
-        "seasons": [
-          65
-        ],
-        "created": [
-          66
-        ],
-        "a": [
-          67,
-          267,
-          463,
-          503
-        ],
-        "conspicuous": [
-          68
-        ],
-        "body": [
-          70,
-          126
-        ],
-        "around": [
-          72,
-          167
-        ],
-        "by": [
-          74,
-          207,
-          244
-        ],
-        "km.": [
-          76
-        ],
-        "For": [
-          77
-        ],
-        "many": [
-          78,
-          86
-        ],
-        "years,": [
-          79
-        ],
-        "pond": [
-          81,
-          123,
-          150,
-          183,
-          258,
-          265,
-          315,
-          438,
-          461,
-          484
-        ],
-        "source": [
-          84
-        ],
-        "adverse": [
-          87
-        ],
-        "environmental": [
-          88
-        ],
-        "effects": [
-          89
-        ],
-        "such": [
-          90,
-          281,
-          300,
-          380
-        ],
-        "as": [
-          91,
-          124,
-          282,
-          475,
-          502
-        ],
-        "bad": [
-          92
-        ],
-        "odor,": [
-          93
-        ],
-        "vermin": [
-          94
-        ],
-        "elevated": [
-          96
-        ],
-        "groundwater": [
-          97,
-          224,
-          427
-        ],
-        "levels": [
-          98,
-          369
-        ],
-        "in": [
-          99,
-          298,
-          313,
-          320,
-          348,
-          359,
-          456
-        ],
-        "neighboring": [
-          101,
-          458
-        ],
-        "residential": [
-          102
-        ],
-        "areas.": [
-          103,
-          459
-        ],
-        "claims": [
-          105
-        ],
-        "that": [
-          106,
-          363
-        ],
-        "some": [
-          107,
-          478
-        ],
-        "untreated": [
-          113
-        ],
-        "aggravated": [
-          114
-        ],
-        "situation": [
-          116
-        ],
-        "local": [
-          119
-        ],
-        "community": [
-          120
-        ],
-        "considered": [
-          121
-        ],
-        "impure": [
-          125
-        ],
-        "water.": [
-          128
-        ],
-        "A": [
-          129
-        ],
-        "multiproxy": [
-          130
-        ],
-        "study": [
-          131
-        ],
-        "carried": [
-          133
-        ],
-        "out": [
-          134
-        ],
-        "2015,": [
-          138
-        ],
-        "including": [
-          139
-        ],
-        "remote": [
-          140
-        ],
-        "sensing,": [
-          141
-        ],
-        "geological,": [
-          142
-        ],
-        "geophysical": [
-          143
-        ],
-        "(resistivity-tomography)": [
-          144
-        ],
-        "geotechnical": [
-          146
-        ],
-        "investigation": [
-          147
-        ],
-        "origin": [
-          151
-        ],
-        "evolution.": [
-          153
-        ],
-        "Hydrogeological": [
-          154
-        ],
-        "hydrochemical": [
-          156
-        ],
-        "analyses": [
-          157,
-          307
-        ],
-        "samples": [
-          160
-        ],
-        "collected": [
-          161
-        ],
-        "from": [
-          162
-        ],
-        "observation": [
-          164
-        ],
-        "wells": [
-          165
-        ],
-        "drilled": [
-          166
-        ],
-        "pond.": [
-          169
-        ],
-        "These": [
-          170,
-          489
-        ],
-        "studies": [
-          171
-        ],
-        "revealed": [
-          172
-        ],
-        "that,": [
-          173,
-          310
-        ],
-        "upper": [
-          175,
-          231,
-          235
-        ],
-        "part": [
-          176,
-          236
-        ],
-        "subsurface": [
-          179
-        ],
-        "geology": [
-          180
-        ],
-        "site": [
-          184
-        ],
-        "composed": [
-          186
-        ],
-        "Tertiary": [
-          188
-        ],
-        "carbonate": [
-          189
-        ],
-        "rocks": [
-          190
-        ],
-        "Simsima/Umm": [
-          193,
-          218,
-          239
-        ],
-        "Bab": [
-          194,
-          219,
-          240
-        ],
-        "member": [
-          195,
-          199,
-          220,
-          241
-        ],
-        "Midra": [
-          197
-        ],
-        "shale": [
-          198
-        ],
-        "Dammam": [
-          202
-        ],
-        "Formation,": [
-          203,
-          210
-        ],
-        "which": [
-          204,
-          253
-        ],
-        "underlain": [
-          206
-        ],
-        "Rus": [
-          209,
-          228
-        ],
-        "both": [
-          211
-        ],
-        "Eocene": [
-          213
-        ],
-        "age.": [
-          214
-        ],
-        "In": [
-          215
-        ],
-        "Qatar,": [
-          216,
-          299
-        ],
-        "represents": [
-          221,
-          462
-        ],
-        "shallow": [
-          223
-        ],
-        "aquifer,": [
-          225
-        ],
-        "while": [
-          226
-        ],
-        "principal": [
-          232
-        ],
-        "aquifer.": [
-          233
-        ],
-        "characterized": [
-          243
-        ],
-        "presence": [
-          246,
-          469
-        ],
-        "weathered": [
-          247
-        ],
-        "weak": [
-          248
-        ],
-        "zones,": [
-          249
-        ],
-        "cracks": [
-          250
-        ],
-        "fissures,": [
-          252
-        ],
-        "enable": [
-          254
-        ],
-        "infiltration": [
-          255,
-          445
-        ],
-        "recharge": [
-          261
-        ],
-        "aquifers.": [
-          263
-        ],
-        "has": [
-          266
-        ],
-        "rich": [
-          268
-        ],
-        "diverse": [
-          270
-        ],
-        "birds,": [
-          272
-        ],
-        "fish": [
-          273
-        ],
-        "frogs,": [
-          275
-        ],
-        "hosting": [
-          276
-        ],
-        "about": [
-          277,
-          291,
-          434
-        ],
-        "bird": [
-          279
-        ],
-        "species,": [
-          280
-        ],
-        "150+": [
-          283
-        ],
-        "Greater": [
-          284
-        ],
-        "Flamingo": [
-          285
-        ],
-        "(Phoenicopterus": [
-          286
-        ],
-        "roseus).": [
-          287
-        ],
-        "It": [
-          288
-        ],
-        "also": [
-          289,
-          473
-        ],
-        "hosts": [
-          290
-        ],
-        "10%": [
-          292
-        ],
-        "total": [
-          295
-        ],
-        "plants": [
-          296
-        ],
-        "species": [
-          297
-        ],
-        "as:": [
-          301,
-          381
-        ],
-        "Phragmites": [
-          302
-        ],
-        "australis,": [
-          303
-        ],
-        "Typha": [
-          304
-        ],
-        "dominguensis.": [
-          305
-        ],
-        "Water": [
-          306
-        ],
-        "have": [
-          308,
-          486
-        ],
-        "shown": [
-          309
-        ],
-        "good": [
-          318
-        ],
-        "quality,": [
-          319
-        ],
-        "terms": [
-          321
-        ],
-        "physiochemistry": [
-          323
-        ],
-        "biological": [
-          325
-        ],
-        "microbial": [
-          327
-        ],
-        "contaminants.": [
-          328
-        ],
-        "This": [
-          329,
-          449
-        ],
-        "due": [
-          331,
-          442
-        ],
-        "Qatar's": [
-          333
-        ],
-        "use": [
-          334
-        ],
-        "advanced": [
-          336
-        ],
-        "wastewater": [
-          337
-        ],
-        "treatment": [
-          338
-        ],
-        "technologies,": [
-          339
-        ],
-        "ultrafiltration": [
-          341
-        ],
-        "ultraviolet": [
-          343
-        ],
-        "(UV).": [
-          344
-        ],
-        "Heavy": [
-          345
-        ],
-        "metals": [
-          346,
-          368
-        ],
-        "concentration": [
-          347,
-          383,
-          393,
-          403,
-          413
-        ],
-        "pond,": [
-          353
-        ],
-        "very": [
-          355
-        ],
-        "low.": [
-          356
-        ],
-        "Analyses": [
-          357
-        ],
-        "conducted": [
-          358
-        ],
-        "May": [
-          360
-        ],
-        "indicate": [
-          362
-        ],
-        "most": [
-          364
-        ],
-        "heavy": [
-          367
-        ],
-        "were": [
-          370
-        ],
-        "below": [
-          371
-        ],
-        "international": [
-          373
-        ],
-        "FAO": [
-          374,
-          387,
-          397,
-          407,
-          417
-        ],
-        "limits": [
-          375
-        ],
-        "for": [
-          376,
-          466,
-          477
-        ],
-        "irrigation": [
-          377
-        ],
-        "(FAO,1985),": [
-          379
-        ],
-        "Ni": [
-          382
-        ],
-        "2.4": [
-          385
-        ],
-        "mgL-1,": [
-          386,
-          396,
-          406,
-          416
-        ],
-        "limit": [
-          388,
-          398,
-          408,
-          418
-        ],
-        "mgL-1.": [
-          391,
-          401,
-          411,
-          421
-        ],
-        "As": [
-          392
-        ],
-        "1.0": [
-          395
-        ],
-        "Pb": [
-          402
-        ],
-        "0.8": [
-          405
-        ],
-        "Cd": [
-          412
-        ],
-        "0.0": [
-          415
-        ],
-        "results": [
-          423
-        ],
-        "our": [
-          425
-        ],
-        "3D": [
-          426
-        ],
-        "numerical": [
-          428
-        ],
-        "modelling,": [
-          429
-        ],
-        "indicated": [
-          430
-        ],
-        "loses": [
-          432
-        ],
-        "5%": [
-          435
-        ],
-        "per": [
-          440
-        ],
-        "day,": [
-          441
-        ],
-        "high": [
-          444
-        ],
-        "evaporation": [
-          447
-        ],
-        "rate.": [
-          448
-        ],
-        "causes": [
-          450
-        ],
-        "rising": [
-          452
-        ],
-        "table": [
-          455
-        ],
-        "breeding": [
-          464
-        ],
-        "mosquitos.": [
-          467
-        ],
-        "snails": [
-          471
-        ],
-        "may": [
-          472
-        ],
-        "act": [
-          474
-        ],
-        "incubators": [
-          476
-        ],
-        "parasites.": [
-          479
-        ],
-        "Management": [
-          480
-        ],
-        "options": [
-          481
-        ],
-        "site,": [
-          485
-        ],
-        "been": [
-          487
-        ],
-        "recommended.": [
-          488
-        ],
-        "include,": [
-          490
-        ],
-        "changing": [
-          491
-        ],
-        "area": [
-          493
-        ],
-        "natural": [
-          495
-        ],
-        "reserve,": [
-          496
-        ],
-        "artificial": [
-          497
-        ],
-        "oasis,": [
-          498
-        ],
-        "can": [
-          500
-        ],
-        "serve": [
-          501
-        ],
-        "meteorological": [
-          504
-        ],
-        "station.": [
-          505
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2796282768",
-      "counts_by_year": [
-        {
-          "year": 2023,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 2
-        }
-      ],
-      "updated_date": "2026-11-29T10:15:13.290424",
-      "created_date": "2018-04-13T00:00:00"
     },
     {
       "id": "https://openalex.org/W2942466463",
@@ -88488,8 +86538,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2942466463.pdf",
@@ -89398,17 +87448,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/11",
           "score": 0.5142999887466431,
-          "display_name": "Sustainable cities and communities"
+          "display_name": "Sustainable cities and communities",
+          "id": "https://metadata.un.org/sdg/11"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -91011,8 +89061,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 1,
@@ -91181,6 +89231,1956 @@
       ],
       "updated_date": "2026-11-23T12:01:36.302904",
       "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2796282768",
+      "doi": "https://doi.org/10.5339/qfarc.2018.eepd470",
+      "title": "Environmental Evaluation Risk Assessment and Management options of Abu Nakhla Treated Sewage Effluent TSE Unlined Pond Doha Qatar",
+      "display_name": "Environmental Evaluation Risk Assessment and Management options of Abu Nakhla Treated Sewage Effluent TSE Unlined Pond Doha Qatar",
+      "alternate_titles": [],
+      "publication_year": 2018,
+      "publication_date": "2018-01-01",
+      "publication_date_precision": "year",
+      "ids": {
+        "openalex": "https://openalex.org/W2796282768",
+        "doi": "https://doi.org/10.5339/qfarc.2018.eepd470",
+        "mag": "2796282768"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.5339/qfarc.2018.eepd470",
+        "doi": "https://doi.org/10.5339/qfarc.2018.eepd470",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.5339/qfarc.2018.eepd470",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306525075",
+          "display_name": "Qatar Foundation Annual Research Conference (ARC)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310320064",
+          "host_organization_name": "HBKU Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320064"
+          ],
+          "host_organization_lineage_names": [
+            "HBKU Press"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Qatar Foundation Annual Research Conference Proceedings Volume 2018 Issue 1",
+        "raw_type": "proceedings-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2796282768"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-paper",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://qspace.qu.edu.qa/bitstream/10576/27662/1/Environmental%20Evaluation%20Risk%20Assessment%20and%20Management%20options%20of%20Abu%20Nakhla%20Treated%20Sewage%20Effluent%20TSE%20Unlined%20Pond%20Doha%20Qatar.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5034062095",
+            "display_name": "Elnaiem Ali Elobaid",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9139-9966",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9139-9966"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Elnaiem Ali Elobaid",
+          "raw_affiliation_strings": [
+            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5070411489",
+            "display_name": "Fadhil Sadooni",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5027-0648",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5027-0648"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Fadhil Nomas Sadooni",
+          "raw_affiliation_strings": [
+            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5112273434",
+            "display_name": "Luc C. Lebbe",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Luc Lebbe",
+          "raw_affiliation_strings": [
+            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5037409368",
+            "display_name": "Jasper Claus",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jasper Claus",
+          "raw_affiliation_strings": [
+            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5072329737",
+            "display_name": "Charlotte Boeckaert",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Charlottee Boeckaert",
+          "raw_affiliation_strings": [
+            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5053895833",
+            "display_name": "Koenraad Muylaert",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9645-4063",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9645-4063"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Koenraad Muylaert",
+          "raw_affiliation_strings": [
+            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5037194934",
+            "display_name": "Willem Van Colen",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7523-5379",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7523-5379",
+              "https://orcid.org/0000-0003-0863-7404"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Willem Van Colen",
+          "raw_affiliation_strings": [
+            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "Stephan Van Damme",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Stephan Van Damme",
+          "raw_affiliation_strings": [
+            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5103599333",
+            "display_name": "Fathelrahman Mohamed",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Fathelrahman DafaAlla Mohamed",
+          "raw_affiliation_strings": [
+            "Qatar University, Environmental Science Center (ESC), Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Qatar University, Environmental Science Center (ESC), Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I60342839"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 1.8457,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 4,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.8218721,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 70,
+        "max": 72
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T12773",
+        "display_name": "Water Quality and Resources Studies",
+        "score": 0.18359999358654022,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2312",
+          "display_name": "Water Science and Technology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T12773",
+          "display_name": "Water Quality and Resources Studies",
+          "score": 0.18359999358654022,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2312",
+            "display_name": "Water Science and Technology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11781",
+          "display_name": "Wastewater Treatment and Reuse",
+          "score": 0.17520000040531158,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2311",
+            "display_name": "Waste Management and Disposal"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11634",
+          "display_name": "Water Quality and Pollution Assessment",
+          "score": 0.15309999883174896,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2312",
+            "display_name": "Water Science and Technology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/treated-sewage-effluent",
+          "display_name": "treated sewage effluent",
+          "score": 0.9610000252723694
+        },
+        {
+          "id": "https://openalex.org/keywords/doha",
+          "display_name": "Doha",
+          "score": 0.6700000166893005
+        },
+        {
+          "id": "https://openalex.org/keywords/groundwater-recharge",
+          "display_name": "groundwater recharge",
+          "score": 0.5690000057220459
+        },
+        {
+          "id": "https://openalex.org/keywords/dammam-formation",
+          "display_name": "Dammam Formation",
+          "score": 0.7710000276565552
+        },
+        {
+          "id": "https://openalex.org/keywords/hydrogeology",
+          "display_name": "hydrogeology",
+          "score": 0.5809999704360962
+        },
+        {
+          "id": "https://openalex.org/keywords/water-chemistry",
+          "display_name": "water chemistry",
+          "score": 0.7049999833106995
+        },
+        {
+          "id": "https://openalex.org/keywords/heavy-metals",
+          "display_name": "heavy metals",
+          "score": 0.7450000047683716
+        },
+        {
+          "id": "https://openalex.org/keywords/groundwater-contamination",
+          "display_name": "groundwater contamination",
+          "score": 0.3790000081062317
+        },
+        {
+          "id": "https://openalex.org/keywords/groundwater-level-rise",
+          "display_name": "groundwater level rise",
+          "score": 0.3190000057220459
+        },
+        {
+          "id": "https://openalex.org/keywords/environmental-risk-assessment",
+          "display_name": "environmental risk assessment",
+          "score": 0.45100000500679016
+        },
+        {
+          "id": "https://openalex.org/keywords/wetlands",
+          "display_name": "wetlands",
+          "score": 0.3490000069141388
+        },
+        {
+          "id": "https://openalex.org/keywords/greater-flamingo",
+          "display_name": "greater flamingo",
+          "score": 0.6200000047683716
+        },
+        {
+          "id": "https://openalex.org/keywords/phragmites",
+          "display_name": "Phragmites",
+          "score": 0.7860000133514404
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C76177295",
+          "wikidata": "https://www.wikidata.org/wiki/Q161598",
+          "display_name": "Groundwater",
+          "level": 2,
+          "score": 0.6348601579666138
+        },
+        {
+          "id": "https://openalex.org/C75622301",
+          "wikidata": "https://www.wikidata.org/wiki/Q208791",
+          "display_name": "Aquifer",
+          "level": 3,
+          "score": 0.6110567450523376
+        },
+        {
+          "id": "https://openalex.org/C58790150",
+          "wikidata": "https://www.wikidata.org/wiki/Q10966166",
+          "display_name": "Sewage",
+          "level": 2,
+          "score": 0.5316401720046997
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.49097517132759094
+        },
+        {
+          "id": "https://openalex.org/C33556824",
+          "wikidata": "https://www.wikidata.org/wiki/Q179509",
+          "display_name": "Hydrogeology",
+          "level": 2,
+          "score": 0.4861464202404022
+        },
+        {
+          "id": "https://openalex.org/C2908647359",
+          "wikidata": "https://www.wikidata.org/wiki/Q2625603",
+          "display_name": "Population",
+          "level": 2,
+          "score": 0.44012120366096497
+        },
+        {
+          "id": "https://openalex.org/C147455438",
+          "wikidata": "https://www.wikidata.org/wiki/Q1057706",
+          "display_name": "Effluent",
+          "level": 2,
+          "score": 0.43540048599243164
+        },
+        {
+          "id": "https://openalex.org/C76886044",
+          "wikidata": "https://www.wikidata.org/wiki/Q2883300",
+          "display_name": "Hydrology (agriculture)",
+          "level": 2,
+          "score": 0.37208467721939087
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.371337890625
+        },
+        {
+          "id": "https://openalex.org/C39432304",
+          "wikidata": "https://www.wikidata.org/wiki/Q188847",
+          "display_name": "Environmental science",
+          "level": 0,
+          "score": 0.3282371163368225
+        },
+        {
+          "id": "https://openalex.org/C87717796",
+          "wikidata": "https://www.wikidata.org/wiki/Q146326",
+          "display_name": "Environmental engineering",
+          "level": 1,
+          "score": 0.19017192721366882
+        },
+        {
+          "id": "https://openalex.org/C149923435",
+          "wikidata": "https://www.wikidata.org/wiki/Q37732",
+          "display_name": "Demography",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C144024400",
+          "wikidata": "https://www.wikidata.org/wiki/Q21201",
+          "display_name": "Sociology",
+          "level": 0,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C187320778",
+          "wikidata": "https://www.wikidata.org/wiki/Q1349130",
+          "display_name": "Geotechnical engineering",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.5339/qfarc.2018.eepd470",
+          "doi": "https://doi.org/10.5339/qfarc.2018.eepd470",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.5339/qfarc.2018.eepd470",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306525075",
+            "display_name": "Qatar Foundation Annual Research Conference (ARC)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4310320064",
+            "host_organization_name": "HBKU Press",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320064"
+            ],
+            "host_organization_lineage_names": [
+              "HBKU Press"
+            ],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Qatar Foundation Annual Research Conference Proceedings Volume 2018 Issue 1",
+          "raw_type": "proceedings-article"
+        },
+        {
+          "id": "pmh:oai:qspace.qu.edu.qa:10576/27662",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "http://hdl.handle.net/10576/27662",
+          "pdf_url": "https://qspace.qu.edu.qa/bitstream/10576/27662/1/Environmental%20Evaluation%20Risk%20Assessment%20and%20Management%20options%20of%20Abu%20Nakhla%20Treated%20Sewage%20Effluent%20TSE%20Unlined%20Pond%20Doha%20Qatar.pdf",
+          "source": {
+            "id": "https://openalex.org/S4306400014",
+            "display_name": "Qatar University QSpace (Qatar University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I60342839",
+            "host_organization_name": "Qatar University",
+            "host_organization_lineage": [
+              "https://openalex.org/I60342839"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "",
+          "raw_type": "Conference"
+        }
+      ],
+      "best_oa_location": {
+        "id": "pmh:oai:qspace.qu.edu.qa:10576/27662",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "http://hdl.handle.net/10576/27662",
+        "pdf_url": "https://qspace.qu.edu.qa/bitstream/10576/27662/1/Environmental%20Evaluation%20Risk%20Assessment%20and%20Management%20options%20of%20Abu%20Nakhla%20Treated%20Sewage%20Effluent%20TSE%20Unlined%20Pond%20Doha%20Qatar.pdf",
+        "source": {
+          "id": "https://openalex.org/S4306400014",
+          "display_name": "Qatar University QSpace (Qatar University)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I60342839",
+          "host_organization_name": "Qatar University",
+          "host_organization_lineage": [
+            "https://openalex.org/I60342839"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "",
+        "raw_type": "Conference"
+      },
+      "sustainable_development_goals": [
+        {
+          "score": 1,
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W2796282768.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W2796282768.grobid-xml"
+      },
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W3019476251",
+        "https://openalex.org/W2750753776",
+        "https://openalex.org/W2903909885",
+        "https://openalex.org/W6903660898",
+        "https://openalex.org/W2282499834",
+        "https://openalex.org/W2783889778",
+        "https://openalex.org/W1005513654",
+        "https://openalex.org/W4243623573",
+        "https://openalex.org/W3108071927",
+        "https://openalex.org/W4239595956"
+      ],
+      "abstract_inverted_index": {
+        "2": [
+          73
+        ],
+        "3": [
+          75
+        ],
+        "10": [
+          420
+        ],
+        "24": [
+          163
+        ],
+        "100": [
+          400
+        ],
+        "200": [
+          390
+        ],
+        "260": [
+          278
+        ],
+        "2014": [
+          136,
+          361
+        ],
+        "5000": [
+          410
+        ],
+        "The": [
+          0,
+          53,
+          104,
+          234,
+          264,
+          422,
+          460,
+          468
+        ],
+        "rapid": [
+          1
+        ],
+        "economic": [
+          2
+        ],
+        "and": [
+          3,
+          60,
+          95,
+          117,
+          137,
+          145,
+          152,
+          155,
+          196,
+          251,
+          269,
+          274,
+          324,
+          326,
+          342,
+          446,
+          499
+        ],
+        "population": [
+          4,
+          271
+        ],
+        "growth": [
+          5
+        ],
+        "of": [
+          6,
+          16,
+          19,
+          26,
+          38,
+          51,
+          55,
+          71,
+          85,
+          108,
+          127,
+          148,
+          158,
+          177,
+          181,
+          187,
+          191,
+          200,
+          212,
+          237,
+          256,
+          293,
+          317,
+          322,
+          335,
+          351,
+          365,
+          424,
+          433,
+          436,
+          453,
+          470,
+          482
+        ],
+        "Qatar": [
+          7
+        ],
+        "during": [
+          8,
+          63,
+          135
+        ],
+        "the": [
+          9,
+          36,
+          49,
+          83,
+          100,
+          109,
+          115,
+          118,
+          122,
+          149,
+          168,
+          174,
+          178,
+          182,
+          192,
+          201,
+          208,
+          217,
+          222,
+          227,
+          230,
+          238,
+          245,
+          257,
+          262,
+          294,
+          311,
+          314,
+          349,
+          352,
+          366,
+          372,
+          431,
+          437,
+          451,
+          457,
+          483,
+          492
+        ],
+        "last": [
+          10
+        ],
+        "few": [
+          11
+        ],
+        "decades": [
+          12
+        ],
+        "led": [
+          13
+        ],
+        "to": [
+          14,
+          260,
+          332,
+          443
+        ],
+        "generation": [
+          15
+        ],
+        "substantial": [
+          17
+        ],
+        "volume": [
+          18
+        ],
+        "municipal": [
+          20
+        ],
+        "treated": [
+          21
+        ],
+        "sewage": [
+          22
+        ],
+        "effluent": [
+          23
+        ],
+        "(TSE).": [
+          24
+        ],
+        "Most": [
+          25
+        ],
+        "this": [
+          27,
+          80
+        ],
+        "water": [
+          28,
+          69,
+          111,
+          159,
+          259,
+          312,
+          350,
+          378,
+          439,
+          454
+        ],
+        "was": [
+          29,
+          82,
+          112,
+          132,
+          316,
+          354,
+          384,
+          394,
+          404,
+          414
+        ],
+        "disposed": [
+          30,
+          110
+        ],
+        "into": [
+          31,
+          494
+        ],
+        "Abu": [
+          32,
+          43
+        ],
+        "Nakhla": [
+          33,
+          44
+        ],
+        "depression": [
+          34,
+          45
+        ],
+        "at": [
+          35,
+          48
+        ],
+        "outskirt": [
+          37
+        ],
+        "Doha": [
+          39
+        ],
+        "city": [
+          40
+        ],
+        "since": [
+          41
+        ],
+        "1985.": [
+          42
+        ],
+        "is": [
+          46,
+          185,
+          205,
+          229,
+          242,
+          330,
+          389,
+          399,
+          409,
+          419
+        ],
+        "situated": [
+          47
+        ],
+        "south-west": [
+          50
+        ],
+        "Doha.": [
+          52
+        ],
+        "mixture": [
+          54
+        ],
+        "these": [
+          56
+        ],
+        "effluents": [
+          57
+        ],
+        "with": [
+          58,
+          340
+        ],
+        "surface": [
+          59
+        ],
+        "ground": [
+          61,
+          465
+        ],
+        "waters": [
+          62
+        ],
+        "rainy": [
+          64
+        ],
+        "seasons": [
+          65
+        ],
+        "created": [
+          66
+        ],
+        "a": [
+          67,
+          267,
+          463,
+          503
+        ],
+        "conspicuous": [
+          68
+        ],
+        "body": [
+          70,
+          126
+        ],
+        "around": [
+          72,
+          167
+        ],
+        "by": [
+          74,
+          207,
+          244
+        ],
+        "km.": [
+          76
+        ],
+        "For": [
+          77
+        ],
+        "many": [
+          78,
+          86
+        ],
+        "years,": [
+          79
+        ],
+        "pond": [
+          81,
+          123,
+          150,
+          183,
+          258,
+          265,
+          315,
+          438,
+          461,
+          484
+        ],
+        "source": [
+          84
+        ],
+        "adverse": [
+          87
+        ],
+        "environmental": [
+          88
+        ],
+        "effects": [
+          89
+        ],
+        "such": [
+          90,
+          281,
+          300,
+          380
+        ],
+        "as": [
+          91,
+          124,
+          282,
+          475,
+          502
+        ],
+        "bad": [
+          92
+        ],
+        "odor,": [
+          93
+        ],
+        "vermin": [
+          94
+        ],
+        "elevated": [
+          96
+        ],
+        "groundwater": [
+          97,
+          224,
+          427
+        ],
+        "levels": [
+          98,
+          369
+        ],
+        "in": [
+          99,
+          298,
+          313,
+          320,
+          348,
+          359,
+          456
+        ],
+        "neighboring": [
+          101,
+          458
+        ],
+        "residential": [
+          102
+        ],
+        "areas.": [
+          103,
+          459
+        ],
+        "claims": [
+          105
+        ],
+        "that": [
+          106,
+          363
+        ],
+        "some": [
+          107,
+          478
+        ],
+        "untreated": [
+          113
+        ],
+        "aggravated": [
+          114
+        ],
+        "situation": [
+          116
+        ],
+        "local": [
+          119
+        ],
+        "community": [
+          120
+        ],
+        "considered": [
+          121
+        ],
+        "impure": [
+          125
+        ],
+        "water.": [
+          128
+        ],
+        "A": [
+          129
+        ],
+        "multiproxy": [
+          130
+        ],
+        "study": [
+          131
+        ],
+        "carried": [
+          133
+        ],
+        "out": [
+          134
+        ],
+        "2015,": [
+          138
+        ],
+        "including": [
+          139
+        ],
+        "remote": [
+          140
+        ],
+        "sensing,": [
+          141
+        ],
+        "geological,": [
+          142
+        ],
+        "geophysical": [
+          143
+        ],
+        "(resistivity-tomography)": [
+          144
+        ],
+        "geotechnical": [
+          146
+        ],
+        "investigation": [
+          147
+        ],
+        "origin": [
+          151
+        ],
+        "evolution.": [
+          153
+        ],
+        "Hydrogeological": [
+          154
+        ],
+        "hydrochemical": [
+          156
+        ],
+        "analyses": [
+          157,
+          307
+        ],
+        "samples": [
+          160
+        ],
+        "collected": [
+          161
+        ],
+        "from": [
+          162
+        ],
+        "observation": [
+          164
+        ],
+        "wells": [
+          165
+        ],
+        "drilled": [
+          166
+        ],
+        "pond.": [
+          169
+        ],
+        "These": [
+          170,
+          489
+        ],
+        "studies": [
+          171
+        ],
+        "revealed": [
+          172
+        ],
+        "that,": [
+          173,
+          310
+        ],
+        "upper": [
+          175,
+          231,
+          235
+        ],
+        "part": [
+          176,
+          236
+        ],
+        "subsurface": [
+          179
+        ],
+        "geology": [
+          180
+        ],
+        "site": [
+          184
+        ],
+        "composed": [
+          186
+        ],
+        "Tertiary": [
+          188
+        ],
+        "carbonate": [
+          189
+        ],
+        "rocks": [
+          190
+        ],
+        "Simsima/Umm": [
+          193,
+          218,
+          239
+        ],
+        "Bab": [
+          194,
+          219,
+          240
+        ],
+        "member": [
+          195,
+          199,
+          220,
+          241
+        ],
+        "Midra": [
+          197
+        ],
+        "shale": [
+          198
+        ],
+        "Dammam": [
+          202
+        ],
+        "Formation,": [
+          203,
+          210
+        ],
+        "which": [
+          204,
+          253
+        ],
+        "underlain": [
+          206
+        ],
+        "Rus": [
+          209,
+          228
+        ],
+        "both": [
+          211
+        ],
+        "Eocene": [
+          213
+        ],
+        "age.": [
+          214
+        ],
+        "In": [
+          215
+        ],
+        "Qatar,": [
+          216,
+          299
+        ],
+        "represents": [
+          221,
+          462
+        ],
+        "shallow": [
+          223
+        ],
+        "aquifer,": [
+          225
+        ],
+        "while": [
+          226
+        ],
+        "principal": [
+          232
+        ],
+        "aquifer.": [
+          233
+        ],
+        "characterized": [
+          243
+        ],
+        "presence": [
+          246,
+          469
+        ],
+        "weathered": [
+          247
+        ],
+        "weak": [
+          248
+        ],
+        "zones,": [
+          249
+        ],
+        "cracks": [
+          250
+        ],
+        "fissures,": [
+          252
+        ],
+        "enable": [
+          254
+        ],
+        "infiltration": [
+          255,
+          445
+        ],
+        "recharge": [
+          261
+        ],
+        "aquifers.": [
+          263
+        ],
+        "has": [
+          266
+        ],
+        "rich": [
+          268
+        ],
+        "diverse": [
+          270
+        ],
+        "birds,": [
+          272
+        ],
+        "fish": [
+          273
+        ],
+        "frogs,": [
+          275
+        ],
+        "hosting": [
+          276
+        ],
+        "about": [
+          277,
+          291,
+          434
+        ],
+        "bird": [
+          279
+        ],
+        "species,": [
+          280
+        ],
+        "150+": [
+          283
+        ],
+        "Greater": [
+          284
+        ],
+        "Flamingo": [
+          285
+        ],
+        "(Phoenicopterus": [
+          286
+        ],
+        "roseus).": [
+          287
+        ],
+        "It": [
+          288
+        ],
+        "also": [
+          289,
+          473
+        ],
+        "hosts": [
+          290
+        ],
+        "10%": [
+          292
+        ],
+        "total": [
+          295
+        ],
+        "plants": [
+          296
+        ],
+        "species": [
+          297
+        ],
+        "as:": [
+          301,
+          381
+        ],
+        "Phragmites": [
+          302
+        ],
+        "australis,": [
+          303
+        ],
+        "Typha": [
+          304
+        ],
+        "dominguensis.": [
+          305
+        ],
+        "Water": [
+          306
+        ],
+        "have": [
+          308,
+          486
+        ],
+        "shown": [
+          309
+        ],
+        "good": [
+          318
+        ],
+        "quality,": [
+          319
+        ],
+        "terms": [
+          321
+        ],
+        "physiochemistry": [
+          323
+        ],
+        "biological": [
+          325
+        ],
+        "microbial": [
+          327
+        ],
+        "contaminants.": [
+          328
+        ],
+        "This": [
+          329,
+          449
+        ],
+        "due": [
+          331,
+          442
+        ],
+        "Qatar's": [
+          333
+        ],
+        "use": [
+          334
+        ],
+        "advanced": [
+          336
+        ],
+        "wastewater": [
+          337
+        ],
+        "treatment": [
+          338
+        ],
+        "technologies,": [
+          339
+        ],
+        "ultrafiltration": [
+          341
+        ],
+        "ultraviolet": [
+          343
+        ],
+        "(UV).": [
+          344
+        ],
+        "Heavy": [
+          345
+        ],
+        "metals": [
+          346,
+          368
+        ],
+        "concentration": [
+          347,
+          383,
+          393,
+          403,
+          413
+        ],
+        "pond,": [
+          353
+        ],
+        "very": [
+          355
+        ],
+        "low.": [
+          356
+        ],
+        "Analyses": [
+          357
+        ],
+        "conducted": [
+          358
+        ],
+        "May": [
+          360
+        ],
+        "indicate": [
+          362
+        ],
+        "most": [
+          364
+        ],
+        "heavy": [
+          367
+        ],
+        "were": [
+          370
+        ],
+        "below": [
+          371
+        ],
+        "international": [
+          373
+        ],
+        "FAO": [
+          374,
+          387,
+          397,
+          407,
+          417
+        ],
+        "limits": [
+          375
+        ],
+        "for": [
+          376,
+          466,
+          477
+        ],
+        "irrigation": [
+          377
+        ],
+        "(FAO,1985),": [
+          379
+        ],
+        "Ni": [
+          382
+        ],
+        "2.4": [
+          385
+        ],
+        "mgL-1,": [
+          386,
+          396,
+          406,
+          416
+        ],
+        "limit": [
+          388,
+          398,
+          408,
+          418
+        ],
+        "mgL-1.": [
+          391,
+          401,
+          411,
+          421
+        ],
+        "As": [
+          392
+        ],
+        "1.0": [
+          395
+        ],
+        "Pb": [
+          402
+        ],
+        "0.8": [
+          405
+        ],
+        "Cd": [
+          412
+        ],
+        "0.0": [
+          415
+        ],
+        "results": [
+          423
+        ],
+        "our": [
+          425
+        ],
+        "3D": [
+          426
+        ],
+        "numerical": [
+          428
+        ],
+        "modelling,": [
+          429
+        ],
+        "indicated": [
+          430
+        ],
+        "loses": [
+          432
+        ],
+        "5%": [
+          435
+        ],
+        "per": [
+          440
+        ],
+        "day,": [
+          441
+        ],
+        "high": [
+          444
+        ],
+        "evaporation": [
+          447
+        ],
+        "rate.": [
+          448
+        ],
+        "causes": [
+          450
+        ],
+        "rising": [
+          452
+        ],
+        "table": [
+          455
+        ],
+        "breeding": [
+          464
+        ],
+        "mosquitos.": [
+          467
+        ],
+        "snails": [
+          471
+        ],
+        "may": [
+          472
+        ],
+        "act": [
+          474
+        ],
+        "incubators": [
+          476
+        ],
+        "parasites.": [
+          479
+        ],
+        "Management": [
+          480
+        ],
+        "options": [
+          481
+        ],
+        "site,": [
+          485
+        ],
+        "been": [
+          487
+        ],
+        "recommended.": [
+          488
+        ],
+        "include,": [
+          490
+        ],
+        "changing": [
+          491
+        ],
+        "area": [
+          493
+        ],
+        "natural": [
+          495
+        ],
+        "reserve,": [
+          496
+        ],
+        "artificial": [
+          497
+        ],
+        "oasis,": [
+          498
+        ],
+        "can": [
+          500
+        ],
+        "serve": [
+          501
+        ],
+        "meteorological": [
+          504
+        ],
+        "station.": [
+          505
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2796282768",
+      "counts_by_year": [
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        }
+      ],
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "created_date": "2018-04-13T00:00:00"
     },
     {
       "id": "https://openalex.org/W3126617317",
@@ -91814,8 +91814,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 55,
@@ -92996,8 +92996,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -94723,8 +94723,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -97685,8 +97685,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 117,
@@ -98572,8 +98572,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4362584973.pdf",
@@ -99437,8 +99437,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -101721,8 +101721,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -103201,8 +103201,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -104545,8 +104545,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 21,
@@ -104976,8 +104976,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -105696,13 +105696,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6481,
+      "fwci": 0.6755,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6182348,
+        "value": 0.63065226,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -106090,8 +106090,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3207614801.pdf",
@@ -107114,8 +107114,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4224294682.pdf",
@@ -108110,17 +108110,17 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -108467,8 +108467,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -109808,17 +109808,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/11",
           "score": 0.5142999887466431,
-          "display_name": "Sustainable cities and communities"
+          "display_name": "Sustainable cities and communities",
+          "id": "https://metadata.un.org/sdg/11"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -111278,17 +111278,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -111795,8 +111795,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -112172,8 +112172,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -112578,8 +112578,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -113187,8 +113187,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -113558,8 +113558,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -113924,8 +113924,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -114293,8 +114293,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -114760,8 +114760,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3036695321.pdf",
@@ -116406,8 +116406,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4312290890.pdf",
@@ -116999,8 +116999,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4312435439.pdf",
@@ -117547,8 +117547,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4389562204.pdf",
@@ -118394,8 +118394,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4391532219.pdf",
@@ -119428,8 +119428,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4399515790.pdf",
@@ -120325,8 +120325,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -120757,8 +120757,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -121424,22 +121424,22 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
           "score": 0.7605999708175659,
-          "display_name": "Life on land"
+          "display_name": "Life on land",
+          "id": "https://metadata.un.org/sdg/15"
         },
         {
-          "id": "https://metadata.un.org/sdg/2",
           "score": 0.6875,
-          "display_name": "Zero hunger"
+          "display_name": "Zero hunger",
+          "id": "https://metadata.un.org/sdg/2"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -122023,8 +122023,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4408523099.pdf",
@@ -122759,9 +122759,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -122782,8 +122782,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4412902228.pdf",
@@ -123983,8 +123983,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 60,
@@ -124695,8 +124695,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -125244,8 +125244,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 43,
@@ -125942,8 +125942,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -126599,8 +126599,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 65,
@@ -127310,8 +127310,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 83,
@@ -127906,8 +127906,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -128727,8 +128727,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -129461,9 +129461,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.46149998903274536,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -129496,8 +129496,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 43,
@@ -129583,7 +129583,7 @@
         "doi": "https://doi.org/10.1111/sed.70117",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1111/sed.70117",
-        "pdf_url": null,
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/sed.70117",
         "source": {
           "id": "https://openalex.org/S42573498",
           "display_name": "Sedimentology",
@@ -129639,7 +129639,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "hybrid",
-        "oa_url": "https://doi.org/10.1111/sed.70117",
+        "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/sed.70117",
         "any_repository_has_fulltext": false
       },
       "authorships": [
@@ -130023,7 +130023,7 @@
       },
       "fwci": 0,
       "is_authors_truncated": false,
-      "has_fulltext": false,
+      "has_fulltext": true,
       "cited_by_count": 0,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
@@ -130349,7 +130349,7 @@
           "doi": "https://doi.org/10.1111/sed.70117",
           "is_oa": true,
           "landing_page_url": "https://doi.org/10.1111/sed.70117",
-          "pdf_url": null,
+          "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/sed.70117",
           "source": {
             "id": "https://openalex.org/S42573498",
             "display_name": "Sedimentology",
@@ -130397,7 +130397,7 @@
         "doi": "https://doi.org/10.1111/sed.70117",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1111/sed.70117",
-        "pdf_url": null,
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/sed.70117",
         "source": {
           "id": "https://openalex.org/S42573498",
           "display_name": "Sedimentology",
@@ -130458,10 +130458,13 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": true,
+        "grobid_xml": true
       },
-      "content_urls": null,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W7155190194.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W7155190194.grobid-xml"
+      },
       "referenced_works_count": 55,
       "referenced_works": [
         "https://openalex.org/W24059762",
@@ -131232,7 +131235,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7155190194",
       "counts_by_year": [],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2026-04-23T00:00:00"
     },
     {
@@ -132249,8 +132252,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7165799940.pdf",

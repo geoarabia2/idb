@@ -253,7 +253,7 @@
       {
         "id": "https://openalex.org/T13205",
         "display_name": "Geological and Geophysical Studies Worldwide",
-        "value": 0.0000719,
+        "value": 0.0000718,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -287,7 +287,7 @@
       {
         "id": "https://openalex.org/T13177",
         "display_name": "Geological and Geophysical Studies",
-        "value": 0.0000516,
+        "value": 0.0000515,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -384,7 +384,7 @@
       {
         "year": 1985,
         "works_count": 2,
-        "oa_works_count": 1,
+        "oa_works_count": 0,
         "cited_by_count": 0
       },
       {
@@ -517,7 +517,7 @@
         "year": 2017,
         "works_count": 6,
         "oa_works_count": 2,
-        "cited_by_count": 321
+        "cited_by_count": 323
       },
       {
         "year": 2018,
@@ -571,7 +571,7 @@
         "year": 2026,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 553
+        "cited_by_count": 551
       }
     ],
     "display_name_alternatives": [
@@ -590,7 +590,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5103098706",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5103098706",
-    "updated_date": "2026-12-05T11:58:10",
+    "updated_date": "2026-12-06T13:59:19",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1026,13 +1026,13 @@
         "value_usd": 3370
       },
       "apc_paid": null,
-      "fwci": 20.9881,
+      "fwci": 20.9359,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 886,
+      "cited_by_count": 885,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99891245,
+        "value": 0.99891076,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -1794,7 +1794,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 98
+          "cited_by_count": 97
         },
         {
           "year": 2025,
@@ -1853,7 +1853,7 @@
           "cited_by_count": 16
         }
       ],
-      "updated_date": "2026-12-04T08:57:22.847569",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -2576,13 +2576,13 @@
         "currency": "USD",
         "value_usd": 3370
       },
-      "fwci": 2.9043,
+      "fwci": 2.851,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 871,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92727273,
+        "value": 0.92592593,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6445,13 +6445,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 9.3,
+      "fwci": 9.3414,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 362,
+      "cited_by_count": 363,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98979592,
+        "value": 0.98983051,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6807,7 +6807,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 21
+          "cited_by_count": 22
         },
         {
           "year": 2016,
@@ -6830,7 +6830,7 @@
           "cited_by_count": 14
         }
       ],
-      "updated_date": "2026-12-04T08:57:22.847569",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -20485,13 +20485,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.72,
+      "fwci": 3.7366,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 105,
+      "cited_by_count": 104,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92176871,
+        "value": 0.9220339,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -20829,7 +20829,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 5
+          "cited_by_count": 4
         },
         {
           "year": 2025,
@@ -20888,7 +20888,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-12-04T08:57:22.847569",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -23193,13 +23193,13 @@
         "value_usd": 3700
       },
       "apc_paid": null,
-      "fwci": 0.8209,
+      "fwci": 0.8201,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 87,
+      "cited_by_count": 88,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.67430548,
+        "value": 0.67430796,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23594,7 +23594,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2016,
@@ -23617,7 +23617,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-04T08:57:22.847569",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -25399,13 +25399,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2809,
+      "fwci": 1.2877,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 50,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74339623,
+        "value": 0.7433604,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -25670,7 +25670,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 54,
+      "referenced_works_count": 52,
       "referenced_works": [
         "https://openalex.org/W1963607549",
         "https://openalex.org/W1968490727",
@@ -25723,9 +25723,7 @@
         "https://openalex.org/W2158148944",
         "https://openalex.org/W2167682437",
         "https://openalex.org/W2169447826",
-        "https://openalex.org/W2174216460",
-        "https://openalex.org/W4238491033",
-        "https://openalex.org/W4240410629"
+        "https://openalex.org/W2174216460"
       ],
       "related_works": [
         "https://openalex.org/W3131125926",
@@ -26304,7 +26302,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -28424,13 +28422,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8329,
+      "fwci": 0.8309,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 39,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63155183,
+        "value": 0.63116022,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -28803,7 +28801,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 75,
+      "referenced_works_count": 74,
       "referenced_works": [
         "https://openalex.org/W396911382",
         "https://openalex.org/W644298511",
@@ -28878,8 +28876,7 @@
         "https://openalex.org/W2464920582",
         "https://openalex.org/W2472301123",
         "https://openalex.org/W2551514925",
-        "https://openalex.org/W2999006960",
-        "https://openalex.org/W4250000701"
+        "https://openalex.org/W2999006960"
       ],
       "related_works": [
         "https://openalex.org/W2144203676",
@@ -29593,7 +29590,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2017-11-10T00:00:00"
     },
     {
@@ -38032,13 +38029,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.5155,
+      "fwci": 3.5731,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90036452,
+        "value": 0.9019725,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -45836,9 +45833,9 @@
       "primary_location": {
         "id": "doi:10.3133/ofr853",
         "doi": "https://doi.org/10.3133/ofr853",
-        "is_oa": true,
+        "is_oa": false,
         "landing_page_url": "https://doi.org/10.3133/ofr853",
-        "pdf_url": "https://pubs.usgs.gov/of/1985/0003/report.pdf",
+        "pdf_url": null,
         "source": {
           "id": "https://openalex.org/S4210194219",
           "display_name": "Antarctica A Keystone in a Changing World",
@@ -45886,9 +45883,9 @@
         "crossref"
       ],
       "open_access": {
-        "is_oa": true,
-        "oa_status": "bronze",
-        "oa_url": "https://pubs.usgs.gov/of/1985/0003/report.pdf",
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
         "any_repository_has_fulltext": false
       },
       "authorships": [
@@ -46260,9 +46257,9 @@
         {
           "id": "doi:10.3133/ofr853",
           "doi": "https://doi.org/10.3133/ofr853",
-          "is_oa": true,
+          "is_oa": false,
           "landing_page_url": "https://doi.org/10.3133/ofr853",
-          "pdf_url": "https://pubs.usgs.gov/of/1985/0003/report.pdf",
+          "pdf_url": null,
           "source": {
             "id": "https://openalex.org/S4210194219",
             "display_name": "Antarctica A Keystone in a Changing World",
@@ -46299,77 +46296,27 @@
           "raw_type": "report-component"
         }
       ],
-      "best_oa_location": {
-        "id": "doi:10.3133/ofr853",
-        "doi": "https://doi.org/10.3133/ofr853",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.3133/ofr853",
-        "pdf_url": "https://pubs.usgs.gov/of/1985/0003/report.pdf",
-        "source": {
-          "id": "https://openalex.org/S4210194219",
-          "display_name": "Antarctica A Keystone in a Changing World",
-          "issn_l": "0196-1497",
-          "issn": [
-            "0196-1497",
-            "2331-1258",
-            "2332-4899"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "poland-20",
-            "russia-white-list-4"
-          ],
-          "host_organization": "https://openalex.org/P4310316088",
-          "host_organization_name": "United States Department of the Interior",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310316088"
-          ],
-          "host_organization_lineage_names": [
-            "United States Department of the Interior"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Open-File Report",
-        "raw_type": "report-component"
-      },
+      "best_oa_location": null,
       "sustainable_development_goals": [],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "pdf": false,
+        "grobid_xml": false
       },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W194073010.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W194073010.grobid-xml"
-      },
-      "referenced_works_count": 16,
+      "content_urls": null,
+      "referenced_works_count": 9,
       "referenced_works": [
-        "https://openalex.org/W110878735",
-        "https://openalex.org/W114807343",
         "https://openalex.org/W133063272",
-        "https://openalex.org/W151464013",
-        "https://openalex.org/W195523536",
-        "https://openalex.org/W206771164",
-        "https://openalex.org/W409640756",
+        "https://openalex.org/W1516298588",
         "https://openalex.org/W1986014776",
         "https://openalex.org/W2021987309",
         "https://openalex.org/W2026475967",
         "https://openalex.org/W2052055789",
-        "https://openalex.org/W2063660996",
-        "https://openalex.org/W2081673195",
         "https://openalex.org/W2082527909",
         "https://openalex.org/W2114979400",
-        "https://openalex.org/W3102965265"
+        "https://openalex.org/W3211223037"
       ],
       "related_works": [
         "https://openalex.org/W116830446",
@@ -47205,7 +47152,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -52156,21 +52103,23 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 14,
+      "referenced_works_count": 16,
       "referenced_works": [
         "https://openalex.org/W110878735",
+        "https://openalex.org/W114807343",
+        "https://openalex.org/W133063272",
+        "https://openalex.org/W151464013",
         "https://openalex.org/W195523536",
         "https://openalex.org/W206771164",
-        "https://openalex.org/W1529013836",
+        "https://openalex.org/W409640756",
         "https://openalex.org/W1986014776",
-        "https://openalex.org/W1992690763",
         "https://openalex.org/W2021987309",
         "https://openalex.org/W2026475967",
+        "https://openalex.org/W2052055789",
         "https://openalex.org/W2063660996",
         "https://openalex.org/W2081673195",
         "https://openalex.org/W2082527909",
         "https://openalex.org/W2114979400",
-        "https://openalex.org/W2554295816",
         "https://openalex.org/W3102965265"
       ],
       "related_works": [
@@ -52188,7 +52137,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2189266572",
       "counts_by_year": [],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {

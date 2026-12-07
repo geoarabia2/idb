@@ -1253,9 +1253,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.965499997138977,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "score": 0.965499997138977
         }
       ],
       "study_designs": [],
@@ -2065,7 +2065,7 @@
         "doi": "https://doi.org/10.1007/s00767-017-0388-6",
         "mag": "2790764243"
       },
-      "language": "no",
+      "language": "en",
       "primary_location": {
         "id": "doi:10.1007/s00767-017-0388-6",
         "doi": "https://doi.org/10.1007/s00767-017-0388-6",
@@ -2260,13 +2260,13 @@
         "value_usd": 2290
       },
       "apc_paid": null,
-      "fwci": 0.9383,
+      "fwci": 0.9381,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68624014,
+        "value": 0.68517378,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2593,9 +2593,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -2673,7 +2673,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2018-03-29T00:00:00"
     },
     {
@@ -10062,9 +10062,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.8970999717712402,
           "id": "https://metadata.un.org/sdg/9",
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.8970999717712402
         }
       ],
       "study_designs": [],
@@ -11755,9 +11755,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "score": 0.6618000268936157
         }
       ],
       "study_designs": [],

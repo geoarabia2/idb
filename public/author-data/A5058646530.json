@@ -21,7 +21,7 @@
     ],
     "full_name": "DROSTE, HENK, Shell Research B.V.,",
     "works_count": 52,
-    "cited_by_count": 2783,
+    "cited_by_count": 2782,
     "summary_stats": {
       "2yr_mean_citedness": 2.6666666666666665,
       "h_index": 22,
@@ -257,7 +257,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000722,
+        "value": 0.0000721,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -274,7 +274,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000496,
+        "value": 0.0000495,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -291,7 +291,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000458,
+        "value": 0.0000456,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -308,7 +308,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000363,
+        "value": 0.0000362,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -325,7 +325,7 @@
       {
         "id": "https://openalex.org/T13177",
         "display_name": "Geological and Geophysical Studies",
-        "value": 0.0000228,
+        "value": 0.0000227,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -461,7 +461,7 @@
         "year": 2012,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 100
+        "cited_by_count": 99
       },
       {
         "year": 2013,
@@ -491,7 +491,7 @@
         "year": 2017,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 134
+        "cited_by_count": 135
       },
       {
         "year": 2018,
@@ -563,7 +563,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5058646530",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5058646530",
-    "updated_date": "2026-12-05T11:58:10",
+    "updated_date": "2026-12-06T13:59:19",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -782,13 +782,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.9023,
+      "fwci": 7.9186,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 607,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97114724,
+        "value": 0.97119342,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2077,7 +2077,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 24
+          "cited_by_count": 25
         },
         {
           "year": 2016,
@@ -2097,10 +2097,10 @@
         },
         {
           "year": 2012,
-          "cited_by_count": 23
+          "cited_by_count": 22
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -7246,13 +7246,13 @@
         "value_usd": 4250
       },
       "apc_paid": null,
-      "fwci": 4.521,
+      "fwci": 4.5306,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 162,
+      "cited_by_count": 161,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9296021,
+        "value": 0.92951798,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8150,7 +8150,7 @@
           "cited_by_count": 10
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11069,8 +11069,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.5351999998092651
         }
       ],
@@ -34319,8 +34319,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water",
           "score": 1
         }
       ],
@@ -40352,18 +40352,18 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.2796,
+      "fwci": 3.348,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83552015,
+        "value": 0.83787466,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 57,
+        "min": 56,
         "max": 65
       },
       "biblio": {
@@ -48048,8 +48048,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.4399999976158142
         }
       ],

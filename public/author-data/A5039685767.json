@@ -24,7 +24,7 @@
     ],
     "full_name": "Vecoli, Marco",
     "works_count": 142,
-    "cited_by_count": 3499,
+    "cited_by_count": 3501,
     "summary_stats": {
       "2yr_mean_citedness": 0.42857142857142855,
       "h_index": 36,
@@ -368,7 +368,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0001801,
+        "value": 0.0001797,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -385,7 +385,7 @@
       {
         "id": "https://openalex.org/T10955",
         "display_name": "Paleontology and Evolutionary Biology",
-        "value": 0.000151,
+        "value": 0.0001508,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -402,7 +402,7 @@
       {
         "id": "https://openalex.org/T13811",
         "display_name": "Earth Systems and Cosmic Evolution",
-        "value": 0.0001085,
+        "value": 0.0001083,
         "subfield": {
           "id": "https://openalex.org/subfields/2306",
           "display_name": "Global and Planetary Change"
@@ -419,7 +419,7 @@
       {
         "id": "https://openalex.org/T11354",
         "display_name": "Evolution and Paleontology Studies",
-        "value": 0.000086,
+        "value": 0.0000859,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -436,7 +436,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000632,
+        "value": 0.0000631,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -638,7 +638,7 @@
         "year": 2020,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 189
+        "cited_by_count": 190
       },
       {
         "year": 2021,
@@ -674,7 +674,7 @@
         "year": 2026,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 202
+        "cited_by_count": 203
       }
     ],
     "display_name_alternatives": [
@@ -695,7 +695,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5039685767",
     "awards_count": 1,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5039685767",
-    "updated_date": "2026-12-05T11:58:10",
+    "updated_date": "2026-12-06T13:59:19",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1486,8 +1486,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.7778000235557556,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 0.7778000235557556
         }
       ],
       "study_designs": [],
@@ -2292,7 +2292,7 @@
       "fwci": 0.9092,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 197,
+      "cited_by_count": 199,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0.63414634,
@@ -2760,7 +2760,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 10
+          "cited_by_count": 11
         },
         {
           "year": 2025,
@@ -2784,7 +2784,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 13
+          "cited_by_count": 14
         },
         {
           "year": 2019,
@@ -2819,7 +2819,7 @@
           "cited_by_count": 11
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -3307,13 +3307,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 0.573,
+      "fwci": 0.5873,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 165,
+      "cited_by_count": 164,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.51282051,
+        "value": 0.525,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3945,7 +3945,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 15
+          "cited_by_count": 14
         },
         {
           "year": 2024,
@@ -3996,7 +3996,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -13092,8 +13092,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -14131,8 +14131,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -17012,13 +17012,13 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/15",
-          "score": 1,
-          "display_name": "Life on land"
+          "display_name": "Life on land",
+          "score": 1
         },
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.75,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.75
         }
       ],
       "study_designs": [],
@@ -23959,8 +23959,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -26934,8 +26934,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -37292,6 +37292,1316 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
+      "id": "https://openalex.org/W2791922014",
+      "doi": "https://doi.org/10.1016/j.palaeo.2018.02.004",
+      "title": "Organic matter deposition in the Ghadames Basin (Libya) during the Late Devonian—A multidisciplinary approach",
+      "display_name": "Organic matter deposition in the Ghadames Basin (Libya) during the Late Devonian—A multidisciplinary approach",
+      "alternate_titles": [],
+      "publication_year": 2018,
+      "publication_date": "2018-02-09",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W2791922014",
+        "doi": "https://doi.org/10.1016/j.palaeo.2018.02.004",
+        "mag": "2791922014"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/j.palaeo.2018.02.004",
+        "doi": "https://doi.org/10.1016/j.palaeo.2018.02.004",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.palaeo.2018.02.004",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S159210951",
+          "display_name": "Palaeogeography Palaeoclimatology Palaeoecology",
+          "issn_l": "0031-0182",
+          "issn": [
+            "0031-0182",
+            "1872-616X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-2",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2791922014"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://hal.sorbonne-universite.fr/hal-01780055v1/file/PALAEO_2017_747.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5004160583",
+            "display_name": "Armelle Riboulleau",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2717-8330",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2717-8330"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2279609970",
+              "display_name": "Université de Lille",
+              "ror": "https://ror.org/02kzqn938",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2279609970"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2802487185",
+              "display_name": "Université du littoral côte d'opale",
+              "ror": "https://ror.org/02gdcg342",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2802487185"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210161208",
+              "display_name": "Laboratoire d’Océanologie et de Géosciences",
+              "ror": "https://ror.org/05m14rs93",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I2802487185",
+                "https://openalex.org/I2802818602",
+                "https://openalex.org/I4210090127",
+                "https://openalex.org/I4210131494",
+                "https://openalex.org/I4210148025",
+                "https://openalex.org/I4210161208",
+                "https://openalex.org/I4210166444"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Armelle Riboulleau",
+          "raw_affiliation_strings": [
+            "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
+            "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I2802487185",
+                "https://openalex.org/I4210161208"
+              ]
+            },
+            {
+              "raw_affiliation_string": "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)",
+              "institution_ids": [
+                "https://openalex.org/I4210161208"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5019612695",
+            "display_name": "Amalia Spina",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1284-2574",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1284-2574"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I27483092",
+              "display_name": "University of Perugia",
+              "ror": "https://ror.org/00x27da85",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I27483092"
+              ]
+            }
+          ],
+          "countries": [
+            "IT"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Amalia Spina",
+          "raw_affiliation_strings": [
+            "Department of Physics and Geology, University of Perugia, Perugia, Italy",
+            "UNIPG - Università degli Studi di Perugia = University of Perugia (piazza Università, 1, 06123 Perugia - Italy)"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-1284-2574",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics and Geology, University of Perugia, Perugia, Italy",
+              "institution_ids": [
+                "https://openalex.org/I27483092"
+              ]
+            },
+            {
+              "raw_affiliation_string": "UNIPG - Università degli Studi di Perugia = University of Perugia (piazza Università, 1, 06123 Perugia - Italy)",
+              "institution_ids": [
+                "https://openalex.org/I27483092"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5039685767",
+            "display_name": "Marco Vecoli",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9203-7625",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9203-7625"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2279609970",
+              "display_name": "Université de Lille",
+              "ror": "https://ror.org/02kzqn938",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2279609970"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210148734",
+              "display_name": "Unité Évolution, Écologie et Paléontologie",
+              "ror": "https://ror.org/04y91dy23",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I4210137101",
+                "https://openalex.org/I4210139971",
+                "https://openalex.org/I4210148734"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Marco Vecoli",
+          "raw_affiliation_strings": [
+            "Evolution, Ecologie et Paléontologie - UMR CNRS 8198, Université de Lille, 59655 Villeneuve d'Ascq, France",
+            "Evo-Eco-Paléo (EEP) - Évolution, Écologie et Paléontologie (Evo-Eco-Paleo) - UMR 8198 (EvoEcoPaléo - UMR 8198, CNRS et Université de Lille - Bâtiment SN2, Cité Scientifique - 59655 Villeneuve d'Ascq - France)"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Evolution, Ecologie et Paléontologie - UMR CNRS 8198, Université de Lille, 59655 Villeneuve d'Ascq, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I4210148734"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Evo-Eco-Paléo (EEP) - Évolution, Écologie et Paléontologie (Evo-Eco-Paleo) - UMR 8198 (EvoEcoPaléo - UMR 8198, CNRS et Université de Lille - Bâtiment SN2, Cité Scientifique - 59655 Villeneuve d'Ascq - France)",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I4210148734"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5013507683",
+            "display_name": "Laurent Riquier",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5510-2061",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5510-2061"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210097099",
+              "display_name": "Institut des Sciences de la Terre de Paris",
+              "ror": "https://ror.org/00xagyq07",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I39804081",
+                "https://openalex.org/I4210097099",
+                "https://openalex.org/I4210148025"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405264447",
+              "display_name": "Université Pierre-et-Marie-Curie",
+              "ror": "https://ror.org/01yvrd251",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I39804081",
+                "https://openalex.org/I4405264447"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Laurent Riquier",
+          "raw_affiliation_strings": [
+            "Sorbonne Universités, UPMC Univ. Paris 06, CNRS, UMR ISTeP, 75252 Paris, France",
+            "EMBS - Evolution et Modélisation des Bassins Sédimentaires (4, Place Jussieu 75252 PARIS Cedex 05 - France)"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Sorbonne Universités, UPMC Univ. Paris 06, CNRS, UMR ISTeP, 75252 Paris, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I4210097099",
+                "https://openalex.org/I4405264447"
+              ]
+            },
+            {
+              "raw_affiliation_string": "EMBS - Evolution et Modélisation des Bassins Sédimentaires (4, Place Jussieu 75252 PARIS Cedex 05 - France)",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5002830228",
+            "display_name": "Melesio Quijada",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7300-983X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7300-983X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2279609970",
+              "display_name": "Université de Lille",
+              "ror": "https://ror.org/02kzqn938",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2279609970"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2802487185",
+              "display_name": "Université du littoral côte d'opale",
+              "ror": "https://ror.org/02gdcg342",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2802487185"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210161208",
+              "display_name": "Laboratoire d’Océanologie et de Géosciences",
+              "ror": "https://ror.org/05m14rs93",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I2802487185",
+                "https://openalex.org/I2802818602",
+                "https://openalex.org/I4210090127",
+                "https://openalex.org/I4210131494",
+                "https://openalex.org/I4210148025",
+                "https://openalex.org/I4210161208",
+                "https://openalex.org/I4210166444"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Melesio Quijada",
+          "raw_affiliation_strings": [
+            "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
+            "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I2802487185",
+                "https://openalex.org/I4210161208"
+              ]
+            },
+            {
+              "raw_affiliation_string": "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)",
+              "institution_ids": [
+                "https://openalex.org/I4210161208"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5020511134",
+            "display_name": "Nicolas Tribovillard",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3493-5579",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3493-5579"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2279609970",
+              "display_name": "Université de Lille",
+              "ror": "https://ror.org/02kzqn938",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2279609970"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2802487185",
+              "display_name": "Université du littoral côte d'opale",
+              "ror": "https://ror.org/02gdcg342",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2802487185"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210161208",
+              "display_name": "Laboratoire d’Océanologie et de Géosciences",
+              "ror": "https://ror.org/05m14rs93",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I2802487185",
+                "https://openalex.org/I2802818602",
+                "https://openalex.org/I4210090127",
+                "https://openalex.org/I4210131494",
+                "https://openalex.org/I4210148025",
+                "https://openalex.org/I4210161208",
+                "https://openalex.org/I4210166444"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nicolas Tribovillard",
+          "raw_affiliation_strings": [
+            "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
+            "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-3493-5579",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I2802487185",
+                "https://openalex.org/I4210161208"
+              ]
+            },
+            {
+              "raw_affiliation_string": "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)",
+              "institution_ids": [
+                "https://openalex.org/I4210161208"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5064858776",
+            "display_name": "Olivier Averbuch",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8480-1176",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8480-1176"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2279609970",
+              "display_name": "Université de Lille",
+              "ror": "https://ror.org/02kzqn938",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2279609970"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2802487185",
+              "display_name": "Université du littoral côte d'opale",
+              "ror": "https://ror.org/02gdcg342",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2802487185"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210161208",
+              "display_name": "Laboratoire d’Océanologie et de Géosciences",
+              "ror": "https://ror.org/05m14rs93",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I2802487185",
+                "https://openalex.org/I2802818602",
+                "https://openalex.org/I4210090127",
+                "https://openalex.org/I4210131494",
+                "https://openalex.org/I4210148025",
+                "https://openalex.org/I4210161208",
+                "https://openalex.org/I4210166444"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Olivier Averbuch",
+          "raw_affiliation_strings": [
+            "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
+            "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-8480-1176",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2279609970",
+                "https://openalex.org/I2802487185",
+                "https://openalex.org/I4210161208"
+              ]
+            },
+            {
+              "raw_affiliation_string": "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)",
+              "institution_ids": [
+                "https://openalex.org/I4210161208"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 8,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5004160583"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I1294671590",
+        "https://openalex.org/I2279609970",
+        "https://openalex.org/I2802487185",
+        "https://openalex.org/I4210161208"
+      ],
+      "apc_list": {
+        "value": 3210,
+        "currency": "USD",
+        "value_usd": 3210
+      },
+      "apc_paid": null,
+      "fwci": 2.3524,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 32,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.88534367,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 91,
+        "max": 92
+      },
+      "biblio": {
+        "volume": "497",
+        "issue": null,
+        "first_page": "37",
+        "last_page": "51"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "score": 0.9922000169754028,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.9922000169754028,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.003700000001117587,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.0019000000320374966,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/organic-matter-deposition",
+          "display_name": "organic matter deposition",
+          "score": 0.9649999737739563
+        },
+        {
+          "id": "https://openalex.org/keywords/late-devonian",
+          "display_name": "Late Devonian",
+          "score": 0.9010000228881836
+        },
+        {
+          "id": "https://openalex.org/keywords/ghadames-basin",
+          "display_name": "Ghadames Basin",
+          "score": 0.9919999837875366
+        },
+        {
+          "id": "https://openalex.org/keywords/petroleum-source-rocks",
+          "display_name": "petroleum source rocks",
+          "score": 0.7900000214576721
+        },
+        {
+          "id": "https://openalex.org/keywords/anoxia",
+          "display_name": "anoxia",
+          "score": 0.593999981880188
+        },
+        {
+          "id": "https://openalex.org/keywords/primary-productivity",
+          "display_name": "primary productivity",
+          "score": 0.8040000200271606
+        },
+        {
+          "id": "https://openalex.org/keywords/eustasy",
+          "display_name": "eustasy",
+          "score": 0.8180000185966492
+        },
+        {
+          "id": "https://openalex.org/keywords/terrigenous-organic-matter",
+          "display_name": "terrestrial organic matter",
+          "score": 0.7599999904632568
+        },
+        {
+          "id": "https://openalex.org/keywords/organic-matter-preservation",
+          "display_name": "organic matter preservation",
+          "score": 0.6800000071525574
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.748366117477417
+        },
+        {
+          "id": "https://openalex.org/C48743137",
+          "wikidata": "https://www.wikidata.org/wiki/Q1783121",
+          "display_name": "Organic matter",
+          "level": 2,
+          "score": 0.7457424402236938
+        },
+        {
+          "id": "https://openalex.org/C181727316",
+          "wikidata": "https://www.wikidata.org/wiki/Q678023",
+          "display_name": "Late Devonian extinction",
+          "level": 4,
+          "score": 0.6758318543434143
+        },
+        {
+          "id": "https://openalex.org/C86839594",
+          "wikidata": "https://www.wikidata.org/wiki/Q579649",
+          "display_name": "Photic zone",
+          "level": 4,
+          "score": 0.6443887948989868
+        },
+        {
+          "id": "https://openalex.org/C108970007",
+          "wikidata": "https://www.wikidata.org/wiki/Q568324",
+          "display_name": "Anoxic waters",
+          "level": 2,
+          "score": 0.5762010812759399
+        },
+        {
+          "id": "https://openalex.org/C107832698",
+          "wikidata": "https://www.wikidata.org/wiki/Q65955",
+          "display_name": "Devonian",
+          "level": 2,
+          "score": 0.5684977173805237
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.49123328924179077
+        },
+        {
+          "id": "https://openalex.org/C126559015",
+          "wikidata": "https://www.wikidata.org/wiki/Q1988844",
+          "display_name": "Source rock",
+          "level": 3,
+          "score": 0.4257458448410034
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.419971764087677
+        },
+        {
+          "id": "https://openalex.org/C2780173749",
+          "wikidata": "https://www.wikidata.org/wiki/Q7445310",
+          "display_name": "Sedimentary organic matter",
+          "level": 3,
+          "score": 0.41074150800704956
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.4103321135044098
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.3650825619697571
+        },
+        {
+          "id": "https://openalex.org/C111368507",
+          "wikidata": "https://www.wikidata.org/wiki/Q43518",
+          "display_name": "Oceanography",
+          "level": 1,
+          "score": 0.20101940631866455
+        },
+        {
+          "id": "https://openalex.org/C2780892065",
+          "wikidata": "https://www.wikidata.org/wiki/Q184755",
+          "display_name": "Phytoplankton",
+          "level": 3,
+          "score": 0.1580658257007599
+        },
+        {
+          "id": "https://openalex.org/C185592680",
+          "wikidata": "https://www.wikidata.org/wiki/Q2329",
+          "display_name": "Chemistry",
+          "level": 0,
+          "score": 0.09114938974380493
+        },
+        {
+          "id": "https://openalex.org/C178790620",
+          "wikidata": "https://www.wikidata.org/wiki/Q11351",
+          "display_name": "Organic chemistry",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C149918038",
+          "wikidata": "https://www.wikidata.org/wiki/Q133738",
+          "display_name": "Carboniferous",
+          "level": 3,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C142796444",
+          "wikidata": "https://www.wikidata.org/wiki/Q181394",
+          "display_name": "Nutrient",
+          "level": 2,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 4,
+      "locations": [
+        {
+          "id": "doi:10.1016/j.palaeo.2018.02.004",
+          "doi": "https://doi.org/10.1016/j.palaeo.2018.02.004",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.palaeo.2018.02.004",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S159210951",
+            "display_name": "Palaeogeography Palaeoclimatology Palaeoecology",
+            "issn_l": "0031-0182",
+            "issn": [
+              "0031-0182",
+              "1872-616X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-b",
+              "jufo-2",
+              "norway-2",
+              "poland-100",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:HAL:hal-01780055v1",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://hal.sorbonne-universite.fr/hal-01780055",
+          "pdf_url": "https://hal.sorbonne-universite.fr/hal-01780055v1/file/PALAEO_2017_747.pdf",
+          "source": {
+            "id": "https://openalex.org/S4306402512",
+            "display_name": "HAL",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I4405252976",
+            "host_organization_name": "Centre pour la Communication Scientifique Directe",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405252976"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "license_id": "https://openalex.org/licenses/other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "Palaeogeography, Palaeoclimatology, Palaeoecology, 2018, 497, pp.37-51. &#x27E8;10.1016/j.palaeo.2018.02.004&#x27E9;",
+          "raw_type": "info:eu-repo/semantics/article"
+        },
+        {
+          "id": "pmh:oai:lilloa.univ-lille.fr:20.500.12210/34503",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "http://hdl.handle.net/20.500.12210/34503",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306402203",
+            "display_name": "LillOA (Université de Lille (University Of Lille))",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I2279609970",
+            "host_organization_name": "Université de Lille",
+            "host_organization_lineage": [
+              "https://openalex.org/I2279609970"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "license_id": "https://openalex.org/licenses/other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "",
+          "raw_type": "info:eu-repo/semantics/article"
+        },
+        {
+          "id": "pmh:oai:lilloa.univ-lille.fr:20.500.12210/72375",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "http://hdl.handle.net/20.500.12210/72375",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306402203",
+            "display_name": "LillOA (Université de Lille (University Of Lille))",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I2279609970",
+            "host_organization_name": "Université de Lille",
+            "host_organization_lineage": [
+              "https://openalex.org/I2279609970"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "license_id": "https://openalex.org/licenses/other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "",
+          "raw_type": "info:eu-repo/semantics/article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "pmh:oai:HAL:hal-01780055v1",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://hal.sorbonne-universite.fr/hal-01780055",
+        "pdf_url": "https://hal.sorbonne-universite.fr/hal-01780055v1/file/PALAEO_2017_747.pdf",
+        "source": {
+          "id": "https://openalex.org/S4306402512",
+          "display_name": "HAL",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4405252976",
+          "host_organization_name": "Centre pour la Communication Scientifique Directe",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405252976"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "other-oa",
+        "license_id": "https://openalex.org/licenses/other-oa",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "Palaeogeography, Palaeoclimatology, Palaeoecology, 2018, 497, pp.37-51. &#x27E8;10.1016/j.palaeo.2018.02.004&#x27E9;",
+        "raw_type": "info:eu-repo/semantics/article"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G3285433804",
+          "display_name": "Global perspectives on the terrestrialization process",
+          "funder_award_id": "ANR-10-BLAN-0607",
+          "funder_id": "https://openalex.org/F4320320883",
+          "funder_display_name": "Agence Nationale de la Recherche"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320320883",
+          "display_name": "Agence Nationale de la Recherche",
+          "ror": "https://ror.org/00rbzpz17"
+        }
+      ],
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W2791922014.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W2791922014.grobid-xml"
+      },
+      "referenced_works_count": 115,
+      "referenced_works": [
+        "https://openalex.org/W30614123",
+        "https://openalex.org/W171237382",
+        "https://openalex.org/W363252523",
+        "https://openalex.org/W387629427",
+        "https://openalex.org/W1510182959",
+        "https://openalex.org/W1581571809",
+        "https://openalex.org/W1648236804",
+        "https://openalex.org/W1966384168",
+        "https://openalex.org/W1969558356",
+        "https://openalex.org/W1972385486",
+        "https://openalex.org/W1973893544",
+        "https://openalex.org/W1975620620",
+        "https://openalex.org/W1978105167",
+        "https://openalex.org/W1978295352",
+        "https://openalex.org/W1980642926",
+        "https://openalex.org/W1983262056",
+        "https://openalex.org/W1984538495",
+        "https://openalex.org/W1988508637",
+        "https://openalex.org/W1990100158",
+        "https://openalex.org/W1992578419",
+        "https://openalex.org/W1992683410",
+        "https://openalex.org/W1992713158",
+        "https://openalex.org/W1995336154",
+        "https://openalex.org/W1995575035",
+        "https://openalex.org/W1997756468",
+        "https://openalex.org/W1998138507",
+        "https://openalex.org/W1998420479",
+        "https://openalex.org/W2000232244",
+        "https://openalex.org/W2001614108",
+        "https://openalex.org/W2003336507",
+        "https://openalex.org/W2004579979",
+        "https://openalex.org/W2004995192",
+        "https://openalex.org/W2005029962",
+        "https://openalex.org/W2005353275",
+        "https://openalex.org/W2005428926",
+        "https://openalex.org/W2007929566",
+        "https://openalex.org/W2008975622",
+        "https://openalex.org/W2009588513",
+        "https://openalex.org/W2009607369",
+        "https://openalex.org/W2016645135",
+        "https://openalex.org/W2019338098",
+        "https://openalex.org/W2019355929",
+        "https://openalex.org/W2019839279",
+        "https://openalex.org/W2020886444",
+        "https://openalex.org/W2023340085",
+        "https://openalex.org/W2025703665",
+        "https://openalex.org/W2030178661",
+        "https://openalex.org/W2030584186",
+        "https://openalex.org/W2032155609",
+        "https://openalex.org/W2034111496",
+        "https://openalex.org/W2035341192",
+        "https://openalex.org/W2037451857",
+        "https://openalex.org/W2037603460",
+        "https://openalex.org/W2037680694",
+        "https://openalex.org/W2039932620",
+        "https://openalex.org/W2042642249",
+        "https://openalex.org/W2043438570",
+        "https://openalex.org/W2045105366",
+        "https://openalex.org/W2048794556",
+        "https://openalex.org/W2049621326",
+        "https://openalex.org/W2050307181",
+        "https://openalex.org/W2053080324",
+        "https://openalex.org/W2055561004",
+        "https://openalex.org/W2055994329",
+        "https://openalex.org/W2056091230",
+        "https://openalex.org/W2057589450",
+        "https://openalex.org/W2072452222",
+        "https://openalex.org/W2076389367",
+        "https://openalex.org/W2076854433",
+        "https://openalex.org/W2076907994",
+        "https://openalex.org/W2077005422",
+        "https://openalex.org/W2080159193",
+        "https://openalex.org/W2080824741",
+        "https://openalex.org/W2083645617",
+        "https://openalex.org/W2085075988",
+        "https://openalex.org/W2085719400",
+        "https://openalex.org/W2086812157",
+        "https://openalex.org/W2088617006",
+        "https://openalex.org/W2089194183",
+        "https://openalex.org/W2093561073",
+        "https://openalex.org/W2115360246",
+        "https://openalex.org/W2116272763",
+        "https://openalex.org/W2119855749",
+        "https://openalex.org/W2120358125",
+        "https://openalex.org/W2121579714",
+        "https://openalex.org/W2123812497",
+        "https://openalex.org/W2126049533",
+        "https://openalex.org/W2128116599",
+        "https://openalex.org/W2128671902",
+        "https://openalex.org/W2128870723",
+        "https://openalex.org/W2130529687",
+        "https://openalex.org/W2130837160",
+        "https://openalex.org/W2131523833",
+        "https://openalex.org/W2139499143",
+        "https://openalex.org/W2140801787",
+        "https://openalex.org/W2145628284",
+        "https://openalex.org/W2149006659",
+        "https://openalex.org/W2149081058",
+        "https://openalex.org/W2155186233",
+        "https://openalex.org/W2155509258",
+        "https://openalex.org/W2159927481",
+        "https://openalex.org/W2161868623",
+        "https://openalex.org/W2162402178",
+        "https://openalex.org/W2169814266",
+        "https://openalex.org/W2229240053",
+        "https://openalex.org/W2265339695",
+        "https://openalex.org/W2327983678",
+        "https://openalex.org/W2403204400",
+        "https://openalex.org/W2495771092",
+        "https://openalex.org/W3021227993",
+        "https://openalex.org/W3216447391",
+        "https://openalex.org/W4211128516",
+        "https://openalex.org/W4242460581",
+        "https://openalex.org/W7024133469",
+        "https://openalex.org/W7060910563"
+      ],
+      "related_works": [
+        "https://openalex.org/W2140801787",
+        "https://openalex.org/W2155186233",
+        "https://openalex.org/W2051117887",
+        "https://openalex.org/W1885616762",
+        "https://openalex.org/W2078506299",
+        "https://openalex.org/W2796364778",
+        "https://openalex.org/W2403204400",
+        "https://openalex.org/W2302794965",
+        "https://openalex.org/W7047525697",
+        "https://openalex.org/W2626158774"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2791922014",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 9
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        }
+      ],
+      "updated_date": "2026-12-06T13:09:03.798945",
+      "created_date": "2018-03-29T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W1985534617",
       "doi": "https://doi.org/10.1016/j.revpalbo.2006.10.003",
       "title": "Latest Ordovician–early Silurian chitinozoans from the eastern Alborz Mountain Range, Kopet–Dagh region, northeastern Iran: biostratigraphy and palaeobiogeography",
@@ -38874,1316 +40184,6 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
-      "id": "https://openalex.org/W2791922014",
-      "doi": "https://doi.org/10.1016/j.palaeo.2018.02.004",
-      "title": "Organic matter deposition in the Ghadames Basin (Libya) during the Late Devonian—A multidisciplinary approach",
-      "display_name": "Organic matter deposition in the Ghadames Basin (Libya) during the Late Devonian—A multidisciplinary approach",
-      "alternate_titles": [],
-      "publication_year": 2018,
-      "publication_date": "2018-02-09",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W2791922014",
-        "doi": "https://doi.org/10.1016/j.palaeo.2018.02.004",
-        "mag": "2791922014"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/j.palaeo.2018.02.004",
-        "doi": "https://doi.org/10.1016/j.palaeo.2018.02.004",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/j.palaeo.2018.02.004",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S159210951",
-          "display_name": "Palaeogeography Palaeoclimatology Palaeoecology",
-          "issn_l": "0031-0182",
-          "issn": [
-            "0031-0182",
-            "1872-616X"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "anvur-scientific",
-            "cwts-core",
-            "dongbi-b",
-            "jufo-2",
-            "norway-2",
-            "poland-100",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Palaeogeography, Palaeoclimatology, Palaeoecology",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2791922014"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "green",
-        "oa_url": "https://hal.sorbonne-universite.fr/hal-01780055v1/file/PALAEO_2017_747.pdf",
-        "any_repository_has_fulltext": true
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5004160583",
-            "display_name": "Armelle Riboulleau",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2717-8330",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2717-8330"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I2279609970",
-              "display_name": "Université de Lille",
-              "ror": "https://ror.org/02kzqn938",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2279609970"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I2802487185",
-              "display_name": "Université du littoral côte d'opale",
-              "ror": "https://ror.org/02gdcg342",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2802487185"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210161208",
-              "display_name": "Laboratoire d’Océanologie et de Géosciences",
-              "ror": "https://ror.org/05m14rs93",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I2802487185",
-                "https://openalex.org/I2802818602",
-                "https://openalex.org/I4210090127",
-                "https://openalex.org/I4210131494",
-                "https://openalex.org/I4210148025",
-                "https://openalex.org/I4210161208",
-                "https://openalex.org/I4210166444"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Armelle Riboulleau",
-          "raw_affiliation_strings": [
-            "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
-            "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I2802487185",
-                "https://openalex.org/I4210161208"
-              ]
-            },
-            {
-              "raw_affiliation_string": "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)",
-              "institution_ids": [
-                "https://openalex.org/I4210161208"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5019612695",
-            "display_name": "Amalia Spina",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-1284-2574",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-1284-2574"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I27483092",
-              "display_name": "University of Perugia",
-              "ror": "https://ror.org/00x27da85",
-              "country_code": "IT",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I27483092"
-              ]
-            }
-          ],
-          "countries": [
-            "IT"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Amalia Spina",
-          "raw_affiliation_strings": [
-            "Department of Physics and Geology, University of Perugia, Perugia, Italy",
-            "UNIPG - Università degli Studi di Perugia = University of Perugia (piazza Università, 1, 06123 Perugia - Italy)"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0003-1284-2574",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Physics and Geology, University of Perugia, Perugia, Italy",
-              "institution_ids": [
-                "https://openalex.org/I27483092"
-              ]
-            },
-            {
-              "raw_affiliation_string": "UNIPG - Università degli Studi di Perugia = University of Perugia (piazza Università, 1, 06123 Perugia - Italy)",
-              "institution_ids": [
-                "https://openalex.org/I27483092"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5039685767",
-            "display_name": "Marco Vecoli",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-9203-7625",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-9203-7625"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I2279609970",
-              "display_name": "Université de Lille",
-              "ror": "https://ror.org/02kzqn938",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2279609970"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210148734",
-              "display_name": "Unité Évolution, Écologie et Paléontologie",
-              "ror": "https://ror.org/04y91dy23",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I4210137101",
-                "https://openalex.org/I4210139971",
-                "https://openalex.org/I4210148734"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Marco Vecoli",
-          "raw_affiliation_strings": [
-            "Evolution, Ecologie et Paléontologie - UMR CNRS 8198, Université de Lille, 59655 Villeneuve d'Ascq, France",
-            "Evo-Eco-Paléo (EEP) - Évolution, Écologie et Paléontologie (Evo-Eco-Paleo) - UMR 8198 (EvoEcoPaléo - UMR 8198, CNRS et Université de Lille - Bâtiment SN2, Cité Scientifique - 59655 Villeneuve d'Ascq - France)"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Evolution, Ecologie et Paléontologie - UMR CNRS 8198, Université de Lille, 59655 Villeneuve d'Ascq, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I4210148734"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Evo-Eco-Paléo (EEP) - Évolution, Écologie et Paléontologie (Evo-Eco-Paleo) - UMR 8198 (EvoEcoPaléo - UMR 8198, CNRS et Université de Lille - Bâtiment SN2, Cité Scientifique - 59655 Villeneuve d'Ascq - France)",
-              "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I4210148734"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5013507683",
-            "display_name": "Laurent Riquier",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-5510-2061",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-5510-2061"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210097099",
-              "display_name": "Institut des Sciences de la Terre de Paris",
-              "ror": "https://ror.org/00xagyq07",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I39804081",
-                "https://openalex.org/I4210097099",
-                "https://openalex.org/I4210148025"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4405264447",
-              "display_name": "Université Pierre-et-Marie-Curie",
-              "ror": "https://ror.org/01yvrd251",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I39804081",
-                "https://openalex.org/I4405264447"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Laurent Riquier",
-          "raw_affiliation_strings": [
-            "Sorbonne Universités, UPMC Univ. Paris 06, CNRS, UMR ISTeP, 75252 Paris, France",
-            "EMBS - Evolution et Modélisation des Bassins Sédimentaires (4, Place Jussieu 75252 PARIS Cedex 05 - France)"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Sorbonne Universités, UPMC Univ. Paris 06, CNRS, UMR ISTeP, 75252 Paris, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I4210097099",
-                "https://openalex.org/I4405264447"
-              ]
-            },
-            {
-              "raw_affiliation_string": "EMBS - Evolution et Modélisation des Bassins Sédimentaires (4, Place Jussieu 75252 PARIS Cedex 05 - France)",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5002830228",
-            "display_name": "Melesio Quijada",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-7300-983X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-7300-983X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I2279609970",
-              "display_name": "Université de Lille",
-              "ror": "https://ror.org/02kzqn938",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2279609970"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I2802487185",
-              "display_name": "Université du littoral côte d'opale",
-              "ror": "https://ror.org/02gdcg342",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2802487185"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210161208",
-              "display_name": "Laboratoire d’Océanologie et de Géosciences",
-              "ror": "https://ror.org/05m14rs93",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I2802487185",
-                "https://openalex.org/I2802818602",
-                "https://openalex.org/I4210090127",
-                "https://openalex.org/I4210131494",
-                "https://openalex.org/I4210148025",
-                "https://openalex.org/I4210161208",
-                "https://openalex.org/I4210166444"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Melesio Quijada",
-          "raw_affiliation_strings": [
-            "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
-            "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I2802487185",
-                "https://openalex.org/I4210161208"
-              ]
-            },
-            {
-              "raw_affiliation_string": "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)",
-              "institution_ids": [
-                "https://openalex.org/I4210161208"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5020511134",
-            "display_name": "Nicolas Tribovillard",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-3493-5579",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-3493-5579"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I2279609970",
-              "display_name": "Université de Lille",
-              "ror": "https://ror.org/02kzqn938",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2279609970"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I2802487185",
-              "display_name": "Université du littoral côte d'opale",
-              "ror": "https://ror.org/02gdcg342",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2802487185"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210161208",
-              "display_name": "Laboratoire d’Océanologie et de Géosciences",
-              "ror": "https://ror.org/05m14rs93",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I2802487185",
-                "https://openalex.org/I2802818602",
-                "https://openalex.org/I4210090127",
-                "https://openalex.org/I4210131494",
-                "https://openalex.org/I4210148025",
-                "https://openalex.org/I4210161208",
-                "https://openalex.org/I4210166444"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Nicolas Tribovillard",
-          "raw_affiliation_strings": [
-            "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
-            "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0003-3493-5579",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I2802487185",
-                "https://openalex.org/I4210161208"
-              ]
-            },
-            {
-              "raw_affiliation_string": "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)",
-              "institution_ids": [
-                "https://openalex.org/I4210161208"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5064858776",
-            "display_name": "Olivier Averbuch",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-8480-1176",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-8480-1176"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I2279609970",
-              "display_name": "Université de Lille",
-              "ror": "https://ror.org/02kzqn938",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2279609970"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I2802487185",
-              "display_name": "Université du littoral côte d'opale",
-              "ror": "https://ror.org/02gdcg342",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2802487185"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210161208",
-              "display_name": "Laboratoire d’Océanologie et de Géosciences",
-              "ror": "https://ror.org/05m14rs93",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I2802487185",
-                "https://openalex.org/I2802818602",
-                "https://openalex.org/I4210090127",
-                "https://openalex.org/I4210131494",
-                "https://openalex.org/I4210148025",
-                "https://openalex.org/I4210161208",
-                "https://openalex.org/I4210166444"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Olivier Averbuch",
-          "raw_affiliation_strings": [
-            "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
-            "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0002-8480-1176",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Laboratoire d'Océanologie et de Géosciences, UMR 8187, Université de Lille, CNRS, Université du Littoral Côte d'Opale, 59655 Villeneuve d'Ascq, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2279609970",
-                "https://openalex.org/I2802487185",
-                "https://openalex.org/I4210161208"
-              ]
-            },
-            {
-              "raw_affiliation_string": "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)",
-              "institution_ids": [
-                "https://openalex.org/I4210161208"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 8,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5004160583"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I1294671590",
-        "https://openalex.org/I2279609970",
-        "https://openalex.org/I2802487185",
-        "https://openalex.org/I4210161208"
-      ],
-      "apc_list": {
-        "value": 3210,
-        "currency": "USD",
-        "value_usd": 3210
-      },
-      "apc_paid": null,
-      "fwci": 2.3549,
-      "is_authors_truncated": false,
-      "has_fulltext": true,
-      "cited_by_count": 31,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.8852337,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 90,
-        "max": 91
-      },
-      "biblio": {
-        "volume": "497",
-        "issue": null,
-        "first_page": "37",
-        "last_page": "51"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10109",
-        "display_name": "Paleontology and Stratigraphy of Fossils",
-        "score": 0.9922000169754028,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1911",
-          "display_name": "Paleontology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.9922000169754028,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.003700000001117587,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.0019000000320374966,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/organic-matter-deposition",
-          "display_name": "organic matter deposition",
-          "score": 0.9649999737739563
-        },
-        {
-          "id": "https://openalex.org/keywords/late-devonian",
-          "display_name": "Late Devonian",
-          "score": 0.9010000228881836
-        },
-        {
-          "id": "https://openalex.org/keywords/ghadames-basin",
-          "display_name": "Ghadames Basin",
-          "score": 0.9919999837875366
-        },
-        {
-          "id": "https://openalex.org/keywords/petroleum-source-rocks",
-          "display_name": "petroleum source rocks",
-          "score": 0.7900000214576721
-        },
-        {
-          "id": "https://openalex.org/keywords/anoxia",
-          "display_name": "anoxia",
-          "score": 0.593999981880188
-        },
-        {
-          "id": "https://openalex.org/keywords/primary-productivity",
-          "display_name": "primary productivity",
-          "score": 0.8040000200271606
-        },
-        {
-          "id": "https://openalex.org/keywords/eustasy",
-          "display_name": "eustasy",
-          "score": 0.8180000185966492
-        },
-        {
-          "id": "https://openalex.org/keywords/terrigenous-organic-matter",
-          "display_name": "terrestrial organic matter",
-          "score": 0.7599999904632568
-        },
-        {
-          "id": "https://openalex.org/keywords/organic-matter-preservation",
-          "display_name": "organic matter preservation",
-          "score": 0.6800000071525574
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.748366117477417
-        },
-        {
-          "id": "https://openalex.org/C48743137",
-          "wikidata": "https://www.wikidata.org/wiki/Q1783121",
-          "display_name": "Organic matter",
-          "level": 2,
-          "score": 0.7457424402236938
-        },
-        {
-          "id": "https://openalex.org/C181727316",
-          "wikidata": "https://www.wikidata.org/wiki/Q678023",
-          "display_name": "Late Devonian extinction",
-          "level": 4,
-          "score": 0.6758318543434143
-        },
-        {
-          "id": "https://openalex.org/C86839594",
-          "wikidata": "https://www.wikidata.org/wiki/Q579649",
-          "display_name": "Photic zone",
-          "level": 4,
-          "score": 0.6443887948989868
-        },
-        {
-          "id": "https://openalex.org/C108970007",
-          "wikidata": "https://www.wikidata.org/wiki/Q568324",
-          "display_name": "Anoxic waters",
-          "level": 2,
-          "score": 0.5762010812759399
-        },
-        {
-          "id": "https://openalex.org/C107832698",
-          "wikidata": "https://www.wikidata.org/wiki/Q65955",
-          "display_name": "Devonian",
-          "level": 2,
-          "score": 0.5684977173805237
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.49123328924179077
-        },
-        {
-          "id": "https://openalex.org/C126559015",
-          "wikidata": "https://www.wikidata.org/wiki/Q1988844",
-          "display_name": "Source rock",
-          "level": 3,
-          "score": 0.4257458448410034
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.419971764087677
-        },
-        {
-          "id": "https://openalex.org/C2780173749",
-          "wikidata": "https://www.wikidata.org/wiki/Q7445310",
-          "display_name": "Sedimentary organic matter",
-          "level": 3,
-          "score": 0.41074150800704956
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.4103321135044098
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.3650825619697571
-        },
-        {
-          "id": "https://openalex.org/C111368507",
-          "wikidata": "https://www.wikidata.org/wiki/Q43518",
-          "display_name": "Oceanography",
-          "level": 1,
-          "score": 0.20101940631866455
-        },
-        {
-          "id": "https://openalex.org/C2780892065",
-          "wikidata": "https://www.wikidata.org/wiki/Q184755",
-          "display_name": "Phytoplankton",
-          "level": 3,
-          "score": 0.1580658257007599
-        },
-        {
-          "id": "https://openalex.org/C185592680",
-          "wikidata": "https://www.wikidata.org/wiki/Q2329",
-          "display_name": "Chemistry",
-          "level": 0,
-          "score": 0.09114938974380493
-        },
-        {
-          "id": "https://openalex.org/C178790620",
-          "wikidata": "https://www.wikidata.org/wiki/Q11351",
-          "display_name": "Organic chemistry",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C149918038",
-          "wikidata": "https://www.wikidata.org/wiki/Q133738",
-          "display_name": "Carboniferous",
-          "level": 3,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C142796444",
-          "wikidata": "https://www.wikidata.org/wiki/Q181394",
-          "display_name": "Nutrient",
-          "level": 2,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 4,
-      "locations": [
-        {
-          "id": "doi:10.1016/j.palaeo.2018.02.004",
-          "doi": "https://doi.org/10.1016/j.palaeo.2018.02.004",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/j.palaeo.2018.02.004",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S159210951",
-            "display_name": "Palaeogeography Palaeoclimatology Palaeoecology",
-            "issn_l": "0031-0182",
-            "issn": [
-              "0031-0182",
-              "1872-616X"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "anvur-scientific",
-              "cwts-core",
-              "dongbi-b",
-              "jufo-2",
-              "norway-2",
-              "poland-100",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Palaeogeography, Palaeoclimatology, Palaeoecology",
-          "raw_type": "journal-article"
-        },
-        {
-          "id": "pmh:oai:HAL:hal-01780055v1",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "https://hal.sorbonne-universite.fr/hal-01780055",
-          "pdf_url": "https://hal.sorbonne-universite.fr/hal-01780055v1/file/PALAEO_2017_747.pdf",
-          "source": {
-            "id": "https://openalex.org/S4306402512",
-            "display_name": "HAL",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I4405252976",
-            "host_organization_name": "Centre pour la Communication Scientifique Directe",
-            "host_organization_lineage": [
-              "https://openalex.org/I4405252976"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": "other-oa",
-          "license_id": "https://openalex.org/licenses/other-oa",
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "Palaeogeography, Palaeoclimatology, Palaeoecology, 2018, 497, pp.37-51. &#x27E8;10.1016/j.palaeo.2018.02.004&#x27E9;",
-          "raw_type": "info:eu-repo/semantics/article"
-        },
-        {
-          "id": "pmh:oai:lilloa.univ-lille.fr:20.500.12210/34503",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "http://hdl.handle.net/20.500.12210/34503",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306402203",
-            "display_name": "LillOA (Université de Lille (University Of Lille))",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I2279609970",
-            "host_organization_name": "Université de Lille",
-            "host_organization_lineage": [
-              "https://openalex.org/I2279609970"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": "other-oa",
-          "license_id": "https://openalex.org/licenses/other-oa",
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "",
-          "raw_type": "info:eu-repo/semantics/article"
-        },
-        {
-          "id": "pmh:oai:lilloa.univ-lille.fr:20.500.12210/72375",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "http://hdl.handle.net/20.500.12210/72375",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306402203",
-            "display_name": "LillOA (Université de Lille (University Of Lille))",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I2279609970",
-            "host_organization_name": "Université de Lille",
-            "host_organization_lineage": [
-              "https://openalex.org/I2279609970"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": "other-oa",
-          "license_id": "https://openalex.org/licenses/other-oa",
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "",
-          "raw_type": "info:eu-repo/semantics/article"
-        }
-      ],
-      "best_oa_location": {
-        "id": "pmh:oai:HAL:hal-01780055v1",
-        "doi": null,
-        "is_oa": true,
-        "landing_page_url": "https://hal.sorbonne-universite.fr/hal-01780055",
-        "pdf_url": "https://hal.sorbonne-universite.fr/hal-01780055v1/file/PALAEO_2017_747.pdf",
-        "source": {
-          "id": "https://openalex.org/S4306402512",
-          "display_name": "HAL",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/I4405252976",
-          "host_organization_name": "Centre pour la Communication Scientifique Directe",
-          "host_organization_lineage": [
-            "https://openalex.org/I4405252976"
-          ],
-          "host_organization_lineage_names": [],
-          "type": "repository"
-        },
-        "license": "other-oa",
-        "license_id": "https://openalex.org/licenses/other-oa",
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": "Palaeogeography, Palaeoclimatology, Palaeoecology, 2018, 497, pp.37-51. &#x27E8;10.1016/j.palaeo.2018.02.004&#x27E9;",
-        "raw_type": "info:eu-repo/semantics/article"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [
-        {
-          "id": "https://openalex.org/G3285433804",
-          "display_name": "Global perspectives on the terrestrialization process",
-          "funder_award_id": "ANR-10-BLAN-0607",
-          "funder_id": "https://openalex.org/F4320320883",
-          "funder_display_name": "Agence Nationale de la Recherche"
-        }
-      ],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320320883",
-          "display_name": "Agence Nationale de la Recherche",
-          "ror": "https://ror.org/00rbzpz17"
-        }
-      ],
-      "has_content": {
-        "pdf": true,
-        "grobid_xml": true
-      },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W2791922014.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W2791922014.grobid-xml"
-      },
-      "referenced_works_count": 115,
-      "referenced_works": [
-        "https://openalex.org/W30614123",
-        "https://openalex.org/W171237382",
-        "https://openalex.org/W363252523",
-        "https://openalex.org/W387629427",
-        "https://openalex.org/W1510182959",
-        "https://openalex.org/W1581571809",
-        "https://openalex.org/W1648236804",
-        "https://openalex.org/W1966384168",
-        "https://openalex.org/W1969558356",
-        "https://openalex.org/W1972385486",
-        "https://openalex.org/W1973893544",
-        "https://openalex.org/W1975620620",
-        "https://openalex.org/W1978105167",
-        "https://openalex.org/W1978295352",
-        "https://openalex.org/W1980642926",
-        "https://openalex.org/W1983262056",
-        "https://openalex.org/W1984538495",
-        "https://openalex.org/W1988508637",
-        "https://openalex.org/W1990100158",
-        "https://openalex.org/W1992578419",
-        "https://openalex.org/W1992683410",
-        "https://openalex.org/W1992713158",
-        "https://openalex.org/W1995336154",
-        "https://openalex.org/W1995575035",
-        "https://openalex.org/W1997756468",
-        "https://openalex.org/W1998138507",
-        "https://openalex.org/W1998420479",
-        "https://openalex.org/W2000232244",
-        "https://openalex.org/W2001614108",
-        "https://openalex.org/W2003336507",
-        "https://openalex.org/W2004579979",
-        "https://openalex.org/W2004995192",
-        "https://openalex.org/W2005029962",
-        "https://openalex.org/W2005353275",
-        "https://openalex.org/W2005428926",
-        "https://openalex.org/W2007929566",
-        "https://openalex.org/W2008975622",
-        "https://openalex.org/W2009588513",
-        "https://openalex.org/W2009607369",
-        "https://openalex.org/W2016645135",
-        "https://openalex.org/W2019338098",
-        "https://openalex.org/W2019355929",
-        "https://openalex.org/W2019839279",
-        "https://openalex.org/W2020886444",
-        "https://openalex.org/W2023340085",
-        "https://openalex.org/W2025703665",
-        "https://openalex.org/W2030178661",
-        "https://openalex.org/W2030584186",
-        "https://openalex.org/W2032155609",
-        "https://openalex.org/W2034111496",
-        "https://openalex.org/W2035341192",
-        "https://openalex.org/W2037451857",
-        "https://openalex.org/W2037603460",
-        "https://openalex.org/W2037680694",
-        "https://openalex.org/W2039932620",
-        "https://openalex.org/W2042642249",
-        "https://openalex.org/W2043438570",
-        "https://openalex.org/W2045105366",
-        "https://openalex.org/W2048794556",
-        "https://openalex.org/W2049621326",
-        "https://openalex.org/W2050307181",
-        "https://openalex.org/W2053080324",
-        "https://openalex.org/W2055561004",
-        "https://openalex.org/W2055994329",
-        "https://openalex.org/W2056091230",
-        "https://openalex.org/W2057589450",
-        "https://openalex.org/W2072452222",
-        "https://openalex.org/W2076389367",
-        "https://openalex.org/W2076854433",
-        "https://openalex.org/W2076907994",
-        "https://openalex.org/W2077005422",
-        "https://openalex.org/W2080159193",
-        "https://openalex.org/W2080824741",
-        "https://openalex.org/W2083645617",
-        "https://openalex.org/W2085075988",
-        "https://openalex.org/W2085719400",
-        "https://openalex.org/W2086812157",
-        "https://openalex.org/W2088617006",
-        "https://openalex.org/W2089194183",
-        "https://openalex.org/W2093561073",
-        "https://openalex.org/W2115360246",
-        "https://openalex.org/W2116272763",
-        "https://openalex.org/W2119855749",
-        "https://openalex.org/W2120358125",
-        "https://openalex.org/W2121579714",
-        "https://openalex.org/W2123812497",
-        "https://openalex.org/W2126049533",
-        "https://openalex.org/W2128116599",
-        "https://openalex.org/W2128671902",
-        "https://openalex.org/W2128870723",
-        "https://openalex.org/W2130529687",
-        "https://openalex.org/W2130837160",
-        "https://openalex.org/W2131523833",
-        "https://openalex.org/W2139499143",
-        "https://openalex.org/W2140801787",
-        "https://openalex.org/W2145628284",
-        "https://openalex.org/W2149006659",
-        "https://openalex.org/W2149081058",
-        "https://openalex.org/W2155186233",
-        "https://openalex.org/W2155509258",
-        "https://openalex.org/W2159927481",
-        "https://openalex.org/W2161868623",
-        "https://openalex.org/W2162402178",
-        "https://openalex.org/W2169814266",
-        "https://openalex.org/W2229240053",
-        "https://openalex.org/W2265339695",
-        "https://openalex.org/W2327983678",
-        "https://openalex.org/W2403204400",
-        "https://openalex.org/W2495771092",
-        "https://openalex.org/W3021227993",
-        "https://openalex.org/W3216447391",
-        "https://openalex.org/W4211128516",
-        "https://openalex.org/W4242460581",
-        "https://openalex.org/W7024133469",
-        "https://openalex.org/W7060910563"
-      ],
-      "related_works": [
-        "https://openalex.org/W2140801787",
-        "https://openalex.org/W2155186233",
-        "https://openalex.org/W2051117887",
-        "https://openalex.org/W1885616762",
-        "https://openalex.org/W2078506299",
-        "https://openalex.org/W2796364778",
-        "https://openalex.org/W2403204400",
-        "https://openalex.org/W2302794965",
-        "https://openalex.org/W7047525697",
-        "https://openalex.org/W2626158774"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2791922014",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 9
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 2
-        }
-      ],
-      "updated_date": "2026-11-28T09:27:14.034486",
-      "created_date": "2018-03-29T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W4408318991",
       "doi": "https://doi.org/10.1016/j.revpalbo.2025.105322",
       "title": "A freshwater palynological assemblage from the Hirnantian of Saudi Arabia",
@@ -41430,8 +41430,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.4388999938964844,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 0.4388999938964844
         }
       ],
       "study_designs": [],
@@ -50272,13 +50272,13 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.821399986743927
         },
         {
           "id": "https://metadata.un.org/sdg/15",
-          "score": 0.7605999708175659,
-          "display_name": "Life on land"
+          "display_name": "Life on land",
+          "score": 0.7605999708175659
         }
       ],
       "study_designs": [],
@@ -51474,8 +51474,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/15",
-          "score": 0.7605999708175659,
-          "display_name": "Life on land"
+          "display_name": "Life on land",
+          "score": 0.7605999708175659
         }
       ],
       "study_designs": [],
@@ -70767,8 +70767,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/15",
-          "score": 0.4390000104904175,
-          "display_name": "Life on land"
+          "display_name": "Life on land",
+          "score": 0.4390000104904175
         }
       ],
       "study_designs": [],
@@ -77792,8 +77792,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -79108,8 +79108,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/15",
-          "score": 0.4390000104904175,
-          "display_name": "Life on land"
+          "display_name": "Life on land",
+          "score": 0.4390000104904175
         }
       ],
       "study_designs": [],
@@ -81084,13 +81084,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 11.8193,
+      "fwci": 11.6,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97546012,
+        "value": 0.9740634,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -81456,13 +81456,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.9483,
+      "fwci": 4.2373,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85964912,
+        "value": 0.86746988,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -81925,13 +81925,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.8621,
+      "fwci": 3.9829,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84947839,
+        "value": 0.85344828,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -90184,13 +90184,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.6429,
+      "fwci": 1.6624,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.76049767,
+        "value": 0.76452599,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -90833,8 +90833,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/14",
-          "score": 1,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -100951,8 +100951,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/15",
-          "score": 0.4390000104904175,
-          "display_name": "Life on land"
+          "display_name": "Life on land",
+          "score": 0.4390000104904175
         }
       ],
       "study_designs": [],
@@ -105047,8 +105047,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/14",
-          "score": 1,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 1
         }
       ],
       "study_designs": [],

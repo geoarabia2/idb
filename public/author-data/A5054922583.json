@@ -36,7 +36,7 @@
     ],
     "full_name": "Abdullatif Abdulrahman Al-Shuhail",
     "works_count": 179,
-    "cited_by_count": 1687,
+    "cited_by_count": 1689,
     "summary_stats": {
       "2yr_mean_citedness": 4.2105263157894735,
       "h_index": 23,
@@ -264,7 +264,7 @@
       {
         "id": "https://openalex.org/T10271",
         "display_name": "Seismic Imaging and Inversion Techniques",
-        "value": 0.0005097,
+        "value": 0.0005093,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -281,7 +281,7 @@
       {
         "id": "https://openalex.org/T11757",
         "display_name": "Seismic Waves and Analysis",
-        "value": 0.0002968,
+        "value": 0.0002964,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -298,7 +298,7 @@
       {
         "id": "https://openalex.org/T13018",
         "display_name": "Seismology and Earthquake Studies",
-        "value": 0.0002091,
+        "value": 0.0002089,
         "subfield": {
           "id": "https://openalex.org/subfields/1702",
           "display_name": "Artificial Intelligence"
@@ -315,7 +315,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0001654,
+        "value": 0.0001651,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -332,7 +332,7 @@
       {
         "id": "https://openalex.org/T10635",
         "display_name": "Hydraulic Fracturing and Reservoir Analysis",
-        "value": 0.0001579,
+        "value": 0.0001577,
         "subfield": {
           "id": "https://openalex.org/subfields/2103",
           "display_name": "Fuel Technology"
@@ -480,7 +480,7 @@
         "year": 2019,
         "works_count": 17,
         "oa_works_count": 3,
-        "cited_by_count": 132
+        "cited_by_count": 133
       },
       {
         "year": 2020,
@@ -522,7 +522,7 @@
         "year": 2026,
         "works_count": 3,
         "oa_works_count": 3,
-        "cited_by_count": 230
+        "cited_by_count": 231
       }
     ],
     "display_name_alternatives": [
@@ -555,7 +555,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5054922583",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5054922583",
-    "updated_date": "2026-12-05T11:58:10",
+    "updated_date": "2026-12-06T13:59:19",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -777,13 +777,13 @@
         "value_usd": 3300
       },
       "apc_paid": null,
-      "fwci": 5.2479,
+      "fwci": 5.2306,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 128,
+      "cited_by_count": 129,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96063746,
+        "value": 0.96055502,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1198,7 +1198,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 25
+          "cited_by_count": 26
         },
         {
           "year": 2025,
@@ -1229,7 +1229,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2019-02-21T00:00:00"
     },
     {
@@ -12937,13 +12937,13 @@
         "currency": "USD",
         "value_usd": 2190
       },
-      "fwci": 2.8585,
+      "fwci": 2.8263,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 17,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91859193,
+        "value": 0.91666129,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -16163,13 +16163,13 @@
         "value_usd": 3790
       },
       "apc_paid": null,
-      "fwci": 1.2275,
+      "fwci": 1.3224,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 39,
+      "cited_by_count": 40,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80008693,
+        "value": 0.81290266,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16608,14 +16608,14 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2018,
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2018-02-23T00:00:00"
     },
     {
@@ -20046,13 +20046,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.8948,
+      "fwci": 1.9007,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 36,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87812471,
+        "value": 0.87785315,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20369,7 +20369,7 @@
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 14,
+      "referenced_works_count": 11,
       "referenced_works": [
         "https://openalex.org/W1964129351",
         "https://openalex.org/W1986361907",
@@ -20380,11 +20380,8 @@
         "https://openalex.org/W2145747609",
         "https://openalex.org/W2313742060",
         "https://openalex.org/W2332395254",
-        "https://openalex.org/W4230299734",
         "https://openalex.org/W4231502660",
-        "https://openalex.org/W4251233680",
-        "https://openalex.org/W4252593548",
-        "https://openalex.org/W4252702762"
+        "https://openalex.org/W4252593548"
       ],
       "related_works": [
         "https://openalex.org/W2379686357",
@@ -20812,7 +20809,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -21019,13 +21016,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.4516,
+      "fwci": 5.5709,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94642857,
+        "value": 0.94736842,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -21317,7 +21314,7 @@
         "doi": "https://doi.org/10.1109/access.2018.2830975",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1109/access.2018.2830975",
-        "pdf_url": null,
+        "pdf_url": "https://xplorestaging.ieee.org/ielx7/6287639/8274985/08351950.pdf?arnumber=8351950",
         "source": {
           "id": "https://openalex.org/S2485537415",
           "display_name": "IEEE Access",
@@ -21374,7 +21371,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "gold",
-        "oa_url": "https://doi.org/10.1109/access.2018.2830975",
+        "oa_url": "https://xplorestaging.ieee.org/ielx7/6287639/8274985/08351950.pdf?arnumber=8351950",
         "any_repository_has_fulltext": false
       },
       "authorships": [
@@ -21652,9 +21649,9 @@
         "currency": "USD",
         "value_usd": 2075
       },
-      "fwci": 1.0042,
+      "fwci": 1.0038,
       "is_authors_truncated": false,
-      "has_fulltext": false,
+      "has_fulltext": true,
       "cited_by_count": 33,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
@@ -22038,7 +22035,7 @@
           "doi": "https://doi.org/10.1109/access.2018.2830975",
           "is_oa": true,
           "landing_page_url": "https://doi.org/10.1109/access.2018.2830975",
-          "pdf_url": null,
+          "pdf_url": "https://xplorestaging.ieee.org/ielx7/6287639/8274985/08351950.pdf?arnumber=8351950",
           "source": {
             "id": "https://openalex.org/S2485537415",
             "display_name": "IEEE Access",
@@ -22116,7 +22113,7 @@
         "doi": "https://doi.org/10.1109/access.2018.2830975",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1109/access.2018.2830975",
-        "pdf_url": null,
+        "pdf_url": "https://xplorestaging.ieee.org/ielx7/6287639/8274985/08351950.pdf?arnumber=8351950",
         "source": {
           "id": "https://openalex.org/S2485537415",
           "display_name": "IEEE Access",
@@ -22182,10 +22179,13 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "pdf": true,
+        "grobid_xml": true
       },
-      "content_urls": null,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W2799432219.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W2799432219.grobid-xml"
+      },
       "referenced_works_count": 84,
       "referenced_works": [
         "https://openalex.org/W1480246942",
@@ -22767,7 +22767,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2018-05-17T00:00:00"
     },
     {
@@ -54999,7 +54999,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-07-22T00:00:00"
     },
     {
@@ -76949,1494 +76949,6 @@
       "created_date": "2019-12-05T00:00:00"
     },
     {
-      "id": "https://openalex.org/W4403343181",
-      "doi": "https://doi.org/10.1093/gji/ggae363",
-      "title": "Ray and energy-flux velocities at a contact of two viscoelastic anisotropic materials",
-      "display_name": "Ray and energy-flux velocities at a contact of two viscoelastic anisotropic materials",
-      "alternate_titles": [],
-      "publication_year": 2024,
-      "publication_date": "2024-10-10",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4403343181",
-        "doi": "https://doi.org/10.1093/gji/ggae363"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1093/gji/ggae363",
-        "doi": "https://doi.org/10.1093/gji/ggae363",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1093/gji/ggae363",
-        "pdf_url": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggae363/59715498/ggae363.pdf",
-        "source": {
-          "id": "https://openalex.org/S108821158",
-          "display_name": "Geophysical Journal International",
-          "issn_l": "0956-540X",
-          "issn": [
-            "0956-540X",
-            "1365-246X"
-          ],
-          "is_oa": true,
-          "is_in_doaj": true,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "anvur-class-a",
-            "anvur-scientific",
-            "cwts-core",
-            "doaj",
-            "dongbi-a",
-            "jufo-1",
-            "norway-2",
-            "poland-100",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310311648",
-          "host_organization_name": "Oxford University Press",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310311648",
-            "https://openalex.org/P4310311647"
-          ],
-          "host_organization_lineage_names": [
-            "Oxford University Press",
-            "University of Oxford"
-          ],
-          "type": "journal"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Geophysical Journal International",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4403343181"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "gold",
-        "oa_url": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggae363/59715498/ggae363.pdf",
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5022899503",
-            "display_name": "Xu Liu",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-2835-2844",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-2835-2844"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Xu Liu",
-          "raw_affiliation_strings": [
-            "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals , PO Box 5086, Dhahran 31261, Saudi Arabia",
-            "College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum and Minerals, PO Box 5086, Dhahran 31261, Saudi Arabia"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0003-2835-2844",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals , PO Box 5086, Dhahran 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
-            {
-              "raw_affiliation_string": "College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum and Minerals, PO Box 5086, Dhahran 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5019519998",
-            "display_name": "Bing Zhou",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-6813-5265",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-6813-5265"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I176601375",
-              "display_name": "Khalifa University of Science and Technology",
-              "ror": "https://ror.org/05hffr360",
-              "country_code": "AE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I176601375"
-              ]
-            }
-          ],
-          "countries": [
-            "AE"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Bing Zhou",
-          "raw_affiliation_strings": [
-            "Department of Earth Science, Khalifa University of Science and Technology , Abu Dhabi 127788, UAE"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Earth Science, Khalifa University of Science and Technology , Abu Dhabi 127788, UAE",
-              "institution_ids": [
-                "https://openalex.org/I176601375"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5054922583",
-            "display_name": "Abdullatif Abdulrahman Al-Shuhail",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2171-0154",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2171-0154"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdullatif A Al-Shuhail",
-          "raw_affiliation_strings": [
-            "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals , PO Box 5086, Dhahran 31261, Saudi Arabia",
-            "College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum and Minerals, PO Box 5086, Dhahran 31261, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals , PO Box 5086, Dhahran 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
-            {
-              "raw_affiliation_string": "College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum and Minerals, PO Box 5086, Dhahran 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5100644674",
-            "display_name": "Wei Zhou",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-4904-4728",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-4904-4728"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Wei Zhou",
-          "raw_affiliation_strings": [
-            "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals , PO Box 5086, Dhahran 31261, Saudi Arabia",
-            "College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum and Minerals, PO Box 5086, Dhahran 31261, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals , PO Box 5086, Dhahran 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
-            {
-              "raw_affiliation_string": "College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum and Minerals, PO Box 5086, Dhahran 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5091188360",
-            "display_name": "Bo Liu",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6615-1096",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6615-1096"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Bo Liu",
-          "raw_affiliation_strings": [
-            "Research Center for Communication Systems and Sensing, King Fahd University of Petroleum and Minerals, Dhahran 31261, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Research Center for Communication Systems and Sensing, King Fahd University of Petroleum and Minerals, Dhahran 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5086290026",
-            "display_name": "Qinzhuo Liao",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-0223-7725",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-0223-7725"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I204553293",
-              "display_name": "China University of Petroleum, Beijing",
-              "ror": "https://ror.org/041qf4r12",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I204553293"
-              ]
-            }
-          ],
-          "countries": [
-            "CN"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Qinzhuo Liao",
-          "raw_affiliation_strings": [
-            "College of Petroleum Engineering, China University of Petroleum , Beijing 102249 ,",
-            "College of Petroleum Engineering, China University of Petroleum, Beijing 102249, China"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "College of Petroleum Engineering, China University of Petroleum , Beijing 102249 ,",
-              "institution_ids": [
-                "https://openalex.org/I204553293"
-              ]
-            },
-            {
-              "raw_affiliation_string": "College of Petroleum Engineering, China University of Petroleum, Beijing 102249, China",
-              "institution_ids": [
-                "https://openalex.org/I204553293"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 3,
-      "institutions_distinct_count": 3,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5022899503"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I134085113"
-      ],
-      "apc_list": {
-        "value": 2642,
-        "currency": "GBP",
-        "value_usd": 3377
-      },
-      "apc_paid": {
-        "value": 2642,
-        "currency": "GBP",
-        "value_usd": 3377
-      },
-      "fwci": 0.6726,
-      "is_authors_truncated": false,
-      "has_fulltext": true,
-      "cited_by_count": 4,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.54295643,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 75,
-        "max": 79
-      },
-      "biblio": {
-        "volume": "240",
-        "issue": "1",
-        "first_page": "13",
-        "last_page": "30"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10271",
-        "display_name": "Seismic Imaging and Inversion Techniques",
-        "score": 0.45190000534057617,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1908",
-          "display_name": "Geophysics"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10271",
-          "display_name": "Seismic Imaging and Inversion Techniques",
-          "score": 0.45190000534057617,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11757",
-          "display_name": "Seismic Waves and Analysis",
-          "score": 0.32100000977516174,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13261",
-          "display_name": "Elasticity and Wave Propagation",
-          "score": 0.1687999963760376,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2211",
-            "display_name": "Mechanics of Materials"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/22",
-            "display_name": "Engineering"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/ray-tracing",
-          "display_name": "ray tracing",
-          "score": 0.6370000243186951
-        },
-        {
-          "id": "https://openalex.org/keywords/quasi-shear-waves",
-          "display_name": "quasi-shear waves",
-          "score": 0.7620000243186951
-        },
-        {
-          "id": "https://openalex.org/keywords/critical-angle",
-          "display_name": "critical angle",
-          "score": 0.6729999780654907
-        },
-        {
-          "id": "https://openalex.org/keywords/reflection-and-transmission-coefficients",
-          "display_name": "reflection and transmission coefficients",
-          "score": 0.7089999914169312
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C11940443",
-          "wikidata": "https://www.wikidata.org/wiki/Q16965645",
-          "display_name": "Slowness",
-          "level": 2,
-          "score": 0.965242326259613
-        },
-        {
-          "id": "https://openalex.org/C186541917",
-          "wikidata": "https://www.wikidata.org/wiki/Q910483",
-          "display_name": "Viscoelasticity",
-          "level": 2,
-          "score": 0.6227105259895325
-        },
-        {
-          "id": "https://openalex.org/C85725439",
-          "wikidata": "https://www.wikidata.org/wiki/Q466686",
-          "display_name": "Anisotropy",
-          "level": 2,
-          "score": 0.5653510093688965
-        },
-        {
-          "id": "https://openalex.org/C130787639",
-          "wikidata": "https://www.wikidata.org/wiki/Q5645293",
-          "display_name": "Hamiltonian (control theory)",
-          "level": 2,
-          "score": 0.5281211137771606
-        },
-        {
-          "id": "https://openalex.org/C121332964",
-          "wikidata": "https://www.wikidata.org/wiki/Q413",
-          "display_name": "Physics",
-          "level": 0,
-          "score": 0.47832393646240234
-        },
-        {
-          "id": "https://openalex.org/C55519028",
-          "wikidata": "https://www.wikidata.org/wiki/Q5377054",
-          "display_name": "Energy flux",
-          "level": 2,
-          "score": 0.46627214550971985
-        },
-        {
-          "id": "https://openalex.org/C90081545",
-          "wikidata": "https://www.wikidata.org/wiki/Q208391",
-          "display_name": "Snell's law",
-          "level": 3,
-          "score": 0.45721742510795593
-        },
-        {
-          "id": "https://openalex.org/C134306372",
-          "wikidata": "https://www.wikidata.org/wiki/Q7754",
-          "display_name": "Mathematical analysis",
-          "level": 1,
-          "score": 0.4331931173801422
-        },
-        {
-          "id": "https://openalex.org/C74650414",
-          "wikidata": "https://www.wikidata.org/wiki/Q11397",
-          "display_name": "Classical mechanics",
-          "level": 1,
-          "score": 0.388374924659729
-        },
-        {
-          "id": "https://openalex.org/C120665830",
-          "wikidata": "https://www.wikidata.org/wiki/Q14620",
-          "display_name": "Optics",
-          "level": 1,
-          "score": 0.3477925658226013
-        },
-        {
-          "id": "https://openalex.org/C2524010",
-          "wikidata": "https://www.wikidata.org/wiki/Q8087",
-          "display_name": "Geometry",
-          "level": 1,
-          "score": 0.32689332962036133
-        },
-        {
-          "id": "https://openalex.org/C33923547",
-          "wikidata": "https://www.wikidata.org/wiki/Q395",
-          "display_name": "Mathematics",
-          "level": 0,
-          "score": 0.2647910714149475
-        },
-        {
-          "id": "https://openalex.org/C62520636",
-          "wikidata": "https://www.wikidata.org/wiki/Q944",
-          "display_name": "Quantum mechanics",
-          "level": 1,
-          "score": 0.11078032851219177
-        },
-        {
-          "id": "https://openalex.org/C97355855",
-          "wikidata": "https://www.wikidata.org/wiki/Q11473",
-          "display_name": "Thermodynamics",
-          "level": 1,
-          "score": 0.08127608895301819
-        },
-        {
-          "id": "https://openalex.org/C126255220",
-          "wikidata": "https://www.wikidata.org/wiki/Q141495",
-          "display_name": "Mathematical optimization",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C205318122",
-          "wikidata": "https://www.wikidata.org/wiki/Q72277",
-          "display_name": "Refraction",
-          "level": 2,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1093/gji/ggae363",
-          "doi": "https://doi.org/10.1093/gji/ggae363",
-          "is_oa": true,
-          "landing_page_url": "https://doi.org/10.1093/gji/ggae363",
-          "pdf_url": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggae363/59715498/ggae363.pdf",
-          "source": {
-            "id": "https://openalex.org/S108821158",
-            "display_name": "Geophysical Journal International",
-            "issn_l": "0956-540X",
-            "issn": [
-              "0956-540X",
-              "1365-246X"
-            ],
-            "is_oa": true,
-            "is_in_doaj": true,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "anvur-class-a",
-              "anvur-scientific",
-              "cwts-core",
-              "doaj",
-              "dongbi-a",
-              "jufo-1",
-              "norway-2",
-              "poland-100",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310311648",
-            "host_organization_name": "Oxford University Press",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310311648",
-              "https://openalex.org/P4310311647"
-            ],
-            "host_organization_lineage_names": [
-              "Oxford University Press",
-              "University of Oxford"
-            ],
-            "type": "journal"
-          },
-          "license": "cc-by",
-          "license_id": "https://openalex.org/licenses/cc-by",
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Geophysical Journal International",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": {
-        "id": "doi:10.1093/gji/ggae363",
-        "doi": "https://doi.org/10.1093/gji/ggae363",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1093/gji/ggae363",
-        "pdf_url": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggae363/59715498/ggae363.pdf",
-        "source": {
-          "id": "https://openalex.org/S108821158",
-          "display_name": "Geophysical Journal International",
-          "issn_l": "0956-540X",
-          "issn": [
-            "0956-540X",
-            "1365-246X"
-          ],
-          "is_oa": true,
-          "is_in_doaj": true,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "anvur-class-a",
-            "anvur-scientific",
-            "cwts-core",
-            "doaj",
-            "dongbi-a",
-            "jufo-1",
-            "norway-2",
-            "poland-100",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310311648",
-          "host_organization_name": "Oxford University Press",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310311648",
-            "https://openalex.org/P4310311647"
-          ],
-          "host_organization_lineage_names": [
-            "Oxford University Press",
-            "University of Oxford"
-          ],
-          "type": "journal"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Geophysical Journal International",
-        "raw_type": "journal-article"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [
-        {
-          "id": "https://openalex.org/G1411698606",
-          "display_name": null,
-          "funder_award_id": "H2FC2311",
-          "funder_id": "https://openalex.org/F4320322323",
-          "funder_display_name": "King Fahd University of Petroleum and Minerals"
-        }
-      ],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320322323",
-          "display_name": "King Fahd University of Petroleum and Minerals",
-          "ror": "https://ror.org/03yez3163"
-        }
-      ],
-      "has_content": {
-        "pdf": true,
-        "grobid_xml": true
-      },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W4403343181.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W4403343181.grobid-xml"
-      },
-      "referenced_works_count": 37,
-      "referenced_works": [
-        "https://openalex.org/W409091221",
-        "https://openalex.org/W1970287537",
-        "https://openalex.org/W1991463983",
-        "https://openalex.org/W1996333244",
-        "https://openalex.org/W2001607792",
-        "https://openalex.org/W2024357010",
-        "https://openalex.org/W2032687490",
-        "https://openalex.org/W2032909446",
-        "https://openalex.org/W2036685553",
-        "https://openalex.org/W2080227130",
-        "https://openalex.org/W2094046716",
-        "https://openalex.org/W2095358357",
-        "https://openalex.org/W2099152253",
-        "https://openalex.org/W2115726501",
-        "https://openalex.org/W2116355519",
-        "https://openalex.org/W2118633324",
-        "https://openalex.org/W2119276715",
-        "https://openalex.org/W2120903141",
-        "https://openalex.org/W2123419969",
-        "https://openalex.org/W2123563979",
-        "https://openalex.org/W2134436049",
-        "https://openalex.org/W2161997712",
-        "https://openalex.org/W2298254826",
-        "https://openalex.org/W2326851115",
-        "https://openalex.org/W2888303366",
-        "https://openalex.org/W3023291508",
-        "https://openalex.org/W3089451433",
-        "https://openalex.org/W3091650376",
-        "https://openalex.org/W3131862178",
-        "https://openalex.org/W3165457978",
-        "https://openalex.org/W3200255423",
-        "https://openalex.org/W4244402928",
-        "https://openalex.org/W4255085047",
-        "https://openalex.org/W4292155138",
-        "https://openalex.org/W4389405864",
-        "https://openalex.org/W4390945721",
-        "https://openalex.org/W4402190575"
-      ],
-      "related_works": [
-        "https://openalex.org/W7162301831",
-        "https://openalex.org/W4412751608",
-        "https://openalex.org/W4408149313",
-        "https://openalex.org/W2032687490",
-        "https://openalex.org/W7095477399",
-        "https://openalex.org/W4389405864",
-        "https://openalex.org/W4402190575",
-        "https://openalex.org/W4292155138",
-        "https://openalex.org/W2161997712",
-        "https://openalex.org/W3091650376"
-      ],
-      "abstract_inverted_index": {
-        "SUMMARY": [
-          0
-        ],
-        "A": [
-          1
-        ],
-        "g*-Hamiltonian": [
-          2,
-          29
-        ],
-        "method": [
-          3,
-          30,
-          212,
-          240,
-          329
-        ],
-        "for": [
-          4,
-          161,
-          200,
-          217,
-          244,
-          300,
-          309,
-          317
-        ],
-        "tracing": [
-          5,
-          247
-        ],
-        "real": [
-          6,
-          38,
-          57,
-          68,
-          76,
-          245
-        ],
-        "rays": [
-          7
-        ],
-        "was": [
-          8,
-          221
-        ],
-        "developed": [
-          9
-        ],
-        "that": [
-          10,
-          27,
-          104,
-          131,
-          228,
-          326
-        ],
-        "can": [
-          11,
-          31,
-          241
-        ],
-        "handle": [
-          12
-        ],
-        "cusps": [
-          13
-        ],
-        "and": [
-          14,
-          39,
-          42,
-          48,
-          158,
-          172,
-          183,
-          196,
-          232,
-          255,
-          272
-        ],
-        "triplication": [
-          15
-        ],
-        "of": [
-          16,
-          46,
-          66,
-          70,
-          86,
-          133,
-          146,
-          155,
-          251
-        ],
-        "quasi-shear": [
-          17
-        ],
-        "wave": [
-          18
-        ],
-        "in": [
-          19,
-          168,
-          187,
-          189,
-          296
-        ],
-        "a": [
-          20,
-          116,
-          144,
-          222
-        ],
-        "general": [
-          21
-        ],
-        "viscoelastic": [
-          22,
-          148,
-          252
-        ],
-        "anisotropic": [
-          23,
-          149,
-          253,
-          298
-        ],
-        "medium.": [
-          24
-        ],
-        "We": [
-          25,
-          129,
-          323
-        ],
-        "demonstrate": [
-          26
-        ],
-        "the": [
-          28,
-          43,
-          52,
-          56,
-          64,
-          67,
-          71,
-          75,
-          83,
-          87,
-          95,
-          153,
-          156,
-          170,
-          190,
-          204,
-          210,
-          214,
-          229,
-          238,
-          249,
-          256,
-          267,
-          270,
-          277,
-          284,
-          304,
-          310,
-          327,
-          331,
-          335
-        ],
-        "produce": [
-          32
-        ],
-        "homogeneous": [
-          33,
-          292
-        ],
-        "ray-velocity": [
-          34
-        ],
-        "vectors": [
-          35,
-          45
-        ],
-        "(with": [
-          36
-        ],
-        "parallel": [
-          37
-        ],
-        "imaginary": [
-          40
-        ],
-        "parts)": [
-          41
-        ],
-        "slowness": [
-          44,
-          72,
-          77,
-          88
-        ],
-        "reflected": [
-          47
-        ],
-        "transmitted": [
-          49
-        ],
-        "waves": [
-          50,
-          164
-        ],
-        "at": [
-          51,
-          143,
-          248
-        ],
-        "interface": [
-          53,
-          250
-        ],
-        "based": [
-          54,
-          93
-        ],
-        "on": [
-          55,
-          94
-        ],
-        "Snell's": [
-          58,
-          140
-        ],
-        "law": [
-          59,
-          141
-        ],
-        "(RSL),": [
-          60
-        ],
-        "which": [
-          61,
-          81,
-          125,
-          169,
-          220,
-          290,
-          320
-        ],
-        "constrains": [
-          62
-        ],
-        "only": [
-          63
-        ],
-        "continuity": [
-          65
-        ],
-        "parts": [
-          69
-        ],
-        "vectors,": [
-          73
-        ],
-        "or": [
-          74
-        ],
-        "direction": [
-          78
-        ],
-        "(RSD)": [
-          79
-        ],
-        "method,": [
-          80
-        ],
-        "ignores": [
-          82
-        ],
-        "inhomogeneous": [
-          84
-        ],
-        "component": [
-          85
-        ],
-        "vector.": [
-          89
-        ],
-        "These": [
-          90
-        ],
-        "methods": [
-          91,
-          106,
-          160,
-          174,
-          185,
-          274
-        ],
-        "are": [
-          92,
-          107
-        ],
-        "characteristic": [
-          96
-        ],
-        "lines": [
-          97
-        ],
-        "with": [
-          98,
-          138,
-          237
-        ],
-        "different": [
-          99
-        ],
-        "Hamiltonians.": [
-          100
-        ],
-        "Our": [
-          101,
-          225
-        ],
-        "research": [
-          102
-        ],
-        "indicates": [
-          103
-        ],
-        "these": [
-          105
-        ],
-        "limited": [
-          108
-        ],
-        "to": [
-          109,
-          176,
-          287
-        ],
-        "pre-critical": [
-          110
-        ],
-        "incidence": [
-          111,
-          167
-        ],
-        "ranges.": [
-          112
-        ],
-        "Moreover,": [
-          113
-        ],
-        "we": [
-          114
-        ],
-        "derived": [
-          115
-        ],
-        "complex": [
-          117,
-          139,
-          257
-        ],
-        "energy": [
-          118,
-          135,
-          197,
-          230,
-          233,
-          258,
-          305
-        ],
-        "velocity": [
-          119,
-          136,
-          231,
-          260,
-          294
-        ],
-        "vector": [
-          120,
-          261
-        ],
-        "(energy": [
-          121
-        ],
-        "flux": [
-          122,
-          259,
-          306
-        ],
-        "velocity)": [
-          123
-        ],
-        "expression,": [
-          124
-        ],
-        "is": [
-          126,
-          262,
-          313,
-          321
-        ],
-        "always": [
-          127,
-          263
-        ],
-        "homogenous.": [
-          128
-        ],
-        "found": [
-          130
-        ],
-        "directions": [
-          132
-        ],
-        "corresponding": [
-          134
-        ],
-        "calculated": [
-          137
-        ],
-        "(CSL)": [
-          142
-        ],
-        "contact": [
-          145
-        ],
-        "two": [
-          147
-        ],
-        "materials": [
-          150,
-          299
-        ],
-        "well": [
-          151
-        ],
-        "match": [
-          152
-        ],
-        "solutions": [
-          154
-        ],
-        "RSL": [
-          157,
-          171,
-          182,
-          271
-        ],
-        "RSD": [
-          159,
-          173,
-          184,
-          211,
-          273,
-          301,
-          336
-        ],
-        "all": [
-          162,
-          314
-        ],
-        "R/T": [
-          163,
-          194
-        ],
-        "except": [
-          165
-        ],
-        "post-critical": [
-          166,
-          201,
-          268,
-          318
-        ],
-        "fail": [
-          175,
-          275
-        ],
-        "obtain": [
-          177
-        ],
-        "homogenous": [
-          178
-        ],
-        "ray": [
-          179,
-          191,
-          246,
-          278,
-          293
-        ],
-        "velocities.": [
-          180
-        ],
-        "The": [
-          181
-        ],
-        "result": [
-          186
-        ],
-        "discrepancies": [
-          188
-        ],
-        "quality": [
-          192,
-          234,
-          279,
-          307
-        ],
-        "factor,": [
-          193
-        ],
-        "coefficients,": [
-          195
-        ],
-        "ratios,": [
-          198
-        ],
-        "especially": [
-          199
-        ],
-        "incidence.": [
-          202
-        ],
-        "However,": [
-          203,
-          303
-        ],
-        "exact": [
-          205
-        ],
-        "critical": [
-          206
-        ],
-        "angle": [
-          207,
-          216
-        ],
-        "determined": [
-          208
-        ],
-        "by": [
-          209
-        ],
-        "approximates": [
-          213
-        ],
-        "‘critical’": [
-          215
-        ],
-        "anelastic/inhomogeneous": [
-          218
-        ],
-        "waves,": [
-          219
-        ],
-        "previous": [
-          223
-        ],
-        "challenge.": [
-          224
-        ],
-        "calculations": [
-          226
-        ],
-        "suggest": [
-          227
-        ],
-        "factor": [
-          235,
-          280,
-          308
-        ],
-        "obtained": [
-          236
-        ],
-        "CSL": [
-          239,
-          328
-        ],
-        "be": [
-          242
-        ],
-        "used": [
-          243
-        ],
-        "media,": [
-          254
-        ],
-        "exactly": [
-          264
-        ],
-        "homogeneous.": [
-          265
-        ],
-        "For": [
-          266
-        ],
-        "incidence,": [
-          269,
-          319
-        ],
-        "because": [
-          276
-        ],
-        "drastically": [
-          281
-        ],
-        "changes": [
-          282
-        ],
-        "from": [
-          283
-        ],
-        "infinite": [
-          285
-        ],
-        "down": [
-          286
-        ],
-        "near": [
-          288
-        ],
-        "2,": [
-          289
-        ],
-        "contradicts": [
-          291
-        ],
-        "even": [
-          295,
-          316
-        ],
-        "elastic": [
-          297
-        ],
-        "method.": [
-          302,
-          337
-        ],
-        "elastic-anisotropic": [
-          311
-        ],
-        "material": [
-          312
-        ],
-        "infinite,": [
-          315
-        ],
-        "correct.": [
-          322
-        ],
-        "also": [
-          324
-        ],
-        "show": [
-          325
-        ],
-        "has": [
-          330
-        ],
-        "same": [
-          332
-        ],
-        "efficiency": [
-          333
-        ],
-        "as": [
-          334
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4403343181",
-      "counts_by_year": [
-        {
-          "year": 2025,
-          "cited_by_count": 4
-        }
-      ],
-      "updated_date": "2026-11-22T12:46:00.618207",
-      "created_date": "2024-10-12T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W4410049630",
       "doi": "https://doi.org/10.1038/s41598-025-00107-1",
       "title": "Enhancing the accuracy of seismic velocity in near-surface layers through Laplacian spectra analysis of weighted graphs",
@@ -82696,13 +81208,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.367,
+      "fwci": 0.3739,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62328767,
+        "value": 0.63513514,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -83015,6 +81527,1494 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2019-11-22T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4403343181",
+      "doi": "https://doi.org/10.1093/gji/ggae363",
+      "title": "Ray and energy-flux velocities at a contact of two viscoelastic anisotropic materials",
+      "display_name": "Ray and energy-flux velocities at a contact of two viscoelastic anisotropic materials",
+      "alternate_titles": [],
+      "publication_year": 2024,
+      "publication_date": "2024-10-10",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4403343181",
+        "doi": "https://doi.org/10.1093/gji/ggae363"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1093/gji/ggae363",
+        "doi": "https://doi.org/10.1093/gji/ggae363",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1093/gji/ggae363",
+        "pdf_url": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggae363/59715498/ggae363.pdf",
+        "source": {
+          "id": "https://openalex.org/S108821158",
+          "display_name": "Geophysical Journal International",
+          "issn_l": "0956-540X",
+          "issn": [
+            "0956-540X",
+            "1365-246X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "dongbi-a",
+            "jufo-1",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310311648",
+          "host_organization_name": "Oxford University Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311648",
+            "https://openalex.org/P4310311647"
+          ],
+          "host_organization_lineage_names": [
+            "Oxford University Press",
+            "University of Oxford"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Geophysical Journal International",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4403343181"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "gold",
+        "oa_url": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggae363/59715498/ggae363.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5022899503",
+            "display_name": "Xu Liu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2835-2844",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2835-2844"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Xu Liu",
+          "raw_affiliation_strings": [
+            "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals , PO Box 5086, Dhahran 31261, Saudi Arabia",
+            "College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum and Minerals, PO Box 5086, Dhahran 31261, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-2835-2844",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals , PO Box 5086, Dhahran 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            },
+            {
+              "raw_affiliation_string": "College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum and Minerals, PO Box 5086, Dhahran 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5019519998",
+            "display_name": "Bing Zhou",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6813-5265",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6813-5265"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I176601375",
+              "display_name": "Khalifa University of Science and Technology",
+              "ror": "https://ror.org/05hffr360",
+              "country_code": "AE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I176601375"
+              ]
+            }
+          ],
+          "countries": [
+            "AE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bing Zhou",
+          "raw_affiliation_strings": [
+            "Department of Earth Science, Khalifa University of Science and Technology , Abu Dhabi 127788, UAE"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Earth Science, Khalifa University of Science and Technology , Abu Dhabi 127788, UAE",
+              "institution_ids": [
+                "https://openalex.org/I176601375"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5054922583",
+            "display_name": "Abdullatif Abdulrahman Al-Shuhail",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2171-0154",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2171-0154"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdullatif A Al-Shuhail",
+          "raw_affiliation_strings": [
+            "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals , PO Box 5086, Dhahran 31261, Saudi Arabia",
+            "College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum and Minerals, PO Box 5086, Dhahran 31261, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals , PO Box 5086, Dhahran 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            },
+            {
+              "raw_affiliation_string": "College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum and Minerals, PO Box 5086, Dhahran 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100644674",
+            "display_name": "Wei Zhou",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4904-4728",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4904-4728"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wei Zhou",
+          "raw_affiliation_strings": [
+            "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals , PO Box 5086, Dhahran 31261, Saudi Arabia",
+            "College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum and Minerals, PO Box 5086, Dhahran 31261, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals , PO Box 5086, Dhahran 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            },
+            {
+              "raw_affiliation_string": "College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum and Minerals, PO Box 5086, Dhahran 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5091188360",
+            "display_name": "Bo Liu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6615-1096",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6615-1096"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bo Liu",
+          "raw_affiliation_strings": [
+            "Research Center for Communication Systems and Sensing, King Fahd University of Petroleum and Minerals, Dhahran 31261, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Research Center for Communication Systems and Sensing, King Fahd University of Petroleum and Minerals, Dhahran 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5086290026",
+            "display_name": "Qinzhuo Liao",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0223-7725",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0223-7725"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I204553293",
+              "display_name": "China University of Petroleum, Beijing",
+              "ror": "https://ror.org/041qf4r12",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I204553293"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Qinzhuo Liao",
+          "raw_affiliation_strings": [
+            "College of Petroleum Engineering, China University of Petroleum , Beijing 102249 ,",
+            "College of Petroleum Engineering, China University of Petroleum, Beijing 102249, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Petroleum Engineering, China University of Petroleum , Beijing 102249 ,",
+              "institution_ids": [
+                "https://openalex.org/I204553293"
+              ]
+            },
+            {
+              "raw_affiliation_string": "College of Petroleum Engineering, China University of Petroleum, Beijing 102249, China",
+              "institution_ids": [
+                "https://openalex.org/I204553293"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 3,
+      "institutions_distinct_count": 3,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5022899503"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
+      "apc_list": {
+        "value": 2642,
+        "currency": "GBP",
+        "value_usd": 3377
+      },
+      "apc_paid": {
+        "value": 2642,
+        "currency": "GBP",
+        "value_usd": 3377
+      },
+      "fwci": 0.665,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 4,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.53970199,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 75,
+        "max": 78
+      },
+      "biblio": {
+        "volume": "240",
+        "issue": "1",
+        "first_page": "13",
+        "last_page": "30"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10271",
+        "display_name": "Seismic Imaging and Inversion Techniques",
+        "score": 0.45190000534057617,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1908",
+          "display_name": "Geophysics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10271",
+          "display_name": "Seismic Imaging and Inversion Techniques",
+          "score": 0.45190000534057617,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11757",
+          "display_name": "Seismic Waves and Analysis",
+          "score": 0.32100000977516174,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13261",
+          "display_name": "Elasticity and Wave Propagation",
+          "score": 0.1687999963760376,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2211",
+            "display_name": "Mechanics of Materials"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/ray-tracing",
+          "display_name": "ray tracing",
+          "score": 0.6370000243186951
+        },
+        {
+          "id": "https://openalex.org/keywords/quasi-shear-waves",
+          "display_name": "quasi-shear waves",
+          "score": 0.7620000243186951
+        },
+        {
+          "id": "https://openalex.org/keywords/critical-angle",
+          "display_name": "critical angle",
+          "score": 0.6729999780654907
+        },
+        {
+          "id": "https://openalex.org/keywords/reflection-and-transmission-coefficients",
+          "display_name": "reflection and transmission coefficients",
+          "score": 0.7089999914169312
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C11940443",
+          "wikidata": "https://www.wikidata.org/wiki/Q16965645",
+          "display_name": "Slowness",
+          "level": 2,
+          "score": 0.965242326259613
+        },
+        {
+          "id": "https://openalex.org/C186541917",
+          "wikidata": "https://www.wikidata.org/wiki/Q910483",
+          "display_name": "Viscoelasticity",
+          "level": 2,
+          "score": 0.6227105259895325
+        },
+        {
+          "id": "https://openalex.org/C85725439",
+          "wikidata": "https://www.wikidata.org/wiki/Q466686",
+          "display_name": "Anisotropy",
+          "level": 2,
+          "score": 0.5653510093688965
+        },
+        {
+          "id": "https://openalex.org/C130787639",
+          "wikidata": "https://www.wikidata.org/wiki/Q5645293",
+          "display_name": "Hamiltonian (control theory)",
+          "level": 2,
+          "score": 0.5281211137771606
+        },
+        {
+          "id": "https://openalex.org/C121332964",
+          "wikidata": "https://www.wikidata.org/wiki/Q413",
+          "display_name": "Physics",
+          "level": 0,
+          "score": 0.47832393646240234
+        },
+        {
+          "id": "https://openalex.org/C55519028",
+          "wikidata": "https://www.wikidata.org/wiki/Q5377054",
+          "display_name": "Energy flux",
+          "level": 2,
+          "score": 0.46627214550971985
+        },
+        {
+          "id": "https://openalex.org/C90081545",
+          "wikidata": "https://www.wikidata.org/wiki/Q208391",
+          "display_name": "Snell's law",
+          "level": 3,
+          "score": 0.45721742510795593
+        },
+        {
+          "id": "https://openalex.org/C134306372",
+          "wikidata": "https://www.wikidata.org/wiki/Q7754",
+          "display_name": "Mathematical analysis",
+          "level": 1,
+          "score": 0.4331931173801422
+        },
+        {
+          "id": "https://openalex.org/C74650414",
+          "wikidata": "https://www.wikidata.org/wiki/Q11397",
+          "display_name": "Classical mechanics",
+          "level": 1,
+          "score": 0.388374924659729
+        },
+        {
+          "id": "https://openalex.org/C120665830",
+          "wikidata": "https://www.wikidata.org/wiki/Q14620",
+          "display_name": "Optics",
+          "level": 1,
+          "score": 0.3477925658226013
+        },
+        {
+          "id": "https://openalex.org/C2524010",
+          "wikidata": "https://www.wikidata.org/wiki/Q8087",
+          "display_name": "Geometry",
+          "level": 1,
+          "score": 0.32689332962036133
+        },
+        {
+          "id": "https://openalex.org/C33923547",
+          "wikidata": "https://www.wikidata.org/wiki/Q395",
+          "display_name": "Mathematics",
+          "level": 0,
+          "score": 0.2647910714149475
+        },
+        {
+          "id": "https://openalex.org/C62520636",
+          "wikidata": "https://www.wikidata.org/wiki/Q944",
+          "display_name": "Quantum mechanics",
+          "level": 1,
+          "score": 0.11078032851219177
+        },
+        {
+          "id": "https://openalex.org/C97355855",
+          "wikidata": "https://www.wikidata.org/wiki/Q11473",
+          "display_name": "Thermodynamics",
+          "level": 1,
+          "score": 0.08127608895301819
+        },
+        {
+          "id": "https://openalex.org/C126255220",
+          "wikidata": "https://www.wikidata.org/wiki/Q141495",
+          "display_name": "Mathematical optimization",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C205318122",
+          "wikidata": "https://www.wikidata.org/wiki/Q72277",
+          "display_name": "Refraction",
+          "level": 2,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1093/gji/ggae363",
+          "doi": "https://doi.org/10.1093/gji/ggae363",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1093/gji/ggae363",
+          "pdf_url": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggae363/59715498/ggae363.pdf",
+          "source": {
+            "id": "https://openalex.org/S108821158",
+            "display_name": "Geophysical Journal International",
+            "issn_l": "0956-540X",
+            "issn": [
+              "0956-540X",
+              "1365-246X"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-class-a",
+              "anvur-scientific",
+              "cwts-core",
+              "doaj",
+              "dongbi-a",
+              "jufo-1",
+              "norway-2",
+              "poland-100",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310311648",
+            "host_organization_name": "Oxford University Press",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310311648",
+              "https://openalex.org/P4310311647"
+            ],
+            "host_organization_lineage_names": [
+              "Oxford University Press",
+              "University of Oxford"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Geophysical Journal International",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.1093/gji/ggae363",
+        "doi": "https://doi.org/10.1093/gji/ggae363",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1093/gji/ggae363",
+        "pdf_url": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggae363/59715498/ggae363.pdf",
+        "source": {
+          "id": "https://openalex.org/S108821158",
+          "display_name": "Geophysical Journal International",
+          "issn_l": "0956-540X",
+          "issn": [
+            "0956-540X",
+            "1365-246X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "dongbi-a",
+            "jufo-1",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310311648",
+          "host_organization_name": "Oxford University Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311648",
+            "https://openalex.org/P4310311647"
+          ],
+          "host_organization_lineage_names": [
+            "Oxford University Press",
+            "University of Oxford"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Geophysical Journal International",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G1411698606",
+          "display_name": null,
+          "funder_award_id": "H2FC2311",
+          "funder_id": "https://openalex.org/F4320322323",
+          "funder_display_name": "King Fahd University of Petroleum and Minerals"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322323",
+          "display_name": "King Fahd University of Petroleum and Minerals",
+          "ror": "https://ror.org/03yez3163"
+        }
+      ],
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4403343181.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W4403343181.grobid-xml"
+      },
+      "referenced_works_count": 37,
+      "referenced_works": [
+        "https://openalex.org/W409091221",
+        "https://openalex.org/W1970287537",
+        "https://openalex.org/W1991463983",
+        "https://openalex.org/W1996333244",
+        "https://openalex.org/W2001607792",
+        "https://openalex.org/W2024357010",
+        "https://openalex.org/W2032687490",
+        "https://openalex.org/W2032909446",
+        "https://openalex.org/W2036685553",
+        "https://openalex.org/W2080227130",
+        "https://openalex.org/W2094046716",
+        "https://openalex.org/W2095358357",
+        "https://openalex.org/W2099152253",
+        "https://openalex.org/W2115726501",
+        "https://openalex.org/W2116355519",
+        "https://openalex.org/W2118633324",
+        "https://openalex.org/W2119276715",
+        "https://openalex.org/W2120903141",
+        "https://openalex.org/W2123419969",
+        "https://openalex.org/W2123563979",
+        "https://openalex.org/W2134436049",
+        "https://openalex.org/W2161997712",
+        "https://openalex.org/W2298254826",
+        "https://openalex.org/W2326851115",
+        "https://openalex.org/W2888303366",
+        "https://openalex.org/W3023291508",
+        "https://openalex.org/W3089451433",
+        "https://openalex.org/W3091650376",
+        "https://openalex.org/W3131862178",
+        "https://openalex.org/W3165457978",
+        "https://openalex.org/W3200255423",
+        "https://openalex.org/W4244402928",
+        "https://openalex.org/W4255085047",
+        "https://openalex.org/W4292155138",
+        "https://openalex.org/W4389405864",
+        "https://openalex.org/W4390945721",
+        "https://openalex.org/W4402190575"
+      ],
+      "related_works": [
+        "https://openalex.org/W7162301831",
+        "https://openalex.org/W4412751608",
+        "https://openalex.org/W4408149313",
+        "https://openalex.org/W2032687490",
+        "https://openalex.org/W7095477399",
+        "https://openalex.org/W4389405864",
+        "https://openalex.org/W4402190575",
+        "https://openalex.org/W4292155138",
+        "https://openalex.org/W2161997712",
+        "https://openalex.org/W3091650376"
+      ],
+      "abstract_inverted_index": {
+        "SUMMARY": [
+          0
+        ],
+        "A": [
+          1
+        ],
+        "g*-Hamiltonian": [
+          2,
+          29
+        ],
+        "method": [
+          3,
+          30,
+          212,
+          240,
+          329
+        ],
+        "for": [
+          4,
+          161,
+          200,
+          217,
+          244,
+          300,
+          309,
+          317
+        ],
+        "tracing": [
+          5,
+          247
+        ],
+        "real": [
+          6,
+          38,
+          57,
+          68,
+          76,
+          245
+        ],
+        "rays": [
+          7
+        ],
+        "was": [
+          8,
+          221
+        ],
+        "developed": [
+          9
+        ],
+        "that": [
+          10,
+          27,
+          104,
+          131,
+          228,
+          326
+        ],
+        "can": [
+          11,
+          31,
+          241
+        ],
+        "handle": [
+          12
+        ],
+        "cusps": [
+          13
+        ],
+        "and": [
+          14,
+          39,
+          42,
+          48,
+          158,
+          172,
+          183,
+          196,
+          232,
+          255,
+          272
+        ],
+        "triplication": [
+          15
+        ],
+        "of": [
+          16,
+          46,
+          66,
+          70,
+          86,
+          133,
+          146,
+          155,
+          251
+        ],
+        "quasi-shear": [
+          17
+        ],
+        "wave": [
+          18
+        ],
+        "in": [
+          19,
+          168,
+          187,
+          189,
+          296
+        ],
+        "a": [
+          20,
+          116,
+          144,
+          222
+        ],
+        "general": [
+          21
+        ],
+        "viscoelastic": [
+          22,
+          148,
+          252
+        ],
+        "anisotropic": [
+          23,
+          149,
+          253,
+          298
+        ],
+        "medium.": [
+          24
+        ],
+        "We": [
+          25,
+          129,
+          323
+        ],
+        "demonstrate": [
+          26
+        ],
+        "the": [
+          28,
+          43,
+          52,
+          56,
+          64,
+          67,
+          71,
+          75,
+          83,
+          87,
+          95,
+          153,
+          156,
+          170,
+          190,
+          204,
+          210,
+          214,
+          229,
+          238,
+          249,
+          256,
+          267,
+          270,
+          277,
+          284,
+          304,
+          310,
+          327,
+          331,
+          335
+        ],
+        "produce": [
+          32
+        ],
+        "homogeneous": [
+          33,
+          292
+        ],
+        "ray-velocity": [
+          34
+        ],
+        "vectors": [
+          35,
+          45
+        ],
+        "(with": [
+          36
+        ],
+        "parallel": [
+          37
+        ],
+        "imaginary": [
+          40
+        ],
+        "parts)": [
+          41
+        ],
+        "slowness": [
+          44,
+          72,
+          77,
+          88
+        ],
+        "reflected": [
+          47
+        ],
+        "transmitted": [
+          49
+        ],
+        "waves": [
+          50,
+          164
+        ],
+        "at": [
+          51,
+          143,
+          248
+        ],
+        "interface": [
+          53,
+          250
+        ],
+        "based": [
+          54,
+          93
+        ],
+        "on": [
+          55,
+          94
+        ],
+        "Snell's": [
+          58,
+          140
+        ],
+        "law": [
+          59,
+          141
+        ],
+        "(RSL),": [
+          60
+        ],
+        "which": [
+          61,
+          81,
+          125,
+          169,
+          220,
+          290,
+          320
+        ],
+        "constrains": [
+          62
+        ],
+        "only": [
+          63
+        ],
+        "continuity": [
+          65
+        ],
+        "parts": [
+          69
+        ],
+        "vectors,": [
+          73
+        ],
+        "or": [
+          74
+        ],
+        "direction": [
+          78
+        ],
+        "(RSD)": [
+          79
+        ],
+        "method,": [
+          80
+        ],
+        "ignores": [
+          82
+        ],
+        "inhomogeneous": [
+          84
+        ],
+        "component": [
+          85
+        ],
+        "vector.": [
+          89
+        ],
+        "These": [
+          90
+        ],
+        "methods": [
+          91,
+          106,
+          160,
+          174,
+          185,
+          274
+        ],
+        "are": [
+          92,
+          107
+        ],
+        "characteristic": [
+          96
+        ],
+        "lines": [
+          97
+        ],
+        "with": [
+          98,
+          138,
+          237
+        ],
+        "different": [
+          99
+        ],
+        "Hamiltonians.": [
+          100
+        ],
+        "Our": [
+          101,
+          225
+        ],
+        "research": [
+          102
+        ],
+        "indicates": [
+          103
+        ],
+        "these": [
+          105
+        ],
+        "limited": [
+          108
+        ],
+        "to": [
+          109,
+          176,
+          287
+        ],
+        "pre-critical": [
+          110
+        ],
+        "incidence": [
+          111,
+          167
+        ],
+        "ranges.": [
+          112
+        ],
+        "Moreover,": [
+          113
+        ],
+        "we": [
+          114
+        ],
+        "derived": [
+          115
+        ],
+        "complex": [
+          117,
+          139,
+          257
+        ],
+        "energy": [
+          118,
+          135,
+          197,
+          230,
+          233,
+          258,
+          305
+        ],
+        "velocity": [
+          119,
+          136,
+          231,
+          260,
+          294
+        ],
+        "vector": [
+          120,
+          261
+        ],
+        "(energy": [
+          121
+        ],
+        "flux": [
+          122,
+          259,
+          306
+        ],
+        "velocity)": [
+          123
+        ],
+        "expression,": [
+          124
+        ],
+        "is": [
+          126,
+          262,
+          313,
+          321
+        ],
+        "always": [
+          127,
+          263
+        ],
+        "homogenous.": [
+          128
+        ],
+        "found": [
+          130
+        ],
+        "directions": [
+          132
+        ],
+        "corresponding": [
+          134
+        ],
+        "calculated": [
+          137
+        ],
+        "(CSL)": [
+          142
+        ],
+        "contact": [
+          145
+        ],
+        "two": [
+          147
+        ],
+        "materials": [
+          150,
+          299
+        ],
+        "well": [
+          151
+        ],
+        "match": [
+          152
+        ],
+        "solutions": [
+          154
+        ],
+        "RSL": [
+          157,
+          171,
+          182,
+          271
+        ],
+        "RSD": [
+          159,
+          173,
+          184,
+          211,
+          273,
+          301,
+          336
+        ],
+        "all": [
+          162,
+          314
+        ],
+        "R/T": [
+          163,
+          194
+        ],
+        "except": [
+          165
+        ],
+        "post-critical": [
+          166,
+          201,
+          268,
+          318
+        ],
+        "fail": [
+          175,
+          275
+        ],
+        "obtain": [
+          177
+        ],
+        "homogenous": [
+          178
+        ],
+        "ray": [
+          179,
+          191,
+          246,
+          278,
+          293
+        ],
+        "velocities.": [
+          180
+        ],
+        "The": [
+          181
+        ],
+        "result": [
+          186
+        ],
+        "discrepancies": [
+          188
+        ],
+        "quality": [
+          192,
+          234,
+          279,
+          307
+        ],
+        "factor,": [
+          193
+        ],
+        "coefficients,": [
+          195
+        ],
+        "ratios,": [
+          198
+        ],
+        "especially": [
+          199
+        ],
+        "incidence.": [
+          202
+        ],
+        "However,": [
+          203,
+          303
+        ],
+        "exact": [
+          205
+        ],
+        "critical": [
+          206
+        ],
+        "angle": [
+          207,
+          216
+        ],
+        "determined": [
+          208
+        ],
+        "by": [
+          209
+        ],
+        "approximates": [
+          213
+        ],
+        "‘critical’": [
+          215
+        ],
+        "anelastic/inhomogeneous": [
+          218
+        ],
+        "waves,": [
+          219
+        ],
+        "previous": [
+          223
+        ],
+        "challenge.": [
+          224
+        ],
+        "calculations": [
+          226
+        ],
+        "suggest": [
+          227
+        ],
+        "factor": [
+          235,
+          280,
+          308
+        ],
+        "obtained": [
+          236
+        ],
+        "CSL": [
+          239,
+          328
+        ],
+        "be": [
+          242
+        ],
+        "used": [
+          243
+        ],
+        "media,": [
+          254
+        ],
+        "exactly": [
+          264
+        ],
+        "homogeneous.": [
+          265
+        ],
+        "For": [
+          266
+        ],
+        "incidence,": [
+          269,
+          319
+        ],
+        "because": [
+          276
+        ],
+        "drastically": [
+          281
+        ],
+        "changes": [
+          282
+        ],
+        "from": [
+          283
+        ],
+        "infinite": [
+          285
+        ],
+        "down": [
+          286
+        ],
+        "near": [
+          288
+        ],
+        "2,": [
+          289
+        ],
+        "contradicts": [
+          291
+        ],
+        "even": [
+          295,
+          316
+        ],
+        "elastic": [
+          297
+        ],
+        "method.": [
+          302,
+          337
+        ],
+        "elastic-anisotropic": [
+          311
+        ],
+        "material": [
+          312
+        ],
+        "infinite,": [
+          315
+        ],
+        "correct.": [
+          322
+        ],
+        "also": [
+          324
+        ],
+        "show": [
+          325
+        ],
+        "has": [
+          330
+        ],
+        "same": [
+          332
+        ],
+        "efficiency": [
+          333
+        ],
+        "as": [
+          334
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4403343181",
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 4
+        }
+      ],
+      "updated_date": "2026-11-22T12:46:00.618207",
+      "created_date": "2024-10-12T00:00:00"
     },
     {
       "id": "https://openalex.org/W4413307018",
@@ -121781,7 +121781,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2023-11-29T00:00:00"
     },
     {

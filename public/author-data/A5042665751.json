@@ -191,7 +191,7 @@
       {
         "id": "https://openalex.org/T12383",
         "display_name": "Aeolian processes and effects",
-        "value": 0.0000878,
+        "value": 0.0000877,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -225,7 +225,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000223,
+        "value": 0.0000222,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -259,7 +259,7 @@
       {
         "id": "https://openalex.org/T10577",
         "display_name": "Hydrology and Sediment Transport Processes",
-        "value": 0.0000085,
+        "value": 0.0000084,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -365,7 +365,7 @@
         "year": 2021,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 29
+        "cited_by_count": 28
       },
       {
         "year": 2022,
@@ -383,7 +383,7 @@
         "year": 2024,
         "works_count": 2,
         "oa_works_count": 0,
-        "cited_by_count": 31
+        "cited_by_count": 32
       },
       {
         "year": 2025,
@@ -411,7 +411,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5042665751",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5042665751",
-    "updated_date": "2026-12-05T11:58:10",
+    "updated_date": "2026-12-06T13:59:19",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -595,13 +595,13 @@
         "value_usd": 3840
       },
       "apc_paid": null,
-      "fwci": 10.3557,
+      "fwci": 10.3161,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 173,
+      "cited_by_count": 174,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99029631,
+        "value": 0.99026933,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -1050,7 +1050,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 16
+          "cited_by_count": 17
         },
         {
           "year": 2023,
@@ -1089,7 +1089,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -1272,13 +1272,13 @@
         "value_usd": 3840
       },
       "apc_paid": null,
-      "fwci": 2.5724,
+      "fwci": 2.5662,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 82,
+      "cited_by_count": 81,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86378151,
+        "value": 0.86344131,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1588,9 +1588,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.4399999976158142,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -1704,7 +1704,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 11
+          "cited_by_count": 10
         },
         {
           "year": 2020,
@@ -1735,7 +1735,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4417,13 +4417,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.6453,
+      "fwci": 5.7617,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9351176,
+        "value": 0.93420016,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -5670,18 +5670,18 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.6344,
+      "fwci": 4.6972,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94665718,
+        "value": 0.94740533,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 80,
+        "min": 79,
         "max": 81
       },
       "biblio": {
@@ -7098,13 +7098,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.378,
+      "fwci": 6.5603,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95350052,
+        "value": 0.95486815,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -9590,13 +9590,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.0041,
+      "fwci": 3.0505,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81884721,
+        "value": 0.82192394,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },

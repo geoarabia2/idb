@@ -13,6 +13,8 @@
       "A. M. Afifi",
       "A.M. Afifi",
       "AbdulKader M. Afifi",
+      "Abdulakader M. Afifi",
+      "Abdulkader Afif",
       "Abdulkader Afifi",
       "Abdulkader Alafifi",
       "Abdulkader M Afifi",
@@ -24,12 +26,12 @@
       "Alafifi, Abdulkader"
     ],
     "full_name": "Abdulkader M. Alafifi",
-    "works_count": 83,
-    "cited_by_count": 2338,
+    "works_count": 85,
+    "cited_by_count": 2391,
     "summary_stats": {
       "2yr_mean_citedness": 9.428571428571429,
-      "h_index": 19,
-      "i10_index": 30
+      "h_index": 20,
+      "i10_index": 32
     },
     "ids": {
       "openalex": "https://openalex.org/A5074794653",
@@ -159,7 +161,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "count": 30,
+        "count": 31,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -176,7 +178,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "count": 22,
+        "count": 23,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -229,7 +231,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0002362,
+        "value": 0.0002437,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -246,7 +248,7 @@
       {
         "id": "https://openalex.org/T10967",
         "display_name": "Carbon Dioxide Capture Technologies",
-        "value": 0.0001135,
+        "value": 0.0001134,
         "subfield": {
           "id": "https://openalex.org/subfields/1506",
           "display_name": "Filtration and Separation"
@@ -263,7 +265,7 @@
       {
         "id": "https://openalex.org/T13205",
         "display_name": "Geological and Geophysical Studies Worldwide",
-        "value": 0.0000899,
+        "value": 0.0000897,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -280,7 +282,7 @@
       {
         "id": "https://openalex.org/T13067",
         "display_name": "Geological Modeling and Analysis",
-        "value": 0.0000505,
+        "value": 0.0000503,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -297,7 +299,7 @@
       {
         "id": "https://openalex.org/T13177",
         "display_name": "Geological and Geophysical Studies",
-        "value": 0.0000501,
+        "value": 0.00005,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -415,7 +417,7 @@
         "year": 2012,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 42
+        "cited_by_count": 41
       },
       {
         "year": 2013,
@@ -445,7 +447,7 @@
         "year": 2017,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 52
+        "cited_by_count": 53
       },
       {
         "year": 2018,
@@ -461,45 +463,45 @@
       },
       {
         "year": 2020,
-        "works_count": 2,
-        "oa_works_count": 1,
-        "cited_by_count": 97
+        "works_count": 3,
+        "oa_works_count": 2,
+        "cited_by_count": 100
       },
       {
         "year": 2021,
-        "works_count": 5,
-        "oa_works_count": 3,
-        "cited_by_count": 85
+        "works_count": 6,
+        "oa_works_count": 4,
+        "cited_by_count": 91
       },
       {
         "year": 2022,
         "works_count": 10,
         "oa_works_count": 8,
-        "cited_by_count": 100
+        "cited_by_count": 107
       },
       {
         "year": 2023,
         "works_count": 10,
         "oa_works_count": 9,
-        "cited_by_count": 186
+        "cited_by_count": 191
       },
       {
         "year": 2024,
         "works_count": 11,
         "oa_works_count": 7,
-        "cited_by_count": 297
+        "cited_by_count": 311
       },
       {
         "year": 2025,
         "works_count": 13,
         "oa_works_count": 9,
-        "cited_by_count": 438
+        "cited_by_count": 446
       },
       {
         "year": 2026,
         "works_count": 9,
         "oa_works_count": 9,
-        "cited_by_count": 453
+        "cited_by_count": 463
       }
     ],
     "display_name_alternatives": [
@@ -507,6 +509,8 @@
       "A. M. Afifi",
       "A.M. Afifi",
       "AbdulKader M. Afifi",
+      "Abdulakader M. Afifi",
+      "Abdulkader Afif",
       "Abdulkader Afifi",
       "Abdulkader Alafifi",
       "Abdulkader M Afifi",
@@ -521,7 +525,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5074794653",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5074794653",
-    "updated_date": "2026-12-05T11:58:10",
+    "updated_date": "2026-12-06T13:59:19",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -740,13 +744,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.9023,
+      "fwci": 7.9186,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 607,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97114724,
+        "value": 0.97119342,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2035,7 +2039,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 24
+          "cited_by_count": 25
         },
         {
           "year": 2016,
@@ -2055,10 +2059,10 @@
         },
         {
           "year": 2012,
-          "cited_by_count": 23
+          "cited_by_count": 22
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-06T13:09:03.798945",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -2743,14 +2747,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.9853000044822693
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -3873,14 +3877,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.8485000133514404,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.8485000133514404
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -6283,24 +6287,24 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5925999879837036,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 0.5925999879837036
+          "id": "https://metadata.un.org/sdg/12"
         },
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -7716,24 +7720,24 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.7207000255584717,
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9",
-          "score": 0.7207000255584717
+          "id": "https://metadata.un.org/sdg/9"
         },
         {
+          "score": 0.5925999879837036,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 0.5925999879837036
+          "id": "https://metadata.un.org/sdg/12"
         },
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -11478,19 +11482,19 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.833299994468689,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 0.833299994468689
+          "id": "https://metadata.un.org/sdg/12"
         },
         {
+          "score": 0.6773999929428101,
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9",
-          "score": 0.6773999929428101
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -15035,24 +15039,24 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/9"
         },
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.878000020980835,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.878000020980835
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.6000000238418579,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 0.6000000238418579
+          "id": "https://metadata.un.org/sdg/12"
         }
       ],
       "study_designs": [],
@@ -18249,9 +18253,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -19540,14 +19544,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -21445,9 +21449,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.4399999976158142,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -23350,9 +23354,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.821399986743927,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -31325,14 +31329,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -33097,9 +33101,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.4399999976158142,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -34622,9 +34626,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -37052,9 +37056,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.821399986743927,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -39184,6 +39188,652 @@
       "created_date": "2023-01-21T00:00:00"
     },
     {
+      "id": "https://openalex.org/W3156198471",
+      "doi": "https://doi.org/10.2139/ssrn.3822139",
+      "title": "The Geological Potential of the Arabian Plate for CCS and CCUS - An Overview",
+      "display_name": "The Geological Potential of the Arabian Plate for CCS and CCUS - An Overview",
+      "alternate_titles": [],
+      "publication_year": 2021,
+      "publication_date": "2021-01-01",
+      "publication_date_precision": "year",
+      "ids": {
+        "openalex": "https://openalex.org/W3156198471",
+        "doi": "https://doi.org/10.2139/ssrn.3822139",
+        "mag": "3156198471"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.2139/ssrn.3822139",
+        "doi": "https://doi.org/10.2139/ssrn.3822139",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.2139/ssrn.3822139",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210172589",
+          "display_name": "SSRN Electronic Journal",
+          "issn_l": "1556-5068",
+          "issn": [
+            "1556-5068"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I1318003438",
+          "host_organization_name": "RELX Group (Netherlands)",
+          "host_organization_lineage": [
+            "https://openalex.org/I1318003438"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "posted-content"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W3156198471"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "preprint",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://repository.kaust.edu.sa/server/api/core/bitstreams/bb9e8e08-6cac-430b-841e-1c97fa2b3af1/content",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5058223208",
+            "display_name": "Volker Vahrenkamp",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2182-7993",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2182-7993"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Volker Vahrenkamp",
+          "raw_affiliation_strings": [
+            "Energy Research and Petroleum Engineering, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2182-7993",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Energy Research and Petroleum Engineering, Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5074794653",
+            "display_name": "Abdulkader M. Afifi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3193-4792",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3193-4792"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdulkader Afif",
+          "raw_affiliation_strings": [
+            "King Abdullah University of Science and Technology, Thuwal, 4700, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "King Abdullah University of Science and Technology, Thuwal, 4700, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5070307963",
+            "display_name": "Alexandros Tasianas",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2171-8524",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2171-8524"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Alexandros Tasianas",
+          "raw_affiliation_strings": [
+            "King Abdullah University of Science and Technology, Thuwal, 4700, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "King Abdullah University of Science and Technology, Thuwal, 4700, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5067974945",
+            "display_name": "Hussein Hoteit",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3900-7272",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3900-7272"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hussein Hoteit",
+          "raw_affiliation_strings": [
+            "King Abdullah University of Science and Technology, Thuwal 23955- 6900, Thuwal, 4700, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-3900-7272",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "King Abdullah University of Science and Technology, Thuwal 23955- 6900, Thuwal, 4700, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5058223208"
+      ],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": null,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 27,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": null,
+      "cited_by_percentile_year": {
+        "min": 90,
+        "max": 91
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T11302",
+        "display_name": "CO2 Sequestration and Geologic Interactions",
+        "score": 1,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2305",
+          "display_name": "Environmental Engineering"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T11302",
+          "display_name": "CO2 Sequestration and Geologic Interactions",
+          "score": 1,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2305",
+            "display_name": "Environmental Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/carbon-capture-and-storage",
+          "display_name": "carbon capture and storage",
+          "score": 0.949999988079071
+        },
+        {
+          "id": "https://openalex.org/keywords/carbon-capture-and-utilization",
+          "display_name": "carbon capture and utilization",
+          "score": 0.7390000224113464
+        },
+        {
+          "id": "https://openalex.org/keywords/arabian-plate",
+          "display_name": "Arabian Plate",
+          "score": 0.6380000114440918
+        },
+        {
+          "id": "https://openalex.org/keywords/deep-saline-aquifers",
+          "display_name": "deep saline aquifers",
+          "score": 0.7860000133514404
+        },
+        {
+          "id": "https://openalex.org/keywords/co2-sequestration",
+          "display_name": "CO2 sequestration",
+          "score": 0.5809999704360962
+        },
+        {
+          "id": "https://openalex.org/keywords/co2-enhanced-oil-recovery",
+          "display_name": "CO2 enhanced oil recovery",
+          "score": 0.5249999761581421
+        },
+        {
+          "id": "https://openalex.org/keywords/carbonate-formation",
+          "display_name": "carbonate formation",
+          "score": 0.6159999966621399
+        },
+        {
+          "id": "https://openalex.org/keywords/rift-basins",
+          "display_name": "rift basins",
+          "score": 0.7630000114440918
+        },
+        {
+          "id": "https://openalex.org/keywords/red-sea",
+          "display_name": "Red Sea",
+          "score": 0.7200000286102295
+        },
+        {
+          "id": "https://openalex.org/keywords/ophiolite",
+          "display_name": "ophiolite",
+          "score": 0.7760000228881836
+        },
+        {
+          "id": "https://openalex.org/keywords/evaporites",
+          "display_name": "evaporites",
+          "score": 0.5989999771118164
+        },
+        {
+          "id": "https://openalex.org/keywords/nahr-umr-formation",
+          "display_name": "Nahr Umr Formation",
+          "score": 0.7990000247955322
+        },
+        {
+          "id": "https://openalex.org/keywords/passive-margin",
+          "display_name": "passive continental margin",
+          "score": 0.5400000214576721
+        },
+        {
+          "id": "https://openalex.org/keywords/co2-leakage-risk",
+          "display_name": "CO2 leakage risk",
+          "score": 0.3619999885559082
+        },
+        {
+          "id": "https://openalex.org/keywords/co2-monitoring",
+          "display_name": "CO2 monitoring",
+          "score": 0.3089999854564667
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.43115073442459106
+        },
+        {
+          "id": "https://openalex.org/C127413603",
+          "wikidata": "https://www.wikidata.org/wiki/Q11023",
+          "display_name": "Engineering",
+          "level": 0,
+          "score": 0.38963431119918823
+        },
+        {
+          "id": "https://openalex.org/C39432304",
+          "wikidata": "https://www.wikidata.org/wiki/Q188847",
+          "display_name": "Environmental science",
+          "level": 0,
+          "score": 0.3572256565093994
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.35457339882850647
+        },
+        {
+          "id": "https://openalex.org/C91375879",
+          "wikidata": "https://www.wikidata.org/wiki/Q15473274",
+          "display_name": "Environmental planning",
+          "level": 1,
+          "score": 0.3445093631744385
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.2139/ssrn.3822139",
+          "doi": "https://doi.org/10.2139/ssrn.3822139",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.2139/ssrn.3822139",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4210172589",
+            "display_name": "SSRN Electronic Journal",
+            "issn_l": "1556-5068",
+            "issn": [
+              "1556-5068"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I1318003438",
+            "host_organization_name": "RELX Group (Netherlands)",
+            "host_organization_lineage": [
+              "https://openalex.org/I1318003438"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "posted-content"
+        },
+        {
+          "id": "pmh:oai:repository.kaust.edu.sa:10754/668724",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "http://hdl.handle.net/10754/668724",
+          "pdf_url": "https://repository.kaust.edu.sa/server/api/core/bitstreams/bb9e8e08-6cac-430b-841e-1c97fa2b3af1/content",
+          "source": {
+            "id": "https://openalex.org/S4306401596",
+            "display_name": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I71920554",
+            "host_organization_name": "King Abdullah University of Science and Technology",
+            "host_organization_lineage": [
+              "https://openalex.org/I71920554"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Conference Paper"
+        }
+      ],
+      "best_oa_location": {
+        "id": "pmh:oai:repository.kaust.edu.sa:10754/668724",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "http://hdl.handle.net/10754/668724",
+        "pdf_url": "https://repository.kaust.edu.sa/server/api/core/bitstreams/bb9e8e08-6cac-430b-841e-1c97fa2b3af1/content",
+        "source": {
+          "id": "https://openalex.org/S4306401596",
+          "display_name": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I71920554",
+          "host_organization_name": "King Abdullah University of Science and Technology",
+          "host_organization_lineage": [
+            "https://openalex.org/I71920554"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "Conference Paper"
+      },
+      "sustainable_development_goals": [
+        {
+          "score": 1,
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
+        },
+        {
+          "score": 0.75,
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322320",
+          "display_name": "King Abdullah University of Science and Technology",
+          "ror": "https://ror.org/01q3tbs38"
+        }
+      ],
+      "has_content": {
+        "grobid_xml": true,
+        "pdf": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W3156198471.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W3156198471.grobid-xml"
+      },
+      "referenced_works_count": 31,
+      "referenced_works": [
+        "https://openalex.org/W1581625917",
+        "https://openalex.org/W1892559225",
+        "https://openalex.org/W1978277543",
+        "https://openalex.org/W1986329189",
+        "https://openalex.org/W2006254584",
+        "https://openalex.org/W2008813950",
+        "https://openalex.org/W2021529232",
+        "https://openalex.org/W2048504911",
+        "https://openalex.org/W2052835044",
+        "https://openalex.org/W2109216998",
+        "https://openalex.org/W2145378638",
+        "https://openalex.org/W2192385567",
+        "https://openalex.org/W2217301490",
+        "https://openalex.org/W2340605392",
+        "https://openalex.org/W2466359547",
+        "https://openalex.org/W2600459382",
+        "https://openalex.org/W2626227772",
+        "https://openalex.org/W2750486158",
+        "https://openalex.org/W2883323528",
+        "https://openalex.org/W2884588303",
+        "https://openalex.org/W2904856261",
+        "https://openalex.org/W2912232284",
+        "https://openalex.org/W2920963229",
+        "https://openalex.org/W2959510017",
+        "https://openalex.org/W2992040756",
+        "https://openalex.org/W2996817612",
+        "https://openalex.org/W3008299934",
+        "https://openalex.org/W3092848383",
+        "https://openalex.org/W4233903681",
+        "https://openalex.org/W4241221839",
+        "https://openalex.org/W7167724021"
+      ],
+      "related_works": [
+        "https://openalex.org/W2516706165",
+        "https://openalex.org/W4385728002",
+        "https://openalex.org/W3216158730",
+        "https://openalex.org/W4391681184",
+        "https://openalex.org/W4415649846",
+        "https://openalex.org/W4312619309",
+        "https://openalex.org/W4213133774",
+        "https://openalex.org/W4396745839",
+        "https://openalex.org/W4378230904",
+        "https://openalex.org/W2128194368"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3156198471",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 12
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-06T13:09:03.798945",
+      "created_date": "2021-04-26T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W4317791642",
       "doi": "https://doi.org/10.2118/212701-ms",
       "title": "Feasibility Analysis of Hydrogen Storage in Depleted Natural Reservoirs Through a Multi-Phase Reservoir Simulator",
@@ -39843,14 +40493,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.9853000044822693
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.685699999332428,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.685699999332428
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -44416,9 +45066,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9786999821662903,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -45822,9 +46472,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -46485,6 +47135,1666 @@
       "created_date": "2025-04-27T00:00:00"
     },
     {
+      "id": "https://openalex.org/W3003690900",
+      "doi": "https://doi.org/10.1038/s41598-020-57416-w",
+      "title": "Discovery of Afifi, the shallowest and southernmost brine pool reported in the Red Sea",
+      "display_name": "Discovery of Afifi, the shallowest and southernmost brine pool reported in the Red Sea",
+      "alternate_titles": [],
+      "publication_year": 2020,
+      "publication_date": "2020-01-22",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W3003690900",
+        "doi": "https://doi.org/10.1038/s41598-020-57416-w",
+        "mag": "3003690900",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/31969577",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/6976674"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1038/s41598-020-57416-w",
+        "doi": "https://doi.org/10.1038/s41598-020-57416-w",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1038/s41598-020-57416-w",
+        "pdf_url": "https://www.nature.com/articles/s41598-020-57416-w.pdf",
+        "source": {
+          "id": "https://openalex.org/S196734849",
+          "display_name": "Scientific Reports",
+          "issn_l": "2045-2322",
+          "issn": [
+            "2045-2322"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "dongbi-c",
+            "doyens",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319908",
+          "host_organization_name": "Nature Portfolio",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319908",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Nature Portfolio",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Scientific Reports",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W3003690900"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref",
+        "doaj",
+        "pubmed"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "gold",
+        "oa_url": "https://www.nature.com/articles/s41598-020-57416-w.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5087569260",
+            "display_name": "Carlos Manuel Duarte",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1213-1361",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1213-1361"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Carlos M. Duarte",
+          "raw_affiliation_strings": [
+            "Red Sea Research Center (RSRC) and Computational Bioscience Research Center, King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia. carlos.duarte@kaust.edu.sa",
+            "Red Sea Research Center (RSRC) and Computational Bioscience Research Center, King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-1213-1361",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Red Sea Research Center (RSRC) and Computational Bioscience Research Center, King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia. carlos.duarte@kaust.edu.sa",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Red Sea Research Center (RSRC) and Computational Bioscience Research Center, King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5020234189",
+            "display_name": "Anders Røstad",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2512-9033",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2512-9033"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Anders Røstad",
+          "raw_affiliation_strings": [
+            "Red Sea Research Center (RSRC) and Computational Bioscience Research Center, King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2512-9033",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Red Sea Research Center (RSRC) and Computational Bioscience Research Center, King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5003175949",
+            "display_name": "Grégoire Michoud",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1071-9900",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1071-9900"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Grégoire Michoud",
+          "raw_affiliation_strings": [
+            "Red Sea Research Center (RSRC) and Biological and Environmental Science and Engineering Division (BESE), King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-1071-9900",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Red Sea Research Center (RSRC) and Biological and Environmental Science and Engineering Division (BESE), King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5056328790",
+            "display_name": "Alan Barozzi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1090-1131",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1090-1131"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Alan Barozzi",
+          "raw_affiliation_strings": [
+            "Red Sea Research Center (RSRC) and Biological and Environmental Science and Engineering Division (BESE), King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-1090-1131",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Red Sea Research Center (RSRC) and Biological and Environmental Science and Engineering Division (BESE), King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "Giuseppe Merlino",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Giuseppe Merlino",
+          "raw_affiliation_strings": [
+            "Red Sea Research Center (RSRC) and Biological and Environmental Science and Engineering Division (BESE), King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Red Sea Research Center (RSRC) and Biological and Environmental Science and Engineering Division (BESE), King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5052823454",
+            "display_name": "Antonio Delgado‐Huertas",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7240-1570",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7240-1570"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I173304897",
+              "display_name": "Universidad de Granada",
+              "ror": "https://ror.org/04njjy449",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I173304897"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210095677",
+              "display_name": "Instituto Andaluz de Ciencias de la Tierra",
+              "ror": "https://ror.org/00v0g9w49",
+              "country_code": "ES",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I134820265",
+                "https://openalex.org/I4210095677"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "ES",
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Antonio Delgado-Huertas",
+          "raw_affiliation_strings": [
+            "Instituto Andaluz de Ciencias de la Tierra, CSIC-UGR, Avda. de las Palmeras 4, 18100, Armilla, Spain",
+            "Red Sea Research Center (RSRC) and Computational Bioscience Research Center, King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Instituto Andaluz de Ciencias de la Tierra, CSIC-UGR, Avda. de las Palmeras 4, 18100, Armilla, Spain",
+              "institution_ids": [
+                "https://openalex.org/I173304897",
+                "https://openalex.org/I4210095677"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Red Sea Research Center (RSRC) and Computational Bioscience Research Center, King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5041336629",
+            "display_name": "Brian C. Hession",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Brian C. Hession",
+          "raw_affiliation_strings": [
+            "Coastal and Marine Resources Core Lab (CMOR), King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Coastal and Marine Resources Core Lab (CMOR), King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5067397067",
+            "display_name": "Francis L. Mallon",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0006-3931-1983",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-3931-1983"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Francis L. Mallon",
+          "raw_affiliation_strings": [
+            "Coastal and Marine Resources Core Lab (CMOR), King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Coastal and Marine Resources Core Lab (CMOR), King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5074794653",
+            "display_name": "Abdulkader M. Afifi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3193-4792",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3193-4792"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdulakader M. Afifi",
+          "raw_affiliation_strings": [
+            "Ali I. Al-Naimi Petroleum Engineering Research Center (ANPERC), Physical Science and Engineering Division (PSE), King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Ali I. Al-Naimi Petroleum Engineering Research Center (ANPERC), Physical Science and Engineering Division (PSE), King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5042026411",
+            "display_name": "Daniele G. Daffonchio",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0947-925X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0947-925X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Daniele Daffonchio",
+          "raw_affiliation_strings": [
+            "Red Sea Research Center (RSRC) and Biological and Environmental Science and Engineering Division (BESE), King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Red Sea Research Center (RSRC) and Biological and Environmental Science and Engineering Division (BESE), King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 3,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5087569260"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I71920554"
+      ],
+      "apc_list": {
+        "value": 1870,
+        "currency": "USD",
+        "value_usd": 1870
+      },
+      "apc_paid": {
+        "value": 1870,
+        "currency": "USD",
+        "value_usd": 1870
+      },
+      "fwci": 1.0826,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 26,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.68700588,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 89,
+        "max": 90
+      },
+      "biblio": {
+        "volume": "10",
+        "issue": "1",
+        "first_page": "910",
+        "last_page": "910"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10995",
+        "display_name": "Methane Hydrates and Related Phenomena",
+        "score": 0.5166000127792358,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2304",
+          "display_name": "Environmental Chemistry"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10995",
+          "display_name": "Methane Hydrates and Related Phenomena",
+          "score": 0.5166000127792358,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2304",
+            "display_name": "Environmental Chemistry"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11791",
+          "display_name": "Microbial Community Ecology and Physiology",
+          "score": 0.1695999950170517,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2303",
+            "display_name": "Ecology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10032",
+          "display_name": "Marine Plankton and Biogeochemistry",
+          "score": 0.07039999961853027,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1910",
+            "display_name": "Oceanography"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/red-sea",
+          "display_name": "Red Sea",
+          "score": 0.6729999780654907
+        },
+        {
+          "id": "https://openalex.org/keywords/brine-pools",
+          "display_name": "brine pools",
+          "score": 0.800000011920929
+        },
+        {
+          "id": "https://openalex.org/keywords/microbial-communities",
+          "display_name": "microbial communities",
+          "score": 0.48100000619888306
+        },
+        {
+          "id": "https://openalex.org/keywords/methanobacteria",
+          "display_name": "Methanobacteria",
+          "score": 0.8410000205039978
+        },
+        {
+          "id": "https://openalex.org/keywords/methanogenesis",
+          "display_name": "methanogenesis",
+          "score": 0.7749999761581421
+        },
+        {
+          "id": "https://openalex.org/keywords/sulfur-respiration",
+          "display_name": "sulfur respiration",
+          "score": 0.9900000095367432
+        },
+        {
+          "id": "https://openalex.org/keywords/anammox",
+          "display_name": "anammox",
+          "score": 0.9700000286102295
+        },
+        {
+          "id": "https://openalex.org/keywords/denitrification",
+          "display_name": "denitrification",
+          "score": 0.9929999709129333
+        },
+        {
+          "id": "https://openalex.org/keywords/nitrogen-isotopes",
+          "display_name": "nitrogen isotopes",
+          "score": 0.7509999871253967
+        },
+        {
+          "id": "https://openalex.org/keywords/hydrogen-and-oxygen-isotopes",
+          "display_name": "hydrogen and oxygen isotopes",
+          "score": 0.8029999732971191
+        },
+        {
+          "id": "https://openalex.org/keywords/evaporites",
+          "display_name": "evaporites",
+          "score": 0.9210000038146973
+        },
+        {
+          "id": "https://openalex.org/keywords/connate-water",
+          "display_name": "connate water",
+          "score": 0.6510000228881836
+        },
+        {
+          "id": "https://openalex.org/keywords/gypsum-dehydration",
+          "display_name": "gypsum dehydration",
+          "score": 0.9070000052452087
+        },
+        {
+          "id": "https://openalex.org/keywords/anhydrite",
+          "display_name": "anhydrite",
+          "score": 0.8240000009536743
+        },
+        {
+          "id": "https://openalex.org/keywords/microbial-carbon-cycling",
+          "display_name": "microbial carbon cycling",
+          "score": 0.3799999952316284
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C2776957854",
+          "wikidata": "https://www.wikidata.org/wiki/Q214403",
+          "display_name": "Brine",
+          "level": 2,
+          "score": 0.7097336053848267
+        },
+        {
+          "id": "https://openalex.org/C111368507",
+          "wikidata": "https://www.wikidata.org/wiki/Q43518",
+          "display_name": "Oceanography",
+          "level": 1,
+          "score": 0.5758486986160278
+        },
+        {
+          "id": "https://openalex.org/C21790881",
+          "wikidata": "https://www.wikidata.org/wiki/Q1070117",
+          "display_name": "Deep sea",
+          "level": 2,
+          "score": 0.4163592755794525
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.30329495668411255
+        },
+        {
+          "id": "https://openalex.org/C185592680",
+          "wikidata": "https://www.wikidata.org/wiki/Q2329",
+          "display_name": "Chemistry",
+          "level": 0,
+          "score": 0.2354898452758789
+        },
+        {
+          "id": "https://openalex.org/C178790620",
+          "wikidata": "https://www.wikidata.org/wiki/Q11351",
+          "display_name": "Organic chemistry",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 6,
+      "locations": [
+        {
+          "id": "doi:10.1038/s41598-020-57416-w",
+          "doi": "https://doi.org/10.1038/s41598-020-57416-w",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1038/s41598-020-57416-w",
+          "pdf_url": "https://www.nature.com/articles/s41598-020-57416-w.pdf",
+          "source": {
+            "id": "https://openalex.org/S196734849",
+            "display_name": "Scientific Reports",
+            "issn_l": "2045-2322",
+            "issn": [
+              "2045-2322"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-class-a",
+              "anvur-scientific",
+              "cwts-core",
+              "doaj",
+              "dongbi-c",
+              "doyens",
+              "jufo-1",
+              "ki-jl-1",
+              "medline",
+              "norway-1",
+              "poland-140",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310319908",
+            "host_organization_name": "Nature Portfolio",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319908",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Nature Portfolio",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Scientific Reports",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:pubmedcentral.nih.gov:6976674",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6976674/",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S2764455111",
+            "display_name": "PubMed Central",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I1299303238",
+            "host_organization_name": "National Institutes of Health",
+            "host_organization_lineage": [
+              "https://openalex.org/I1299303238"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Sci Rep",
+          "raw_type": "Text"
+        },
+        {
+          "id": "pmid:31969577",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/31969577",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306525036",
+            "display_name": "PubMed",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I1299303238",
+            "host_organization_name": "National Institutes of Health",
+            "host_organization_lineage": [
+              "https://openalex.org/I1299303238"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Scientific reports",
+          "raw_type": "Journal Article"
+        },
+        {
+          "id": "pmh:oai:digital.csic.es:10261/212705",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "http://hdl.handle.net/10261/212705",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306400616",
+            "display_name": "DIGITAL.CSIC (Spanish National Research Council (CSIC))",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I134820265",
+            "host_organization_name": "Consejo Superior de Investigaciones Científicas",
+            "host_organization_lineage": [
+              "https://openalex.org/I134820265"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "",
+          "raw_type": "http://purl.org/coar/resource_type/c_6501"
+        },
+        {
+          "id": "pmh:oai:doaj.org/article:ddf73af8f51d4becbb81d1dc7d3f79e6",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://doaj.org/article/ddf73af8f51d4becbb81d1dc7d3f79e6",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306401280",
+            "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "Scientific Reports, Vol 10, Iss 1, Pp 1-17 (2020)",
+          "raw_type": "article"
+        },
+        {
+          "id": "pmh:oai:repository.kaust.edu.sa:10754/661142",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "http://hdl.handle.net/10754/661142",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306401596",
+            "display_name": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I71920554",
+            "host_organization_name": "King Abdullah University of Science and Technology",
+            "host_organization_lineage": [
+              "https://openalex.org/I71920554"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.1038/s41598-020-57416-w",
+        "doi": "https://doi.org/10.1038/s41598-020-57416-w",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1038/s41598-020-57416-w",
+        "pdf_url": "https://www.nature.com/articles/s41598-020-57416-w.pdf",
+        "source": {
+          "id": "https://openalex.org/S196734849",
+          "display_name": "Scientific Reports",
+          "issn_l": "2045-2322",
+          "issn": [
+            "2045-2322"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "dongbi-c",
+            "doyens",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319908",
+          "host_organization_name": "Nature Portfolio",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319908",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Nature Portfolio",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Scientific Reports",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G690283530",
+          "display_name": null,
+          "funder_award_id": "BAS/1/1071‐01‐01",
+          "funder_id": "https://openalex.org/F4320322320",
+          "funder_display_name": "King Abdullah University of Science and Technology"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322320",
+          "display_name": "King Abdullah University of Science and Technology",
+          "ror": "https://ror.org/01q3tbs38"
+        },
+        {
+          "id": "https://openalex.org/F4320337025",
+          "display_name": "Red Sea Research Center, King Abdullah University of Science and Technology",
+          "ror": null
+        }
+      ],
+      "has_content": {
+        "grobid_xml": true,
+        "pdf": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W3003690900.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W3003690900.grobid-xml"
+      },
+      "referenced_works_count": 85,
+      "referenced_works": [
+        "https://openalex.org/W263901215",
+        "https://openalex.org/W352350815",
+        "https://openalex.org/W361773890",
+        "https://openalex.org/W653957838",
+        "https://openalex.org/W894648430",
+        "https://openalex.org/W1506609076",
+        "https://openalex.org/W1515495148",
+        "https://openalex.org/W1578163662",
+        "https://openalex.org/W1582816877",
+        "https://openalex.org/W1600893777",
+        "https://openalex.org/W1668277159",
+        "https://openalex.org/W1785356329",
+        "https://openalex.org/W1817405790",
+        "https://openalex.org/W1822737846",
+        "https://openalex.org/W1892588260",
+        "https://openalex.org/W1965900209",
+        "https://openalex.org/W1973024995",
+        "https://openalex.org/W1983910781",
+        "https://openalex.org/W1988925586",
+        "https://openalex.org/W2005541915",
+        "https://openalex.org/W2010714875",
+        "https://openalex.org/W2013190382",
+        "https://openalex.org/W2022448496",
+        "https://openalex.org/W2025060817",
+        "https://openalex.org/W2032854853",
+        "https://openalex.org/W2037859097",
+        "https://openalex.org/W2039248536",
+        "https://openalex.org/W2048342577",
+        "https://openalex.org/W2052088810",
+        "https://openalex.org/W2052739880",
+        "https://openalex.org/W2054145162",
+        "https://openalex.org/W2055554496",
+        "https://openalex.org/W2056279562",
+        "https://openalex.org/W2059600274",
+        "https://openalex.org/W2059724668",
+        "https://openalex.org/W2061394512",
+        "https://openalex.org/W2068725424",
+        "https://openalex.org/W2069243531",
+        "https://openalex.org/W2072970694",
+        "https://openalex.org/W2081551540",
+        "https://openalex.org/W2081761525",
+        "https://openalex.org/W2083825987",
+        "https://openalex.org/W2084061877",
+        "https://openalex.org/W2092921289",
+        "https://openalex.org/W2093874188",
+        "https://openalex.org/W2097947849",
+        "https://openalex.org/W2115701239",
+        "https://openalex.org/W2119612204",
+        "https://openalex.org/W2121149523",
+        "https://openalex.org/W2124351063",
+        "https://openalex.org/W2124537422",
+        "https://openalex.org/W2130567813",
+        "https://openalex.org/W2133308090",
+        "https://openalex.org/W2144058287",
+        "https://openalex.org/W2144897935",
+        "https://openalex.org/W2148982479",
+        "https://openalex.org/W2151065526",
+        "https://openalex.org/W2153109441",
+        "https://openalex.org/W2153401408",
+        "https://openalex.org/W2153785961",
+        "https://openalex.org/W2157929705",
+        "https://openalex.org/W2158902669",
+        "https://openalex.org/W2159063964",
+        "https://openalex.org/W2161956009",
+        "https://openalex.org/W2169746538",
+        "https://openalex.org/W2170436335",
+        "https://openalex.org/W2333522871",
+        "https://openalex.org/W2338438729",
+        "https://openalex.org/W2479000503",
+        "https://openalex.org/W2517838398",
+        "https://openalex.org/W2520355709",
+        "https://openalex.org/W2521392076",
+        "https://openalex.org/W2552202700",
+        "https://openalex.org/W2594123674",
+        "https://openalex.org/W2612395365",
+        "https://openalex.org/W2802102363",
+        "https://openalex.org/W2804217194",
+        "https://openalex.org/W2851140077",
+        "https://openalex.org/W2884036934",
+        "https://openalex.org/W2903459289",
+        "https://openalex.org/W2904543717",
+        "https://openalex.org/W2932696668",
+        "https://openalex.org/W3047358232",
+        "https://openalex.org/W3174993126",
+        "https://openalex.org/W6977637609"
+      ],
+      "related_works": [
+        "https://openalex.org/W6889650976",
+        "https://openalex.org/W2092025707",
+        "https://openalex.org/W2068725424",
+        "https://openalex.org/W4309609563",
+        "https://openalex.org/W906941554",
+        "https://openalex.org/W2144058287",
+        "https://openalex.org/W2059600274",
+        "https://openalex.org/W6889539500",
+        "https://openalex.org/W2222317555",
+        "https://openalex.org/W136484132"
+      ],
+      "abstract_inverted_index": {
+        "The": [
+          0,
+          86,
+          117
+        ],
+        "previously": [
+          1
+        ],
+        "uncharted": [
+          2
+        ],
+        "Afifi": [
+          3,
+          87,
+          118,
+          150
+        ],
+        "brine": [
+          4,
+          21,
+          88,
+          119,
+          138,
+          151,
+          188
+        ],
+        "pool": [
+          5
+        ],
+        "was": [
+          6,
+          89,
+          152
+        ],
+        "discovered": [
+          7
+        ],
+        "in": [
+          8,
+          25,
+          83,
+          92,
+          101,
+          124,
+          147
+        ],
+        "the": [
+          9,
+          13,
+          19,
+          26,
+          50,
+          58,
+          71,
+          134,
+          162,
+          166,
+          173,
+          184
+        ],
+        "eastern": [
+          10
+        ],
+        "shelf": [
+          11
+        ],
+        "of": [
+          12,
+          157,
+          175
+        ],
+        "southern": [
+          14
+        ],
+        "Red": [
+          15,
+          27,
+          136,
+          186
+        ],
+        "Sea.": [
+          16
+        ],
+        "It": [
+          17,
+          35
+        ],
+        "is": [
+          18,
+          181
+        ],
+        "shallowest": [
+          20
+        ],
+        "basin": [
+          22
+        ],
+        "yet": [
+          23
+        ],
+        "reported": [
+          24
+        ],
+        "Sea": [
+          28,
+          64,
+          137,
+          187
+        ],
+        "(depth": [
+          29
+        ],
+        "range:": [
+          30
+        ],
+        "353.0": [
+          31
+        ],
+        "to": [
+          32,
+          78,
+          97,
+          111,
+          129,
+          177
+        ],
+        "400.5": [
+          33
+        ],
+        "m).": [
+          34
+        ],
+        "presents": [
+          36
+        ],
+        "a": [
+          37,
+          121,
+          141,
+          169
+        ],
+        "highly": [
+          38
+        ],
+        "saline": [
+          39
+        ],
+        "(228": [
+          40
+        ],
+        "g/L),": [
+          41
+        ],
+        "thalassohaline,": [
+          42
+        ],
+        "cold": [
+          43
+        ],
+        "(23.3": [
+          44
+        ],
+        "°C),": [
+          45
+        ],
+        "anoxic": [
+          46
+        ],
+        "brine,": [
+          47
+        ],
+        "inhabited": [
+          48
+        ],
+        "by": [
+          49,
+          155
+        ],
+        "bacterial": [
+          51
+        ],
+        "classes": [
+          52,
+          60
+        ],
+        "KB1,": [
+          53
+        ],
+        "Bacteroidia": [
+          54
+        ],
+        "and": [
+          55,
+          57,
+          62,
+          75,
+          100,
+          108,
+          126
+        ],
+        "Clostridia": [
+          56
+        ],
+        "archaeal": [
+          59
+        ],
+        "Methanobacteria": [
+          61
+        ],
+        "Deep": [
+          63
+        ],
+        "Euryarcheota": [
+          65
+        ],
+        "Group.": [
+          66
+        ],
+        "Functional": [
+          67
+        ],
+        "assignments": [
+          68
+        ],
+        "deduced": [
+          69
+        ],
+        "from": [
+          70,
+          105,
+          133,
+          161,
+          172
+        ],
+        "taxonomy": [
+          72
+        ],
+        "indicate": [
+          73
+        ],
+        "methanogenesis": [
+          74
+        ],
+        "sulfur": [
+          76
+        ],
+        "respiration": [
+          77,
+          99
+        ],
+        "be": [
+          79
+        ],
+        "important": [
+          80
+        ],
+        "metabolic": [
+          81
+        ],
+        "processes": [
+          82,
+          107
+        ],
+        "this": [
+          84
+        ],
+        "environment.": [
+          85
+        ],
+        "remarkably": [
+          90
+        ],
+        "enriched": [
+          91
+        ],
+        "dissolved": [
+          93,
+          102
+        ],
+        "inorganic": [
+          94
+        ],
+        "carbon": [
+          95
+        ],
+        "due": [
+          96
+        ],
+        "microbial": [
+          98
+        ],
+        "nitrogen,": [
+          103
+        ],
+        "derived": [
+          104
+        ],
+        "anammox": [
+          106
+        ],
+        "denitrification,": [
+          109
+        ],
+        "according": [
+          110
+        ],
+        "high": [
+          112
+        ],
+        "δ15N": [
+          113
+        ],
+        "values": [
+          114
+        ],
+        "(+6.88‰,": [
+          115
+        ],
+        "AIR).": [
+          116
+        ],
+        "show": [
+          120
+        ],
+        "linear": [
+          122
+        ],
+        "increase": [
+          123
+        ],
+        "δ18O": [
+          125
+        ],
+        "δD": [
+          127
+        ],
+        "relative": [
+          128
+        ],
+        "seawater": [
+          130
+        ],
+        "that": [
+          131
+        ],
+        "differs": [
+          132
+        ],
+        "others": [
+          135
+        ],
+        "pools,": [
+          139
+        ],
+        "indicating": [
+          140
+        ],
+        "non-hydrothermal": [
+          142
+        ],
+        "origin,": [
+          143
+        ],
+        "compatible": [
+          144
+        ],
+        "with": [
+          145,
+          168
+        ],
+        "enrichment": [
+          146
+        ],
+        "evaporitic": [
+          148,
+          163
+        ],
+        "environments.": [
+          149
+        ],
+        "probably": [
+          153
+        ],
+        "formed": [
+          154
+        ],
+        "venting": [
+          156
+        ],
+        "fossil": [
+          158
+        ],
+        "connate": [
+          159
+        ],
+        "waters": [
+          160
+        ],
+        "sediments": [
+          164
+        ],
+        "beneath": [
+          165
+        ],
+        "seafloor,": [
+          167
+        ],
+        "possible": [
+          170
+        ],
+        "contribution": [
+          171
+        ],
+        "dehydration": [
+          174
+        ],
+        "gypsum": [
+          176
+        ],
+        "anhydrite.": [
+          178
+        ],
+        "Such": [
+          179
+        ],
+        "origin": [
+          180
+        ],
+        "unique": [
+          182
+        ],
+        "among": [
+          183
+        ],
+        "known": [
+          185
+        ],
+        "pools.": [
+          189
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3003690900",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 3
+        }
+      ],
+      "updated_date": "2026-12-06T13:09:03.798945",
+      "created_date": "2020-02-07T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W4392187609",
       "doi": "https://doi.org/10.2523/iptc-24006-ms",
       "title": "Underground Hydrogen Storage in Saudi Arabia: Opportunities and Challenges",
@@ -47017,19 +49327,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 1,
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/9"
         },
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -48670,9 +50980,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -51378,13 +53688,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 12.4213,
+      "fwci": 12.6506,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98478642,
+        "value": 0.98456261,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -53991,9 +56301,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5769000053405762,
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -54646,14 +56956,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9786999821662903,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -57947,14 +60257,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.875,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.875
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -58908,9 +61218,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -59253,19 +61563,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.2772,
+      "fwci": 3.3353,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91076791,
+        "value": 0.91219204,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
         "min": 78,
-        "max": 80
+        "max": 79
       },
       "biblio": {
         "volume": null,
@@ -59683,19 +61993,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.5925999879837036,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 0.5925999879837036
+          "id": "https://metadata.un.org/sdg/12"
         },
         {
+          "score": 0.5378999710083008,
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9",
-          "score": 0.5378999710083008
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -61336,14 +63646,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.9853000044822693
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.685699999332428,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.685699999332428
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -64414,9 +66724,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.821399986743927,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -64565,18 +66875,18 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.7533,
+      "fwci": 1.7784,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85968631,
+        "value": 0.86155129,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 73,
+        "min": 72,
         "max": 75
       },
       "biblio": {
@@ -70203,14 +72513,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -74338,14 +76648,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -77001,14 +79311,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.4000000059604645,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.4000000059604645
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -78203,9 +80513,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.4399999976158142,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -78985,9 +81295,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -80205,14 +82515,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -81324,13 +83634,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4578,
+      "fwci": 0.4645,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.48898381,
+        "value": 0.49569061,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -81642,14 +83952,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -82478,13 +84788,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9355,
+      "fwci": 0.953,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66029633,
+        "value": 0.66666667,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -82715,14 +85025,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -98438,9 +100748,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9786999821662903,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -100303,14 +102613,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -103224,9 +105534,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
