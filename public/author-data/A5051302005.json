@@ -1036,9 +1036,9 @@
       },
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -1253,8 +1253,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 53,
@@ -2643,8 +2643,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 90,
@@ -4302,8 +4302,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4365516011.pdf",
@@ -6028,8 +6028,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4414373385.pdf",
@@ -7628,8 +7628,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -8534,8 +8534,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4309609812.pdf",
@@ -10120,8 +10120,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 41,
@@ -11556,17 +11556,17 @@
       },
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4415698517.pdf",
@@ -12512,18 +12512,18 @@
         "currency": "USD",
         "value_usd": 3600
       },
-      "fwci": 0.8328,
+      "fwci": 0.8245,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.60163405,
+        "value": 0.60039388,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 79,
+        "min": 78,
         "max": 84
       },
       "biblio": {
@@ -12871,8 +12871,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 72,
@@ -14535,8 +14535,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 106,
@@ -15168,9 +15168,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -15191,8 +15191,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 75,
@@ -15967,8 +15967,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 121,
@@ -16604,8 +16604,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -17582,13 +17582,13 @@
         "value_usd": 3300
       },
       "apc_paid": null,
-      "fwci": 0.9018,
+      "fwci": 0.8919,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62035986,
+        "value": 0.61634506,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -17911,8 +17911,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 68,
@@ -18510,8 +18510,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 66,
@@ -18848,18 +18848,18 @@
         "currency": "USD",
         "value_usd": 2000
       },
-      "fwci": 0.3006,
+      "fwci": 0.2973,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.3538661,
+        "value": 0.35089995,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 63,
+        "min": 62,
         "max": 68
       },
       "biblio": {
@@ -19248,9 +19248,9 @@
       },
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -19394,8 +19394,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4324354736.pdf",
@@ -20506,8 +20506,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -21920,9 +21920,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -21974,8 +21974,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 76,
@@ -22144,8 +22144,7 @@
         {
           "id": "https://openalex.org/W7238715791",
           "display_name": "7TH INTERNATIONAL CONFERENCE ON NANOSCIENCE AND NANOTECHNOLOGY",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -22435,19 +22434,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0602,
+      "fwci": 1.0637,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63723917,
+        "value": 0.63841988,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 54,
-        "max": 65
+        "max": 64
       },
       "biblio": {
         "volume": "3170",
@@ -22696,17 +22695,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/13",
           "score": 0.4399999976158142,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -23525,7 +23524,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-06-06T00:00:00"
     },
     {
@@ -24257,8 +24256,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -25692,8 +25691,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -26261,17 +26260,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -27735,8 +27734,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -27985,8 +27984,7 @@
         {
           "id": "https://openalex.org/W7240115224",
           "display_name": "ADIPEC 2024",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -28575,8 +28573,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 13,
@@ -29350,7 +29348,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4404013502",
       "counts_by_year": [],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-11-04T00:00:00"
     },
     {
@@ -29405,8 +29403,7 @@
         {
           "id": "https://openalex.org/W7240129625",
           "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -29950,8 +29947,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 25,
@@ -30584,7 +30581,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414226755",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -30639,8 +30636,7 @@
         {
           "id": "https://openalex.org/W7240129625",
           "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -31220,8 +31216,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 18,
@@ -31967,7 +31963,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414264351",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -32697,9 +32693,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -32717,8 +32713,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 122,
@@ -32884,7 +32880,7 @@
         "doi": "https://doi.org/10.1038/s41598-026-56404-w",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1038/s41598-026-56404-w",
-        "pdf_url": null,
+        "pdf_url": "https://www.nature.com/articles/s41598-026-56404-w.pdf",
         "source": {
           "id": "https://openalex.org/S196734849",
           "display_name": "Scientific Reports",
@@ -32947,7 +32943,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "gold",
-        "oa_url": "https://doi.org/10.1038/s41598-026-56404-w",
+        "oa_url": "https://www.nature.com/articles/s41598-026-56404-w.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -33272,7 +33268,7 @@
       },
       "fwci": 0,
       "is_authors_truncated": false,
-      "has_fulltext": false,
+      "has_fulltext": true,
       "cited_by_count": 0,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
@@ -33473,7 +33469,7 @@
           "doi": "https://doi.org/10.1038/s41598-026-56404-w",
           "is_oa": true,
           "landing_page_url": "https://doi.org/10.1038/s41598-026-56404-w",
-          "pdf_url": null,
+          "pdf_url": "https://www.nature.com/articles/s41598-026-56404-w.pdf",
           "source": {
             "id": "https://openalex.org/S196734849",
             "display_name": "Scientific Reports",
@@ -33620,7 +33616,7 @@
         "doi": "https://doi.org/10.1038/s41598-026-56404-w",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1038/s41598-026-56404-w",
-        "pdf_url": null,
+        "pdf_url": "https://www.nature.com/articles/s41598-026-56404-w.pdf",
         "source": {
           "id": "https://openalex.org/S196734849",
           "display_name": "Scientific Reports",
@@ -33683,10 +33679,13 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": true,
+        "grobid_xml": true
       },
-      "content_urls": null,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W7165752919.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W7165752919.grobid-xml"
+      },
       "referenced_works_count": 93,
       "referenced_works": [
         "https://openalex.org/W11107958",
@@ -34562,7 +34561,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7165752919",
       "counts_by_year": [],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2026-06-25T00:00:00"
     },
     {
@@ -35233,8 +35232,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 112,
@@ -35418,8 +35417,7 @@
         {
           "id": "https://openalex.org/W7202138381",
           "display_name": "The Past is the Key to a Sustainable Future",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -36167,8 +36165,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -36738,7 +36736,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7202131445",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2026-08-11T00:00:00"
     },
     {
@@ -37729,8 +37727,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 159,
@@ -38712,8 +38710,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -39891,17 +39889,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

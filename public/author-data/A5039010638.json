@@ -19,7 +19,7 @@
     ],
     "full_name": "Mohamed Omar Abouelresh",
     "works_count": 54,
-    "cited_by_count": 1208,
+    "cited_by_count": 1210,
     "summary_stats": {
       "2yr_mean_citedness": 7,
       "h_index": 19,
@@ -230,7 +230,7 @@
       {
         "id": "https://openalex.org/T12456",
         "display_name": "Geotourism and Geoheritage Conservation",
-        "value": 0.0001014,
+        "value": 0.0001013,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -247,7 +247,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000755,
+        "value": 0.0000757,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -281,7 +281,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0000314,
+        "value": 0.0000315,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -298,7 +298,7 @@
       {
         "id": "https://openalex.org/T12577",
         "display_name": "Geography and Environmental Studies",
-        "value": 0.000031,
+        "value": 0.0000311,
         "subfield": {
           "id": "https://openalex.org/subfields/2312",
           "display_name": "Water Science and Technology"
@@ -404,7 +404,7 @@
         "year": 2020,
         "works_count": 4,
         "oa_works_count": 1,
-        "cited_by_count": 111
+        "cited_by_count": 112
       },
       {
         "year": 2021,
@@ -440,7 +440,7 @@
         "year": 2026,
         "works_count": 5,
         "oa_works_count": 1,
-        "cited_by_count": 156
+        "cited_by_count": 157
       }
     ],
     "display_name_alternatives": [
@@ -456,7 +456,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5039010638",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5039010638",
-    "updated_date": "2026-12-06T13:59:19",
+    "updated_date": "2026-12-07T09:39:41",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -644,13 +644,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 16.0647,
+      "fwci": 16.0338,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 289,
+      "cited_by_count": 290,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99702921,
+        "value": 0.99702823,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -961,8 +961,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 25,
@@ -1931,7 +1931,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 11
+          "cited_by_count": 12
         },
         {
           "year": 2025,
@@ -1990,7 +1990,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -2791,8 +2791,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 24,
@@ -3623,8 +3623,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 65,
@@ -4570,8 +4570,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -5411,8 +5411,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2980007598.pdf",
@@ -6664,8 +6664,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 57,
@@ -7896,8 +7896,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -9109,8 +9109,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -9681,8 +9681,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 53,
@@ -10541,8 +10541,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 39,
@@ -12150,8 +12150,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4296311853.pdf",
@@ -13615,8 +13615,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4387404935.pdf",
@@ -14750,8 +14750,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2150830456.pdf",
@@ -15611,8 +15611,7 @@
         {
           "id": "https://openalex.org/W7240143951",
           "display_name": "SPE Kuwait Oil & Gas Show and Conference 2017",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -15856,13 +15855,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 13.4085,
+      "fwci": 13.5076,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99252519,
+        "value": 0.99262821,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -16160,8 +16159,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 34,
@@ -16670,7 +16669,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2017-10-20T00:00:00"
     },
     {
@@ -17025,15 +17024,15 @@
         "value_usd": 3100
       },
       "apc_paid": null,
-      "fwci": 2.8592,
+      "fwci": 3.034,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 35,
+      "cited_by_count": 36,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89370216,
+        "value": 0.90217296,
         "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
+        "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
         "min": 92,
@@ -17377,8 +17376,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 99,
@@ -17523,14 +17522,14 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2019,
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2019-08-22T00:00:00"
     },
     {
@@ -18061,8 +18060,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 49,
@@ -18458,15 +18457,15 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 2.7544,
+      "fwci": 2.7441,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90034773,
+        "value": 0.89980803,
         "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
+        "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 92,
@@ -18767,8 +18766,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 56,
@@ -18857,7 +18856,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2023-12-14T00:00:00"
     },
     {
@@ -19703,8 +19702,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 52,
@@ -19862,8 +19861,7 @@
         {
           "id": "https://openalex.org/W7240131679",
           "display_name": "SPE Kuwait Oil & Gas Show and Conference 2019",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -20109,13 +20107,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 23.3549,
+      "fwci": 23.3635,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 30,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99758337,
+        "value": 0.99758629,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -20382,8 +20380,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -21044,7 +21042,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2019-10-18T00:00:00"
     },
     {
@@ -21733,8 +21731,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -21859,8 +21857,7 @@
         {
           "id": "https://openalex.org/W7240120020",
           "display_name": "International Petroleum Technology Conference 2020",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -22106,13 +22103,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 18.7485,
+      "fwci": 18.8916,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 29,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9983753,
+        "value": 0.99839034,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -22413,8 +22410,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -23086,7 +23083,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2020-01-23T00:00:00"
     },
     {
@@ -23971,8 +23968,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3091516652.pdf",
@@ -25563,8 +25560,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 68,
@@ -26568,8 +26565,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 47,
@@ -27307,8 +27304,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 51,
@@ -28046,8 +28043,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 49,
@@ -28789,8 +28786,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -29793,8 +29790,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 83,
@@ -30435,8 +30432,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 37,
@@ -30570,8 +30567,7 @@
         {
           "id": "https://openalex.org/W7240133616",
           "display_name": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition 2016",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -30809,13 +30805,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.7036,
+      "fwci": 1.7153,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80742297,
+        "value": 0.80773214,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31123,8 +31119,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -31847,7 +31843,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-07-22T00:00:00"
     },
     {
@@ -31903,8 +31899,7 @@
         {
           "id": "https://openalex.org/W7240110222",
           "display_name": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition 2018",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -32191,13 +32186,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5394,
+      "fwci": 0.5417,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.58588957,
+        "value": 0.58796203,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32584,8 +32579,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 58,
@@ -33458,7 +33453,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2018-10-26T00:00:00"
     },
     {
@@ -33882,8 +33877,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -34267,8 +34262,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 1,
@@ -34885,8 +34880,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -35030,8 +35025,7 @@
         {
           "id": "https://openalex.org/W7240136494",
           "display_name": "ADIPEC 2022",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -35445,13 +35439,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.4226,
+      "fwci": 4.4263,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94491062,
+        "value": 0.94503094,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -35714,8 +35708,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 18,
@@ -36433,7 +36427,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2022-11-04T00:00:00"
     },
     {
@@ -37141,8 +37135,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 120,
@@ -37352,8 +37346,7 @@
         {
           "id": "https://openalex.org/W7240124228",
           "display_name": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition 2017",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -37685,13 +37678,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.2348,
+      "fwci": 2.2513,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86025349,
+        "value": 0.86185897,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -38052,8 +38045,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 50,
@@ -38967,7 +38960,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2017-06-09T00:00:00"
     },
     {
@@ -39441,8 +39434,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -40585,8 +40578,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -41550,8 +41543,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2961227834.pdf",
@@ -42187,8 +42180,7 @@
         {
           "id": "https://openalex.org/W7240137922",
           "display_name": "International Petroleum Technology Conference 2019",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -42389,13 +42381,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.595,
+      "fwci": 2.5959,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86249396,
+        "value": 0.86241854,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -42721,8 +42713,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -43572,7 +43564,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2019-04-11T00:00:00"
     },
     {
@@ -44062,8 +44054,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2073573915.pdf",
@@ -44873,8 +44865,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -45329,8 +45321,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -46169,8 +46161,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -46868,8 +46860,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -47436,8 +47428,7 @@
         {
           "id": "https://openalex.org/W7240137922",
           "display_name": "International Petroleum Technology Conference 2019",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -47681,13 +47672,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.865,
+      "fwci": 0.8653,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63605607,
+        "value": 0.63649529,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -48004,8 +47995,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -48811,7 +48802,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2019-04-01T00:00:00"
     },
     {
@@ -49299,8 +49290,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -50334,8 +50325,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3175054679.pdf",
@@ -51585,8 +51576,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -53094,8 +53085,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -54686,8 +54677,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 141,
@@ -56158,8 +56149,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7223204922.pdf",
@@ -57610,8 +57601,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 98,

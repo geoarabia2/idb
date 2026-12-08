@@ -28,8 +28,8 @@
       "Khalid Al–Ramadan"
     ],
     "full_name": "Khalid A. Al-Ramadan",
-    "works_count": 181,
-    "cited_by_count": 3355,
+    "works_count": 182,
+    "cited_by_count": 3361,
     "summary_stats": {
       "2yr_mean_citedness": 4.111111111111111,
       "h_index": 29,
@@ -225,7 +225,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.000243,
+        "value": 0.0002435,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -242,7 +242,7 @@
       {
         "id": "https://openalex.org/T11740",
         "display_name": "Geochemistry and Elemental Analysis",
-        "value": 0.0001582,
+        "value": 0.000165,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -259,7 +259,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0001258,
+        "value": 0.0001259,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -276,7 +276,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0001122,
+        "value": 0.0001149,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -291,16 +291,16 @@
         }
       },
       {
-        "id": "https://openalex.org/T10635",
-        "display_name": "Hydraulic Fracturing and Reservoir Analysis",
-        "value": 0.0000723,
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "value": 0.0000763,
         "subfield": {
-          "id": "https://openalex.org/subfields/2103",
-          "display_name": "Fuel Technology"
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
         },
         "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
         },
         "domain": {
           "id": "https://openalex.org/domains/3",
@@ -411,7 +411,7 @@
         "year": 2016,
         "works_count": 7,
         "oa_works_count": 1,
-        "cited_by_count": 67
+        "cited_by_count": 68
       },
       {
         "year": 2017,
@@ -429,7 +429,7 @@
         "year": 2019,
         "works_count": 6,
         "oa_works_count": 0,
-        "cited_by_count": 131
+        "cited_by_count": 136
       },
       {
         "year": 2020,
@@ -469,8 +469,8 @@
       },
       {
         "year": 2026,
-        "works_count": 24,
-        "oa_works_count": 14,
+        "works_count": 25,
+        "oa_works_count": 15,
         "cited_by_count": 601
       }
     ],
@@ -497,7 +497,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5085007251",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5085007251",
-    "updated_date": "2026-12-06T13:59:19",
+    "updated_date": "2026-12-07T09:39:41",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -787,13 +787,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 15.9146,
+      "fwci": 15.9058,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 905,
+      "cited_by_count": 907,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99196692,
+        "value": 0.99196787,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -2431,7 +2431,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 78
+          "cited_by_count": 79
         },
         {
           "year": 2018,
@@ -2443,7 +2443,7 @@
         },
         {
           "year": 2016,
-          "cited_by_count": 30
+          "cited_by_count": 31
         },
         {
           "year": 2015,
@@ -2462,7 +2462,7 @@
           "cited_by_count": 7
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -2775,13 +2775,13 @@
         "value_usd": 3100
       },
       "apc_paid": null,
-      "fwci": 3.5445,
+      "fwci": 3.5419,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 112,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94075897,
+        "value": 0.94078429,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -3049,7 +3049,7 @@
         }
       ],
       "mesh": [],
-      "locations_count": 7,
+      "locations_count": 8,
       "locations": [
         {
           "id": "doi:10.1016/j.marpetgeo.2020.104687",
@@ -3127,6 +3127,38 @@
           "is_published": false,
           "raw_source_name": null,
           "raw_type": "posted-content"
+        },
+        {
+          "id": "pmh:oai:EA:id:134",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.marpetgeo.2020.104687",
+          "pdf_url": "https://eartharxiv.org/repository/object/134/download/274/",
+          "source": {
+            "id": "https://openalex.org/S4306402614",
+            "display_name": "EarthArXiv (California Digital Library)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I2801248553",
+            "host_organization_name": "California Digital Library",
+            "host_organization_lineage": [
+              "https://openalex.org/I2801248553"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "EarthArXiv",
+          "raw_type": "PREPRINTS"
         },
         {
           "id": "pmh:oai:digitalcommons.trinity.edu:geo_faculty-1054",
@@ -3344,7 +3376,7 @@
         "pdf": "https://content.openalex.org/works/W3081524168.pdf",
         "grobid_xml": "https://content.openalex.org/works/W3081524168.grobid-xml"
       },
-      "referenced_works_count": 95,
+      "referenced_works_count": 96,
       "referenced_works": [
         "https://openalex.org/W183625566",
         "https://openalex.org/W590001249",
@@ -3438,6 +3470,7 @@
         "https://openalex.org/W3014923544",
         "https://openalex.org/W3034816250",
         "https://openalex.org/W3106250896",
+        "https://openalex.org/W3147600416",
         "https://openalex.org/W3209259379",
         "https://openalex.org/W3210232381",
         "https://openalex.org/W4243762221"
@@ -3482,7 +3515,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2020-09-08T00:00:00"
     },
     {
@@ -12918,13 +12951,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.5671,
+      "fwci": 5.508,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94341414,
+        "value": 0.94249964,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -30315,13 +30348,13 @@
         "value_usd": 3400
       },
       "apc_paid": null,
-      "fwci": 1.0071,
+      "fwci": 1.2516,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 47,
+      "cited_by_count": 48,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75799649,
+        "value": 0.78524258,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31420,14 +31453,14 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2018,
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2017-01-06T00:00:00"
     },
     {
@@ -34809,13 +34842,13 @@
         "value_usd": 3430
       },
       "apc_paid": null,
-      "fwci": 3.9168,
+      "fwci": 3.8775,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 28,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95299273,
+        "value": 0.95191257,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -38040,6 +38073,761 @@
       "created_date": "2026-07-09T00:00:00"
     },
     {
+      "id": "https://openalex.org/W2079375834",
+      "doi": "https://doi.org/10.1016/j.marpetgeo.2004.09.002",
+      "title": "Lithologic characteristics and diagenesis of the Devonian Jauf sandstone at Ghawar Field, Eastern Saudi Arabia",
+      "display_name": "Lithologic characteristics and diagenesis of the Devonian Jauf sandstone at Ghawar Field, Eastern Saudi Arabia",
+      "alternate_titles": [],
+      "publication_year": 2004,
+      "publication_date": "2004-12-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W2079375834",
+        "doi": "https://doi.org/10.1016/j.marpetgeo.2004.09.002",
+        "mag": "2079375834"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/j.marpetgeo.2004.09.002",
+        "doi": "https://doi.org/10.1016/j.marpetgeo.2004.09.002",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.marpetgeo.2004.09.002",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S93565542",
+          "display_name": "Marine and Petroleum Geology",
+          "issn_l": "0264-8172",
+          "issn": [
+            "0264-8172",
+            "1873-4073"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Marine and Petroleum Geology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2079375834"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5085007251",
+            "display_name": "Khalid A. Al-Ramadan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4872-6201",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4872-6201"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Khalid A. Al-Ramadan",
+          "raw_affiliation_strings": [
+            "Earth Sciences Department, King Fahd University of Petroleum and Minerals, Dhahran, 31261/1400, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Earth Sciences Department, King Fahd University of Petroleum and Minerals, Dhahran, 31261/1400, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5102338453",
+            "display_name": "Mahbub Hussain",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mahbub Hussain",
+          "raw_affiliation_strings": [
+            "Earth Sciences Department, King Fahd University of Petroleum and Minerals, Dhahran 31261/1126, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Earth Sciences Department, King Fahd University of Petroleum and Minerals, Dhahran 31261/1126, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5057299470",
+            "display_name": "Badrul Imam",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I205746353",
+              "display_name": "University of Dhaka",
+              "ror": "https://ror.org/05wv2vq37",
+              "country_code": "BD",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I205746353"
+              ]
+            }
+          ],
+          "countries": [
+            "BD"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Badrul Imam",
+          "raw_affiliation_strings": [
+            "Department of Geology, Dhaka University, Dhaka, Bangladesh"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geology, Dhaka University, Dhaka, Bangladesh",
+              "institution_ids": [
+                "https://openalex.org/I205746353"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5036757244",
+            "display_name": "Salih Saner",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Salih Saner",
+          "raw_affiliation_strings": [
+            "Research Institute, King Fahd University of Petroleum and Minerals, Dhahran 31261/2021, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Research Institute, King Fahd University of Petroleum and Minerals, Dhahran 31261/2021, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5085007251"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
+      "apc_list": {
+        "value": 3440,
+        "currency": "USD",
+        "value_usd": 3440
+      },
+      "apc_paid": null,
+      "fwci": 2.4174,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 66,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.86882516,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 93,
+        "max": 94
+      },
+      "biblio": {
+        "volume": "21",
+        "issue": "10",
+        "first_page": "1221",
+        "last_page": "1234"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10399",
+        "display_name": "Hydrocarbon exploration and reservoir analysis",
+        "score": 0.9980000257492065,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1907",
+          "display_name": "Geology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.9980000257492065,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.000699999975040555,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11740",
+          "display_name": "Geochemistry and Elemental Analysis",
+          "score": 0.000699999975040555,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/devonian-sandstone",
+          "display_name": "Devonian sandstone",
+          "score": 0.8880000114440918
+        },
+        {
+          "id": "https://openalex.org/keywords/ghawar-field",
+          "display_name": "Ghawar field",
+          "score": 0.8939999938011169
+        },
+        {
+          "id": "https://openalex.org/keywords/reservoir-quality",
+          "display_name": "reservoir quality",
+          "score": 0.7400000095367432
+        },
+        {
+          "id": "https://openalex.org/keywords/diagenesis",
+          "display_name": "diagenesis",
+          "score": 0.8289999961853027
+        },
+        {
+          "id": "https://openalex.org/keywords/quartz-arenite",
+          "display_name": "quartz arenite",
+          "score": 0.9179999828338623
+        },
+        {
+          "id": "https://openalex.org/keywords/calcite-cement",
+          "display_name": "calcite cement",
+          "score": 0.7599999904632568
+        },
+        {
+          "id": "https://openalex.org/keywords/feldspar-dissolution",
+          "display_name": "feldspar dissolution",
+          "score": 0.8379999995231628
+        },
+        {
+          "id": "https://openalex.org/keywords/illite",
+          "display_name": "illite",
+          "score": 0.5130000114440918
+        },
+        {
+          "id": "https://openalex.org/keywords/chlorite",
+          "display_name": "chlorite",
+          "score": 0.9940000176429749
+        },
+        {
+          "id": "https://openalex.org/keywords/clay-cementation",
+          "display_name": "clay cementation",
+          "score": 0.4819999933242798
+        },
+        {
+          "id": "https://openalex.org/keywords/compaction",
+          "display_name": "compaction",
+          "score": 0.625
+        },
+        {
+          "id": "https://openalex.org/keywords/secondary-porosity",
+          "display_name": "secondary porosity",
+          "score": 0.7509999871253967
+        },
+        {
+          "id": "https://openalex.org/keywords/permeability-reduction",
+          "display_name": "permeability reduction",
+          "score": 0.5339999794960022
+        },
+        {
+          "id": "https://openalex.org/keywords/oil-reservoirs",
+          "display_name": "hydrocarbon reservoirs",
+          "score": 0.628000020980835
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C2780191791",
+          "wikidata": "https://www.wikidata.org/wiki/Q171917",
+          "display_name": "Calcite",
+          "level": 2,
+          "score": 0.8935275077819824
+        },
+        {
+          "id": "https://openalex.org/C130452526",
+          "wikidata": "https://www.wikidata.org/wiki/Q180621",
+          "display_name": "Diagenesis",
+          "level": 2,
+          "score": 0.8901025056838989
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8563185930252075
+        },
+        {
+          "id": "https://openalex.org/C94556721",
+          "wikidata": "https://www.wikidata.org/wiki/Q189315",
+          "display_name": "Cementation (geology)",
+          "level": 3,
+          "score": 0.759797215461731
+        },
+        {
+          "id": "https://openalex.org/C2778520076",
+          "wikidata": "https://www.wikidata.org/wiki/Q170258",
+          "display_name": "Feldspar",
+          "level": 3,
+          "score": 0.6553512811660767
+        },
+        {
+          "id": "https://openalex.org/C2777844515",
+          "wikidata": "https://www.wikidata.org/wiki/Q593248",
+          "display_name": "Chlorite",
+          "level": 3,
+          "score": 0.624529242515564
+        },
+        {
+          "id": "https://openalex.org/C2779429093",
+          "wikidata": "https://www.wikidata.org/wiki/Q1145804",
+          "display_name": "Illite",
+          "level": 3,
+          "score": 0.6020730137825012
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.5394208431243896
+        },
+        {
+          "id": "https://openalex.org/C41440632",
+          "wikidata": "https://www.wikidata.org/wiki/Q516553",
+          "display_name": "Arenite",
+          "level": 4,
+          "score": 0.53125
+        },
+        {
+          "id": "https://openalex.org/C196715460",
+          "wikidata": "https://www.wikidata.org/wiki/Q1414356",
+          "display_name": "Compaction",
+          "level": 2,
+          "score": 0.4906991720199585
+        },
+        {
+          "id": "https://openalex.org/C115393850",
+          "wikidata": "https://www.wikidata.org/wiki/Q784609",
+          "display_name": "Authigenic",
+          "level": 3,
+          "score": 0.4630676805973053
+        },
+        {
+          "id": "https://openalex.org/C199289684",
+          "wikidata": "https://www.wikidata.org/wiki/Q83353",
+          "display_name": "Mineralogy",
+          "level": 1,
+          "score": 0.4423934817314148
+        },
+        {
+          "id": "https://openalex.org/C523993062",
+          "wikidata": "https://www.wikidata.org/wiki/Q45190",
+          "display_name": "Cement",
+          "level": 2,
+          "score": 0.4412732422351837
+        },
+        {
+          "id": "https://openalex.org/C2779870107",
+          "wikidata": "https://www.wikidata.org/wiki/Q43010",
+          "display_name": "Quartz",
+          "level": 2,
+          "score": 0.3789891004562378
+        },
+        {
+          "id": "https://openalex.org/C40212044",
+          "wikidata": "https://www.wikidata.org/wiki/Q1799034",
+          "display_name": "Clay minerals",
+          "level": 2,
+          "score": 0.37312448024749756
+        },
+        {
+          "id": "https://openalex.org/C138170599",
+          "wikidata": "https://www.wikidata.org/wiki/Q612133",
+          "display_name": "Clastic rock",
+          "level": 3,
+          "score": 0.3287632167339325
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.2815084159374237
+        },
+        {
+          "id": "https://openalex.org/C114793014",
+          "wikidata": "https://www.wikidata.org/wiki/Q52109",
+          "display_name": "Geomorphology",
+          "level": 1,
+          "score": 0.1221713125705719
+        },
+        {
+          "id": "https://openalex.org/C192562407",
+          "wikidata": "https://www.wikidata.org/wiki/Q228736",
+          "display_name": "Materials science",
+          "level": 0,
+          "score": 0.08085665106773376
+        },
+        {
+          "id": "https://openalex.org/C191897082",
+          "wikidata": "https://www.wikidata.org/wiki/Q11467",
+          "display_name": "Metallurgy",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/j.marpetgeo.2004.09.002",
+          "doi": "https://doi.org/10.1016/j.marpetgeo.2004.09.002",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.marpetgeo.2004.09.002",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S93565542",
+            "display_name": "Marine and Petroleum Geology",
+            "issn_l": "0264-8172",
+            "issn": [
+              "0264-8172",
+              "1873-4073"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-b",
+              "jufo-1",
+              "norway-1",
+              "poland-140",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Marine and Petroleum Geology",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322323",
+          "display_name": "King Fahd University of Petroleum and Minerals",
+          "ror": "https://ror.org/03yez3163"
+        },
+        {
+          "id": "https://openalex.org/F4320324119",
+          "display_name": "Uppsala Universitet",
+          "ror": "https://ror.org/048a87296"
+        },
+        {
+          "id": "https://openalex.org/F4320324706",
+          "display_name": "Saudi Aramco",
+          "ror": "https://ror.org/03ypap427"
+        }
+      ],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 23,
+      "referenced_works": [
+        "https://openalex.org/W195523536",
+        "https://openalex.org/W1488821894",
+        "https://openalex.org/W1547567721",
+        "https://openalex.org/W1592669541",
+        "https://openalex.org/W1772312858",
+        "https://openalex.org/W1785771645",
+        "https://openalex.org/W1831163486",
+        "https://openalex.org/W2010103474",
+        "https://openalex.org/W2011307050",
+        "https://openalex.org/W2027418634",
+        "https://openalex.org/W2036506300",
+        "https://openalex.org/W2068101248",
+        "https://openalex.org/W2096402342",
+        "https://openalex.org/W2101260560",
+        "https://openalex.org/W2166039370",
+        "https://openalex.org/W2267715102",
+        "https://openalex.org/W2944320642",
+        "https://openalex.org/W3096398400",
+        "https://openalex.org/W3128695080",
+        "https://openalex.org/W3216705292",
+        "https://openalex.org/W4249069860",
+        "https://openalex.org/W4302767268",
+        "https://openalex.org/W4404501499"
+      ],
+      "related_works": [
+        "https://openalex.org/W2938127762",
+        "https://openalex.org/W2007652423",
+        "https://openalex.org/W1700986747",
+        "https://openalex.org/W4399072009",
+        "https://openalex.org/W3021650620",
+        "https://openalex.org/W2586174234",
+        "https://openalex.org/W7095701684",
+        "https://openalex.org/W2994434476",
+        "https://openalex.org/W4319441783",
+        "https://openalex.org/W4403310698"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2079375834",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 5
+        }
+      ],
+      "updated_date": "2026-12-07T08:38:52.554165",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W1977858458",
       "doi": "https://doi.org/10.1007/s13369-013-0913-6",
       "title": "Illitization of Smectite in Sandstones: The Permian Unayzah Reservoir, Saudi Arabia",
@@ -38185,13 +38973,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 0.371,
+      "fwci": 0.3701,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 48,
+      "cited_by_count": 49,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64643328,
+        "value": 0.64509139,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -38578,14 +39366,14 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2016,
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -45543,761 +46331,6 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2024-06-15T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2079375834",
-      "doi": "https://doi.org/10.1016/j.marpetgeo.2004.09.002",
-      "title": "Lithologic characteristics and diagenesis of the Devonian Jauf sandstone at Ghawar Field, Eastern Saudi Arabia",
-      "display_name": "Lithologic characteristics and diagenesis of the Devonian Jauf sandstone at Ghawar Field, Eastern Saudi Arabia",
-      "alternate_titles": [],
-      "publication_year": 2004,
-      "publication_date": "2004-12-01",
-      "publication_date_precision": "month",
-      "ids": {
-        "openalex": "https://openalex.org/W2079375834",
-        "doi": "https://doi.org/10.1016/j.marpetgeo.2004.09.002",
-        "mag": "2079375834"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/j.marpetgeo.2004.09.002",
-        "doi": "https://doi.org/10.1016/j.marpetgeo.2004.09.002",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/j.marpetgeo.2004.09.002",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S93565542",
-          "display_name": "Marine and Petroleum Geology",
-          "issn_l": "0264-8172",
-          "issn": [
-            "0264-8172",
-            "1873-4073"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-b",
-            "jufo-1",
-            "norway-1",
-            "poland-140",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Marine and Petroleum Geology",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2079375834"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5085007251",
-            "display_name": "Khalid A. Al-Ramadan",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4872-6201",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4872-6201"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Khalid A. Al-Ramadan",
-          "raw_affiliation_strings": [
-            "Earth Sciences Department, King Fahd University of Petroleum and Minerals, Dhahran, 31261/1400, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Earth Sciences Department, King Fahd University of Petroleum and Minerals, Dhahran, 31261/1400, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5102338453",
-            "display_name": "Mahbub Hussain",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mahbub Hussain",
-          "raw_affiliation_strings": [
-            "Earth Sciences Department, King Fahd University of Petroleum and Minerals, Dhahran 31261/1126, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Earth Sciences Department, King Fahd University of Petroleum and Minerals, Dhahran 31261/1126, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5057299470",
-            "display_name": "Badrul Imam",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I205746353",
-              "display_name": "University of Dhaka",
-              "ror": "https://ror.org/05wv2vq37",
-              "country_code": "BD",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I205746353"
-              ]
-            }
-          ],
-          "countries": [
-            "BD"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Badrul Imam",
-          "raw_affiliation_strings": [
-            "Department of Geology, Dhaka University, Dhaka, Bangladesh"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geology, Dhaka University, Dhaka, Bangladesh",
-              "institution_ids": [
-                "https://openalex.org/I205746353"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5036757244",
-            "display_name": "Salih Saner",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Salih Saner",
-          "raw_affiliation_strings": [
-            "Research Institute, King Fahd University of Petroleum and Minerals, Dhahran 31261/2021, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Research Institute, King Fahd University of Petroleum and Minerals, Dhahran 31261/2021, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 2,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5085007251"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I134085113"
-      ],
-      "apc_list": {
-        "value": 3440,
-        "currency": "USD",
-        "value_usd": 3440
-      },
-      "apc_paid": null,
-      "fwci": 2.4177,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 65,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.86838208,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 92,
-        "max": 93
-      },
-      "biblio": {
-        "volume": "21",
-        "issue": "10",
-        "first_page": "1221",
-        "last_page": "1234"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10399",
-        "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "score": 0.9980000257492065,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1907",
-          "display_name": "Geology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.9980000257492065,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.000699999975040555,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11740",
-          "display_name": "Geochemistry and Elemental Analysis",
-          "score": 0.000699999975040555,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/devonian-sandstone",
-          "display_name": "Devonian sandstone",
-          "score": 0.8880000114440918
-        },
-        {
-          "id": "https://openalex.org/keywords/ghawar-field",
-          "display_name": "Ghawar field",
-          "score": 0.8939999938011169
-        },
-        {
-          "id": "https://openalex.org/keywords/reservoir-quality",
-          "display_name": "reservoir quality",
-          "score": 0.7400000095367432
-        },
-        {
-          "id": "https://openalex.org/keywords/diagenesis",
-          "display_name": "diagenesis",
-          "score": 0.8289999961853027
-        },
-        {
-          "id": "https://openalex.org/keywords/quartz-arenite",
-          "display_name": "quartz arenite",
-          "score": 0.9179999828338623
-        },
-        {
-          "id": "https://openalex.org/keywords/calcite-cement",
-          "display_name": "calcite cement",
-          "score": 0.7599999904632568
-        },
-        {
-          "id": "https://openalex.org/keywords/feldspar-dissolution",
-          "display_name": "feldspar dissolution",
-          "score": 0.8379999995231628
-        },
-        {
-          "id": "https://openalex.org/keywords/illite",
-          "display_name": "illite",
-          "score": 0.5130000114440918
-        },
-        {
-          "id": "https://openalex.org/keywords/chlorite",
-          "display_name": "chlorite",
-          "score": 0.9940000176429749
-        },
-        {
-          "id": "https://openalex.org/keywords/clay-cementation",
-          "display_name": "clay cementation",
-          "score": 0.4819999933242798
-        },
-        {
-          "id": "https://openalex.org/keywords/compaction",
-          "display_name": "compaction",
-          "score": 0.625
-        },
-        {
-          "id": "https://openalex.org/keywords/secondary-porosity",
-          "display_name": "secondary porosity",
-          "score": 0.7509999871253967
-        },
-        {
-          "id": "https://openalex.org/keywords/permeability-reduction",
-          "display_name": "permeability reduction",
-          "score": 0.5339999794960022
-        },
-        {
-          "id": "https://openalex.org/keywords/oil-reservoirs",
-          "display_name": "hydrocarbon reservoirs",
-          "score": 0.628000020980835
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C2780191791",
-          "wikidata": "https://www.wikidata.org/wiki/Q171917",
-          "display_name": "Calcite",
-          "level": 2,
-          "score": 0.8935275077819824
-        },
-        {
-          "id": "https://openalex.org/C130452526",
-          "wikidata": "https://www.wikidata.org/wiki/Q180621",
-          "display_name": "Diagenesis",
-          "level": 2,
-          "score": 0.8901025056838989
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8563185930252075
-        },
-        {
-          "id": "https://openalex.org/C94556721",
-          "wikidata": "https://www.wikidata.org/wiki/Q189315",
-          "display_name": "Cementation (geology)",
-          "level": 3,
-          "score": 0.759797215461731
-        },
-        {
-          "id": "https://openalex.org/C2778520076",
-          "wikidata": "https://www.wikidata.org/wiki/Q170258",
-          "display_name": "Feldspar",
-          "level": 3,
-          "score": 0.6553512811660767
-        },
-        {
-          "id": "https://openalex.org/C2777844515",
-          "wikidata": "https://www.wikidata.org/wiki/Q593248",
-          "display_name": "Chlorite",
-          "level": 3,
-          "score": 0.624529242515564
-        },
-        {
-          "id": "https://openalex.org/C2779429093",
-          "wikidata": "https://www.wikidata.org/wiki/Q1145804",
-          "display_name": "Illite",
-          "level": 3,
-          "score": 0.6020730137825012
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.5394208431243896
-        },
-        {
-          "id": "https://openalex.org/C41440632",
-          "wikidata": "https://www.wikidata.org/wiki/Q516553",
-          "display_name": "Arenite",
-          "level": 4,
-          "score": 0.53125
-        },
-        {
-          "id": "https://openalex.org/C196715460",
-          "wikidata": "https://www.wikidata.org/wiki/Q1414356",
-          "display_name": "Compaction",
-          "level": 2,
-          "score": 0.4906991720199585
-        },
-        {
-          "id": "https://openalex.org/C115393850",
-          "wikidata": "https://www.wikidata.org/wiki/Q784609",
-          "display_name": "Authigenic",
-          "level": 3,
-          "score": 0.4630676805973053
-        },
-        {
-          "id": "https://openalex.org/C199289684",
-          "wikidata": "https://www.wikidata.org/wiki/Q83353",
-          "display_name": "Mineralogy",
-          "level": 1,
-          "score": 0.4423934817314148
-        },
-        {
-          "id": "https://openalex.org/C523993062",
-          "wikidata": "https://www.wikidata.org/wiki/Q45190",
-          "display_name": "Cement",
-          "level": 2,
-          "score": 0.4412732422351837
-        },
-        {
-          "id": "https://openalex.org/C2779870107",
-          "wikidata": "https://www.wikidata.org/wiki/Q43010",
-          "display_name": "Quartz",
-          "level": 2,
-          "score": 0.3789891004562378
-        },
-        {
-          "id": "https://openalex.org/C40212044",
-          "wikidata": "https://www.wikidata.org/wiki/Q1799034",
-          "display_name": "Clay minerals",
-          "level": 2,
-          "score": 0.37312448024749756
-        },
-        {
-          "id": "https://openalex.org/C138170599",
-          "wikidata": "https://www.wikidata.org/wiki/Q612133",
-          "display_name": "Clastic rock",
-          "level": 3,
-          "score": 0.3287632167339325
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.2815084159374237
-        },
-        {
-          "id": "https://openalex.org/C114793014",
-          "wikidata": "https://www.wikidata.org/wiki/Q52109",
-          "display_name": "Geomorphology",
-          "level": 1,
-          "score": 0.1221713125705719
-        },
-        {
-          "id": "https://openalex.org/C192562407",
-          "wikidata": "https://www.wikidata.org/wiki/Q228736",
-          "display_name": "Materials science",
-          "level": 0,
-          "score": 0.08085665106773376
-        },
-        {
-          "id": "https://openalex.org/C191897082",
-          "wikidata": "https://www.wikidata.org/wiki/Q11467",
-          "display_name": "Metallurgy",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1016/j.marpetgeo.2004.09.002",
-          "doi": "https://doi.org/10.1016/j.marpetgeo.2004.09.002",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/j.marpetgeo.2004.09.002",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S93565542",
-            "display_name": "Marine and Petroleum Geology",
-            "issn_l": "0264-8172",
-            "issn": [
-              "0264-8172",
-              "1873-4073"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-b",
-              "jufo-1",
-              "norway-1",
-              "poland-140",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Marine and Petroleum Geology",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320322323",
-          "display_name": "King Fahd University of Petroleum and Minerals",
-          "ror": "https://ror.org/03yez3163"
-        },
-        {
-          "id": "https://openalex.org/F4320324119",
-          "display_name": "Uppsala Universitet",
-          "ror": "https://ror.org/048a87296"
-        },
-        {
-          "id": "https://openalex.org/F4320324706",
-          "display_name": "Saudi Aramco",
-          "ror": "https://ror.org/03ypap427"
-        }
-      ],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 23,
-      "referenced_works": [
-        "https://openalex.org/W195523536",
-        "https://openalex.org/W1488821894",
-        "https://openalex.org/W1547567721",
-        "https://openalex.org/W1592669541",
-        "https://openalex.org/W1772312858",
-        "https://openalex.org/W1785771645",
-        "https://openalex.org/W1831163486",
-        "https://openalex.org/W2010103474",
-        "https://openalex.org/W2011307050",
-        "https://openalex.org/W2027418634",
-        "https://openalex.org/W2036506300",
-        "https://openalex.org/W2068101248",
-        "https://openalex.org/W2096402342",
-        "https://openalex.org/W2101260560",
-        "https://openalex.org/W2166039370",
-        "https://openalex.org/W2267715102",
-        "https://openalex.org/W2944320642",
-        "https://openalex.org/W3096398400",
-        "https://openalex.org/W3128695080",
-        "https://openalex.org/W3216705292",
-        "https://openalex.org/W4249069860",
-        "https://openalex.org/W4302767268",
-        "https://openalex.org/W4404501499"
-      ],
-      "related_works": [
-        "https://openalex.org/W2938127762",
-        "https://openalex.org/W2007652423",
-        "https://openalex.org/W1700986747",
-        "https://openalex.org/W4399072009",
-        "https://openalex.org/W3021650620",
-        "https://openalex.org/W2586174234",
-        "https://openalex.org/W7095701684",
-        "https://openalex.org/W2994434476",
-        "https://openalex.org/W4319441783",
-        "https://openalex.org/W4403310698"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2079375834",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 8
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 5
-        },
-        {
-          "year": 2012,
-          "cited_by_count": 5
-        }
-      ],
-      "updated_date": "2026-12-03T09:09:56.398399",
-      "created_date": "2016-06-24T00:00:00"
     },
     {
       "id": "https://openalex.org/W2770118863",
@@ -54483,8 +54516,7 @@
         {
           "id": "https://openalex.org/W2504353116",
           "display_name": "Linking Diagenesis to Sequence Stratigraphy",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -54651,13 +54683,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.6434,
+      "fwci": 1.6525,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 32,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81173944,
+        "value": 0.81321023,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -55386,7 +55418,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -56880,13 +56912,13 @@
         "currency": "CHF",
         "value_usd": 2094
       },
-      "fwci": 0.4546,
+      "fwci": 0.4537,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 21,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.25373134,
+        "value": 0.23880597,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -68346,8 +68378,7 @@
         {
           "id": "https://openalex.org/W2504353116",
           "display_name": "Linking Diagenesis to Sequence Stratigraphy",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -68531,13 +68562,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3117,
+      "fwci": 1.3074,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 27,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7823741,
+        "value": 0.78229449,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -69344,7 +69375,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -101783,8 +101814,7 @@
         {
           "id": "https://openalex.org/W7240122069",
           "display_name": "International Petroleum Technology Conference 2022",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -102201,13 +102231,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.3605,
+      "fwci": 3.374,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91552594,
+        "value": 0.91594982,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -103219,7 +103249,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2022-02-24T00:00:00"
     },
     {
@@ -104885,18 +104915,18 @@
         "currency": "USD",
         "value_usd": 3600
       },
-      "fwci": 0.8328,
+      "fwci": 0.8245,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.60163405,
+        "value": 0.60039388,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 79,
+        "min": 78,
         "max": 84
       },
       "biblio": {
@@ -106079,8 +106109,7 @@
         {
           "id": "https://openalex.org/W7240111713",
           "display_name": "Abu Dhabi International Petroleum Exhibition & Conference 2021",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -106411,13 +106440,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.0045,
+      "fwci": 4.0274,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94434699,
+        "value": 0.9445237,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -107656,7 +107685,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2021-12-31T00:00:00"
     },
     {
@@ -110956,8 +110985,7 @@
         {
           "id": "https://openalex.org/W7240110222",
           "display_name": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition 2018",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -111128,13 +111156,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.3398,
+      "fwci": 5.3707,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95375218,
+        "value": 0.95423143,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -112346,7 +112374,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2018-10-26T00:00:00"
     },
     {
@@ -120344,13 +120372,13 @@
         "value_usd": 3300
       },
       "apc_paid": null,
-      "fwci": 0.9018,
+      "fwci": 0.8919,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62035986,
+        "value": 0.61634506,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -125902,6 +125930,1278 @@
       "created_date": "2017-01-06T00:00:00"
     },
     {
+      "id": "https://openalex.org/W21837692",
+      "doi": null,
+      "title": "Impact of Diagenetic Alterations on Reservoir Quality and Heterogeneity of Paralic and Shallow Marine Sandstones : Links to Depositional Facies and Sequence Stratigraphy",
+      "display_name": "Impact of Diagenetic Alterations on Reservoir Quality and Heterogeneity of Paralic and Shallow Marine Sandstones : Links to Depositional Facies and Sequence Stratigraphy",
+      "alternate_titles": [],
+      "publication_year": 2006,
+      "publication_date": "2006-01-01",
+      "publication_date_precision": null,
+      "ids": {
+        "openalex": "https://openalex.org/W21837692",
+        "mag": "21837692"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "pmh:oai:DiVA.org:uu-6928",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-6928",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306402042",
+          "display_name": "Uppsala University Publications (Uppsala University)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I123387679",
+          "host_organization_name": "Uppsala University",
+          "host_organization_lineage": [
+            "https://openalex.org/I123387679"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "other-oa",
+        "license_id": "https://openalex.org/licenses/other-oa",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "",
+        "raw_type": "info:eu-repo/semantics/doctoralThesis"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W21837692"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "dissertation",
+      "is_traditional": true,
+      "indexed_in": [],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-6928",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5085007251",
+            "display_name": "Khalid A. Al-Ramadan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4872-6201",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4872-6201"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I123387679",
+              "display_name": "Uppsala University",
+              "ror": "https://ror.org/048a87296",
+              "country_code": "SE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I123387679"
+              ]
+            }
+          ],
+          "countries": [
+            "SE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Khalid Al‐Ramadan",
+          "raw_affiliation_strings": [
+            "Uppsala University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Uppsala University",
+              "institution_ids": [
+                "https://openalex.org/I123387679"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5085007251"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I123387679"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": null,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 6,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": null,
+      "cited_by_percentile_year": {
+        "min": 75,
+        "max": 76
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10965",
+        "display_name": "Geological formations and processes",
+        "score": 0.7660999894142151,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1904",
+          "display_name": "Earth-Surface Processes"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.7660999894142151,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.2079000025987625,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11740",
+          "display_name": "Geochemistry and Elemental Analysis",
+          "score": 0.01209999993443489,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/diagenesis",
+          "display_name": "diagenesis",
+          "score": 0.9380000233650208
+        },
+        {
+          "id": "https://openalex.org/keywords/reservoir-quality",
+          "display_name": "reservoir quality",
+          "score": 0.9110000133514404
+        },
+        {
+          "id": "https://openalex.org/keywords/shallow-marine-sandstones",
+          "display_name": "shallow marine sandstones",
+          "score": 0.996999979019165
+        },
+        {
+          "id": "https://openalex.org/keywords/sequence-stratigraphy",
+          "display_name": "sequence stratigraphy",
+          "score": 0.8849999904632568
+        },
+        {
+          "id": "https://openalex.org/keywords/kaolinitization",
+          "display_name": "kaolinitization",
+          "score": 0.8230000138282776
+        },
+        {
+          "id": "https://openalex.org/keywords/silicate-dissolution",
+          "display_name": "silicate dissolution",
+          "score": 0.6899999976158142
+        },
+        {
+          "id": "https://openalex.org/keywords/meteoric-water",
+          "display_name": "meteoric water",
+          "score": 0.7829999923706055
+        },
+        {
+          "id": "https://openalex.org/keywords/carbonate-cementation",
+          "display_name": "carbonate cementation",
+          "score": 0.8679999709129333
+        },
+        {
+          "id": "https://openalex.org/keywords/maximum-flooding-surface",
+          "display_name": "maximum flooding surface",
+          "score": 0.6169999837875366
+        },
+        {
+          "id": "https://openalex.org/keywords/sequence-boundaries",
+          "display_name": "sequence boundaries",
+          "score": 0.6869999766349792
+        },
+        {
+          "id": "https://openalex.org/keywords/lowstand-systems-tract",
+          "display_name": "lowstand systems tract",
+          "score": 0.8489999771118164
+        },
+        {
+          "id": "https://openalex.org/keywords/highstand-systems-tract",
+          "display_name": "highstand systems tract",
+          "score": 0.9449999928474426
+        },
+        {
+          "id": "https://openalex.org/keywords/transgressive-systems-tract",
+          "display_name": "transgressive systems tract",
+          "score": 0.8899999856948853
+        },
+        {
+          "id": "https://openalex.org/keywords/quartz-overgrowths",
+          "display_name": "quartz overgrowths",
+          "score": 0.699999988079071
+        },
+        {
+          "id": "https://openalex.org/keywords/authigenic-illite",
+          "display_name": "authigenic illite",
+          "score": 0.7770000100135803
+        },
+        {
+          "id": "https://openalex.org/keywords/authigenic-chlorite",
+          "display_name": "authigenic chlorite",
+          "score": 0.9779999852180481
+        },
+        {
+          "id": "https://openalex.org/keywords/sedimentary-facies",
+          "display_name": "sedimentary facies",
+          "score": 0.7440000176429749
+        },
+        {
+          "id": "https://openalex.org/keywords/porosity-preservation",
+          "display_name": "porosity preservation",
+          "score": 0.5320000052452087
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C130452526",
+          "wikidata": "https://www.wikidata.org/wiki/Q180621",
+          "display_name": "Diagenesis",
+          "level": 2,
+          "score": 0.9138182997703552
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8873469233512878
+        },
+        {
+          "id": "https://openalex.org/C126753816",
+          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
+          "display_name": "Sedimentary depositional environment",
+          "level": 3,
+          "score": 0.8388928174972534
+        },
+        {
+          "id": "https://openalex.org/C146588470",
+          "wikidata": "https://www.wikidata.org/wiki/Q742139",
+          "display_name": "Facies",
+          "level": 3,
+          "score": 0.6738132238388062
+        },
+        {
+          "id": "https://openalex.org/C42907665",
+          "wikidata": "https://www.wikidata.org/wiki/Q1732190",
+          "display_name": "Sequence stratigraphy",
+          "level": 4,
+          "score": 0.5637103319168091
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.5079904198646545
+        },
+        {
+          "id": "https://openalex.org/C153018869",
+          "wikidata": "https://www.wikidata.org/wiki/Q864907",
+          "display_name": "Bioturbation",
+          "level": 3,
+          "score": 0.4843662679195404
+        },
+        {
+          "id": "https://openalex.org/C138170599",
+          "wikidata": "https://www.wikidata.org/wiki/Q612133",
+          "display_name": "Clastic rock",
+          "level": 3,
+          "score": 0.46245741844177246
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.417649507522583
+        },
+        {
+          "id": "https://openalex.org/C2780049196",
+          "wikidata": "https://www.wikidata.org/wiki/Q23582628",
+          "display_name": "Provenance",
+          "level": 2,
+          "score": 0.41383683681488037
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.3574106693267822
+        },
+        {
+          "id": "https://openalex.org/C5900021",
+          "wikidata": "https://www.wikidata.org/wiki/Q163082",
+          "display_name": "Petrology",
+          "level": 1,
+          "score": 0.35692042112350464
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.2359793484210968
+        },
+        {
+          "id": "https://openalex.org/C2816523",
+          "wikidata": "https://www.wikidata.org/wiki/Q180184",
+          "display_name": "Sediment",
+          "level": 2,
+          "score": 0.15922033786773682
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "pmh:oai:DiVA.org:uu-6928",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-6928",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306402042",
+            "display_name": "Uppsala University Publications (Uppsala University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I123387679",
+            "host_organization_name": "Uppsala University",
+            "host_organization_lineage": [
+              "https://openalex.org/I123387679"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "license_id": "https://openalex.org/licenses/other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "",
+          "raw_type": "info:eu-repo/semantics/doctoralThesis"
+        },
+        {
+          "id": "mag:21837692",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "http://www.diva-portal.org/smash/record.jsf?pid=diva2%3A168512",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": null
+        }
+      ],
+      "best_oa_location": {
+        "id": "pmh:oai:DiVA.org:uu-6928",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-6928",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306402042",
+          "display_name": "Uppsala University Publications (Uppsala University)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I123387679",
+          "host_organization_name": "Uppsala University",
+          "host_organization_lineage": [
+            "https://openalex.org/I123387679"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "other-oa",
+        "license_id": "https://openalex.org/licenses/other-oa",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "",
+        "raw_type": "info:eu-repo/semantics/doctoralThesis"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W21837692.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W21837692.grobid-xml"
+      },
+      "referenced_works_count": 64,
+      "referenced_works": [
+        "https://openalex.org/W1042877418",
+        "https://openalex.org/W1482734927",
+        "https://openalex.org/W1533168981",
+        "https://openalex.org/W1547907389",
+        "https://openalex.org/W1584140374",
+        "https://openalex.org/W1592669541",
+        "https://openalex.org/W1714644684",
+        "https://openalex.org/W1849879787",
+        "https://openalex.org/W1937848784",
+        "https://openalex.org/W1964237454",
+        "https://openalex.org/W1967596669",
+        "https://openalex.org/W1970347966",
+        "https://openalex.org/W1975745444",
+        "https://openalex.org/W1976875072",
+        "https://openalex.org/W1977476584",
+        "https://openalex.org/W1983214896",
+        "https://openalex.org/W1983771538",
+        "https://openalex.org/W1993041659",
+        "https://openalex.org/W1995489773",
+        "https://openalex.org/W2001887170",
+        "https://openalex.org/W2009500183",
+        "https://openalex.org/W2011307050",
+        "https://openalex.org/W2026608718",
+        "https://openalex.org/W2027053202",
+        "https://openalex.org/W2033993178",
+        "https://openalex.org/W2038773832",
+        "https://openalex.org/W2043073657",
+        "https://openalex.org/W2044132433",
+        "https://openalex.org/W2054210967",
+        "https://openalex.org/W2067261112",
+        "https://openalex.org/W2071402402",
+        "https://openalex.org/W2073066193",
+        "https://openalex.org/W2080434576",
+        "https://openalex.org/W2080813939",
+        "https://openalex.org/W2096402342",
+        "https://openalex.org/W2097237010",
+        "https://openalex.org/W2098713917",
+        "https://openalex.org/W2098762071",
+        "https://openalex.org/W2101260560",
+        "https://openalex.org/W2103809450",
+        "https://openalex.org/W2106878267",
+        "https://openalex.org/W2121706009",
+        "https://openalex.org/W2124165774",
+        "https://openalex.org/W2125148947",
+        "https://openalex.org/W2126347921",
+        "https://openalex.org/W2126818982",
+        "https://openalex.org/W2126836707",
+        "https://openalex.org/W2131379250",
+        "https://openalex.org/W2140945815",
+        "https://openalex.org/W2141536566",
+        "https://openalex.org/W2151557469",
+        "https://openalex.org/W2155525528",
+        "https://openalex.org/W2155749062",
+        "https://openalex.org/W2157022824",
+        "https://openalex.org/W2157502397",
+        "https://openalex.org/W2161960613",
+        "https://openalex.org/W2163425457",
+        "https://openalex.org/W2163853353",
+        "https://openalex.org/W2210008135",
+        "https://openalex.org/W2496823798",
+        "https://openalex.org/W2510580258",
+        "https://openalex.org/W2944320642",
+        "https://openalex.org/W3159217085",
+        "https://openalex.org/W6996535097"
+      ],
+      "related_works": [
+        "https://openalex.org/W110308591",
+        "https://openalex.org/W405183971",
+        "https://openalex.org/W173315559",
+        "https://openalex.org/W2138821921",
+        "https://openalex.org/W2103668544",
+        "https://openalex.org/W2044760283",
+        "https://openalex.org/W179202551",
+        "https://openalex.org/W213323610",
+        "https://openalex.org/W2151557469",
+        "https://openalex.org/W253015472"
+      ],
+      "abstract_inverted_index": {
+        "1": [
+          292
+        ],
+        "5": [
+          261
+        ],
+        "This": [
+          0
+        ],
+        "thesis": [
+          1,
+          276
+        ],
+        "constrains": [
+          2
+        ],
+        "the": [
+          3,
+          46,
+          73,
+          80,
+          100,
+          134,
+          152,
+          169,
+          176,
+          200,
+          209,
+          220,
+          244,
+          279,
+          282
+        ],
+        "distribution": [
+          4,
+          221
+        ],
+        "of": [
+          5,
+          32,
+          50,
+          60,
+          72,
+          90,
+          119,
+          141,
+          151,
+          160,
+          175,
+          208,
+          223,
+          236,
+          265,
+          274,
+          284
+        ],
+        "diagenetic": [
+          6
+        ],
+        "alterations": [
+          7,
+          43,
+          85,
+          213
+        ],
+        "and": [
+          8,
+          13,
+          22,
+          27,
+          36,
+          48,
+          78,
+          96,
+          112,
+          122,
+          129,
+          136,
+          172,
+          179,
+          205,
+          226,
+          248,
+          287
+        ],
+        "their": [
+          9
+        ],
+        "impact": [
+          10
+        ],
+        "on": [
+          11,
+          219,
+          228,
+          281
+        ],
+        "reservoir-quality": [
+          12
+        ],
+        "heterogeneity": [
+          14
+        ],
+        "evolution": [
+          15,
+          231
+        ],
+        "pathways": [
+          16,
+          235
+        ],
+        "in": [
+          17,
+          99,
+          126,
+          199,
+          215,
+          243,
+          255
+        ],
+        "relation": [
+          18
+        ],
+        "to": [
+          19,
+          57,
+          88,
+          94,
+          156,
+          168
+        ],
+        "depositional": [
+          20
+        ],
+        "environments": [
+          21
+        ],
+        "sequence": [
+          23,
+          29,
+          81,
+          148
+        ],
+        "stratigraphy": [
+          24
+        ],
+        "(systems": [
+          25
+        ],
+        "tracts": [
+          26
+        ],
+        "key": [
+          28
+        ],
+        "stratigraphic": [
+          30,
+          149
+        ],
+        "surfaces)": [
+          31
+        ],
+        "four": [
+          33
+        ],
+        "selected": [
+          34
+        ],
+        "paralic": [
+          35
+        ],
+        "shallow": [
+          37
+        ],
+        "marine": [
+          38,
+          111,
+          192
+        ],
+        "siliciclastic": [
+          39
+        ],
+        "successions.": [
+          40
+        ],
+        "Typical": [
+          41
+        ],
+        "eogenetic": [
+          42
+        ],
+        "encountered": [
+          44
+        ],
+        "include": [
+          45,
+          277
+        ],
+        "dissolution": [
+          47,
+          118
+        ],
+        "kaolinitization": [
+          49
+        ],
+        "framework": [
+          51,
+          150
+        ],
+        "silicates,": [
+          52
+        ],
+        "which": [
+          53,
+          188,
+          241
+        ],
+        "are": [
+          54,
+          86,
+          164
+        ],
+        "closely": [
+          55,
+          166
+        ],
+        "associated": [
+          56
+        ],
+        "shoreface": [
+          58
+        ],
+        "facies": [
+          59
+        ],
+        "forced": [
+          61
+        ],
+        "regressive": [
+          62
+        ],
+        "systems": [
+          63,
+          67,
+          75,
+          202
+        ],
+        "tract": [
+          64,
+          68,
+          76,
+          203
+        ],
+        "(FRWST),": [
+          65
+        ],
+        "lowstand": [
+          66
+        ],
+        "(LST),": [
+          69
+        ],
+        "upper": [
+          70,
+          173
+        ],
+        "part": [
+          71,
+          174,
+          207
+        ],
+        "highstand": [
+          74
+        ],
+        "(HST),": [
+          77
+        ],
+        "below": [
+          79,
+          110,
+          130
+        ],
+        "boundary": [
+          82
+        ],
+        "(SB).": [
+          83
+        ],
+        "These": [
+          84
+        ],
+        "attributed": [
+          87
+        ],
+        "incursion": [
+          89
+        ],
+        "meteoric": [
+          91,
+          161
+        ],
+        "water": [
+          92,
+          162
+        ],
+        "owing": [
+          93
+        ],
+        "rapid": [
+          95
+        ],
+        "considerable": [
+          97
+        ],
+        "fall": [
+          98
+        ],
+        "relative": [
+          101
+        ],
+        "sea": [
+          102
+        ],
+        "level.": [
+          103
+        ],
+        "Extensive": [
+          104
+        ],
+        "carbonate": [
+          105,
+          120
+        ],
+        "cementation": [
+          106,
+          267
+        ],
+        "is": [
+          107
+        ],
+        "most": [
+          108
+        ],
+        "evident": [
+          109
+        ],
+        "maximum": [
+          113
+        ],
+        "flooding": [
+          114
+        ],
+        "surfaces": [
+          115
+        ],
+        "(MFS),": [
+          116
+        ],
+        "whereas": [
+          117,
+          185
+        ],
+        "cement": [
+          121,
+          143
+        ],
+        "detrital": [
+          123
+        ],
+        "dolomite": [
+          124
+        ],
+        "occur": [
+          125,
+          180,
+          242
+        ],
+        "LST,": [
+          127
+        ],
+        "HST": [
+          128,
+          177,
+          210,
+          249
+        ],
+        "SB.": [
+          131
+        ],
+        "Parameters": [
+          132
+        ],
+        "controlling": [
+          133
+        ],
+        "patterns": [
+          135
+        ],
+        "texture": [
+          137
+        ],
+        "(microcrystalline": [
+          138
+        ],
+        "vs.": [
+          139,
+          233
+        ],
+        "poikilotopic)": [
+          140
+        ],
+        "calcite": [
+          142,
+          158
+        ],
+        "have": [
+          144,
+          251
+        ],
+        "been": [
+          145
+        ],
+        "constrained": [
+          146
+        ],
+        "within": [
+          147
+        ],
+        "sandstones.": [
+          153,
+          211,
+          237
+        ],
+        "Coarse": [
+          154
+        ],
+        "crystalline": [
+          155
+        ],
+        "poikilotopic": [
+          157
+        ],
+        "textures": [
+          159
+        ],
+        "origin": [
+          163
+        ],
+        "thus": [
+          165
+        ],
+        "linked": [
+          167
+        ],
+        "FRWST,": [
+          170
+        ],
+        "LST": [
+          171
+        ],
+        "sandstones": [
+          178
+        ],
+        "mainly": [
+          181
+        ],
+        "as": [
+          182,
+          195
+        ],
+        "stratabound": [
+          183
+        ],
+        "concretions,": [
+          184
+        ],
+        "microcrystalline": [
+          186
+        ],
+        "calcite,": [
+          187
+        ],
+        "was": [
+          189
+        ],
+        "precipitated": [
+          190
+        ],
+        "from": [
+          191
+        ],
+        "porewaters,": [
+          193
+        ],
+        "occurs": [
+          194
+        ],
+        "continuously": [
+          196
+        ],
+        "cemented": [
+          197
+        ],
+        "layers": [
+          198
+        ],
+        "transgressive": [
+          201
+        ],
+        "(TST)": [
+          204
+        ],
+        "lower": [
+          206
+        ],
+        "Eogenetic": [
+          212,
+          238
+        ],
+        "impose,": [
+          214
+        ],
+        "turn,": [
+          216
+        ],
+        "profound": [
+          217
+        ],
+        "control": [
+          218,
+          280
+        ],
+        "pattern": [
+          222
+        ],
+        "mesogenetic": [
+          224
+        ],
+        "alterations,": [
+          225
+        ],
+        "hence": [
+          227
+        ],
+        "reservoir": [
+          229
+        ],
+        "quality": [
+          230
+        ],
+        "(destruction": [
+          232
+        ],
+        "preservation)": [
+          234
+        ],
+        "infiltrated": [
+          239
+        ],
+        "clays,": [
+          240
+        ],
+        "tidal": [
+          245
+        ],
+        "estuarine": [
+          246
+        ],
+        "TST": [
+          247
+        ],
+        "sandstones,": [
+          250
+        ],
+        "helped": [
+          252
+        ],
+        "preserving": [
+          253
+        ],
+        "porosity": [
+          254
+        ],
+        "deeply": [
+          256
+        ],
+        "buried": [
+          257
+        ],
+        "sandstone": [
+          258
+        ],
+        "reservoirs": [
+          259
+        ],
+        "(≈": [
+          260
+        ],
+        "km)": [
+          262
+        ],
+        "through": [
+          263
+        ],
+        "inhibition": [
+          264
+        ],
+        "extensive": [
+          266
+        ],
+        "by": [
+          268,
+          289
+        ],
+        "quartz": [
+          269
+        ],
+        "overgrowths.": [
+          270
+        ],
+        "Other": [
+          271
+        ],
+        "essential": [
+          272
+        ],
+        "findings": [
+          273
+        ],
+        "this": [
+          275
+        ],
+        "deciphering": [
+          278
+        ],
+        "formation": [
+          283
+        ],
+        "authigenic": [
+          285
+        ],
+        "illite": [
+          286
+        ],
+        "chlorite": [
+          288
+        ],
+        "ultra-thin": [
+          290
+        ],
+        "(≤": [
+          291
+        ],
+        "µm": [
+          293
+        ],
+        "thick),": [
+          294
+        ],
+        "grain-coating": [
+          295
+        ],
+        "clay": [
+          296
+        ],
+        "mineral": [
+          297
+        ],
+        "substrate.": [
+          298
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W21837692",
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-07T08:38:52.554165",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W3198961371",
       "doi": "https://doi.org/10.1029/2020ea001582",
       "title": "Quartz Crystallinity Index of Arabian Sands and Sandstones",
@@ -127198,8 +128498,7 @@
         {
           "id": "https://openalex.org/W4392965219",
           "display_name": "Recent Research on Sedimentology, Stratigraphy, Paleontology, Geochemistry, Volcanology, Tectonics, and Petroleum Geology: Proceedings of the 2nd MedGU, Marrakesh 2022 (Volume 2)",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -127710,13 +129009,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.1807,
+      "fwci": 3.1911,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89020867,
+        "value": 0.8910481,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -128015,1276 +129314,8 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-03-20T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W21837692",
-      "doi": null,
-      "title": "Impact of Diagenetic Alterations on Reservoir Quality and Heterogeneity of Paralic and Shallow Marine Sandstones : Links to Depositional Facies and Sequence Stratigraphy",
-      "display_name": "Impact of Diagenetic Alterations on Reservoir Quality and Heterogeneity of Paralic and Shallow Marine Sandstones : Links to Depositional Facies and Sequence Stratigraphy",
-      "alternate_titles": [],
-      "publication_year": 2006,
-      "publication_date": "2006-01-01",
-      "publication_date_precision": null,
-      "ids": {
-        "openalex": "https://openalex.org/W21837692",
-        "mag": "21837692"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "pmh:oai:DiVA.org:uu-6928",
-        "doi": null,
-        "is_oa": true,
-        "landing_page_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-6928",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306402042",
-          "display_name": "Uppsala University Publications (Uppsala University)",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/I123387679",
-          "host_organization_name": "Uppsala University",
-          "host_organization_lineage": [
-            "https://openalex.org/I123387679"
-          ],
-          "host_organization_lineage_names": [],
-          "type": "repository"
-        },
-        "license": "other-oa",
-        "license_id": "https://openalex.org/licenses/other-oa",
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": "",
-        "raw_type": "info:eu-repo/semantics/doctoralThesis"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W21837692"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "dissertation",
-      "is_traditional": true,
-      "indexed_in": [],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "green",
-        "oa_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-6928",
-        "any_repository_has_fulltext": true
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5085007251",
-            "display_name": "Khalid A. Al-Ramadan",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4872-6201",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4872-6201"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I123387679",
-              "display_name": "Uppsala University",
-              "ror": "https://ror.org/048a87296",
-              "country_code": "SE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I123387679"
-              ]
-            }
-          ],
-          "countries": [
-            "SE"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Khalid Al‐Ramadan",
-          "raw_affiliation_strings": [
-            "Uppsala University"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Uppsala University",
-              "institution_ids": [
-                "https://openalex.org/I123387679"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5085007251"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I123387679"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": null,
-      "is_authors_truncated": false,
-      "has_fulltext": true,
-      "cited_by_count": 5,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": null,
-      "cited_by_percentile_year": {
-        "min": 73,
-        "max": 74
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10965",
-        "display_name": "Geological formations and processes",
-        "score": 0.7660999894142151,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.7660999894142151,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.2079000025987625,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11740",
-          "display_name": "Geochemistry and Elemental Analysis",
-          "score": 0.01209999993443489,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/diagenesis",
-          "display_name": "diagenesis",
-          "score": 0.9380000233650208
-        },
-        {
-          "id": "https://openalex.org/keywords/reservoir-quality",
-          "display_name": "reservoir quality",
-          "score": 0.9110000133514404
-        },
-        {
-          "id": "https://openalex.org/keywords/shallow-marine-sandstones",
-          "display_name": "shallow marine sandstones",
-          "score": 0.996999979019165
-        },
-        {
-          "id": "https://openalex.org/keywords/sequence-stratigraphy",
-          "display_name": "sequence stratigraphy",
-          "score": 0.8849999904632568
-        },
-        {
-          "id": "https://openalex.org/keywords/kaolinitization",
-          "display_name": "kaolinitization",
-          "score": 0.8230000138282776
-        },
-        {
-          "id": "https://openalex.org/keywords/silicate-dissolution",
-          "display_name": "silicate dissolution",
-          "score": 0.6899999976158142
-        },
-        {
-          "id": "https://openalex.org/keywords/meteoric-water",
-          "display_name": "meteoric water",
-          "score": 0.7829999923706055
-        },
-        {
-          "id": "https://openalex.org/keywords/carbonate-cementation",
-          "display_name": "carbonate cementation",
-          "score": 0.8679999709129333
-        },
-        {
-          "id": "https://openalex.org/keywords/maximum-flooding-surface",
-          "display_name": "maximum flooding surface",
-          "score": 0.6169999837875366
-        },
-        {
-          "id": "https://openalex.org/keywords/sequence-boundaries",
-          "display_name": "sequence boundaries",
-          "score": 0.6869999766349792
-        },
-        {
-          "id": "https://openalex.org/keywords/lowstand-systems-tract",
-          "display_name": "lowstand systems tract",
-          "score": 0.8489999771118164
-        },
-        {
-          "id": "https://openalex.org/keywords/highstand-systems-tract",
-          "display_name": "highstand systems tract",
-          "score": 0.9449999928474426
-        },
-        {
-          "id": "https://openalex.org/keywords/transgressive-systems-tract",
-          "display_name": "transgressive systems tract",
-          "score": 0.8899999856948853
-        },
-        {
-          "id": "https://openalex.org/keywords/quartz-overgrowths",
-          "display_name": "quartz overgrowths",
-          "score": 0.699999988079071
-        },
-        {
-          "id": "https://openalex.org/keywords/authigenic-illite",
-          "display_name": "authigenic illite",
-          "score": 0.7770000100135803
-        },
-        {
-          "id": "https://openalex.org/keywords/authigenic-chlorite",
-          "display_name": "authigenic chlorite",
-          "score": 0.9779999852180481
-        },
-        {
-          "id": "https://openalex.org/keywords/sedimentary-facies",
-          "display_name": "sedimentary facies",
-          "score": 0.7440000176429749
-        },
-        {
-          "id": "https://openalex.org/keywords/porosity-preservation",
-          "display_name": "porosity preservation",
-          "score": 0.5320000052452087
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C130452526",
-          "wikidata": "https://www.wikidata.org/wiki/Q180621",
-          "display_name": "Diagenesis",
-          "level": 2,
-          "score": 0.9138182997703552
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8873469233512878
-        },
-        {
-          "id": "https://openalex.org/C126753816",
-          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
-          "display_name": "Sedimentary depositional environment",
-          "level": 3,
-          "score": 0.8388928174972534
-        },
-        {
-          "id": "https://openalex.org/C146588470",
-          "wikidata": "https://www.wikidata.org/wiki/Q742139",
-          "display_name": "Facies",
-          "level": 3,
-          "score": 0.6738132238388062
-        },
-        {
-          "id": "https://openalex.org/C42907665",
-          "wikidata": "https://www.wikidata.org/wiki/Q1732190",
-          "display_name": "Sequence stratigraphy",
-          "level": 4,
-          "score": 0.5637103319168091
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.5079904198646545
-        },
-        {
-          "id": "https://openalex.org/C153018869",
-          "wikidata": "https://www.wikidata.org/wiki/Q864907",
-          "display_name": "Bioturbation",
-          "level": 3,
-          "score": 0.4843662679195404
-        },
-        {
-          "id": "https://openalex.org/C138170599",
-          "wikidata": "https://www.wikidata.org/wiki/Q612133",
-          "display_name": "Clastic rock",
-          "level": 3,
-          "score": 0.46245741844177246
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.417649507522583
-        },
-        {
-          "id": "https://openalex.org/C2780049196",
-          "wikidata": "https://www.wikidata.org/wiki/Q23582628",
-          "display_name": "Provenance",
-          "level": 2,
-          "score": 0.41383683681488037
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.3574106693267822
-        },
-        {
-          "id": "https://openalex.org/C5900021",
-          "wikidata": "https://www.wikidata.org/wiki/Q163082",
-          "display_name": "Petrology",
-          "level": 1,
-          "score": 0.35692042112350464
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.2359793484210968
-        },
-        {
-          "id": "https://openalex.org/C2816523",
-          "wikidata": "https://www.wikidata.org/wiki/Q180184",
-          "display_name": "Sediment",
-          "level": 2,
-          "score": 0.15922033786773682
-        }
-      ],
-      "mesh": [],
-      "locations_count": 2,
-      "locations": [
-        {
-          "id": "pmh:oai:DiVA.org:uu-6928",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-6928",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306402042",
-            "display_name": "Uppsala University Publications (Uppsala University)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I123387679",
-            "host_organization_name": "Uppsala University",
-            "host_organization_lineage": [
-              "https://openalex.org/I123387679"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": "other-oa",
-          "license_id": "https://openalex.org/licenses/other-oa",
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "",
-          "raw_type": "info:eu-repo/semantics/doctoralThesis"
-        },
-        {
-          "id": "mag:21837692",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "http://www.diva-portal.org/smash/record.jsf?pid=diva2%3A168512",
-          "pdf_url": null,
-          "source": null,
-          "license": null,
-          "license_id": null,
-          "version": null,
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": null
-        }
-      ],
-      "best_oa_location": {
-        "id": "pmh:oai:DiVA.org:uu-6928",
-        "doi": null,
-        "is_oa": true,
-        "landing_page_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-6928",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306402042",
-          "display_name": "Uppsala University Publications (Uppsala University)",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/I123387679",
-          "host_organization_name": "Uppsala University",
-          "host_organization_lineage": [
-            "https://openalex.org/I123387679"
-          ],
-          "host_organization_lineage_names": [],
-          "type": "repository"
-        },
-        "license": "other-oa",
-        "license_id": "https://openalex.org/licenses/other-oa",
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": "",
-        "raw_type": "info:eu-repo/semantics/doctoralThesis"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": true,
-        "grobid_xml": true
-      },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W21837692.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W21837692.grobid-xml"
-      },
-      "referenced_works_count": 64,
-      "referenced_works": [
-        "https://openalex.org/W1042877418",
-        "https://openalex.org/W1482734927",
-        "https://openalex.org/W1533168981",
-        "https://openalex.org/W1547907389",
-        "https://openalex.org/W1584140374",
-        "https://openalex.org/W1592669541",
-        "https://openalex.org/W1714644684",
-        "https://openalex.org/W1849879787",
-        "https://openalex.org/W1937848784",
-        "https://openalex.org/W1964237454",
-        "https://openalex.org/W1967596669",
-        "https://openalex.org/W1970347966",
-        "https://openalex.org/W1975745444",
-        "https://openalex.org/W1976875072",
-        "https://openalex.org/W1977476584",
-        "https://openalex.org/W1983214896",
-        "https://openalex.org/W1983771538",
-        "https://openalex.org/W1993041659",
-        "https://openalex.org/W1995489773",
-        "https://openalex.org/W2001887170",
-        "https://openalex.org/W2009500183",
-        "https://openalex.org/W2011307050",
-        "https://openalex.org/W2026608718",
-        "https://openalex.org/W2027053202",
-        "https://openalex.org/W2033993178",
-        "https://openalex.org/W2038773832",
-        "https://openalex.org/W2043073657",
-        "https://openalex.org/W2044132433",
-        "https://openalex.org/W2054210967",
-        "https://openalex.org/W2067261112",
-        "https://openalex.org/W2071402402",
-        "https://openalex.org/W2073066193",
-        "https://openalex.org/W2080434576",
-        "https://openalex.org/W2080813939",
-        "https://openalex.org/W2096402342",
-        "https://openalex.org/W2097237010",
-        "https://openalex.org/W2098713917",
-        "https://openalex.org/W2098762071",
-        "https://openalex.org/W2101260560",
-        "https://openalex.org/W2103809450",
-        "https://openalex.org/W2106878267",
-        "https://openalex.org/W2121706009",
-        "https://openalex.org/W2124165774",
-        "https://openalex.org/W2125148947",
-        "https://openalex.org/W2126347921",
-        "https://openalex.org/W2126818982",
-        "https://openalex.org/W2126836707",
-        "https://openalex.org/W2131379250",
-        "https://openalex.org/W2140945815",
-        "https://openalex.org/W2141536566",
-        "https://openalex.org/W2151557469",
-        "https://openalex.org/W2155525528",
-        "https://openalex.org/W2155749062",
-        "https://openalex.org/W2157022824",
-        "https://openalex.org/W2157502397",
-        "https://openalex.org/W2161960613",
-        "https://openalex.org/W2163425457",
-        "https://openalex.org/W2163853353",
-        "https://openalex.org/W2210008135",
-        "https://openalex.org/W2496823798",
-        "https://openalex.org/W2510580258",
-        "https://openalex.org/W2944320642",
-        "https://openalex.org/W3159217085",
-        "https://openalex.org/W6996535097"
-      ],
-      "related_works": [
-        "https://openalex.org/W110308591",
-        "https://openalex.org/W405183971",
-        "https://openalex.org/W173315559",
-        "https://openalex.org/W2138821921",
-        "https://openalex.org/W2103668544",
-        "https://openalex.org/W2044760283",
-        "https://openalex.org/W179202551",
-        "https://openalex.org/W213323610",
-        "https://openalex.org/W2151557469",
-        "https://openalex.org/W253015472"
-      ],
-      "abstract_inverted_index": {
-        "1": [
-          292
-        ],
-        "5": [
-          261
-        ],
-        "This": [
-          0
-        ],
-        "thesis": [
-          1,
-          276
-        ],
-        "constrains": [
-          2
-        ],
-        "the": [
-          3,
-          46,
-          73,
-          80,
-          100,
-          134,
-          152,
-          169,
-          176,
-          200,
-          209,
-          220,
-          244,
-          279,
-          282
-        ],
-        "distribution": [
-          4,
-          221
-        ],
-        "of": [
-          5,
-          32,
-          50,
-          60,
-          72,
-          90,
-          119,
-          141,
-          151,
-          160,
-          175,
-          208,
-          223,
-          236,
-          265,
-          274,
-          284
-        ],
-        "diagenetic": [
-          6
-        ],
-        "alterations": [
-          7,
-          43,
-          85,
-          213
-        ],
-        "and": [
-          8,
-          13,
-          22,
-          27,
-          36,
-          48,
-          78,
-          96,
-          112,
-          122,
-          129,
-          136,
-          172,
-          179,
-          205,
-          226,
-          248,
-          287
-        ],
-        "their": [
-          9
-        ],
-        "impact": [
-          10
-        ],
-        "on": [
-          11,
-          219,
-          228,
-          281
-        ],
-        "reservoir-quality": [
-          12
-        ],
-        "heterogeneity": [
-          14
-        ],
-        "evolution": [
-          15,
-          231
-        ],
-        "pathways": [
-          16,
-          235
-        ],
-        "in": [
-          17,
-          99,
-          126,
-          199,
-          215,
-          243,
-          255
-        ],
-        "relation": [
-          18
-        ],
-        "to": [
-          19,
-          57,
-          88,
-          94,
-          156,
-          168
-        ],
-        "depositional": [
-          20
-        ],
-        "environments": [
-          21
-        ],
-        "sequence": [
-          23,
-          29,
-          81,
-          148
-        ],
-        "stratigraphy": [
-          24
-        ],
-        "(systems": [
-          25
-        ],
-        "tracts": [
-          26
-        ],
-        "key": [
-          28
-        ],
-        "stratigraphic": [
-          30,
-          149
-        ],
-        "surfaces)": [
-          31
-        ],
-        "four": [
-          33
-        ],
-        "selected": [
-          34
-        ],
-        "paralic": [
-          35
-        ],
-        "shallow": [
-          37
-        ],
-        "marine": [
-          38,
-          111,
-          192
-        ],
-        "siliciclastic": [
-          39
-        ],
-        "successions.": [
-          40
-        ],
-        "Typical": [
-          41
-        ],
-        "eogenetic": [
-          42
-        ],
-        "encountered": [
-          44
-        ],
-        "include": [
-          45,
-          277
-        ],
-        "dissolution": [
-          47,
-          118
-        ],
-        "kaolinitization": [
-          49
-        ],
-        "framework": [
-          51,
-          150
-        ],
-        "silicates,": [
-          52
-        ],
-        "which": [
-          53,
-          188,
-          241
-        ],
-        "are": [
-          54,
-          86,
-          164
-        ],
-        "closely": [
-          55,
-          166
-        ],
-        "associated": [
-          56
-        ],
-        "shoreface": [
-          58
-        ],
-        "facies": [
-          59
-        ],
-        "forced": [
-          61
-        ],
-        "regressive": [
-          62
-        ],
-        "systems": [
-          63,
-          67,
-          75,
-          202
-        ],
-        "tract": [
-          64,
-          68,
-          76,
-          203
-        ],
-        "(FRWST),": [
-          65
-        ],
-        "lowstand": [
-          66
-        ],
-        "(LST),": [
-          69
-        ],
-        "upper": [
-          70,
-          173
-        ],
-        "part": [
-          71,
-          174,
-          207
-        ],
-        "highstand": [
-          74
-        ],
-        "(HST),": [
-          77
-        ],
-        "below": [
-          79,
-          110,
-          130
-        ],
-        "boundary": [
-          82
-        ],
-        "(SB).": [
-          83
-        ],
-        "These": [
-          84
-        ],
-        "attributed": [
-          87
-        ],
-        "incursion": [
-          89
-        ],
-        "meteoric": [
-          91,
-          161
-        ],
-        "water": [
-          92,
-          162
-        ],
-        "owing": [
-          93
-        ],
-        "rapid": [
-          95
-        ],
-        "considerable": [
-          97
-        ],
-        "fall": [
-          98
-        ],
-        "relative": [
-          101
-        ],
-        "sea": [
-          102
-        ],
-        "level.": [
-          103
-        ],
-        "Extensive": [
-          104
-        ],
-        "carbonate": [
-          105,
-          120
-        ],
-        "cementation": [
-          106,
-          267
-        ],
-        "is": [
-          107
-        ],
-        "most": [
-          108
-        ],
-        "evident": [
-          109
-        ],
-        "maximum": [
-          113
-        ],
-        "flooding": [
-          114
-        ],
-        "surfaces": [
-          115
-        ],
-        "(MFS),": [
-          116
-        ],
-        "whereas": [
-          117,
-          185
-        ],
-        "cement": [
-          121,
-          143
-        ],
-        "detrital": [
-          123
-        ],
-        "dolomite": [
-          124
-        ],
-        "occur": [
-          125,
-          180,
-          242
-        ],
-        "LST,": [
-          127
-        ],
-        "HST": [
-          128,
-          177,
-          210,
-          249
-        ],
-        "SB.": [
-          131
-        ],
-        "Parameters": [
-          132
-        ],
-        "controlling": [
-          133
-        ],
-        "patterns": [
-          135
-        ],
-        "texture": [
-          137
-        ],
-        "(microcrystalline": [
-          138
-        ],
-        "vs.": [
-          139,
-          233
-        ],
-        "poikilotopic)": [
-          140
-        ],
-        "calcite": [
-          142,
-          158
-        ],
-        "have": [
-          144,
-          251
-        ],
-        "been": [
-          145
-        ],
-        "constrained": [
-          146
-        ],
-        "within": [
-          147
-        ],
-        "sandstones.": [
-          153,
-          211,
-          237
-        ],
-        "Coarse": [
-          154
-        ],
-        "crystalline": [
-          155
-        ],
-        "poikilotopic": [
-          157
-        ],
-        "textures": [
-          159
-        ],
-        "origin": [
-          163
-        ],
-        "thus": [
-          165
-        ],
-        "linked": [
-          167
-        ],
-        "FRWST,": [
-          170
-        ],
-        "LST": [
-          171
-        ],
-        "sandstones": [
-          178
-        ],
-        "mainly": [
-          181
-        ],
-        "as": [
-          182,
-          195
-        ],
-        "stratabound": [
-          183
-        ],
-        "concretions,": [
-          184
-        ],
-        "microcrystalline": [
-          186
-        ],
-        "calcite,": [
-          187
-        ],
-        "was": [
-          189
-        ],
-        "precipitated": [
-          190
-        ],
-        "from": [
-          191
-        ],
-        "porewaters,": [
-          193
-        ],
-        "occurs": [
-          194
-        ],
-        "continuously": [
-          196
-        ],
-        "cemented": [
-          197
-        ],
-        "layers": [
-          198
-        ],
-        "transgressive": [
-          201
-        ],
-        "(TST)": [
-          204
-        ],
-        "lower": [
-          206
-        ],
-        "Eogenetic": [
-          212,
-          238
-        ],
-        "impose,": [
-          214
-        ],
-        "turn,": [
-          216
-        ],
-        "profound": [
-          217
-        ],
-        "control": [
-          218,
-          280
-        ],
-        "pattern": [
-          222
-        ],
-        "mesogenetic": [
-          224
-        ],
-        "alterations,": [
-          225
-        ],
-        "hence": [
-          227
-        ],
-        "reservoir": [
-          229
-        ],
-        "quality": [
-          230
-        ],
-        "(destruction": [
-          232
-        ],
-        "preservation)": [
-          234
-        ],
-        "infiltrated": [
-          239
-        ],
-        "clays,": [
-          240
-        ],
-        "tidal": [
-          245
-        ],
-        "estuarine": [
-          246
-        ],
-        "TST": [
-          247
-        ],
-        "sandstones,": [
-          250
-        ],
-        "helped": [
-          252
-        ],
-        "preserving": [
-          253
-        ],
-        "porosity": [
-          254
-        ],
-        "deeply": [
-          256
-        ],
-        "buried": [
-          257
-        ],
-        "sandstone": [
-          258
-        ],
-        "reservoirs": [
-          259
-        ],
-        "(≈": [
-          260
-        ],
-        "km)": [
-          262
-        ],
-        "through": [
-          263
-        ],
-        "inhibition": [
-          264
-        ],
-        "extensive": [
-          266
-        ],
-        "by": [
-          268,
-          289
-        ],
-        "quartz": [
-          269
-        ],
-        "overgrowths.": [
-          270
-        ],
-        "Other": [
-          271
-        ],
-        "essential": [
-          272
-        ],
-        "findings": [
-          273
-        ],
-        "this": [
-          275
-        ],
-        "deciphering": [
-          278
-        ],
-        "formation": [
-          283
-        ],
-        "authigenic": [
-          285
-        ],
-        "illite": [
-          286
-        ],
-        "chlorite": [
-          288
-        ],
-        "ultra-thin": [
-          290
-        ],
-        "(≤": [
-          291
-        ],
-        "µm": [
-          293
-        ],
-        "thick),": [
-          294
-        ],
-        "grain-coating": [
-          295
-        ],
-        "clay": [
-          296
-        ],
-        "mineral": [
-          297
-        ],
-        "substrate.": [
-          298
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W21837692",
-      "counts_by_year": [
-        {
-          "year": 2025,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 2
-        }
-      ],
-      "updated_date": "2026-12-03T09:09:56.398399",
-      "created_date": "2016-06-24T00:00:00"
     },
     {
       "id": "https://openalex.org/W1997639027",
@@ -133013,13 +133044,13 @@
         "currency": "USD",
         "value_usd": 2100
       },
-      "fwci": 0.3501,
+      "fwci": 0.3487,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.3862344,
+        "value": 0.38571217,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -133520,7 +133551,7 @@
         "pdf": "https://content.openalex.org/works/W4302028070.pdf",
         "grobid_xml": "https://content.openalex.org/works/W4302028070.grobid-xml"
       },
-      "referenced_works_count": 115,
+      "referenced_works_count": 113,
       "referenced_works": [
         "https://openalex.org/W95610018",
         "https://openalex.org/W111960283",
@@ -133557,7 +133588,6 @@
         "https://openalex.org/W2038431301",
         "https://openalex.org/W2044425523",
         "https://openalex.org/W2049056370",
-        "https://openalex.org/W2052577058",
         "https://openalex.org/W2054921843",
         "https://openalex.org/W2058179762",
         "https://openalex.org/W2058353676",
@@ -133578,7 +133608,6 @@
         "https://openalex.org/W2104222773",
         "https://openalex.org/W2110072295",
         "https://openalex.org/W2119281926",
-        "https://openalex.org/W2125454951",
         "https://openalex.org/W2126791288",
         "https://openalex.org/W2130615689",
         "https://openalex.org/W2143993047",
@@ -134201,7 +134230,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2022-10-06T00:00:00"
     },
     {
@@ -134257,8 +134286,7 @@
         {
           "id": "https://openalex.org/W7240124228",
           "display_name": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition 2017",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -134416,18 +134444,18 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.2326,
+      "fwci": 2.2513,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86025349,
+        "value": 0.86185897,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 68,
+        "min": 67,
         "max": 71
       },
       "biblio": {
@@ -135325,7 +135353,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2017-06-09T00:00:00"
     },
     {
@@ -137985,8 +138013,7 @@
         {
           "id": "https://openalex.org/W7240113186",
           "display_name": "Abu Dhabi International Petroleum Exhibition & Conference 2019",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -138243,18 +138270,18 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7994,
+      "fwci": 0.803,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59841292,
+        "value": 0.59991545,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 62,
+        "min": 61,
         "max": 67
       },
       "biblio": {
@@ -139407,7 +139434,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2019-11-22T00:00:00"
     },
     {
@@ -139463,8 +139490,7 @@
         {
           "id": "https://openalex.org/W7240143324",
           "display_name": "Abu Dhabi International Petroleum Exhibition & Conference 2020",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -139708,13 +139734,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.388,
+      "fwci": 1.3994,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73923639,
+        "value": 0.74004024,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -140774,7 +140800,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2020-11-09T00:00:00"
     },
     {
@@ -140830,8 +140856,7 @@
         {
           "id": "https://openalex.org/W7240143324",
           "display_name": "Abu Dhabi International Petroleum Exhibition & Conference 2020",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -141032,13 +141057,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5609,
+      "fwci": 1.5696,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75473741,
+        "value": 0.75622425,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -141914,7 +141939,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2020-11-09T00:00:00"
     },
     {
@@ -141966,8 +141991,7 @@
         {
           "id": "https://openalex.org/W7240129547",
           "display_name": "SPE Annual Technical Conference and Exhibition 2021",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -142211,13 +142235,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0011,
+      "fwci": 1.0069,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64152448,
+        "value": 0.64400063,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -142801,7 +142825,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2021-09-27T00:00:00"
     },
     {
@@ -142853,8 +142877,7 @@
         {
           "id": "https://openalex.org/W7240129547",
           "display_name": "SPE Annual Technical Conference and Exhibition 2021",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -143098,13 +143121,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.4999,
+      "fwci": 1.506,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77839607,
+        "value": 0.7795122,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -143632,7 +143655,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2021-09-27T00:00:00"
     },
     {
@@ -143683,8 +143706,7 @@
         {
           "id": "https://openalex.org/W7240118344",
           "display_name": "SPE Middle East Oil & Gas Show and Conference 2021",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -144839,7 +144861,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2021-12-31T00:00:00"
     },
     {
@@ -144890,8 +144912,7 @@
         {
           "id": "https://openalex.org/W7240122069",
           "display_name": "International Petroleum Technology Conference 2022",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -145135,13 +145156,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7371,
+      "fwci": 0.7377,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59394382,
+        "value": 0.59483072,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -145813,7 +145834,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2022-02-24T00:00:00"
     },
     {
@@ -157726,8 +157747,7 @@
         {
           "id": "https://openalex.org/W7240122069",
           "display_name": "International Petroleum Technology Conference 2022",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -158686,7 +158706,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4212930944",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2022-02-24T00:00:00"
     },
     {
@@ -167252,8 +167272,7 @@
         {
           "id": "https://openalex.org/W7240115224",
           "display_name": "ADIPEC 2024",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -168617,7 +168636,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4404013502",
       "counts_by_year": [],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-11-04T00:00:00"
     },
     {
@@ -169955,8 +169974,7 @@
         {
           "id": "https://openalex.org/W7240129625",
           "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -171134,7 +171152,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414226470",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -180976,7 +180994,18 @@
       "sustainable_development_goals": [],
       "study_designs": [],
       "awards": [],
-      "funders": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322323",
+          "display_name": "King Fahd University of Petroleum and Minerals",
+          "ror": "https://ror.org/03yez3163"
+        },
+        {
+          "id": "https://openalex.org/F4320336956",
+          "display_name": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals",
+          "ror": null
+        }
+      ],
       "has_content": {
         "pdf": false,
         "grobid_xml": false
@@ -181749,7 +181778,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7163885047",
       "counts_by_year": [],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2026-06-09T00:00:00"
     },
     {
@@ -182666,7 +182695,7 @@
         "doi": "https://doi.org/10.1038/s41598-026-56404-w",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1038/s41598-026-56404-w",
-        "pdf_url": null,
+        "pdf_url": "https://www.nature.com/articles/s41598-026-56404-w.pdf",
         "source": {
           "id": "https://openalex.org/S196734849",
           "display_name": "Scientific Reports",
@@ -182729,7 +182758,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "gold",
-        "oa_url": "https://doi.org/10.1038/s41598-026-56404-w",
+        "oa_url": "https://www.nature.com/articles/s41598-026-56404-w.pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -183054,7 +183083,7 @@
       },
       "fwci": 0,
       "is_authors_truncated": false,
-      "has_fulltext": false,
+      "has_fulltext": true,
       "cited_by_count": 0,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
@@ -183255,7 +183284,7 @@
           "doi": "https://doi.org/10.1038/s41598-026-56404-w",
           "is_oa": true,
           "landing_page_url": "https://doi.org/10.1038/s41598-026-56404-w",
-          "pdf_url": null,
+          "pdf_url": "https://www.nature.com/articles/s41598-026-56404-w.pdf",
           "source": {
             "id": "https://openalex.org/S196734849",
             "display_name": "Scientific Reports",
@@ -183402,7 +183431,7 @@
         "doi": "https://doi.org/10.1038/s41598-026-56404-w",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1038/s41598-026-56404-w",
-        "pdf_url": null,
+        "pdf_url": "https://www.nature.com/articles/s41598-026-56404-w.pdf",
         "source": {
           "id": "https://openalex.org/S196734849",
           "display_name": "Scientific Reports",
@@ -183465,10 +183494,13 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "pdf": true,
+        "grobid_xml": true
       },
-      "content_urls": null,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W7165752919.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W7165752919.grobid-xml"
+      },
       "referenced_works_count": 93,
       "referenced_works": [
         "https://openalex.org/W11107958",
@@ -184344,7 +184376,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7165752919",
       "counts_by_year": [],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2026-06-25T00:00:00"
     },
     {
@@ -185849,8 +185881,7 @@
         {
           "id": "https://openalex.org/W7202138381",
           "display_name": "The Past is the Key to a Sustainable Future",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -187169,7 +187200,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7202131445",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2026-08-11T00:00:00"
     },
     {
@@ -193037,7 +193068,7 @@
         "doi": "https://doi.org/10.1109/access.2026.3749942",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1109/access.2026.3749942",
-        "pdf_url": null,
+        "pdf_url": "https://xplorestaging.ieee.org/ielx8/6287639/11323511/11770950.pdf?arnumber=11770950",
         "source": {
           "id": "https://openalex.org/S2485537415",
           "display_name": "IEEE Access",
@@ -193094,7 +193125,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "gold",
-        "oa_url": "https://doi.org/10.1109/access.2026.3749942",
+        "oa_url": "https://xplorestaging.ieee.org/ielx8/6287639/11323511/11770950.pdf?arnumber=11770950",
         "any_repository_has_fulltext": false
       },
       "authorships": [
@@ -193341,7 +193372,7 @@
           "countries": [
             "SA"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Husam Musa Baalousha",
           "raw_affiliation_strings": [
@@ -193361,8 +193392,12 @@
       "institutions": [],
       "countries_distinct_count": 2,
       "institutions_distinct_count": 2,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
+      "corresponding_author_ids": [
+        "https://openalex.org/A5068126932"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
       "apc_list": {
         "value": 2075,
         "currency": "USD",
@@ -193375,7 +193410,7 @@
       },
       "fwci": 0,
       "is_authors_truncated": false,
-      "has_fulltext": false,
+      "has_fulltext": true,
       "cited_by_count": 0,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
@@ -193622,7 +193657,7 @@
           "doi": "https://doi.org/10.1109/access.2026.3749942",
           "is_oa": true,
           "landing_page_url": "https://doi.org/10.1109/access.2026.3749942",
-          "pdf_url": null,
+          "pdf_url": "https://xplorestaging.ieee.org/ielx8/6287639/11323511/11770950.pdf?arnumber=11770950",
           "source": {
             "id": "https://openalex.org/S2485537415",
             "display_name": "IEEE Access",
@@ -193700,7 +193735,7 @@
         "doi": "https://doi.org/10.1109/access.2026.3749942",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1109/access.2026.3749942",
-        "pdf_url": null,
+        "pdf_url": "https://xplorestaging.ieee.org/ielx8/6287639/11323511/11770950.pdf?arnumber=11770950",
         "source": {
           "id": "https://openalex.org/S2485537415",
           "display_name": "IEEE Access",
@@ -193758,10 +193793,13 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "pdf": true,
+        "grobid_xml": true
       },
-      "content_urls": null,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W7225141482.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W7225141482.grobid-xml"
+      },
       "referenced_works_count": 63,
       "referenced_works": [
         "https://openalex.org/W1888268865",
@@ -194478,7 +194516,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7225141482",
       "counts_by_year": [],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2026-11-04T00:00:00"
     },
     {
@@ -196942,6 +196980,1126 @@
       "counts_by_year": [],
       "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2026-11-23T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W7246202116",
+      "doi": "https://doi.org/10.5281/zenodo.24899897",
+      "title": "Verification materials and resized images for \"Improving Foraminifera Identification through Taxonomically Informed Deep Learning\"",
+      "display_name": "Verification materials and resized images for \"Improving Foraminifera Identification through Taxonomically Informed Deep Learning\"",
+      "alternate_titles": [],
+      "publication_year": 2026,
+      "publication_date": "2026-11-22",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W7246202116",
+        "doi": "https://doi.org/10.5281/zenodo.24899897"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.5281/zenodo.24899897",
+        "doi": "https://doi.org/10.5281/zenodo.24899897",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.5281/zenodo.24899897",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306400562",
+          "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I67311998",
+          "host_organization_name": "European Organization for Nuclear Research",
+          "host_organization_lineage": [
+            "https://openalex.org/I67311998"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "Dataset"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W7246202116"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "dataset",
+      "is_traditional": false,
+      "indexed_in": [
+        "datacite"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://doi.org/10.5281/zenodo.24899897",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5027197211",
+            "display_name": "Abduljamiu Olalekan Amao",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8203-851X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8203-851X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Amao, Abduljamiu Olalekan",
+          "raw_affiliation_strings": [
+            "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-8203-851X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5076656571",
+            "display_name": "Asmaa Korin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9618-3849",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9618-3849"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Korin, Asmaa",
+          "raw_affiliation_strings": [
+            "Geosciences Department, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-9618-3849",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geosciences Department, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5042296851",
+            "display_name": "Farouq Muhammad Aliyu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4481-8851",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4481-8851"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Aliyu, Farouq Muhammad",
+          "raw_affiliation_strings": [
+            "ARC for Nonprofit and Social Development, Al Fozan Academy, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-4481-8851",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "ARC for Nonprofit and Social Development, Al Fozan Academy, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5085007251",
+            "display_name": "Khalid A. Al-Ramadan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4872-6201",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4872-6201"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Al-Ramadan, Khalid",
+          "raw_affiliation_strings": [
+            "Geosciences Department, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geosciences Department, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035815399",
+            "display_name": "Michael A. Kaminski",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7344-5874",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7344-5874"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Kaminski, Michael A.",
+          "raw_affiliation_strings": [
+            "Geosciences Department, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geosciences Department, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5079698878",
+            "display_name": "John J. G. Reijmer",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5807-1256",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5807-1256"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I865915315",
+              "display_name": "Vrije Universiteit Amsterdam",
+              "ror": "https://ror.org/008xxew50",
+              "country_code": "NL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I865915315"
+              ]
+            }
+          ],
+          "countries": [
+            "NL"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Reijmer, John J. G.",
+          "raw_affiliation_strings": [
+            "Faculty of Science, Vrije Universiteit Amsterdam, The Netherlands"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculty of Science, Vrije Universiteit Amsterdam, The Netherlands",
+              "institution_ids": [
+                "https://openalex.org/I865915315"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": null,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 0,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": null,
+      "cited_by_percentile_year": null,
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T12859",
+        "display_name": "Cell Image Analysis Techniques",
+        "score": 0.4124000072479248,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1304",
+          "display_name": "Biophysics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T12859",
+          "display_name": "Cell Image Analysis Techniques",
+          "score": 0.4124000072479248,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1304",
+            "display_name": "Biophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/13",
+            "display_name": "Biochemistry, Genetics and Molecular Biology"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/1",
+            "display_name": "Life Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10036",
+          "display_name": "Advanced Neural Network Applications",
+          "score": 0.3928000032901764,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1707",
+            "display_name": "Computer Vision and Pattern Recognition"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11307",
+          "display_name": "Domain Adaptation and Few-Shot Learning",
+          "score": 0.021800000220537186,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1702",
+            "display_name": "Artificial Intelligence"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.666700005531311
+        },
+        {
+          "id": "https://openalex.org/C61423126",
+          "wikidata": "https://www.wikidata.org/wiki/Q187432",
+          "display_name": "Scripting language",
+          "level": 2,
+          "score": 0.6600000262260437
+        },
+        {
+          "id": "https://openalex.org/C519991488",
+          "wikidata": "https://www.wikidata.org/wiki/Q28865",
+          "display_name": "Python (programming language)",
+          "level": 2,
+          "score": 0.6506999731063843
+        },
+        {
+          "id": "https://openalex.org/C2781140086",
+          "wikidata": "https://www.wikidata.org/wiki/Q557945",
+          "display_name": "Confusion",
+          "level": 2,
+          "score": 0.4997999966144562
+        },
+        {
+          "id": "https://openalex.org/C116834253",
+          "wikidata": "https://www.wikidata.org/wiki/Q2039217",
+          "display_name": "Identification (biology)",
+          "level": 2,
+          "score": 0.47360000014305115
+        },
+        {
+          "id": "https://openalex.org/C23123220",
+          "wikidata": "https://www.wikidata.org/wiki/Q816826",
+          "display_name": "Information retrieval",
+          "level": 1,
+          "score": 0.47049999237060547
+        },
+        {
+          "id": "https://openalex.org/C93518851",
+          "wikidata": "https://www.wikidata.org/wiki/Q180160",
+          "display_name": "Metadata",
+          "level": 2,
+          "score": 0.4442000091075897
+        },
+        {
+          "id": "https://openalex.org/C154945302",
+          "wikidata": "https://www.wikidata.org/wiki/Q11660",
+          "display_name": "Artificial intelligence",
+          "level": 1,
+          "score": 0.38749998807907104
+        },
+        {
+          "id": "https://openalex.org/C136764020",
+          "wikidata": "https://www.wikidata.org/wiki/Q466",
+          "display_name": "World Wide Web",
+          "level": 1,
+          "score": 0.38499999046325684
+        },
+        {
+          "id": "https://openalex.org/C153180980",
+          "wikidata": "https://www.wikidata.org/wiki/Q19776675",
+          "display_name": "Commit",
+          "level": 2,
+          "score": 0.38370001316070557
+        },
+        {
+          "id": "https://openalex.org/C162372511",
+          "wikidata": "https://www.wikidata.org/wiki/Q218341",
+          "display_name": "Checksum",
+          "level": 2,
+          "score": 0.38280001282691956
+        },
+        {
+          "id": "https://openalex.org/C124101348",
+          "wikidata": "https://www.wikidata.org/wiki/Q172491",
+          "display_name": "Data mining",
+          "level": 1,
+          "score": 0.34220001101493835
+        },
+        {
+          "id": "https://openalex.org/C45235069",
+          "wikidata": "https://www.wikidata.org/wiki/Q278425",
+          "display_name": "Table (database)",
+          "level": 2,
+          "score": 0.3084000051021576
+        },
+        {
+          "id": "https://openalex.org/C58642233",
+          "wikidata": "https://www.wikidata.org/wiki/Q8269924",
+          "display_name": "Taxonomy (biology)",
+          "level": 2,
+          "score": 0.304500013589859
+        },
+        {
+          "id": "https://openalex.org/C170130773",
+          "wikidata": "https://www.wikidata.org/wiki/Q216378",
+          "display_name": "Usability",
+          "level": 2,
+          "score": 0.30239999294281006
+        },
+        {
+          "id": "https://openalex.org/C77088390",
+          "wikidata": "https://www.wikidata.org/wiki/Q8513",
+          "display_name": "Database",
+          "level": 1,
+          "score": 0.27869999408721924
+        },
+        {
+          "id": "https://openalex.org/C58640448",
+          "wikidata": "https://www.wikidata.org/wiki/Q42515",
+          "display_name": "Cartography",
+          "level": 1,
+          "score": 0.27079999446868896
+        },
+        {
+          "id": "https://openalex.org/C121684516",
+          "wikidata": "https://www.wikidata.org/wiki/Q7600677",
+          "display_name": "Computer graphics (images)",
+          "level": 1,
+          "score": 0.2696000039577484
+        },
+        {
+          "id": "https://openalex.org/C99498987",
+          "wikidata": "https://www.wikidata.org/wiki/Q2210247",
+          "display_name": "Noise (video)",
+          "level": 3,
+          "score": 0.26840001344680786
+        },
+        {
+          "id": "https://openalex.org/C108583219",
+          "wikidata": "https://www.wikidata.org/wiki/Q197536",
+          "display_name": "Deep learning",
+          "level": 2,
+          "score": 0.26440000534057617
+        },
+        {
+          "id": "https://openalex.org/C154504017",
+          "wikidata": "https://www.wikidata.org/wiki/Q853614",
+          "display_name": "Identifier",
+          "level": 2,
+          "score": 0.2502000033855438
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.5281/zenodo.24899897",
+          "doi": "https://doi.org/10.5281/zenodo.24899897",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.5281/zenodo.24899897",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306400562",
+            "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I67311998",
+            "host_organization_name": "European Organization for Nuclear Research",
+            "host_organization_lineage": [
+              "https://openalex.org/I67311998"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Dataset"
+        },
+        {
+          "id": "doi:10.5281/zenodo.24899898",
+          "doi": "https://doi.org/10.5281/zenodo.24899898",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.5281/zenodo.24899898",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306400562",
+            "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I67311998",
+            "host_organization_name": "European Organization for Nuclear Research",
+            "host_organization_lineage": [
+              "https://openalex.org/I67311998"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Dataset"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.5281/zenodo.24899897",
+        "doi": "https://doi.org/10.5281/zenodo.24899897",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.5281/zenodo.24899897",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306400562",
+          "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I67311998",
+          "host_organization_name": "European Organization for Nuclear Research",
+          "host_organization_lineage": [
+            "https://openalex.org/I67311998"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "Dataset"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [],
+      "abstract_inverted_index": {
+        "50": [
+          112
+        ],
+        "140": [
+          56
+        ],
+        "Verification": [
+          0
+        ],
+        "materials": [
+          1
+        ],
+        "and": [
+          2,
+          21,
+          68,
+          74,
+          83,
+          92,
+          97,
+          104,
+          116,
+          118,
+          151
+        ],
+        "resized": [
+          3,
+          52
+        ],
+        "images": [
+          4,
+          53
+        ],
+        "for": [
+          5,
+          88,
+          110
+        ],
+        "the": [
+          6,
+          55,
+          64,
+          75,
+          78,
+          93,
+          107,
+          122,
+          126,
+          155
+        ],
+        "article:": [
+          7
+        ],
+        "Amao,": [
+          8
+        ],
+        "A.": [
+          9
+        ],
+        "O.,": [
+          10
+        ],
+        "Korin,": [
+          11
+        ],
+        "A.,": [
+          12,
+          20
+        ],
+        "Aliyu,": [
+          13
+        ],
+        "F.": [
+          14
+        ],
+        "M.,": [
+          15
+        ],
+        "Al-Ramadan,": [
+          16
+        ],
+        "K.,": [
+          17
+        ],
+        "Kaminski,": [
+          18
+        ],
+        "M.": [
+          19
+        ],
+        "Reijmer,": [
+          22
+        ],
+        "J.": [
+          23,
+          24
+        ],
+        "G.": [
+          25
+        ],
+        "(2026).": [
+          26
+        ],
+        "Improving": [
+          27
+        ],
+        "Foraminifera": [
+          28
+        ],
+        "Identification": [
+          29
+        ],
+        "through": [
+          30
+        ],
+        "Taxonomically": [
+          31
+        ],
+        "Informed": [
+          32
+        ],
+        "Deep": [
+          33
+        ],
+        "Learning.": [
+          34
+        ],
+        "Artificial": [
+          35
+        ],
+        "Intelligence": [
+          36
+        ],
+        "in": [
+          37
+        ],
+        "Geosciences,": [
+          38
+        ],
+        "100298.": [
+          39
+        ],
+        "https://doi.org/10.1016/j.aiig.2026.100298": [
+          40
+        ],
+        "Manuscript": [
+          41
+        ],
+        "ID:": [
+          42
+        ],
+        "AIIG-D-26-00130.": [
+          43
+        ],
+        "The": [
+          44
+        ],
+        "archive": [
+          45
+        ],
+        "matches": [
+          46
+        ],
+        "commit": [
+          47
+        ],
+        "2a55bfe": [
+          48
+        ],
+        "of": [
+          49,
+          54,
+          161
+        ],
+        "https://github.com/hammao/foram-multiview-verification,": [
+          50
+        ],
+        "plus": [
+          51
+        ],
+        "catalogue": [
+          57
+        ],
+        "specimens": [
+          58
+        ],
+        "(1,683": [
+          59
+        ],
+        "PNG": [
+          60
+        ],
+        "files).": [
+          61
+        ],
+        "It": [
+          62
+        ],
+        "contains": [
+          63
+        ],
+        "frozen": [
+          65
+        ],
+        "train,": [
+          66
+        ],
+        "validation": [
+          67
+        ],
+        "test": [
+          69
+        ],
+        "manifests": [
+          70
+        ],
+        "with": [
+          71
+        ],
+        "SHA-256": [
+          72
+        ],
+        "checksums": [
+          73
+        ],
+        "multiplicity-rule": [
+          76
+        ],
+        "provenance;": [
+          77
+        ],
+        "pre-registered": [
+          79
+        ],
+        "39-image": [
+          80
+        ],
+        "external": [
+          81
+        ],
+        "cohort": [
+          82
+        ],
+        "independence": [
+          84
+        ],
+        "check;": [
+          85
+        ],
+        "configuration": [
+          86
+        ],
+        "files": [
+          87
+        ],
+        "both": [
+          89
+        ],
+        "modelling": [
+          90
+        ],
+        "arms": [
+          91
+        ],
+        "soft-mass": [
+          94
+        ],
+        "sweep;": [
+          95
+        ],
+        "per-image": [
+          96
+        ],
+        "per-specimen": [
+          98
+        ],
+        "predictions;": [
+          99
+        ],
+        "per-species": [
+          100
+        ],
+        "metrics,": [
+          101
+        ],
+        "confusion": [
+          102
+        ],
+        "matrices": [
+          103
+        ],
+        "noise": [
+          105
+        ],
+        "results;": [
+          106
+        ],
+        "WoRMS": [
+          108
+        ],
+        "lookup": [
+          109
+        ],
+        "all": [
+          111
+        ],
+        "taxa;": [
+          113
+        ],
+        "manuscript": [
+          114
+        ],
+        "figures": [
+          115
+        ],
+        "tables;": [
+          117
+        ],
+        "scripts": [
+          119
+        ],
+        "that": [
+          120
+        ],
+        "recompute": [
+          121
+        ],
+        "published": [
+          123
+        ],
+        "scores.": [
+          124
+        ],
+        "From": [
+          125
+        ],
+        "extracted": [
+          127
+        ],
+        "folder,": [
+          128
+        ],
+        "run:": [
+          129
+        ],
+        "pip": [
+          130
+        ],
+        "install": [
+          131
+        ],
+        "-r": [
+          132
+        ],
+        "requirements.txt": [
+          133
+        ],
+        "&&": [
+          134
+        ],
+        "python": [
+          135
+        ],
+        "verify_claims.py.": [
+          136
+        ],
+        "No": [
+          137
+        ],
+        "GPU,": [
+          138
+        ],
+        "model": [
+          139
+        ],
+        "weights": [
+          140
+        ],
+        "or": [
+          141
+        ],
+        "network": [
+          142
+        ],
+        "access": [
+          143
+        ],
+        "are": [
+          144,
+          148,
+          152
+        ],
+        "required.": [
+          145
+        ],
+        "Raw": [
+          146
+        ],
+        "Z-stacks": [
+          147
+        ],
+        "not": [
+          149
+        ],
+        "included": [
+          150
+        ],
+        "available": [
+          153
+        ],
+        "from": [
+          154
+        ],
+        "corresponding": [
+          156
+        ],
+        "author": [
+          157
+        ],
+        "on": [
+          158
+        ],
+        "request": [
+          159
+        ],
+        "because": [
+          160
+        ],
+        "their": [
+          162
+        ],
+        "size.": [
+          163
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7246202116",
+      "counts_by_year": [],
+      "updated_date": "2026-12-07T08:38:52.554165",
+      "created_date": "2026-12-07T00:00:00"
     }
   ]
 }

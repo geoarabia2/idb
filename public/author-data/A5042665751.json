@@ -1588,9 +1588,9 @@
       },
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/13",
           "score": 0.4399999976158142,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -2076,13 +2076,13 @@
         "currency": "USD",
         "value_usd": 4250
       },
-      "fwci": 3.331,
+      "fwci": 3.2979,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91946489,
+        "value": 0.91791245,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -4340,8 +4340,7 @@
         {
           "id": "https://openalex.org/W7240124228",
           "display_name": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition 2017",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -4417,13 +4416,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.7617,
+      "fwci": 5.7579,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93420016,
+        "value": 0.93474843,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -5541,7 +5540,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2017-06-09T00:00:00"
     },
     {
@@ -5593,8 +5592,7 @@
         {
           "id": "https://openalex.org/W7240120020",
           "display_name": "International Petroleum Technology Conference 2020",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -5670,7 +5668,7 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.6972,
+      "fwci": 4.691,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
@@ -5681,7 +5679,7 @@
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 79,
+        "min": 80,
         "max": 81
       },
       "biblio": {
@@ -6877,7 +6875,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2020-01-23T00:00:00"
     },
     {
@@ -6928,8 +6926,7 @@
         {
           "id": "https://openalex.org/W7240130602",
           "display_name": "International Petroleum Technology Conference 2024",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -7098,13 +7095,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.5603,
+      "fwci": 6.5373,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95486815,
+        "value": 0.95482234,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8144,7 +8141,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-02-28T00:00:00"
     },
     {
@@ -8199,8 +8196,7 @@
         {
           "id": "https://openalex.org/W7240129625",
           "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -8399,13 +8395,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.4402,
+      "fwci": 2.4425,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78629828,
+        "value": 0.78627451,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9475,7 +9471,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -12691,8 +12687,7 @@
         {
           "id": "https://openalex.org/W7240107458",
           "display_name": "SPE Reservoir Characterisation and Simulation Conference and Exhibition 2011",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -13676,7 +13671,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2015162425",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -15768,8 +15763,7 @@
         {
           "id": "https://openalex.org/W7240129625",
           "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -17260,7 +17254,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414226937",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -17315,8 +17309,7 @@
         {
           "id": "https://openalex.org/W7240129625",
           "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -18837,7 +18830,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414602344",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {

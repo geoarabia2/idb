@@ -202,7 +202,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000708,
+        "value": 0.0000709,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -219,7 +219,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.000055,
+        "value": 0.0000551,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -236,7 +236,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000345,
+        "value": 0.0000354,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -253,7 +253,7 @@
       {
         "id": "https://openalex.org/T11740",
         "display_name": "Geochemistry and Elemental Analysis",
-        "value": 0.0000331,
+        "value": 0.0000345,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -413,7 +413,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5018306569",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5018306569",
-    "updated_date": "2026-12-06T13:59:19",
+    "updated_date": "2026-12-07T09:39:41",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -998,8 +998,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -2325,8 +2325,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.685699999332428,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -4679,8 +4679,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.8273000121116638,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -7555,8 +7555,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.821399986743927,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -8737,13 +8737,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0015,
+      "fwci": 1.9918,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7814335,
+        "value": 0.78081682,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9304,6 +9304,11 @@
           "id": "https://openalex.org/F4320321399",
           "display_name": "Abu Dhabi National Oil Company",
           "ror": "https://ror.org/010e8pt90"
+        },
+        {
+          "id": "https://openalex.org/F4320334620",
+          "display_name": "Natural Resources Canada",
+          "ror": "https://ror.org/05hepy730"
         }
       ],
       "has_content": {
@@ -9883,7 +9888,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2026-04-28T00:00:00"
     },
     {
@@ -15048,15 +15053,15 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 2.7544,
+      "fwci": 2.7441,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90034773,
+        "value": 0.89980803,
         "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
+        "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 92,
@@ -15586,7 +15591,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2023-06-06T00:00:00"
     },
     {
@@ -20291,13 +20296,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -21993,8 +21998,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.821399986743927,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -24133,8 +24138,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -28354,8 +28359,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.46149998903274536,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -30067,13 +30072,13 @@
         "value_usd": 3250
       },
       "apc_paid": null,
-      "fwci": 0.921,
+      "fwci": 0.9203,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64845938,
+        "value": 0.64721527,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30320,7 +30325,7 @@
         }
       ],
       "mesh": [],
-      "locations_count": 2,
+      "locations_count": 3,
       "locations": [
         {
           "id": "doi:10.1177/09596836221114291",
@@ -30369,6 +30374,38 @@
           "is_published": true,
           "raw_source_name": "The Holocene",
           "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:livrepository.liverpool.ac.uk:3165945",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://livrepository.liverpool.ac.uk/3165945/1/HOL-22-0048.R1_Proof_hi.pdf",
+          "pdf_url": "https://livrepository.liverpool.ac.uk/3165945/1/HOL-22-0048.R1_Proof_hi.pdf",
+          "source": {
+            "id": "https://openalex.org/S7407050768",
+            "display_name": "University of Liverpool",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I146655781",
+            "host_organization_name": "University of Liverpool",
+            "host_organization_lineage": [
+              "https://openalex.org/I146655781"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "acceptedVersion",
+          "is_accepted": true,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Article"
         },
         {
           "id": "pmh:oai:cris.unibo.it:11585/898310",
@@ -30438,8 +30475,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.46149998903274536,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -30935,7 +30972,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-16T12:05:36.265796",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2022-07-27T00:00:00"
     },
     {
@@ -31957,8 +31994,7 @@
         {
           "id": "https://openalex.org/W7240115224",
           "display_name": "ADIPEC 2024",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -32200,13 +32236,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.0914,
+      "fwci": 4.0831,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93400329,
+        "value": 0.93365247,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -32420,13 +32456,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.9853000044822693,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
           "score": 0.46149998903274536,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -33389,7 +33425,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-11-04T00:00:00"
     },
     {
@@ -36564,8 +36600,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.4399999976158142,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -37554,13 +37590,13 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         },
         {
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -37768,8 +37804,7 @@
         {
           "id": "https://openalex.org/W7240129625",
           "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -37927,13 +37962,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.2169,
+      "fwci": 4.2115,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85877644,
+        "value": 0.85836665,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -39171,7 +39206,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -40462,8 +40497,7 @@
         {
           "id": "https://openalex.org/W4385263167",
           "display_name": "Characterization and Modeling of Carbonates - Mountjoy Symposium 1",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -40725,13 +40759,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7449,
+      "fwci": 0.7504,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65973351,
+        "value": 0.66153846,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -41865,7 +41899,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -42565,8 +42599,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -43451,8 +43485,7 @@
         {
           "id": "https://openalex.org/W7240125322",
           "display_name": "Abu Dhabi International Petroleum Exhibition and Conference 2010",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -44682,7 +44715,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -49794,8 +49827,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -53556,8 +53589,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],

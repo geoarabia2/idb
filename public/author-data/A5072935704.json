@@ -5413,13 +5413,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.5671,
+      "fwci": 5.508,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94341414,
+        "value": 0.94249964,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -23908,8 +23908,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.46149998903274536,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -27892,7 +27892,18 @@
       "sustainable_development_goals": [],
       "study_designs": [],
       "awards": [],
-      "funders": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322323",
+          "display_name": "King Fahd University of Petroleum and Minerals",
+          "ror": "https://ror.org/03yez3163"
+        },
+        {
+          "id": "https://openalex.org/F4320336956",
+          "display_name": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals",
+          "ror": null
+        }
+      ],
       "has_content": {
         "pdf": false,
         "grobid_xml": false
@@ -28665,7 +28676,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7163885047",
       "counts_by_year": [],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2026-06-09T00:00:00"
     },
     {
@@ -30012,14 +30023,14 @@
       "sustainable_development_goals": [
         {
           "score": 0.98580002784729,
-          "id": "https://metadata.un.org/sdg/3",
-          "display_name": "Good health and well-being"
+          "display_name": "Good health and well-being",
+          "id": "https://metadata.un.org/sdg/3"
         }
       ],
       "study_designs": [
         {
-          "id": "https://openalex.org/study-designs/observational-study",
-          "display_name": "Observational Study"
+          "display_name": "Observational Study",
+          "id": "https://openalex.org/study-designs/observational-study"
         }
       ],
       "awards": [],
@@ -32954,8 +32965,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.75,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -35092,8 +35103,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.878000020980835,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],

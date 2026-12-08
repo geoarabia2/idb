@@ -4,7 +4,7 @@
     <title>Integrative Dashboard</title>
     <link>https://digitalgeosciences.github.io/dashboard3.2/</link>
     <description>Recent publications with OpenAlex abstracts and topics.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 02:27:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:05:47 GMT</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>Terrane-scale screening of copper–pathfinder associations in Arabian Shield stream sediments: code and results</title>
@@ -60,6 +60,20 @@
       <category>Petrophysics</category>
       <category>Homogeneous</category>
       <description>Abstract: The criticality of portable analytical tools has gained traction with an increasing trend in mineral exploration projects globally. Handheld instruments have become integral to the rapid and efficient collection of geochemical and petrophysical data from field environments for such mineral exploration workflows. However, reservations regarding the results are exist. Although handheld instruments are faster, cheaper, and denser than laboratory-based techniques, concerns remain regarding their analytical reliability. Herein, we evaluated the concordance between several handheld and laboratory measurements by analyzing eight various homogeneous (pure minerals) and heterogeneous rock samples. The instruments used in our study included portable X-ray fluorescence (pXRF), laboratory-based XRF, and X-ray diffraction, portable permeability instrument TinyPerm 3, and conventional laboratory porosity measurement methods. Several simple statistical tools were used to compare the results. Although handheld tools work well for quick screening and spatial geochemical mapping of major minerals, they are not extremely accurate for minute details, particularly in the case of trace elements. However, these differences between handheld and laboratory results can also arise because of simple and common analytical issues, such as sample preparation, surface roughness, matrix effects, and detection limits. Therefore, the use of a hybrid analytical workflow that combines portable measurements with …&#10;Topics: Mobile device, Mineral exploration, Workflow, Petrophysics, Homogeneous&#10;Year: 2026&#10;Citations: 0</description>
+    </item>
+    <item>
+      <title>Verification materials and resized images for &quot;Improving Foraminifera Identification through Taxonomically Informed Deep Learning&quot;</title>
+      <link>https://doi.org/10.5281/zenodo.24899897</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://openalex.org/W7246202116</guid>
+      <dc:creator>Abduljamiu Olalekan Amao, Asmaa Korin, Farouq Muhammad Aliyu, Khalid A. Al-Ramadan, Michael A. Kaminski, John J. G. Reijmer</dc:creator>
+      <dc:publisher>Zenodo (CERN European Organization for Nuclear Research)</dc:publisher>
+      <category>Computer science</category>
+      <category>Scripting language</category>
+      <category>Python (programming language)</category>
+      <category>Confusion</category>
+      <category>Identification (biology)</category>
+      <description>Abstract: Verification materials and resized images for the article: Amao, A. O., Korin, A., Aliyu, F. M., Al-Ramadan, K., Kaminski, M. A., and Reijmer, J. J. G. (2026). Improving Foraminifera Identification through Taxonomically Informed Deep Learning. Artificial Intelligence in Geosciences, 100298. https://doi.org/10.1016/j.aiig.2026.100298 Manuscript ID: AIIG-D-26-00130. The archive matches commit 2a55bfe of https://github.com/hammao/foram-multiview-verification, plus resized images of the 140 catalogue specimens (1,683 PNG files). It contains the frozen train, validation and test manifests with SHA-256 checksums and the multiplicity-rule provenance; the pre-registered 39-image external cohort and independence check; configuration files for both modelling arms and the soft-mass sweep; per-image and per-specimen predictions; per-species metrics, confusion matrices and noise results; the WoRMS lookup for all 50 taxa; manuscript figures and tables; and scripts that recompute the published scores. From the extracted folder, run: pip install -r requirements.txt &amp;&amp; python verify_claims.py. No GPU, model weights or network access are required. Raw Z-stacks are not included and are available from the corresponding author on request because of their size.&#10;Topics: Computer science, Scripting language, Python (programming language), Confusion, Identification (biology)&#10;Venue: Zenodo (CERN European Organization for Nuclear Research)&#10;Year: 2026&#10;Citations: 0</description>
     </item>
     <item>
       <title>Label-efficient carbonate microfacies classification with explainable self-supervised vision transformers</title>
@@ -1386,20 +1400,6 @@
       <category>Organic matter</category>
       <category>Chemistry</category>
       <description>Abstract: Fluctuations in the abundance of low‐temperature (T) dolomite have occurred throughout geologic time and have been linked to changes in hydrothermal activity, sea level and burial of organic matter suggesting ties to the global biogeochemical cycle of carbon. However, low‐T dolomite remains an enigmatic mineral due to poorly understood controls on its formation. Recent studies have suggested that both biotic and abiotic nucleation surfaces, such as extracellular polymeric substances (EPS) and clays, play an important role in formation. Despite both abiotic and biotic factors having been demonstrated to trigger the formation of low‐T dolomite, comparative studies are lacking. Moreover, the exact mechanisms occurring in the presence of EPS, clays and silica need to be clarified. Thus, this study focused on isolating and characterising EPS from hypersaline sabkhas, a known locale for primary dolomite, as well as clay minerals, and using these materials as reactive surfaces to induce precipitation. Within this study, carbonaceous precipitates formed and were subsequently subjected to high‐resolution analysis including Raman spectroscopy and Near Edge X‐ray Absorption Fine Structure (NEXAFS) to characterise their structure and interaction with specific nucleation sites. The data collected during these experiments has shown that carbonates preferentially nucleate on EPS and most likely on carboxylic functional groups. Additionally, the data show that EPS and clays by themselves may…&#10;Topics: Dolomite, Abiotic component, Clay minerals, Organic matter, Chemistry&#10;Venue: The Depositional Record&#10;Year: 2026&#10;Citations: 0</description>
-    </item>
-    <item>
-      <title>Statistical admissibility and long-wavelength structural convergence determine representative support in granular materials</title>
-      <link>https://doi.org/10.48550/arxiv.2606.01248</link>
-      <pubDate>Sun, 31 May 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">https://openalex.org/W7163184808</guid>
-      <dc:creator>Christian Tantardini, Fernando Alonso-Marroquín, Abdullah Alqubalee, Eduardo Garzanti</dc:creator>
-      <dc:publisher>arXiv</dc:publisher>
-      <category>Homogenization (climate)</category>
-      <category>Sizing</category>
-      <category>Pixel</category>
-      <category>Residual</category>
-      <category>Workflow</category>
-      <description>Abstract: Representative elementary areas and volumes provide the scale bridge between resolved granular microstructure and continuum-scale material properties, yet they are still commonly selected from the apparent stabilization of a single scalar observable. Such plateaus can be false indicators of representativeness when statistically incompatible regions are averaged together or when long-wavelength structural correlations remain unresolved. We introduce a general representative-support framework for granular materials based on three sequential requirements: statistical admissibility of the sampled domain, persistent convergence of the apparent field mean and the low-wavenumber covariance spectrum, and validation against independent effective properties. The concept is tested on seven large-area backscattered-electron images of Arabian dune sands and mineral-resolved QEMSCAN maps. The structure-only criterion identifies a representative elementary area of $1536$ pixels, corresponding to approximately $2.01~\mathrm{mm}$. Without property-specific fitting or recalibration, the same physical scale transferred to the QEMSCAN grid $(\approx 2.04~\mathrm{mm})$ coincides with the onset of weak size dependence in apparent thermal conductivity, elastic stiffness, and directional Young&apos;s moduli. Thus, the representative scale inferred from long-wavelength granular organization independently predicts the convergence of distinct constitutive responses. The results show that representative supp…&#10;Topics: Homogenization (climate), Sizing, Pixel, Residual, Workflow&#10;Venue: arXiv&#10;Year: 2026&#10;Citations: 0</description>
     </item>
   </channel>
 </rss>

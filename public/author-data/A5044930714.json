@@ -5557,9 +5557,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.617900013923645,
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.617900013923645
         }
       ],
       "study_designs": [],
@@ -13470,9 +13470,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -14073,8 +14073,7 @@
         {
           "id": "https://openalex.org/W3003836963",
           "display_name": "Siliciclastic Reservoirs of the Arabian Plate",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -14323,13 +14322,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0981,
+      "fwci": 2.1031,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8411819,
+        "value": 0.84084637,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15175,7 +15174,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2019-12-13T00:00:00"
     },
     {
@@ -25976,6 +25975,592 @@
       "created_date": "2024-12-27T00:00:00"
     },
     {
+      "id": "https://openalex.org/W2555293197",
+      "doi": "https://doi.org/10.1007/978-3-319-44726-1_8",
+      "title": "Tectonic Style and Structural Features of Alpine-Himalayan Orogeny in Central Arabia",
+      "display_name": "Tectonic Style and Structural Features of Alpine-Himalayan Orogeny in Central Arabia",
+      "alternate_titles": [],
+      "publication_year": 2016,
+      "publication_date": "2016-11-24",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W2555293197",
+        "doi": "https://doi.org/10.1007/978-3-319-44726-1_8",
+        "mag": "2555293197"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1007/978-3-319-44726-1_8",
+        "doi": "https://doi.org/10.1007/978-3-319-44726-1_8",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/978-3-319-44726-1_8",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210227495",
+          "display_name": "Frontiers in earth sciences",
+          "issn_l": "1863-4621",
+          "issn": [
+            "1863-4621",
+            "1863-463X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319965",
+          "host_organization_name": "Springer Nature",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Nature"
+          ],
+          "type": "book series"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Frontiers in Earth Sciences",
+        "raw_type": "book-chapter"
+      },
+      "parent_works": [
+        {
+          "id": "https://openalex.org/W2554230596",
+          "display_name": "Lithosphere Dynamics and Sedimentary Basins of the Arabian Plate and Surrounding Areas",
+          "link_type": "subwork"
+        }
+      ],
+      "lineage": [
+        "https://openalex.org/W2555293197",
+        "https://openalex.org/W2554230596"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "book-chapter",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5049961167",
+            "display_name": "Abdullah Omar M. Bamousa",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6107-4503",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6107-4503"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I23075662",
+              "display_name": "Taibah University",
+              "ror": "https://ror.org/01xv1nn60",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I23075662"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Abdullah O. Bamousa",
+          "raw_affiliation_strings": [
+            "Geology Department, Taibah University, Madinah, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geology Department, Taibah University, Madinah, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I23075662"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5044930714",
+            "display_name": "Abdullah M. Memesh",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8551-3240",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8551-3240"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdullah M. Memesh",
+          "raw_affiliation_strings": [
+            "Saudi Geological Survey, Jeddah, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Saudi Geological Survey, Jeddah, Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5006640587",
+            "display_name": "Saleh M. Dini",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Saleh M. Dini",
+          "raw_affiliation_strings": [
+            "Saudi Geological Survey, Jeddah, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Saudi Geological Survey, Jeddah, Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5071471457",
+            "display_name": "Ali A. Al-Zahrani",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ali A. Al-Zahrani",
+          "raw_affiliation_strings": [
+            "Saudi Geological Survey, Jeddah, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Saudi Geological Survey, Jeddah, Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5049961167"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I23075662"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 1.3386,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 6,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.77044335,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 76,
+        "max": 78
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "173",
+        "last_page": "185"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T13177",
+        "display_name": "Geological and Geophysical Studies",
+        "score": 0.8974999785423279,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1907",
+          "display_name": "Geology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T13177",
+          "display_name": "Geological and Geophysical Studies",
+          "score": 0.8974999785423279,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0.06750000268220901,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13205",
+          "display_name": "Geological and Geophysical Studies Worldwide",
+          "score": 0.01769999973475933,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/alpine-himalayan-orogeny",
+          "display_name": "Alpine-Himalayan orogeny",
+          "score": 0.9599999785423279
+        },
+        {
+          "id": "https://openalex.org/keywords/tectonic-style",
+          "display_name": "tectonic style",
+          "score": 0.7739999890327454
+        },
+        {
+          "id": "https://openalex.org/keywords/structural-geology",
+          "display_name": "structural geology",
+          "score": 0.7860000133514404
+        },
+        {
+          "id": "https://openalex.org/keywords/detachment-folding",
+          "display_name": "detachment folding",
+          "score": 0.6010000109672546
+        },
+        {
+          "id": "https://openalex.org/keywords/decollement",
+          "display_name": "décollement",
+          "score": 0.7730000019073486
+        },
+        {
+          "id": "https://openalex.org/keywords/en-echelon-faults",
+          "display_name": "en echelon faults",
+          "score": 0.6579999923706055
+        },
+        {
+          "id": "https://openalex.org/keywords/central-saudi-arabia",
+          "display_name": "central Saudi Arabia",
+          "score": 0.6269999742507935
+        },
+        {
+          "id": "https://openalex.org/keywords/strike-slip-faulting",
+          "display_name": "strike-slip faulting",
+          "score": 0.531000018119812
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.9160244464874268
+        },
+        {
+          "id": "https://openalex.org/C116637073",
+          "wikidata": "https://www.wikidata.org/wiki/Q190147",
+          "display_name": "Anticline",
+          "level": 3,
+          "score": 0.668830156326294
+        },
+        {
+          "id": "https://openalex.org/C2777241186",
+          "wikidata": "https://www.wikidata.org/wiki/Q184554",
+          "display_name": "Orogeny",
+          "level": 3,
+          "score": 0.6439601182937622
+        },
+        {
+          "id": "https://openalex.org/C77928131",
+          "wikidata": "https://www.wikidata.org/wiki/Q193343",
+          "display_name": "Tectonics",
+          "level": 2,
+          "score": 0.6284468173980713
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.6032440662384033
+        },
+        {
+          "id": "https://openalex.org/C92596616",
+          "wikidata": "https://www.wikidata.org/wiki/Q1826413",
+          "display_name": "Lineament",
+          "level": 3,
+          "score": 0.602128267288208
+        },
+        {
+          "id": "https://openalex.org/C50047906",
+          "wikidata": "https://www.wikidata.org/wiki/Q2497260",
+          "display_name": "Sinistral and dextral",
+          "level": 3,
+          "score": 0.5617119073867798
+        },
+        {
+          "id": "https://openalex.org/C204330871",
+          "wikidata": "https://www.wikidata.org/wiki/Q55810",
+          "display_name": "Paleogene",
+          "level": 3,
+          "score": 0.5498332381248474
+        },
+        {
+          "id": "https://openalex.org/C1893757",
+          "wikidata": "https://www.wikidata.org/wiki/Q3653001",
+          "display_name": "Inversion (geology)",
+          "level": 3,
+          "score": 0.5122141242027283
+        },
+        {
+          "id": "https://openalex.org/C175551986",
+          "wikidata": "https://www.wikidata.org/wiki/Q47089",
+          "display_name": "Fault (geology)",
+          "level": 2,
+          "score": 0.4923347234725952
+        },
+        {
+          "id": "https://openalex.org/C128074901",
+          "wikidata": "https://www.wikidata.org/wiki/Q7835340",
+          "display_name": "Transpression",
+          "level": 4,
+          "score": 0.4885355234146118
+        },
+        {
+          "id": "https://openalex.org/C169162353",
+          "wikidata": "https://www.wikidata.org/wiki/Q108696248",
+          "display_name": "Strike-slip tectonics",
+          "level": 3,
+          "score": 0.47437363862991333
+        },
+        {
+          "id": "https://openalex.org/C25980409",
+          "wikidata": "https://www.wikidata.org/wiki/Q992062",
+          "display_name": "Fault block",
+          "level": 3,
+          "score": 0.4480939507484436
+        },
+        {
+          "id": "https://openalex.org/C93033518",
+          "wikidata": "https://www.wikidata.org/wiki/Q104162",
+          "display_name": "Proterozoic",
+          "level": 3,
+          "score": 0.43156546354293823
+        },
+        {
+          "id": "https://openalex.org/C165205528",
+          "wikidata": "https://www.wikidata.org/wiki/Q83371",
+          "display_name": "Seismology",
+          "level": 1,
+          "score": 0.4144916832447052
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.2184337079524994
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1007/978-3-319-44726-1_8",
+          "doi": "https://doi.org/10.1007/978-3-319-44726-1_8",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/978-3-319-44726-1_8",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4210227495",
+            "display_name": "Frontiers in earth sciences",
+            "issn_l": "1863-4621",
+            "issn": [
+              "1863-4621",
+              "1863-463X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "norway-1"
+            ],
+            "host_organization": "https://openalex.org/P4310319965",
+            "host_organization_name": "Springer Nature",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature"
+            ],
+            "type": "book series"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Frontiers in Earth Sciences",
+          "raw_type": "book-chapter"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 30,
+      "referenced_works": [
+        "https://openalex.org/W70760235",
+        "https://openalex.org/W195523536",
+        "https://openalex.org/W203584942",
+        "https://openalex.org/W578079095",
+        "https://openalex.org/W645888509",
+        "https://openalex.org/W647003414",
+        "https://openalex.org/W1559105148",
+        "https://openalex.org/W1850068143",
+        "https://openalex.org/W1962219763",
+        "https://openalex.org/W1964170439",
+        "https://openalex.org/W1964246278",
+        "https://openalex.org/W1968318197",
+        "https://openalex.org/W1978776740",
+        "https://openalex.org/W1983690325",
+        "https://openalex.org/W2022549667",
+        "https://openalex.org/W2026871562",
+        "https://openalex.org/W2031046261",
+        "https://openalex.org/W2052890387",
+        "https://openalex.org/W2100982634",
+        "https://openalex.org/W2112118040",
+        "https://openalex.org/W2133935355",
+        "https://openalex.org/W2142483383",
+        "https://openalex.org/W2152371718",
+        "https://openalex.org/W2160801161",
+        "https://openalex.org/W2166039370",
+        "https://openalex.org/W2282472653",
+        "https://openalex.org/W2342151210",
+        "https://openalex.org/W2939888277",
+        "https://openalex.org/W2974864307",
+        "https://openalex.org/W3043027909"
+      ],
+      "related_works": [
+        "https://openalex.org/W2160801161",
+        "https://openalex.org/W3043027909",
+        "https://openalex.org/W7169676979",
+        "https://openalex.org/W2894506717",
+        "https://openalex.org/W1962219763",
+        "https://openalex.org/W2073890001",
+        "https://openalex.org/W2902375163",
+        "https://openalex.org/W1964170439",
+        "https://openalex.org/W2078582273"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2555293197",
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        }
+      ],
+      "updated_date": "2026-12-07T08:38:52.554165",
+      "created_date": "2016-11-30T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W4415609376",
       "doi": "https://doi.org/10.14241/asgp.2025.10",
       "title": "A systematic review of Paleogene agglutinated foraminifera with internal structures (subfamily Pavonitininae) from the Eocene of northwestern Saudi Arabia",
@@ -26382,7 +26967,7 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1258,
+      "fwci": 0.1242,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 1,
@@ -26394,7 +26979,7 @@
       },
       "cited_by_percentile_year": {
         "min": 69,
-        "max": 79
+        "max": 78
       },
       "biblio": {
         "volume": null,
@@ -27352,593 +27937,6 @@
       ],
       "updated_date": "2026-11-21T10:27:49.728292",
       "created_date": "2025-10-28T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2555293197",
-      "doi": "https://doi.org/10.1007/978-3-319-44726-1_8",
-      "title": "Tectonic Style and Structural Features of Alpine-Himalayan Orogeny in Central Arabia",
-      "display_name": "Tectonic Style and Structural Features of Alpine-Himalayan Orogeny in Central Arabia",
-      "alternate_titles": [],
-      "publication_year": 2016,
-      "publication_date": "2016-11-24",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W2555293197",
-        "doi": "https://doi.org/10.1007/978-3-319-44726-1_8",
-        "mag": "2555293197"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1007/978-3-319-44726-1_8",
-        "doi": "https://doi.org/10.1007/978-3-319-44726-1_8",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1007/978-3-319-44726-1_8",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4210227495",
-          "display_name": "Frontiers in earth sciences",
-          "issn_l": "1863-4621",
-          "issn": [
-            "1863-4621",
-            "1863-463X"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "norway-1"
-          ],
-          "host_organization": "https://openalex.org/P4310319965",
-          "host_organization_name": "Springer Nature",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Springer Nature"
-          ],
-          "type": "book series"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Frontiers in Earth Sciences",
-        "raw_type": "book-chapter"
-      },
-      "parent_works": [
-        {
-          "id": "https://openalex.org/W2554230596",
-          "display_name": "Lithosphere Dynamics and Sedimentary Basins of the Arabian Plate and Surrounding Areas",
-          "relationship": "volume",
-          "link_type": "volume"
-        }
-      ],
-      "lineage": [
-        "https://openalex.org/W2555293197",
-        "https://openalex.org/W2554230596"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "book-chapter",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5049961167",
-            "display_name": "Abdullah Omar M. Bamousa",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6107-4503",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6107-4503"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I23075662",
-              "display_name": "Taibah University",
-              "ror": "https://ror.org/01xv1nn60",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I23075662"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Abdullah O. Bamousa",
-          "raw_affiliation_strings": [
-            "Geology Department, Taibah University, Madinah, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geology Department, Taibah University, Madinah, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I23075662"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5044930714",
-            "display_name": "Abdullah M. Memesh",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-8551-3240",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-8551-3240"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdullah M. Memesh",
-          "raw_affiliation_strings": [
-            "Saudi Geological Survey, Jeddah, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Saudi Geological Survey, Jeddah, Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5006640587",
-            "display_name": "Saleh M. Dini",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Saleh M. Dini",
-          "raw_affiliation_strings": [
-            "Saudi Geological Survey, Jeddah, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Saudi Geological Survey, Jeddah, Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5071471457",
-            "display_name": "Ali A. Al-Zahrani",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Ali A. Al-Zahrani",
-          "raw_affiliation_strings": [
-            "Saudi Geological Survey, Jeddah, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Saudi Geological Survey, Jeddah, Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5049961167"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I23075662"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 1.3408,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 6,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.77218935,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 77,
-        "max": 78
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": "173",
-        "last_page": "185"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T13177",
-        "display_name": "Geological and Geophysical Studies",
-        "score": 0.8974999785423279,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1907",
-          "display_name": "Geology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T13177",
-          "display_name": "Geological and Geophysical Studies",
-          "score": 0.8974999785423279,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0.06750000268220901,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13205",
-          "display_name": "Geological and Geophysical Studies Worldwide",
-          "score": 0.01769999973475933,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/alpine-himalayan-orogeny",
-          "display_name": "Alpine-Himalayan orogeny",
-          "score": 0.9599999785423279
-        },
-        {
-          "id": "https://openalex.org/keywords/tectonic-style",
-          "display_name": "tectonic style",
-          "score": 0.7739999890327454
-        },
-        {
-          "id": "https://openalex.org/keywords/structural-geology",
-          "display_name": "structural geology",
-          "score": 0.7860000133514404
-        },
-        {
-          "id": "https://openalex.org/keywords/detachment-folding",
-          "display_name": "detachment folding",
-          "score": 0.6010000109672546
-        },
-        {
-          "id": "https://openalex.org/keywords/decollement",
-          "display_name": "décollement",
-          "score": 0.7730000019073486
-        },
-        {
-          "id": "https://openalex.org/keywords/en-echelon-faults",
-          "display_name": "en echelon faults",
-          "score": 0.6579999923706055
-        },
-        {
-          "id": "https://openalex.org/keywords/central-saudi-arabia",
-          "display_name": "central Saudi Arabia",
-          "score": 0.6269999742507935
-        },
-        {
-          "id": "https://openalex.org/keywords/strike-slip-faulting",
-          "display_name": "strike-slip faulting",
-          "score": 0.531000018119812
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.9160244464874268
-        },
-        {
-          "id": "https://openalex.org/C116637073",
-          "wikidata": "https://www.wikidata.org/wiki/Q190147",
-          "display_name": "Anticline",
-          "level": 3,
-          "score": 0.668830156326294
-        },
-        {
-          "id": "https://openalex.org/C2777241186",
-          "wikidata": "https://www.wikidata.org/wiki/Q184554",
-          "display_name": "Orogeny",
-          "level": 3,
-          "score": 0.6439601182937622
-        },
-        {
-          "id": "https://openalex.org/C77928131",
-          "wikidata": "https://www.wikidata.org/wiki/Q193343",
-          "display_name": "Tectonics",
-          "level": 2,
-          "score": 0.6284468173980713
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.6032440662384033
-        },
-        {
-          "id": "https://openalex.org/C92596616",
-          "wikidata": "https://www.wikidata.org/wiki/Q1826413",
-          "display_name": "Lineament",
-          "level": 3,
-          "score": 0.602128267288208
-        },
-        {
-          "id": "https://openalex.org/C50047906",
-          "wikidata": "https://www.wikidata.org/wiki/Q2497260",
-          "display_name": "Sinistral and dextral",
-          "level": 3,
-          "score": 0.5617119073867798
-        },
-        {
-          "id": "https://openalex.org/C204330871",
-          "wikidata": "https://www.wikidata.org/wiki/Q55810",
-          "display_name": "Paleogene",
-          "level": 3,
-          "score": 0.5498332381248474
-        },
-        {
-          "id": "https://openalex.org/C1893757",
-          "wikidata": "https://www.wikidata.org/wiki/Q3653001",
-          "display_name": "Inversion (geology)",
-          "level": 3,
-          "score": 0.5122141242027283
-        },
-        {
-          "id": "https://openalex.org/C175551986",
-          "wikidata": "https://www.wikidata.org/wiki/Q47089",
-          "display_name": "Fault (geology)",
-          "level": 2,
-          "score": 0.4923347234725952
-        },
-        {
-          "id": "https://openalex.org/C128074901",
-          "wikidata": "https://www.wikidata.org/wiki/Q7835340",
-          "display_name": "Transpression",
-          "level": 4,
-          "score": 0.4885355234146118
-        },
-        {
-          "id": "https://openalex.org/C169162353",
-          "wikidata": "https://www.wikidata.org/wiki/Q108696248",
-          "display_name": "Strike-slip tectonics",
-          "level": 3,
-          "score": 0.47437363862991333
-        },
-        {
-          "id": "https://openalex.org/C25980409",
-          "wikidata": "https://www.wikidata.org/wiki/Q992062",
-          "display_name": "Fault block",
-          "level": 3,
-          "score": 0.4480939507484436
-        },
-        {
-          "id": "https://openalex.org/C93033518",
-          "wikidata": "https://www.wikidata.org/wiki/Q104162",
-          "display_name": "Proterozoic",
-          "level": 3,
-          "score": 0.43156546354293823
-        },
-        {
-          "id": "https://openalex.org/C165205528",
-          "wikidata": "https://www.wikidata.org/wiki/Q83371",
-          "display_name": "Seismology",
-          "level": 1,
-          "score": 0.4144916832447052
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.2184337079524994
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1007/978-3-319-44726-1_8",
-          "doi": "https://doi.org/10.1007/978-3-319-44726-1_8",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1007/978-3-319-44726-1_8",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4210227495",
-            "display_name": "Frontiers in earth sciences",
-            "issn_l": "1863-4621",
-            "issn": [
-              "1863-4621",
-              "1863-463X"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "norway-1"
-            ],
-            "host_organization": "https://openalex.org/P4310319965",
-            "host_organization_name": "Springer Nature",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310319965"
-            ],
-            "host_organization_lineage_names": [
-              "Springer Nature"
-            ],
-            "type": "book series"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Frontiers in Earth Sciences",
-          "raw_type": "book-chapter"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 30,
-      "referenced_works": [
-        "https://openalex.org/W70760235",
-        "https://openalex.org/W195523536",
-        "https://openalex.org/W203584942",
-        "https://openalex.org/W578079095",
-        "https://openalex.org/W645888509",
-        "https://openalex.org/W647003414",
-        "https://openalex.org/W1559105148",
-        "https://openalex.org/W1850068143",
-        "https://openalex.org/W1962219763",
-        "https://openalex.org/W1964170439",
-        "https://openalex.org/W1964246278",
-        "https://openalex.org/W1968318197",
-        "https://openalex.org/W1978776740",
-        "https://openalex.org/W1983690325",
-        "https://openalex.org/W2022549667",
-        "https://openalex.org/W2026871562",
-        "https://openalex.org/W2031046261",
-        "https://openalex.org/W2052890387",
-        "https://openalex.org/W2100982634",
-        "https://openalex.org/W2112118040",
-        "https://openalex.org/W2133935355",
-        "https://openalex.org/W2142483383",
-        "https://openalex.org/W2152371718",
-        "https://openalex.org/W2160801161",
-        "https://openalex.org/W2166039370",
-        "https://openalex.org/W2282472653",
-        "https://openalex.org/W2342151210",
-        "https://openalex.org/W2939888277",
-        "https://openalex.org/W2974864307",
-        "https://openalex.org/W3043027909"
-      ],
-      "related_works": [
-        "https://openalex.org/W2160801161",
-        "https://openalex.org/W3043027909",
-        "https://openalex.org/W7169676979",
-        "https://openalex.org/W2894506717",
-        "https://openalex.org/W1962219763",
-        "https://openalex.org/W2073890001",
-        "https://openalex.org/W2902375163",
-        "https://openalex.org/W1964170439",
-        "https://openalex.org/W2078582273"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2555293197",
-      "counts_by_year": [
-        {
-          "year": 2024,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 2
-        }
-      ],
-      "updated_date": "2026-11-28T09:27:14.034486",
-      "created_date": "2016-11-30T00:00:00"
     },
     {
       "id": "https://openalex.org/W4385358246",
@@ -31494,8 +31492,7 @@
         {
           "id": "https://openalex.org/W7239028782",
           "display_name": "GEO 2010",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -31662,13 +31659,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.5311,
+      "fwci": 5.5535,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92281595,
+        "value": 0.9237934,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -32015,9 +32012,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.4399999976158142,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
@@ -32346,7 +32343,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2020-05-13T00:00:00"
     },
     {

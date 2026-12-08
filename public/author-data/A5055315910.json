@@ -8996,13 +8996,13 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 1
+          "score": 1,
+          "display_name": "Life below water"
         },
         {
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.685699999332428
+          "score": 0.685699999332428,
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -9614,8 +9614,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "score": 0.5769000053405762,
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -11341,8 +11341,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 0.7560999989509583
+          "score": 0.7560999989509583,
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -13025,8 +13025,7 @@
         {
           "id": "https://openalex.org/W2172067920",
           "display_name": "Recent Developments in Applied Biostratigraphy",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -13949,7 +13948,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2019-10-25T00:00:00"
     },
     {
@@ -14427,8 +14426,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "score": 0.5769000053405762,
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -14946,8 +14945,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "score": 0.5769000053405762,
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -16054,8 +16053,7 @@
         {
           "id": "https://openalex.org/W4392894987",
           "display_name": "Rifting and Sediments in the Red Sea and Arabian Gulf Regions",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -16124,13 +16122,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.1576,
+      "fwci": 3.1683,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87884615,
+        "value": 0.88022814,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16935,7 +16933,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-16T12:05:36.265796",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-03-18T00:00:00"
     },
     {
@@ -16991,8 +16989,7 @@
         {
           "id": "https://openalex.org/W7239025179",
           "display_name": "GEO 2008",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -17943,7 +17940,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2020-05-13T00:00:00"
     },
     {
@@ -17999,8 +17996,7 @@
         {
           "id": "https://openalex.org/W2172620601",
           "display_name": "Landmarks in Foraminiferal Micropalaeontology: History and Development",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -18118,13 +18114,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.7154,
+      "fwci": 2.7313,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89166667,
+        "value": 0.89326765,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18923,7 +18919,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2017-10-20T00:00:00"
     },
     {
@@ -19314,8 +19310,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "score": 0.5769000053405762,
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -21291,8 +21287,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 1
+          "score": 1,
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -22227,8 +22223,7 @@
         {
           "id": "https://openalex.org/W7239028782",
           "display_name": "GEO 2010",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -23128,7 +23123,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3021857390",
       "counts_by_year": [],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2020-05-13T00:00:00"
     },
     {
@@ -23184,8 +23179,7 @@
         {
           "id": "https://openalex.org/W7239028782",
           "display_name": "GEO 2010",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -24066,7 +24060,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3022293227",
       "counts_by_year": [],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2020-05-13T00:00:00"
     },
     {
@@ -24122,8 +24116,7 @@
         {
           "id": "https://openalex.org/W7239028782",
           "display_name": "GEO 2010",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -25052,7 +25045,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3023468867",
       "counts_by_year": [],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2020-05-13T00:00:00"
     },
     {

@@ -22,7 +22,7 @@
     ],
     "full_name": "Johnson, Peter Roland Andrew",
     "works_count": 64,
-    "cited_by_count": 6177,
+    "cited_by_count": 6179,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 31,
@@ -253,7 +253,7 @@
       {
         "id": "https://openalex.org/T13205",
         "display_name": "Geological and Geophysical Studies Worldwide",
-        "value": 0.0000718,
+        "value": 0.0000717,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -270,7 +270,7 @@
       {
         "id": "https://openalex.org/T10001",
         "display_name": "Geological and Geochemical Analysis",
-        "value": 0.000066,
+        "value": 0.0000675,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -287,7 +287,7 @@
       {
         "id": "https://openalex.org/T13177",
         "display_name": "Geological and Geophysical Studies",
-        "value": 0.0000515,
+        "value": 0.0000523,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -304,7 +304,7 @@
       {
         "id": "https://openalex.org/T12157",
         "display_name": "Geochemistry and Geologic Mapping",
-        "value": 0.0000463,
+        "value": 0.0000464,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -321,7 +321,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000415,
+        "value": 0.0000424,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -523,7 +523,7 @@
         "year": 2018,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 331
+        "cited_by_count": 332
       },
       {
         "year": 2019,
@@ -541,7 +541,7 @@
         "year": 2021,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 643
+        "cited_by_count": 644
       },
       {
         "year": 2022,
@@ -590,7 +590,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5103098706",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5103098706",
-    "updated_date": "2026-12-06T13:59:19",
+    "updated_date": "2026-12-07T09:39:41",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -10062,13 +10062,13 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 0.5475,
+      "fwci": 0.5462,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 163,
+      "cited_by_count": 165,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61474435,
+        "value": 0.61379609,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10476,7 +10476,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 10
+          "cited_by_count": 11
         },
         {
           "year": 2020,
@@ -10488,7 +10488,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 14
+          "cited_by_count": 15
         },
         {
           "year": 2017,
@@ -10515,7 +10515,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -15283,8 +15283,7 @@
         {
           "id": "https://openalex.org/W4246573538",
           "display_name": "Geological Setting, Palaeoenvironment and Archaeology of the Red Sea",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -15410,13 +15409,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 10.0127,
+      "fwci": 10.1937,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 97,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98607889,
+        "value": 0.98691301,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -15907,7 +15906,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2018-12-11T00:00:00"
     },
     {
@@ -17918,13 +17917,13 @@
         "currency": "USD",
         "value_usd": 5120
       },
-      "fwci": 5.5856,
+      "fwci": 5.508,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94359801,
+        "value": 0.94249964,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -21756,8 +21755,7 @@
         {
           "id": "https://openalex.org/W4233909369",
           "display_name": "The Geology of the Arabian-Nubian Shield",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -21816,13 +21814,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.0547,
+      "fwci": 4.9979,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 47,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96057348,
+        "value": 0.95828367,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -22390,7 +22388,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2021-10-11T00:00:00"
     },
     {
@@ -27706,8 +27704,7 @@
         {
           "id": "https://openalex.org/W651888335",
           "display_name": "Terrane Accretion and Orogenic Belts",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -27818,7 +27815,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.0135,
+      "fwci": 3.9865,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 45,
@@ -28146,7 +28143,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {

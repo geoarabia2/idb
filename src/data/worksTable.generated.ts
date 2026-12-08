@@ -325,7 +325,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "SPE Middle East Oil and Gas Show and Conference",
     "citations": 7,
-    "fwci": 11.3182,
+    "fwci": 11.4322,
     "topics": [
       "Geochemistry and Geologic Mapping",
       "Geochemistry and Elemental Analysis",
@@ -575,7 +575,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "American Association of Petroleum Geologists eBooks",
     "citations": 5,
-    "fwci": 1.3987,
+    "fwci": 1.4021,
     "topics": [
       "Geological formations and processes",
       "Geological Studies and Exploration",
@@ -1327,7 +1327,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "International Petroleum Technology Conference",
     "citations": 3,
-    "fwci": 1.73,
+    "fwci": 1.7306,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Seismic Imaging and Inversion Techniques",
@@ -1463,7 +1463,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "SPE Middle East Oil and Gas Show and Conference",
     "citations": 2,
-    "fwci": 2.0048,
+    "fwci": 2.0036,
     "topics": [
       "Geological formations and processes",
       "Hydrology and Sediment Transport Processes",
@@ -2057,7 +2057,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Estudios Geológicos",
     "citations": 3,
-    "fwci": 0.4509,
+    "fwci": 0.446,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Paleontology and Evolutionary Biology",
@@ -2141,7 +2141,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Arabian Journal of Geosciences",
     "citations": 1,
-    "fwci": 0.4179,
+    "fwci": 0.4135,
     "topics": [
       "Metallurgy and Cultural Artifacts",
       "Archaeology and ancient environmental studies",
@@ -2674,7 +2674,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Precambrian Research",
     "citations": 2,
-    "fwci": 0.8328,
+    "fwci": 0.8245,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -3086,8 +3086,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2006-07-01",
     "year": 2006,
     "venue": "GeoArabia",
-    "citations": 138,
-    "fwci": 4.281,
+    "citations": 139,
+    "fwci": 4.2761,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",
@@ -3143,8 +3143,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2003-10-01",
     "year": 2003,
     "venue": "AAPG Bulletin",
-    "citations": 121,
-    "fwci": 2.0154,
+    "citations": 123,
+    "fwci": 2.0059,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Studies and Exploration",
@@ -3307,7 +3307,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 1993,
     "venue": "American Association of Petroleum Geologists eBooks",
     "citations": 87,
-    "fwci": 0.7559,
+    "fwci": 0.7527,
     "topics": [
       "Geological formations and processes",
       "Geological Studies and Exploration",
@@ -3365,8 +3365,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2020-01-01",
     "year": 2020,
     "venue": "World water resources",
-    "citations": 55,
-    "fwci": 6.2952,
+    "citations": 56,
+    "fwci": 6.3222,
     "topics": [
       "Water resources management and optimization",
       "Environmental Science and Water Management",
@@ -3657,7 +3657,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2000,
     "venue": "SEPM (Society for Sedimentary Geology) eBooks",
     "citations": 69,
-    "fwci": 1.7852,
+    "fwci": 1.7872,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -3773,8 +3773,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1994-09-01",
     "year": 1994,
     "venue": "Carbonates and Evaporites",
-    "citations": 56,
-    "fwci": 0.6106,
+    "citations": 57,
+    "fwci": 0.6103,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Studies and Exploration",
@@ -3857,8 +3857,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1994-09-01",
     "year": 1994,
     "venue": "Sedimentary Geology",
-    "citations": 49,
-    "fwci": 1.2207,
+    "citations": 50,
+    "fwci": 1.2206,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -3916,7 +3916,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2003,
     "venue": "Developments in water science",
     "citations": 50,
-    "fwci": 0.3991,
+    "fwci": 0.4018,
     "topics": [
       "Groundwater and Isotope Geochemistry",
       "Karst Systems and Hydrogeology",
@@ -4033,7 +4033,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 27,
-    "fwci": 3.2994,
+    "fwci": 3.3094,
     "topics": [
       "Water resources management and optimization",
       "Environmental Science and Water Management",
@@ -4214,7 +4214,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2000,
     "venue": "SEPM (Society for Sedimentary Geology) eBooks",
     "citations": 36,
-    "fwci": 1.7852,
+    "fwci": 1.7872,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Studies and Exploration",
@@ -4361,7 +4361,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "Tasks for vegetation science",
     "citations": 23,
-    "fwci": 4.1961,
+    "fwci": 4.2062,
     "topics": [
       "Geological formations and processes",
       "Coastal and Marine Dynamics",
@@ -4567,7 +4567,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2010,
     "venue": "Wiley eBooks",
     "citations": 18,
-    "fwci": 2.247,
+    "fwci": 2.2572,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",
@@ -4628,7 +4628,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2000,
     "venue": "SEPM (Society for Sedimentary Geology) eBooks",
     "citations": 23,
-    "fwci": 1.7852,
+    "fwci": 1.7872,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -4688,7 +4688,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2000,
     "venue": "SEPM (Society for Sedimentary Geology) eBooks",
     "citations": 23,
-    "fwci": 0.8926,
+    "fwci": 0.8936,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Studies and Exploration",
@@ -4992,7 +4992,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 12,
-    "fwci": 2.0621,
+    "fwci": 2.0684,
     "topics": [
       "Water resources management and optimization",
       "Water Resources and Sustainability",
@@ -5023,7 +5023,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2016,
     "venue": "",
     "citations": 11,
-    "fwci": 2.0112,
+    "fwci": 2.0079,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Studies and Exploration",
@@ -5113,7 +5113,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 11,
-    "fwci": 2.0621,
+    "fwci": 2.0684,
     "topics": [
       "Membrane Separation Technologies",
       "Wastewater Treatment and Reuse",
@@ -5172,7 +5172,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 10,
-    "fwci": 24.7394,
+    "fwci": 24.6712,
     "topics": [
       "Water management and technologies",
       "Archaeology and Natural History",
@@ -5210,6 +5210,31 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "United Arab Emirates University"
     ]
+  },
+  {
+    "workId": "https://openalex.org/W626713448",
+    "doi": "",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5010401681",
+    "allAuthorOpenAlexIds": [
+      "A5010401681"
+    ],
+    "firstAuthorLastName": "Alsharhan",
+    "allAuthors": [
+      "Abdulrahman S. Alsharhan"
+    ],
+    "title": "Quaternary deserts and climatic change : proceedings of the International Conference on Quaternary Deserts and Climatic Changes/Al Ain/United Arab Emirates/9-11 December 1995",
+    "publicationDate": "1998-01-01",
+    "year": 1998,
+    "venue": "A.A. Balkema eBooks",
+    "citations": 14,
+    "fwci": 1.44,
+    "topics": [
+      "Geology and Paleoclimatology Research",
+      "Aeolian processes and effects",
+      "Geological formations and processes"
+    ],
+    "institutions": []
   },
   {
     "workId": "https://openalex.org/W2973807447",
@@ -5259,7 +5284,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 9,
-    "fwci": 2.6787,
+    "fwci": 2.6904,
     "topics": [
       "Wastewater Treatment and Reuse",
       "Urban Stormwater Management Solutions",
@@ -5268,31 +5293,6 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "University of Science and Technology of Fujairah"
     ]
-  },
-  {
-    "workId": "https://openalex.org/W626713448",
-    "doi": "",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5010401681",
-    "allAuthorOpenAlexIds": [
-      "A5010401681"
-    ],
-    "firstAuthorLastName": "Alsharhan",
-    "allAuthors": [
-      "Abdulrahman S. Alsharhan"
-    ],
-    "title": "Quaternary deserts and climatic change : proceedings of the International Conference on Quaternary Deserts and Climatic Changes/Al Ain/United Arab Emirates/9-11 December 1995",
-    "publicationDate": "1998-01-01",
-    "year": 1998,
-    "venue": "A.A. Balkema eBooks",
-    "citations": 13,
-    "fwci": 1.44,
-    "topics": [
-      "Geology and Paleoclimatology Research",
-      "Aeolian processes and effects",
-      "Geological formations and processes"
-    ],
-    "institutions": []
   },
   {
     "workId": "https://openalex.org/W2264285213",
@@ -5317,7 +5317,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2000,
     "venue": "SEPM (Society for Sedimentary Geology) eBooks",
     "citations": 12,
-    "fwci": 1.0507,
+    "fwci": 1.0588,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -5355,35 +5355,6 @@ export const worksTable: WorkTableRecord[] = [
     ],
     "institutions": [
       "United Arab Emirates University",
-      "University of South Carolina"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W4407154387",
-    "doi": "https://doi.org/10.5772/intechopen.1008432",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5010401681",
-    "allAuthorOpenAlexIds": [
-      "A5010401681",
-      "A5054234997"
-    ],
-    "firstAuthorLastName": "Alsharhan",
-    "allAuthors": [
-      "Abdulrahman S. Alsharhan",
-      "Christopher G. St. C. Kendall"
-    ],
-    "title": "Cyanobacterial Mats in Stradline Holocene Carbonate: Evaporite Deposits along the Coast of Southern Arabian Gulf – Potential Sources of Petroleum in Ancient Carbonate Reservoirs",
-    "publicationDate": "2025-02-03",
-    "year": 2025,
-    "venue": "Environmental sciences",
-    "citations": 1,
-    "fwci": 1.3161,
-    "topics": [
-      "Hydrocarbon exploration and reservoir analysis",
-      "Paleontology and Stratigraphy of Fossils",
-      "Geochemistry and Elemental Analysis"
-    ],
-    "institutions": [
       "University of South Carolina"
     ]
   },
@@ -5501,6 +5472,35 @@ export const worksTable: WorkTableRecord[] = [
     ],
     "institutions": [
       "United Arab Emirates University",
+      "University of South Carolina"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W4407154387",
+    "doi": "https://doi.org/10.5772/intechopen.1008432",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5010401681",
+    "allAuthorOpenAlexIds": [
+      "A5010401681",
+      "A5054234997"
+    ],
+    "firstAuthorLastName": "Alsharhan",
+    "allAuthors": [
+      "Abdulrahman S. Alsharhan",
+      "Christopher G. St. C. Kendall"
+    ],
+    "title": "Cyanobacterial Mats in Stradline Holocene Carbonate: Evaporite Deposits along the Coast of Southern Arabian Gulf – Potential Sources of Petroleum in Ancient Carbonate Reservoirs",
+    "publicationDate": "2025-02-03",
+    "year": 2025,
+    "venue": "Environmental sciences",
+    "citations": 1,
+    "fwci": 1.3056,
+    "topics": [
+      "Hydrocarbon exploration and reservoir analysis",
+      "Paleontology and Stratigraphy of Fossils",
+      "Geochemistry and Elemental Analysis"
+    ],
+    "institutions": [
       "University of South Carolina"
     ]
   },
@@ -5650,7 +5650,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2000,
     "venue": "SEPM (Society for Sedimentary Geology) eBooks",
     "citations": 7,
-    "fwci": 2.1014,
+    "fwci": 2.1176,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -5717,7 +5717,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 6,
-    "fwci": 0.8248,
+    "fwci": 0.8273,
     "topics": [
       "Water resources management and optimization",
       "Environmental Science and Water Management",
@@ -5779,7 +5779,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "CRC Press eBooks",
     "citations": 5,
-    "fwci": 0.7999,
+    "fwci": 0.8007,
     "topics": [
       "Aeolian processes and effects",
       "Geochemistry and Elemental Analysis",
@@ -6003,7 +6003,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 4,
-    "fwci": 0.8248,
+    "fwci": 0.8273,
     "topics": [
       "Environmental Science and Water Management",
       "Water resources management and optimization",
@@ -6032,7 +6032,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 4,
-    "fwci": 0.5384,
+    "fwci": 0.5381,
     "topics": [
       "Wastewater Treatment and Reuse",
       "Environmental Science and Water Management",
@@ -6061,7 +6061,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 4,
-    "fwci": 1.4918,
+    "fwci": 1.4951,
     "topics": [
       "Urban Stormwater Management Solutions",
       "Water management and technologies",
@@ -6247,7 +6247,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 3,
-    "fwci": 0.4124,
+    "fwci": 0.4137,
     "topics": [
       "Water Quality and Pollution Assessment",
       "Groundwater and Isotope Geochemistry",
@@ -6276,7 +6276,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 3,
-    "fwci": 0.4125,
+    "fwci": 0.4137,
     "topics": [
       "Water resources management and optimization",
       "Hydrology and Watershed Management Studies",
@@ -6305,7 +6305,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 3,
-    "fwci": 0.4973,
+    "fwci": 0.4984,
     "topics": [
       "Groundwater and Watershed Analysis",
       "Water Quality and Resources Studies",
@@ -6334,7 +6334,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 3,
-    "fwci": 1.4918,
+    "fwci": 1.4951,
     "topics": [
       "Groundwater and Watershed Analysis",
       "Water Quality and Resources Studies",
@@ -6363,7 +6363,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 3,
-    "fwci": 0.5774,
+    "fwci": 0.5771,
     "topics": [
       "Groundwater and Isotope Geochemistry",
       "Water Quality and Resources Studies",
@@ -6394,7 +6394,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "CRC Press eBooks",
     "citations": 3,
-    "fwci": 0.7999,
+    "fwci": 0.8007,
     "topics": [
       "Aeolian processes and effects",
       "Geological formations and processes",
@@ -6453,7 +6453,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2016,
     "venue": "CRC Press eBooks",
     "citations": 2,
-    "fwci": 1.0114,
+    "fwci": 1.0151,
     "topics": [
       "Water Quality and Resources Studies",
       "Groundwater and Isotope Geochemistry",
@@ -6592,7 +6592,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2003,
     "venue": "Elsevier eBooks",
     "citations": 2,
-    "fwci": 0.5253,
+    "fwci": 0.5245,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological Studies and Exploration",
@@ -6622,7 +6622,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 2,
-    "fwci": 1.1548,
+    "fwci": 1.1542,
     "topics": [
       "Groundwater and Isotope Geochemistry",
       "Karst Systems and Hydrogeology",
@@ -6651,7 +6651,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 2,
-    "fwci": 0.3731,
+    "fwci": 0.3736,
     "topics": [
       "Irrigation Practices and Water Management",
       "Engineering and Agricultural Innovations",
@@ -6680,7 +6680,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 2,
-    "fwci": 0.4973,
+    "fwci": 0.4984,
     "topics": [
       "Groundwater flow and contamination studies",
       "Karst Systems and Hydrogeology",
@@ -6709,7 +6709,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 2,
-    "fwci": 0.4124,
+    "fwci": 0.4137,
     "topics": [
       "Water resources management and optimization",
       "Integrated Water Resources Management",
@@ -6738,7 +6738,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 2,
-    "fwci": 1.1531,
+    "fwci": 1.1542,
     "topics": [
       "Groundwater and Isotope Geochemistry",
       "Water Quality and Resources Studies",
@@ -6800,7 +6800,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 2,
-    "fwci": 0.4124,
+    "fwci": 0.4137,
     "topics": [
       "Environmental Science and Water Management",
       "Water resources management and optimization",
@@ -7139,7 +7139,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 1,
-    "fwci": 0.4124,
+    "fwci": 0.4137,
     "topics": [
       "Hydrology and Watershed Management Studies",
       "Flood Risk Assessment and Management",
@@ -7168,7 +7168,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 1,
-    "fwci": 0.4973,
+    "fwci": 0.4984,
     "topics": [
       "Groundwater and Watershed Analysis",
       "Soil Moisture and Remote Sensing",
@@ -7197,7 +7197,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 1,
-    "fwci": 0.5774,
+    "fwci": 0.5771,
     "topics": [
       "Groundwater and Isotope Geochemistry",
       "Water Quality and Resources Studies",
@@ -7226,7 +7226,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 1,
-    "fwci": 0.5774,
+    "fwci": 0.5771,
     "topics": [
       "Groundwater and Isotope Geochemistry",
       "Karst Systems and Hydrogeology",
@@ -7255,7 +7255,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 1,
-    "fwci": 0.5765,
+    "fwci": 0.5771,
     "topics": [
       "Groundwater and Isotope Geochemistry",
       "Water Quality and Resources Studies",
@@ -7284,7 +7284,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World water resources",
     "citations": 1,
-    "fwci": 0.4973,
+    "fwci": 0.4984,
     "topics": [
       "Groundwater flow and contamination studies",
       "Water Quality and Resources Studies",
@@ -8279,7 +8279,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "Geochemistry Geophysics Geosystems",
     "citations": 211,
-    "fwci": 13.0188,
+    "fwci": 13.0047,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geochemistry and Elemental Analysis",
@@ -8627,8 +8627,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2018-09-11",
     "year": 2018,
     "venue": "Lithos",
-    "citations": 89,
-    "fwci": 5.9865,
+    "citations": 90,
+    "fwci": 6.1152,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geochemistry and Elemental Analysis",
@@ -8947,7 +8947,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2026,
     "venue": "Lithos",
     "citations": 2,
-    "fwci": 3.7114,
+    "fwci": 3.672,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geochemistry and Elemental Analysis",
@@ -9017,7 +9017,7 @@ export const worksTable: WorkTableRecord[] = [
       "Scott Andrew Whattam",
       "John W. Shervais",
       "Mark K. Reagan",
-      "Daniel Alan Coulthard",
+      "Daniel Alan Coulthard Jr.",
       "Julian A. Pearce",
       "Peter C. Jones",
       "Jieun Seo",
@@ -9034,7 +9034,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "American Mineralogist",
     "citations": 60,
-    "fwci": 3.3883,
+    "fwci": 3.3841,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geochemistry and Elemental Analysis",
@@ -9369,7 +9369,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2026,
     "venue": "Lithos",
     "citations": 1,
-    "fwci": 1.8557,
+    "fwci": 1.836,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geochemistry and Elemental Analysis",
@@ -9528,7 +9528,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2015,
     "venue": "Proceedings of the International Ocean Discovery Program. Expedition reports",
     "citations": 45,
-    "fwci": 8.2491,
+    "fwci": 8.2583,
     "topics": [
       "Geological and Geophysical Studies",
       "Geological formations and processes",
@@ -10300,7 +10300,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2015,
     "venue": "Proceedings of the International Ocean Discovery Program. Expedition reports",
     "citations": 28,
-    "fwci": 2.5779,
+    "fwci": 2.5807,
     "topics": [
       "Geological and Geophysical Studies",
       "Geological and Geochemical Analysis",
@@ -10569,7 +10569,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Journal of Applied Geophysics",
     "citations": 5,
-    "fwci": 1.7176,
+    "fwci": 1.6998,
     "topics": [
       "Geophysical and Geoelectrical Methods",
       "Geological Modeling and Analysis",
@@ -11255,7 +11255,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2017,
     "venue": "Proceedings of the International Ocean Discovery Program. Expedition reports",
     "citations": 15,
-    "fwci": 5.794,
+    "fwci": 5.8089,
     "topics": [
       "Geological and Geophysical Studies",
       "Geological formations and processes",
@@ -11336,7 +11336,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2015,
     "venue": "Proceedings of the International Ocean Discovery Program. Expedition reports",
     "citations": 13,
-    "fwci": 2.8929,
+    "fwci": 2.8764,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geological and Geophysical Studies",
@@ -11613,7 +11613,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2015,
     "venue": "Proceedings of the International Ocean Discovery Program. Expedition reports",
     "citations": 8,
-    "fwci": 2.0663,
+    "fwci": 2.0546,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geological and Geophysical Studies",
@@ -11694,7 +11694,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2015,
     "venue": "Proceedings of the International Ocean Discovery Program. Expedition reports",
     "citations": 8,
-    "fwci": 1.2398,
+    "fwci": 1.2328,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geological and Geophysical Studies",
@@ -11817,7 +11817,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2015,
     "venue": "Proceedings of the International Ocean Discovery Program. Expedition reports",
     "citations": 7,
-    "fwci": 1.6531,
+    "fwci": 1.6437,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geological and Geophysical Studies",
@@ -11867,47 +11867,6 @@ export const worksTable: WorkTableRecord[] = [
       "University of Kurdistan",
       "King Fahd University of Petroleum and Minerals",
       "University of Oulu"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W4414232775",
-    "doi": "https://doi.org/10.2118/226846-ms",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5011750653",
-    "allAuthorOpenAlexIds": [
-      "A5011750653",
-      "A5075168324",
-      "A5136387243",
-      "A5046264836",
-      "A5000790686",
-      "A5084940954",
-      "A5088388992",
-      "A5079903196"
-    ],
-    "firstAuthorLastName": "Murtaza",
-    "allAuthors": [
-      "Mobeen Murtaza",
-      "Monica Campos",
-      "Hasan Javed Khan",
-      "Scott Andrew Whattam",
-      "Manzar Fawad",
-      "Muhammad Shahzad Kamal",
-      "Nabil Ali Saraih",
-      "Israa S. Abu‐Mahfouz"
-    ],
-    "title": "Evaluating the CO2 Storage Potential of Scoriaceous Basalts in Saudi Arabia: Implications for the Saudi Green Initiative",
-    "publicationDate": "2025-09-16",
-    "year": 2025,
-    "venue": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
-    "citations": 1,
-    "fwci": 1.5373,
-    "topics": [
-      "CO2 Sequestration and Geologic Interactions",
-      "Carbon Dioxide Capture Technologies",
-      "Concrete and Cement Materials Research"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals"
     ]
   },
   {
@@ -12012,7 +11971,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
     "citations": 1,
-    "fwci": 2.4402,
+    "fwci": 2.4425,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "CO2 Sequestration and Geologic Interactions",
@@ -12049,7 +12008,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
     "citations": 1,
-    "fwci": 3.5097,
+    "fwci": 3.4978,
     "topics": [
       "Geophysical and Geoelectrical Methods",
       "Geological Modeling and Analysis",
@@ -12058,6 +12017,47 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "King Fahd University of Petroleum and Minerals",
       "Ministry of Oil"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W4414232775",
+    "doi": "https://doi.org/10.2118/226846-ms",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5011750653",
+    "allAuthorOpenAlexIds": [
+      "A5011750653",
+      "A5075168324",
+      "A5136387243",
+      "A5046264836",
+      "A5000790686",
+      "A5084940954",
+      "A5088388992",
+      "A5079903196"
+    ],
+    "firstAuthorLastName": "Murtaza",
+    "allAuthors": [
+      "Mobeen Murtaza",
+      "Monica Campos",
+      "Hasan Javed Khan",
+      "Scott Andrew Whattam",
+      "Manzar Fawad",
+      "Muhammad Shahzad Kamal",
+      "Nabil Ali Saraih",
+      "Israa S. Abu‐Mahfouz"
+    ],
+    "title": "Evaluating the CO2 Storage Potential of Scoriaceous Basalts in Saudi Arabia: Implications for the Saudi Green Initiative",
+    "publicationDate": "2025-09-16",
+    "year": 2025,
+    "venue": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
+    "citations": 1,
+    "fwci": 1.5362,
+    "topics": [
+      "CO2 Sequestration and Geologic Interactions",
+      "Carbon Dioxide Capture Technologies",
+      "Concrete and Cement Materials Research"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals"
     ]
   },
   {
@@ -18457,8 +18457,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2016-08-13",
     "year": 2016,
     "venue": "Marine and Petroleum Geology",
-    "citations": 42,
-    "fwci": 2.4318,
+    "citations": 43,
+    "fwci": 2.6022,
     "topics": [
       "Geochemistry and Elemental Analysis",
       "Paleontology and Stratigraphy of Fossils",
@@ -18711,7 +18711,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "Advances in oil and gas exploration & production",
     "citations": 6,
-    "fwci": 0.475,
+    "fwci": 0.4724,
     "topics": [
       "Geochemistry and Elemental Analysis",
       "Geological and Geochemical Analysis",
@@ -18767,7 +18767,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "Advances in oil and gas exploration & production",
     "citations": 4,
-    "fwci": 0.475,
+    "fwci": 0.4724,
     "topics": [
       "Geochemistry and Elemental Analysis",
       "Hydrocarbon exploration and reservoir analysis",
@@ -18879,7 +18879,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "Advances in oil and gas exploration & production",
     "citations": 3,
-    "fwci": 0.5902,
+    "fwci": 0.5996,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geochemistry and Elemental Analysis",
@@ -18948,7 +18948,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "Elsevier eBooks",
     "citations": 2,
-    "fwci": 1.6966,
+    "fwci": 1.7321,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Studies and Exploration",
@@ -18978,7 +18978,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "Elsevier eBooks",
     "citations": 2,
-    "fwci": 0.8483,
+    "fwci": 0.866,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geochemistry and Elemental Analysis",
@@ -19005,7 +19005,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "Advances in oil and gas exploration & production",
     "citations": 1,
-    "fwci": 0.2372,
+    "fwci": 0.2362,
     "topics": [
       "Geochemistry and Elemental Analysis",
       "Hydrocarbon exploration and reservoir analysis",
@@ -19044,7 +19044,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
     "citations": 1,
-    "fwci": 0.9149,
+    "fwci": 0.9157,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geochemistry and Elemental Analysis",
@@ -19352,7 +19352,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2012,
     "venue": "Developments in sedimentology",
     "citations": 130,
-    "fwci": 5.3913,
+    "fwci": 5.3684,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Paleontology and Evolutionary Biology",
@@ -19410,7 +19410,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2012,
     "venue": "Developments in sedimentology",
     "citations": 101,
-    "fwci": 5.0783,
+    "fwci": 5.0702,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -19481,6 +19481,38 @@ export const worksTable: WorkTableRecord[] = [
       "Equinor (Norway)",
       "Franklin & Marshall College",
       "Smith College"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W293229073",
+    "doi": "https://doi.org/10.1016/b978-0-444-53813-0.00005-8",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5013195813",
+    "allAuthorOpenAlexIds": [
+      "A5013195813",
+      "A5041931207",
+      "A5108818740"
+    ],
+    "firstAuthorLastName": "Ekdale",
+    "allAuthors": [
+      "Allan A. Ekdale",
+      "Richard Granville Bromley",
+      "Dirk Knaust"
+    ],
+    "title": "The Ichnofabric Concept",
+    "publicationDate": "2012-01-01",
+    "year": 2012,
+    "venue": "Developments in sedimentology",
+    "citations": 78,
+    "fwci": 13.3546,
+    "topics": [
+      "Geological formations and processes",
+      "Paleontology and Stratigraphy of Fossils",
+      "Soil and Environmental Studies"
+    ],
+    "institutions": [
+      "University of Utah",
+      "Equinor (Norway)"
     ]
   },
   {
@@ -19634,38 +19666,6 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W293229073",
-    "doi": "https://doi.org/10.1016/b978-0-444-53813-0.00005-8",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5013195813",
-    "allAuthorOpenAlexIds": [
-      "A5013195813",
-      "A5041931207",
-      "A5108818740"
-    ],
-    "firstAuthorLastName": "Ekdale",
-    "allAuthors": [
-      "Allan A. Ekdale",
-      "Richard Granville Bromley",
-      "Dirk Knaust"
-    ],
-    "title": "The Ichnofabric Concept",
-    "publicationDate": "2012-01-01",
-    "year": 2012,
-    "venue": "Developments in sedimentology",
-    "citations": 77,
-    "fwci": 13.2542,
-    "topics": [
-      "Geological formations and processes",
-      "Paleontology and Stratigraphy of Fossils",
-      "Soil and Environmental Studies"
-    ],
-    "institutions": [
-      "University of Utah",
-      "Equinor (Norway)"
-    ]
-  },
-  {
     "workId": "https://openalex.org/W2745434027",
     "doi": "https://doi.org/10.1016/b978-0-444-53813-0.00006-x",
     "program": "",
@@ -19692,7 +19692,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2012,
     "venue": "Developments in sedimentology",
     "citations": 69,
-    "fwci": 4.9509,
+    "fwci": 5.008,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -19721,7 +19721,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2012,
     "venue": "Developments in sedimentology",
     "citations": 68,
-    "fwci": 11.6616,
+    "fwci": 11.6853,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -20128,7 +20128,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2012,
     "venue": "Developments in sedimentology",
     "citations": 40,
-    "fwci": 15.0872,
+    "fwci": 15.1938,
     "topics": [
       "History of Science and Natural History",
       "Paleontology and Evolutionary Biology",
@@ -20380,7 +20380,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "American Association of Petroleum Geologists eBooks",
     "citations": 30,
-    "fwci": 12.3687,
+    "fwci": 12.5923,
     "topics": [
       "Geological Studies and Exploration",
       "Geological formations and processes",
@@ -20902,7 +20902,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "American Association of Petroleum Geologists eBooks",
     "citations": 15,
-    "fwci": 5.6662,
+    "fwci": 5.6383,
     "topics": [
       "Geological formations and processes",
       "Geological Studies and Exploration",
@@ -21057,14 +21057,14 @@ export const worksTable: WorkTableRecord[] = [
       "Dirk Knaust",
       "Jianping Zhang",
       "Richard T. McCrea",
-      "Walter Scott Persons"
+      "W. Scott Persons"
     ],
     "title": "Complex In-Substrate Dinosaur (Sauropoda, Ornithopoda) Foot Pathways Revealed by Deep Natural Track Casts from the Lower Cretaceous Xiagou and Zhonggou Formations, Gansu Province, China",
     "publicationDate": "2016-11-10",
     "year": 2016,
     "venue": "Ichnos/Ichnos : an international journal for plant and animal traces",
     "citations": 12,
-    "fwci": 0.3061,
+    "fwci": 0.3057,
     "topics": [
       "Paleontology and Evolutionary Biology",
       "Paleontology and Stratigraphy of Fossils",
@@ -21226,7 +21226,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "Paläontologische Zeitschrift",
     "citations": 12,
-    "fwci": 1.3841,
+    "fwci": 1.3815,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Paleontology and Evolutionary Biology",
@@ -21342,7 +21342,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Proceedings of the Estonian Academy of Sciences Geology",
     "citations": 7,
-    "fwci": 1.0521,
+    "fwci": 1.0406,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Paleontology and Evolutionary Biology",
@@ -21429,7 +21429,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2017,
     "venue": "Springer eBooks",
     "citations": 8,
-    "fwci": 3.6205,
+    "fwci": 3.6418,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Paleontology and Evolutionary Biology",
@@ -21583,7 +21583,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Palaeobiodiversity and Palaeoenvironments",
     "citations": 5,
-    "fwci": 0.7515,
+    "fwci": 0.7433,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -21766,7 +21766,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2017,
     "venue": "Springer eBooks",
     "citations": 5,
-    "fwci": 0.5796,
+    "fwci": 0.5809,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Paleontology and Stratigraphy of Fossils",
@@ -22008,7 +22008,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2014,
     "venue": "Topics in geobiology",
     "citations": 2,
-    "fwci": 0.6901,
+    "fwci": 0.6872,
     "topics": [
       "Evolution and Paleontology Studies",
       "Animal Ecology and Behavior Studies",
@@ -22039,7 +22039,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Ichnos/Ichnos : an international journal for plant and animal traces",
     "citations": 2,
-    "fwci": 0.3006,
+    "fwci": 0.2973,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Paleontology and Evolutionary Biology",
@@ -22177,7 +22177,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2017,
     "venue": "Springer eBooks",
     "citations": 1,
-    "fwci": 0.7047,
+    "fwci": 0.7099,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",
@@ -22861,7 +22861,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2026,
     "venue": "Marine Geoscience and Energy Resources",
     "citations": 3,
-    "fwci": 5.5671,
+    "fwci": 5.508,
     "topics": [
       "Geochemistry and Elemental Analysis",
       "Hydrocarbon exploration and reservoir analysis",
@@ -23403,7 +23403,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Journal of Asian Earth Sciences",
     "citations": 28,
-    "fwci": 3.9168,
+    "fwci": 3.8775,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",
@@ -24128,7 +24128,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "International Conference on Data Analytics for Business and Industry (ICDABI)",
     "citations": 13,
-    "fwci": 1.3284,
+    "fwci": 1.3315,
     "topics": [
       "Stock Market Forecasting Methods",
       "Forecasting Techniques and Applications",
@@ -24514,7 +24514,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "Advances in Science, Technology & Innovation/Advances in science, technology & innovation",
     "citations": 3,
-    "fwci": 3.1807,
+    "fwci": 3.1911,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geochemistry and Elemental Analysis",
@@ -25229,7 +25229,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2026,
     "venue": "Petroleum Geoscience",
     "citations": 1,
-    "fwci": 2.0015,
+    "fwci": 1.9918,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geochemistry and Elemental Analysis",
@@ -25459,7 +25459,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Marine and Petroleum Geology",
     "citations": 20,
-    "fwci": 2.7544,
+    "fwci": 2.7441,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -26074,7 +26074,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "The Holocene",
     "citations": 15,
-    "fwci": 0.921,
+    "fwci": 0.9203,
     "topics": [
       "Geology and Paleoclimatology Research",
       "Marine and environmental studies",
@@ -26156,7 +26156,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
     "citations": 6,
-    "fwci": 4.0914,
+    "fwci": 4.0831,
     "topics": [
       "Geothermal Energy Systems and Applications",
       "Geophysical and Geoelectrical Methods",
@@ -26335,7 +26335,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
     "citations": 1,
-    "fwci": 4.2169,
+    "fwci": 4.2115,
     "topics": [
       "Geological formations and processes",
       "Geological Studies and Exploration",
@@ -26408,7 +26408,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2017,
     "venue": "SEPM (Society for Sedimentary Geology) eBooks",
     "citations": 6,
-    "fwci": 0.7449,
+    "fwci": 0.7504,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Enhanced Oil Recovery Techniques",
@@ -27151,7 +27151,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2026,
     "venue": "International Journal of Concrete Structures and Materials",
     "citations": 11,
-    "fwci": 16.4446,
+    "fwci": 16.2765,
     "topics": [
       "Concrete and Cement Materials Research",
       "Concrete Corrosion and Durability",
@@ -27416,7 +27416,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2026,
     "venue": "Applied Computing and Geosciences",
     "citations": 3,
-    "fwci": 3.705,
+    "fwci": 3.6642,
     "topics": [
       "Enhanced Oil Recovery Techniques",
       "Hydrocarbon exploration and reservoir analysis",
@@ -27621,6 +27621,39 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W4292342220",
+    "doi": "https://doi.org/10.1016/j.cscm.2022.e01414",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5027197211",
+    "allAuthorOpenAlexIds": [
+      "A5027197211",
+      "A5085372277",
+      "A5006643635",
+      "A5057612065"
+    ],
+    "firstAuthorLastName": "Alimi",
+    "allAuthors": [
+      "Wasiu Olaniyi Alimi",
+      "Saheed Kolawole Adekunle",
+      "Shamsad Ahmad",
+      "Abduljamiu Olalekan Amao"
+    ],
+    "title": "Carbon dioxide sequestration characteristics of concrete mixtures incorporating high-volume cement kiln dust",
+    "publicationDate": "2022-08-17",
+    "year": 2022,
+    "venue": "Case Studies in Construction Materials",
+    "citations": 38,
+    "fwci": 2.5964,
+    "topics": [
+      "Concrete and Cement Materials Research",
+      "Recycled Aggregate Concrete Performance",
+      "Concrete Properties and Behavior"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W4292403343",
     "doi": "https://doi.org/10.47894/mpal.62.3.01",
     "program": "",
@@ -27648,39 +27681,6 @@ export const worksTable: WorkTableRecord[] = [
       "Marine and environmental studies"
     ],
     "institutions": []
-  },
-  {
-    "workId": "https://openalex.org/W4292342220",
-    "doi": "https://doi.org/10.1016/j.cscm.2022.e01414",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5027197211",
-    "allAuthorOpenAlexIds": [
-      "A5027197211",
-      "A5085372277",
-      "A5006643635",
-      "A5057612065"
-    ],
-    "firstAuthorLastName": "Alimi",
-    "allAuthors": [
-      "Wasiu Olaniyi Alimi",
-      "Saheed Kolawole Adekunle",
-      "Shamsad Ahmad",
-      "Abduljamiu Olalekan Amao"
-    ],
-    "title": "Carbon dioxide sequestration characteristics of concrete mixtures incorporating high-volume cement kiln dust",
-    "publicationDate": "2022-08-17",
-    "year": 2022,
-    "venue": "Case Studies in Construction Materials",
-    "citations": 37,
-    "fwci": 2.5872,
-    "topics": [
-      "Concrete and Cement Materials Research",
-      "Recycled Aggregate Concrete Performance",
-      "Concrete Properties and Behavior"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals"
-    ]
   },
   {
     "workId": "https://openalex.org/W4224231587",
@@ -27751,6 +27751,44 @@ export const worksTable: WorkTableRecord[] = [
       "Fuel Cells and Related Materials"
     ],
     "institutions": [
+      "King Fahd University of Petroleum and Minerals"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W3025937655",
+    "doi": "https://doi.org/10.3390/su12104045",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5027197211",
+    "allAuthorOpenAlexIds": [
+      "A5027197211",
+      "A5012563260",
+      "A5075386163",
+      "A5032359229",
+      "A5025335035",
+      "A5001781035"
+    ],
+    "firstAuthorLastName": "Rahman",
+    "allAuthors": [
+      "Muhammad Muhitur Rahman",
+      "Md Shafiullah",
+      "Syed Masiur Rahman",
+      "Abu Nasser Khondaker",
+      "Abduljamiu Olalekan Amao",
+      "Md. Hasan Zahir"
+    ],
+    "title": "Soft Computing Applications in Air Quality Modeling: Past, Present, and Future",
+    "publicationDate": "2020-05-14",
+    "year": 2020,
+    "venue": "Sustainability",
+    "citations": 38,
+    "fwci": 0.3555,
+    "topics": [
+      "Air Quality Monitoring and Forecasting",
+      "Hydrological Forecasting Using AI",
+      "Air Quality and Health Impacts"
+    ],
+    "institutions": [
+      "King Faisal University",
       "King Fahd University of Petroleum and Minerals"
     ]
   },
@@ -27860,44 +27898,6 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "King Fahd University of Petroleum and Minerals",
       "Saudi Aramco (Saudi Arabia)"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W3025937655",
-    "doi": "https://doi.org/10.3390/su12104045",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5027197211",
-    "allAuthorOpenAlexIds": [
-      "A5027197211",
-      "A5012563260",
-      "A5075386163",
-      "A5032359229",
-      "A5025335035",
-      "A5001781035"
-    ],
-    "firstAuthorLastName": "Rahman",
-    "allAuthors": [
-      "Muhammad Muhitur Rahman",
-      "Md Shafiullah",
-      "Syed Masiur Rahman",
-      "Abu Nasser Khondaker",
-      "Abduljamiu Olalekan Amao",
-      "Md. Hasan Zahir"
-    ],
-    "title": "Soft Computing Applications in Air Quality Modeling: Past, Present, and Future",
-    "publicationDate": "2020-05-14",
-    "year": 2020,
-    "venue": "Sustainability",
-    "citations": 37,
-    "fwci": 0.3396,
-    "topics": [
-      "Air Quality Monitoring and Forecasting",
-      "Hydrological Forecasting Using AI",
-      "Air Quality and Health Impacts"
-    ],
-    "institutions": [
-      "King Faisal University",
-      "King Fahd University of Petroleum and Minerals"
     ]
   },
   {
@@ -29067,7 +29067,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "SPE Annual Technical Conference and Exhibition",
     "citations": 9,
-    "fwci": 4.1178,
+    "fwci": 4.1102,
     "topics": [
       "Hydraulic Fracturing and Reservoir Analysis",
       "Enhanced Oil Recovery Techniques",
@@ -29195,7 +29195,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "International Petroleum Technology Conference",
     "citations": 12,
-    "fwci": 3.3605,
+    "fwci": 3.374,
     "topics": [
       "Hydraulic Fracturing and Reservoir Analysis",
       "Rock Mechanics and Modeling",
@@ -29377,7 +29377,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
     "citations": 12,
-    "fwci": 4.0045,
+    "fwci": 4.0274,
     "topics": [
       "Hydraulic Fracturing and Reservoir Analysis",
       "CO2 Sequestration and Geologic Interactions",
@@ -29576,7 +29576,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition",
     "citations": 11,
-    "fwci": 5.3398,
+    "fwci": 5.3707,
     "topics": [
       "Rock Mechanics and Modeling",
       "Geochemistry and Elemental Analysis",
@@ -29653,7 +29653,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Sedimentary Geology",
     "citations": 6,
-    "fwci": 0.9018,
+    "fwci": 0.8919,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geochemistry and Elemental Analysis",
@@ -29691,7 +29691,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "EAGE Conference and Exhibition incorporating SPE EUROPEC",
     "citations": 6,
-    "fwci": 2.7452,
+    "fwci": 2.7401,
     "topics": [
       "Hydraulic Fracturing and Reservoir Analysis",
       "Rock Mechanics and Modeling",
@@ -29813,7 +29813,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2015,
     "venue": "Arabian Journal of Geosciences",
     "citations": 6,
-    "fwci": 0.5063,
+    "fwci": 0.5011,
     "topics": [
       "Marine Plankton and Biogeochemistry",
       "Aquatic Ecosystems and Phytoplankton Dynamics",
@@ -29846,7 +29846,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
     "citations": 5,
-    "fwci": 3.6063,
+    "fwci": 3.611,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geochemistry and Geologic Mapping",
@@ -30094,7 +30094,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "Earth and Space Science",
     "citations": 4,
-    "fwci": 0.3501,
+    "fwci": 0.3487,
     "topics": [
       "Geochemistry and Elemental Analysis",
       "Planetary Science and Exploration",
@@ -30299,7 +30299,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
     "citations": 2,
-    "fwci": 0.7994,
+    "fwci": 0.803,
     "topics": [
       "Hydraulic Fracturing and Reservoir Analysis",
       "Rock Mechanics and Modeling",
@@ -30334,7 +30334,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
     "citations": 2,
-    "fwci": 1.388,
+    "fwci": 1.3994,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geochemistry and Elemental Analysis",
@@ -30368,7 +30368,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
     "citations": 2,
-    "fwci": 1.5609,
+    "fwci": 1.5696,
     "topics": [
       "Rock Mechanics and Modeling",
       "Hydrocarbon exploration and reservoir analysis",
@@ -30404,7 +30404,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "SPE Annual Technical Conference and Exhibition",
     "citations": 2,
-    "fwci": 1.0011,
+    "fwci": 1.0069,
     "topics": [
       "Hydraulic Fracturing and Reservoir Analysis",
       "Hydrocarbon exploration and reservoir analysis",
@@ -30441,7 +30441,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "SPE Annual Technical Conference and Exhibition",
     "citations": 2,
-    "fwci": 1.4999,
+    "fwci": 1.506,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -30627,7 +30627,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "Day 2 Tue, February 22, 2022",
     "citations": 1,
-    "fwci": 0.7371,
+    "fwci": 0.7377,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geochemistry and Geologic Mapping",
@@ -31610,6 +31610,44 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W7246202116",
+    "doi": "https://doi.org/10.5281/zenodo.24899897",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5027197211",
+    "allAuthorOpenAlexIds": [
+      "A5027197211",
+      "A5076656571",
+      "A5042296851",
+      "A5085007251",
+      "A5035815399",
+      "A5079698878"
+    ],
+    "firstAuthorLastName": "Amao",
+    "allAuthors": [
+      "Abduljamiu Olalekan Amao",
+      "Asmaa Korin",
+      "Farouq Muhammad Aliyu",
+      "Khalid A. Al-Ramadan",
+      "Michael A. Kaminski",
+      "John J. G. Reijmer"
+    ],
+    "title": "Verification materials and resized images for \"Improving Foraminifera Identification through Taxonomically Informed Deep Learning\"",
+    "publicationDate": "2026-11-22",
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "citations": 0,
+    "fwci": 0,
+    "topics": [
+      "Cell Image Analysis Techniques",
+      "Advanced Neural Network Applications",
+      "Domain Adaptation and Few-Shot Learning"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals",
+      "Vrije Universiteit Amsterdam"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W1983023059",
     "doi": "https://doi.org/10.1016/0037-0738(89)90077-8",
     "program": "",
@@ -31683,7 +31721,7 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1983-12-01",
     "year": 1983,
     "venue": "Bulletin of Engineering Geology and the Environment",
-    "citations": 54,
+    "citations": 56,
     "fwci": 0,
     "topics": [
       "Rock Mechanics and Modeling",
@@ -32043,6 +32081,37 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": []
   },
   {
+    "workId": "https://openalex.org/W2755772908",
+    "doi": "https://doi.org/10.1007/s12517-017-3146-2",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5028390167",
+    "allAuthorOpenAlexIds": [
+      "A5028390167",
+      "A5065473235",
+      "A5075867963"
+    ],
+    "firstAuthorLastName": "El-Deek",
+    "allAuthors": [
+      "Islam El-Deek",
+      "Osman Abdullatif",
+      "Gábor Korvin"
+    ],
+    "title": "Heterogeneity analysis of reservoir porosity and permeability in the Late Ordovician glacio-fluvial Sarah Formation paleovalleys, central Saudi Arabia",
+    "publicationDate": "2017-09-01",
+    "year": 2017,
+    "venue": "Arabian Journal of Geosciences",
+    "citations": 23,
+    "fwci": 1.5949,
+    "topics": [
+      "Hydrocarbon exploration and reservoir analysis",
+      "Geological formations and processes",
+      "Geological Modeling and Analysis"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W2531414044",
     "doi": "https://doi.org/10.1144/petgeo2015-071",
     "program": "",
@@ -32080,37 +32149,6 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "King Fahd University of Petroleum and Minerals",
       "University of Kansas"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W2755772908",
-    "doi": "https://doi.org/10.1007/s12517-017-3146-2",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5028390167",
-    "allAuthorOpenAlexIds": [
-      "A5028390167",
-      "A5065473235",
-      "A5075867963"
-    ],
-    "firstAuthorLastName": "El-Deek",
-    "allAuthors": [
-      "Islam El-Deek",
-      "Osman Abdullatif",
-      "Gábor Korvin"
-    ],
-    "title": "Heterogeneity analysis of reservoir porosity and permeability in the Late Ordovician glacio-fluvial Sarah Formation paleovalleys, central Saudi Arabia",
-    "publicationDate": "2017-09-01",
-    "year": 2017,
-    "venue": "Arabian Journal of Geosciences",
-    "citations": 22,
-    "fwci": 1.4024,
-    "topics": [
-      "Hydrocarbon exploration and reservoir analysis",
-      "Geological formations and processes",
-      "Geological Modeling and Analysis"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals"
     ]
   },
   {
@@ -32584,7 +32622,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2014,
     "venue": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
     "citations": 15,
-    "fwci": 3.5102,
+    "fwci": 3.5317,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Rock Mechanics and Modeling",
@@ -33074,7 +33112,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2013,
     "venue": "SPE Middle East Oil and Gas Show and Conference",
     "citations": 6,
-    "fwci": 3.538,
+    "fwci": 3.5475,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Machine Learning and ELM",
@@ -33491,6 +33529,42 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W1983299774",
+    "doi": "https://doi.org/10.3997/2214-4609.20141677",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5028390167",
+    "allAuthorOpenAlexIds": [
+      "A5028390167",
+      "A5035421092",
+      "A5084260356",
+      "A5040857714",
+      "A5069754224"
+    ],
+    "firstAuthorLastName": "Osman",
+    "allAuthors": [
+      "Mutasim Sami Osman",
+      "Osman Abdullatif",
+      "Mustafa Alfarhan",
+      "Hassan A. Eltom",
+      "Mazin Bashri"
+    ],
+    "title": "High Resolution Stratigraphy and Reservoir Heterogeneity of Khartam Member of Khuff Formation from Outcrop, Saudi Arabia",
+    "publicationDate": "2014-01-01",
+    "year": 2014,
+    "venue": "Proceedings",
+    "citations": 2,
+    "fwci": 3.0531,
+    "topics": [
+      "Geological formations and processes",
+      "Hydrocarbon exploration and reservoir analysis",
+      "Geological Studies and Exploration"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals",
+      "King Abdulaziz City for Science and Technology"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W2056642996",
     "doi": "https://doi.org/10.3997/2214-4609.20149955",
     "program": "",
@@ -33547,42 +33621,6 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W1983299774",
-    "doi": "https://doi.org/10.3997/2214-4609.20141677",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5028390167",
-    "allAuthorOpenAlexIds": [
-      "A5028390167",
-      "A5035421092",
-      "A5084260356",
-      "A5040857714",
-      "A5069754224"
-    ],
-    "firstAuthorLastName": "Osman",
-    "allAuthors": [
-      "Mutasim Sami Osman",
-      "Osman Abdullatif",
-      "Mustafa Alfarhan",
-      "Hassan A. Eltom",
-      "Mazin Bashri"
-    ],
-    "title": "High Resolution Stratigraphy and Reservoir Heterogeneity of Khartam Member of Khuff Formation from Outcrop, Saudi Arabia",
-    "publicationDate": "2014-01-01",
-    "year": 2014,
-    "venue": "Proceedings",
-    "citations": 2,
-    "fwci": 3.0505,
-    "topics": [
-      "Geological formations and processes",
-      "Hydrocarbon exploration and reservoir analysis",
-      "Geological Studies and Exploration"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals",
-      "King Abdulaziz City for Science and Technology"
-    ]
-  },
-  {
     "workId": "https://openalex.org/W2028898510",
     "doi": "https://doi.org/10.3997/2214-4609.201411950",
     "program": "",
@@ -33636,7 +33674,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2016,
     "venue": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition",
     "citations": 2,
-    "fwci": 1.7027,
+    "fwci": 1.7153,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -33645,42 +33683,6 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "King Fahd University of Petroleum and Minerals",
       "Halliburton (United States)"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W2897264315",
-    "doi": "https://doi.org/10.2118/192234-ms",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5028390167",
-    "allAuthorOpenAlexIds": [
-      "A5028390167",
-      "A5085527915",
-      "A5001093117",
-      "A5024137344",
-      "A5087290411"
-    ],
-    "firstAuthorLastName": "Al-Hulail",
-    "allAuthors": [
-      "Ibrahim Al-Hulail",
-      "Ahmed BinGhanim",
-      "Waseem Abdulrazzaq",
-      "Hicham El Hajj",
-      "Osman Abdullatif"
-    ],
-    "title": "High Resolution Analysis of Sand-Based Composition for Hydraulic Fracturing Application",
-    "publicationDate": "2018-04-23",
-    "year": 2018,
-    "venue": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition",
-    "citations": 2,
-    "fwci": 0.8039,
-    "topics": [
-      "Hydraulic Fracturing and Reservoir Analysis",
-      "Rock Mechanics and Modeling",
-      "Drilling and Well Engineering"
-    ],
-    "institutions": [
-      "Halliburton (United States)",
-      "King Fahd University of Petroleum and Minerals"
     ]
   },
   {
@@ -33706,7 +33708,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "SPE Middle East Oil and Gas Show and Conference",
     "citations": 2,
-    "fwci": 0.3993,
+    "fwci": 0.4015,
     "topics": [
       "Hydraulic Fracturing and Reservoir Analysis",
       "Hydrocarbon exploration and reservoir analysis",
@@ -33742,7 +33744,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "SPE Middle East Oil and Gas Show and Conference",
     "citations": 2,
-    "fwci": 1.73,
+    "fwci": 1.7306,
     "topics": [
       "Geological Modeling and Analysis",
       "Hydrocarbon exploration and reservoir analysis",
@@ -33782,6 +33784,42 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": []
   },
   {
+    "workId": "https://openalex.org/W2897264315",
+    "doi": "https://doi.org/10.2118/192234-ms",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5028390167",
+    "allAuthorOpenAlexIds": [
+      "A5028390167",
+      "A5085527915",
+      "A5001093117",
+      "A5024137344",
+      "A5087290411"
+    ],
+    "firstAuthorLastName": "Al-Hulail",
+    "allAuthors": [
+      "Ibrahim Al-Hulail",
+      "Ahmed BinGhanim",
+      "Waseem Abdulrazzaq",
+      "Hicham El Hajj",
+      "Osman Abdullatif"
+    ],
+    "title": "High Resolution Analysis of Sand-Based Composition for Hydraulic Fracturing Application",
+    "publicationDate": "2018-04-23",
+    "year": 2018,
+    "venue": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition",
+    "citations": 2,
+    "fwci": 0.8054,
+    "topics": [
+      "Hydraulic Fracturing and Reservoir Analysis",
+      "Rock Mechanics and Modeling",
+      "Drilling and Well Engineering"
+    ],
+    "institutions": [
+      "Halliburton (United States)",
+      "King Fahd University of Petroleum and Minerals"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W1966832314",
     "doi": "https://doi.org/10.2118/172526-ms",
     "program": "",
@@ -33806,7 +33844,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2015,
     "venue": "SPE Middle East Oil and Gas Show and Conference",
     "citations": 1,
-    "fwci": 0.9366,
+    "fwci": 0.945,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Rock Mechanics and Modeling",
@@ -34017,7 +34055,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "Earth and environmental sciences library",
     "citations": 2,
-    "fwci": 1.7719,
+    "fwci": 1.7675,
     "topics": [
       "Geological Modeling and Analysis",
       "Groundwater flow and contamination studies",
@@ -34140,69 +34178,6 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": []
   },
   {
-    "workId": "https://openalex.org/W2921020781",
-    "doi": "https://doi.org/10.2118/194753-ms",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5028390167",
-    "allAuthorOpenAlexIds": [
-      "A5028390167",
-      "A5053193234",
-      "A5053834729",
-      "A5075429508",
-      "A5023484800"
-    ],
-    "firstAuthorLastName": "Elhaj",
-    "allAuthors": [
-      "Murtada A. Elhaj",
-      "Osman Abdullatif",
-      "Abdulazeez Abdulraheem",
-      "Amjed Hassan",
-      "Abdullah S. Sultan"
-    ],
-    "title": "Acoustic Properties of Carbonate: An Experimental and Modelling Study",
-    "publicationDate": "2019-03-15",
-    "year": 2019,
-    "venue": "SPE Middle East Oil and Gas Show and Conference",
-    "citations": 1,
-    "fwci": 0.8942,
-    "topics": [
-      "Seismic Imaging and Inversion Techniques",
-      "Hydrocarbon exploration and reservoir analysis",
-      "Rock Mechanics and Modeling"
-    ],
-    "institutions": [
-      "Memorial University of Newfoundland",
-      "King Fahd University of Petroleum and Minerals"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W4389106576",
-    "doi": "https://doi.org/10.1306/11322osman2020",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5028390167",
-    "allAuthorOpenAlexIds": [
-      "A5028390167",
-      "A5035421092"
-    ],
-    "firstAuthorLastName": "Osman",
-    "allAuthors": [
-      "Mutasim Sami Osman",
-      "Osman Abdullatif"
-    ],
-    "title": "Digital Outcrop Modeling of the Lower Silurian Qusaiba Shale Member - Implications for Reservoir Quality and Architecture, Central Saudi Arabia",
-    "publicationDate": "2019-01-01",
-    "year": 2019,
-    "venue": "AAPG Annual Convention and Exhibition (ACE)",
-    "citations": 1,
-    "fwci": 0,
-    "topics": [
-      "Geological Modeling and Analysis",
-      "Hydrocarbon exploration and reservoir analysis",
-      "Geological formations and processes"
-    ],
-    "institutions": []
-  },
-  {
     "workId": "https://openalex.org/W2920852706",
     "doi": "https://doi.org/10.2118/195002-ms",
     "program": "",
@@ -34227,13 +34202,49 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "SPE Middle East Oil and Gas Show and Conference",
     "citations": 1,
-    "fwci": 1.1495,
+    "fwci": 1.1502,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Modeling and Analysis"
     ],
     "institutions": [
+      "King Fahd University of Petroleum and Minerals"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W2921020781",
+    "doi": "https://doi.org/10.2118/194753-ms",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5028390167",
+    "allAuthorOpenAlexIds": [
+      "A5028390167",
+      "A5053193234",
+      "A5053834729",
+      "A5075429508",
+      "A5023484800"
+    ],
+    "firstAuthorLastName": "Elhaj",
+    "allAuthors": [
+      "Murtada A. Elhaj",
+      "Osman Abdullatif",
+      "Abdulazeez Abdulraheem",
+      "Amjed Hassan",
+      "Abdullah S. Sultan"
+    ],
+    "title": "Acoustic Properties of Carbonate: An Experimental and Modelling Study",
+    "publicationDate": "2019-03-15",
+    "year": 2019,
+    "venue": "SPE Middle East Oil and Gas Show and Conference",
+    "citations": 1,
+    "fwci": 0.8963,
+    "topics": [
+      "Seismic Imaging and Inversion Techniques",
+      "Hydrocarbon exploration and reservoir analysis",
+      "Rock Mechanics and Modeling"
+    ],
+    "institutions": [
+      "Memorial University of Newfoundland",
       "King Fahd University of Petroleum and Minerals"
     ]
   },
@@ -34262,7 +34273,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "SPE Middle East Oil and Gas Show and Conference",
     "citations": 1,
-    "fwci": 1.1495,
+    "fwci": 1.1502,
     "topics": [
       "Geological formations and processes",
       "Geological Modeling and Analysis",
@@ -34302,6 +34313,33 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": []
   },
   {
+    "workId": "https://openalex.org/W4389106576",
+    "doi": "https://doi.org/10.1306/11322osman2020",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5028390167",
+    "allAuthorOpenAlexIds": [
+      "A5028390167",
+      "A5035421092"
+    ],
+    "firstAuthorLastName": "Osman",
+    "allAuthors": [
+      "Mutasim Sami Osman",
+      "Osman Abdullatif"
+    ],
+    "title": "Digital Outcrop Modeling of the Lower Silurian Qusaiba Shale Member - Implications for Reservoir Quality and Architecture, Central Saudi Arabia",
+    "publicationDate": "2019-01-01",
+    "year": 2019,
+    "venue": "AAPG Annual Convention and Exhibition (ACE)",
+    "citations": 1,
+    "fwci": 0,
+    "topics": [
+      "Geological Modeling and Analysis",
+      "Hydrocarbon exploration and reservoir analysis",
+      "Geological formations and processes"
+    ],
+    "institutions": []
+  },
+  {
     "workId": "https://openalex.org/W4312321874",
     "doi": "https://doi.org/10.1007/978-3-031-12191-3_1",
     "program": "",
@@ -34322,7 +34360,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "Earth and environmental sciences library",
     "citations": 1,
-    "fwci": 0.8859,
+    "fwci": 0.8838,
     "topics": [
       "Geological Modeling and Analysis",
       "Groundwater flow and contamination studies",
@@ -44928,8 +44966,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2012-01-01",
     "year": 2012,
     "venue": "Developments in sedimentology",
-    "citations": 152,
-    "fwci": 21.2934,
+    "citations": 153,
+    "fwci": 21.3893,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -46127,7 +46165,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "International Journal of Applied Earth Observation and Geoinformation",
     "citations": 54,
-    "fwci": 3.7286,
+    "fwci": 3.6914,
     "topics": [
       "Flood Risk Assessment and Management",
       "Hydrology and Watershed Management Studies",
@@ -46957,47 +46995,6 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W4411711243",
-    "doi": "https://doi.org/10.1016/j.ceja.2025.100798",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5034568196",
-    "allAuthorOpenAlexIds": [
-      "A5034568196",
-      "A5076251382",
-      "A5118658853",
-      "A5072286524",
-      "A5030121582",
-      "A5044973807",
-      "A5073043057",
-      "A5030371811"
-    ],
-    "firstAuthorLastName": "Salhi",
-    "allAuthors": [
-      "Billel Salhi",
-      "Juliana Alabdrabalreda",
-      "Jamilu Usman",
-      "Ismail Abdulazeez",
-      "Niaz Ali Khan",
-      "Mohammed Benaafi",
-      "Nadeem Baig",
-      "Isam H. Aljundi"
-    ],
-    "title": "Enhanced electrochemical performance and boron removal capacity of Mg-Al layered double hydroxide composite for membrane-free capacitive deionization applications",
-    "publicationDate": "2025-06-27",
-    "year": 2025,
-    "venue": "Chemical Engineering Journal Advances",
-    "citations": 6,
-    "fwci": 0.881,
-    "topics": [
-      "Membrane-based Ion Separation Techniques",
-      "Nanopore and Nanochannel Transport Studies",
-      "Membrane Separation Technologies"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals"
-    ]
-  },
-  {
     "workId": "https://openalex.org/W2939371353",
     "doi": "https://doi.org/10.1155/2019/1956715",
     "program": "",
@@ -47270,6 +47267,47 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "King Fahd University of Petroleum and Minerals",
       "Prince Mohammad bin Fahd University"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W4411711243",
+    "doi": "https://doi.org/10.1016/j.ceja.2025.100798",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5034568196",
+    "allAuthorOpenAlexIds": [
+      "A5034568196",
+      "A5076251382",
+      "A5118658853",
+      "A5072286524",
+      "A5030121582",
+      "A5044973807",
+      "A5073043057",
+      "A5030371811"
+    ],
+    "firstAuthorLastName": "Salhi",
+    "allAuthors": [
+      "Billel Salhi",
+      "Juliana Alabdrabalreda",
+      "Jamilu Usman",
+      "Ismail Abdulazeez",
+      "Niaz Ali Khan",
+      "Mohammed Benaafi",
+      "Nadeem Baig",
+      "Isam H. Aljundi"
+    ],
+    "title": "Enhanced electrochemical performance and boron removal capacity of Mg-Al layered double hydroxide composite for membrane-free capacitive deionization applications",
+    "publicationDate": "2025-06-27",
+    "year": 2025,
+    "venue": "Chemical Engineering Journal Advances",
+    "citations": 6,
+    "fwci": 0.8721,
+    "topics": [
+      "Membrane-based Ion Separation Techniques",
+      "Nanopore and Nanochannel Transport Studies",
+      "Membrane Separation Technologies"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals"
     ]
   },
   {
@@ -47592,8 +47630,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2014-01-01",
     "year": 2014,
     "venue": "TURKISH JOURNAL OF EARTH SCIENCES",
-    "citations": 15,
-    "fwci": 0.9674,
+    "citations": 16,
+    "fwci": 0.9626,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -48034,7 +48072,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
     "citations": 1,
-    "fwci": 8.8398,
+    "fwci": 8.8295,
     "topics": [
       "Groundwater and Isotope Geochemistry",
       "Groundwater flow and contamination studies",
@@ -48882,7 +48920,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2026,
     "venue": "IPTC Summit on AI for the Energy Industry",
     "citations": 1,
-    "fwci": 17.5124,
+    "fwci": 17.623,
     "topics": [
       "Rock Mechanics and Modeling",
       "Drilling and Well Engineering",
@@ -62839,8 +62877,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1990-09-01",
     "year": 1990,
     "venue": "Episodes",
-    "citations": 217,
-    "fwci": 0.8556,
+    "citations": 219,
+    "fwci": 0.853,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -62867,8 +62905,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1992-10-01",
     "year": 1992,
     "venue": "AAPG Bulletin",
-    "citations": 198,
-    "fwci": 6.1542,
+    "citations": 199,
+    "fwci": 6.1118,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Studies and Exploration",
@@ -63502,7 +63540,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2004,
     "venue": "",
     "citations": 41,
-    "fwci": 4.9588,
+    "fwci": 4.9419,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -63975,7 +64013,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2010,
     "venue": "",
     "citations": 7,
-    "fwci": 1.5193,
+    "fwci": 1.5317,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -64394,8 +64432,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2012-01-01",
     "year": 2012,
     "venue": "AAPG Bulletin",
-    "citations": 289,
-    "fwci": 16.0647,
+    "citations": 290,
+    "fwci": 16.0338,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -64888,7 +64926,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2017,
     "venue": "SPE Kuwait Oil & Gas Show and Conference (KOGS)",
     "citations": 37,
-    "fwci": 13.4085,
+    "fwci": 13.5076,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Coal Properties and Utilization",
@@ -64925,8 +64963,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2019-08-16",
     "year": 2019,
     "venue": "Marine and Petroleum Geology",
-    "citations": 35,
-    "fwci": 2.8592,
+    "citations": 36,
+    "fwci": 3.034,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Paleontology and Stratigraphy of Fossils",
@@ -64993,7 +65031,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Geoheritage",
     "citations": 20,
-    "fwci": 2.7544,
+    "fwci": 2.7441,
     "topics": [
       "Geotourism and Geoheritage Conservation",
       "Geography and Environmental Studies",
@@ -65072,7 +65110,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "SPE Kuwait Oil & Gas Show and Conference (KOGS)",
     "citations": 30,
-    "fwci": 23.3549,
+    "fwci": 23.3635,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Fuzzy Logic and Control Systems",
@@ -65142,7 +65180,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "International Petroleum Technology Conference",
     "citations": 29,
-    "fwci": 18.7485,
+    "fwci": 18.8916,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Machine Learning in Materials Science",
@@ -65478,7 +65516,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2016,
     "venue": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition",
     "citations": 8,
-    "fwci": 1.7036,
+    "fwci": 1.7153,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geochemistry and Elemental Analysis",
@@ -65516,7 +65554,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition",
     "citations": 8,
-    "fwci": 0.5394,
+    "fwci": 0.5417,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Hydrocarbon exploration and reservoir analysis",
@@ -65619,7 +65657,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
     "citations": 6,
-    "fwci": 4.4226,
+    "fwci": 4.4263,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Hydraulic Fracturing and Reservoir Analysis",
@@ -65659,7 +65697,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2017,
     "venue": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition",
     "citations": 5,
-    "fwci": 2.2348,
+    "fwci": 2.2513,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Coal Properties and Utilization",
@@ -65782,7 +65820,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "International Petroleum Technology Conference",
     "citations": 4,
-    "fwci": 2.595,
+    "fwci": 2.5959,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Hydraulic Fracturing and Reservoir Analysis",
@@ -65954,7 +65992,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "International Petroleum Technology Conference",
     "citations": 1,
-    "fwci": 0.865,
+    "fwci": 0.8653,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Enhanced Oil Recovery Techniques",
@@ -66239,7 +66277,7 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2009-10-26",
     "year": 2009,
     "venue": "Earth-Science Reviews",
-    "citations": 199,
+    "citations": 201,
     "fwci": 0.9092,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
@@ -66284,7 +66322,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2012,
     "venue": "Marine and Petroleum Geology",
     "citations": 164,
-    "fwci": 0.5873,
+    "fwci": 0.6016,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Origins and Evolution of Life",
@@ -66371,7 +66409,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2014,
     "venue": "PLoS ONE",
     "citations": 109,
-    "fwci": 4.8453,
+    "fwci": 4.8304,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Origins and Evolution of Life",
@@ -66426,8 +66464,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2013-01-01",
     "year": 2013,
     "venue": "Geological Society London Memoirs",
-    "citations": 97,
-    "fwci": 3.2402,
+    "citations": 98,
+    "fwci": 3.2287,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Plant Diversity and Evolution",
@@ -66525,8 +66563,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2008-06-18",
     "year": 2008,
     "venue": "Palaeogeography Palaeoclimatology Palaeoecology",
-    "citations": 97,
-    "fwci": 3.7681,
+    "citations": 98,
+    "fwci": 3.7637,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geology and Paleoclimatology Research",
@@ -66569,8 +66607,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2007-01-01",
     "year": 2007,
     "venue": "Revue de Micropaléontologie",
-    "citations": 84,
-    "fwci": 2.2629,
+    "citations": 86,
+    "fwci": 2.2553,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological and Geochemical Analysis",
@@ -66629,6 +66667,41 @@ export const worksTable: WorkTableRecord[] = [
       "Institut National des Sciences de l'Univers",
       "Institut des Sciences de la Terre d'Orléans",
       "University of Bremen"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W2156641583",
+    "doi": "https://doi.org/10.1016/j.revpalbo.2011.01.006",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5039685767",
+    "allAuthorOpenAlexIds": [
+      "A5039685767",
+      "A5033257089",
+      "A5021481933"
+    ],
+    "firstAuthorLastName": "Ghavidel‐Syooki",
+    "allAuthors": [
+      "Mohammad Ghavidel‐Syooki",
+      "Jamshid Hassanzadeh",
+      "Marco Vecoli"
+    ],
+    "title": "Palynology and isotope geochronology of the Upper Ordovician–Silurian successions (Ghelli and Soltan Maidan Formations) in the Khoshyeilagh area, eastern Alborz Range, northern Iran; stratigraphic and palaeogeographic implications",
+    "publicationDate": "2011-01-29",
+    "year": 2011,
+    "venue": "Review of Palaeobotany and Palynology",
+    "citations": 69,
+    "fwci": 0.965,
+    "topics": [
+      "Paleontology and Stratigraphy of Fossils",
+      "Geological and Geochemical Analysis",
+      "Geological Studies and Exploration"
+    ],
+    "institutions": [
+      "University of Tehran",
+      "California Institute of Technology",
+      "Centre National de la Recherche Scientifique",
+      "Université de Lille",
+      "Université Lille 1"
     ]
   },
   {
@@ -66714,38 +66787,36 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W2156641583",
-    "doi": "https://doi.org/10.1016/j.revpalbo.2011.01.006",
+    "workId": "https://openalex.org/W2005364852",
+    "doi": "https://doi.org/10.1016/j.revpalbo.2014.08.018",
     "program": "",
     "primaryAuthorOpenAlexId": "A5039685767",
     "allAuthorOpenAlexIds": [
       "A5039685767",
-      "A5033257089",
-      "A5021481933"
+      "A5073496917",
+      "A5011369024"
     ],
-    "firstAuthorLastName": "Ghavidel‐Syooki",
+    "firstAuthorLastName": "Strother",
     "allAuthors": [
-      "Mohammad Ghavidel‐Syooki",
-      "Jamshid Hassanzadeh",
+      "Paul K. Strother",
+      "Alfred Traverse",
       "Marco Vecoli"
     ],
-    "title": "Palynology and isotope geochronology of the Upper Ordovician–Silurian successions (Ghelli and Soltan Maidan Formations) in the Khoshyeilagh area, eastern Alborz Range, northern Iran; stratigraphic and palaeogeographic implications",
-    "publicationDate": "2011-01-29",
-    "year": 2011,
+    "title": "Cryptospores from the Hanadir Shale Member of the Qasim Formation, Ordovician (Darriwilian) of Saudi Arabia: taxonomy and systematics",
+    "publicationDate": "2014-10-13",
+    "year": 2014,
     "venue": "Review of Palaeobotany and Palynology",
-    "citations": 68,
-    "fwci": 0.9672,
+    "citations": 59,
+    "fwci": 3.2202,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
-      "Geological and Geochemical Analysis",
-      "Geological Studies and Exploration"
+      "Plant Diversity and Evolution",
+      "Paleontology and Evolutionary Biology"
     ],
     "institutions": [
-      "University of Tehran",
-      "California Institute of Technology",
-      "Centre National de la Recherche Scientifique",
-      "Université de Lille",
-      "Université Lille 1"
+      "Boston College",
+      "Pennsylvania State University",
+      "Saudi Aramco (Saudi Arabia)"
     ]
   },
   {
@@ -66922,8 +66993,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2007-01-01",
     "year": 2007,
     "venue": "Palynology",
-    "citations": 71,
-    "fwci": 1.3209,
+    "citations": 72,
+    "fwci": 1.3156,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Paleontology and Evolutionary Biology",
@@ -66942,36 +67013,42 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W2005364852",
-    "doi": "https://doi.org/10.1016/j.revpalbo.2014.08.018",
+    "workId": "https://openalex.org/W1989808170",
+    "doi": "https://doi.org/10.1016/j.revpalbo.2011.05.006",
     "program": "",
     "primaryAuthorOpenAlexId": "A5039685767",
     "allAuthorOpenAlexIds": [
       "A5039685767",
-      "A5073496917",
-      "A5011369024"
+      "A5018450545",
+      "A5019612695",
+      "A5038394462"
     ],
-    "firstAuthorLastName": "Strother",
+    "firstAuthorLastName": "Vecoli",
     "allAuthors": [
-      "Paul K. Strother",
-      "Alfred Traverse",
-      "Marco Vecoli"
+      "Marco Vecoli",
+      "Aurélien Delabroye",
+      "Amalia Spina",
+      "Olle Hints"
     ],
-    "title": "Cryptospores from the Hanadir Shale Member of the Qasim Formation, Ordovician (Darriwilian) of Saudi Arabia: taxonomy and systematics",
-    "publicationDate": "2014-10-13",
-    "year": 2014,
+    "title": "Cryptospore assemblages from Upper Ordovician (Katian–Hirnantian) strata of Anticosti Island, Québec, Canada, and Estonia: Palaeophytogeographic and palaeoclimatic implications",
+    "publicationDate": "2011-05-24",
+    "year": 2011,
     "venue": "Review of Palaeobotany and Palynology",
-    "citations": 58,
-    "fwci": 3.2322,
+    "citations": 56,
+    "fwci": 1.93,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Plant Diversity and Evolution",
       "Paleontology and Evolutionary Biology"
     ],
     "institutions": [
-      "Boston College",
-      "Pennsylvania State University",
-      "Saudi Aramco (Saudi Arabia)"
+      "Centre National de la Recherche Scientifique",
+      "University of Cagliari",
+      "Université Lille 1",
+      "Université Toulouse III - Paul Sabatier",
+      "Géosciences Environnement Toulouse",
+      "Research Institute for Geo-Hydrological Protection",
+      "Tallinn University of Technology"
     ]
   },
   {
@@ -67048,8 +67125,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2007-01-01",
     "year": 2007,
     "venue": "Revue de Micropaléontologie",
-    "citations": 56,
-    "fwci": 1.8857,
+    "citations": 57,
+    "fwci": 1.8794,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -67060,45 +67137,6 @@ export const worksTable: WorkTableRecord[] = [
       "Université de Bretagne Occidentale",
       "Geo-Ocean",
       "Saudi Aramco (Saudi Arabia)"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W1989808170",
-    "doi": "https://doi.org/10.1016/j.revpalbo.2011.05.006",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5039685767",
-    "allAuthorOpenAlexIds": [
-      "A5039685767",
-      "A5018450545",
-      "A5019612695",
-      "A5038394462"
-    ],
-    "firstAuthorLastName": "Vecoli",
-    "allAuthors": [
-      "Marco Vecoli",
-      "Aurélien Delabroye",
-      "Amalia Spina",
-      "Olle Hints"
-    ],
-    "title": "Cryptospore assemblages from Upper Ordovician (Katian–Hirnantian) strata of Anticosti Island, Québec, Canada, and Estonia: Palaeophytogeographic and palaeoclimatic implications",
-    "publicationDate": "2011-05-24",
-    "year": 2011,
-    "venue": "Review of Palaeobotany and Palynology",
-    "citations": 55,
-    "fwci": 1.9333,
-    "topics": [
-      "Paleontology and Stratigraphy of Fossils",
-      "Plant Diversity and Evolution",
-      "Paleontology and Evolutionary Biology"
-    ],
-    "institutions": [
-      "Centre National de la Recherche Scientifique",
-      "University of Cagliari",
-      "Université Lille 1",
-      "Université Toulouse III - Paul Sabatier",
-      "Géosciences Environnement Toulouse",
-      "Research Institute for Geo-Hydrological Protection",
-      "Tallinn University of Technology"
     ]
   },
   {
@@ -67156,8 +67194,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2017-05-26",
     "year": 2017,
     "venue": "AAPG Bulletin",
-    "citations": 46,
-    "fwci": 2.8693,
+    "citations": 47,
+    "fwci": 2.8644,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -67261,7 +67299,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2004,
     "venue": "Columbia University Press eBooks",
     "citations": 62,
-    "fwci": 2.3141,
+    "fwci": 2.3062,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Paleontology and Evolutionary Biology",
@@ -67287,8 +67325,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2009-08-12",
     "year": 2009,
     "venue": "Palaeogeography Palaeoclimatology Palaeoecology",
-    "citations": 45,
-    "fwci": 1.8591,
+    "citations": 46,
+    "fwci": 1.8571,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Plant Diversity and Evolution",
@@ -67329,6 +67367,43 @@ export const worksTable: WorkTableRecord[] = [
       "Bureau de Recherches Géologiques et Minières",
       "Centre National de la Recherche Scientifique",
       "Université Lille 1"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W1976008949",
+    "doi": "https://doi.org/10.1080/01916122.2010.491639",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5039685767",
+    "allAuthorOpenAlexIds": [
+      "A5039685767",
+      "A5018450545",
+      "A5038394462",
+      "A5088719239"
+    ],
+    "firstAuthorLastName": "Delabroye",
+    "allAuthors": [
+      "Aurélien Delabroye",
+      "Marco Vecoli",
+      "Olle Hints",
+      "Thomas Servais"
+    ],
+    "title": "Acritarchs from the Ordovician–Silurian boundary beds of the Valga-10 drill core, southern Estonia (Baltica) and their stratigraphical and palaeobiogeographical implications",
+    "publicationDate": "2011-05-26",
+    "year": 2011,
+    "venue": "Palynology",
+    "citations": 41,
+    "fwci": 1.4475,
+    "topics": [
+      "Paleontology and Stratigraphy of Fossils",
+      "Evolution and Paleontology Studies",
+      "Paleontology and Evolutionary Biology"
+    ],
+    "institutions": [
+      "Centre National de la Recherche Scientifique",
+      "Université Toulouse III - Paul Sabatier",
+      "Géosciences Environnement Toulouse",
+      "Université Lille 1",
+      "Tallinn University of Technology"
     ]
   },
   {
@@ -67397,8 +67472,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2007-08-09",
     "year": 2007,
     "venue": "Review of Palaeobotany and Palynology",
-    "citations": 45,
-    "fwci": 1.3209,
+    "citations": 46,
+    "fwci": 1.3156,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Evolution and Paleontology Studies",
@@ -67442,43 +67517,6 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W1976008949",
-    "doi": "https://doi.org/10.1080/01916122.2010.491639",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5039685767",
-    "allAuthorOpenAlexIds": [
-      "A5039685767",
-      "A5018450545",
-      "A5038394462",
-      "A5088719239"
-    ],
-    "firstAuthorLastName": "Delabroye",
-    "allAuthors": [
-      "Aurélien Delabroye",
-      "Marco Vecoli",
-      "Olle Hints",
-      "Thomas Servais"
-    ],
-    "title": "Acritarchs from the Ordovician–Silurian boundary beds of the Valga-10 drill core, southern Estonia (Baltica) and their stratigraphical and palaeobiogeographical implications",
-    "publicationDate": "2011-05-26",
-    "year": 2011,
-    "venue": "Palynology",
-    "citations": 40,
-    "fwci": 1.4451,
-    "topics": [
-      "Paleontology and Stratigraphy of Fossils",
-      "Evolution and Paleontology Studies",
-      "Paleontology and Evolutionary Biology"
-    ],
-    "institutions": [
-      "Centre National de la Recherche Scientifique",
-      "Université Toulouse III - Paul Sabatier",
-      "Géosciences Environnement Toulouse",
-      "Université Lille 1",
-      "Tallinn University of Technology"
-    ]
-  },
-  {
     "workId": "https://openalex.org/W1983374490",
     "doi": "https://doi.org/10.1016/j.palaeo.2012.02.029",
     "program": "",
@@ -67502,8 +67540,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2012-03-11",
     "year": 2012,
     "venue": "Palaeogeography Palaeoclimatology Palaeoecology",
-    "citations": 35,
-    "fwci": 1.4304,
+    "citations": 36,
+    "fwci": 1.4275,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Evolution and Paleontology Studies",
@@ -67582,8 +67620,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2006-12-06",
     "year": 2006,
     "venue": "Review of Palaeobotany and Palynology",
-    "citations": 39,
-    "fwci": 0.199,
+    "citations": 40,
+    "fwci": 0.1984,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Paleontology and Evolutionary Biology",
@@ -67616,8 +67654,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2010-09-13",
     "year": 2010,
     "venue": "Journal of South American Earth Sciences",
-    "citations": 32,
-    "fwci": 0.8583,
+    "citations": 33,
+    "fwci": 0.8553,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -67684,8 +67722,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2001-05-01",
     "year": 2001,
     "venue": "Review of Palaeobotany and Palynology",
-    "citations": 40,
-    "fwci": 2.5538,
+    "citations": 41,
+    "fwci": 2.5539,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Evolution and Paleontology Studies",
@@ -67721,7 +67759,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2004,
     "venue": "Columbia University Press eBooks",
     "citations": 39,
-    "fwci": 2.6447,
+    "fwci": 2.6357,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Protist diversity and phylogeny",
@@ -68092,6 +68130,47 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W2752535463",
+    "doi": "https://doi.org/10.1016/j.revmic.2017.06.003",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5039685767",
+    "allAuthorOpenAlexIds": [
+      "A5039685767",
+      "A5058654714",
+      "A5045478139",
+      "A5090141705",
+      "A5044489988"
+    ],
+    "firstAuthorLastName": "Vecoli",
+    "allAuthors": [
+      "Marco Vecoli",
+      "Charles H. Wellman",
+      "Philippe Gerrienne",
+      "Alain Le Hérissé",
+      "Philippe Steemans"
+    ],
+    "title": "Middle Ordovician cryptospores from the Saq-Hanadir transitional beds in the QSIM-801 well, Saudi Arabia",
+    "publicationDate": "2017-07-01",
+    "year": 2017,
+    "venue": "Revue de Micropaléontologie",
+    "citations": 19,
+    "fwci": 1.1458,
+    "topics": [
+      "Paleontology and Stratigraphy of Fossils",
+      "Paleontology and Evolutionary Biology",
+      "Plant Diversity and Evolution"
+    ],
+    "institutions": [
+      "Saudi Aramco (Saudi Arabia)",
+      "University of Sheffield",
+      "University of Liège",
+      "Centre National de la Recherche Scientifique",
+      "Université de Bretagne Occidentale",
+      "Institut Universitaire Européen de la Mer",
+      "Geo-Ocean"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W2120996157",
     "doi": "https://doi.org/10.1080/01916122.2014.944278",
     "program": "",
@@ -68130,47 +68209,6 @@ export const worksTable: WorkTableRecord[] = [
       "Université Lille 1",
       "State Key Laboratory of Palaeobiology and Stratigraphy",
       "Saudi Aramco (Saudi Arabia)"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W2752535463",
-    "doi": "https://doi.org/10.1016/j.revmic.2017.06.003",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5039685767",
-    "allAuthorOpenAlexIds": [
-      "A5039685767",
-      "A5058654714",
-      "A5045478139",
-      "A5090141705",
-      "A5044489988"
-    ],
-    "firstAuthorLastName": "Vecoli",
-    "allAuthors": [
-      "Marco Vecoli",
-      "Charles H. Wellman",
-      "Philippe Gerrienne",
-      "Alain Le Hérissé",
-      "Philippe Steemans"
-    ],
-    "title": "Middle Ordovician cryptospores from the Saq-Hanadir transitional beds in the QSIM-801 well, Saudi Arabia",
-    "publicationDate": "2017-07-01",
-    "year": 2017,
-    "venue": "Revue de Micropaléontologie",
-    "citations": 18,
-    "fwci": 1.1518,
-    "topics": [
-      "Paleontology and Stratigraphy of Fossils",
-      "Paleontology and Evolutionary Biology",
-      "Plant Diversity and Evolution"
-    ],
-    "institutions": [
-      "Saudi Aramco (Saudi Arabia)",
-      "University of Sheffield",
-      "University of Liège",
-      "Centre National de la Recherche Scientifique",
-      "Université de Bretagne Occidentale",
-      "Institut Universitaire Européen de la Mer",
-      "Geo-Ocean"
     ]
   },
   {
@@ -68248,6 +68286,38 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W2757585333",
+    "doi": "https://doi.org/10.1016/j.revmic.2017.08.002",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5039685767",
+    "allAuthorOpenAlexIds": [
+      "A5039685767",
+      "A5065401407",
+      "A5021079925"
+    ],
+    "firstAuthorLastName": "Al-Shawareb",
+    "allAuthors": [
+      "Ahmed Al-Shawareb",
+      "Merrell A. Miller",
+      "Marco Vecoli"
+    ],
+    "title": "Late Ordovician (Katian) chitinozoans from northwest Saudi Arabia: Biostratigraphic and paleoenvironmental implications",
+    "publicationDate": "2017-07-01",
+    "year": 2017,
+    "venue": "Revue de Micropaléontologie",
+    "citations": 16,
+    "fwci": 0.7161,
+    "topics": [
+      "Paleontology and Stratigraphy of Fossils",
+      "Paleontology and Evolutionary Biology",
+      "Evolution and Paleontology Studies"
+    ],
+    "institutions": [
+      "Saudi Aramco (Saudi Arabia)",
+      "University of Tulsa"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W2067148240",
     "doi": "https://doi.org/10.1016/s0016-6995(01)80001-2",
     "program": "",
@@ -68276,38 +68346,6 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "Ghent University",
       "Martin Luther University Halle-Wittenberg"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W2757585333",
-    "doi": "https://doi.org/10.1016/j.revmic.2017.08.002",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5039685767",
-    "allAuthorOpenAlexIds": [
-      "A5039685767",
-      "A5065401407",
-      "A5021079925"
-    ],
-    "firstAuthorLastName": "Al-Shawareb",
-    "allAuthors": [
-      "Ahmed Al-Shawareb",
-      "Merrell A. Miller",
-      "Marco Vecoli"
-    ],
-    "title": "Late Ordovician (Katian) chitinozoans from northwest Saudi Arabia: Biostratigraphic and paleoenvironmental implications",
-    "publicationDate": "2017-07-01",
-    "year": 2017,
-    "venue": "Revue de Micropaléontologie",
-    "citations": 15,
-    "fwci": 0.7173,
-    "topics": [
-      "Paleontology and Stratigraphy of Fossils",
-      "Paleontology and Evolutionary Biology",
-      "Evolution and Paleontology Studies"
-    ],
-    "institutions": [
-      "Saudi Aramco (Saudi Arabia)",
-      "University of Tulsa"
     ]
   },
   {
@@ -68677,7 +68715,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "",
     "citations": 11,
-    "fwci": 1.3457,
+    "fwci": 1.34,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological and Geochemical Analysis",
@@ -68965,6 +69003,38 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": []
   },
   {
+    "workId": "https://openalex.org/W2772481266",
+    "doi": "https://doi.org/10.1080/01916122.2017.1373241",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5039685767",
+    "allAuthorOpenAlexIds": [
+      "A5039685767",
+      "A5021079925",
+      "A5021666885"
+    ],
+    "firstAuthorLastName": "Miller",
+    "allAuthors": [
+      "Merrell A. Miller",
+      "Marco Vecoli",
+      "Christian Cesari"
+    ],
+    "title": "New palynomorphs from the Ordovician–Silurian boundary interval: Eastern North America and Saudi Arabia",
+    "publicationDate": "2017-12-15",
+    "year": 2017,
+    "venue": "Palynology",
+    "citations": 8,
+    "fwci": 0,
+    "topics": [
+      "Paleontology and Stratigraphy of Fossils",
+      "Paleontology and Evolutionary Biology",
+      "Protist diversity and phylogeny"
+    ],
+    "institutions": [
+      "University of Tulsa",
+      "Saudi Aramco (Saudi Arabia)"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W2085575216",
     "doi": "https://doi.org/10.1155/2010/872050",
     "program": "",
@@ -69005,38 +69075,6 @@ export const worksTable: WorkTableRecord[] = [
       "CEA Paris-Saclay",
       "Institut de Biologie et Technologies",
       "University of Bremen"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W2772481266",
-    "doi": "https://doi.org/10.1080/01916122.2017.1373241",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5039685767",
-    "allAuthorOpenAlexIds": [
-      "A5039685767",
-      "A5021079925",
-      "A5021666885"
-    ],
-    "firstAuthorLastName": "Miller",
-    "allAuthors": [
-      "Merrell A. Miller",
-      "Marco Vecoli",
-      "Christian Cesari"
-    ],
-    "title": "New palynomorphs from the Ordovician–Silurian boundary interval: Eastern North America and Saudi Arabia",
-    "publicationDate": "2017-12-15",
-    "year": 2017,
-    "venue": "Palynology",
-    "citations": 7,
-    "fwci": 0,
-    "topics": [
-      "Paleontology and Stratigraphy of Fossils",
-      "Paleontology and Evolutionary Biology",
-      "Protist diversity and phylogeny"
-    ],
-    "institutions": [
-      "University of Tulsa",
-      "Saudi Aramco (Saudi Arabia)"
     ]
   },
   {
@@ -69319,7 +69357,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2003,
     "venue": "HAL",
     "citations": 4,
-    "fwci": 4.2373,
+    "fwci": 4.2881,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geology and Paleoclimatology Research",
@@ -69346,7 +69384,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "SPE Middle East Oil and Gas Show and Conference",
     "citations": 3,
-    "fwci": 3.9829,
+    "fwci": 3.9716,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -70781,7 +70819,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2006,
     "venue": "",
     "citations": 96,
-    "fwci": 3.9648,
+    "fwci": 3.978,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -70816,7 +70854,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 1988,
     "venue": "SEPM (Society for Sedimentary Geology) eBooks",
     "citations": 74,
-    "fwci": 0.5329,
+    "fwci": 0.5308,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",
@@ -71099,7 +71137,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2008,
     "venue": "GEO 2008",
     "citations": 49,
-    "fwci": 20.0881,
+    "fwci": 20.1273,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",
@@ -71204,7 +71242,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2002,
     "venue": "SEPM (Society for Sedimentary Geology) eBooks",
     "citations": 45,
-    "fwci": 4.1116,
+    "fwci": 4.1304,
     "topics": [
       "Geological formations and processes",
       "Geological Studies and Exploration",
@@ -71368,7 +71406,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2016,
     "venue": "",
     "citations": 22,
-    "fwci": 6.7041,
+    "fwci": 6.693,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Studies and Exploration",
@@ -71616,7 +71654,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2010,
     "venue": "GEO 2010",
     "citations": 2,
-    "fwci": 2.7655,
+    "fwci": 2.7767,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",
@@ -72905,7 +72943,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2004,
     "venue": "",
     "citations": 60,
-    "fwci": 13.5844,
+    "fwci": 13.6726,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -73094,7 +73132,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2000,
     "venue": "",
     "citations": 58,
-    "fwci": 3.1463,
+    "fwci": 3.1417,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological Studies and Exploration",
@@ -74127,7 +74165,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2000,
     "venue": "",
     "citations": 31,
-    "fwci": 1.0516,
+    "fwci": 1.0472,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological Studies and Exploration",
@@ -74459,7 +74497,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2008,
     "venue": "Fossils and strata",
     "citations": 16,
-    "fwci": 1.7205,
+    "fwci": 1.7323,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Evolution and Paleontology Studies",
@@ -74598,7 +74636,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "The Geological Society of London on behalf of The Micropalaeontological Society eBooks",
     "citations": 14,
-    "fwci": 0.6728,
+    "fwci": 0.67,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geology and Paleoclimatology Research",
@@ -74873,7 +74911,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "Elsevier eBooks",
     "citations": 10,
-    "fwci": 1.2063,
+    "fwci": 1.2028,
     "topics": [
       "Global Energy and Sustainability Research",
       "Climate Change Policy and Economics",
@@ -74925,7 +74963,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "Elsevier eBooks",
     "citations": 9,
-    "fwci": 3.2034,
+    "fwci": 3.2092,
     "topics": [
       "Earth Systems and Cosmic Evolution",
       "Climate Change and Environmental Impact",
@@ -75011,7 +75049,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "Elsevier eBooks",
     "citations": 8,
-    "fwci": 1.726,
+    "fwci": 1.7354,
     "topics": [
       "Energy, Environment, Economic Growth",
       "Global Energy and Sustainability Research",
@@ -75073,7 +75111,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2015,
     "venue": "Elsevier eBooks",
     "citations": 7,
-    "fwci": 1.4687,
+    "fwci": 1.4756,
     "topics": [
       "Atmospheric and Environmental Gas Dynamics",
       "Hydrocarbon exploration and reservoir analysis",
@@ -75098,7 +75136,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "Sustainable development goals series",
     "citations": 8,
-    "fwci": 2.3261,
+    "fwci": 2.3235,
     "topics": [
       "Global Energy and Sustainability Research",
       "Environmental and Ecological Studies",
@@ -75152,6 +75190,33 @@ export const worksTable: WorkTableRecord[] = [
       "Quaid-i-Azam University",
       "University of Vienna",
       "University of Leicester",
+      "British Geological Survey"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W2948001292",
+    "doi": "https://doi.org/10.1111/1755-6724.14247",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5040147688",
+    "allAuthorOpenAlexIds": [
+      "A5040147688"
+    ],
+    "firstAuthorLastName": "Stephenson",
+    "allAuthors": [
+      "Michael H. Stephenson"
+    ],
+    "title": "The Uses and Benefits of Big Data for Geological Surveys",
+    "publicationDate": "2019-05-01",
+    "year": 2019,
+    "venue": "Acta Geologica Sinica - English Edition",
+    "citations": 7,
+    "fwci": 0.2307,
+    "topics": [
+      "Big Data Technologies and Applications",
+      "Geological Modeling and Analysis",
+      "Geochemistry and Geologic Mapping"
+    ],
+    "institutions": [
       "British Geological Survey"
     ]
   },
@@ -75211,7 +75276,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Facies",
     "citations": 5,
-    "fwci": 0.7515,
+    "fwci": 0.7433,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -75315,33 +75380,6 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "Chinese Academy of Sciences",
       "Institute of Geology and Geophysics",
-      "British Geological Survey"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W2948001292",
-    "doi": "https://doi.org/10.1111/1755-6724.14247",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5040147688",
-    "allAuthorOpenAlexIds": [
-      "A5040147688"
-    ],
-    "firstAuthorLastName": "Stephenson",
-    "allAuthors": [
-      "Michael H. Stephenson"
-    ],
-    "title": "The Uses and Benefits of Big Data for Geological Surveys",
-    "publicationDate": "2019-05-01",
-    "year": 2019,
-    "venue": "Acta Geologica Sinica - English Edition",
-    "citations": 6,
-    "fwci": 0.2322,
-    "topics": [
-      "Big Data Technologies and Applications",
-      "Geological Modeling and Analysis",
-      "Geochemistry and Geologic Mapping"
-    ],
-    "institutions": [
       "British Geological Survey"
     ]
   },
@@ -75473,7 +75511,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Stratigraphy and Geological Correlation",
     "citations": 4,
-    "fwci": 0.6012,
+    "fwci": 0.5946,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -75501,7 +75539,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2013,
     "venue": "Elsevier eBooks",
     "citations": 4,
-    "fwci": 3.6684,
+    "fwci": 3.6825,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Carbon Dioxide Capture Technologies",
@@ -75738,7 +75776,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2013,
     "venue": "Elsevier eBooks",
     "citations": 2,
-    "fwci": 0.8333,
+    "fwci": 0.8296,
     "topics": [
       "Carbon Dioxide Capture Technologies",
       "CO2 Sequestration and Geologic Interactions",
@@ -75763,36 +75801,11 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2013,
     "venue": "Elsevier eBooks",
     "citations": 2,
-    "fwci": 1.8211,
+    "fwci": 1.8231,
     "topics": [
       "Global Energy and Sustainability Research",
       "Climate Change Policy and Economics",
       "Energy, Environment, Economic Growth"
-    ],
-    "institutions": []
-  },
-  {
-    "workId": "https://openalex.org/W2794963534",
-    "doi": "https://doi.org/10.1016/b978-0-12-812021-7.00005-1",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5040147688",
-    "allAuthorOpenAlexIds": [
-      "A5040147688"
-    ],
-    "firstAuthorLastName": "Stephenson",
-    "allAuthors": [
-      "Michael H. Stephenson"
-    ],
-    "title": "Geology and the Reduction of Emissions",
-    "publicationDate": "2018-01-01",
-    "year": 2018,
-    "venue": "Elsevier eBooks",
-    "citations": 2,
-    "fwci": 0.4494,
-    "topics": [
-      "CO2 Sequestration and Geologic Interactions",
-      "Carbon Dioxide Capture Technologies",
-      "Climate Change and Geoengineering"
     ],
     "institutions": []
   },
@@ -75822,6 +75835,31 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": []
   },
   {
+    "workId": "https://openalex.org/W2794963534",
+    "doi": "https://doi.org/10.1016/b978-0-12-812021-7.00005-1",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5040147688",
+    "allAuthorOpenAlexIds": [
+      "A5040147688"
+    ],
+    "firstAuthorLastName": "Stephenson",
+    "allAuthors": [
+      "Michael H. Stephenson"
+    ],
+    "title": "Geology and the Reduction of Emissions",
+    "publicationDate": "2018-01-01",
+    "year": 2018,
+    "venue": "Elsevier eBooks",
+    "citations": 2,
+    "fwci": 0.4472,
+    "topics": [
+      "CO2 Sequestration and Geologic Interactions",
+      "Carbon Dioxide Capture Technologies",
+      "Climate Change and Geoengineering"
+    ],
+    "institutions": []
+  },
+  {
     "workId": "https://openalex.org/W110248317",
     "doi": "https://doi.org/10.1016/b978-0-12-801606-0.00003-0",
     "program": "",
@@ -75838,7 +75876,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2015,
     "venue": "Elsevier eBooks",
     "citations": 1,
-    "fwci": 1.1189,
+    "fwci": 1.1171,
     "topics": [
       "Hydraulic Fracturing and Reservoir Analysis",
       "Atmospheric and Environmental Gas Dynamics",
@@ -77535,7 +77573,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "SEPM (Society for Sedimentary Geology) eBooks",
     "citations": 23,
-    "fwci": 5.9886,
+    "fwci": 6.0039,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -77637,6 +77675,37 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "King Fahd University of Petroleum and Minerals",
       "University of Kansas"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W4413136659",
+    "doi": "https://doi.org/10.1016/j.marpetgeo.2025.107577",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5040857714",
+    "allAuthorOpenAlexIds": [
+      "A5040857714",
+      "A5000915808",
+      "A5064720324"
+    ],
+    "firstAuthorLastName": "Refaat",
+    "allAuthors": [
+      "Ahmed Refaat",
+      "Hassan A. Eltom",
+      "Ammar El‐Husseiny"
+    ],
+    "title": "On the limitations of spot permeability measurements to quantify bulk permeability of bioturbated reservoirs: Insights from digital rock physics modeling",
+    "publicationDate": "2025-08-08",
+    "year": 2025,
+    "venue": "Marine and Petroleum Geology",
+    "citations": 3,
+    "fwci": 1.1608,
+    "topics": [
+      "Hydrocarbon exploration and reservoir analysis",
+      "Enhanced Oil Recovery Techniques",
+      "Geological formations and processes"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals"
     ]
   },
   {
@@ -77754,42 +77823,11 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Marine and Petroleum Geology",
     "citations": 2,
-    "fwci": 0.687,
+    "fwci": 0.6799,
     "topics": [
       "Geophysical and Geoelectrical Methods",
       "Hydrocarbon exploration and reservoir analysis",
       "Enhanced Oil Recovery Techniques"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W4413136659",
-    "doi": "https://doi.org/10.1016/j.marpetgeo.2025.107577",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5040857714",
-    "allAuthorOpenAlexIds": [
-      "A5040857714",
-      "A5000915808",
-      "A5064720324"
-    ],
-    "firstAuthorLastName": "Refaat",
-    "allAuthors": [
-      "Ahmed Refaat",
-      "Hassan A. Eltom",
-      "Ammar El‐Husseiny"
-    ],
-    "title": "On the limitations of spot permeability measurements to quantify bulk permeability of bioturbated reservoirs: Insights from digital rock physics modeling",
-    "publicationDate": "2025-08-08",
-    "year": 2025,
-    "venue": "Marine and Petroleum Geology",
-    "citations": 2,
-    "fwci": 0.7739,
-    "topics": [
-      "Hydrocarbon exploration and reservoir analysis",
-      "Enhanced Oil Recovery Techniques",
-      "Geological formations and processes"
     ],
     "institutions": [
       "King Fahd University of Petroleum and Minerals"
@@ -78119,7 +78157,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "International Petroleum Technology Conference",
     "citations": 3,
-    "fwci": 1.2414,
+    "fwci": 1.2412,
     "topics": [
       "Geological formations and processes",
       "Geological Modeling and Analysis",
@@ -78158,7 +78196,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2015,
     "venue": "Proceedings",
     "citations": 1,
-    "fwci": 0.8971,
+    "fwci": 0.8997,
     "topics": [
       "Seismic Imaging and Inversion Techniques",
       "Hydrocarbon exploration and reservoir analysis",
@@ -78699,7 +78737,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Sedimentology",
     "citations": 8,
-    "fwci": 3.331,
+    "fwci": 3.2979,
     "topics": [
       "Geological formations and processes",
       "Aeolian processes and effects",
@@ -78727,7 +78765,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2017,
     "venue": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition",
     "citations": 10,
-    "fwci": 5.7617,
+    "fwci": 5.7579,
     "topics": [
       "Geological formations and processes",
       "Aeolian processes and effects",
@@ -78754,7 +78792,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "International Petroleum Technology Conference",
     "citations": 10,
-    "fwci": 4.6972,
+    "fwci": 4.691,
     "topics": [
       "Geological formations and processes",
       "Aeolian processes and effects",
@@ -78787,7 +78825,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "International Petroleum Technology Conference",
     "citations": 4,
-    "fwci": 6.5603,
+    "fwci": 6.5373,
     "topics": [
       "Geological formations and processes",
       "Geological Studies and Exploration",
@@ -78819,7 +78857,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
     "citations": 1,
-    "fwci": 2.4402,
+    "fwci": 2.4425,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -79350,7 +79388,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "EAGE Conference and Exhibition incorporating SPE EUROPEC",
     "citations": 9,
-    "fwci": 4.0045,
+    "fwci": 4.0274,
     "topics": [
       "Enhanced Oil Recovery Techniques",
       "Hydrocarbon exploration and reservoir analysis",
@@ -79984,7 +80022,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Geobiology",
     "citations": 31,
-    "fwci": 4.6593,
+    "fwci": 4.6082,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geochemistry and Elemental Analysis",
@@ -80655,8 +80693,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2011-09-01",
     "year": 2011,
     "venue": "Clay Minerals",
-    "citations": 29,
-    "fwci": 0.6334,
+    "citations": 30,
+    "fwci": 0.6337,
     "topics": [
       "Geological and Geochemical Analysis",
       "Nuclear materials and radiation effects",
@@ -80691,8 +80729,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2013-06-20",
     "year": 2013,
     "venue": "Research Journal of Environmental and Earth Sciences",
-    "citations": 26,
-    "fwci": 0.9616,
+    "citations": 27,
+    "fwci": 0.9601,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",
@@ -80987,7 +81025,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2013,
     "venue": "Wiley eBooks",
     "citations": 18,
-    "fwci": 0.5478,
+    "fwci": 0.5508,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",
@@ -81416,7 +81454,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "Advances in Science, Technology & Innovation/Advances in science, technology & innovation",
     "citations": 10,
-    "fwci": 0.865,
+    "fwci": 0.8653,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -81943,7 +81981,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Advances in Science, Technology & Innovation/Advances in science, technology & innovation",
     "citations": 3,
-    "fwci": 2.1638,
+    "fwci": 2.1666,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -81979,7 +82017,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "Advances in Science, Technology & Innovation/Advances in science, technology & innovation",
     "citations": 2,
-    "fwci": 2.1204,
+    "fwci": 2.1274,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geochemistry and Elemental Analysis",
@@ -82015,7 +82053,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "Advances in Science, Technology & Innovation/Advances in science, technology & innovation",
     "citations": 2,
-    "fwci": 3.2801,
+    "fwci": 3.2687,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -82045,7 +82083,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
     "citations": 2,
-    "fwci": 1.4425,
+    "fwci": 1.4444,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -82080,7 +82118,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Advances in Science, Technology & Innovation/Advances in science, technology & innovation",
     "citations": 2,
-    "fwci": 5.0916,
+    "fwci": 5.127,
     "topics": [
       "Geological and Geochemical Analysis",
       "Paleontology and Stratigraphy of Fossils",
@@ -82090,37 +82128,6 @@ export const worksTable: WorkTableRecord[] = [
       "Sultan Qaboos University",
       "University of Regina",
       "Qatar University"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W4392965282",
-    "doi": "https://doi.org/10.1007/978-3-031-48758-3_74",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5044806143",
-    "allAuthorOpenAlexIds": [
-      "A5044806143",
-      "A5094194386",
-      "A5109693356"
-    ],
-    "firstAuthorLastName": "Al-Nadabi",
-    "allAuthors": [
-      "Elham K. S. Al-Nadabi",
-      "Mohamed A. K. El‐Ghali",
-      "Alex Ilic"
-    ],
-    "title": "Petrophysical Properties of the Late Carboniferous and Early Permian Glaciogenic Reservoirs: An Example from Al Khlata Formation, Block 56, Eastern Flank of South Oman Salt Basin",
-    "publicationDate": "2024-03-20",
-    "year": 2024,
-    "venue": "Advances in Science, Technology & Innovation/Advances in science, technology & innovation",
-    "citations": 1,
-    "fwci": 1.0602,
-    "topics": [
-      "Hydrocarbon exploration and reservoir analysis",
-      "Geological formations and processes",
-      "Geological Studies and Exploration"
-    ],
-    "institutions": [
-      "Sultan Qaboos University"
     ]
   },
   {
@@ -82196,6 +82203,39 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W4392685312",
+    "doi": "https://doi.org/10.1190/iceg2023-077.1",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5044806143",
+    "allAuthorOpenAlexIds": [
+      "A5044806143",
+      "A5078036264",
+      "A5050277999",
+      "A5081695998"
+    ],
+    "firstAuthorLastName": "Farfour",
+    "allAuthors": [
+      "Mohammed Farfour",
+      "Talal K. Al-Hosni",
+      "Salah Al‐Khirbash",
+      "Mohamed A. K. El‐Ghali"
+    ],
+    "title": "Geophysical modeling helps interpret subsurface data: Example from North Oman",
+    "publicationDate": "2024-03-12",
+    "year": 2024,
+    "venue": "",
+    "citations": 1,
+    "fwci": 0,
+    "topics": [
+      "Geophysical and Geoelectrical Methods",
+      "Geological Modeling and Analysis",
+      "Geophysical Methods and Applications"
+    ],
+    "institutions": [
+      "Sultan Qaboos University"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W4392965157",
     "doi": "https://doi.org/10.1007/978-3-031-48758-3_4",
     "program": "",
@@ -82226,7 +82266,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "Advances in Science, Technology & Innovation/Advances in science, technology & innovation",
     "citations": 1,
-    "fwci": 1.6401,
+    "fwci": 1.6343,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -82237,6 +82277,37 @@ export const worksTable: WorkTableRecord[] = [
       "Novosibirsk State University",
       "University of Regina",
       "Qatar University"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W4392965282",
+    "doi": "https://doi.org/10.1007/978-3-031-48758-3_74",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5044806143",
+    "allAuthorOpenAlexIds": [
+      "A5044806143",
+      "A5094194386",
+      "A5109693356"
+    ],
+    "firstAuthorLastName": "Al-Nadabi",
+    "allAuthors": [
+      "Elham K. S. Al-Nadabi",
+      "Mohamed A. K. El‐Ghali",
+      "Alex Ilic"
+    ],
+    "title": "Petrophysical Properties of the Late Carboniferous and Early Permian Glaciogenic Reservoirs: An Example from Al Khlata Formation, Block 56, Eastern Flank of South Oman Salt Basin",
+    "publicationDate": "2024-03-20",
+    "year": 2024,
+    "venue": "Advances in Science, Technology & Innovation/Advances in science, technology & innovation",
+    "citations": 1,
+    "fwci": 1.0637,
+    "topics": [
+      "Hydrocarbon exploration and reservoir analysis",
+      "Geological formations and processes",
+      "Geological Studies and Exploration"
+    ],
+    "institutions": [
+      "Sultan Qaboos University"
     ]
   },
   {
@@ -82305,7 +82376,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Advances in Science, Technology & Innovation/Advances in science, technology & innovation",
     "citations": 1,
-    "fwci": 0.9976,
+    "fwci": 0.9986,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -82342,7 +82413,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Advances in Science, Technology & Innovation/Advances in science, technology & innovation",
     "citations": 1,
-    "fwci": 0.9976,
+    "fwci": 0.9986,
     "topics": [
       "Geological formations and processes",
       "Geological and Geophysical Studies",
@@ -82388,7 +82459,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Advances in Science, Technology & Innovation/Advances in science, technology & innovation",
     "citations": 1,
-    "fwci": 0.9976,
+    "fwci": 0.9986,
     "topics": [
       "Geological formations and processes",
       "Geochemistry and Elemental Analysis",
@@ -82430,7 +82501,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Advances in Science, Technology & Innovation/Advances in science, technology & innovation",
     "citations": 1,
-    "fwci": 0.9976,
+    "fwci": 0.9986,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -83577,7 +83648,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "American Association of Petroleum Geologists eBooks",
     "citations": 16,
-    "fwci": 2.0981,
+    "fwci": 2.1031,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -83947,7 +84018,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2016,
     "venue": "Frontiers in earth sciences",
     "citations": 6,
-    "fwci": 1.3408,
+    "fwci": 1.3386,
     "topics": [
       "Geological and Geophysical Studies",
       "Geological Studies and Exploration",
@@ -84018,7 +84089,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2010,
     "venue": "GEO 2010",
     "citations": 2,
-    "fwci": 5.5311,
+    "fwci": 5.5535,
     "topics": [
       "Geological formations and processes",
       "Geological Modeling and Analysis",
@@ -99489,7 +99560,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "SPE/IADC Middle East Drilling Technology Conference and Exhibition",
     "citations": 4,
-    "fwci": 1.5034,
+    "fwci": 1.5103,
     "topics": [
       "Drilling and Well Engineering",
       "Hydrocarbon exploration and reservoir analysis",
@@ -99523,7 +99594,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2011,
     "venue": "Springer eBooks",
     "citations": 2,
-    "fwci": 0.7328,
+    "fwci": 0.7377,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",
@@ -99916,8 +99987,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2016-01-01",
     "year": 2016,
     "venue": "International Journal of Analytical Chemistry",
-    "citations": 42,
-    "fwci": 1.2822,
+    "citations": 43,
+    "fwci": 1.2795,
     "topics": [
       "Concrete and Cement Materials Research",
       "Advanced ceramic materials synthesis",
@@ -100918,7 +100989,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Geofluids",
     "citations": 2,
-    "fwci": 0.3006,
+    "fwci": 0.2973,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological and Geochemical Analysis",
@@ -100987,7 +101058,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "AIP conference proceedings",
     "citations": 1,
-    "fwci": 1.0602,
+    "fwci": 1.0637,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Methane Hydrates and Related Phenomena",
@@ -101488,7 +101559,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "The Leading Edge",
     "citations": 10,
-    "fwci": 1.2018,
+    "fwci": 1.1894,
     "topics": [
       "Seismic Imaging and Inversion Techniques",
       "Seismic Waves and Analysis",
@@ -101522,7 +101593,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "Second International Meeting for Applied Geoscience & Energy",
     "citations": 15,
-    "fwci": 6.058,
+    "fwci": 6.0573,
     "topics": [
       "Seismic Waves and Analysis",
       "Seismic Imaging and Inversion Techniques",
@@ -101637,41 +101708,6 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W4409098305",
-    "doi": "https://doi.org/10.1190/tle44040295.1",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5052123503",
-    "allAuthorOpenAlexIds": [
-      "A5052123503",
-      "A5089898416",
-      "A5080833208",
-      "A5012078441",
-      "A5084495777"
-    ],
-    "firstAuthorLastName": "Alshuhail",
-    "allAuthors": [
-      "Abdulrahman Alshuhail",
-      "C. Tsingas",
-      "Ezzedeen Alfataierge",
-      "Daniele Colombo",
-      "Abdulmohsen Alali"
-    ],
-    "title": "Robotics and automation applications across the seismic value chain: A new era is emerging",
-    "publicationDate": "2025-04-01",
-    "year": 2025,
-    "venue": "The Leading Edge",
-    "citations": 1,
-    "fwci": 0.3435,
-    "topics": [
-      "Seismic Imaging and Inversion Techniques",
-      "Geophysics and Sensor Technology",
-      "Robotics and Automated Systems"
-    ],
-    "institutions": [
-      "Saudi Aramco (Saudi Arabia)"
-    ]
-  },
-  {
     "workId": "https://openalex.org/W4412775537",
     "doi": "https://doi.org/10.3997/2214-4609.2025641005",
     "program": "",
@@ -101732,6 +101768,41 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "Saudi Aramco (Saudi Arabia)",
       "Curtin University"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W4409098305",
+    "doi": "https://doi.org/10.1190/tle44040295.1",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5052123503",
+    "allAuthorOpenAlexIds": [
+      "A5052123503",
+      "A5089898416",
+      "A5080833208",
+      "A5012078441",
+      "A5084495777"
+    ],
+    "firstAuthorLastName": "Alshuhail",
+    "allAuthors": [
+      "Abdulrahman Alshuhail",
+      "C. Tsingas",
+      "Ezzedeen Alfataierge",
+      "Daniele Colombo",
+      "Abdulmohsen Alali"
+    ],
+    "title": "Robotics and automation applications across the seismic value chain: A new era is emerging",
+    "publicationDate": "2025-04-01",
+    "year": 2025,
+    "venue": "The Leading Edge",
+    "citations": 1,
+    "fwci": 0.34,
+    "topics": [
+      "Seismic Imaging and Inversion Techniques",
+      "Geophysics and Sensor Technology",
+      "Robotics and Automated Systems"
+    ],
+    "institutions": [
+      "Saudi Aramco (Saudi Arabia)"
     ]
   },
   {
@@ -101824,7 +101895,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "Offshore Technology Conference",
     "citations": 5,
-    "fwci": 1.8223,
+    "fwci": 1.8229,
     "topics": [
       "Advanced Fiber Optic Sensors",
       "Flow Measurement and Analysis",
@@ -102153,7 +102224,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "Offshore Technology Conference",
     "citations": 1,
-    "fwci": 0.3645,
+    "fwci": 0.3646,
     "topics": [
       "Advanced Fiber Optic Sensors",
       "Seismic Waves and Analysis",
@@ -102605,8 +102676,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2001-07-01",
     "year": 2001,
     "venue": "GeoArabia",
-    "citations": 607,
-    "fwci": 7.9186,
+    "citations": 610,
+    "fwci": 7.9066,
     "topics": [
       "Geological Studies and Exploration",
       "Hydrocarbon exploration and reservoir analysis",
@@ -102636,8 +102707,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1996-01-01",
     "year": 1996,
     "venue": "Geology",
-    "citations": 196,
-    "fwci": 2.775,
+    "citations": 197,
+    "fwci": 2.7752,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Plant Diversity and Evolution",
@@ -102686,6 +102757,33 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W2056293580",
+    "doi": "https://doi.org/10.1016/0034-6667(95)00040-5",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5054134454",
+    "allAuthorOpenAlexIds": [
+      "A5054134454"
+    ],
+    "firstAuthorLastName": "Al-Hajri",
+    "allAuthors": [
+      "Sa’id A. Al-Hajri"
+    ],
+    "title": "Biostratigraphy of the Ordovician chitinozoa of northwestern Saudi Arabia",
+    "publicationDate": "1995-11-01",
+    "year": 1995,
+    "venue": "Review of Palaeobotany and Palynology",
+    "citations": 64,
+    "fwci": 0.4285,
+    "topics": [
+      "Paleontology and Stratigraphy of Fossils",
+      "Paleontology and Evolutionary Biology",
+      "Evolution and Paleontology Studies"
+    ],
+    "institutions": [
+      "Saudi Aramco (Saudi Arabia)"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W2003091363",
     "doi": "https://doi.org/10.1016/j.revpalbo.2014.10.005",
     "program": "",
@@ -102711,8 +102809,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2014-11-05",
     "year": 2014,
     "venue": "Review of Palaeobotany and Palynology",
-    "citations": 43,
-    "fwci": 2.4241,
+    "citations": 44,
+    "fwci": 2.4152,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Paleontology and Evolutionary Biology",
@@ -102726,33 +102824,6 @@ export const worksTable: WorkTableRecord[] = [
       "Ghent University",
       "Saudi Aramco (Saudi Arabia)",
       "University of Sheffield"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W2056293580",
-    "doi": "https://doi.org/10.1016/0034-6667(95)00040-5",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5054134454",
-    "allAuthorOpenAlexIds": [
-      "A5054134454"
-    ],
-    "firstAuthorLastName": "Al-Hajri",
-    "allAuthors": [
-      "Sa’id A. Al-Hajri"
-    ],
-    "title": "Biostratigraphy of the Ordovician chitinozoa of northwestern Saudi Arabia",
-    "publicationDate": "1995-11-01",
-    "year": 1995,
-    "venue": "Review of Palaeobotany and Palynology",
-    "citations": 63,
-    "fwci": 0.4279,
-    "topics": [
-      "Paleontology and Stratigraphy of Fossils",
-      "Paleontology and Evolutionary Biology",
-      "Evolution and Paleontology Studies"
-    ],
-    "institutions": [
-      "Saudi Aramco (Saudi Arabia)"
     ]
   },
   {
@@ -102777,8 +102848,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1999-01-01",
     "year": 1999,
     "venue": "GeoArabia",
-    "citations": 50,
-    "fwci": 1.7476,
+    "citations": 51,
+    "fwci": 1.7368,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Hydrocarbon exploration and reservoir analysis",
@@ -102839,8 +102910,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2000-01-01",
     "year": 2000,
     "venue": "",
-    "citations": 39,
-    "fwci": 2.6291,
+    "citations": 40,
+    "fwci": 2.6181,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Paleontology and Evolutionary Biology",
@@ -102872,7 +102943,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2000,
     "venue": "",
     "citations": 37,
-    "fwci": 2.1033,
+    "fwci": 2.0945,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological Studies and Exploration",
@@ -102916,6 +102987,44 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W2043876474",
+    "doi": "https://doi.org/10.1016/j.revpalbo.2014.08.010",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5054134454",
+    "allAuthorOpenAlexIds": [
+      "A5054134454",
+      "A5111534349",
+      "A5021079925",
+      "A5033788286"
+    ],
+    "firstAuthorLastName": "Paris",
+    "allAuthors": [
+      "Florentin Paris",
+      "Merrell A. Miller",
+      "Sa’id A. Al-Hajri",
+      "Jan Zalasiewicz"
+    ],
+    "title": "Early Silurian chitinozoans from the Qusaiba type area, North Central Saudi Arabia",
+    "publicationDate": "2014-09-16",
+    "year": 2014,
+    "venue": "Review of Palaeobotany and Palynology",
+    "citations": 21,
+    "fwci": 1.2881,
+    "topics": [
+      "Paleontology and Stratigraphy of Fossils",
+      "Paleontology and Evolutionary Biology",
+      "Evolution and Paleontology Studies"
+    ],
+    "institutions": [
+      "Centre National de la Recherche Scientifique",
+      "Géosciences Rennes",
+      "Université Rennes 1",
+      "Université de Rennes",
+      "Saudi Aramco (Saudi Arabia)",
+      "University of Leicester"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W1973948464",
     "doi": "https://doi.org/10.1016/j.revpalbo.2014.08.013",
     "program": "",
@@ -102952,44 +103061,6 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W2043876474",
-    "doi": "https://doi.org/10.1016/j.revpalbo.2014.08.010",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5054134454",
-    "allAuthorOpenAlexIds": [
-      "A5054134454",
-      "A5111534349",
-      "A5021079925",
-      "A5033788286"
-    ],
-    "firstAuthorLastName": "Paris",
-    "allAuthors": [
-      "Florentin Paris",
-      "Merrell A. Miller",
-      "Sa’id A. Al-Hajri",
-      "Jan Zalasiewicz"
-    ],
-    "title": "Early Silurian chitinozoans from the Qusaiba type area, North Central Saudi Arabia",
-    "publicationDate": "2014-09-16",
-    "year": 2014,
-    "venue": "Review of Palaeobotany and Palynology",
-    "citations": 20,
-    "fwci": 1.2898,
-    "topics": [
-      "Paleontology and Stratigraphy of Fossils",
-      "Paleontology and Evolutionary Biology",
-      "Evolution and Paleontology Studies"
-    ],
-    "institutions": [
-      "Centre National de la Recherche Scientifique",
-      "Géosciences Rennes",
-      "Université Rennes 1",
-      "Université de Rennes",
-      "Saudi Aramco (Saudi Arabia)",
-      "University of Leicester"
-    ]
-  },
-  {
     "workId": "https://openalex.org/W3103362397",
     "doi": "https://doi.org/10.2113/9781733475709-09",
     "program": "",
@@ -103012,7 +103083,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2000,
     "venue": "",
     "citations": 26,
-    "fwci": 1.5774,
+    "fwci": 1.5709,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -103043,8 +103114,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2000-01-01",
     "year": 2000,
     "venue": "",
-    "citations": 22,
-    "fwci": 1.0488,
+    "citations": 23,
+    "fwci": 1.0472,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -103082,7 +103153,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2001,
     "venue": "American Association of Petroleum Geologists eBooks",
     "citations": 16,
-    "fwci": 1.1349,
+    "fwci": 1.1374,
     "topics": [
       "Geological Studies and Exploration",
       "Geological and Geophysical Studies",
@@ -103117,7 +103188,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2000,
     "venue": "",
     "citations": 15,
-    "fwci": 1.5774,
+    "fwci": 1.5709,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological Studies and Exploration",
@@ -103583,8 +103654,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2009-02-01",
     "year": 2009,
     "venue": "Energy Procedia",
-    "citations": 197,
-    "fwci": 29.0178,
+    "citations": 198,
+    "fwci": 29.3464,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Carbon Dioxide Capture Technologies",
@@ -104455,8 +104526,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2019-02-01",
     "year": 2019,
     "venue": "Journal of Petroleum Science and Engineering",
-    "citations": 129,
-    "fwci": 5.2306,
+    "citations": 130,
+    "fwci": 5.2252,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Seismic Imaging and Inversion Techniques",
@@ -104955,7 +105026,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "Applied Sciences",
     "citations": 28,
-    "fwci": 3.1719,
+    "fwci": 3.1729,
     "topics": [
       "Geological formations and processes",
       "Geological Modeling and Analysis",
@@ -104989,7 +105060,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Marine Geophysical Research",
     "citations": 21,
-    "fwci": 2.9376,
+    "fwci": 2.9081,
     "topics": [
       "Geological formations and processes",
       "Geological Studies and Exploration",
@@ -105087,8 +105158,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2018-01-01",
     "year": 2018,
     "venue": "IEEE Access",
-    "citations": 33,
-    "fwci": 1.0038,
+    "citations": 34,
+    "fwci": 1.0942,
     "topics": [
       "Tensor decomposition and applications",
       "Seismic Waves and Analysis",
@@ -105298,7 +105369,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Earth and Space Science",
     "citations": 5,
-    "fwci": 1.7176,
+    "fwci": 1.6998,
     "topics": [
       "Seismic Imaging and Inversion Techniques",
       "Seismic Waves and Analysis",
@@ -105339,7 +105410,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Scientific Reports",
     "citations": 5,
-    "fwci": 1.7176,
+    "fwci": 1.6998,
     "topics": [
       "Seismic Imaging and Inversion Techniques",
       "Seismic Waves and Analysis",
@@ -105374,7 +105445,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2013,
     "venue": "SPE Middle East Oil and Gas Show and Conference",
     "citations": 27,
-    "fwci": 4.9532,
+    "fwci": 4.9664,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Seismic Imaging and Inversion Techniques",
@@ -105411,39 +105482,6 @@ export const worksTable: WorkTableRecord[] = [
       "CO2 Sequestration and Geologic Interactions",
       "Rock Mechanics and Modeling",
       "Hydraulic Fracturing and Reservoir Analysis"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W4360604124",
-    "doi": "https://doi.org/10.1016/j.marpetgeo.2023.106231",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5054922583",
-    "allAuthorOpenAlexIds": [
-      "A5054922583",
-      "A5018253069",
-      "A5006028315",
-      "A5056812780"
-    ],
-    "firstAuthorLastName": "Bargees",
-    "allAuthors": [
-      "Amen Bargees",
-      "Dicky Harishidayat",
-      "Naveed Iqbal",
-      "Abdullatif Abdulrahman Al-Shuhail"
-    ],
-    "title": "Automatic gas chimney detection from 3D seismic reflection data using a single amplitude attribute",
-    "publicationDate": "2023-03-23",
-    "year": 2023,
-    "venue": "Marine and Petroleum Geology",
-    "citations": 14,
-    "fwci": 1.6826,
-    "topics": [
-      "Seismic Imaging and Inversion Techniques",
-      "Hydrocarbon exploration and reservoir analysis",
-      "Geological Studies and Exploration"
     ],
     "institutions": [
       "King Fahd University of Petroleum and Minerals"
@@ -105564,6 +105602,39 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W4360604124",
+    "doi": "https://doi.org/10.1016/j.marpetgeo.2023.106231",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5054922583",
+    "allAuthorOpenAlexIds": [
+      "A5054922583",
+      "A5018253069",
+      "A5006028315",
+      "A5056812780"
+    ],
+    "firstAuthorLastName": "Bargees",
+    "allAuthors": [
+      "Amen Bargees",
+      "Dicky Harishidayat",
+      "Naveed Iqbal",
+      "Abdullatif Abdulrahman Al-Shuhail"
+    ],
+    "title": "Automatic gas chimney detection from 3D seismic reflection data using a single amplitude attribute",
+    "publicationDate": "2023-03-23",
+    "year": 2023,
+    "venue": "Marine and Petroleum Geology",
+    "citations": 14,
+    "fwci": 1.6652,
+    "topics": [
+      "Seismic Imaging and Inversion Techniques",
+      "Hydrocarbon exploration and reservoir analysis",
+      "Geological Studies and Exploration"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W4381846381",
     "doi": "https://doi.org/10.1109/tgrs.2023.3289151",
     "program": "",
@@ -105586,7 +105657,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "IEEE Transactions on Geoscience and Remote Sensing",
     "citations": 14,
-    "fwci": 0.873,
+    "fwci": 0.8634,
     "topics": [
       "Advanced Image Processing Techniques",
       "Seismic Imaging and Inversion Techniques",
@@ -105975,7 +106046,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "IEEE Transactions on Geoscience and Remote Sensing",
     "citations": 9,
-    "fwci": 0.9376,
+    "fwci": 0.9276,
     "topics": [
       "Underwater Acoustics Research",
       "Seismic Imaging and Inversion Techniques",
@@ -106208,7 +106279,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Results in Engineering",
     "citations": 2,
-    "fwci": 0.687,
+    "fwci": 0.6799,
     "topics": [
       "Seismic Imaging and Inversion Techniques",
       "Hydrocarbon exploration and reservoir analysis",
@@ -106569,46 +106640,6 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W4213291957",
-    "doi": "https://doi.org/10.2523/iptc-21877-ms",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5054922583",
-    "allAuthorOpenAlexIds": [
-      "A5054922583",
-      "A5061327523",
-      "A5029383522",
-      "A5100923491",
-      "A5048811713",
-      "A5008213975"
-    ],
-    "firstAuthorLastName": "Edigbue",
-    "allAuthors": [
-      "Paul Irikefe Edigbue",
-      "İsmail Demirci",
-      "Hamdan Hamdan",
-      "Abdullatif Abdulrahman Al-Shuhail",
-      "Irfan Akça",
-      "Pantelis M. Soupios",
-      "Emin Candansayar"
-    ],
-    "title": "Joint Inversion of Seismic and DC Geophysical Data Using Local and Global Optimization Algorithms",
-    "publicationDate": "2022-02-21",
-    "year": 2022,
-    "venue": "International Petroleum Technology Conference",
-    "citations": 8,
-    "fwci": 6.1698,
-    "topics": [
-      "Geophysical and Geoelectrical Methods",
-      "Seismic Imaging and Inversion Techniques",
-      "Geophysical Methods and Applications"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals",
-      "Ankara University",
-      "University of Sharjah"
-    ]
-  },
-  {
     "workId": "https://openalex.org/W4389450736",
     "doi": "https://doi.org/10.1029/2023ea003014",
     "program": "",
@@ -106633,7 +106664,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Earth and Space Science",
     "citations": 6,
-    "fwci": 0.7211,
+    "fwci": 0.7137,
     "topics": [
       "Seismic Imaging and Inversion Techniques",
       "Seismic Waves and Analysis",
@@ -106697,7 +106728,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "ASME-JSME-KSME Joint Fluids Engineering Conference (AJKFluids)",
     "citations": 8,
-    "fwci": 0.5744,
+    "fwci": 0.5786,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Hydraulic Fracturing and Reservoir Analysis",
@@ -106708,67 +106739,43 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W4410049630",
-    "doi": "https://doi.org/10.1038/s41598-025-00107-1",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5054922583",
-    "allAuthorOpenAlexIds": [
-      "A5054922583",
-      "A5056146807",
-      "A5077467560",
-      "A5064308430"
-    ],
-    "firstAuthorLastName": "Alfuraidan",
-    "allAuthors": [
-      "Monther Rashed Alfuraidan",
-      "Abdullatif Abdulrahman Al-Shuhail",
-      "Sherif M. Hanafy",
-      "Ibrahim O. Sarumi"
-    ],
-    "title": "Enhancing the accuracy of seismic velocity in near-surface layers through Laplacian spectra analysis of weighted graphs",
-    "publicationDate": "2025-05-03",
-    "year": 2025,
-    "venue": "Scientific Reports",
-    "citations": 1,
-    "fwci": 0.3435,
-    "topics": [
-      "Seismic Imaging and Inversion Techniques",
-      "Seismic Waves and Analysis",
-      "Geophysical Methods and Applications"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W4414264349",
-    "doi": "https://doi.org/10.2118/227264-ms",
+    "workId": "https://openalex.org/W4213291957",
+    "doi": "https://doi.org/10.2523/iptc-21877-ms",
     "program": "",
     "primaryAuthorOpenAlexId": "A5054922583",
     "allAuthorOpenAlexIds": [
       "A5054922583",
       "A5061327523",
-      "A5077467560"
+      "A5029383522",
+      "A5100923491",
+      "A5048811713",
+      "A5008213975"
     ],
     "firstAuthorLastName": "Edigbue",
     "allAuthors": [
       "Paul Irikefe Edigbue",
+      "İsmail Demirci",
+      "Hamdan Hamdan",
       "Abdullatif Abdulrahman Al-Shuhail",
-      "Sherif M. Hanafy"
+      "Irfan Akça",
+      "Pantelis M. Soupios",
+      "Emin Candansayar"
     ],
-    "title": "Explaining Deep Learning Models in Full Waveform Inversion: Enhancing Transparency in Seismic Data Interpretation",
-    "publicationDate": "2025-09-16",
-    "year": 2025,
-    "venue": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
-    "citations": 1,
-    "fwci": 3.5221,
+    "title": "Joint Inversion of Seismic and DC Geophysical Data Using Local and Global Optimization Algorithms",
+    "publicationDate": "2022-02-21",
+    "year": 2022,
+    "venue": "International Petroleum Technology Conference",
+    "citations": 8,
+    "fwci": 6.2161,
     "topics": [
-      "Seismic Imaging and Inversion Techniques",
       "Geophysical and Geoelectrical Methods",
-      "Explainable Artificial Intelligence (XAI)"
+      "Seismic Imaging and Inversion Techniques",
+      "Geophysical Methods and Applications"
     ],
     "institutions": [
-      "King Fahd University of Petroleum and Minerals"
+      "King Fahd University of Petroleum and Minerals",
+      "Ankara University",
+      "University of Sharjah"
     ]
   },
   {
@@ -106877,6 +106884,70 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W4410049630",
+    "doi": "https://doi.org/10.1038/s41598-025-00107-1",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5054922583",
+    "allAuthorOpenAlexIds": [
+      "A5054922583",
+      "A5056146807",
+      "A5077467560",
+      "A5064308430"
+    ],
+    "firstAuthorLastName": "Alfuraidan",
+    "allAuthors": [
+      "Monther Rashed Alfuraidan",
+      "Abdullatif Abdulrahman Al-Shuhail",
+      "Sherif M. Hanafy",
+      "Ibrahim O. Sarumi"
+    ],
+    "title": "Enhancing the accuracy of seismic velocity in near-surface layers through Laplacian spectra analysis of weighted graphs",
+    "publicationDate": "2025-05-03",
+    "year": 2025,
+    "venue": "Scientific Reports",
+    "citations": 1,
+    "fwci": 0.34,
+    "topics": [
+      "Seismic Imaging and Inversion Techniques",
+      "Seismic Waves and Analysis",
+      "Geophysical Methods and Applications"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W4414264349",
+    "doi": "https://doi.org/10.2118/227264-ms",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5054922583",
+    "allAuthorOpenAlexIds": [
+      "A5054922583",
+      "A5061327523",
+      "A5077467560"
+    ],
+    "firstAuthorLastName": "Edigbue",
+    "allAuthors": [
+      "Paul Irikefe Edigbue",
+      "Abdullatif Abdulrahman Al-Shuhail",
+      "Sherif M. Hanafy"
+    ],
+    "title": "Explaining Deep Learning Models in Full Waveform Inversion: Enhancing Transparency in Seismic Data Interpretation",
+    "publicationDate": "2025-09-16",
+    "year": 2025,
+    "venue": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
+    "citations": 1,
+    "fwci": 3.4978,
+    "topics": [
+      "Seismic Imaging and Inversion Techniques",
+      "Geophysical and Geoelectrical Methods",
+      "Explainable Artificial Intelligence (XAI)"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W3025362929",
     "doi": "https://doi.org/10.1061/9780784482964.004",
     "program": "",
@@ -106897,7 +106968,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "World Environmental and Water Resources Congress (EWRI)",
     "citations": 7,
-    "fwci": 2.3868,
+    "fwci": 2.4029,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Hydraulic Fracturing and Reservoir Analysis",
@@ -106957,7 +107028,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "World Environmental and Water Resources Congress (EWRI)",
     "citations": 6,
-    "fwci": 1.0787,
+    "fwci": 1.0834,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Hydraulic Fracturing and Reservoir Analysis",
@@ -107023,7 +107094,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2008,
     "venue": "Second International Meeting for Applied Geoscience & Energy",
     "citations": 5,
-    "fwci": 1.0803,
+    "fwci": 1.0947,
     "topics": [
       "Seismic Waves and Analysis",
       "Seismic Imaging and Inversion Techniques",
@@ -107173,7 +107244,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Arabian Journal for Science and Engineering",
     "citations": 4,
-    "fwci": 0.4807,
+    "fwci": 0.4758,
     "topics": [
       "Geophysical and Geoelectrical Methods",
       "Seismic Imaging and Inversion Techniques",
@@ -107246,7 +107317,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2017,
     "venue": "Proceedings",
     "citations": 4,
-    "fwci": 3.6852,
+    "fwci": 3.6853,
     "topics": [
       "Seismic Imaging and Inversion Techniques",
       "Hydraulic Fracturing and Reservoir Analysis",
@@ -107409,7 +107480,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2017,
     "venue": "Wiley eBooks",
     "citations": 3,
-    "fwci": 1.1584,
+    "fwci": 1.1618,
     "topics": [
       "Geological Studies and Exploration",
       "Seismic Imaging and Inversion Techniques",
@@ -107641,7 +107712,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2000,
     "venue": "Second International Meeting for Applied Geoscience & Energy",
     "citations": 3,
-    "fwci": 1.7045,
+    "fwci": 1.7223,
     "topics": [
       "Seismic Imaging and Inversion Techniques",
       "Hydrocarbon exploration and reservoir analysis",
@@ -107735,7 +107806,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "Advances in oil and gas exploration & production",
     "citations": 2,
-    "fwci": 0.7205,
+    "fwci": 0.7203,
     "topics": [
       "Image and Signal Denoising Methods",
       "Advanced Adaptive Filtering Techniques",
@@ -107765,7 +107836,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "Advances in oil and gas exploration & production",
     "citations": 2,
-    "fwci": 0.5257,
+    "fwci": 0.5301,
     "topics": [
       "Seismic Imaging and Inversion Techniques",
       "Geological Studies and Exploration",
@@ -107795,7 +107866,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2015,
     "venue": "Proceedings",
     "citations": 1,
-    "fwci": 0.8971,
+    "fwci": 0.8997,
     "topics": [
       "Seismic Imaging and Inversion Techniques",
       "Seismic Waves and Analysis",
@@ -107830,7 +107901,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2016,
     "venue": "EAGE Annual Conference & Exhibition",
     "citations": 1,
-    "fwci": 0.9089,
+    "fwci": 0.9102,
     "topics": [
       "Seismic Waves and Analysis",
       "Seismology and Earthquake Studies",
@@ -108126,39 +108197,6 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W4324056902",
-    "doi": "https://doi.org/10.1007/s13137-023-00214-z",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5054922583",
-    "allAuthorOpenAlexIds": [
-      "A5054922583",
-      "A5056146807",
-      "A5077467560",
-      "A5064308430"
-    ],
-    "firstAuthorLastName": "Alfuraidan",
-    "allAuthors": [
-      "Monther Rashed Alfuraidan",
-      "Abdullatif Abdulrahman Al-Shuhail",
-      "Sherif M. Hanafy",
-      "Ibrahim O. Sarumi"
-    ],
-    "title": "Approximation of seismic velocities from the spectrum of weighted graphs",
-    "publicationDate": "2023-03-13",
-    "year": 2023,
-    "venue": "GEM - International Journal on Geomathematics",
-    "citations": 1,
-    "fwci": 0.1202,
-    "topics": [
-      "Seismic Imaging and Inversion Techniques",
-      "Seismic Waves and Analysis",
-      "Graph theory and applications"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals"
-    ]
-  },
-  {
     "workId": "https://openalex.org/W2953843149",
     "doi": "https://doi.org/10.1080/08123985.2019.1624479",
     "program": "",
@@ -108227,6 +108265,39 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W4324056902",
+    "doi": "https://doi.org/10.1007/s13137-023-00214-z",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5054922583",
+    "allAuthorOpenAlexIds": [
+      "A5054922583",
+      "A5056146807",
+      "A5077467560",
+      "A5064308430"
+    ],
+    "firstAuthorLastName": "Alfuraidan",
+    "allAuthors": [
+      "Monther Rashed Alfuraidan",
+      "Abdullatif Abdulrahman Al-Shuhail",
+      "Sherif M. Hanafy",
+      "Ibrahim O. Sarumi"
+    ],
+    "title": "Approximation of seismic velocities from the spectrum of weighted graphs",
+    "publicationDate": "2023-03-13",
+    "year": 2023,
+    "venue": "GEM - International Journal on Geomathematics",
+    "citations": 1,
+    "fwci": 0.1189,
+    "topics": [
+      "Seismic Imaging and Inversion Techniques",
+      "Seismic Waves and Analysis",
+      "Graph theory and applications"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W2985484151",
     "doi": "https://doi.org/10.1007/978-3-030-32948-8_6",
     "program": "",
@@ -108245,7 +108316,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "Advances in oil and gas exploration & production",
     "citations": 1,
-    "fwci": 0.3603,
+    "fwci": 0.3602,
     "topics": [
       "Image and Signal Denoising Methods",
       "Seismic Imaging and Inversion Techniques",
@@ -110115,7 +110186,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "CRC Press eBooks",
     "citations": 3,
-    "fwci": 3.1576,
+    "fwci": 3.1683,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological and Geophysical Studies",
@@ -110169,7 +110240,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2017,
     "venue": "Geological Society of London eBooks",
     "citations": 4,
-    "fwci": 2.7154,
+    "fwci": 2.7313,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological Studies and Exploration",
@@ -110505,7 +110576,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2010,
     "venue": "",
     "citations": 188,
-    "fwci": 40.4458,
+    "fwci": 40.6301,
     "topics": [
       "Geological formations and processes",
       "Geological Studies and Exploration",
@@ -110640,8 +110711,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1990-12-01",
     "year": 1990,
     "venue": "Sedimentary Geology",
-    "citations": 136,
-    "fwci": 3.7354,
+    "citations": 139,
+    "fwci": 3.7063,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -110893,7 +110964,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2010,
     "venue": "",
     "citations": 59,
-    "fwci": 14.6054,
+    "fwci": 14.672,
     "topics": [
       "Geological formations and processes",
       "Geological Studies and Exploration",
@@ -110918,7 +110989,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2010,
     "venue": "",
     "citations": 59,
-    "fwci": 12.3584,
+    "fwci": 12.4148,
     "topics": [
       "Geological formations and processes",
       "Geological Studies and Exploration",
@@ -110945,7 +111016,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2004,
     "venue": "American Association of Petroleum Geologists eBooks",
     "citations": 73,
-    "fwci": 6.2697,
+    "fwci": 6.3104,
     "topics": [
       "Geological formations and processes",
       "Geological Studies and Exploration",
@@ -111014,7 +111085,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2010,
     "venue": "",
     "citations": 51,
-    "fwci": 12.3584,
+    "fwci": 12.4148,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",
@@ -111068,7 +111139,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2004,
     "venue": "",
     "citations": 60,
-    "fwci": 5.1359,
+    "fwci": 5.3192,
     "topics": [
       "Geological formations and processes",
       "Geological Studies and Exploration",
@@ -111210,7 +111281,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2010,
     "venue": "",
     "citations": 22,
-    "fwci": 6.0839,
+    "fwci": 6.087,
     "topics": [
       "Geological Modeling and Analysis",
       "Hydrocarbon exploration and reservoir analysis",
@@ -111262,7 +111333,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 1988,
     "venue": "Developments in palaeontology and stratigraphy",
     "citations": 16,
-    "fwci": 1.2185,
+    "fwci": 1.2106,
     "topics": [
       "Marine and environmental studies",
       "Paleontology and Stratigraphy of Fossils",
@@ -111327,7 +111398,7 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2001-01-01",
     "year": 2001,
     "venue": "",
-    "citations": 14,
+    "citations": 15,
     "fwci": 0,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
@@ -111927,8 +111998,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2025-03-31",
     "year": 2025,
     "venue": "Scientific Reports",
-    "citations": 63,
-    "fwci": 10.861,
+    "citations": 64,
+    "fwci": 10.9795,
     "topics": [
       "Generative Adversarial Networks and Image Synthesis",
       "Hydrocarbon exploration and reservoir analysis",
@@ -111995,7 +112066,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "Marine and Petroleum Geology",
     "citations": 112,
-    "fwci": 3.5445,
+    "fwci": 3.5419,
     "topics": [
       "Advanced Neural Network Applications",
       "Geochemistry and Geologic Mapping",
@@ -112238,35 +112309,6 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W4408145121",
-    "doi": "https://doi.org/10.1109/access.2025.3547931",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5059881838",
-    "allAuthorOpenAlexIds": [
-      "A5059881838",
-      "A5116498726"
-    ],
-    "firstAuthorLastName": "Atolagbe",
-    "allAuthors": [
-      "Joshua Atolagbe",
-      "Ardiansyah Ibnu Koeshidayatullah"
-    ],
-    "title": "Toward User-Guided Seismic Facies Interpretation With a Pre-Trained Large Vision Model",
-    "publicationDate": "2025-01-01",
-    "year": 2025,
-    "venue": "IEEE Access",
-    "citations": 15,
-    "fwci": 2.6037,
-    "topics": [
-      "Advanced Neural Network Applications",
-      "Seismic Imaging and Inversion Techniques",
-      "Remote-Sensing Image Classification"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals"
-    ]
-  },
-  {
     "workId": "https://openalex.org/W7129557883",
     "doi": "https://doi.org/10.3997/2214-4609.2026649024",
     "program": "",
@@ -112393,6 +112435,35 @@ export const worksTable: WorkTableRecord[] = [
       "Hydrocarbon exploration and reservoir analysis",
       "Machine Learning in Materials Science",
       "Seismic Imaging and Inversion Techniques"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W4408145121",
+    "doi": "https://doi.org/10.1109/access.2025.3547931",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5059881838",
+    "allAuthorOpenAlexIds": [
+      "A5059881838",
+      "A5116498726"
+    ],
+    "firstAuthorLastName": "Atolagbe",
+    "allAuthors": [
+      "Joshua Atolagbe",
+      "Ardiansyah Ibnu Koeshidayatullah"
+    ],
+    "title": "Toward User-Guided Seismic Facies Interpretation With a Pre-Trained Large Vision Model",
+    "publicationDate": "2025-01-01",
+    "year": 2025,
+    "venue": "IEEE Access",
+    "citations": 15,
+    "fwci": 2.5733,
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Seismic Imaging and Inversion Techniques",
+      "Remote-Sensing Image Classification"
     ],
     "institutions": [
       "King Fahd University of Petroleum and Minerals"
@@ -112646,8 +112717,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2016-12-19",
     "year": 2016,
     "venue": "Journal of Petroleum Geology",
-    "citations": 47,
-    "fwci": 1.0071,
+    "citations": 48,
+    "fwci": 1.2516,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -112719,35 +112790,6 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "King Fahd University of Petroleum and Minerals",
       "Saudi Aramco (Saudi Arabia)"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W4382998613",
-    "doi": "https://doi.org/10.1109/access.2023.3291620",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5059881838",
-    "allAuthorOpenAlexIds": [
-      "A5059881838",
-      "A5047078924"
-    ],
-    "firstAuthorLastName": "Ferreira",
-    "allAuthors": [
-      "Ivan Ferreira",
-      "Ardiansyah Ibnu Koeshidayatullah"
-    ],
-    "title": "ForamViT-GAN: Exploring New Paradigms in Deep Learning for Micropaleontological Image Analysis",
-    "publicationDate": "2023-01-01",
-    "year": 2023,
-    "venue": "IEEE Access",
-    "citations": 25,
-    "fwci": 1.5589,
-    "topics": [
-      "Generative Adversarial Networks and Image Synthesis",
-      "Advanced Neural Network Applications",
-      "Domain Adaptation and Few-Shot Learning"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals"
     ]
   },
   {
@@ -112976,35 +113018,32 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W4387107976",
-    "doi": "https://doi.org/10.1016/j.cageo.2023.105466",
+    "workId": "https://openalex.org/W4382998613",
+    "doi": "https://doi.org/10.1109/access.2023.3291620",
     "program": "",
     "primaryAuthorOpenAlexId": "A5059881838",
     "allAuthorOpenAlexIds": [
       "A5059881838",
-      "A5047078924",
-      "A5102912593"
+      "A5047078924"
     ],
-    "firstAuthorLastName": "Koeshidayatullah",
+    "firstAuthorLastName": "Ferreira",
     "allAuthors": [
-      "Ardiansyah Ibnu Koeshidayatullah",
       "Ivan Ferreira",
-      "Weichang Li"
+      "Ardiansyah Ibnu Koeshidayatullah"
     ],
-    "title": "Is attention all geosciences need? Advancing quantitative petrography with attention-based deep learning",
-    "publicationDate": "2023-09-27",
+    "title": "ForamViT-GAN: Exploring New Paradigms in Deep Learning for Micropaleontological Image Analysis",
+    "publicationDate": "2023-01-01",
     "year": 2023,
-    "venue": "Computers & Geosciences",
-    "citations": 22,
-    "fwci": 1.3718,
+    "venue": "IEEE Access",
+    "citations": 25,
+    "fwci": 1.5417,
     "topics": [
-      "Advanced Image Processing Techniques",
+      "Generative Adversarial Networks and Image Synthesis",
       "Advanced Neural Network Applications",
-      "Geochemistry and Geologic Mapping"
+      "Domain Adaptation and Few-Shot Learning"
     ],
     "institutions": [
-      "King Fahd University of Petroleum and Minerals",
-      "Saudi Aramco (United States)"
+      "King Fahd University of Petroleum and Minerals"
     ]
   },
   {
@@ -113072,6 +113111,38 @@ export const worksTable: WorkTableRecord[] = [
       "Keck Graduate Institute",
       "Stanford University",
       "King Fahd University of Petroleum and Minerals"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W4387107976",
+    "doi": "https://doi.org/10.1016/j.cageo.2023.105466",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5059881838",
+    "allAuthorOpenAlexIds": [
+      "A5059881838",
+      "A5047078924",
+      "A5102912593"
+    ],
+    "firstAuthorLastName": "Koeshidayatullah",
+    "allAuthors": [
+      "Ardiansyah Ibnu Koeshidayatullah",
+      "Ivan Ferreira",
+      "Weichang Li"
+    ],
+    "title": "Is attention all geosciences need? Advancing quantitative petrography with attention-based deep learning",
+    "publicationDate": "2023-09-27",
+    "year": 2023,
+    "venue": "Computers & Geosciences",
+    "citations": 22,
+    "fwci": 1.3567,
+    "topics": [
+      "Advanced Image Processing Techniques",
+      "Advanced Neural Network Applications",
+      "Geochemistry and Geologic Mapping"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals",
+      "Saudi Aramco (United States)"
     ]
   },
   {
@@ -113566,7 +113637,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Journal of Applied Geophysics",
     "citations": 3,
-    "fwci": 0.5207,
+    "fwci": 0.5147,
     "topics": [
       "Image and Signal Denoising Methods",
       "Seismic Imaging and Inversion Techniques",
@@ -113787,7 +113858,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "SPE Conference at Oman Petroleum & Energy Show",
     "citations": 2,
-    "fwci": 4.8803,
+    "fwci": 4.8851,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Modeling and Analysis",
@@ -113814,7 +113885,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
     "citations": 8,
-    "fwci": 8.4794,
+    "fwci": 8.5061,
     "topics": [
       "Seismic Imaging and Inversion Techniques",
       "Advanced Neural Network Applications",
@@ -114135,7 +114206,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "ECMOR XVII",
     "citations": 2,
-    "fwci": 0.129,
+    "fwci": 0.1283,
     "topics": [
       "Anomaly Detection Techniques and Applications",
       "Geochemistry and Geologic Mapping",
@@ -116511,8 +116582,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2023-09-06",
     "year": 2023,
     "venue": "The Science of The Total Environment",
-    "citations": 46,
-    "fwci": 6.4347,
+    "citations": 47,
+    "fwci": 6.5087,
     "topics": [
       "Coastal and Marine Dynamics",
       "Remote-Sensing Image Classification",
@@ -116598,7 +116669,7 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2000-01-01",
     "year": 2000,
     "venue": "SEPM (Society for Sedimentary Geology) eBooks",
-    "citations": 131,
+    "citations": 133,
     "fwci": 1.0588,
     "topics": [
       "Geological formations and processes",
@@ -116706,7 +116777,7 @@ export const worksTable: WorkTableRecord[] = [
       "Christine N. Palermo",
       "John M. Rivers",
       "Judith Ann McKenzie",
-      "Michael Tuite",
+      "Michael L. Tuite Jr.",
       "Maria Dittrich"
     ],
     "title": "Microbial community composition and dolomite formation in the hypersaline microbial mats of the Khor Al-Adaid sabkhas, Qatar",
@@ -116714,7 +116785,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2019,
     "venue": "Extremophiles",
     "citations": 72,
-    "fwci": 3.0387,
+    "fwci": 3.0417,
     "topics": [
       "Microbial Community Ecology and Physiology",
       "Paleontology and Stratigraphy of Fossils",
@@ -116944,7 +117015,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Engineering Applications of Artificial Intelligence",
     "citations": 11,
-    "fwci": 0.8032,
+    "fwci": 0.7945,
     "topics": [
       "Indoor Air Quality and Microbial Exposure",
       "Air Quality Monitoring and Forecasting",
@@ -117421,7 +117492,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Environmental Research",
     "citations": 15,
-    "fwci": 2.0983,
+    "fwci": 2.0772,
     "topics": [
       "Aeolian processes and effects",
       "Remote Sensing and Land Use",
@@ -118013,7 +118084,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Regional geology reviews",
     "citations": 2,
-    "fwci": 4.6648,
+    "fwci": 4.6721,
     "topics": [
       "Aeolian processes and effects",
       "Geography and Environmental Studies",
@@ -118536,35 +118607,6 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W4414526211",
-    "doi": "https://doi.org/10.1007/978-3-031-94394-2_6",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5070411489",
-    "allAuthorOpenAlexIds": [
-      "A5070411489",
-      "A5079669280"
-    ],
-    "firstAuthorLastName": "Sadooni",
-    "allAuthors": [
-      "Fadhil Sadooni",
-      "Hamad Al-Saad Al-Kuwari"
-    ],
-    "title": "The Late Permian-Early Triassic",
-    "publicationDate": "2025-10-01",
-    "year": 2025,
-    "venue": "Regional geology reviews",
-    "citations": 1,
-    "fwci": 2.3324,
-    "topics": [
-      "Geological formations and processes",
-      "Paleontology and Stratigraphy of Fossils",
-      "Geological Studies and Exploration"
-    ],
-    "institutions": [
-      "Qatar University"
-    ]
-  },
-  {
     "workId": "https://openalex.org/W2056554280",
     "doi": "https://doi.org/10.1016/s0264-8172(98)00046-4",
     "program": "",
@@ -118641,11 +118683,40 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Regional geology reviews",
     "citations": 1,
-    "fwci": 1.2959,
+    "fwci": 1.2941,
     "topics": [
       "Geological Studies and Exploration",
       "Geological and Geophysical Studies",
       "Geological and Geochemical Analysis"
+    ],
+    "institutions": [
+      "Qatar University"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W4414526211",
+    "doi": "https://doi.org/10.1007/978-3-031-94394-2_6",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5070411489",
+    "allAuthorOpenAlexIds": [
+      "A5070411489",
+      "A5079669280"
+    ],
+    "firstAuthorLastName": "Sadooni",
+    "allAuthors": [
+      "Fadhil Sadooni",
+      "Hamad Al-Saad Al-Kuwari"
+    ],
+    "title": "The Late Permian-Early Triassic",
+    "publicationDate": "2025-10-01",
+    "year": 2025,
+    "venue": "Regional geology reviews",
+    "citations": 1,
+    "fwci": 2.336,
+    "topics": [
+      "Geological formations and processes",
+      "Paleontology and Stratigraphy of Fossils",
+      "Geological Studies and Exploration"
     ],
     "institutions": [
       "Qatar University"
@@ -119047,7 +119118,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2014,
     "venue": "Qatar Foundation Annual Research Conference (ARC)",
     "citations": 2,
-    "fwci": 7.6379,
+    "fwci": 7.7377,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Hydrocarbon exploration and reservoir analysis",
@@ -119132,7 +119203,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Developments in petroleum science",
     "citations": 2,
-    "fwci": 1.286,
+    "fwci": 1.2789,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Enhanced Oil Recovery Techniques",
@@ -119259,6 +119330,37 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W3113164394",
+    "doi": "https://doi.org/10.29117/quarfe.2020.0044",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5070411489",
+    "allAuthorOpenAlexIds": [
+      "A5070411489",
+      "A5034062095",
+      "A5084446004"
+    ],
+    "firstAuthorLastName": "Elobaid",
+    "allAuthors": [
+      "Elnaiem Ali Elobaid",
+      "Fadhil Sadooni",
+      "Hamad Al Saad"
+    ],
+    "title": "Tectonic and Geologic Settings of Halul and Al-Alyia Offshore Islands, Examples of Different Evolution Models, Within the Emergence of the Arabian Gulf Geosyncline: A Review",
+    "publicationDate": "2020-10-28",
+    "year": 2020,
+    "venue": "University of the Future: Re-Imagining Research and Higher Education",
+    "citations": 2,
+    "fwci": 0,
+    "topics": [
+      "Geological and Geophysical Studies",
+      "Geological Studies and Exploration",
+      "Geological formations and processes"
+    ],
+    "institutions": [
+      "Qatar University"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W1796064738",
     "doi": "https://doi.org/10.5339/qfarc.2014.eepp0061",
     "program": "",
@@ -119293,6 +119395,42 @@ export const worksTable: WorkTableRecord[] = [
     ],
     "institutions": [
       "ETH Zurich"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W3207158966",
+    "doi": "https://doi.org/10.29117/quarfe.2021.0024",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5070411489",
+    "allAuthorOpenAlexIds": [
+      "A5070411489",
+      "A5079669280",
+      "A5009925314",
+      "A5029885598",
+      "A5101723975"
+    ],
+    "firstAuthorLastName": "Sadooni",
+    "allAuthors": [
+      "Fadhil Sadooni",
+      "Hamad Al-Saad Al-Kuwari",
+      "A. Sakhaee-Pour",
+      "Wael S. Matter",
+      "Indra Gunawan"
+    ],
+    "title": "Lithologic Characterization and Micropore Structures of Gas Shale Strata: An example from the Midra Shale of Western Qatar",
+    "publicationDate": "2021-10-20",
+    "year": 2021,
+    "venue": "Building Resilience at Universities: Role of Innovation and Entrepreneurship",
+    "citations": 2,
+    "fwci": 0,
+    "topics": [
+      "Hydrocarbon exploration and reservoir analysis",
+      "Geochemistry and Elemental Analysis",
+      "Geological formations and processes"
+    ],
+    "institutions": [
+      "University of Houston",
+      "Qatar University"
     ]
   },
   {
@@ -119382,7 +119520,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "Building Resilience at Universities: Role of Innovation and Entrepreneurship",
     "citations": 1,
-    "fwci": 0.6755,
+    "fwci": 0.6763,
     "topics": [
       "Oil Spill Detection and Mitigation",
       "Petroleum Processing and Analysis",
@@ -119796,6 +119934,75 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "Qatar University"
     ]
+  },
+  {
+    "workId": "https://openalex.org/W3111736389",
+    "doi": "https://doi.org/10.29117/quarfe.2020.0043",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5070411489",
+    "allAuthorOpenAlexIds": [
+      "A5070411489",
+      "A5079669280",
+      "A5009925314",
+      "A5029885598"
+    ],
+    "firstAuthorLastName": "Sadooni",
+    "allAuthors": [
+      "Fadhil Sadooni",
+      "Hamad Al-Saad Al-Kuwari",
+      "A. Sakhaee-Pour",
+      "Wael S. Matter"
+    ],
+    "title": "Linking Depositional Environments and Diagenetic Processes to Porosity Evolution and destruction in the Arab Formation reservoirs, Offshore oilfields of Qatar",
+    "publicationDate": "2020-10-28",
+    "year": 2020,
+    "venue": "University of the Future: Re-Imagining Research and Higher Education",
+    "citations": 0,
+    "fwci": 0,
+    "topics": [
+      "Hydrocarbon exploration and reservoir analysis",
+      "Geological formations and processes",
+      "Geological Studies and Exploration"
+    ],
+    "institutions": [
+      "University of Houston",
+      "Qatar University"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W3205612556",
+    "doi": "https://doi.org/10.29117/quarfe.2021.0035",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5070411489",
+    "allAuthorOpenAlexIds": [
+      "A5070411489",
+      "A5034062095",
+      "A5066608299",
+      "A5079669280",
+      "A5091159330",
+      "A5003141710"
+    ],
+    "firstAuthorLastName": "Elobaid",
+    "allAuthors": [
+      "Elnaiem Ali Elobaid",
+      "Bruno Welter Giraldes",
+      "Hamad Al-Saad Al-Kuwari",
+      "Jassim Abdulla A Al-Khayat",
+      "Fadhil Sadooni",
+      "Ekhlas Elbary"
+    ],
+    "title": "Towards Sustainable Management of Coastal and Offshore Islands in Arabian Gulf Typology: Sensitivity Analysis, Ecological Risk Assessment of Halul and Al-Alyia Islands",
+    "publicationDate": "2021-10-20",
+    "year": 2021,
+    "venue": "Building Resilience at Universities: Role of Innovation and Entrepreneurship",
+    "citations": 0,
+    "fwci": 0,
+    "topics": [
+      "Coastal and Marine Management",
+      "Coral and Marine Ecosystems Studies",
+      "Coastal Fisheries and Human Impacts"
+    ],
+    "institutions": []
   },
   {
     "workId": "https://openalex.org/W4312290890",
@@ -120619,7 +120826,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "International Petroleum Technology Conference",
     "citations": 83,
-    "fwci": 19.3484,
+    "fwci": 19.3687,
     "topics": [
       "Drilling and Well Engineering",
       "Hydrocarbon exploration and reservoir analysis",
@@ -120654,7 +120861,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "The Leading Edge",
     "citations": 10,
-    "fwci": 3.4351,
+    "fwci": 3.3997,
     "topics": [
       "Seismic Imaging and Inversion Techniques",
       "Artificial Intelligence Applications",
@@ -120684,7 +120891,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Mathematical Geosciences",
     "citations": 9,
-    "fwci": 1.259,
+    "fwci": 1.2463,
     "topics": [
       "Karst Systems and Hydrogeology",
       "Geological Modeling and Analysis",
@@ -120717,7 +120924,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "International Petroleum Technology Conference",
     "citations": 2,
-    "fwci": 1.2657,
+    "fwci": 1.2586,
     "topics": [
       "Drilling and Well Engineering",
       "Reinforcement Learning in Robotics",
@@ -121135,8 +121342,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2023-08-10",
     "year": 2023,
     "venue": "Earth-Science Reviews",
-    "citations": 114,
-    "fwci": 8.0719,
+    "citations": 115,
+    "fwci": 8.0912,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Carbon Dioxide Capture Technologies",
@@ -121235,8 +121442,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2025-01-27",
     "year": 2025,
     "venue": "Carbon Capture Science & Technology",
-    "citations": 43,
-    "fwci": 6.3138,
+    "citations": 44,
+    "fwci": 6.3955,
     "topics": [
       "Carbon Dioxide Capture Technologies",
       "CO2 Sequestration and Geologic Interactions",
@@ -121298,8 +121505,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1988-04-01",
     "year": 1988,
     "venue": "Economic Geology",
-    "citations": 171,
-    "fwci": 2.6082,
+    "citations": 172,
+    "fwci": 2.5905,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geochemistry and Geochronology of Asian Mineral Deposits",
@@ -121696,7 +121903,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2026,
     "venue": "Lithos",
     "citations": 3,
-    "fwci": 5.5671,
+    "fwci": 5.508,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geochemistry and Elemental Analysis",
@@ -122131,7 +122338,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "SPE Reservoir Characterisation and Simulation Conference and Exhibition",
     "citations": 16,
-    "fwci": 7.1026,
+    "fwci": 7.1468,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Reservoir Engineering and Simulation Methods",
@@ -122231,7 +122438,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Communications Earth & Environment",
     "citations": 5,
-    "fwci": 1.287,
+    "fwci": 1.2733,
     "topics": [
       "Geology and Paleoclimatology Research",
       "Geological formations and processes",
@@ -122370,7 +122577,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "International Petroleum Technology Conference",
     "citations": 10,
-    "fwci": 6.1704,
+    "fwci": 6.1651,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Hybrid Renewable Energy Systems",
@@ -122510,7 +122717,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
     "citations": 3,
-    "fwci": 12.6506,
+    "fwci": 12.6346,
     "topics": [
       "Geological formations and processes",
       "Geological and Geophysical Studies",
@@ -122691,7 +122898,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "Routledge eBooks",
     "citations": 5,
-    "fwci": 2.6306,
+    "fwci": 2.6239,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Hybrid Renewable Energy Systems",
@@ -122761,42 +122968,11 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "International Petroleum Technology Conference",
     "citations": 8,
-    "fwci": 3.3353,
+    "fwci": 3.3377,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Carbon Dioxide Capture Technologies",
       "Geological Modeling and Analysis"
-    ],
-    "institutions": [
-      "King Abdullah University of Science and Technology"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W4414226779",
-    "doi": "https://doi.org/10.2118/227306-ms",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5074794653",
-    "allAuthorOpenAlexIds": [
-      "A5074794653",
-      "A5135226496",
-      "A5067974945"
-    ],
-    "firstAuthorLastName": "Lozano",
-    "allAuthors": [
-      "Mauricio Lozano",
-      "Abdulkader M. Afifi",
-      "Hussein Hoteit"
-    ],
-    "title": "Geothermal Potential of the Yanbu Basin in Saudi Arabia: Insights from Reservoir Modeling and Simulations",
-    "publicationDate": "2025-09-16",
-    "year": 2025,
-    "venue": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
-    "citations": 1,
-    "fwci": 1.6725,
-    "topics": [
-      "Geothermal Energy Systems and Applications",
-      "Geological Modeling and Analysis",
-      "Hydrocarbon exploration and reservoir analysis"
     ],
     "institutions": [
       "King Abdullah University of Science and Technology"
@@ -122880,7 +123056,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "Goldschmidt Abstracts",
     "citations": 4,
-    "fwci": 2.4558,
+    "fwci": 2.4661,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Carbon Dioxide Capture Technologies",
@@ -122890,6 +123066,37 @@ export const worksTable: WorkTableRecord[] = [
       "King Abdullah University of Science and Technology",
       "Saudi Aramco (Saudi Arabia)",
       "Institute of Earth Sciences"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W4414226779",
+    "doi": "https://doi.org/10.2118/227306-ms",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5074794653",
+    "allAuthorOpenAlexIds": [
+      "A5074794653",
+      "A5135226496",
+      "A5067974945"
+    ],
+    "firstAuthorLastName": "Lozano",
+    "allAuthors": [
+      "Mauricio Lozano",
+      "Abdulkader M. Afifi",
+      "Hussein Hoteit"
+    ],
+    "title": "Geothermal Potential of the Yanbu Basin in Saudi Arabia: Insights from Reservoir Modeling and Simulations",
+    "publicationDate": "2025-09-16",
+    "year": 2025,
+    "venue": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
+    "citations": 1,
+    "fwci": 1.6622,
+    "topics": [
+      "Geothermal Energy Systems and Applications",
+      "Geological Modeling and Analysis",
+      "Hydrocarbon exploration and reservoir analysis"
+    ],
+    "institutions": [
+      "King Abdullah University of Science and Technology"
     ]
   },
   {
@@ -122909,7 +123116,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2010,
     "venue": "GEO 2010",
     "citations": 4,
-    "fwci": 1.7784,
+    "fwci": 1.7766,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Studies and Exploration",
@@ -123066,7 +123273,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
     "citations": 2,
-    "fwci": 1.2337,
+    "fwci": 1.233,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Carbon Dioxide Capture Technologies",
@@ -123173,7 +123380,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Goldschmidt Abstracts",
     "citations": 2,
-    "fwci": 0.8854,
+    "fwci": 0.8933,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Groundwater and Isotope Geochemistry",
@@ -123291,59 +123498,6 @@ export const worksTable: WorkTableRecord[] = [
       "King Abdullah University of Science and Technology",
       "University of Iceland"
     ]
-  },
-  {
-    "workId": "https://openalex.org/W4408524887",
-    "doi": "https://doi.org/10.46427/gold2024.24094",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5074794653",
-    "allAuthorOpenAlexIds": [
-      "A5074794653",
-      "A5026636409",
-      "A5059462821",
-      "A5053826418",
-      "A5050985839",
-      "A5067974945",
-      "A5103525509",
-      "A5013962194",
-      "A5058263186",
-      "A5061306034",
-      "A5110129492",
-      "A5024637239",
-      "A5077246145",
-      "A5026190523",
-      "A5028816634"
-    ],
-    "firstAuthorLastName": "Oelkers",
-    "allAuthors": [
-      "Éric H. Oelkers",
-      "Serguey Arkadakskiy",
-      "Jakub Fedorik",
-      "Niccolò Menegoni",
-      "Hussein Hoteit",
-      "Sigurður R. Gíslason",
-      "Noushad Kunnummal",
-      "Abdirizak Omar",
-      "Thomas Finkbeiner",
-      "Grímur Björnsson",
-      "Zeyad Tareq Ahmed",
-      "Mouadh Addassi",
-      "Abdulkader M. Afifi",
-      "Davide Berno",
-      "Orfan Shouakar‐Stash"
-    ],
-    "title": "Isotope geochemistry played a key role for the successful completion of the first pilot demonstration project of subsurface mineralization of CO2 in Saudi Arabia",
-    "publicationDate": "2024-01-01",
-    "year": 2024,
-    "venue": "Goldschmidt Abstracts",
-    "citations": 1,
-    "fwci": 0.6139,
-    "topics": [
-      "CO2 Sequestration and Geologic Interactions",
-      "Groundwater and Isotope Geochemistry",
-      "Geological and Geochemical Analysis"
-    ],
-    "institutions": []
   },
   {
     "workId": "https://openalex.org/W3134951203",
@@ -123480,7 +123634,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "EAGE Global Energy Transition Conference & Exhibition (GET)",
     "citations": 2,
-    "fwci": 0.953,
+    "fwci": 0.9536,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Geological Modeling and Analysis",
@@ -123489,6 +123643,59 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "King Abdullah University of Science and Technology"
     ]
+  },
+  {
+    "workId": "https://openalex.org/W4408524887",
+    "doi": "https://doi.org/10.46427/gold2024.24094",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5074794653",
+    "allAuthorOpenAlexIds": [
+      "A5074794653",
+      "A5026636409",
+      "A5059462821",
+      "A5053826418",
+      "A5050985839",
+      "A5067974945",
+      "A5103525509",
+      "A5013962194",
+      "A5058263186",
+      "A5061306034",
+      "A5110129492",
+      "A5024637239",
+      "A5077246145",
+      "A5026190523",
+      "A5028816634"
+    ],
+    "firstAuthorLastName": "Oelkers",
+    "allAuthors": [
+      "Éric H. Oelkers",
+      "Serguey Arkadakskiy",
+      "Jakub Fedorik",
+      "Niccolò Menegoni",
+      "Hussein Hoteit",
+      "Sigurður R. Gíslason",
+      "Noushad Kunnummal",
+      "Abdirizak Omar",
+      "Thomas Finkbeiner",
+      "Grímur Björnsson",
+      "Zeyad Tareq Ahmed",
+      "Mouadh Addassi",
+      "Abdulkader M. Afifi",
+      "Davide Berno",
+      "Orfan Shouakar‐Stash"
+    ],
+    "title": "Isotope geochemistry played a key role for the successful completion of the first pilot demonstration project of subsurface mineralization of CO2 in Saudi Arabia",
+    "publicationDate": "2024-01-01",
+    "year": 2024,
+    "venue": "Goldschmidt Abstracts",
+    "citations": 1,
+    "fwci": 0.6165,
+    "topics": [
+      "CO2 Sequestration and Geologic Interactions",
+      "Groundwater and Isotope Geochemistry",
+      "Geological and Geochemical Analysis"
+    ],
+    "institutions": []
   },
   {
     "workId": "https://openalex.org/W29339933",
@@ -124213,7 +124420,7 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1991-01-01",
     "year": 1991,
     "venue": "American Association of Petroleum Geologists eBooks",
-    "citations": 406,
+    "citations": 410,
     "fwci": 8.1034,
     "topics": [
       "Geological Studies and Exploration",
@@ -124383,8 +124590,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1977-01-01",
     "year": 1977,
     "venue": "AAPG Bulletin",
-    "citations": 86,
-    "fwci": 1.4851,
+    "citations": 87,
+    "fwci": 1.4844,
     "topics": [
       "Geological Studies and Exploration",
       "Hydrocarbon exploration and reservoir analysis",
@@ -124496,7 +124703,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 1977,
     "venue": "Springer eBooks",
     "citations": 67,
-    "fwci": 0.5358,
+    "fwci": 0.5342,
     "topics": [
       "Geological and Geophysical Studies",
       "Geological Studies and Exploration",
@@ -124522,8 +124729,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1998-06-01",
     "year": 1998,
     "venue": "Episodes",
-    "citations": 90,
-    "fwci": 2.0145,
+    "citations": 92,
+    "fwci": 2.0124,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Studies and Exploration",
@@ -124578,8 +124785,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1997-09-01",
     "year": 1997,
     "venue": "Marine and Petroleum Geology",
-    "citations": 57,
-    "fwci": 1.8587,
+    "citations": 58,
+    "fwci": 1.8468,
     "topics": [
       "Geological and Geophysical Studies",
       "Geological Studies and Exploration",
@@ -124635,8 +124842,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1981-01-01",
     "year": 1981,
     "venue": "Journal of Petroleum Geology",
-    "citations": 41,
-    "fwci": 0.5742,
+    "citations": 42,
+    "fwci": 0.5706,
     "topics": [
       "Geological Studies and Exploration",
       "Hydrocarbon exploration and reservoir analysis",
@@ -124662,8 +124869,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1999-01-01",
     "year": 1999,
     "venue": "Geological Society London Special Publications",
-    "citations": 56,
-    "fwci": 1.1626,
+    "citations": 57,
+    "fwci": 1.1606,
     "topics": [
       "Geological and Geophysical Studies",
       "Geological and Geophysical Studies Worldwide",
@@ -124932,7 +125139,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 1995,
     "venue": "Wiley eBooks",
     "citations": 13,
-    "fwci": 0.558,
+    "fwci": 0.5599,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -125866,7 +126073,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Plant Stress",
     "citations": 8,
-    "fwci": 0.5829,
+    "fwci": 0.5756,
     "topics": [
       "Coastal wetland ecosystem dynamics",
       "Marine and coastal plant biology",
@@ -125981,7 +126188,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "Building Resilience at Universities: Role of Innovation and Entrepreneurship",
     "citations": 3,
-    "fwci": 1.351,
+    "fwci": 1.3526,
     "topics": [
       "Oil Spill Detection and Mitigation",
       "Remote-Sensing Image Classification",
@@ -126029,6 +126236,96 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "Qatar University",
       "Geological Institute"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W3111727931",
+    "doi": "https://doi.org/10.29117/quarfe.2020.0026",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5079669280",
+    "allAuthorOpenAlexIds": [
+      "A5079669280",
+      "A5085989529",
+      "A5013723407",
+      "A5008564076",
+      "A5030411046",
+      "A5069824368"
+    ],
+    "firstAuthorLastName": "Disi",
+    "allAuthors": [
+      "Zulfa Ali Al Disi",
+      "Nabil Zouari",
+      "Samir Jaoua",
+      "Maria Dittrich",
+      "Hamad Al-Saad Al-Kuwari",
+      "Tomaso R. R. Bontognali"
+    ],
+    "title": "Characterization of the Extracellular Polymeric Substances (EPS) of Virgibacillus Strains capable of Mediating the Formation of High Mg-Calcite and Protodolomite",
+    "publicationDate": "2020-10-28",
+    "year": 2020,
+    "venue": "University of the Future: Re-Imagining Research and Higher Education",
+    "citations": 0,
+    "fwci": 0,
+    "topics": [
+      "Calcium Carbonate Crystallization and Inhibition",
+      "Microbial Applications in Construction Materials",
+      "Geochemistry and Elemental Analysis"
+    ],
+    "institutions": []
+  },
+  {
+    "workId": "https://openalex.org/W3205848438",
+    "doi": "https://doi.org/10.29117/quarfe.2021.0040",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5079669280",
+    "allAuthorOpenAlexIds": [
+      "A5079669280",
+      "A5063444736",
+      "A5066608299",
+      "A5091159330",
+      "A5084756767",
+      "A5029078188",
+      "A5010036065",
+      "A5075685836",
+      "A5050278364",
+      "A5039894384",
+      "A5053355718",
+      "A5051296230",
+      "A5057843807",
+      "A5034630830"
+    ],
+    "firstAuthorLastName": "Range",
+    "allAuthors": [
+      "Pedro Range",
+      "Bruno Welter Giraldes",
+      "Jassim Abdulla A Al-Khayat",
+      "Manuel M. Romeo",
+      "Nissy Chacko",
+      "Mark  Edward Chatting",
+      "Aisha Al-Ashwal",
+      "Nagat Al-Omari",
+      "Kholoud Sarhan",
+      "Sally Saliba",
+      "Hamad Al-Mohannadi",
+      "Khalid Bashir",
+      "Syed Faisal Mustafa",
+      "Maryam A. Abdulla",
+      "Hamad Al-Saad Al-Kuwari"
+    ],
+    "title": "Coral Research and Nursery Farm Project",
+    "publicationDate": "2021-10-20",
+    "year": 2021,
+    "venue": "Building Resilience at Universities: Role of Innovation and Entrepreneurship",
+    "citations": 0,
+    "fwci": 0,
+    "topics": [
+      "Coral and Marine Ecosystems Studies",
+      "Marine Bivalve and Aquaculture Studies",
+      "Coastal and Marine Management"
+    ],
+    "institutions": [
+      "Qatar University",
+      "Qatargas (Qatar)"
     ]
   },
   {
@@ -126525,8 +126822,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2024-11-13",
     "year": 2024,
     "venue": "Energy & Fuels",
-    "citations": 24,
-    "fwci": 2.2583,
+    "citations": 25,
+    "fwci": 2.3396,
     "topics": [
       "CO2 Sequestration and Geologic Interactions",
       "Hydrocarbon exploration and reservoir analysis",
@@ -126839,7 +127136,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2026,
     "venue": "Rock Mechanics Bulletin",
     "citations": 1,
-    "fwci": 1.235,
+    "fwci": 1.2214,
     "topics": [
       "Hydraulic Fracturing and Reservoir Analysis",
       "Rock Mechanics and Modeling",
@@ -126869,7 +127166,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2026,
     "venue": "Earth-Science Reviews",
     "citations": 1,
-    "fwci": 1.8557,
+    "fwci": 1.836,
     "topics": [
       "Groundwater and Isotope Geochemistry",
       "Geochemistry and Elemental Analysis",
@@ -127299,7 +127596,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "International Petroleum Technology Conference",
     "citations": 16,
-    "fwci": 8.1081,
+    "fwci": 8.1149,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geochemistry and Elemental Analysis",
@@ -127469,7 +127766,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "International Petroleum Technology Conference",
     "citations": 7,
-    "fwci": 4.4301,
+    "fwci": 4.4051,
     "topics": [
       "Hydraulic Fracturing and Reservoir Analysis",
       "Hydrocarbon exploration and reservoir analysis",
@@ -127679,7 +127976,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "International Petroleum Technology Conference",
     "citations": 7,
-    "fwci": 5.1597,
+    "fwci": 5.164,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Studies and Exploration",
@@ -127749,7 +128046,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "International Petroleum Technology Conference",
     "citations": 4,
-    "fwci": 4.2409,
+    "fwci": 4.2547,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "CO2 Sequestration and Geologic Interactions",
@@ -127776,7 +128073,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "CRC Press eBooks",
     "citations": 1,
-    "fwci": 1.4297,
+    "fwci": 1.4246,
     "topics": [
       "Geothermal Energy Systems and Applications",
       "Geochemistry and Geologic Mapping",
@@ -127807,7 +128104,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Unconventional Resources Technology Conference (URTeC)",
     "citations": 1,
-    "fwci": 1.5759,
+    "fwci": 1.57,
     "topics": [
       "Hydraulic Fracturing and Reservoir Analysis",
       "Hydrocarbon exploration and reservoir analysis",
@@ -127842,7 +128139,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
     "citations": 1,
-    "fwci": 2.4402,
+    "fwci": 2.4425,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Paleontology and Stratigraphy of Fossils",
@@ -127916,7 +128213,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "International Meeting on Organic Geochemistry (IMOG)",
     "citations": 6,
-    "fwci": 2.2557,
+    "fwci": 2.259,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Studies and Exploration",
@@ -127954,7 +128251,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2024,
     "venue": "International Petroleum Technology Conference",
     "citations": 3,
-    "fwci": 2.0546,
+    "fwci": 2.0416,
     "topics": [
       "Geothermal Energy Systems and Applications",
       "Geological Modeling and Analysis",
@@ -127991,7 +128288,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
     "citations": 3,
-    "fwci": 2.1638,
+    "fwci": 2.1666,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Hydraulic Fracturing and Reservoir Analysis",
@@ -128898,7 +129195,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
     "citations": 4,
-    "fwci": 3.8593,
+    "fwci": 3.8895,
     "topics": [
       "Rock Mechanics and Modeling",
       "Tunneling and Rock Mechanics",
@@ -129755,7 +130052,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2025,
     "venue": "Geological Society London Special Publications",
     "citations": 6,
-    "fwci": 2.0535,
+    "fwci": 2.0493,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geochemistry and Elemental Analysis",
@@ -130047,7 +130344,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "Regional geology reviews",
     "citations": 13,
-    "fwci": 3.2495,
+    "fwci": 3.2129,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geological and Geophysical Studies",
@@ -130933,8 +131230,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2007-07-01",
     "year": 2007,
     "venue": "GeoArabia",
-    "citations": 236,
-    "fwci": 18.8755,
+    "citations": 237,
+    "fwci": 18.8323,
     "topics": [
       "Geological and Geophysical Studies",
       "Geological and Geochemical Analysis",
@@ -131142,7 +131439,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2004,
     "venue": "",
     "citations": 82,
-    "fwci": 10.4496,
+    "fwci": 10.5174,
     "topics": [
       "Geological formations and processes",
       "Geological Studies and Exploration",
@@ -131223,7 +131520,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Palaeogeography Palaeoclimatology Palaeoecology",
     "citations": 23,
-    "fwci": 3.4569,
+    "fwci": 3.419,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geology and Paleoclimatology Research",
@@ -131305,7 +131602,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2010,
     "venue": "",
     "citations": 47,
-    "fwci": 4.558,
+    "fwci": 4.595,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -131362,7 +131659,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2004,
     "venue": "",
     "citations": 46,
-    "fwci": 3.1349,
+    "fwci": 3.1552,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -131447,7 +131744,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "Stratigraphy & timescales",
     "citations": 29,
-    "fwci": 6.4956,
+    "fwci": 6.4721,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -132012,7 +132309,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2020,
     "venue": "Stratigraphy & timescales",
     "citations": 13,
-    "fwci": 1.8875,
+    "fwci": 1.889,
     "topics": [
       "Geology and Paleoclimatology Research",
       "Paleontology and Stratigraphy of Fossils",
@@ -132232,7 +132529,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "Stratigraphy & timescales",
     "citations": 7,
-    "fwci": 3.3459,
+    "fwci": 3.35,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geology and Paleoclimatology Research",
@@ -132961,7 +133258,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "",
     "citations": 40,
-    "fwci": 7.4012,
+    "fwci": 7.37,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -133174,8 +133471,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "1989-01-01",
     "year": 1989,
     "venue": "Documents des Laboratoires de Géologie Lyon",
-    "citations": 33,
-    "fwci": 1.2713,
+    "citations": 34,
+    "fwci": 1.2709,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -134159,6 +134456,38 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": []
   },
   {
+    "workId": "https://openalex.org/W2083588700",
+    "doi": "https://doi.org/10.1016/s1251-8050(99)80020-2",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5084630459",
+    "allAuthorOpenAlexIds": [
+      "A5084630459",
+      "A5113097444",
+      "A5074906714"
+    ],
+    "firstAuthorLastName": "Énay",
+    "allAuthors": [
+      "Raymond Énay",
+      "Mabrouk Boughdiri",
+      "Gérard Le Hégarat"
+    ],
+    "title": "Durangites, Protacanthodiscus (Ammonitina) et formes voisines du Tithonien supérieur — Berriasien dans la Téthys méditerranéenne (SE France, Espagne, Algérie et Tunisie)",
+    "publicationDate": "1998-09-01",
+    "year": 1998,
+    "venue": "Comptes Rendus de l Académie des Sciences - Series IIA - Earth and Planetary Science",
+    "citations": 18,
+    "fwci": 0.6483,
+    "topics": [
+      "Paleontology and Stratigraphy of Fossils",
+      "Paleontology and Evolutionary Biology",
+      "Evolution and Paleontology Studies"
+    ],
+    "institutions": [
+      "Lyon 1 Université",
+      "Manouba University"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W2023769767",
     "doi": "https://doi.org/10.1016/s0016-6995(99)80058-8",
     "program": "",
@@ -134187,38 +134516,6 @@ export const worksTable: WorkTableRecord[] = [
       "Centre National de la Recherche Scientifique",
       "Université de Poitiers",
       "Lyon 1 Université"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W2083588700",
-    "doi": "https://doi.org/10.1016/s1251-8050(99)80020-2",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5084630459",
-    "allAuthorOpenAlexIds": [
-      "A5084630459",
-      "A5113097444",
-      "A5074906714"
-    ],
-    "firstAuthorLastName": "Énay",
-    "allAuthors": [
-      "Raymond Énay",
-      "Mabrouk Boughdiri",
-      "Gérard Le Hégarat"
-    ],
-    "title": "Durangites, Protacanthodiscus (Ammonitina) et formes voisines du Tithonien supérieur — Berriasien dans la Téthys méditerranéenne (SE France, Espagne, Algérie et Tunisie)",
-    "publicationDate": "1998-09-01",
-    "year": 1998,
-    "venue": "Comptes Rendus de l Académie des Sciences - Series IIA - Earth and Planetary Science",
-    "citations": 17,
-    "fwci": 0.6507,
-    "topics": [
-      "Paleontology and Stratigraphy of Fossils",
-      "Paleontology and Evolutionary Biology",
-      "Evolution and Paleontology Studies"
-    ],
-    "institutions": [
-      "Lyon 1 Université",
-      "Manouba University"
     ]
   },
   {
@@ -135074,31 +135371,6 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": []
   },
   {
-    "workId": "https://openalex.org/W2029445869",
-    "doi": "https://doi.org/10.1016/s0016-6995(94)80252-1",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5084630459",
-    "allAuthorOpenAlexIds": [
-      "A5084630459"
-    ],
-    "firstAuthorLastName": "Énay",
-    "allAuthors": [
-      "Raymond Énay"
-    ],
-    "title": "Atlas of mesozoic and cenozoic coastlines",
-    "publicationDate": "1994-01-01",
-    "year": 1994,
-    "venue": "Geobios",
-    "citations": 5,
-    "fwci": 0,
-    "topics": [
-      "Geological formations and processes",
-      "Coastal and Marine Dynamics",
-      "Geology and Paleoclimatology Research"
-    ],
-    "institutions": []
-  },
-  {
     "workId": "https://openalex.org/W2094847541",
     "doi": "https://doi.org/10.1016/j.geobios.2005.07.001",
     "program": "",
@@ -135162,6 +135434,31 @@ export const worksTable: WorkTableRecord[] = [
       "Paleontology and Stratigraphy of Fossils",
       "Paleontology and Evolutionary Biology",
       "Evolution and Paleontology Studies"
+    ],
+    "institutions": []
+  },
+  {
+    "workId": "https://openalex.org/W2029445869",
+    "doi": "https://doi.org/10.1016/s0016-6995(94)80252-1",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5084630459",
+    "allAuthorOpenAlexIds": [
+      "A5084630459"
+    ],
+    "firstAuthorLastName": "Énay",
+    "allAuthors": [
+      "Raymond Énay"
+    ],
+    "title": "Atlas of mesozoic and cenozoic coastlines",
+    "publicationDate": "1994-01-01",
+    "year": 1994,
+    "venue": "Geobios",
+    "citations": 4,
+    "fwci": 0,
+    "topics": [
+      "Geological formations and processes",
+      "Coastal and Marine Dynamics",
+      "Geology and Paleoclimatology Research"
     ],
     "institutions": []
   },
@@ -136151,8 +136448,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2010-08-01",
     "year": 2010,
     "venue": "AAPG Bulletin",
-    "citations": 905,
-    "fwci": 15.9146,
+    "citations": 907,
+    "fwci": 15.9058,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -136239,33 +136536,6 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W1977858458",
-    "doi": "https://doi.org/10.1007/s13369-013-0913-6",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5085007251",
-    "allAuthorOpenAlexIds": [
-      "A5085007251"
-    ],
-    "firstAuthorLastName": "Al-Ramadan",
-    "allAuthors": [
-      "Khalid A. Al-Ramadan"
-    ],
-    "title": "Illitization of Smectite in Sandstones: The Permian Unayzah Reservoir, Saudi Arabia",
-    "publicationDate": "2013-11-19",
-    "year": 2013,
-    "venue": "Arabian Journal for Science and Engineering",
-    "citations": 48,
-    "fwci": 0.371,
-    "topics": [
-      "Hydrocarbon exploration and reservoir analysis",
-      "Geochemistry and Elemental Analysis",
-      "Clay minerals and soil interactions"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals"
-    ]
-  },
-  {
     "workId": "https://openalex.org/W2079375834",
     "doi": "https://doi.org/10.1016/j.marpetgeo.2004.09.002",
     "program": "",
@@ -136287,8 +136557,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2004-12-01",
     "year": 2004,
     "venue": "Marine and Petroleum Geology",
-    "citations": 65,
-    "fwci": 2.4177,
+    "citations": 66,
+    "fwci": 2.4174,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -136297,6 +136567,33 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": [
       "King Fahd University of Petroleum and Minerals",
       "University of Dhaka"
+    ]
+  },
+  {
+    "workId": "https://openalex.org/W1977858458",
+    "doi": "https://doi.org/10.1007/s13369-013-0913-6",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5085007251",
+    "allAuthorOpenAlexIds": [
+      "A5085007251"
+    ],
+    "firstAuthorLastName": "Al-Ramadan",
+    "allAuthors": [
+      "Khalid A. Al-Ramadan"
+    ],
+    "title": "Illitization of Smectite in Sandstones: The Permian Unayzah Reservoir, Saudi Arabia",
+    "publicationDate": "2013-11-19",
+    "year": 2013,
+    "venue": "Arabian Journal for Science and Engineering",
+    "citations": 49,
+    "fwci": 0.3701,
+    "topics": [
+      "Hydrocarbon exploration and reservoir analysis",
+      "Geochemistry and Elemental Analysis",
+      "Clay minerals and soil interactions"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals"
     ]
   },
   {
@@ -136422,7 +136719,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2013,
     "venue": "Wiley eBooks",
     "citations": 32,
-    "fwci": 1.6434,
+    "fwci": 1.6525,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",
@@ -136453,7 +136750,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "Journal of Marine Science and Engineering",
     "citations": 21,
-    "fwci": 0.4546,
+    "fwci": 0.4537,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -136513,7 +136810,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2013,
     "venue": "Wiley eBooks",
     "citations": 27,
-    "fwci": 1.3117,
+    "fwci": 1.3074,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -137100,6 +137397,33 @@ export const worksTable: WorkTableRecord[] = [
     "institutions": []
   },
   {
+    "workId": "https://openalex.org/W21837692",
+    "doi": "",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5085007251",
+    "allAuthorOpenAlexIds": [
+      "A5085007251"
+    ],
+    "firstAuthorLastName": "Al-Ramadan",
+    "allAuthors": [
+      "Khalid A. Al-Ramadan"
+    ],
+    "title": "Impact of Diagenetic Alterations on Reservoir Quality and Heterogeneity of Paralic and Shallow Marine Sandstones : Links to Depositional Facies and Sequence Stratigraphy",
+    "publicationDate": "2006-01-01",
+    "year": 2006,
+    "venue": "Uppsala University Publications (Uppsala University)",
+    "citations": 6,
+    "fwci": 0,
+    "topics": [
+      "Geological formations and processes",
+      "Hydrocarbon exploration and reservoir analysis",
+      "Geochemistry and Elemental Analysis"
+    ],
+    "institutions": [
+      "Uppsala University"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W3198961371",
     "doi": "https://doi.org/10.1029/2020ea001582",
     "program": "",
@@ -137131,33 +137455,6 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
-    "workId": "https://openalex.org/W21837692",
-    "doi": "",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5085007251",
-    "allAuthorOpenAlexIds": [
-      "A5085007251"
-    ],
-    "firstAuthorLastName": "Al-Ramadan",
-    "allAuthors": [
-      "Khalid A. Al-Ramadan"
-    ],
-    "title": "Impact of Diagenetic Alterations on Reservoir Quality and Heterogeneity of Paralic and Shallow Marine Sandstones : Links to Depositional Facies and Sequence Stratigraphy",
-    "publicationDate": "2006-01-01",
-    "year": 2006,
-    "venue": "Uppsala University Publications (Uppsala University)",
-    "citations": 5,
-    "fwci": 0,
-    "topics": [
-      "Geological formations and processes",
-      "Hydrocarbon exploration and reservoir analysis",
-      "Geochemistry and Elemental Analysis"
-    ],
-    "institutions": [
-      "Uppsala University"
-    ]
-  },
-  {
     "workId": "https://openalex.org/W2621261520",
     "doi": "https://doi.org/10.2118/188132-ms",
     "program": "",
@@ -137178,7 +137475,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2017,
     "venue": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition",
     "citations": 3,
-    "fwci": 2.2326,
+    "fwci": 2.2513,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Enhanced Oil Recovery Techniques",
@@ -137430,8 +137727,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2010-06-23",
     "year": 2010,
     "venue": "Marine and Petroleum Geology",
-    "citations": 197,
-    "fwci": 8.1803,
+    "citations": 198,
+    "fwci": 8.1361,
     "topics": [
       "Geological formations and processes",
       "Geological and Geophysical Studies",
@@ -137609,7 +137906,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Marine and Petroleum Geology",
     "citations": 32,
-    "fwci": 4.44,
+    "fwci": 4.3905,
     "topics": [
       "Geological Modeling and Analysis",
       "Hydrocarbon exploration and reservoir analysis",
@@ -137692,7 +137989,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "",
     "citations": 48,
-    "fwci": 9.1347,
+    "fwci": 9.0945,
     "topics": [
       "Geological Formations and Processes Exploration",
       "Geological and Geophysical Studies",
@@ -137727,7 +138024,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "SEPM (Society for Sedimentary Geology) eBooks",
     "citations": 28,
-    "fwci": 24.566,
+    "fwci": 24.641,
     "topics": [
       "Geological formations and processes",
       "Hydrology and Sediment Transport Processes",
@@ -137802,7 +138099,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2023,
     "venue": "Geoenergy Science and Engineering",
     "citations": 21,
-    "fwci": 2.9376,
+    "fwci": 2.9081,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",
@@ -137832,7 +138129,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 1995,
     "venue": "Coastal systems and continental margins",
     "citations": 50,
-    "fwci": 1.6188,
+    "fwci": 1.6199,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -137857,7 +138154,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2004,
     "venue": "SEPM (Society for Sedimentary Geology) eBooks",
     "citations": 43,
-    "fwci": 0.6612,
+    "fwci": 0.6589,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -138070,7 +138367,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2008,
     "venue": "Wiley eBooks",
     "citations": 9,
-    "fwci": 0.7109,
+    "fwci": 0.7158,
     "topics": [
       "Geological formations and processes",
       "Geological Modeling and Analysis",
@@ -138104,7 +138401,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2008,
     "venue": "Wiley eBooks",
     "citations": 3,
-    "fwci": 1.9354,
+    "fwci": 1.9439,
     "topics": [
       "Geological and Geophysical Studies Worldwide",
       "Geological Modeling and Analysis",
@@ -138177,7 +138474,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2010,
     "venue": "GEO 2010",
     "citations": 2,
-    "fwci": 0.8892,
+    "fwci": 0.8883,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological Studies and Exploration",
@@ -139310,6 +139607,41 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W1997757609",
+    "doi": "https://doi.org/10.1007/s10661-015-4264-5",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5102809672",
+    "allAuthorOpenAlexIds": [
+      "A5102809672",
+      "A5087995404",
+      "A5013553375",
+      "A5040373852"
+    ],
+    "firstAuthorLastName": "Kuisi",
+    "allAuthors": [
+      "Mustafa Al Kuisi",
+      "Mohammad Salem Al-Hwaiti",
+      "Kholoud Mashal",
+      "Abdulkader M. Abed"
+    ],
+    "title": "Spatial distribution patterns of molybdenum (Mo) concentrations in potable groundwater in Northern Jordan",
+    "publicationDate": "2015-02-27",
+    "year": 2015,
+    "venue": "Environmental Monitoring and Assessment",
+    "citations": 36,
+    "fwci": 1.053,
+    "topics": [
+      "Water Quality and Pollution Assessment",
+      "Heavy metals in environment",
+      "Groundwater and Isotope Geochemistry"
+    ],
+    "institutions": [
+      "University of Jordan",
+      "Al-Hussein Bin Talal University",
+      "Hashemite University"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W1987156095",
     "doi": "https://doi.org/10.1016/j.sedgeo.2006.12.008",
     "program": "",
@@ -139338,41 +139670,6 @@ export const worksTable: WorkTableRecord[] = [
     ],
     "institutions": [
       "University of Jordan"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W1997757609",
-    "doi": "https://doi.org/10.1007/s10661-015-4264-5",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5102809672",
-    "allAuthorOpenAlexIds": [
-      "A5102809672",
-      "A5087995404",
-      "A5013553375",
-      "A5040373852"
-    ],
-    "firstAuthorLastName": "Kuisi",
-    "allAuthors": [
-      "Mustafa Al Kuisi",
-      "Mohammad Salem Al-Hwaiti",
-      "Kholoud Mashal",
-      "Abdulkader M. Abed"
-    ],
-    "title": "Spatial distribution patterns of molybdenum (Mo) concentrations in potable groundwater in Northern Jordan",
-    "publicationDate": "2015-02-27",
-    "year": 2015,
-    "venue": "Environmental Monitoring and Assessment",
-    "citations": 35,
-    "fwci": 1.0541,
-    "topics": [
-      "Water Quality and Pollution Assessment",
-      "Heavy metals in environment",
-      "Groundwater and Isotope Geochemistry"
-    ],
-    "institutions": [
-      "University of Jordan",
-      "Al-Hussein Bin Talal University",
-      "Hashemite University"
     ]
   },
   {
@@ -140108,7 +140405,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2010,
     "venue": "Environmental science and engineering",
     "citations": 14,
-    "fwci": 4.2804,
+    "fwci": 4.3011,
     "topics": [
       "Transboundary Water Resource Management",
       "Water Quality and Resources Studies",
@@ -140810,7 +141107,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2022,
     "venue": "Annales Societatis Geologorum Poloniae/Rocznik Polskiego Towarzystwa Geologicznego",
     "citations": 1,
-    "fwci": 0.1165,
+    "fwci": 0.1162,
     "topics": [
       "Geochemistry and Elemental Analysis",
       "Geological and Geochemical Analysis",
@@ -141237,8 +141534,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2003-05-13",
     "year": 2003,
     "venue": "Precambrian Research",
-    "citations": 163,
-    "fwci": 0.5475,
+    "citations": 165,
+    "fwci": 0.5462,
     "topics": [
       "Geochemistry and Geologic Mapping",
       "Geological and Geochemical Analysis",
@@ -141407,7 +141704,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2018,
     "venue": "Springer eBooks",
     "citations": 97,
-    "fwci": 10.0127,
+    "fwci": 10.1937,
     "topics": [
       "Geological and Geophysical Studies",
       "Geological and Geochemical Analysis",
@@ -141502,7 +141799,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2026,
     "venue": "Earth-Science Reviews",
     "citations": 3,
-    "fwci": 5.5856,
+    "fwci": 5.508,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geological and Geophysical Studies",
@@ -141665,7 +141962,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2021,
     "venue": "Regional geology reviews",
     "citations": 47,
-    "fwci": 5.0547,
+    "fwci": 4.9979,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geological and Geophysical Studies",
@@ -141861,7 +142158,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 1987,
     "venue": "Geodynamics series/Geodynamic series",
     "citations": 45,
-    "fwci": 4.0135,
+    "fwci": 3.9865,
     "topics": [
       "Geological and Geochemical Analysis",
       "Geological and Geophysical Studies",
@@ -142981,8 +143278,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2009-04-16",
     "year": 2009,
     "venue": "Science",
-    "citations": 310,
-    "fwci": 17.749,
+    "citations": 311,
+    "fwci": 17.7367,
     "topics": [
       "Plant Diversity and Evolution",
       "Paleontology and Stratigraphy of Fossils",
@@ -143047,7 +143344,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2010,
     "venue": "Geological Society of America eBooks",
     "citations": 54,
-    "fwci": 4.033,
+    "fwci": 4.0845,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
@@ -143073,8 +143370,8 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2014-09-16",
     "year": 2014,
     "venue": "Review of Palaeobotany and Palynology",
-    "citations": 36,
-    "fwci": 4.0434,
+    "citations": 37,
+    "fwci": 4.0455,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -143155,7 +143452,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 1984,
     "venue": "American Association of Petroleum Geologists eBooks",
     "citations": 33,
-    "fwci": 1.0838,
+    "fwci": 1.082,
     "topics": [
       "Hydrocarbon exploration and reservoir analysis",
       "Geological formations and processes",
@@ -143269,7 +143566,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2017,
     "venue": "Elsevier eBooks",
     "citations": 17,
-    "fwci": 4.2279,
+    "fwci": 4.2591,
     "topics": [
       "Geological formations and processes",
       "Paleontology and Stratigraphy of Fossils",
@@ -143393,7 +143690,7 @@ export const worksTable: WorkTableRecord[] = [
     "year": 2012,
     "venue": "SPE Annual Technical Conference and Exhibition",
     "citations": 12,
-    "fwci": 0.4047,
+    "fwci": 0.4044,
     "topics": [
       "Enhanced Oil Recovery Techniques",
       "Reservoir Engineering and Simulation Methods",

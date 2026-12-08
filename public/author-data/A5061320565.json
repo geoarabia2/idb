@@ -19,7 +19,7 @@
     ],
     "full_name": "Abdulaziz Abdullah al-Laboun",
     "works_count": 14,
-    "cited_by_count": 342,
+    "cited_by_count": 343,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 9,
@@ -189,7 +189,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.000018,
+        "value": 0.0000184,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -206,7 +206,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000111,
+        "value": 0.0000114,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -240,7 +240,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000067,
+        "value": 0.0000073,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -376,7 +376,7 @@
         "year": 2019,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 10
+        "cited_by_count": 11
       },
       {
         "year": 2020,
@@ -436,7 +436,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5061320565",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5061320565",
-    "updated_date": "2026-12-06T13:59:19",
+    "updated_date": "2026-12-07T09:39:41",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -493,8 +493,7 @@
         {
           "id": "https://openalex.org/W188107018",
           "display_name": "Future Petroleum Provinces of the World",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -1132,7 +1131,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -3581,13 +3580,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9674,
+      "fwci": 0.9626,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 15,
+      "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77159891,
+        "value": 0.7700519,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4642,7 +4641,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2018,
@@ -4657,7 +4656,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {

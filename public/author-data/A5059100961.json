@@ -5423,8 +5423,7 @@
         {
           "id": "https://openalex.org/W7240145420",
           "display_name": "SPE Middle East Oil and Gas Show and Conference 2019",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -5639,7 +5638,7 @@
       },
       "cited_by_percentile_year": {
         "min": 52,
-        "max": 62
+        "max": 61
       },
       "biblio": {
         "volume": null,
@@ -6665,7 +6664,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2019-03-22T00:00:00"
     },
     {

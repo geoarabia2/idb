@@ -15,8 +15,8 @@
       "Neil William Craigie"
     ],
     "full_name": "Neil William Craigie",
-    "works_count": 31,
-    "cited_by_count": 368,
+    "works_count": 30,
+    "cited_by_count": 369,
     "summary_stats": {
       "2yr_mean_citedness": 0.5,
       "h_index": 10,
@@ -158,7 +158,7 @@
       {
         "id": "https://openalex.org/T11740",
         "display_name": "Geochemistry and Elemental Analysis",
-        "value": 0.0000498,
+        "value": 0.0000518,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -209,7 +209,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000255,
+        "value": 0.0000279,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -226,7 +226,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000099,
+        "value": 0.0000101,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -308,7 +308,7 @@
         "year": 2019,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 16
+        "cited_by_count": 17
       },
       {
         "year": 2020,
@@ -318,7 +318,7 @@
       },
       {
         "year": 2021,
-        "works_count": 5,
+        "works_count": 4,
         "oa_works_count": 0,
         "cited_by_count": 36
       },
@@ -363,7 +363,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5013083803",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5013083803",
-    "updated_date": "2026-12-03T09:59:31",
+    "updated_date": "2026-12-07T09:39:41",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -705,8 +705,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -1349,8 +1349,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -2260,13 +2260,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 2.4318,
+      "fwci": 2.6022,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 42,
+      "cited_by_count": 43,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85987473,
+        "value": 0.87088591,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2574,8 +2574,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 23,
@@ -2649,7 +2649,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2018,
@@ -2664,7 +2664,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-09-16T00:00:00"
     },
     {
@@ -3255,8 +3255,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 32,
@@ -3787,8 +3787,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2980323464.pdf",
@@ -5500,8 +5500,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -6055,8 +6055,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -6568,8 +6568,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 22,
@@ -7088,8 +7088,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 21,
@@ -8058,8 +8058,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -8167,8 +8167,7 @@
         {
           "id": "https://openalex.org/W2783004461",
           "display_name": "Principles of Elemental Chemostratigraphy",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -8516,8 +8515,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 1,
@@ -8556,7 +8555,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2018-01-26T00:00:00"
     },
     {
@@ -9254,8 +9253,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 51,
@@ -10119,8 +10118,7 @@
         {
           "id": "https://openalex.org/W7240118344",
           "display_name": "SPE Middle East Oil & Gas Show and Conference 2021",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -10278,13 +10276,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 11.3182,
+      "fwci": 11.4322,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97946429,
+        "value": 0.97959184,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -10575,8 +10573,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -11373,7 +11371,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2021-12-31T00:00:00"
     },
     {
@@ -11436,8 +11434,7 @@
         {
           "id": "https://openalex.org/W2783004461",
           "display_name": "Principles of Elemental Chemostratigraphy",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -11513,13 +11510,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.475,
+      "fwci": 0.4724,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61674528,
+        "value": 0.61574618,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11815,8 +11812,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 143,
@@ -12001,7 +11998,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2018-01-26T00:00:00"
     },
     {
@@ -12524,8 +12521,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 38,
@@ -13134,8 +13131,7 @@
         {
           "id": "https://openalex.org/W2783004461",
           "display_name": "Principles of Elemental Chemostratigraphy",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -13211,19 +13207,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.475,
+      "fwci": 0.4724,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61674528,
+        "value": 0.61574618,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 70,
-        "max": 73
+        "max": 72
       },
       "biblio": {
         "volume": null,
@@ -13553,8 +13549,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 28,
@@ -13616,7 +13612,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2018-01-26T00:00:00"
     },
     {
@@ -14122,8 +14118,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 25,
@@ -14584,8 +14580,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 36,
@@ -15670,8 +15666,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 90,
@@ -15850,8 +15846,7 @@
         {
           "id": "https://openalex.org/W2783004461",
           "display_name": "Principles of Elemental Chemostratigraphy",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -15927,13 +15922,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5902,
+      "fwci": 0.5996,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61389961,
+        "value": 0.61816782,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16319,8 +16314,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -16384,7 +16379,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2018-01-26T00:00:00"
     },
     {
@@ -16866,8 +16861,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -17401,8 +17396,7 @@
         {
           "id": "https://openalex.org/W4213042334",
           "display_name": "Applied Techniques to Integrated Oil and Gas Reservoir Characterization",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -17702,13 +17696,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.6966,
+      "fwci": 1.7321,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80198915,
+        "value": 0.80738074,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -17981,8 +17975,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 19,
@@ -18027,7 +18021,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2021-06-22T00:00:00"
     },
     {
@@ -18083,8 +18077,7 @@
         {
           "id": "https://openalex.org/W4213042334",
           "display_name": "Applied Techniques to Integrated Oil and Gas Reservoir Characterization",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -18160,13 +18153,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8483,
+      "fwci": 0.866,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66274864,
+        "value": 0.66606661,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18441,8 +18434,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 61,
@@ -18533,7 +18526,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2021-06-22T00:00:00"
     },
     {
@@ -18596,8 +18589,7 @@
         {
           "id": "https://openalex.org/W2783004461",
           "display_name": "Principles of Elemental Chemostratigraphy",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -18673,13 +18665,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.2372,
+      "fwci": 0.2362,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.51886792,
+        "value": 0.51586369,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18903,8 +18895,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 64,
@@ -18994,7 +18986,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2018-01-26T00:00:00"
     },
     {
@@ -19050,8 +19042,7 @@
         {
           "id": "https://openalex.org/W7240140034",
           "display_name": "Abu Dhabi International Petroleum Exhibition & Conference 2018",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -19373,13 +19364,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9149,
+      "fwci": 0.9157,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66012375,
+        "value": 0.66030129,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19630,8 +19621,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 12,
@@ -20794,7 +20785,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2018-11-16T00:00:00"
     },
     {
@@ -21146,8 +21137,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -21588,8 +21579,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 2,
@@ -22151,8 +22142,7 @@
         {
           "id": "https://openalex.org/W2783004461",
           "display_name": "Principles of Elemental Chemostratigraphy",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -22509,8 +22499,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -22558,7 +22548,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4230495083",
       "counts_by_year": [],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2022-05-11T00:00:00"
     },
     {
@@ -23112,8 +23102,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -23922,8 +23912,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 3,

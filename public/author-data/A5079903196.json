@@ -22,7 +22,7 @@
     ],
     "full_name": "Israa S. Abu‐Mahfouz",
     "works_count": 93,
-    "cited_by_count": 955,
+    "cited_by_count": 956,
     "summary_stats": {
       "2yr_mean_citedness": 7.620689655172414,
       "h_index": 17,
@@ -193,7 +193,7 @@
       {
         "id": "https://openalex.org/T11225",
         "display_name": "Geothermal Energy Systems and Applications",
-        "value": 0.0001888,
+        "value": 0.0001885,
         "subfield": {
           "id": "https://openalex.org/subfields/2105",
           "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -210,7 +210,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0001575,
+        "value": 0.0001574,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -227,7 +227,7 @@
       {
         "id": "https://openalex.org/T10635",
         "display_name": "Hydraulic Fracturing and Reservoir Analysis",
-        "value": 0.0001447,
+        "value": 0.0001446,
         "subfield": {
           "id": "https://openalex.org/subfields/2103",
           "display_name": "Fuel Technology"
@@ -261,7 +261,7 @@
       {
         "id": "https://openalex.org/T10491",
         "display_name": "Enhanced Oil Recovery Techniques",
-        "value": 0.0000488,
+        "value": 0.0000487,
         "subfield": {
           "id": "https://openalex.org/subfields/2103",
           "display_name": "Fuel Technology"
@@ -367,7 +367,7 @@
         "year": 2026,
         "works_count": 25,
         "oa_works_count": 16,
-        "cited_by_count": 325
+        "cited_by_count": 326
       }
     ],
     "display_name_alternatives": [
@@ -386,7 +386,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5079903196",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5079903196",
-    "updated_date": "2026-12-05T11:58:10",
+    "updated_date": "2026-12-07T09:39:41",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1374,14 +1374,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9090999960899353,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.9090999960899353
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -2994,14 +2994,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.9853000044822693
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -4012,9 +4012,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -7044,9 +7044,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.878000020980835,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.878000020980835
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -8089,9 +8089,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.8485000133514404,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.8485000133514404
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -9709,9 +9709,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -16385,13 +16385,13 @@
         "currency": "USD",
         "value_usd": 4500
       },
-      "fwci": 2.2583,
+      "fwci": 2.3396,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 24,
+      "cited_by_count": 25,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87617462,
+        "value": 0.88155191,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16861,14 +16861,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.685699999332428,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.685699999332428
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -17596,14 +17596,14 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 16
+          "cited_by_count": 17
         },
         {
           "year": 2025,
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-11-14T00:00:00"
     },
     {
@@ -18168,14 +18168,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.878000020980835,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.878000020980835
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.46149998903274536,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.46149998903274536
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -21468,9 +21468,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -23743,9 +23743,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -26713,9 +26713,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.9853000044822693
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -27528,13 +27528,13 @@
         "value_usd": 0
       },
       "apc_paid": null,
-      "fwci": 1.235,
+      "fwci": 1.2214,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70000972,
+        "value": 0.69847402,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -29561,14 +29561,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -30492,13 +30492,13 @@
         "currency": "USD",
         "value_usd": 5120
       },
-      "fwci": 1.8557,
+      "fwci": 1.836,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72364194,
+        "value": 0.72284102,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30848,9 +30848,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -33444,9 +33444,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.821399986743927,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -37408,9 +37408,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.875,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.875
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -38187,9 +38187,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -38911,19 +38911,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.9853000044822693
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.4943999946117401,
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9",
-          "score": 0.4943999946117401
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -41872,9 +41872,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -45567,9 +45567,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.7778000235557556,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.7778000235557556
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -46235,14 +46235,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -47075,19 +47075,19 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.6000000238418579,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 0.6000000238418579
+          "id": "https://metadata.un.org/sdg/12"
         },
         {
+          "score": 0.5378999710083008,
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9",
-          "score": 0.5378999710083008
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -47921,8 +47921,7 @@
         {
           "id": "https://openalex.org/W7240122069",
           "display_name": "International Petroleum Technology Conference 2022",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -48082,13 +48081,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 8.1081,
+      "fwci": 8.1149,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98467713,
+        "value": 0.98471059,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -49398,7 +49397,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2022-02-24T00:00:00"
     },
     {
@@ -51666,9 +51665,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -54054,9 +54053,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -55806,8 +55805,7 @@
         {
           "id": "https://openalex.org/W7240130602",
           "display_name": "International Petroleum Technology Conference 2024",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -56092,13 +56090,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.4301,
+      "fwci": 4.4051,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94823805,
+        "value": 0.94760588,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -56439,9 +56437,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -57341,7 +57339,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-02-28T00:00:00"
     },
     {
@@ -58997,14 +58995,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.5171999931335449,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 0.5171999931335449
+          "id": "https://metadata.un.org/sdg/12"
         }
       ],
       "study_designs": [],
@@ -60372,9 +60370,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9786999821662903,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -63233,9 +63231,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -64996,1484 +64994,6 @@
       "created_date": "2019-07-12T00:00:00"
     },
     {
-      "id": "https://openalex.org/W4414232775",
-      "doi": "https://doi.org/10.2118/226846-ms",
-      "title": "Evaluating the CO2 Storage Potential of Scoriaceous Basalts in Saudi Arabia: Implications for the Saudi Green Initiative",
-      "display_name": "Evaluating the CO2 Storage Potential of Scoriaceous Basalts in Saudi Arabia: Implications for the Saudi Green Initiative",
-      "alternate_titles": [],
-      "publication_year": 2025,
-      "publication_date": "2025-09-16",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4414232775",
-        "doi": "https://doi.org/10.2118/226846-ms"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.2118/226846-ms",
-        "doi": "https://doi.org/10.2118/226846-ms",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.2118/226846-ms",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S7407086985",
-          "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/P4322614974",
-          "host_organization_name": "Society of Petroleum Engineers",
-          "host_organization_lineage": [
-            "https://openalex.org/P4322614974"
-          ],
-          "host_organization_lineage_names": [
-            "Society of Petroleum Engineers"
-          ],
-          "type": "conference"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
-        "raw_type": "proceedings-article"
-      },
-      "parent_works": [
-        {
-          "id": "https://openalex.org/W7240129625",
-          "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "relationship": "volume",
-          "link_type": "volume"
-        }
-      ],
-      "lineage": [
-        "https://openalex.org/W4414232775",
-        "https://openalex.org/W7240129625"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "conference-paper",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5075168324",
-            "display_name": "Mobeen Murtaza",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-4279-4665",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-4279-4665"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mobeen Murtaza",
-          "raw_affiliation_strings": [
-            "Center for Integrative Petroleum Research, King Fahd University of Petroleum & Minerals, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum & Minerals, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5136387243",
-            "display_name": "Monica Campos",
-            "type": null,
-            "orcid": "https://orcid.org/0009-0008-1498-2830",
-            "observed_orcids": [
-              "https://orcid.org/0009-0008-1498-2830"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Monica Campos",
-          "raw_affiliation_strings": [
-            "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5046264836",
-            "display_name": "Hasan Javed Khan",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-8867-8438",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-8867-8438"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Hasan J. Khan",
-          "raw_affiliation_strings": [
-            "Department of Petroleum Engineering, King Fahd University of Petroleum & Minerals, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Petroleum Engineering, King Fahd University of Petroleum & Minerals, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5011750653",
-            "display_name": "Scott Andrew Whattam",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-9193-9002",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-9193-9002"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Scott Whattam",
-          "raw_affiliation_strings": [
-            "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5000790686",
-            "display_name": "Manzar Fawad",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6835-7442",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6835-7442"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Manzar Fawad",
-          "raw_affiliation_strings": [
-            "Center for Integrative Petroleum Research, King Fahd University of Petroleum & Minerals, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum & Minerals, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5084940954",
-            "display_name": "Muhammad Shahzad Kamal",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-2359-836X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-2359-836X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Muhammad Shahzad Kamal",
-          "raw_affiliation_strings": [
-            "Center for Integrative Petroleum Research, King Fahd University of Petroleum & Minerals, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum & Minerals, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5088388992",
-            "display_name": "Nabil Ali Saraih",
-            "type": null,
-            "orcid": "https://orcid.org/0009-0006-8245-3792",
-            "observed_orcids": [
-              "https://orcid.org/0009-0006-8245-3792"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Nabil Ali Saraih",
-          "raw_affiliation_strings": [
-            "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5079903196",
-            "display_name": "Israa S. Abu‐Mahfouz",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-5832-7354",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-5832-7354"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Israa S. Abu-Mahfouz",
-          "raw_affiliation_strings": [
-            "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I134085113"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 1.5373,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 1,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.71085568,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 69,
-        "max": 79
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T11302",
-        "display_name": "CO2 Sequestration and Geologic Interactions",
-        "score": 1,
-        "subfield": {
-          "id": "https://openalex.org/subfields/2305",
-          "display_name": "Environmental Engineering"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T11302",
-          "display_name": "CO2 Sequestration and Geologic Interactions",
-          "score": 1,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2305",
-            "display_name": "Environmental Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10967",
-          "display_name": "Carbon Dioxide Capture Technologies",
-          "score": 0,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1506",
-            "display_name": "Filtration and Separation"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/15",
-            "display_name": "Chemical Engineering"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10033",
-          "display_name": "Concrete and Cement Materials Research",
-          "score": 0,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2205",
-            "display_name": "Civil and Structural Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/22",
-            "display_name": "Engineering"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/mineral-carbonation",
-          "display_name": "CO2 mineralization",
-          "score": 0.9580000042915344
-        },
-        {
-          "id": "https://openalex.org/keywords/scoriaceous-basalt",
-          "display_name": "scoriaceous basalt",
-          "score": 0.8539999723434448
-        },
-        {
-          "id": "https://openalex.org/keywords/carbon-sequestration",
-          "display_name": "carbon sequestration",
-          "score": 0.8399999737739563
-        },
-        {
-          "id": "https://openalex.org/keywords/porosity-increase",
-          "display_name": "porosity enhancement",
-          "score": 0.7929999828338623
-        },
-        {
-          "id": "https://openalex.org/keywords/carbonate-precipitation",
-          "display_name": "carbonate precipitation",
-          "score": 0.7770000100135803
-        },
-        {
-          "id": "https://openalex.org/keywords/basalt-dissolution",
-          "display_name": "basalt dissolution",
-          "score": 0.8730000257492065
-        },
-        {
-          "id": "https://openalex.org/keywords/co2-storage-potential",
-          "display_name": "CO2 storage potential",
-          "score": 0.6190000176429749
-        },
-        {
-          "id": "https://openalex.org/keywords/saudi-green-initiative",
-          "display_name": "Saudi Green Initiative",
-          "score": 0.9290000200271606
-        },
-        {
-          "id": "https://openalex.org/keywords/climate-change-mitigation",
-          "display_name": "climate change mitigation",
-          "score": 0.753000020980835
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C161509811",
-          "wikidata": "https://www.wikidata.org/wiki/Q43338",
-          "display_name": "Basalt",
-          "level": 2,
-          "score": 0.85589998960495
-        },
-        {
-          "id": "https://openalex.org/C111696902",
-          "wikidata": "https://www.wikidata.org/wiki/Q6864413",
-          "display_name": "Mineralization (soil science)",
-          "level": 3,
-          "score": 0.6621000170707703
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.5914999842643738
-        },
-        {
-          "id": "https://openalex.org/C120806208",
-          "wikidata": "https://www.wikidata.org/wiki/Q8072",
-          "display_name": "Volcano",
-          "level": 2,
-          "score": 0.5866000056266785
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.5238000154495239
-        },
-        {
-          "id": "https://openalex.org/C88380143",
-          "wikidata": "https://www.wikidata.org/wiki/Q416674",
-          "display_name": "Dissolution",
-          "level": 2,
-          "score": 0.5051000118255615
-        },
-        {
-          "id": "https://openalex.org/C1965285",
-          "wikidata": "https://www.wikidata.org/wiki/Q8008",
-          "display_name": "Earth science",
-          "level": 1,
-          "score": 0.4307999908924103
-        },
-        {
-          "id": "https://openalex.org/C107054158",
-          "wikidata": "https://www.wikidata.org/wiki/Q25257",
-          "display_name": "Precipitation",
-          "level": 2,
-          "score": 0.42419999837875366
-        },
-        {
-          "id": "https://openalex.org/C22884784",
-          "wikidata": "https://www.wikidata.org/wiki/Q15305550",
-          "display_name": "Carbon sequestration",
-          "level": 3,
-          "score": 0.4108000099658966
-        },
-        {
-          "id": "https://openalex.org/C2780659211",
-          "wikidata": "https://www.wikidata.org/wiki/Q181699",
-          "display_name": "Carbonate",
-          "level": 2,
-          "score": 0.37139999866485596
-        },
-        {
-          "id": "https://openalex.org/C192241223",
-          "wikidata": "https://www.wikidata.org/wiki/Q108689",
-          "display_name": "Volcanic rock",
-          "level": 3,
-          "score": 0.3569999933242798
-        },
-        {
-          "id": "https://openalex.org/C132651083",
-          "wikidata": "https://www.wikidata.org/wiki/Q7942",
-          "display_name": "Climate change",
-          "level": 2,
-          "score": 0.3384000062942505
-        },
-        {
-          "id": "https://openalex.org/C39432304",
-          "wikidata": "https://www.wikidata.org/wiki/Q188847",
-          "display_name": "Environmental science",
-          "level": 0,
-          "score": 0.3160000145435333
-        },
-        {
-          "id": "https://openalex.org/C199289684",
-          "wikidata": "https://www.wikidata.org/wiki/Q83353",
-          "display_name": "Mineralogy",
-          "level": 1,
-          "score": 0.28529998660087585
-        },
-        {
-          "id": "https://openalex.org/C6648577",
-          "wikidata": "https://www.wikidata.org/wiki/Q622669",
-          "display_name": "Porosity",
-          "level": 2,
-          "score": 0.2815000116825104
-        },
-        {
-          "id": "https://openalex.org/C143050476",
-          "wikidata": "https://www.wikidata.org/wiki/Q194502",
-          "display_name": "Sink (geography)",
-          "level": 2,
-          "score": 0.27570000290870667
-        },
-        {
-          "id": "https://openalex.org/C2779002002",
-          "wikidata": "https://www.wikidata.org/wiki/Q1073138",
-          "display_name": "Carbonate minerals",
-          "level": 3,
-          "score": 0.27309998869895935
-        },
-        {
-          "id": "https://openalex.org/C530467964",
-          "wikidata": "https://www.wikidata.org/wiki/Q1997",
-          "display_name": "Carbon dioxide",
-          "level": 2,
-          "score": 0.2646999955177307
-        },
-        {
-          "id": "https://openalex.org/C149677717",
-          "wikidata": "https://www.wikidata.org/wiki/Q5611523",
-          "display_name": "Carbon sink",
-          "level": 3,
-          "score": 0.26089999079704285
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.2118/226846-ms",
-          "doi": "https://doi.org/10.2118/226846-ms",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.2118/226846-ms",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S7407086985",
-            "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/P4322614974",
-            "host_organization_name": "Society of Petroleum Engineers",
-            "host_organization_lineage": [
-              "https://openalex.org/P4322614974"
-            ],
-            "host_organization_lineage_names": [
-              "Society of Petroleum Engineers"
-            ],
-            "type": "conference"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
-          "raw_type": "proceedings-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
-        },
-        {
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 11,
-      "referenced_works": [
-        "https://openalex.org/W1967557681",
-        "https://openalex.org/W2984659082",
-        "https://openalex.org/W3084386898",
-        "https://openalex.org/W3198253279",
-        "https://openalex.org/W4225272938",
-        "https://openalex.org/W4365508996",
-        "https://openalex.org/W4379031002",
-        "https://openalex.org/W4392644115",
-        "https://openalex.org/W4407551674",
-        "https://openalex.org/W4407673613",
-        "https://openalex.org/W4409563181"
-      ],
-      "related_works": [
-        "https://openalex.org/W7161563540",
-        "https://openalex.org/W4392644115",
-        "https://openalex.org/W7171327959",
-        "https://openalex.org/W4410197294",
-        "https://openalex.org/W7116405572",
-        "https://openalex.org/W7155052705",
-        "https://openalex.org/W4414689201",
-        "https://openalex.org/W4387413964",
-        "https://openalex.org/W4408428843",
-        "https://openalex.org/W7168252397"
-      ],
-      "abstract_inverted_index": {
-        "1450": [
-          105
-        ],
-        "While": [
-          0
-        ],
-        "CO2": [
-          1,
-          37,
-          91,
-          158,
-          218,
-          245,
-          269,
-          276,
-          286
-        ],
-        "mineralization": [
-          2,
-          92,
-          125,
-          142
-        ],
-        "is": [
-          3,
-          251
-        ],
-        "a": [
-          4,
-          35,
-          41,
-          99,
-          150,
-          164,
-          178,
-          252,
-          281
-        ],
-        "crucial": [
-          5
-        ],
-        "area": [
-          6
-        ],
-        "of": [
-          7,
-          15,
-          153,
-          199,
-          206,
-          214,
-          254,
-          265,
-          292
-        ],
-        "research": [
-          8
-        ],
-        "for": [
-          9,
-          49,
-          169,
-          268,
-          275,
-          284
-        ],
-        "climate": [
-          10
-        ],
-        "change": [
-          11
-        ],
-        "mitigation,": [
-          12
-        ],
-        "the": [
-          13,
-          47,
-          80,
-          124,
-          131,
-          141,
-          146,
-          154,
-          170,
-          197,
-          211,
-          220,
-          255,
-          262,
-          290,
-          293
-        ],
-        "potential": [
-          14,
-          36,
-          126,
-          274
-        ],
-        "Saudi": [
-          16,
-          50,
-          87,
-          266,
-          294
-        ],
-        "Arabian": [
-          17
-        ],
-        "scoriaceous": [
-          18,
-          171,
-          263
-        ],
-        "basalts": [
-          19,
-          33,
-          76,
-          216,
-          264
-        ],
-        "has": [
-          20
-        ],
-        "remained": [
-          21
-        ],
-        "largely": [
-          22
-        ],
-        "unexplored.": [
-          23
-        ],
-        "In": [
-          24
-        ],
-        "this": [
-          25
-        ],
-        "study,": [
-          26
-        ],
-        "we": [
-          27
-        ],
-        "aim": [
-          28
-        ],
-        "to": [
-          29,
-          58,
-          61,
-          122,
-          188,
-          239,
-          260
-        ],
-        "assess": [
-          30,
-          261
-        ],
-        "these": [
-          31,
-          94,
-          215
-        ],
-        "unique": [
-          32
-        ],
-        "as": [
-          34
-        ],
-        "sink": [
-          38
-        ],
-        "by": [
-          39,
-          157
-        ],
-        "conducting": [
-          40
-        ],
-        "longer": [
-          42
-        ],
-        "aging": [
-          43,
-          221
-        ],
-        "study": [
-          44,
-          256
-        ],
-        "and,": [
-          45
-        ],
-        "paving": [
-          46
-        ],
-        "way": [
-          48
-        ],
-        "Arabia": [
-          51,
-          267
-        ],
-        "and": [
-          52,
-          64,
-          104,
-          115,
-          127,
-          134,
-          208,
-          229,
-          243
-        ],
-        "regions": [
-          53
-        ],
-        "with": [
-          54,
-          181,
-          217,
-          233
-        ],
-        "similar": [
-          55
-        ],
-        "geological": [
-          56
-        ],
-        "formations": [
-          57
-        ],
-        "actively": [
-          59
-        ],
-        "contribute": [
-          60
-        ],
-        "carbon": [
-          62
-        ],
-        "sequestration": [
-          63,
-          287
-        ],
-        "emission": [
-          65
-        ],
-        "reduction,": [
-          66
-        ],
-        "supporting": [
-          67,
-          289
-        ],
-        "sustainable": [
-          68
-        ],
-        "development": [
-          69
-        ],
-        "goals": [
-          70
-        ],
-        "(SDGs)": [
-          71
-        ],
-        "on": [
-          72
-        ],
-        "Climate": [
-          73
-        ],
-        "Action.": [
-          74
-        ],
-        "Scoriaceous": [
-          75
-        ],
-        "were": [
-          77,
-          96,
-          120
-        ],
-        "sourced": [
-          78
-        ],
-        "from": [
-          79,
-          184,
-          236
-        ],
-        "Harrat": [
-          81
-        ],
-        "Uwayrid": [
-          82
-        ],
-        "volcanic": [
-          83
-        ],
-        "field": [
-          84
-        ],
-        "in": [
-          85,
-          98,
-          167,
-          177
-        ],
-        "western": [
-          86
-        ],
-        "Arabia.": [
-          88
-        ],
-        "To": [
-          89
-        ],
-        "simulate": [
-          90
-        ],
-        "conditions,": [
-          93
-        ],
-        "samples": [
-          95
-        ],
-        "aged": [
-          97
-        ],
-        "brine-CO2": [
-          100,
-          179
-        ],
-        "environment": [
-          101
-        ],
-        "at": [
-          102
-        ],
-        "50°C": [
-          103
-        ],
-        "psi": [
-          106
-        ],
-        "over": [
-          107
-        ],
-        "three": [
-          108,
-          175
-        ],
-        "months.": [
-          109
-        ],
-        "Advanced": [
-          110
-        ],
-        "imaging": [
-          111,
-          202
-        ],
-        "techniques,": [
-          112
-        ],
-        "including": [
-          113
-        ],
-        "micro-CT": [
-          114
-        ],
-        "scanning": [
-          116
-        ],
-        "electron": [
-          117
-        ],
-        "microscopy": [
-          118
-        ],
-        "(SEM),": [
-          119
-        ],
-        "employed": [
-          121
-        ],
-        "evaluate": [
-          123
-        ],
-        "structural": [
-          128
-        ],
-        "alterations": [
-          129
-        ],
-        "within": [
-          130,
-          145
-        ],
-        "basalt.": [
-          132
-        ],
-        "Pre-": [
-          133
-        ],
-        "post-aging": [
-          135
-        ],
-        "assessments": [
-          136
-        ],
-        "provided": [
-          137
-        ],
-        "detailed": [
-          138
-        ],
-        "insights": [
-          139
-        ],
-        "into": [
-          140
-        ],
-        "process": [
-          143
-        ],
-        "occurring": [
-          144
-        ],
-        "basalt": [
-          147,
-          172,
-          237
-        ],
-        "groundmass,": [
-          148
-        ],
-        "enabling": [
-          149
-        ],
-        "comprehensive": [
-          151
-        ],
-        "understanding": [
-          152
-        ],
-        "changes": [
-          155
-        ],
-        "induced": [
-          156
-        ],
-        "exposure.": [
-          159
-        ],
-        "The": [
-          160
-        ],
-        "Micro-CT": [
-          161
-        ],
-        "analysis": [
-          162
-        ],
-        "showed": [
-          163,
-          192,
-          203
-        ],
-        "significant": [
-          165
-        ],
-        "increase": [
-          166
-        ],
-        "porosity": [
-          168,
-          182
-        ],
-        "sample": [
-          173
-        ],
-        "after": [
-          174
-        ],
-        "months": [
-          176
-        ],
-        "environment,": [
-          180
-        ],
-        "rising": [
-          183
-        ],
-        "an": [
-          185
-        ],
-        "initial": [
-          186
-        ],
-        "5.72%": [
-          187
-        ],
-        "14.89%.": [
-          189
-        ],
-        "Furthermore,": [
-          190
-        ],
-        "it": [
-          191
-        ],
-        "that": [
-          193,
-          226,
-          257
-        ],
-        "precipitation": [
-          194,
-          230
-        ],
-        "occurred": [
-          195
-        ],
-        "along": [
-          196
-        ],
-        "sites": [
-          198
-        ],
-        "dissolution.": [
-          200
-        ],
-        "SEM": [
-          201
-        ],
-        "clear": [
-          204
-        ],
-        "signs": [
-          205
-        ],
-        "etching": [
-          207
-        ],
-        "dissolution,": [
-          209
-        ],
-        "indicating": [
-          210
-        ],
-        "effective": [
-          212,
-          244
-        ],
-        "reactivity": [
-          213
-        ],
-        "under": [
-          219
-        ],
-        "conditions.": [
-          222
-        ],
-        "These": [
-          223
-        ],
-        "observations": [
-          224
-        ],
-        "underscore": [
-          225
-        ],
-        "both": [
-          227
-        ],
-        "dissolution": [
-          228
-        ],
-        "processes": [
-          231
-        ],
-        "occurred,": [
-          232
-        ],
-        "ion": [
-          234
-        ],
-        "release": [
-          235
-        ],
-        "leading": [
-          238
-        ],
-        "stable": [
-          240
-        ],
-        "carbonate": [
-          241
-        ],
-        "formation": [
-          242
-        ],
-        "trapping": [
-          246
-        ],
-        "through": [
-          247
-        ],
-        "mineralization.": [
-          248
-        ],
-        "This": [
-          249
-        ],
-        "investigation": [
-          250
-        ],
-        "part": [
-          253
-        ],
-        "was": [
-          258
-        ],
-        "first": [
-          259
-        ],
-        "storage,": [
-          270
-        ],
-        "highlighting": [
-          271
-        ],
-        "their": [
-          272
-        ],
-        "distinct": [
-          273
-        ],
-        "reduction.": [
-          277
-        ],
-        "It": [
-          278
-        ],
-        "also": [
-          279
-        ],
-        "offers": [
-          280
-        ],
-        "foundational": [
-          282
-        ],
-        "roadmap": [
-          283
-        ],
-        "future": [
-          285
-        ],
-        "projects,": [
-          288
-        ],
-        "objectives": [
-          291
-        ],
-        "Green": [
-          295
-        ],
-        "Initiative.": [
-          296
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414232775",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-30T10:53:49.223530",
-      "created_date": "2025-10-10T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W4213195209",
       "doi": "https://doi.org/10.2523/iptc-21895-ms",
       "title": "Improved Understanding of Hydrocarbon Expulsion and Associated Fracturing During Successive Stages of Maturation: Insights from the Artificial Maturation of Organic-Rich, Immature to Early Mature Source Rocks",
@@ -66521,8 +65041,7 @@
         {
           "id": "https://openalex.org/W7240122069",
           "display_name": "International Petroleum Technology Conference 2022",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -66982,13 +65501,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.1597,
+      "fwci": 5.164,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95695002,
+        "value": 0.95704405,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -68344,7 +66863,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2022-02-24T00:00:00"
     },
     {
@@ -68917,8 +67436,7 @@
         {
           "id": "https://openalex.org/W7240130602",
           "display_name": "International Petroleum Technology Conference 2024",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -69164,13 +67682,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.2409,
+      "fwci": 4.2547,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92391653,
+        "value": 0.92417968,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -69484,14 +68002,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9786999821662903,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -70035,7 +68553,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-02-28T00:00:00"
     },
     {
@@ -70094,8 +68612,7 @@
         {
           "id": "https://openalex.org/W4406220795",
           "display_name": "Remote Sensing for Geophysicists",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -70147,13 +68664,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.4297,
+      "fwci": 1.4246,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71484925,
+        "value": 0.71400394,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -70375,9 +68892,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.8485000133514404,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.8485000133514404
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -70855,7 +69372,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-14T11:04:58.165337",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-01-10T00:00:00"
     },
     {
@@ -70910,8 +69427,7 @@
         {
           "id": "https://openalex.org/W7238940160",
           "display_name": "Proceedings of the 2025 Unconventional Resources Technology Conference",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -71024,13 +69540,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5759,
+      "fwci": 1.57,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70002731,
+        "value": 0.69922248,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -71299,7 +69815,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -71354,8 +69870,7 @@
         {
           "id": "https://openalex.org/W7240129625",
           "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -71642,13 +70157,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.4402,
+      "fwci": 2.4425,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78629828,
+        "value": 0.78627451,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -73091,7 +71606,1484 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
+      "created_date": "2025-10-10T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4414232775",
+      "doi": "https://doi.org/10.2118/226846-ms",
+      "title": "Evaluating the CO2 Storage Potential of Scoriaceous Basalts in Saudi Arabia: Implications for the Saudi Green Initiative",
+      "display_name": "Evaluating the CO2 Storage Potential of Scoriaceous Basalts in Saudi Arabia: Implications for the Saudi Green Initiative",
+      "alternate_titles": [],
+      "publication_year": 2025,
+      "publication_date": "2025-09-16",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4414232775",
+        "doi": "https://doi.org/10.2118/226846-ms"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.2118/226846-ms",
+        "doi": "https://doi.org/10.2118/226846-ms",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.2118/226846-ms",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S7407086985",
+          "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4322614974",
+          "host_organization_name": "Society of Petroleum Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4322614974"
+          ],
+          "host_organization_lineage_names": [
+            "Society of Petroleum Engineers"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
+        "raw_type": "proceedings-article"
+      },
+      "parent_works": [
+        {
+          "id": "https://openalex.org/W7240129625",
+          "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
+          "link_type": "subwork"
+        }
+      ],
+      "lineage": [
+        "https://openalex.org/W4414232775",
+        "https://openalex.org/W7240129625"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-paper",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5075168324",
+            "display_name": "Mobeen Murtaza",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4279-4665",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4279-4665"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mobeen Murtaza",
+          "raw_affiliation_strings": [
+            "Center for Integrative Petroleum Research, King Fahd University of Petroleum & Minerals, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum & Minerals, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5136387243",
+            "display_name": "Monica Campos",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0008-1498-2830",
+            "observed_orcids": [
+              "https://orcid.org/0009-0008-1498-2830"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Monica Campos",
+          "raw_affiliation_strings": [
+            "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5046264836",
+            "display_name": "Hasan Javed Khan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8867-8438",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8867-8438"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hasan J. Khan",
+          "raw_affiliation_strings": [
+            "Department of Petroleum Engineering, King Fahd University of Petroleum & Minerals, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Petroleum Engineering, King Fahd University of Petroleum & Minerals, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5011750653",
+            "display_name": "Scott Andrew Whattam",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9193-9002",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9193-9002"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Scott Whattam",
+          "raw_affiliation_strings": [
+            "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5000790686",
+            "display_name": "Manzar Fawad",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6835-7442",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6835-7442"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Manzar Fawad",
+          "raw_affiliation_strings": [
+            "Center for Integrative Petroleum Research, King Fahd University of Petroleum & Minerals, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum & Minerals, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5084940954",
+            "display_name": "Muhammad Shahzad Kamal",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2359-836X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2359-836X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Muhammad Shahzad Kamal",
+          "raw_affiliation_strings": [
+            "Center for Integrative Petroleum Research, King Fahd University of Petroleum & Minerals, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum & Minerals, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5088388992",
+            "display_name": "Nabil Ali Saraih",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0006-8245-3792",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-8245-3792"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nabil Ali Saraih",
+          "raw_affiliation_strings": [
+            "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5079903196",
+            "display_name": "Israa S. Abu‐Mahfouz",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5832-7354",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5832-7354"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Israa S. Abu-Mahfouz",
+          "raw_affiliation_strings": [
+            "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geosciences, King Fahd University of Petroleum & Minerals, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 1.5362,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.71107727,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 69,
+        "max": 78
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T11302",
+        "display_name": "CO2 Sequestration and Geologic Interactions",
+        "score": 1,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2305",
+          "display_name": "Environmental Engineering"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T11302",
+          "display_name": "CO2 Sequestration and Geologic Interactions",
+          "score": 1,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2305",
+            "display_name": "Environmental Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10967",
+          "display_name": "Carbon Dioxide Capture Technologies",
+          "score": 0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1506",
+            "display_name": "Filtration and Separation"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/15",
+            "display_name": "Chemical Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10033",
+          "display_name": "Concrete and Cement Materials Research",
+          "score": 0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2205",
+            "display_name": "Civil and Structural Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/mineral-carbonation",
+          "display_name": "CO2 mineralization",
+          "score": 0.9580000042915344
+        },
+        {
+          "id": "https://openalex.org/keywords/scoriaceous-basalt",
+          "display_name": "scoriaceous basalt",
+          "score": 0.8539999723434448
+        },
+        {
+          "id": "https://openalex.org/keywords/carbon-sequestration",
+          "display_name": "carbon sequestration",
+          "score": 0.8399999737739563
+        },
+        {
+          "id": "https://openalex.org/keywords/porosity-increase",
+          "display_name": "porosity enhancement",
+          "score": 0.7929999828338623
+        },
+        {
+          "id": "https://openalex.org/keywords/carbonate-precipitation",
+          "display_name": "carbonate precipitation",
+          "score": 0.7770000100135803
+        },
+        {
+          "id": "https://openalex.org/keywords/basalt-dissolution",
+          "display_name": "basalt dissolution",
+          "score": 0.8730000257492065
+        },
+        {
+          "id": "https://openalex.org/keywords/co2-storage-potential",
+          "display_name": "CO2 storage potential",
+          "score": 0.6190000176429749
+        },
+        {
+          "id": "https://openalex.org/keywords/saudi-green-initiative",
+          "display_name": "Saudi Green Initiative",
+          "score": 0.9290000200271606
+        },
+        {
+          "id": "https://openalex.org/keywords/climate-change-mitigation",
+          "display_name": "climate change mitigation",
+          "score": 0.753000020980835
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C161509811",
+          "wikidata": "https://www.wikidata.org/wiki/Q43338",
+          "display_name": "Basalt",
+          "level": 2,
+          "score": 0.85589998960495
+        },
+        {
+          "id": "https://openalex.org/C111696902",
+          "wikidata": "https://www.wikidata.org/wiki/Q6864413",
+          "display_name": "Mineralization (soil science)",
+          "level": 3,
+          "score": 0.6621000170707703
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.5914999842643738
+        },
+        {
+          "id": "https://openalex.org/C120806208",
+          "wikidata": "https://www.wikidata.org/wiki/Q8072",
+          "display_name": "Volcano",
+          "level": 2,
+          "score": 0.5866000056266785
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.5238000154495239
+        },
+        {
+          "id": "https://openalex.org/C88380143",
+          "wikidata": "https://www.wikidata.org/wiki/Q416674",
+          "display_name": "Dissolution",
+          "level": 2,
+          "score": 0.5051000118255615
+        },
+        {
+          "id": "https://openalex.org/C1965285",
+          "wikidata": "https://www.wikidata.org/wiki/Q8008",
+          "display_name": "Earth science",
+          "level": 1,
+          "score": 0.4307999908924103
+        },
+        {
+          "id": "https://openalex.org/C107054158",
+          "wikidata": "https://www.wikidata.org/wiki/Q25257",
+          "display_name": "Precipitation",
+          "level": 2,
+          "score": 0.42419999837875366
+        },
+        {
+          "id": "https://openalex.org/C22884784",
+          "wikidata": "https://www.wikidata.org/wiki/Q15305550",
+          "display_name": "Carbon sequestration",
+          "level": 3,
+          "score": 0.4108000099658966
+        },
+        {
+          "id": "https://openalex.org/C2780659211",
+          "wikidata": "https://www.wikidata.org/wiki/Q181699",
+          "display_name": "Carbonate",
+          "level": 2,
+          "score": 0.37139999866485596
+        },
+        {
+          "id": "https://openalex.org/C192241223",
+          "wikidata": "https://www.wikidata.org/wiki/Q108689",
+          "display_name": "Volcanic rock",
+          "level": 3,
+          "score": 0.3569999933242798
+        },
+        {
+          "id": "https://openalex.org/C132651083",
+          "wikidata": "https://www.wikidata.org/wiki/Q7942",
+          "display_name": "Climate change",
+          "level": 2,
+          "score": 0.3384000062942505
+        },
+        {
+          "id": "https://openalex.org/C39432304",
+          "wikidata": "https://www.wikidata.org/wiki/Q188847",
+          "display_name": "Environmental science",
+          "level": 0,
+          "score": 0.3160000145435333
+        },
+        {
+          "id": "https://openalex.org/C199289684",
+          "wikidata": "https://www.wikidata.org/wiki/Q83353",
+          "display_name": "Mineralogy",
+          "level": 1,
+          "score": 0.28529998660087585
+        },
+        {
+          "id": "https://openalex.org/C6648577",
+          "wikidata": "https://www.wikidata.org/wiki/Q622669",
+          "display_name": "Porosity",
+          "level": 2,
+          "score": 0.2815000116825104
+        },
+        {
+          "id": "https://openalex.org/C143050476",
+          "wikidata": "https://www.wikidata.org/wiki/Q194502",
+          "display_name": "Sink (geography)",
+          "level": 2,
+          "score": 0.27570000290870667
+        },
+        {
+          "id": "https://openalex.org/C2779002002",
+          "wikidata": "https://www.wikidata.org/wiki/Q1073138",
+          "display_name": "Carbonate minerals",
+          "level": 3,
+          "score": 0.27309998869895935
+        },
+        {
+          "id": "https://openalex.org/C530467964",
+          "wikidata": "https://www.wikidata.org/wiki/Q1997",
+          "display_name": "Carbon dioxide",
+          "level": 2,
+          "score": 0.2646999955177307
+        },
+        {
+          "id": "https://openalex.org/C149677717",
+          "wikidata": "https://www.wikidata.org/wiki/Q5611523",
+          "display_name": "Carbon sink",
+          "level": 3,
+          "score": 0.26089999079704285
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.2118/226846-ms",
+          "doi": "https://doi.org/10.2118/226846-ms",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.2118/226846-ms",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S7407086985",
+            "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4322614974",
+            "host_organization_name": "Society of Petroleum Engineers",
+            "host_organization_lineage": [
+              "https://openalex.org/P4322614974"
+            ],
+            "host_organization_lineage_names": [
+              "Society of Petroleum Engineers"
+            ],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
+          "raw_type": "proceedings-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "score": 1,
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
+        },
+        {
+          "score": 0.5690000057220459,
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 11,
+      "referenced_works": [
+        "https://openalex.org/W1967557681",
+        "https://openalex.org/W2984659082",
+        "https://openalex.org/W3084386898",
+        "https://openalex.org/W3198253279",
+        "https://openalex.org/W4225272938",
+        "https://openalex.org/W4365508996",
+        "https://openalex.org/W4379031002",
+        "https://openalex.org/W4392644115",
+        "https://openalex.org/W4407551674",
+        "https://openalex.org/W4407673613",
+        "https://openalex.org/W4409563181"
+      ],
+      "related_works": [
+        "https://openalex.org/W7161563540",
+        "https://openalex.org/W4392644115",
+        "https://openalex.org/W7171327959",
+        "https://openalex.org/W4410197294",
+        "https://openalex.org/W7116405572",
+        "https://openalex.org/W7155052705",
+        "https://openalex.org/W4414689201",
+        "https://openalex.org/W4387413964",
+        "https://openalex.org/W4408428843",
+        "https://openalex.org/W7168252397"
+      ],
+      "abstract_inverted_index": {
+        "1450": [
+          105
+        ],
+        "While": [
+          0
+        ],
+        "CO2": [
+          1,
+          37,
+          91,
+          158,
+          218,
+          245,
+          269,
+          276,
+          286
+        ],
+        "mineralization": [
+          2,
+          92,
+          125,
+          142
+        ],
+        "is": [
+          3,
+          251
+        ],
+        "a": [
+          4,
+          35,
+          41,
+          99,
+          150,
+          164,
+          178,
+          252,
+          281
+        ],
+        "crucial": [
+          5
+        ],
+        "area": [
+          6
+        ],
+        "of": [
+          7,
+          15,
+          153,
+          199,
+          206,
+          214,
+          254,
+          265,
+          292
+        ],
+        "research": [
+          8
+        ],
+        "for": [
+          9,
+          49,
+          169,
+          268,
+          275,
+          284
+        ],
+        "climate": [
+          10
+        ],
+        "change": [
+          11
+        ],
+        "mitigation,": [
+          12
+        ],
+        "the": [
+          13,
+          47,
+          80,
+          124,
+          131,
+          141,
+          146,
+          154,
+          170,
+          197,
+          211,
+          220,
+          255,
+          262,
+          290,
+          293
+        ],
+        "potential": [
+          14,
+          36,
+          126,
+          274
+        ],
+        "Saudi": [
+          16,
+          50,
+          87,
+          266,
+          294
+        ],
+        "Arabian": [
+          17
+        ],
+        "scoriaceous": [
+          18,
+          171,
+          263
+        ],
+        "basalts": [
+          19,
+          33,
+          76,
+          216,
+          264
+        ],
+        "has": [
+          20
+        ],
+        "remained": [
+          21
+        ],
+        "largely": [
+          22
+        ],
+        "unexplored.": [
+          23
+        ],
+        "In": [
+          24
+        ],
+        "this": [
+          25
+        ],
+        "study,": [
+          26
+        ],
+        "we": [
+          27
+        ],
+        "aim": [
+          28
+        ],
+        "to": [
+          29,
+          58,
+          61,
+          122,
+          188,
+          239,
+          260
+        ],
+        "assess": [
+          30,
+          261
+        ],
+        "these": [
+          31,
+          94,
+          215
+        ],
+        "unique": [
+          32
+        ],
+        "as": [
+          34
+        ],
+        "sink": [
+          38
+        ],
+        "by": [
+          39,
+          157
+        ],
+        "conducting": [
+          40
+        ],
+        "longer": [
+          42
+        ],
+        "aging": [
+          43,
+          221
+        ],
+        "study": [
+          44,
+          256
+        ],
+        "and,": [
+          45
+        ],
+        "paving": [
+          46
+        ],
+        "way": [
+          48
+        ],
+        "Arabia": [
+          51,
+          267
+        ],
+        "and": [
+          52,
+          64,
+          104,
+          115,
+          127,
+          134,
+          208,
+          229,
+          243
+        ],
+        "regions": [
+          53
+        ],
+        "with": [
+          54,
+          181,
+          217,
+          233
+        ],
+        "similar": [
+          55
+        ],
+        "geological": [
+          56
+        ],
+        "formations": [
+          57
+        ],
+        "actively": [
+          59
+        ],
+        "contribute": [
+          60
+        ],
+        "carbon": [
+          62
+        ],
+        "sequestration": [
+          63,
+          287
+        ],
+        "emission": [
+          65
+        ],
+        "reduction,": [
+          66
+        ],
+        "supporting": [
+          67,
+          289
+        ],
+        "sustainable": [
+          68
+        ],
+        "development": [
+          69
+        ],
+        "goals": [
+          70
+        ],
+        "(SDGs)": [
+          71
+        ],
+        "on": [
+          72
+        ],
+        "Climate": [
+          73
+        ],
+        "Action.": [
+          74
+        ],
+        "Scoriaceous": [
+          75
+        ],
+        "were": [
+          77,
+          96,
+          120
+        ],
+        "sourced": [
+          78
+        ],
+        "from": [
+          79,
+          184,
+          236
+        ],
+        "Harrat": [
+          81
+        ],
+        "Uwayrid": [
+          82
+        ],
+        "volcanic": [
+          83
+        ],
+        "field": [
+          84
+        ],
+        "in": [
+          85,
+          98,
+          167,
+          177
+        ],
+        "western": [
+          86
+        ],
+        "Arabia.": [
+          88
+        ],
+        "To": [
+          89
+        ],
+        "simulate": [
+          90
+        ],
+        "conditions,": [
+          93
+        ],
+        "samples": [
+          95
+        ],
+        "aged": [
+          97
+        ],
+        "brine-CO2": [
+          100,
+          179
+        ],
+        "environment": [
+          101
+        ],
+        "at": [
+          102
+        ],
+        "50°C": [
+          103
+        ],
+        "psi": [
+          106
+        ],
+        "over": [
+          107
+        ],
+        "three": [
+          108,
+          175
+        ],
+        "months.": [
+          109
+        ],
+        "Advanced": [
+          110
+        ],
+        "imaging": [
+          111,
+          202
+        ],
+        "techniques,": [
+          112
+        ],
+        "including": [
+          113
+        ],
+        "micro-CT": [
+          114
+        ],
+        "scanning": [
+          116
+        ],
+        "electron": [
+          117
+        ],
+        "microscopy": [
+          118
+        ],
+        "(SEM),": [
+          119
+        ],
+        "employed": [
+          121
+        ],
+        "evaluate": [
+          123
+        ],
+        "structural": [
+          128
+        ],
+        "alterations": [
+          129
+        ],
+        "within": [
+          130,
+          145
+        ],
+        "basalt.": [
+          132
+        ],
+        "Pre-": [
+          133
+        ],
+        "post-aging": [
+          135
+        ],
+        "assessments": [
+          136
+        ],
+        "provided": [
+          137
+        ],
+        "detailed": [
+          138
+        ],
+        "insights": [
+          139
+        ],
+        "into": [
+          140
+        ],
+        "process": [
+          143
+        ],
+        "occurring": [
+          144
+        ],
+        "basalt": [
+          147,
+          172,
+          237
+        ],
+        "groundmass,": [
+          148
+        ],
+        "enabling": [
+          149
+        ],
+        "comprehensive": [
+          151
+        ],
+        "understanding": [
+          152
+        ],
+        "changes": [
+          155
+        ],
+        "induced": [
+          156
+        ],
+        "exposure.": [
+          159
+        ],
+        "The": [
+          160
+        ],
+        "Micro-CT": [
+          161
+        ],
+        "analysis": [
+          162
+        ],
+        "showed": [
+          163,
+          192,
+          203
+        ],
+        "significant": [
+          165
+        ],
+        "increase": [
+          166
+        ],
+        "porosity": [
+          168,
+          182
+        ],
+        "sample": [
+          173
+        ],
+        "after": [
+          174
+        ],
+        "months": [
+          176
+        ],
+        "environment,": [
+          180
+        ],
+        "rising": [
+          183
+        ],
+        "an": [
+          185
+        ],
+        "initial": [
+          186
+        ],
+        "5.72%": [
+          187
+        ],
+        "14.89%.": [
+          189
+        ],
+        "Furthermore,": [
+          190
+        ],
+        "it": [
+          191
+        ],
+        "that": [
+          193,
+          226,
+          257
+        ],
+        "precipitation": [
+          194,
+          230
+        ],
+        "occurred": [
+          195
+        ],
+        "along": [
+          196
+        ],
+        "sites": [
+          198
+        ],
+        "dissolution.": [
+          200
+        ],
+        "SEM": [
+          201
+        ],
+        "clear": [
+          204
+        ],
+        "signs": [
+          205
+        ],
+        "etching": [
+          207
+        ],
+        "dissolution,": [
+          209
+        ],
+        "indicating": [
+          210
+        ],
+        "effective": [
+          212,
+          244
+        ],
+        "reactivity": [
+          213
+        ],
+        "under": [
+          219
+        ],
+        "conditions.": [
+          222
+        ],
+        "These": [
+          223
+        ],
+        "observations": [
+          224
+        ],
+        "underscore": [
+          225
+        ],
+        "both": [
+          227
+        ],
+        "dissolution": [
+          228
+        ],
+        "processes": [
+          231
+        ],
+        "occurred,": [
+          232
+        ],
+        "ion": [
+          234
+        ],
+        "release": [
+          235
+        ],
+        "leading": [
+          238
+        ],
+        "stable": [
+          240
+        ],
+        "carbonate": [
+          241
+        ],
+        "formation": [
+          242
+        ],
+        "trapping": [
+          246
+        ],
+        "through": [
+          247
+        ],
+        "mineralization.": [
+          248
+        ],
+        "This": [
+          249
+        ],
+        "investigation": [
+          250
+        ],
+        "part": [
+          253
+        ],
+        "was": [
+          258
+        ],
+        "first": [
+          259
+        ],
+        "storage,": [
+          270
+        ],
+        "highlighting": [
+          271
+        ],
+        "their": [
+          272
+        ],
+        "distinct": [
+          273
+        ],
+        "reduction.": [
+          277
+        ],
+        "It": [
+          278
+        ],
+        "also": [
+          279
+        ],
+        "offers": [
+          280
+        ],
+        "foundational": [
+          282
+        ],
+        "roadmap": [
+          283
+        ],
+        "future": [
+          285
+        ],
+        "projects,": [
+          288
+        ],
+        "objectives": [
+          291
+        ],
+        "Green": [
+          295
+        ],
+        "Initiative.": [
+          296
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414232775",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -73702,14 +73694,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -73872,8 +73864,7 @@
         {
           "id": "https://openalex.org/W7240136494",
           "display_name": "ADIPEC 2022",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -74287,13 +74278,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.4226,
+      "fwci": 4.4263,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94491062,
+        "value": 0.94503094,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -75275,7 +75266,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2022-11-04T00:00:00"
     },
     {
@@ -75327,8 +75318,7 @@
         {
           "id": "https://openalex.org/W7239162473",
           "display_name": "30th International Meeting on Organic Geochemistry (IMOG 2021)",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -75723,13 +75713,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.2557,
+      "fwci": 2.259,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85723641,
+        "value": 0.85756098,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -76442,7 +76432,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2021-08-02T00:00:00"
     },
     {
@@ -76493,8 +76483,7 @@
         {
           "id": "https://openalex.org/W7240130602",
           "display_name": "International Petroleum Technology Conference 2024",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -76775,13 +76764,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0546,
+      "fwci": 2.0416,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81709087,
+        "value": 0.81646721,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -77061,9 +77050,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.9853000044822693
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -77938,7 +77927,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-02-28T00:00:00"
     },
     {
@@ -77993,8 +77982,7 @@
         {
           "id": "https://openalex.org/W7240126778",
           "display_name": "ADIPEC 2023",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -78283,13 +78271,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1638,
+      "fwci": 2.1666,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83913521,
+        "value": 0.83975291,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -78615,9 +78603,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -79261,7 +79249,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2023-10-02T00:00:00"
     },
     {
@@ -81614,9 +81602,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.878000020980835,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.878000020980835
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -83273,8 +83261,7 @@
         {
           "id": "https://openalex.org/W7240130602",
           "display_name": "International Petroleum Technology Conference 2024",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -84409,7 +84396,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4392186289",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-02-28T00:00:00"
     },
     {
@@ -84789,9 +84776,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -85303,8 +85290,7 @@
         {
           "id": "https://openalex.org/W7240129625",
           "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -86500,7 +86486,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414226808",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -86555,8 +86541,7 @@
         {
           "id": "https://openalex.org/W7240129625",
           "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -87922,7 +87907,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414232442",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -90811,14 +90796,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.8485000133514404,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.8485000133514404
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -92435,14 +92420,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.9853000044822693
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.46149998903274536,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.46149998903274536
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -96211,9 +96196,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.7778000235557556,
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14",
-          "score": 0.7778000235557556
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -100871,9 +100856,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9786999821662903,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -104020,9 +104005,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -105475,14 +105460,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/14"
         },
         {
+          "score": 0.75,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.75
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -106824,9 +106809,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.821399986743927,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -108159,9 +108144,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.878000020980835,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.878000020980835
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -110437,14 +110422,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -110964,8 +110949,7 @@
         {
           "id": "https://openalex.org/W7239175741",
           "display_name": "Seventh EAGE Global Energy Transition Conference & Exhibition (GET 2026)",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -112003,7 +111987,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7235503861",
       "counts_by_year": [],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2026-11-18T00:00:00"
     },
     {

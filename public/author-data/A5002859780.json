@@ -2241,9 +2241,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.878000020980835,
           "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "score": 0.878000020980835
         }
       ],
       "study_designs": [],
@@ -2376,8 +2376,7 @@
         {
           "id": "https://openalex.org/W3003836963",
           "display_name": "Siliciclastic Reservoirs of the Arabian Plate",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -2516,13 +2515,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3987,
+      "fwci": 1.4021,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78947368,
+        "value": 0.79024839,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4108,7 +4107,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2019-12-05T00:00:00"
     },
     {
@@ -4164,8 +4163,7 @@
         {
           "id": "https://openalex.org/W7239025179",
           "display_name": "GEO 2008",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -5230,7 +5228,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2020-05-13T00:00:00"
     },
     {
@@ -5286,8 +5284,7 @@
         {
           "id": "https://openalex.org/W7240139603",
           "display_name": "SPE Middle East Health, Safety, Environment & Sustainable Development Conference and Exhibition 2013",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -5758,19 +5755,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "id": "https://metadata.un.org/sdg/12",
-          "display_name": "Responsible consumption and production"
+          "display_name": "Responsible consumption and production",
+          "score": 1
         },
         {
-          "score": 0.5690000057220459,
           "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "score": 0.5690000057220459
         },
         {
-          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -6284,7 +6281,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -6340,8 +6337,7 @@
         {
           "id": "https://openalex.org/W7239028782",
           "display_name": "GEO 2010",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -7343,7 +7339,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2017-02-17T00:00:00"
     },
     {
@@ -7395,8 +7391,7 @@
         {
           "id": "https://openalex.org/W7239126635",
           "display_name": "First EAGE Workshop on Tight Gas Reservoirs 2009",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -8181,7 +8176,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2029365051",
       "counts_by_year": [],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -8576,8 +8571,7 @@
         {
           "id": "https://openalex.org/W7239025179",
           "display_name": "GEO 2008",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -9510,7 +9504,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4246415414",
       "counts_by_year": [],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2022-05-12T00:00:00"
     }
   ]

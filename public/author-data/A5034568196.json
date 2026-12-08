@@ -16,7 +16,7 @@
     ],
     "full_name": "Benaafi, Mohammed",
     "works_count": 93,
-    "cited_by_count": 1364,
+    "cited_by_count": 1365,
     "summary_stats": {
       "2yr_mean_citedness": 7.884615384615385,
       "h_index": 22,
@@ -161,7 +161,7 @@
       {
         "id": "https://openalex.org/T11490",
         "display_name": "Hydrological Forecasting Using AI",
-        "value": 0.0002012,
+        "value": 0.0002009,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -178,7 +178,7 @@
       {
         "id": "https://openalex.org/T13563",
         "display_name": "Chemical Analysis and Environmental Impact",
-        "value": 0.0001457,
+        "value": 0.0001459,
         "subfield": {
           "id": "https://openalex.org/subfields/2307",
           "display_name": "Health, Toxicology and Mutagenesis"
@@ -195,7 +195,7 @@
       {
         "id": "https://openalex.org/T10398",
         "display_name": "Groundwater and Isotope Geochemistry",
-        "value": 0.0000985,
+        "value": 0.0000993,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -212,7 +212,7 @@
       {
         "id": "https://openalex.org/T11634",
         "display_name": "Water Quality and Pollution Assessment",
-        "value": 0.0000894,
+        "value": 0.0000891,
         "subfield": {
           "id": "https://openalex.org/subfields/2312",
           "display_name": "Water Science and Technology"
@@ -227,12 +227,12 @@
         }
       },
       {
-        "id": "https://openalex.org/T11969",
-        "display_name": "Fluoride Effects and Removal",
-        "value": 0.0000593,
+        "id": "https://openalex.org/T12543",
+        "display_name": "Groundwater and Watershed Analysis",
+        "value": 0.000059,
         "subfield": {
-          "id": "https://openalex.org/subfields/2312",
-          "display_name": "Water Science and Technology"
+          "id": "https://openalex.org/subfields/2305",
+          "display_name": "Environmental Engineering"
         },
         "field": {
           "id": "https://openalex.org/fields/23",
@@ -311,7 +311,7 @@
         "year": 2019,
         "works_count": 4,
         "oa_works_count": 1,
-        "cited_by_count": 7
+        "cited_by_count": 8
       },
       {
         "year": 2020,
@@ -366,7 +366,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5034568196",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5034568196",
-    "updated_date": "2026-12-05T11:58:10",
+    "updated_date": "2026-12-07T09:39:41",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1246,14 +1246,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         },
         {
+          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.8560000061988831,
-          "display_name": "Good health and well-being"
+          "score": 0.8560000061988831
         }
       ],
       "study_designs": [],
@@ -1274,8 +1274,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 60,
@@ -2460,14 +2460,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         },
         {
+          "display_name": "Zero hunger",
           "id": "https://metadata.un.org/sdg/2",
-          "score": 0.5666999816894531,
-          "display_name": "Zero hunger"
+          "score": 0.5666999816894531
         }
       ],
       "study_designs": [],
@@ -2493,8 +2493,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4394837151.pdf",
@@ -4016,14 +4016,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         },
         {
+          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
-          "score": 0.7811999917030334,
-          "display_name": "Responsible consumption and production"
+          "score": 0.7811999917030334
         }
       ],
       "study_designs": [],
@@ -4036,8 +4036,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 61,
@@ -4940,19 +4940,19 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         },
         {
+          "display_name": "Sustainable cities and communities",
           "id": "https://metadata.un.org/sdg/11",
-          "score": 0.5142999887466431,
-          "display_name": "Sustainable cities and communities"
+          "score": 0.5142999887466431
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142,
-          "display_name": "Climate action"
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
@@ -4965,8 +4965,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4308105876.pdf",
@@ -6422,9 +6422,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -6455,8 +6455,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 53,
@@ -7489,17 +7489,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8580999970436096,
-          "display_name": "Clean water and sanitation"
+          "score": 0.8580999970436096
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 51,
@@ -8056,13 +8056,13 @@
         "currency": "USD",
         "value_usd": 2400
       },
-      "fwci": 3.7286,
+      "fwci": 3.6914,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 54,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95060502,
+        "value": 0.94977581,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8508,9 +8508,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         }
       ],
       "study_designs": [],
@@ -8523,8 +8523,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 60,
@@ -9779,14 +9779,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         },
         {
+          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
-          "score": 0.5925999879837036,
-          "display_name": "Responsible consumption and production"
+          "score": 0.5925999879837036
         }
       ],
       "study_designs": [],
@@ -9799,8 +9799,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 98,
@@ -10520,9 +10520,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977,
-          "display_name": "Clean water and sanitation"
+          "score": 0.965499997138977
         }
       ],
       "study_designs": [],
@@ -10543,8 +10543,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4399208527.pdf",
@@ -12172,9 +12172,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353,
-          "display_name": "Clean water and sanitation"
+          "score": 0.9090999960899353
         }
       ],
       "study_designs": [],
@@ -12195,8 +12195,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4304806286.pdf",
@@ -13652,9 +13652,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977,
-          "display_name": "Clean water and sanitation"
+          "score": 0.965499997138977
         }
       ],
       "study_designs": [],
@@ -13675,8 +13675,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4286265175.pdf",
@@ -15192,9 +15192,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977,
-          "display_name": "Clean water and sanitation"
+          "score": 0.965499997138977
         }
       ],
       "study_designs": [],
@@ -15207,8 +15207,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4212839989.pdf",
@@ -16754,9 +16754,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353,
-          "display_name": "Clean water and sanitation"
+          "score": 0.9090999960899353
         }
       ],
       "study_designs": [],
@@ -16777,8 +16777,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 85,
@@ -17704,9 +17704,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353,
-          "display_name": "Clean water and sanitation"
+          "score": 0.9090999960899353
         }
       ],
       "study_designs": [],
@@ -17732,8 +17732,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4382136343.pdf",
@@ -19143,14 +19143,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.7778000235557556,
-          "display_name": "Clean water and sanitation"
+          "score": 0.7778000235557556
         },
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy"
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -19163,8 +19163,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 50,
@@ -20073,27 +20073,27 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         },
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         },
         {
+          "display_name": "Zero hunger",
           "id": "https://metadata.un.org/sdg/2",
-          "score": 0.4359000027179718,
-          "display_name": "Zero hunger"
+          "score": 0.4359000027179718
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 84,
@@ -21162,24 +21162,24 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Sustainable cities and communities",
           "id": "https://metadata.un.org/sdg/11",
-          "score": 1,
-          "display_name": "Sustainable cities and communities"
+          "score": 1
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         },
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         },
         {
+          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.4943999946117401,
-          "display_name": "Industry, innovation and infrastructure"
+          "score": 0.4943999946117401
         }
       ],
       "study_designs": [],
@@ -21192,8 +21192,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7125473168.pdf",
@@ -22520,22 +22520,22 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         },
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977,
-          "display_name": "Clean water and sanitation"
+          "score": 0.965499997138977
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 70,
@@ -23385,14 +23385,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         },
         {
+          "display_name": "Zero hunger",
           "id": "https://metadata.un.org/sdg/2",
-          "score": 0.40450000762939453,
-          "display_name": "Zero hunger"
+          "score": 0.40450000762939453
         }
       ],
       "study_designs": [],
@@ -23413,8 +23413,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4362580681.pdf",
@@ -24611,9 +24611,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353,
-          "display_name": "Clean water and sanitation"
+          "score": 0.9090999960899353
         }
       ],
       "study_designs": [],
@@ -24634,8 +24634,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 69,
@@ -25540,9 +25540,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8571000099182129,
-          "display_name": "Clean water and sanitation"
+          "score": 0.8571000099182129
         }
       ],
       "study_designs": [],
@@ -25555,8 +25555,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 93,
@@ -26372,14 +26372,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         },
         {
+          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.8371999859809875,
-          "display_name": "Good health and well-being"
+          "score": 0.8371999859809875
         }
       ],
       "study_designs": [],
@@ -26400,8 +26400,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 58,
@@ -26974,8 +26974,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 34,
@@ -27719,9 +27719,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9556000232696533,
-          "display_name": "Clean water and sanitation"
+          "score": 0.9556000232696533
         }
       ],
       "study_designs": [],
@@ -27742,8 +27742,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4289597232.pdf",
@@ -29142,14 +29142,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         },
         {
+          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
-          "score": 1,
-          "display_name": "Responsible consumption and production"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -29170,8 +29170,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4386774596.pdf",
@@ -30199,19 +30199,19 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         },
         {
+          "display_name": "Sustainable cities and communities",
           "id": "https://metadata.un.org/sdg/11",
-          "score": 0.5142999887466431,
-          "display_name": "Sustainable cities and communities"
+          "score": 0.5142999887466431
         }
       ],
       "study_designs": [],
@@ -30224,8 +30224,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4399584810.pdf",
@@ -31805,9 +31805,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353,
-          "display_name": "Clean water and sanitation"
+          "score": 0.9090999960899353
         }
       ],
       "study_designs": [],
@@ -31820,8 +31820,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4415680432.pdf",
@@ -33522,27 +33522,27 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         },
         {
+          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
-          "score": 0.5171999931335449,
-          "display_name": "Responsible consumption and production"
+          "score": 0.5171999931335449
         },
         {
+          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.4043000042438507,
-          "display_name": "Good health and well-being"
+          "score": 0.4043000042438507
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7128704649.pdf",
@@ -34876,9 +34876,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -34899,8 +34899,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 39,
@@ -35947,14 +35947,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         },
         {
+          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.4043000042438507,
-          "display_name": "Good health and well-being"
+          "score": 0.4043000042438507
         }
       ],
       "study_designs": [],
@@ -35975,8 +35975,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7165841200.pdf",
@@ -37350,8 +37350,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 44,
@@ -37427,1541 +37427,6 @@
       ],
       "updated_date": "2026-11-30T10:53:49.223530",
       "created_date": "2025-05-05T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W4411711243",
-      "doi": "https://doi.org/10.1016/j.ceja.2025.100798",
-      "title": "Enhanced electrochemical performance and boron removal capacity of Mg-Al layered double hydroxide composite for membrane-free capacitive deionization applications",
-      "display_name": "Enhanced electrochemical performance and boron removal capacity of Mg-Al layered double hydroxide composite for membrane-free capacitive deionization applications",
-      "alternate_titles": [],
-      "publication_year": 2025,
-      "publication_date": "2025-06-27",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4411711243",
-        "doi": "https://doi.org/10.1016/j.ceja.2025.100798"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/j.ceja.2025.100798",
-        "doi": "https://doi.org/10.1016/j.ceja.2025.100798",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1016/j.ceja.2025.100798",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4210233595",
-          "display_name": "Chemical Engineering Journal Advances",
-          "issn_l": "2666-8211",
-          "issn": [
-            "2666-8211"
-          ],
-          "is_oa": true,
-          "is_in_doaj": true,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "doaj",
-            "dongbi-d",
-            "jufo-1",
-            "norway-1",
-            "oarl",
-            "poland-20"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Chemical Engineering Journal Advances",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4411711243"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref",
-        "doaj"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "gold",
-        "oa_url": "https://doi.org/10.1016/j.ceja.2025.100798",
-        "any_repository_has_fulltext": true
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5076251382",
-            "display_name": "Billel Salhi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-7671-7257",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-7671-7257"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Billel Salhi",
-          "raw_affiliation_strings": [
-            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0002-7671-7257",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5118658853",
-            "display_name": "Juliana Alabdrabalreda",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Juliana Alabdrabalreda",
-          "raw_affiliation_strings": [
-            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5072286524",
-            "display_name": "Jamilu Usman",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-3800-423X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-3800-423X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Jamilu Usman",
-          "raw_affiliation_strings": [
-            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5030121582",
-            "display_name": "Ismail Abdulazeez",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-8098-5433",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-8098-5433"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Ismail Abdulazeez",
-          "raw_affiliation_strings": [
-            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5044973807",
-            "display_name": "Niaz Ali Khan",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-7076-3001",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-7076-3001"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Niaz Ali Khan",
-          "raw_affiliation_strings": [
-            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5034568196",
-            "display_name": "Mohammed Benaafi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6246-7835",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6246-7835"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mohammed Benaafi",
-          "raw_affiliation_strings": [
-            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5073043057",
-            "display_name": "Nadeem Baig",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-2843-1980",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-2843-1980"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Nadeem Baig",
-          "raw_affiliation_strings": [
-            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5030371811",
-            "display_name": "Isam H. Aljundi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-0714-8580",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-0714-8580"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Isam H. Aljundi",
-          "raw_affiliation_strings": [
-            "Chemical Engineering Department, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
-            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Chemical Engineering Department, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5076251382"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I134085113"
-      ],
-      "apc_list": {
-        "value": 2050,
-        "currency": "USD",
-        "value_usd": 2050
-      },
-      "apc_paid": {
-        "value": 2050,
-        "currency": "USD",
-        "value_usd": 2050
-      },
-      "fwci": 0.881,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 6,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.59719907,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 91,
-        "max": 93
-      },
-      "biblio": {
-        "volume": "23",
-        "issue": null,
-        "first_page": "100798",
-        "last_page": "100798"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T12074",
-        "display_name": "Membrane-based Ion Separation Techniques",
-        "score": 1,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1506",
-          "display_name": "Filtration and Separation"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/15",
-          "display_name": "Chemical Engineering"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T12074",
-          "display_name": "Membrane-based Ion Separation Techniques",
-          "score": 1,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1506",
-            "display_name": "Filtration and Separation"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/15",
-            "display_name": "Chemical Engineering"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11582",
-          "display_name": "Nanopore and Nanochannel Transport Studies",
-          "score": 0,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2204",
-            "display_name": "Biomedical Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/22",
-            "display_name": "Engineering"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10197",
-          "display_name": "Membrane Separation Technologies",
-          "score": 0,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2312",
-            "display_name": "Water Science and Technology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/boron-removal",
-          "display_name": "boron removal",
-          "score": 0.7889999747276306
-        },
-        {
-          "id": "https://openalex.org/keywords/capacitive-deionization",
-          "display_name": "capacitive deionization",
-          "score": 0.9459999799728394
-        },
-        {
-          "id": "https://openalex.org/keywords/mg-al-layered-double-hydroxide",
-          "display_name": "Mg-Al layered double hydroxide",
-          "score": 0.9860000014305115
-        },
-        {
-          "id": "https://openalex.org/keywords/carbon-paper-electrode",
-          "display_name": "carbon paper electrode",
-          "score": 0.8259999752044678
-        },
-        {
-          "id": "https://openalex.org/keywords/water-treatment",
-          "display_name": "water treatment",
-          "score": 0.5059999823570251
-        },
-        {
-          "id": "https://openalex.org/keywords/electrosorption",
-          "display_name": "electrosorption",
-          "score": 0.7480000257492065
-        },
-        {
-          "id": "https://openalex.org/keywords/ph-dependence",
-          "display_name": "pH dependence",
-          "score": 0.7889999747276306
-        },
-        {
-          "id": "https://openalex.org/keywords/borate-anions",
-          "display_name": "borate anions",
-          "score": 0.722000002861023
-        },
-        {
-          "id": "https://openalex.org/keywords/charge-storage",
-          "display_name": "charge storage",
-          "score": 0.40700000524520874
-        },
-        {
-          "id": "https://openalex.org/keywords/cycling-stability",
-          "display_name": "cycling stability",
-          "score": 0.6380000114440918
-        },
-        {
-          "id": "https://openalex.org/keywords/energy-consumption",
-          "display_name": "energy consumption",
-          "score": 0.7279999852180481
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C2780987889",
-          "wikidata": "https://www.wikidata.org/wiki/Q3560785",
-          "display_name": "Capacitive deionization",
-          "level": 4,
-          "score": 0.9420071244239807
-        },
-        {
-          "id": "https://openalex.org/C192562407",
-          "wikidata": "https://www.wikidata.org/wiki/Q228736",
-          "display_name": "Materials science",
-          "level": 0,
-          "score": 0.6613700985908508
-        },
-        {
-          "id": "https://openalex.org/C2775896084",
-          "wikidata": "https://www.wikidata.org/wiki/Q425597",
-          "display_name": "Hydroxide",
-          "level": 2,
-          "score": 0.6482419967651367
-        },
-        {
-          "id": "https://openalex.org/C104779481",
-          "wikidata": "https://www.wikidata.org/wiki/Q50707",
-          "display_name": "Composite number",
-          "level": 2,
-          "score": 0.5929941534996033
-        },
-        {
-          "id": "https://openalex.org/C501308230",
-          "wikidata": "https://www.wikidata.org/wiki/Q618",
-          "display_name": "Boron",
-          "level": 2,
-          "score": 0.5643882751464844
-        },
-        {
-          "id": "https://openalex.org/C41625074",
-          "wikidata": "https://www.wikidata.org/wiki/Q176088",
-          "display_name": "Membrane",
-          "level": 2,
-          "score": 0.507073163986206
-        },
-        {
-          "id": "https://openalex.org/C52859227",
-          "wikidata": "https://www.wikidata.org/wiki/Q7877",
-          "display_name": "Electrochemistry",
-          "level": 3,
-          "score": 0.5005171298980713
-        },
-        {
-          "id": "https://openalex.org/C42360764",
-          "wikidata": "https://www.wikidata.org/wiki/Q83588",
-          "display_name": "Chemical engineering",
-          "level": 1,
-          "score": 0.48968198895454407
-        },
-        {
-          "id": "https://openalex.org/C206755178",
-          "wikidata": "https://www.wikidata.org/wiki/Q1131271",
-          "display_name": "Capacitive sensing",
-          "level": 2,
-          "score": 0.47599565982818604
-        },
-        {
-          "id": "https://openalex.org/C159985019",
-          "wikidata": "https://www.wikidata.org/wiki/Q181790",
-          "display_name": "Composite material",
-          "level": 1,
-          "score": 0.26086050271987915
-        },
-        {
-          "id": "https://openalex.org/C185592680",
-          "wikidata": "https://www.wikidata.org/wiki/Q2329",
-          "display_name": "Chemistry",
-          "level": 0,
-          "score": 0.17555683851242065
-        },
-        {
-          "id": "https://openalex.org/C17525397",
-          "wikidata": "https://www.wikidata.org/wiki/Q176140",
-          "display_name": "Electrode",
-          "level": 2,
-          "score": 0.14152154326438904
-        },
-        {
-          "id": "https://openalex.org/C119599485",
-          "wikidata": "https://www.wikidata.org/wiki/Q43035",
-          "display_name": "Electrical engineering",
-          "level": 1,
-          "score": 0.05074712634086609
-        },
-        {
-          "id": "https://openalex.org/C127413603",
-          "wikidata": "https://www.wikidata.org/wiki/Q11023",
-          "display_name": "Engineering",
-          "level": 0,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C147789679",
-          "wikidata": "https://www.wikidata.org/wiki/Q11372",
-          "display_name": "Physical chemistry",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C178790620",
-          "wikidata": "https://www.wikidata.org/wiki/Q11351",
-          "display_name": "Organic chemistry",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C55493867",
-          "wikidata": "https://www.wikidata.org/wiki/Q7094",
-          "display_name": "Biochemistry",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 3,
-      "locations": [
-        {
-          "id": "doi:10.1016/j.ceja.2025.100798",
-          "doi": "https://doi.org/10.1016/j.ceja.2025.100798",
-          "is_oa": true,
-          "landing_page_url": "https://doi.org/10.1016/j.ceja.2025.100798",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4210233595",
-            "display_name": "Chemical Engineering Journal Advances",
-            "issn_l": "2666-8211",
-            "issn": [
-              "2666-8211"
-            ],
-            "is_oa": true,
-            "is_in_doaj": true,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "doaj",
-              "dongbi-d",
-              "jufo-1",
-              "norway-1",
-              "oarl",
-              "poland-20"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": "cc-by",
-          "license_id": "https://openalex.org/licenses/cc-by",
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Chemical Engineering Journal Advances",
-          "raw_type": "journal-article"
-        },
-        {
-          "id": "doi:10.2139/ssrn.5238207",
-          "doi": "https://doi.org/10.2139/ssrn.5238207",
-          "is_oa": true,
-          "landing_page_url": "https://doi.org/10.2139/ssrn.5238207",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4210172589",
-            "display_name": "SSRN Electronic Journal",
-            "issn_l": "1556-5068",
-            "issn": [
-              "1556-5068"
-            ],
-            "is_oa": true,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I1318003438",
-            "host_organization_name": "RELX Group (Netherlands)",
-            "host_organization_lineage": [
-              "https://openalex.org/I1318003438"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": "posted-content"
-        },
-        {
-          "id": "pmh:oai:doaj.org/article:13c0cbb648d74be8a68298ead78b6aae",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://doaj.org/article/13c0cbb648d74be8a68298ead78b6aae",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306401280",
-            "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "Chemical Engineering Journal Advances, Vol 23, Iss , Pp 100798- (2025)",
-          "raw_type": "article"
-        }
-      ],
-      "best_oa_location": {
-        "id": "doi:10.1016/j.ceja.2025.100798",
-        "doi": "https://doi.org/10.1016/j.ceja.2025.100798",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1016/j.ceja.2025.100798",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4210233595",
-          "display_name": "Chemical Engineering Journal Advances",
-          "issn_l": "2666-8211",
-          "issn": [
-            "2666-8211"
-          ],
-          "is_oa": true,
-          "is_in_doaj": true,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "doaj",
-            "dongbi-d",
-            "jufo-1",
-            "norway-1",
-            "oarl",
-            "poland-20"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Chemical Engineering Journal Advances",
-        "raw_type": "journal-article"
-      },
-      "sustainable_development_goals": [
-        {
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
-        }
-      ],
-      "study_designs": [],
-      "awards": [
-        {
-          "id": "https://openalex.org/G382082360",
-          "display_name": null,
-          "funder_award_id": "INMW2412",
-          "funder_id": "https://openalex.org/F4320322323",
-          "funder_display_name": "King Fahd University of Petroleum and Minerals"
-        }
-      ],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320322323",
-          "display_name": "King Fahd University of Petroleum and Minerals",
-          "ror": "https://ror.org/03yez3163"
-        }
-      ],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 47,
-      "referenced_works": [
-        "https://openalex.org/W879953247",
-        "https://openalex.org/W1236841383",
-        "https://openalex.org/W1851039540",
-        "https://openalex.org/W1971319748",
-        "https://openalex.org/W1977208535",
-        "https://openalex.org/W1987484195",
-        "https://openalex.org/W1993301135",
-        "https://openalex.org/W2006091540",
-        "https://openalex.org/W2007671856",
-        "https://openalex.org/W2008194716",
-        "https://openalex.org/W2008373982",
-        "https://openalex.org/W2026365859",
-        "https://openalex.org/W2052499041",
-        "https://openalex.org/W2066925248",
-        "https://openalex.org/W2074466478",
-        "https://openalex.org/W2074868396",
-        "https://openalex.org/W2080667970",
-        "https://openalex.org/W2082187847",
-        "https://openalex.org/W2227522198",
-        "https://openalex.org/W2328618036",
-        "https://openalex.org/W2490033049",
-        "https://openalex.org/W2610426651",
-        "https://openalex.org/W2612002328",
-        "https://openalex.org/W2656940947",
-        "https://openalex.org/W2734447929",
-        "https://openalex.org/W2779916995",
-        "https://openalex.org/W2791331365",
-        "https://openalex.org/W2802517570",
-        "https://openalex.org/W2898585458",
-        "https://openalex.org/W2921691021",
-        "https://openalex.org/W2951542985",
-        "https://openalex.org/W2969876558",
-        "https://openalex.org/W2993252407",
-        "https://openalex.org/W3048164637",
-        "https://openalex.org/W3048602629",
-        "https://openalex.org/W3093364159",
-        "https://openalex.org/W3157748679",
-        "https://openalex.org/W3204597583",
-        "https://openalex.org/W4206554606",
-        "https://openalex.org/W4283700322",
-        "https://openalex.org/W4313442563",
-        "https://openalex.org/W4315433190",
-        "https://openalex.org/W4323655791",
-        "https://openalex.org/W4362696847",
-        "https://openalex.org/W4391805845",
-        "https://openalex.org/W4397000934",
-        "https://openalex.org/W4401338061"
-      ],
-      "related_works": [
-        "https://openalex.org/W4397000934",
-        "https://openalex.org/W2087152232",
-        "https://openalex.org/W4416956825",
-        "https://openalex.org/W4402183732",
-        "https://openalex.org/W7154483290",
-        "https://openalex.org/W4362696847",
-        "https://openalex.org/W2890434711",
-        "https://openalex.org/W2906821278",
-        "https://openalex.org/W4406069692",
-        "https://openalex.org/W4386380985"
-      ],
-      "abstract_inverted_index": {
-        "11": [
-          137
-        ],
-        "20": [
-          106
-        ],
-        "120": [
-          176
-        ],
-        "Water": [
-          0
-        ],
-        "purification": [
-          1,
-          18
-        ],
-        "is": [
-          2
-        ],
-        "significantly": [
-          3
-        ],
-        "inhibited": [
-          4
-        ],
-        "by": [
-          5,
-          45,
-          116,
-          207
-        ],
-        "the": [
-          6,
-          29,
-          55,
-          59,
-          91,
-          132,
-          140,
-          143,
-          150,
-          153,
-          158,
-          180,
-          216
-        ],
-        "ineffective": [
-          7
-        ],
-        "removal": [
-          8,
-          21,
-          44,
-          86,
-          104,
-          233
-        ],
-        "of": [
-          9,
-          22,
-          31,
-          58,
-          98,
-          113,
-          121,
-          142,
-          178,
-          218
-        ],
-        "boron": [
-          10,
-          43,
-          85,
-          103,
-          232
-        ],
-        "from": [
-          11
-        ],
-        "aqueous": [
-          12
-        ],
-        "solutions,": [
-          13
-        ],
-        "particularly": [
-          14
-        ],
-        "because": [
-          15
-        ],
-        "traditional": [
-          16
-        ],
-        "membrane-based": [
-          17
-        ],
-        "exhibits": [
-          19
-        ],
-        "poor": [
-          20
-        ],
-        "neutral": [
-          23
-        ],
-        "boric": [
-          24
-        ],
-        "acid.": [
-          25
-        ],
-        "This": [
-          26
-        ],
-        "study": [
-          27
-        ],
-        "investigates": [
-          28
-        ],
-        "efficiency": [
-          30,
-          112,
-          170
-        ],
-        "a": [
-          32,
-          74,
-          94,
-          109,
-          117,
-          127,
-          208
-        ],
-        "Mg-Al": [
-          33,
-          219
-        ],
-        "layered": [
-          34,
-          220
-        ],
-        "double": [
-          35,
-          221
-        ],
-        "hydroxide": [
-          36
-        ],
-        "electrode": [
-          37,
-          181
-        ],
-        "supported": [
-          38
-        ],
-        "on": [
-          39
-        ],
-        "carbon": [
-          40
-        ],
-        "paper": [
-          41
-        ],
-        "for": [
-          42,
-          231
-        ],
-        "capacitive": [
-          46,
-          56
-        ],
-        "deionization": [
-          47,
-          96,
-          162,
-          166
-        ],
-        "(CDI).": [
-          48
-        ],
-        "Cyclic": [
-          49
-        ],
-        "voltammetry": [
-          50
-        ],
-        "was": [
-          51
-        ],
-        "used": [
-          52
-        ],
-        "to": [
-          53,
-          173
-        ],
-        "confirm": [
-          54
-        ],
-        "properties": [
-          57
-        ],
-        "electrode,": [
-          60
-        ],
-        "which": [
-          61
-        ],
-        "displayed": [
-          62
-        ],
-        "quasi-rectangular": [
-          63
-        ],
-        "profiles": [
-          64
-        ],
-        "with": [
-          65,
-          139,
-          200
-        ],
-        "notable": [
-          66,
-          128
-        ],
-        "reversibility": [
-          67
-        ],
-        "and": [
-          68,
-          84,
-          108,
-          131,
-          155,
-          227
-        ],
-        "rate": [
-          69,
-          156
-        ],
-        "capability.": [
-          70
-        ],
-        "Chronoamperometric": [
-          71
-        ],
-        "observations": [
-          72
-        ],
-        "revealed": [
-          73
-        ],
-        "voltage-dependent": [
-          75
-        ],
-        "electrosorption": [
-          76
-        ],
-        "activity;": [
-          77
-        ],
-        "1.2": [
-          78
-        ],
-        "V": [
-          79
-        ],
-        "showed": [
-          80,
-          182
-        ],
-        "optimal": [
-          81,
-          133
-        ],
-        "charge": [
-          82,
-          111
-        ],
-        "storage": [
-          83
-        ],
-        "performance.": [
-          87
-        ],
-        "At": [
-          88
-        ],
-        "this": [
-          89
-        ],
-        "voltage,": [
-          90
-        ],
-        "system": [
-          92,
-          125,
-          169
-        ],
-        "achieved": [
-          93
-        ],
-        "mean": [
-          95,
-          165
-        ],
-        "capacity": [
-          97,
-          154,
-          163
-        ],
-        "2.58": [
-          99
-        ],
-        "mg/g,": [
-          100
-        ],
-        "over": [
-          101
-        ],
-        "94%": [
-          102
-        ],
-        "within": [
-          105
-        ],
-        "min,": [
-          107
-        ],
-        "peak": [
-          110
-        ],
-        "79%,": [
-          114
-        ],
-        "accompanied": [
-          115
-        ],
-        "moderate": [
-          118
-        ],
-        "energy": [
-          119
-        ],
-        "consumption": [
-          120
-        ],
-        "0.82": [
-          122
-        ],
-        "kWh/m3.": [
-          123
-        ],
-        "The": [
-          124,
-          213
-        ],
-        "exhibited": [
-          126
-        ],
-        "pH": [
-          129,
-          136,
-          151,
-          194
-        ],
-        "dependence": [
-          130
-        ],
-        "performance": [
-          134
-        ],
-        "at": [
-          135
-        ],
-        "correlated": [
-          138
-        ],
-        "dominance": [
-          141
-        ],
-        "negatively": [
-          144
-        ],
-        "charged": [
-          145
-        ],
-        "borate": [
-          146
-        ],
-        "ion": [
-          147
-        ],
-        "(B(OH)⁻).": [
-          148
-        ],
-        "Increasing": [
-          149
-        ],
-        "increased": [
-          152
-        ],
-        "in": [
-          157,
-          192,
-          234
-        ],
-        "Ragone": [
-          159
-        ],
-        "plot": [
-          160
-        ],
-        "(mean": [
-          161
-        ],
-        "vs.": [
-          164
-        ],
-        "rate).": [
-          167
-        ],
-        "Although": [
-          168
-        ],
-        "dropped": [
-          171
-        ],
-        "slightly": [
-          172
-        ],
-        "88%": [
-          174
-        ],
-        "after": [
-          175
-        ],
-        "min": [
-          177
-        ],
-        "operation,": [
-          179
-        ],
-        "remarkable": [
-          183
-        ],
-        "cyclic": [
-          184
-        ],
-        "stability": [
-          185
-        ],
-        "across": [
-          186
-        ],
-        "several": [
-          187
-        ],
-        "charge-discharge": [
-          188
-        ],
-        "cycles.": [
-          189
-        ],
-        "Dynamic": [
-          190
-        ],
-        "variations": [
-          191
-        ],
-        "real-time": [
-          193
-        ],
-        "monitoring": [
-          195
-        ],
-        "during": [
-          196,
-          204,
-          211
-        ],
-        "CDI": [
-          197,
-          223
-        ],
-        "were": [
-          198
-        ],
-        "observed,": [
-          199
-        ],
-        "an": [
-          201
-        ],
-        "initial": [
-          202
-        ],
-        "increase": [
-          203
-        ],
-        "charging,": [
-          205
-        ],
-        "followed": [
-          206
-        ],
-        "slow": [
-          209
-        ],
-        "decline": [
-          210
-        ],
-        "discharging.": [
-          212
-        ],
-        "results": [
-          214
-        ],
-        "demonstrate": [
-          215
-        ],
-        "effectiveness": [
-          217
-        ],
-        "hydroxide-based": [
-          222
-        ],
-        "systems": [
-          224
-        ],
-        "as": [
-          225
-        ],
-        "flexible": [
-          226
-        ],
-        "chemically": [
-          228
-        ],
-        "strong": [
-          229
-        ],
-        "platforms": [
-          230
-        ],
-        "water": [
-          235
-        ],
-        "treatment": [
-          236
-        ],
-        "applications.": [
-          237
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4411711243",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 6
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2025-10-10T00:00:00"
     },
     {
       "id": "https://openalex.org/W2939371353",
@@ -39807,8 +38272,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2939371353.pdf",
@@ -41334,9 +39799,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         }
       ],
       "study_designs": [],
@@ -41354,8 +39819,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4213328516.pdf",
@@ -42589,22 +41054,22 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 46,
@@ -44081,9 +42546,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977,
-          "display_name": "Clean water and sanitation"
+          "score": 0.965499997138977
         }
       ],
       "study_designs": [],
@@ -44109,8 +42574,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4386365539.pdf",
@@ -45815,17 +44280,17 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 69,
@@ -46659,9 +45124,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75,
-          "display_name": "Affordable and clean energy"
+          "score": 0.75
         }
       ],
       "study_designs": [],
@@ -46682,8 +45147,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 69,
@@ -47426,9 +45891,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.8485000133514404,
-          "display_name": "Affordable and clean energy"
+          "score": 0.8485000133514404
         }
       ],
       "study_designs": [],
@@ -47449,8 +45914,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 86,
@@ -47568,6 +46033,1541 @@
       ],
       "updated_date": "2026-11-21T10:27:49.728292",
       "created_date": "2025-03-25T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4411711243",
+      "doi": "https://doi.org/10.1016/j.ceja.2025.100798",
+      "title": "Enhanced electrochemical performance and boron removal capacity of Mg-Al layered double hydroxide composite for membrane-free capacitive deionization applications",
+      "display_name": "Enhanced electrochemical performance and boron removal capacity of Mg-Al layered double hydroxide composite for membrane-free capacitive deionization applications",
+      "alternate_titles": [],
+      "publication_year": 2025,
+      "publication_date": "2025-06-27",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4411711243",
+        "doi": "https://doi.org/10.1016/j.ceja.2025.100798"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/j.ceja.2025.100798",
+        "doi": "https://doi.org/10.1016/j.ceja.2025.100798",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/j.ceja.2025.100798",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210233595",
+          "display_name": "Chemical Engineering Journal Advances",
+          "issn_l": "2666-8211",
+          "issn": [
+            "2666-8211"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "dongbi-d",
+            "jufo-1",
+            "norway-1",
+            "oarl",
+            "poland-20"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Chemical Engineering Journal Advances",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4411711243"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref",
+        "doaj"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "gold",
+        "oa_url": "https://doi.org/10.1016/j.ceja.2025.100798",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5076251382",
+            "display_name": "Billel Salhi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7671-7257",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7671-7257"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Billel Salhi",
+          "raw_affiliation_strings": [
+            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-7671-7257",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5118658853",
+            "display_name": "Juliana Alabdrabalreda",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Juliana Alabdrabalreda",
+          "raw_affiliation_strings": [
+            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5072286524",
+            "display_name": "Jamilu Usman",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3800-423X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3800-423X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jamilu Usman",
+          "raw_affiliation_strings": [
+            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5030121582",
+            "display_name": "Ismail Abdulazeez",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8098-5433",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8098-5433"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ismail Abdulazeez",
+          "raw_affiliation_strings": [
+            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5044973807",
+            "display_name": "Niaz Ali Khan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7076-3001",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7076-3001"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Niaz Ali Khan",
+          "raw_affiliation_strings": [
+            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5034568196",
+            "display_name": "Mohammed Benaafi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6246-7835",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6246-7835"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mohammed Benaafi",
+          "raw_affiliation_strings": [
+            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5073043057",
+            "display_name": "Nadeem Baig",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2843-1980",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2843-1980"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nadeem Baig",
+          "raw_affiliation_strings": [
+            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5030371811",
+            "display_name": "Isam H. Aljundi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0714-8580",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0714-8580"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Isam H. Aljundi",
+          "raw_affiliation_strings": [
+            "Chemical Engineering Department, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Chemical Engineering Department, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5076251382"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
+      "apc_list": {
+        "value": 2050,
+        "currency": "USD",
+        "value_usd": 2050
+      },
+      "apc_paid": {
+        "value": 2050,
+        "currency": "USD",
+        "value_usd": 2050
+      },
+      "fwci": 0.8721,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 6,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.59151936,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 91,
+        "max": 92
+      },
+      "biblio": {
+        "volume": "23",
+        "issue": null,
+        "first_page": "100798",
+        "last_page": "100798"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T12074",
+        "display_name": "Membrane-based Ion Separation Techniques",
+        "score": 1,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1506",
+          "display_name": "Filtration and Separation"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/15",
+          "display_name": "Chemical Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T12074",
+          "display_name": "Membrane-based Ion Separation Techniques",
+          "score": 1,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1506",
+            "display_name": "Filtration and Separation"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/15",
+            "display_name": "Chemical Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11582",
+          "display_name": "Nanopore and Nanochannel Transport Studies",
+          "score": 0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2204",
+            "display_name": "Biomedical Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10197",
+          "display_name": "Membrane Separation Technologies",
+          "score": 0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2312",
+            "display_name": "Water Science and Technology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/boron-removal",
+          "display_name": "boron removal",
+          "score": 0.7889999747276306
+        },
+        {
+          "id": "https://openalex.org/keywords/capacitive-deionization",
+          "display_name": "capacitive deionization",
+          "score": 0.9459999799728394
+        },
+        {
+          "id": "https://openalex.org/keywords/mg-al-layered-double-hydroxide",
+          "display_name": "Mg-Al layered double hydroxide",
+          "score": 0.9860000014305115
+        },
+        {
+          "id": "https://openalex.org/keywords/carbon-paper-electrode",
+          "display_name": "carbon paper electrode",
+          "score": 0.8259999752044678
+        },
+        {
+          "id": "https://openalex.org/keywords/water-treatment",
+          "display_name": "water treatment",
+          "score": 0.5059999823570251
+        },
+        {
+          "id": "https://openalex.org/keywords/electrosorption",
+          "display_name": "electrosorption",
+          "score": 0.7480000257492065
+        },
+        {
+          "id": "https://openalex.org/keywords/ph-dependence",
+          "display_name": "pH dependence",
+          "score": 0.7889999747276306
+        },
+        {
+          "id": "https://openalex.org/keywords/borate-anions",
+          "display_name": "borate anions",
+          "score": 0.722000002861023
+        },
+        {
+          "id": "https://openalex.org/keywords/charge-storage",
+          "display_name": "charge storage",
+          "score": 0.40700000524520874
+        },
+        {
+          "id": "https://openalex.org/keywords/cycling-stability",
+          "display_name": "cycling stability",
+          "score": 0.6380000114440918
+        },
+        {
+          "id": "https://openalex.org/keywords/energy-consumption",
+          "display_name": "energy consumption",
+          "score": 0.7279999852180481
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C2780987889",
+          "wikidata": "https://www.wikidata.org/wiki/Q3560785",
+          "display_name": "Capacitive deionization",
+          "level": 4,
+          "score": 0.9420071244239807
+        },
+        {
+          "id": "https://openalex.org/C192562407",
+          "wikidata": "https://www.wikidata.org/wiki/Q228736",
+          "display_name": "Materials science",
+          "level": 0,
+          "score": 0.6613700985908508
+        },
+        {
+          "id": "https://openalex.org/C2775896084",
+          "wikidata": "https://www.wikidata.org/wiki/Q425597",
+          "display_name": "Hydroxide",
+          "level": 2,
+          "score": 0.6482419967651367
+        },
+        {
+          "id": "https://openalex.org/C104779481",
+          "wikidata": "https://www.wikidata.org/wiki/Q50707",
+          "display_name": "Composite number",
+          "level": 2,
+          "score": 0.5929941534996033
+        },
+        {
+          "id": "https://openalex.org/C501308230",
+          "wikidata": "https://www.wikidata.org/wiki/Q618",
+          "display_name": "Boron",
+          "level": 2,
+          "score": 0.5643882751464844
+        },
+        {
+          "id": "https://openalex.org/C41625074",
+          "wikidata": "https://www.wikidata.org/wiki/Q176088",
+          "display_name": "Membrane",
+          "level": 2,
+          "score": 0.507073163986206
+        },
+        {
+          "id": "https://openalex.org/C52859227",
+          "wikidata": "https://www.wikidata.org/wiki/Q7877",
+          "display_name": "Electrochemistry",
+          "level": 3,
+          "score": 0.5005171298980713
+        },
+        {
+          "id": "https://openalex.org/C42360764",
+          "wikidata": "https://www.wikidata.org/wiki/Q83588",
+          "display_name": "Chemical engineering",
+          "level": 1,
+          "score": 0.48968198895454407
+        },
+        {
+          "id": "https://openalex.org/C206755178",
+          "wikidata": "https://www.wikidata.org/wiki/Q1131271",
+          "display_name": "Capacitive sensing",
+          "level": 2,
+          "score": 0.47599565982818604
+        },
+        {
+          "id": "https://openalex.org/C159985019",
+          "wikidata": "https://www.wikidata.org/wiki/Q181790",
+          "display_name": "Composite material",
+          "level": 1,
+          "score": 0.26086050271987915
+        },
+        {
+          "id": "https://openalex.org/C185592680",
+          "wikidata": "https://www.wikidata.org/wiki/Q2329",
+          "display_name": "Chemistry",
+          "level": 0,
+          "score": 0.17555683851242065
+        },
+        {
+          "id": "https://openalex.org/C17525397",
+          "wikidata": "https://www.wikidata.org/wiki/Q176140",
+          "display_name": "Electrode",
+          "level": 2,
+          "score": 0.14152154326438904
+        },
+        {
+          "id": "https://openalex.org/C119599485",
+          "wikidata": "https://www.wikidata.org/wiki/Q43035",
+          "display_name": "Electrical engineering",
+          "level": 1,
+          "score": 0.05074712634086609
+        },
+        {
+          "id": "https://openalex.org/C127413603",
+          "wikidata": "https://www.wikidata.org/wiki/Q11023",
+          "display_name": "Engineering",
+          "level": 0,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C147789679",
+          "wikidata": "https://www.wikidata.org/wiki/Q11372",
+          "display_name": "Physical chemistry",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C178790620",
+          "wikidata": "https://www.wikidata.org/wiki/Q11351",
+          "display_name": "Organic chemistry",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C55493867",
+          "wikidata": "https://www.wikidata.org/wiki/Q7094",
+          "display_name": "Biochemistry",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 3,
+      "locations": [
+        {
+          "id": "doi:10.1016/j.ceja.2025.100798",
+          "doi": "https://doi.org/10.1016/j.ceja.2025.100798",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.ceja.2025.100798",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4210233595",
+            "display_name": "Chemical Engineering Journal Advances",
+            "issn_l": "2666-8211",
+            "issn": [
+              "2666-8211"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "doaj",
+              "dongbi-d",
+              "jufo-1",
+              "norway-1",
+              "oarl",
+              "poland-20"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Chemical Engineering Journal Advances",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "doi:10.2139/ssrn.5238207",
+          "doi": "https://doi.org/10.2139/ssrn.5238207",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.2139/ssrn.5238207",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4210172589",
+            "display_name": "SSRN Electronic Journal",
+            "issn_l": "1556-5068",
+            "issn": [
+              "1556-5068"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I1318003438",
+            "host_organization_name": "RELX Group (Netherlands)",
+            "host_organization_lineage": [
+              "https://openalex.org/I1318003438"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "posted-content"
+        },
+        {
+          "id": "pmh:oai:doaj.org/article:13c0cbb648d74be8a68298ead78b6aae",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://doaj.org/article/13c0cbb648d74be8a68298ead78b6aae",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306401280",
+            "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "Chemical Engineering Journal Advances, Vol 23, Iss , Pp 100798- (2025)",
+          "raw_type": "article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.1016/j.ceja.2025.100798",
+        "doi": "https://doi.org/10.1016/j.ceja.2025.100798",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/j.ceja.2025.100798",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210233595",
+          "display_name": "Chemical Engineering Journal Advances",
+          "issn_l": "2666-8211",
+          "issn": [
+            "2666-8211"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "dongbi-d",
+            "jufo-1",
+            "norway-1",
+            "oarl",
+            "poland-20"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Chemical Engineering Journal Advances",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [
+        {
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6",
+          "score": 1
+        }
+      ],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G382082360",
+          "display_name": null,
+          "funder_award_id": "INMW2412",
+          "funder_id": "https://openalex.org/F4320322323",
+          "funder_display_name": "King Fahd University of Petroleum and Minerals"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322323",
+          "display_name": "King Fahd University of Petroleum and Minerals",
+          "ror": "https://ror.org/03yez3163"
+        }
+      ],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 47,
+      "referenced_works": [
+        "https://openalex.org/W879953247",
+        "https://openalex.org/W1236841383",
+        "https://openalex.org/W1851039540",
+        "https://openalex.org/W1971319748",
+        "https://openalex.org/W1977208535",
+        "https://openalex.org/W1987484195",
+        "https://openalex.org/W1993301135",
+        "https://openalex.org/W2006091540",
+        "https://openalex.org/W2007671856",
+        "https://openalex.org/W2008194716",
+        "https://openalex.org/W2008373982",
+        "https://openalex.org/W2026365859",
+        "https://openalex.org/W2052499041",
+        "https://openalex.org/W2066925248",
+        "https://openalex.org/W2074466478",
+        "https://openalex.org/W2074868396",
+        "https://openalex.org/W2080667970",
+        "https://openalex.org/W2082187847",
+        "https://openalex.org/W2227522198",
+        "https://openalex.org/W2328618036",
+        "https://openalex.org/W2490033049",
+        "https://openalex.org/W2610426651",
+        "https://openalex.org/W2612002328",
+        "https://openalex.org/W2656940947",
+        "https://openalex.org/W2734447929",
+        "https://openalex.org/W2779916995",
+        "https://openalex.org/W2791331365",
+        "https://openalex.org/W2802517570",
+        "https://openalex.org/W2898585458",
+        "https://openalex.org/W2921691021",
+        "https://openalex.org/W2951542985",
+        "https://openalex.org/W2969876558",
+        "https://openalex.org/W2993252407",
+        "https://openalex.org/W3048164637",
+        "https://openalex.org/W3048602629",
+        "https://openalex.org/W3093364159",
+        "https://openalex.org/W3157748679",
+        "https://openalex.org/W3204597583",
+        "https://openalex.org/W4206554606",
+        "https://openalex.org/W4283700322",
+        "https://openalex.org/W4313442563",
+        "https://openalex.org/W4315433190",
+        "https://openalex.org/W4323655791",
+        "https://openalex.org/W4362696847",
+        "https://openalex.org/W4391805845",
+        "https://openalex.org/W4397000934",
+        "https://openalex.org/W4401338061"
+      ],
+      "related_works": [
+        "https://openalex.org/W4397000934",
+        "https://openalex.org/W2087152232",
+        "https://openalex.org/W4416956825",
+        "https://openalex.org/W4402183732",
+        "https://openalex.org/W7154483290",
+        "https://openalex.org/W4362696847",
+        "https://openalex.org/W2890434711",
+        "https://openalex.org/W2906821278",
+        "https://openalex.org/W4406069692",
+        "https://openalex.org/W4386380985"
+      ],
+      "abstract_inverted_index": {
+        "11": [
+          137
+        ],
+        "20": [
+          106
+        ],
+        "120": [
+          176
+        ],
+        "Water": [
+          0
+        ],
+        "purification": [
+          1,
+          18
+        ],
+        "is": [
+          2
+        ],
+        "significantly": [
+          3
+        ],
+        "inhibited": [
+          4
+        ],
+        "by": [
+          5,
+          45,
+          116,
+          207
+        ],
+        "the": [
+          6,
+          29,
+          55,
+          59,
+          91,
+          132,
+          140,
+          143,
+          150,
+          153,
+          158,
+          180,
+          216
+        ],
+        "ineffective": [
+          7
+        ],
+        "removal": [
+          8,
+          21,
+          44,
+          86,
+          104,
+          233
+        ],
+        "of": [
+          9,
+          22,
+          31,
+          58,
+          98,
+          113,
+          121,
+          142,
+          178,
+          218
+        ],
+        "boron": [
+          10,
+          43,
+          85,
+          103,
+          232
+        ],
+        "from": [
+          11
+        ],
+        "aqueous": [
+          12
+        ],
+        "solutions,": [
+          13
+        ],
+        "particularly": [
+          14
+        ],
+        "because": [
+          15
+        ],
+        "traditional": [
+          16
+        ],
+        "membrane-based": [
+          17
+        ],
+        "exhibits": [
+          19
+        ],
+        "poor": [
+          20
+        ],
+        "neutral": [
+          23
+        ],
+        "boric": [
+          24
+        ],
+        "acid.": [
+          25
+        ],
+        "This": [
+          26
+        ],
+        "study": [
+          27
+        ],
+        "investigates": [
+          28
+        ],
+        "efficiency": [
+          30,
+          112,
+          170
+        ],
+        "a": [
+          32,
+          74,
+          94,
+          109,
+          117,
+          127,
+          208
+        ],
+        "Mg-Al": [
+          33,
+          219
+        ],
+        "layered": [
+          34,
+          220
+        ],
+        "double": [
+          35,
+          221
+        ],
+        "hydroxide": [
+          36
+        ],
+        "electrode": [
+          37,
+          181
+        ],
+        "supported": [
+          38
+        ],
+        "on": [
+          39
+        ],
+        "carbon": [
+          40
+        ],
+        "paper": [
+          41
+        ],
+        "for": [
+          42,
+          231
+        ],
+        "capacitive": [
+          46,
+          56
+        ],
+        "deionization": [
+          47,
+          96,
+          162,
+          166
+        ],
+        "(CDI).": [
+          48
+        ],
+        "Cyclic": [
+          49
+        ],
+        "voltammetry": [
+          50
+        ],
+        "was": [
+          51
+        ],
+        "used": [
+          52
+        ],
+        "to": [
+          53,
+          173
+        ],
+        "confirm": [
+          54
+        ],
+        "properties": [
+          57
+        ],
+        "electrode,": [
+          60
+        ],
+        "which": [
+          61
+        ],
+        "displayed": [
+          62
+        ],
+        "quasi-rectangular": [
+          63
+        ],
+        "profiles": [
+          64
+        ],
+        "with": [
+          65,
+          139,
+          200
+        ],
+        "notable": [
+          66,
+          128
+        ],
+        "reversibility": [
+          67
+        ],
+        "and": [
+          68,
+          84,
+          108,
+          131,
+          155,
+          227
+        ],
+        "rate": [
+          69,
+          156
+        ],
+        "capability.": [
+          70
+        ],
+        "Chronoamperometric": [
+          71
+        ],
+        "observations": [
+          72
+        ],
+        "revealed": [
+          73
+        ],
+        "voltage-dependent": [
+          75
+        ],
+        "electrosorption": [
+          76
+        ],
+        "activity;": [
+          77
+        ],
+        "1.2": [
+          78
+        ],
+        "V": [
+          79
+        ],
+        "showed": [
+          80,
+          182
+        ],
+        "optimal": [
+          81,
+          133
+        ],
+        "charge": [
+          82,
+          111
+        ],
+        "storage": [
+          83
+        ],
+        "performance.": [
+          87
+        ],
+        "At": [
+          88
+        ],
+        "this": [
+          89
+        ],
+        "voltage,": [
+          90
+        ],
+        "system": [
+          92,
+          125,
+          169
+        ],
+        "achieved": [
+          93
+        ],
+        "mean": [
+          95,
+          165
+        ],
+        "capacity": [
+          97,
+          154,
+          163
+        ],
+        "2.58": [
+          99
+        ],
+        "mg/g,": [
+          100
+        ],
+        "over": [
+          101
+        ],
+        "94%": [
+          102
+        ],
+        "within": [
+          105
+        ],
+        "min,": [
+          107
+        ],
+        "peak": [
+          110
+        ],
+        "79%,": [
+          114
+        ],
+        "accompanied": [
+          115
+        ],
+        "moderate": [
+          118
+        ],
+        "energy": [
+          119
+        ],
+        "consumption": [
+          120
+        ],
+        "0.82": [
+          122
+        ],
+        "kWh/m3.": [
+          123
+        ],
+        "The": [
+          124,
+          213
+        ],
+        "exhibited": [
+          126
+        ],
+        "pH": [
+          129,
+          136,
+          151,
+          194
+        ],
+        "dependence": [
+          130
+        ],
+        "performance": [
+          134
+        ],
+        "at": [
+          135
+        ],
+        "correlated": [
+          138
+        ],
+        "dominance": [
+          141
+        ],
+        "negatively": [
+          144
+        ],
+        "charged": [
+          145
+        ],
+        "borate": [
+          146
+        ],
+        "ion": [
+          147
+        ],
+        "(B(OH)⁻).": [
+          148
+        ],
+        "Increasing": [
+          149
+        ],
+        "increased": [
+          152
+        ],
+        "in": [
+          157,
+          192,
+          234
+        ],
+        "Ragone": [
+          159
+        ],
+        "plot": [
+          160
+        ],
+        "(mean": [
+          161
+        ],
+        "vs.": [
+          164
+        ],
+        "rate).": [
+          167
+        ],
+        "Although": [
+          168
+        ],
+        "dropped": [
+          171
+        ],
+        "slightly": [
+          172
+        ],
+        "88%": [
+          174
+        ],
+        "after": [
+          175
+        ],
+        "min": [
+          177
+        ],
+        "operation,": [
+          179
+        ],
+        "remarkable": [
+          183
+        ],
+        "cyclic": [
+          184
+        ],
+        "stability": [
+          185
+        ],
+        "across": [
+          186
+        ],
+        "several": [
+          187
+        ],
+        "charge-discharge": [
+          188
+        ],
+        "cycles.": [
+          189
+        ],
+        "Dynamic": [
+          190
+        ],
+        "variations": [
+          191
+        ],
+        "real-time": [
+          193
+        ],
+        "monitoring": [
+          195
+        ],
+        "during": [
+          196,
+          204,
+          211
+        ],
+        "CDI": [
+          197,
+          223
+        ],
+        "were": [
+          198
+        ],
+        "observed,": [
+          199
+        ],
+        "an": [
+          201
+        ],
+        "initial": [
+          202
+        ],
+        "increase": [
+          203
+        ],
+        "charging,": [
+          205
+        ],
+        "followed": [
+          206
+        ],
+        "slow": [
+          209
+        ],
+        "decline": [
+          210
+        ],
+        "discharging.": [
+          212
+        ],
+        "results": [
+          214
+        ],
+        "demonstrate": [
+          215
+        ],
+        "effectiveness": [
+          217
+        ],
+        "hydroxide-based": [
+          222
+        ],
+        "systems": [
+          224
+        ],
+        "as": [
+          225
+        ],
+        "flexible": [
+          226
+        ],
+        "chemically": [
+          228
+        ],
+        "strong": [
+          229
+        ],
+        "platforms": [
+          230
+        ],
+        "water": [
+          235
+        ],
+        "treatment": [
+          236
+        ],
+        "applications.": [
+          237
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4411711243",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 6
+        }
+      ],
+      "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2025-10-10T00:00:00"
     },
     {
       "id": "https://openalex.org/W3179531231",
@@ -48073,9 +48073,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353,
-          "display_name": "Clean water and sanitation"
+          "score": 0.9090999960899353
         }
       ],
       "study_designs": [],
@@ -48108,8 +48108,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": false
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3179531231.pdf"
@@ -49374,8 +49374,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -50933,9 +50933,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Life on land",
           "id": "https://metadata.un.org/sdg/15",
-          "score": 0.4390000104904175,
-          "display_name": "Life on land"
+          "score": 0.4390000104904175
         }
       ],
       "study_designs": [],
@@ -50961,8 +50961,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4283746594.pdf",
@@ -52360,9 +52360,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8999999761581421,
-          "display_name": "Clean water and sanitation"
+          "score": 0.8999999761581421
         }
       ],
       "study_designs": [],
@@ -52383,8 +52383,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -53254,14 +53254,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         },
         {
+          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.5683000087738037,
-          "display_name": "Good health and well-being"
+          "score": 0.5683000087738037
         }
       ],
       "study_designs": [],
@@ -53289,8 +53289,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 107,
@@ -54425,14 +54425,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Sustainable cities and communities",
           "id": "https://metadata.un.org/sdg/11",
-          "score": 1,
-          "display_name": "Sustainable cities and communities"
+          "score": 1
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -54460,8 +54460,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 44,
@@ -55593,8 +55593,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 37,
@@ -56245,8 +56245,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 44,
@@ -56925,9 +56925,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -56940,8 +56940,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 59,
@@ -57285,13 +57285,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9674,
+      "fwci": 0.9626,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 15,
+      "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77159891,
+        "value": 0.7700519,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -57794,8 +57794,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2167330935.pdf",
@@ -58346,7 +58346,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2018,
@@ -58361,7 +58361,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -59124,14 +59124,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8999999761581421,
-          "display_name": "Clean water and sanitation"
+          "score": 0.8999999761581421
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -59144,8 +59144,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 53,
@@ -59815,14 +59815,14 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8999999761581421,
-          "display_name": "Clean water and sanitation"
+          "score": 0.8999999761581421
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142,
-          "display_name": "Climate action"
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
@@ -59843,8 +59843,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 60,
@@ -61425,14 +61425,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.7778000235557556,
-          "display_name": "Clean water and sanitation"
+          "score": 0.7778000235557556
         },
         {
+          "display_name": "Zero hunger",
           "id": "https://metadata.un.org/sdg/2",
-          "score": 0.6875,
-          "display_name": "Zero hunger"
+          "score": 0.6875
         }
       ],
       "study_designs": [],
@@ -61445,8 +61445,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 89,
@@ -62217,8 +62217,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 25,
@@ -63029,8 +63029,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3009319440.pdf",
@@ -64398,9 +64398,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -64421,8 +64421,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 38,
@@ -64952,9 +64952,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         }
       ],
       "study_designs": [],
@@ -64980,8 +64980,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 38,
@@ -66195,8 +66195,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 65,
@@ -67018,14 +67018,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Affordable and clean energy",
           "id": "https://metadata.un.org/sdg/7",
-          "score": 1,
-          "display_name": "Affordable and clean energy"
+          "score": 1
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927,
-          "display_name": "Climate action"
+          "score": 0.821399986743927
         }
       ],
       "study_designs": [],
@@ -67053,8 +67053,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 52,
@@ -67684,22 +67684,22 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353,
-          "display_name": "Clean water and sanitation"
+          "score": 0.9090999960899353
         },
         {
+          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.5683000087738037,
-          "display_name": "Good health and well-being"
+          "score": 0.5683000087738037
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -68923,22 +68923,22 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977,
-          "display_name": "Clean water and sanitation"
+          "score": 0.965499997138977
         },
         {
+          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.8371999859809875,
-          "display_name": "Good health and well-being"
+          "score": 0.8371999859809875
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -69974,8 +69974,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -70755,9 +70755,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9801999926567078,
-          "display_name": "Clean water and sanitation"
+          "score": 0.9801999926567078
         }
       ],
       "study_designs": [],
@@ -70778,8 +70778,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4405386656.pdf",
@@ -71518,8 +71518,7 @@
         {
           "id": "https://openalex.org/W7240129625",
           "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -71722,13 +71721,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 8.8398,
+      "fwci": 8.8295,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93103448,
+        "value": 0.93104963,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -72068,17 +72067,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8571000099182129,
-          "display_name": "Clean water and sanitation"
+          "score": 0.8571000099182129
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -72638,7 +72637,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -73399,8 +73398,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4315434479.pdf",
@@ -74593,8 +74592,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -75228,8 +75227,7 @@
         {
           "id": "https://openalex.org/W7240133616",
           "display_name": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition 2016",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -75426,13 +75424,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.7027,
+      "fwci": 1.7153,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80714036,
+        "value": 0.80773214,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -75682,8 +75680,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -76322,7 +76320,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-07-22T00:00:00"
     },
     {
@@ -76374,8 +76372,7 @@
         {
           "id": "https://openalex.org/W7240145420",
           "display_name": "SPE Middle East Oil and Gas Show and Conference 2019",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -76572,18 +76569,18 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3993,
+      "fwci": 0.4015,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.43541755,
+        "value": 0.43813416,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 62,
+        "min": 61,
         "max": 67
       },
       "biblio": {
@@ -76853,8 +76850,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -77586,7 +77583,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2019-03-22T00:00:00"
     },
     {
@@ -78098,17 +78095,17 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353,
-          "display_name": "Clean water and sanitation"
+          "score": 0.9090999960899353
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -79292,8 +79289,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -79830,8 +79827,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -80936,8 +80933,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2539001916.pdf",
@@ -81665,8 +81662,7 @@
         {
           "id": "https://openalex.org/W7240110222",
           "display_name": "SPE Kingdom of Saudi Arabia Annual Technical Symposium and Exhibition 2018",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -82180,8 +82176,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -83010,7 +83006,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2896628306",
       "counts_by_year": [],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2018-10-26T00:00:00"
     },
     {
@@ -83364,8 +83360,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -83782,8 +83778,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -84403,17 +84399,17 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Zero hunger",
           "id": "https://metadata.un.org/sdg/2",
-          "score": 0.6875,
-          "display_name": "Zero hunger"
+          "score": 0.6875
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -85523,17 +85519,17 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353,
-          "display_name": "Clean water and sanitation"
+          "score": 0.9090999960899353
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -87038,9 +87034,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -87053,8 +87049,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7128452096.pdf",
@@ -88349,22 +88345,22 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         },
         {
+          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
-          "score": 0.7811999917030334,
-          "display_name": "Responsible consumption and production"
+          "score": 0.7811999917030334
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -89593,17 +89589,17 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977,
-          "display_name": "Clean water and sanitation"
+          "score": 0.965499997138977
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -91011,22 +91007,22 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Sustainable cities and communities",
           "id": "https://metadata.un.org/sdg/11",
-          "score": 1,
-          "display_name": "Sustainable cities and communities"
+          "score": 1
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 31,
@@ -91853,17 +91849,17 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977,
-          "display_name": "Clean water and sanitation"
+          "score": 0.965499997138977
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": false
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7155098166.pdf"
@@ -92006,8 +92002,7 @@
         {
           "id": "https://openalex.org/W7162459816",
           "display_name": "2025 IEEE MIT Undergraduate Research Technology Conference (URTC)",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -92404,22 +92399,22 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         },
         {
+          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
-          "score": 1,
-          "display_name": "Responsible consumption and production"
+          "score": 1
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -92826,7 +92821,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7162466537",
       "counts_by_year": [],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2026-05-27T00:00:00"
     },
     {
@@ -93413,17 +93408,17 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -94219,22 +94214,22 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977,
-          "display_name": "Clean water and sanitation"
+          "score": 0.965499997138977
         },
         {
+          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.4943999946117401,
-          "display_name": "Industry, innovation and infrastructure"
+          "score": 0.4943999946117401
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 61,
@@ -95493,27 +95488,27 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Sustainable cities and communities",
           "id": "https://metadata.un.org/sdg/11",
-          "score": 1,
-          "display_name": "Sustainable cities and communities"
+          "score": 1
         },
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 59,
@@ -96905,8 +96900,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 54,
@@ -98323,19 +98318,19 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Sustainable cities and communities",
           "id": "https://metadata.un.org/sdg/11",
-          "score": 0.9333000183105469,
-          "display_name": "Sustainable cities and communities"
+          "score": 0.9333000183105469
         },
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8571000099182129,
-          "display_name": "Clean water and sanitation"
+          "score": 0.8571000099182129
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927,
-          "display_name": "Climate action"
+          "score": 0.821399986743927
         }
       ],
       "study_designs": [],
@@ -98348,8 +98343,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 59,
@@ -100013,22 +100008,22 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Sustainable cities and communities",
           "id": "https://metadata.un.org/sdg/11",
-          "score": 1,
-          "display_name": "Sustainable cities and communities"
+          "score": 1
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927,
-          "display_name": "Climate action"
+          "score": 0.821399986743927
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7202130880.pdf",
@@ -101390,9 +101385,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353,
-          "display_name": "Clean water and sanitation"
+          "score": 0.9090999960899353
         }
       ],
       "study_designs": [],
@@ -101405,8 +101400,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7203693229.pdf",
@@ -102137,7 +102132,7 @@
         "doi": "https://doi.org/10.1109/access.2026.3749942",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1109/access.2026.3749942",
-        "pdf_url": null,
+        "pdf_url": "https://xplorestaging.ieee.org/ielx8/6287639/11323511/11770950.pdf?arnumber=11770950",
         "source": {
           "id": "https://openalex.org/S2485537415",
           "display_name": "IEEE Access",
@@ -102194,7 +102189,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "gold",
-        "oa_url": "https://doi.org/10.1109/access.2026.3749942",
+        "oa_url": "https://xplorestaging.ieee.org/ielx8/6287639/11323511/11770950.pdf?arnumber=11770950",
         "any_repository_has_fulltext": false
       },
       "authorships": [
@@ -102441,7 +102436,7 @@
           "countries": [
             "SA"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Husam Musa Baalousha",
           "raw_affiliation_strings": [
@@ -102461,8 +102456,12 @@
       "institutions": [],
       "countries_distinct_count": 2,
       "institutions_distinct_count": 2,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
+      "corresponding_author_ids": [
+        "https://openalex.org/A5068126932"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
       "apc_list": {
         "value": 2075,
         "currency": "USD",
@@ -102475,7 +102474,7 @@
       },
       "fwci": 0,
       "is_authors_truncated": false,
-      "has_fulltext": false,
+      "has_fulltext": true,
       "cited_by_count": 0,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
@@ -102722,7 +102721,7 @@
           "doi": "https://doi.org/10.1109/access.2026.3749942",
           "is_oa": true,
           "landing_page_url": "https://doi.org/10.1109/access.2026.3749942",
-          "pdf_url": null,
+          "pdf_url": "https://xplorestaging.ieee.org/ielx8/6287639/11323511/11770950.pdf?arnumber=11770950",
           "source": {
             "id": "https://openalex.org/S2485537415",
             "display_name": "IEEE Access",
@@ -102800,7 +102799,7 @@
         "doi": "https://doi.org/10.1109/access.2026.3749942",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1109/access.2026.3749942",
-        "pdf_url": null,
+        "pdf_url": "https://xplorestaging.ieee.org/ielx8/6287639/11323511/11770950.pdf?arnumber=11770950",
         "source": {
           "id": "https://openalex.org/S2485537415",
           "display_name": "IEEE Access",
@@ -102844,24 +102843,27 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         }
       ],
       "study_designs": [
         {
-          "id": "https://openalex.org/study-designs/systematic-review",
-          "display_name": "Systematic Review"
+          "display_name": "Systematic Review",
+          "id": "https://openalex.org/study-designs/systematic-review"
         }
       ],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": true,
+        "grobid_xml": true
       },
-      "content_urls": null,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W7225141482.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W7225141482.grobid-xml"
+      },
       "referenced_works_count": 63,
       "referenced_works": [
         "https://openalex.org/W1888268865",
@@ -103578,7 +103580,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7225141482",
       "counts_by_year": [],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2026-11-04T00:00:00"
     },
     {
@@ -104304,27 +104306,27 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Zero hunger",
           "id": "https://metadata.un.org/sdg/2",
-          "score": 0.9208999872207642,
-          "display_name": "Zero hunger"
+          "score": 0.9208999872207642
         },
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353,
-          "display_name": "Clean water and sanitation"
+          "score": 0.9090999960899353
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 78,

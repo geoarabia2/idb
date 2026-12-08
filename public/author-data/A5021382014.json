@@ -1190,9 +1190,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -3855,9 +3855,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -3946,8 +3946,7 @@
         {
           "id": "https://openalex.org/W4300915311",
           "display_name": "SEG Technical Program Expanded Abstracts 2009",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -4791,7 +4790,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1987587938",
       "counts_by_year": [],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4847,8 +4846,7 @@
         {
           "id": "https://openalex.org/W7239028782",
           "display_name": "GEO 2010",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -5752,7 +5750,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2175841689",
       "counts_by_year": [],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5808,8 +5806,7 @@
         {
           "id": "https://openalex.org/W7239028782",
           "display_name": "GEO 2010",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -6976,7 +6973,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2565148508",
       "counts_by_year": [],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2017-01-06T00:00:00"
     }
   ]

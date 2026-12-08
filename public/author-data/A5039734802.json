@@ -5650,8 +5650,7 @@
         {
           "id": "https://openalex.org/W4237155486",
           "display_name": "Giant Hydrocarbon Reservoirs of the World: From Rocks to Reservoir Characterization and Modeling",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -5820,13 +5819,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.9648,
+      "fwci": 3.978,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 96,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90317195,
+        "value": 0.90349418,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7827,7 +7826,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -7879,8 +7878,7 @@
         {
           "id": "https://openalex.org/W2305072269",
           "display_name": "Giant Oil and Gas Fields: A Core Workshop",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -8052,13 +8050,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5329,
+      "fwci": 0.5308,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 74,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62190813,
+        "value": 0.61904762,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9150,7 +9148,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -10136,8 +10134,8 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -18216,8 +18214,7 @@
         {
           "id": "https://openalex.org/W7239025179",
           "display_name": "GEO 2008",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -18345,13 +18342,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 20.0881,
+      "fwci": 20.1273,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 49,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99636694,
+        "value": 0.996385,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -19341,7 +19338,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2022-05-12T00:00:00"
     },
     {
@@ -20051,8 +20048,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.685699999332428,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -21657,8 +21654,7 @@
         {
           "id": "https://openalex.org/W2489708704",
           "display_name": "Sequence Stratigraphic Models for Exploration and Production: Evolving Methodology, Emerging Models, and Application Histories: 22nd Annual",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -21748,13 +21744,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.1116,
+      "fwci": 4.1304,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 45,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91087613,
+        "value": 0.91114458,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -22075,7 +22071,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-08-23T00:00:00"
     },
     {
@@ -26187,8 +26183,7 @@
         {
           "id": "https://openalex.org/W4250163215",
           "display_name": "Memoir 106: Petroleum Systems of the Tethyan Region",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -26352,13 +26347,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.7041,
+      "fwci": 6.693,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96252465,
+        "value": 0.96256158,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -26575,7 +26570,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2022-05-12T00:00:00"
     },
     {
@@ -32847,8 +32842,7 @@
         {
           "id": "https://openalex.org/W7239028782",
           "display_name": "GEO 2010",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -32957,13 +32951,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.7655,
+      "fwci": 2.7767,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80279898,
+        "value": 0.80270957,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -33889,7 +33883,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2020-05-13T00:00:00"
     },
     {
@@ -36399,8 +36393,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5351999998092651,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -38492,8 +38486,7 @@
         {
           "id": "https://openalex.org/W7239028782",
           "display_name": "GEO 2010",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -39666,7 +39659,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2597944828",
       "counts_by_year": [],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2017-04-07T00:00:00"
     },
     {
@@ -40571,8 +40564,8 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -42579,8 +42572,7 @@
         {
           "id": "https://openalex.org/W7239274124",
           "display_name": "Goldschmidt2024 abstracts",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -43128,7 +43120,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4408525198",
       "counts_by_year": [],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-03-18T00:00:00"
     },
     {
@@ -43659,8 +43651,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5769000053405762,
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],

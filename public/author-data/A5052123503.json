@@ -4521,13 +4521,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2018,
+      "fwci": 1.1894,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73009576,
+        "value": 0.72747208,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5537,8 +5537,7 @@
         {
           "id": "https://openalex.org/W4285074018",
           "display_name": "SEG Technical Program Expanded Abstracts 2020",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -5816,13 +5815,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.058,
+      "fwci": 6.0573,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96878423,
+        "value": 0.96887797,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6584,7 +6583,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2020-10-08T00:00:00"
     },
     {
@@ -9696,1047 +9695,6 @@
       "created_date": "2023-05-26T00:00:00"
     },
     {
-      "id": "https://openalex.org/W4409098305",
-      "doi": "https://doi.org/10.1190/tle44040295.1",
-      "title": "Robotics and automation applications across the seismic value chain: A new era is emerging",
-      "display_name": "Robotics and automation applications across the seismic value chain: A new era is emerging",
-      "alternate_titles": [],
-      "publication_year": 2025,
-      "publication_date": "2025-04-01",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4409098305",
-        "doi": "https://doi.org/10.1190/tle44040295.1"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1190/tle44040295.1",
-        "doi": "https://doi.org/10.1190/tle44040295.1",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1190/tle44040295.1",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4210172657",
-          "display_name": "The Leading Edge",
-          "issn_l": "1070-485X",
-          "issn": [
-            "1070-485X",
-            "1938-3789"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "norway-1",
-            "poland-40",
-            "russia-white-list-1"
-          ],
-          "host_organization": "https://openalex.org/P4310316678",
-          "host_organization_name": "Society of Exploration Geophysicists",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310316678"
-          ],
-          "host_organization_lineage_names": [
-            "Society of Exploration Geophysicists"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "The Leading Edge",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4409098305"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5089898416",
-            "display_name": "Abdulrahman Alshuhail",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-1746-2861",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-1746-2861"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdulrahman Alshuhail",
-          "raw_affiliation_strings": [
-            "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
-            "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
-            {
-              "raw_affiliation_string": "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5080833208",
-            "display_name": "C. Tsingas",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-9449-5160",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-9449-5160"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Constantinos Tsingas",
-          "raw_affiliation_strings": [
-            "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
-            "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0001-9449-5160",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
-            {
-              "raw_affiliation_string": "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5052123503",
-            "display_name": "Ezzedeen Alfataierge",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-4543-530X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-4543-530X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Ezzedeen Alfataierge",
-          "raw_affiliation_strings": [
-            "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
-            "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
-            {
-              "raw_affiliation_string": "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5012078441",
-            "display_name": "Daniele Colombo",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2870-5876",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2870-5876"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Daniele Colombo",
-          "raw_affiliation_strings": [
-            "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
-            "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
-            {
-              "raw_affiliation_string": "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5084495777",
-            "display_name": "Abdulmohsen Alali",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-5128-992X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-5128-992X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdulmohsen Alali",
-          "raw_affiliation_strings": [
-            "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
-            "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0002-5128-992X",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
-            {
-              "raw_affiliation_string": "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I4210143841"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 0.3435,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 1,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.37355561,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 69,
-        "max": 79
-      },
-      "biblio": {
-        "volume": "44",
-        "issue": "4",
-        "first_page": "295",
-        "last_page": "299"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10271",
-        "display_name": "Seismic Imaging and Inversion Techniques",
-        "score": 0.5508000254631042,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1908",
-          "display_name": "Geophysics"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10271",
-          "display_name": "Seismic Imaging and Inversion Techniques",
-          "score": 0.5508000254631042,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13885",
-          "display_name": "Geophysics and Sensor Technology",
-          "score": 0.05180000141263008,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13382",
-          "display_name": "Robotics and Automated Systems",
-          "score": 0.04320000112056732,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2207",
-            "display_name": "Control and Systems Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/22",
-            "display_name": "Engineering"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/robotics",
-          "display_name": "robotics",
-          "score": 0.9240000247955322
-        },
-        {
-          "id": "https://openalex.org/keywords/automation",
-          "display_name": "automation",
-          "score": 0.9829999804496765
-        },
-        {
-          "id": "https://openalex.org/keywords/seismic-data-acquisition",
-          "display_name": "seismic data acquisition",
-          "score": 0.9369999766349792
-        },
-        {
-          "id": "https://openalex.org/keywords/seismic-data-processing",
-          "display_name": "seismic data processing",
-          "score": 0.9340000152587891
-        },
-        {
-          "id": "https://openalex.org/keywords/seismic-interpretation",
-          "display_name": "seismic interpretation",
-          "score": 0.9559999704360962
-        },
-        {
-          "id": "https://openalex.org/keywords/subsurface-characterization",
-          "display_name": "subsurface characterization",
-          "score": 0.7229999899864197
-        },
-        {
-          "id": "https://openalex.org/keywords/research-and-development-collaboration",
-          "display_name": "research and development collaboration",
-          "score": 0.671999990940094
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C34413123",
-          "wikidata": "https://www.wikidata.org/wiki/Q170978",
-          "display_name": "Robotics",
-          "level": 3,
-          "score": 0.7705726623535156
-        },
-        {
-          "id": "https://openalex.org/C115901376",
-          "wikidata": "https://www.wikidata.org/wiki/Q184199",
-          "display_name": "Automation",
-          "level": 2,
-          "score": 0.7543468475341797
-        },
-        {
-          "id": "https://openalex.org/C199185054",
-          "wikidata": "https://www.wikidata.org/wiki/Q552299",
-          "display_name": "Chain (unit)",
-          "level": 2,
-          "score": 0.528221845626831
-        },
-        {
-          "id": "https://openalex.org/C154945302",
-          "wikidata": "https://www.wikidata.org/wiki/Q11660",
-          "display_name": "Artificial intelligence",
-          "level": 1,
-          "score": 0.5096585750579834
-        },
-        {
-          "id": "https://openalex.org/C107666737",
-          "wikidata": "https://www.wikidata.org/wiki/Q646107",
-          "display_name": "Value chain",
-          "level": 3,
-          "score": 0.49378976225852966
-        },
-        {
-          "id": "https://openalex.org/C2776291640",
-          "wikidata": "https://www.wikidata.org/wiki/Q2912517",
-          "display_name": "Value (mathematics)",
-          "level": 2,
-          "score": 0.49121540784835815
-        },
-        {
-          "id": "https://openalex.org/C41008148",
-          "wikidata": "https://www.wikidata.org/wiki/Q21198",
-          "display_name": "Computer science",
-          "level": 0,
-          "score": 0.42324337363243103
-        },
-        {
-          "id": "https://openalex.org/C127413603",
-          "wikidata": "https://www.wikidata.org/wiki/Q11023",
-          "display_name": "Engineering",
-          "level": 0,
-          "score": 0.3538053035736084
-        },
-        {
-          "id": "https://openalex.org/C90509273",
-          "wikidata": "https://www.wikidata.org/wiki/Q11012",
-          "display_name": "Robot",
-          "level": 2,
-          "score": 0.28757593035697937
-        },
-        {
-          "id": "https://openalex.org/C78519656",
-          "wikidata": "https://www.wikidata.org/wiki/Q101333",
-          "display_name": "Mechanical engineering",
-          "level": 1,
-          "score": 0.19004502892494202
-        },
-        {
-          "id": "https://openalex.org/C144133560",
-          "wikidata": "https://www.wikidata.org/wiki/Q4830453",
-          "display_name": "Business",
-          "level": 0,
-          "score": 0.17252975702285767
-        },
-        {
-          "id": "https://openalex.org/C119857082",
-          "wikidata": "https://www.wikidata.org/wiki/Q2539",
-          "display_name": "Machine learning",
-          "level": 1,
-          "score": 0.16273587942123413
-        },
-        {
-          "id": "https://openalex.org/C108713360",
-          "wikidata": "https://www.wikidata.org/wiki/Q1824206",
-          "display_name": "Supply chain",
-          "level": 2,
-          "score": 0.15485402941703796
-        },
-        {
-          "id": "https://openalex.org/C121332964",
-          "wikidata": "https://www.wikidata.org/wiki/Q413",
-          "display_name": "Physics",
-          "level": 0,
-          "score": 0.08073267340660095
-        },
-        {
-          "id": "https://openalex.org/C162853370",
-          "wikidata": "https://www.wikidata.org/wiki/Q39809",
-          "display_name": "Marketing",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C1276947",
-          "wikidata": "https://www.wikidata.org/wiki/Q333",
-          "display_name": "Astronomy",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1190/tle44040295.1",
-          "doi": "https://doi.org/10.1190/tle44040295.1",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1190/tle44040295.1",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4210172657",
-            "display_name": "The Leading Edge",
-            "issn_l": "1070-485X",
-            "issn": [
-              "1070-485X",
-              "1938-3789"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "norway-1",
-              "poland-40",
-              "russia-white-list-1"
-            ],
-            "host_organization": "https://openalex.org/P4310316678",
-            "host_organization_name": "Society of Exploration Geophysicists",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310316678"
-            ],
-            "host_organization_lineage_names": [
-              "Society of Exploration Geophysicists"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "The Leading Edge",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9",
-          "score": 0.8970999717712402
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 9,
-      "referenced_works": [
-        "https://openalex.org/W2883932919",
-        "https://openalex.org/W3113643857",
-        "https://openalex.org/W3202980760",
-        "https://openalex.org/W4220889659",
-        "https://openalex.org/W4291750094",
-        "https://openalex.org/W4378176356",
-        "https://openalex.org/W4378176523",
-        "https://openalex.org/W4389994154",
-        "https://openalex.org/W4396974827"
-      ],
-      "related_works": [
-        "https://openalex.org/W4405431602",
-        "https://openalex.org/W2618859040",
-        "https://openalex.org/W2006706049",
-        "https://openalex.org/W3203505159",
-        "https://openalex.org/W3129473813",
-        "https://openalex.org/W4205937533",
-        "https://openalex.org/W4237527062",
-        "https://openalex.org/W2023888974",
-        "https://openalex.org/W1948911314",
-        "https://openalex.org/W7203538253"
-      ],
-      "abstract_inverted_index": {
-        "Robotization": [
-          0
-        ],
-        "and": [
-          1,
-          24,
-          40,
-          58,
-          73,
-          77,
-          81,
-          117,
-          126
-        ],
-        "automation": [
-          2,
-          118
-        ],
-        "will": [
-          3,
-          16
-        ],
-        "play": [
-          4,
-          93
-        ],
-        "a": [
-          5,
-          43,
-          88,
-          94,
-          110
-        ],
-        "major": [
-          6
-        ],
-        "role": [
-          7,
-          96
-        ],
-        "in": [
-          8,
-          10,
-          20,
-          87,
-          97
-        ],
-        "geosciences": [
-          9
-        ],
-        "the": [
-          11,
-          32,
-          65,
-          68,
-          101,
-          106,
-          136,
-          148
-        ],
-        "upcoming": [
-          12
-        ],
-        "years.": [
-          13
-        ],
-        "Their": [
-          14
-        ],
-        "contribution": [
-          15
-        ],
-        "bring": [
-          17
-        ],
-        "significant": [
-          18,
-          95
-        ],
-        "improvement": [
-          19
-        ],
-        "efficiency,": [
-          21
-        ],
-        "reliability,": [
-          22
-        ],
-        "accuracy,": [
-          23
-        ],
-        "robust": [
-          25
-        ],
-        "decision": [
-          26
-        ],
-        "making": [
-          27
-        ],
-        "through": [
-          28
-        ],
-        "all": [
-          29,
-          145
-        ],
-        "aspects": [
-          30,
-          146
-        ],
-        "of": [
-          31,
-          46,
-          90,
-          105,
-          112,
-          138,
-          147
-        ],
-        "seismic": [
-          33,
-          149
-        ],
-        "value": [
-          34,
-          150
-        ],
-        "chain": [
-          35
-        ],
-        "(e.g.,": [
-          36
-        ],
-        "data": [
-          37,
-          47
-        ],
-        "acquisition,": [
-          38
-        ],
-        "processing,": [
-          39
-        ],
-        "interpretation).": [
-          41
-        ],
-        "Utilizing": [
-          42
-        ],
-        "vast": [
-          44
-        ],
-        "array": [
-          45
-        ],
-        "types": [
-          48
-        ],
-        "is": [
-          49
-        ],
-        "essential": [
-          50
-        ],
-        "for": [
-          51,
-          71
-        ],
-        "further": [
-          52
-        ],
-        "unraveling": [
-          53
-        ],
-        "sublet": [
-          54
-        ],
-        "subsurface": [
-          55
-        ],
-        "characteristics.": [
-          56
-        ],
-        "Embracing": [
-          57
-        ],
-        "leading": [
-          59
-        ],
-        "these": [
-          60
-        ],
-        "technology": [
-          61
-        ],
-        "advancements": [
-          62
-        ],
-        "while": [
-          63
-        ],
-        "facing": [
-          64
-        ],
-        "future": [
-          66
-        ],
-        "are": [
-          67
-        ],
-        "main": [
-          69
-        ],
-        "factors": [
-          70
-        ],
-        "identifying": [
-          72
-        ],
-        "steering": [
-          74
-        ],
-        "strategic": [
-          75
-        ],
-        "in-house": [
-          76
-        ],
-        "external": [
-          78
-        ],
-        "collaborative": [
-          79
-        ],
-        "research": [
-          80
-        ],
-        "development": [
-          82
-        ],
-        "activities.": [
-          83
-        ],
-        "These": [
-          84
-        ],
-        "initiatives": [
-          85
-        ],
-        "resulted": [
-          86
-        ],
-        "number": [
-          89,
-          111
-        ],
-        "applications": [
-          91,
-          141
-        ],
-        "that": [
-          92,
-          114,
-          142
-        ],
-        "our": [
-          98
-        ],
-        "operations,": [
-          99
-        ],
-        "considering": [
-          100
-        ],
-        "constantly": [
-          102
-        ],
-        "changing": [
-          103
-        ],
-        "landscape": [
-          104
-        ],
-        "industry.": [
-          107
-        ],
-        "We": [
-          108
-        ],
-        "outline": [
-          109
-        ],
-        "technologies": [
-          113
-        ],
-        "use": [
-          115
-        ],
-        "robotics": [
-          116
-        ],
-        "to": [
-          119,
-          123
-        ],
-        "address": [
-          120
-        ],
-        "technical": [
-          121
-        ],
-        "solutions": [
-          122
-        ],
-        "geophysical": [
-          124
-        ],
-        "challenges,": [
-          125
-        ],
-        "we": [
-          127,
-          134
-        ],
-        "demonstrate": [
-          128
-        ],
-        "their": [
-          129
-        ],
-        "subsequent": [
-          130
-        ],
-        "impact.": [
-          131
-        ],
-        "In": [
-          132
-        ],
-        "addition,": [
-          133
-        ],
-        "show": [
-          135
-        ],
-        "applicability": [
-          137
-        ],
-        "diligently": [
-          139
-        ],
-        "selected": [
-          140
-        ],
-        "significantly": [
-          143
-        ],
-        "impact": [
-          144
-        ],
-        "chain.": [
-          151
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4409098305",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2025-04-03T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W4412775537",
       "doi": "https://doi.org/10.3997/2214-4609.2025641005",
       "title": "The Reconstruction of Robust Shallow Velocity Profile using a Disposable Fibre",
@@ -12492,6 +11450,1047 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2022-08-16T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4409098305",
+      "doi": "https://doi.org/10.1190/tle44040295.1",
+      "title": "Robotics and automation applications across the seismic value chain: A new era is emerging",
+      "display_name": "Robotics and automation applications across the seismic value chain: A new era is emerging",
+      "alternate_titles": [],
+      "publication_year": 2025,
+      "publication_date": "2025-04-01",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4409098305",
+        "doi": "https://doi.org/10.1190/tle44040295.1"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1190/tle44040295.1",
+        "doi": "https://doi.org/10.1190/tle44040295.1",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1190/tle44040295.1",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210172657",
+          "display_name": "The Leading Edge",
+          "issn_l": "1070-485X",
+          "issn": [
+            "1070-485X",
+            "1938-3789"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "norway-1",
+            "poland-40",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310316678",
+          "host_organization_name": "Society of Exploration Geophysicists",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310316678"
+          ],
+          "host_organization_lineage_names": [
+            "Society of Exploration Geophysicists"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "The Leading Edge",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4409098305"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5089898416",
+            "display_name": "Abdulrahman Alshuhail",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1746-2861",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1746-2861"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdulrahman Alshuhail",
+          "raw_affiliation_strings": [
+            "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
+            "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            },
+            {
+              "raw_affiliation_string": "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5080833208",
+            "display_name": "C. Tsingas",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9449-5160",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9449-5160"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Constantinos Tsingas",
+          "raw_affiliation_strings": [
+            "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
+            "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-9449-5160",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            },
+            {
+              "raw_affiliation_string": "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5052123503",
+            "display_name": "Ezzedeen Alfataierge",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4543-530X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4543-530X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ezzedeen Alfataierge",
+          "raw_affiliation_strings": [
+            "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
+            "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            },
+            {
+              "raw_affiliation_string": "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5012078441",
+            "display_name": "Daniele Colombo",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2870-5876",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2870-5876"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Daniele Colombo",
+          "raw_affiliation_strings": [
+            "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
+            "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            },
+            {
+              "raw_affiliation_string": "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5084495777",
+            "display_name": "Abdulmohsen Alali",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5128-992X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5128-992X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdulmohsen Alali",
+          "raw_affiliation_strings": [
+            "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
+            "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-5128-992X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "1 EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia. E-mail: abdulrahman.shuhail@aramco.com; constantinos.tsingas@aramco.com; ezzedeen.alfataierge@aramco.com; daniele.colombo@aramco.com; alali_87@outlook.com",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            },
+            {
+              "raw_affiliation_string": "EXPEC Advanced Research Center, Saudi Aramco, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I4210143841"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0.34,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.37112222,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 69,
+        "max": 78
+      },
+      "biblio": {
+        "volume": "44",
+        "issue": "4",
+        "first_page": "295",
+        "last_page": "299"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10271",
+        "display_name": "Seismic Imaging and Inversion Techniques",
+        "score": 0.5508000254631042,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1908",
+          "display_name": "Geophysics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10271",
+          "display_name": "Seismic Imaging and Inversion Techniques",
+          "score": 0.5508000254631042,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13885",
+          "display_name": "Geophysics and Sensor Technology",
+          "score": 0.05180000141263008,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13382",
+          "display_name": "Robotics and Automated Systems",
+          "score": 0.04320000112056732,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2207",
+            "display_name": "Control and Systems Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/robotics",
+          "display_name": "robotics",
+          "score": 0.9240000247955322
+        },
+        {
+          "id": "https://openalex.org/keywords/automation",
+          "display_name": "automation",
+          "score": 0.9829999804496765
+        },
+        {
+          "id": "https://openalex.org/keywords/seismic-data-acquisition",
+          "display_name": "seismic data acquisition",
+          "score": 0.9369999766349792
+        },
+        {
+          "id": "https://openalex.org/keywords/seismic-data-processing",
+          "display_name": "seismic data processing",
+          "score": 0.9340000152587891
+        },
+        {
+          "id": "https://openalex.org/keywords/seismic-interpretation",
+          "display_name": "seismic interpretation",
+          "score": 0.9559999704360962
+        },
+        {
+          "id": "https://openalex.org/keywords/subsurface-characterization",
+          "display_name": "subsurface characterization",
+          "score": 0.7229999899864197
+        },
+        {
+          "id": "https://openalex.org/keywords/research-and-development-collaboration",
+          "display_name": "research and development collaboration",
+          "score": 0.671999990940094
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C34413123",
+          "wikidata": "https://www.wikidata.org/wiki/Q170978",
+          "display_name": "Robotics",
+          "level": 3,
+          "score": 0.7705726623535156
+        },
+        {
+          "id": "https://openalex.org/C115901376",
+          "wikidata": "https://www.wikidata.org/wiki/Q184199",
+          "display_name": "Automation",
+          "level": 2,
+          "score": 0.7543468475341797
+        },
+        {
+          "id": "https://openalex.org/C199185054",
+          "wikidata": "https://www.wikidata.org/wiki/Q552299",
+          "display_name": "Chain (unit)",
+          "level": 2,
+          "score": 0.528221845626831
+        },
+        {
+          "id": "https://openalex.org/C154945302",
+          "wikidata": "https://www.wikidata.org/wiki/Q11660",
+          "display_name": "Artificial intelligence",
+          "level": 1,
+          "score": 0.5096585750579834
+        },
+        {
+          "id": "https://openalex.org/C107666737",
+          "wikidata": "https://www.wikidata.org/wiki/Q646107",
+          "display_name": "Value chain",
+          "level": 3,
+          "score": 0.49378976225852966
+        },
+        {
+          "id": "https://openalex.org/C2776291640",
+          "wikidata": "https://www.wikidata.org/wiki/Q2912517",
+          "display_name": "Value (mathematics)",
+          "level": 2,
+          "score": 0.49121540784835815
+        },
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.42324337363243103
+        },
+        {
+          "id": "https://openalex.org/C127413603",
+          "wikidata": "https://www.wikidata.org/wiki/Q11023",
+          "display_name": "Engineering",
+          "level": 0,
+          "score": 0.3538053035736084
+        },
+        {
+          "id": "https://openalex.org/C90509273",
+          "wikidata": "https://www.wikidata.org/wiki/Q11012",
+          "display_name": "Robot",
+          "level": 2,
+          "score": 0.28757593035697937
+        },
+        {
+          "id": "https://openalex.org/C78519656",
+          "wikidata": "https://www.wikidata.org/wiki/Q101333",
+          "display_name": "Mechanical engineering",
+          "level": 1,
+          "score": 0.19004502892494202
+        },
+        {
+          "id": "https://openalex.org/C144133560",
+          "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+          "display_name": "Business",
+          "level": 0,
+          "score": 0.17252975702285767
+        },
+        {
+          "id": "https://openalex.org/C119857082",
+          "wikidata": "https://www.wikidata.org/wiki/Q2539",
+          "display_name": "Machine learning",
+          "level": 1,
+          "score": 0.16273587942123413
+        },
+        {
+          "id": "https://openalex.org/C108713360",
+          "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+          "display_name": "Supply chain",
+          "level": 2,
+          "score": 0.15485402941703796
+        },
+        {
+          "id": "https://openalex.org/C121332964",
+          "wikidata": "https://www.wikidata.org/wiki/Q413",
+          "display_name": "Physics",
+          "level": 0,
+          "score": 0.08073267340660095
+        },
+        {
+          "id": "https://openalex.org/C162853370",
+          "wikidata": "https://www.wikidata.org/wiki/Q39809",
+          "display_name": "Marketing",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C1276947",
+          "wikidata": "https://www.wikidata.org/wiki/Q333",
+          "display_name": "Astronomy",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1190/tle44040295.1",
+          "doi": "https://doi.org/10.1190/tle44040295.1",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1190/tle44040295.1",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4210172657",
+            "display_name": "The Leading Edge",
+            "issn_l": "1070-485X",
+            "issn": [
+              "1070-485X",
+              "1938-3789"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "norway-1",
+              "poland-40",
+              "russia-white-list-1"
+            ],
+            "host_organization": "https://openalex.org/P4310316678",
+            "host_organization_name": "Society of Exploration Geophysicists",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310316678"
+            ],
+            "host_organization_lineage_names": [
+              "Society of Exploration Geophysicists"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "The Leading Edge",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "score": 0.8970999717712402,
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 9,
+      "referenced_works": [
+        "https://openalex.org/W2883932919",
+        "https://openalex.org/W3113643857",
+        "https://openalex.org/W3202980760",
+        "https://openalex.org/W4220889659",
+        "https://openalex.org/W4291750094",
+        "https://openalex.org/W4378176356",
+        "https://openalex.org/W4378176523",
+        "https://openalex.org/W4389994154",
+        "https://openalex.org/W4396974827"
+      ],
+      "related_works": [
+        "https://openalex.org/W4405431602",
+        "https://openalex.org/W2618859040",
+        "https://openalex.org/W2006706049",
+        "https://openalex.org/W3203505159",
+        "https://openalex.org/W3129473813",
+        "https://openalex.org/W4205937533",
+        "https://openalex.org/W4237527062",
+        "https://openalex.org/W2023888974",
+        "https://openalex.org/W1948911314",
+        "https://openalex.org/W7203538253"
+      ],
+      "abstract_inverted_index": {
+        "Robotization": [
+          0
+        ],
+        "and": [
+          1,
+          24,
+          40,
+          58,
+          73,
+          77,
+          81,
+          117,
+          126
+        ],
+        "automation": [
+          2,
+          118
+        ],
+        "will": [
+          3,
+          16
+        ],
+        "play": [
+          4,
+          93
+        ],
+        "a": [
+          5,
+          43,
+          88,
+          94,
+          110
+        ],
+        "major": [
+          6
+        ],
+        "role": [
+          7,
+          96
+        ],
+        "in": [
+          8,
+          10,
+          20,
+          87,
+          97
+        ],
+        "geosciences": [
+          9
+        ],
+        "the": [
+          11,
+          32,
+          65,
+          68,
+          101,
+          106,
+          136,
+          148
+        ],
+        "upcoming": [
+          12
+        ],
+        "years.": [
+          13
+        ],
+        "Their": [
+          14
+        ],
+        "contribution": [
+          15
+        ],
+        "bring": [
+          17
+        ],
+        "significant": [
+          18,
+          95
+        ],
+        "improvement": [
+          19
+        ],
+        "efficiency,": [
+          21
+        ],
+        "reliability,": [
+          22
+        ],
+        "accuracy,": [
+          23
+        ],
+        "robust": [
+          25
+        ],
+        "decision": [
+          26
+        ],
+        "making": [
+          27
+        ],
+        "through": [
+          28
+        ],
+        "all": [
+          29,
+          145
+        ],
+        "aspects": [
+          30,
+          146
+        ],
+        "of": [
+          31,
+          46,
+          90,
+          105,
+          112,
+          138,
+          147
+        ],
+        "seismic": [
+          33,
+          149
+        ],
+        "value": [
+          34,
+          150
+        ],
+        "chain": [
+          35
+        ],
+        "(e.g.,": [
+          36
+        ],
+        "data": [
+          37,
+          47
+        ],
+        "acquisition,": [
+          38
+        ],
+        "processing,": [
+          39
+        ],
+        "interpretation).": [
+          41
+        ],
+        "Utilizing": [
+          42
+        ],
+        "vast": [
+          44
+        ],
+        "array": [
+          45
+        ],
+        "types": [
+          48
+        ],
+        "is": [
+          49
+        ],
+        "essential": [
+          50
+        ],
+        "for": [
+          51,
+          71
+        ],
+        "further": [
+          52
+        ],
+        "unraveling": [
+          53
+        ],
+        "sublet": [
+          54
+        ],
+        "subsurface": [
+          55
+        ],
+        "characteristics.": [
+          56
+        ],
+        "Embracing": [
+          57
+        ],
+        "leading": [
+          59
+        ],
+        "these": [
+          60
+        ],
+        "technology": [
+          61
+        ],
+        "advancements": [
+          62
+        ],
+        "while": [
+          63
+        ],
+        "facing": [
+          64
+        ],
+        "future": [
+          66
+        ],
+        "are": [
+          67
+        ],
+        "main": [
+          69
+        ],
+        "factors": [
+          70
+        ],
+        "identifying": [
+          72
+        ],
+        "steering": [
+          74
+        ],
+        "strategic": [
+          75
+        ],
+        "in-house": [
+          76
+        ],
+        "external": [
+          78
+        ],
+        "collaborative": [
+          79
+        ],
+        "research": [
+          80
+        ],
+        "development": [
+          82
+        ],
+        "activities.": [
+          83
+        ],
+        "These": [
+          84
+        ],
+        "initiatives": [
+          85
+        ],
+        "resulted": [
+          86
+        ],
+        "number": [
+          89,
+          111
+        ],
+        "applications": [
+          91,
+          141
+        ],
+        "that": [
+          92,
+          114,
+          142
+        ],
+        "our": [
+          98
+        ],
+        "operations,": [
+          99
+        ],
+        "considering": [
+          100
+        ],
+        "constantly": [
+          102
+        ],
+        "changing": [
+          103
+        ],
+        "landscape": [
+          104
+        ],
+        "industry.": [
+          107
+        ],
+        "We": [
+          108
+        ],
+        "outline": [
+          109
+        ],
+        "technologies": [
+          113
+        ],
+        "use": [
+          115
+        ],
+        "robotics": [
+          116
+        ],
+        "to": [
+          119,
+          123
+        ],
+        "address": [
+          120
+        ],
+        "technical": [
+          121
+        ],
+        "solutions": [
+          122
+        ],
+        "geophysical": [
+          124
+        ],
+        "challenges,": [
+          125
+        ],
+        "we": [
+          127,
+          134
+        ],
+        "demonstrate": [
+          128
+        ],
+        "their": [
+          129
+        ],
+        "subsequent": [
+          130
+        ],
+        "impact.": [
+          131
+        ],
+        "In": [
+          132
+        ],
+        "addition,": [
+          133
+        ],
+        "show": [
+          135
+        ],
+        "applicability": [
+          137
+        ],
+        "diligently": [
+          139
+        ],
+        "selected": [
+          140
+        ],
+        "significantly": [
+          143
+        ],
+        "impact": [
+          144
+        ],
+        "chain.": [
+          151
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4409098305",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2025-04-03T00:00:00"
     },
     {
       "id": "https://openalex.org/W4413944571",
@@ -14543,8 +14542,7 @@
         {
           "id": "https://openalex.org/W7240117905",
           "display_name": "Offshore Technology Conference 2019",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -14714,13 +14712,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.8223,
+      "fwci": 1.8229,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82751945,
+        "value": 0.82761156,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15785,7 +15783,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2019-05-03T00:00:00"
     },
     {
@@ -16310,9 +16308,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.7207000255584717,
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.7207000255584717
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -16748,8 +16746,7 @@
         {
           "id": "https://openalex.org/W4301119930",
           "display_name": "SEG Technical Program Expanded Abstracts 2016",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -17522,7 +17519,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2016-09-16T00:00:00"
     },
     {
@@ -18129,9 +18126,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life on land",
+          "score": 0.4390000104904175,
           "id": "https://metadata.un.org/sdg/15",
-          "score": 0.4390000104904175
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],
@@ -21586,9 +21583,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.4943999946117401,
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.4943999946117401
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -22620,9 +22617,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.7207000255584717,
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.7207000255584717
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
@@ -24066,8 +24063,7 @@
         {
           "id": "https://openalex.org/W7240117905",
           "display_name": "Offshore Technology Conference 2019",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -24278,19 +24274,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3645,
+      "fwci": 0.3646,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.38792697,
+        "value": 0.38890764,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 52,
-        "max": 62
+        "max": 61
       },
       "biblio": {
         "volume": null,
@@ -25461,7 +25457,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2019-05-03T00:00:00"
     },
     {
@@ -28594,8 +28590,7 @@
         {
           "id": "https://openalex.org/W7240129625",
           "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -29893,7 +29888,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414226894",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -29948,8 +29943,7 @@
         {
           "id": "https://openalex.org/W7240129625",
           "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -30897,7 +30891,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414232848",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -33746,9 +33740,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life on land",
+          "score": 0.75,
           "id": "https://metadata.un.org/sdg/15",
-          "score": 0.75
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],
@@ -35817,14 +35811,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.5378999710083008,
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.5378999710083008
+          "display_name": "Industry, innovation and infrastructure"
         },
         {
-          "display_name": "Life on land",
+          "score": 0.4390000104904175,
           "id": "https://metadata.un.org/sdg/15",
-          "score": 0.4390000104904175
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],
