@@ -16,7 +16,7 @@
     ],
     "full_name": "Mohammad Eid Alsuwaidi",
     "works_count": 49,
-    "cited_by_count": 505,
+    "cited_by_count": 503,
     "summary_stats": {
       "2yr_mean_citedness": 5.083333333333333,
       "h_index": 15,
@@ -219,7 +219,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0000551,
+        "value": 0.000055,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -236,7 +236,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000354,
+        "value": 0.0000353,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -270,7 +270,7 @@
       {
         "id": "https://openalex.org/T10491",
         "display_name": "Enhanced Oil Recovery Techniques",
-        "value": 0.0000271,
+        "value": 0.000027,
         "subfield": {
           "id": "https://openalex.org/subfields/2103",
           "display_name": "Fuel Technology"
@@ -376,7 +376,7 @@
         "year": 2022,
         "works_count": 4,
         "oa_works_count": 3,
-        "cited_by_count": 36
+        "cited_by_count": 35
       },
       {
         "year": 2023,
@@ -388,7 +388,7 @@
         "year": 2024,
         "works_count": 8,
         "oa_works_count": 3,
-        "cited_by_count": 101
+        "cited_by_count": 100
       },
       {
         "year": 2025,
@@ -413,7 +413,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5018306569",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5018306569",
-    "updated_date": "2026-12-07T09:39:41",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -997,9 +997,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.9786999821662903,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -2038,13 +2038,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 2.5018,
+      "fwci": 2.4701,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84131465,
+        "value": 0.8397696,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2324,9 +2324,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.685699999332428,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],
@@ -4268,13 +4268,13 @@
         "value_usd": 3550
       },
       "apc_paid": null,
-      "fwci": 2.5018,
+      "fwci": 2.4701,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84131465,
+        "value": 0.8397696,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4678,9 +4678,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.8273000121116638,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.8273000121116638
         }
       ],
       "study_designs": [],
@@ -7554,9 +7554,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.821399986743927,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.821399986743927
         }
       ],
       "study_designs": [],
@@ -11216,13 +11216,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 3.3942,
+      "fwci": 3.3513,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93004363,
+        "value": 0.92813111,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -16698,1368 +16698,6 @@
       "created_date": "2024-11-20T00:00:00"
     },
     {
-      "id": "https://openalex.org/W3037512035",
-      "doi": "https://doi.org/10.1115/1.4047589",
-      "title": "Upscaling Reservoir Rock Porosity by Fractal Dimension Using Three-Dimensional Micro-Computed Tomography and Two-Dimensional Scanning Electron Microscope Images",
-      "display_name": "Upscaling Reservoir Rock Porosity by Fractal Dimension Using Three-Dimensional Micro-Computed Tomography and Two-Dimensional Scanning Electron Microscope Images",
-      "alternate_titles": [],
-      "publication_year": 2020,
-      "publication_date": "2020-07-28",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W3037512035",
-        "doi": "https://doi.org/10.1115/1.4047589",
-        "mag": "3037512035"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1115/1.4047589",
-        "doi": "https://doi.org/10.1115/1.4047589",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1115/1.4047589",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S17843412",
-          "display_name": "Journal of Energy Resources Technology",
-          "issn_l": "0195-0738",
-          "issn": [
-            "0195-0738",
-            "1528-8994"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-b",
-            "jufo-1",
-            "norway-1",
-            "poland-100",
-            "russia-white-list-2",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310321320",
-          "host_organization_name": "American Society of Mechanical Engineers",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310321320"
-          ],
-          "host_organization_lineage_names": [
-            "American Society of Mechanical Engineers"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Journal of Energy Resources Technology",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W3037512035"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5054302045",
-            "display_name": "Muhammad Jawad Munawar",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-3403-7728",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-3403-7728"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I172780181",
-              "display_name": "University of the Punjab",
-              "ror": "https://ror.org/011maz450",
-              "country_code": "PK",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I172780181"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I176601375",
-              "display_name": "Khalifa University of Science and Technology",
-              "ror": "https://ror.org/05hffr360",
-              "country_code": "AE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I176601375"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210162190",
-              "display_name": "China University of Petroleum, East China",
-              "ror": "https://ror.org/05gbn2817",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4210162190"
-              ]
-            }
-          ],
-          "countries": [
-            "AE",
-            "CN",
-            "PK"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Muhammad Jawad Munawar",
-          "raw_affiliation_strings": [
-            "Department of Earth Sciences, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE",
-            "Institute of Geology, University of the Punjab, Lahore 54590, Pakistan;",
-            "School of Geosciences, China University of Petroleum, Qingdao 266580, China;"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Earth Sciences, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE",
-              "institution_ids": [
-                "https://openalex.org/I176601375"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Institute of Geology, University of the Punjab, Lahore 54590, Pakistan;",
-              "institution_ids": [
-                "https://openalex.org/I172780181"
-              ]
-            },
-            {
-              "raw_affiliation_string": "School of Geosciences, China University of Petroleum, Qingdao 266580, China;",
-              "institution_ids": [
-                "https://openalex.org/I4210162190"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5050715529",
-            "display_name": "Sandra Vega",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-5308-1137",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-5308-1137"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I176601375",
-              "display_name": "Khalifa University of Science and Technology",
-              "ror": "https://ror.org/05hffr360",
-              "country_code": "AE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I176601375"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I8961855",
-              "display_name": "Universidad Nacional Autónoma de México",
-              "ror": "https://ror.org/01tmp8f25",
-              "country_code": "MX",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I8961855"
-              ]
-            }
-          ],
-          "countries": [
-            "AE",
-            "MX"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Sandra Vega",
-          "raw_affiliation_strings": [
-            "Centro de Geociencias, Campus Juriquilla, UNAM, Boulevard Juriquilla 3001, Queretaro, Qro 76230, Mexico;",
-            "Department of Earth Sciences, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Centro de Geociencias, Campus Juriquilla, UNAM, Boulevard Juriquilla 3001, Queretaro, Qro 76230, Mexico;",
-              "institution_ids": [
-                "https://openalex.org/I8961855"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Department of Earth Sciences, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE",
-              "institution_ids": [
-                "https://openalex.org/I176601375"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5030308886",
-            "display_name": "Chengyan Lin",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2848-9755",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2848-9755",
-              "https://orcid.org/0000-0002-5291-802X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210162190",
-              "display_name": "China University of Petroleum, East China",
-              "ror": "https://ror.org/05gbn2817",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4210162190"
-              ]
-            }
-          ],
-          "countries": [
-            "CN"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Chengyan Lin",
-          "raw_affiliation_strings": [
-            "School of Geosciences, China University of Petroleum, Qingdao 266580, China"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "School of Geosciences, China University of Petroleum, Qingdao 266580, China",
-              "institution_ids": [
-                "https://openalex.org/I4210162190"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5018306569",
-            "display_name": "Mohammad Alsuwaidi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2477-0654",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2477-0654"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I176601375",
-              "display_name": "Khalifa University of Science and Technology",
-              "ror": "https://ror.org/05hffr360",
-              "country_code": "AE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I176601375"
-              ]
-            }
-          ],
-          "countries": [
-            "AE"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mohammad Alsuwaidi",
-          "raw_affiliation_strings": [
-            "Department of Earth Sciences, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Earth Sciences, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE",
-              "institution_ids": [
-                "https://openalex.org/I176601375"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5101523737",
-            "display_name": "Naveed Ahsan",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-9468-126X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-9468-126X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I172780181",
-              "display_name": "University of the Punjab",
-              "ror": "https://ror.org/011maz450",
-              "country_code": "PK",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I172780181"
-              ]
-            }
-          ],
-          "countries": [
-            "PK"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Naveed Ahsan",
-          "raw_affiliation_strings": [
-            "Institute of Geology, University of the Punjab, Lahore 54590, Pakistan"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Institute of Geology, University of the Punjab, Lahore 54590, Pakistan",
-              "institution_ids": [
-                "https://openalex.org/I172780181"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5085353990",
-            "display_name": "Ritesh Ramesh Bhakta",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I176601375",
-              "display_name": "Khalifa University of Science and Technology",
-              "ror": "https://ror.org/05hffr360",
-              "country_code": "AE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I176601375"
-              ]
-            }
-          ],
-          "countries": [
-            "AE"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Ritesh Ramesh Bhakta",
-          "raw_affiliation_strings": [
-            "Petroleum Institute, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Petroleum Institute, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE",
-              "institution_ids": [
-                "https://openalex.org/I176601375"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 4,
-      "institutions_distinct_count": 4,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 1.2936,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 30,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.73882228,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 91,
-        "max": 92
-      },
-      "biblio": {
-        "volume": "143",
-        "issue": "1",
-        "first_page": "013003",
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10491",
-        "display_name": "Enhanced Oil Recovery Techniques",
-        "score": 0.524399995803833,
-        "subfield": {
-          "id": "https://openalex.org/subfields/2103",
-          "display_name": "Fuel Technology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10491",
-          "display_name": "Enhanced Oil Recovery Techniques",
-          "score": 0.524399995803833,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2103",
-            "display_name": "Fuel Technology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/21",
-            "display_name": "Energy"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.4609000086784363,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10271",
-          "display_name": "Seismic Imaging and Inversion Techniques",
-          "score": 0.0017000000225380063,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/fractal-dimension",
-          "display_name": "fractal dimension",
-          "score": 0.9819999933242798
-        },
-        {
-          "id": "https://openalex.org/keywords/carbonate-rocks",
-          "display_name": "carbonate rocks",
-          "score": 0.503000020980835
-        },
-        {
-          "id": "https://openalex.org/keywords/sandstone",
-          "display_name": "sandstone",
-          "score": 0.996999979019165
-        },
-        {
-          "id": "https://openalex.org/keywords/pore-size-distribution",
-          "display_name": "pore size distribution",
-          "score": 0.7760000228881836
-        },
-        {
-          "id": "https://openalex.org/keywords/pore-radius",
-          "display_name": "pore radius",
-          "score": 0.5220000147819519
-        },
-        {
-          "id": "https://openalex.org/keywords/micro-computed-tomography",
-          "display_name": "micro-computed tomography",
-          "score": 0.5899999737739563
-        },
-        {
-          "id": "https://openalex.org/keywords/scanning-electron-microscopy",
-          "display_name": "scanning electron microscopy",
-          "score": 0.6629999876022339
-        },
-        {
-          "id": "https://openalex.org/keywords/reservoir-rock-characterization",
-          "display_name": "reservoir rock characterization",
-          "score": 0.5600000023841858
-        },
-        {
-          "id": "https://openalex.org/keywords/petrophysical-properties",
-          "display_name": "petrophysical properties",
-          "score": 0.6880000233650208
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C26546657",
-          "wikidata": "https://www.wikidata.org/wiki/Q1412452",
-          "display_name": "Fractal dimension",
-          "level": 3,
-          "score": 0.8294578790664673
-        },
-        {
-          "id": "https://openalex.org/C6648577",
-          "wikidata": "https://www.wikidata.org/wiki/Q622669",
-          "display_name": "Porosity",
-          "level": 2,
-          "score": 0.8116140365600586
-        },
-        {
-          "id": "https://openalex.org/C40636538",
-          "wikidata": "https://www.wikidata.org/wiki/Q81392",
-          "display_name": "Fractal",
-          "level": 2,
-          "score": 0.6678163409233093
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.6432005763053894
-        },
-        {
-          "id": "https://openalex.org/C46293882",
-          "wikidata": "https://www.wikidata.org/wiki/Q2080707",
-          "display_name": "Petrophysics",
-          "level": 3,
-          "score": 0.6105033159255981
-        },
-        {
-          "id": "https://openalex.org/C199289684",
-          "wikidata": "https://www.wikidata.org/wiki/Q83353",
-          "display_name": "Mineralogy",
-          "level": 1,
-          "score": 0.6069861054420471
-        },
-        {
-          "id": "https://openalex.org/C26771246",
-          "wikidata": "https://www.wikidata.org/wiki/Q321095",
-          "display_name": "Scanning electron microscope",
-          "level": 2,
-          "score": 0.5011394023895264
-        },
-        {
-          "id": "https://openalex.org/C163716698",
-          "wikidata": "https://www.wikidata.org/wiki/Q841267",
-          "display_name": "Tomography",
-          "level": 2,
-          "score": 0.47777092456817627
-        },
-        {
-          "id": "https://openalex.org/C2780659211",
-          "wikidata": "https://www.wikidata.org/wiki/Q181699",
-          "display_name": "Carbonate",
-          "level": 2,
-          "score": 0.4765768051147461
-        },
-        {
-          "id": "https://openalex.org/C136534824",
-          "wikidata": "https://www.wikidata.org/wiki/Q2771020",
-          "display_name": "Lacunarity",
-          "level": 4,
-          "score": 0.45211848616600037
-        },
-        {
-          "id": "https://openalex.org/C112213829",
-          "wikidata": "https://www.wikidata.org/wiki/Q1942237",
-          "display_name": "Core sample",
-          "level": 3,
-          "score": 0.41773998737335205
-        },
-        {
-          "id": "https://openalex.org/C192562407",
-          "wikidata": "https://www.wikidata.org/wiki/Q228736",
-          "display_name": "Materials science",
-          "level": 0,
-          "score": 0.3776455819606781
-        },
-        {
-          "id": "https://openalex.org/C2524010",
-          "wikidata": "https://www.wikidata.org/wiki/Q8087",
-          "display_name": "Geometry",
-          "level": 1,
-          "score": 0.3210815191268921
-        },
-        {
-          "id": "https://openalex.org/C2164484",
-          "wikidata": "https://www.wikidata.org/wiki/Q5170150",
-          "display_name": "Core (optical fiber)",
-          "level": 2,
-          "score": 0.20760148763656616
-        },
-        {
-          "id": "https://openalex.org/C187320778",
-          "wikidata": "https://www.wikidata.org/wiki/Q1349130",
-          "display_name": "Geotechnical engineering",
-          "level": 1,
-          "score": 0.20352643728256226
-        },
-        {
-          "id": "https://openalex.org/C120665830",
-          "wikidata": "https://www.wikidata.org/wiki/Q14620",
-          "display_name": "Optics",
-          "level": 1,
-          "score": 0.15852347016334534
-        },
-        {
-          "id": "https://openalex.org/C33923547",
-          "wikidata": "https://www.wikidata.org/wiki/Q395",
-          "display_name": "Mathematics",
-          "level": 0,
-          "score": 0.13941365480422974
-        },
-        {
-          "id": "https://openalex.org/C159985019",
-          "wikidata": "https://www.wikidata.org/wiki/Q181790",
-          "display_name": "Composite material",
-          "level": 1,
-          "score": 0.11043581366539001
-        },
-        {
-          "id": "https://openalex.org/C121332964",
-          "wikidata": "https://www.wikidata.org/wiki/Q413",
-          "display_name": "Physics",
-          "level": 0,
-          "score": 0.07611879706382751
-        },
-        {
-          "id": "https://openalex.org/C134306372",
-          "wikidata": "https://www.wikidata.org/wiki/Q7754",
-          "display_name": "Mathematical analysis",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C191897082",
-          "wikidata": "https://www.wikidata.org/wiki/Q11467",
-          "display_name": "Metallurgy",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1115/1.4047589",
-          "doi": "https://doi.org/10.1115/1.4047589",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1115/1.4047589",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S17843412",
-            "display_name": "Journal of Energy Resources Technology",
-            "issn_l": "0195-0738",
-            "issn": [
-              "0195-0738",
-              "1528-8994"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-b",
-              "jufo-1",
-              "norway-1",
-              "poland-100",
-              "russia-white-list-2",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310321320",
-            "host_organization_name": "American Society of Mechanical Engineers",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310321320"
-            ],
-            "host_organization_lineage_names": [
-              "American Society of Mechanical Engineers"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Journal of Energy Resources Technology",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320321399",
-          "display_name": "Abu Dhabi National Oil Company",
-          "ror": "https://ror.org/010e8pt90"
-        }
-      ],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 41,
-      "referenced_works": [
-        "https://openalex.org/W1495166527",
-        "https://openalex.org/W1848031541",
-        "https://openalex.org/W1912624005",
-        "https://openalex.org/W1985367258",
-        "https://openalex.org/W1991539028",
-        "https://openalex.org/W1993244566",
-        "https://openalex.org/W1993853487",
-        "https://openalex.org/W2000642171",
-        "https://openalex.org/W2006976621",
-        "https://openalex.org/W2015025790",
-        "https://openalex.org/W2019718326",
-        "https://openalex.org/W2021107886",
-        "https://openalex.org/W2033020023",
-        "https://openalex.org/W2040310312",
-        "https://openalex.org/W2044445515",
-        "https://openalex.org/W2045396540",
-        "https://openalex.org/W2049439938",
-        "https://openalex.org/W2050294846",
-        "https://openalex.org/W2056510083",
-        "https://openalex.org/W2056915518",
-        "https://openalex.org/W2068692244",
-        "https://openalex.org/W2071373230",
-        "https://openalex.org/W2076174436",
-        "https://openalex.org/W2077444120",
-        "https://openalex.org/W2080794937",
-        "https://openalex.org/W2085038711",
-        "https://openalex.org/W2094957216",
-        "https://openalex.org/W2119894005",
-        "https://openalex.org/W2190108466",
-        "https://openalex.org/W2500000134",
-        "https://openalex.org/W2552936383",
-        "https://openalex.org/W2766322708",
-        "https://openalex.org/W2767354513",
-        "https://openalex.org/W2776735662",
-        "https://openalex.org/W2783349576",
-        "https://openalex.org/W2790562400",
-        "https://openalex.org/W2794587617",
-        "https://openalex.org/W2912147005",
-        "https://openalex.org/W2922390815",
-        "https://openalex.org/W2944280515",
-        "https://openalex.org/W4240494000"
-      ],
-      "related_works": [
-        "https://openalex.org/W4298007541",
-        "https://openalex.org/W4206699756",
-        "https://openalex.org/W2804635689",
-        "https://openalex.org/W1206554051",
-        "https://openalex.org/W2190108466",
-        "https://openalex.org/W2107018484",
-        "https://openalex.org/W7005179013",
-        "https://openalex.org/W2982558200",
-        "https://openalex.org/W7150906419",
-        "https://openalex.org/W3033300794"
-      ],
-      "abstract_inverted_index": {
-        "Scaling": [
-          0
-        ],
-        "porosity": [
-          1,
-          21,
-          57,
-          183,
-          188,
-          204,
-          222,
-          235
-        ],
-        "of": [
-          2,
-          8,
-          13,
-          20,
-          30,
-          77,
-          91,
-          128,
-          148,
-          163,
-          203
-        ],
-        "sedimentary": [
-          3
-        ],
-        "rocks": [
-          4
-        ],
-        "from": [
-          5,
-          58,
-          135
-        ],
-        "the": [
-          6,
-          11,
-          40,
-          59,
-          63,
-          88,
-          103,
-          118,
-          122,
-          136,
-          149,
-          157,
-          167,
-          174,
-          187,
-          191,
-          206,
-          216
-        ],
-        "scale": [
-          7,
-          12,
-          61
-        ],
-        "measurement": [
-          9
-        ],
-        "to": [
-          10,
-          24,
-          55,
-          62,
-          73,
-          87,
-          156,
-          233
-        ],
-        "interest": [
-          14
-        ],
-        "is": [
-          15,
-          71
-        ],
-        "still": [
-          16
-        ],
-        "a": [
-          17,
-          78,
-          81,
-          161,
-          200,
-          229
-        ],
-        "challenge.": [
-          18
-        ],
-        "Upscaling": [
-          19
-        ],
-        "can": [
-          22
-        ],
-        "assist": [
-          23
-        ],
-        "accurately": [
-          25
-        ],
-        "predict": [
-          26
-        ],
-        "other": [
-          27
-        ],
-        "petrophysical": [
-          28
-        ],
-        "properties": [
-          29,
-          76
-        ],
-        "rock": [
-          31,
-          75
-        ],
-        "at": [
-          32,
-          190
-        ],
-        "multiple": [
-          33
-        ],
-        "scales.": [
-          34
-        ],
-        "In": [
-          35
-        ],
-        "this": [
-          36,
-          144,
-          153
-        ],
-        "study,": [
-          37
-        ],
-        "we": [
-          38
-        ],
-        "use": [
-          39
-        ],
-        "two-dimensional": [
-          41
-        ],
-        "(2D)": [
-          42
-        ],
-        "scanning": [
-          43
-        ],
-        "electron": [
-          44
-        ],
-        "microscope": [
-          45
-        ],
-        "(SEM)": [
-          46
-        ],
-        "and": [
-          47,
-          80,
-          131,
-          169,
-          227
-        ],
-        "three-dimensional": [
-          48
-        ],
-        "(3D)": [
-          49
-        ],
-        "X-ray": [
-          50
-        ],
-        "micro-computed": [
-          51
-        ],
-        "tomography": [
-          52
-        ],
-        "(micro-CT)": [
-          53
-        ],
-        "image": [
-          54,
-          60,
-          137
-        ],
-        "upscale": [
-          56
-        ],
-        "core": [
-          64,
-          192,
-          241
-        ],
-        "plug": [
-          65,
-          193
-        ],
-        "scale.": [
-          66,
-          194
-        ],
-        "A": [
-          67
-        ],
-        "systematic": [
-          68
-        ],
-        "imaging": [
-          69,
-          211
-        ],
-        "plan": [
-          70
-        ],
-        "deployed": [
-          72
-        ],
-        "capture": [
-          74,
-          215
-        ],
-        "carbonate": [
-          79,
-          104,
-          119,
-          175
-        ],
-        "sandstone": [
-          82,
-          108,
-          123,
-          168,
-          207
-        ],
-        "sample,": [
-          83,
-          208
-        ],
-        "which": [
-          84
-        ],
-        "are": [
-          85,
-          114,
-          139,
-          238
-        ],
-        "sensitive": [
-          86
-        ],
-        "fractal": [
-          89,
-          112,
-          132,
-          221
-        ],
-        "nature": [
-          90
-        ],
-        "these": [
-          92
-        ],
-        "rocks.": [
-          93
-        ],
-        "Image": [
-          94
-        ],
-        "analysis": [
-          95,
-          138
-        ],
-        "records": [
-          96
-        ],
-        "wider": [
-          97
-        ],
-        "pore": [
-          98,
-          129,
-          218
-        ],
-        "spectrum": [
-          99
-        ],
-        "(0.12–50": [
-          100
-        ],
-        "µm)": [
-          101
-        ],
-        "in": [
-          102,
-          107,
-          117,
-          121,
-          143,
-          166,
-          173,
-          205
-        ],
-        "sample": [
-          105,
-          176
-        ],
-        "than": [
-          106,
-          120
-        ],
-        "(0.12–30": [
-          109
-        ],
-        "µm).": [
-          110
-        ],
-        "The": [
-          111,
-          146,
-          195,
-          220
-        ],
-        "dimensions": [
-          113,
-          133
-        ],
-        "also": [
-          115
-        ],
-        "higher": [
-          116
-        ],
-        "sample.": [
-          124
-        ],
-        "Median,": [
-          125
-        ],
-        "volume-weighted": [
-          126
-        ],
-        "average": [
-          127
-        ],
-        "radius,": [
-          130
-        ],
-        "derived": [
-          134
-        ],
-        "used": [
-          140
-        ],
-        "as": [
-          141
-        ],
-        "inputs": [
-          142
-        ],
-        "equation.": [
-          145
-        ],
-        "results": [
-          147,
-          159,
-          226
-        ],
-        "present": [
-          150
-        ],
-        "study": [
-          151
-        ],
-        "using": [
-          152
-        ],
-        "equation": [
-          154,
-          223
-        ],
-        "yielded": [
-          155
-        ],
-        "best": [
-          158
-        ],
-        "on": [
-          160
-        ],
-        "resolution": [
-          162,
-          172
-        ],
-        "2.5": [
-          164
-        ],
-        "µm/voxel": [
-          165,
-          171
-        ],
-        "2.01": [
-          170
-        ],
-        "for": [
-          177
-        ],
-        "3D": [
-          178
-        ],
-        "micro-CT": [
-          179,
-          210
-        ],
-        "images,": [
-          180
-        ],
-        "where": [
-          181,
-          209
-        ],
-        "fractal-scaling": [
-          182
-        ],
-        "matches": [
-          184
-        ],
-        "well": [
-          185
-        ],
-        "with": [
-          186
-        ],
-        "measured": [
-          189
-        ],
-        "2D": [
-          196
-        ],
-        "SEM": [
-          197
-        ],
-        "images": [
-          198
-        ],
-        "provided": [
-          199
-        ],
-        "good": [
-          201
-        ],
-        "estimation": [
-          202
-        ],
-        "techniques": [
-          212
-        ],
-        "could": [
-          213
-        ],
-        "not": [
-          214
-        ],
-        "full": [
-          217
-        ],
-        "spectrum.": [
-          219
-        ],
-        "showed": [
-          224
-        ],
-        "promising": [
-          225
-        ],
-        "offers": [
-          228
-        ],
-        "potential": [
-          230
-        ],
-        "alternative": [
-          231
-        ],
-        "way": [
-          232
-        ],
-        "estimate": [
-          234
-        ],
-        "when": [
-          236
-        ],
-        "there": [
-          237
-        ],
-        "no": [
-          239
-        ],
-        "routine": [
-          240
-        ],
-        "measurements": [
-          242
-        ],
-        "available.": [
-          243
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3037512035",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 7
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 3
-        }
-      ],
-      "updated_date": "2026-11-29T10:15:13.290424",
-      "created_date": "2020-07-02T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W4393031684",
       "doi": "https://doi.org/10.1130/g51990.1",
       "title": "Disconformity-controlled hydrothermal dolomitization and cementation during basin evolution: Upper Triassic carbonates, UAE",
@@ -19354,6 +17992,1368 @@
       "created_date": "2024-03-22T00:00:00"
     },
     {
+      "id": "https://openalex.org/W3037512035",
+      "doi": "https://doi.org/10.1115/1.4047589",
+      "title": "Upscaling Reservoir Rock Porosity by Fractal Dimension Using Three-Dimensional Micro-Computed Tomography and Two-Dimensional Scanning Electron Microscope Images",
+      "display_name": "Upscaling Reservoir Rock Porosity by Fractal Dimension Using Three-Dimensional Micro-Computed Tomography and Two-Dimensional Scanning Electron Microscope Images",
+      "alternate_titles": [],
+      "publication_year": 2020,
+      "publication_date": "2020-07-28",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W3037512035",
+        "doi": "https://doi.org/10.1115/1.4047589",
+        "mag": "3037512035"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1115/1.4047589",
+        "doi": "https://doi.org/10.1115/1.4047589",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1115/1.4047589",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S17843412",
+          "display_name": "Journal of Energy Resources Technology",
+          "issn_l": "0195-0738",
+          "issn": [
+            "0195-0738",
+            "1528-8994"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310321320",
+          "host_organization_name": "American Society of Mechanical Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310321320"
+          ],
+          "host_organization_lineage_names": [
+            "American Society of Mechanical Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Energy Resources Technology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W3037512035"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5054302045",
+            "display_name": "Muhammad Jawad Munawar",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3403-7728",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3403-7728"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I172780181",
+              "display_name": "University of the Punjab",
+              "ror": "https://ror.org/011maz450",
+              "country_code": "PK",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I172780181"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I176601375",
+              "display_name": "Khalifa University of Science and Technology",
+              "ror": "https://ror.org/05hffr360",
+              "country_code": "AE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I176601375"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210162190",
+              "display_name": "China University of Petroleum, East China",
+              "ror": "https://ror.org/05gbn2817",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210162190"
+              ]
+            }
+          ],
+          "countries": [
+            "AE",
+            "CN",
+            "PK"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Muhammad Jawad Munawar",
+          "raw_affiliation_strings": [
+            "Department of Earth Sciences, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE",
+            "Institute of Geology, University of the Punjab, Lahore 54590, Pakistan;",
+            "School of Geosciences, China University of Petroleum, Qingdao 266580, China;"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Earth Sciences, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE",
+              "institution_ids": [
+                "https://openalex.org/I176601375"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institute of Geology, University of the Punjab, Lahore 54590, Pakistan;",
+              "institution_ids": [
+                "https://openalex.org/I172780181"
+              ]
+            },
+            {
+              "raw_affiliation_string": "School of Geosciences, China University of Petroleum, Qingdao 266580, China;",
+              "institution_ids": [
+                "https://openalex.org/I4210162190"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5050715529",
+            "display_name": "Sandra Vega",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5308-1137",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5308-1137"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I176601375",
+              "display_name": "Khalifa University of Science and Technology",
+              "ror": "https://ror.org/05hffr360",
+              "country_code": "AE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I176601375"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I8961855",
+              "display_name": "Universidad Nacional Autónoma de México",
+              "ror": "https://ror.org/01tmp8f25",
+              "country_code": "MX",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I8961855"
+              ]
+            }
+          ],
+          "countries": [
+            "AE",
+            "MX"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sandra Vega",
+          "raw_affiliation_strings": [
+            "Centro de Geociencias, Campus Juriquilla, UNAM, Boulevard Juriquilla 3001, Queretaro, Qro 76230, Mexico;",
+            "Department of Earth Sciences, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centro de Geociencias, Campus Juriquilla, UNAM, Boulevard Juriquilla 3001, Queretaro, Qro 76230, Mexico;",
+              "institution_ids": [
+                "https://openalex.org/I8961855"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Earth Sciences, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE",
+              "institution_ids": [
+                "https://openalex.org/I176601375"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5030308886",
+            "display_name": "Chengyan Lin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2848-9755",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2848-9755",
+              "https://orcid.org/0000-0002-5291-802X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210162190",
+              "display_name": "China University of Petroleum, East China",
+              "ror": "https://ror.org/05gbn2817",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210162190"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Chengyan Lin",
+          "raw_affiliation_strings": [
+            "School of Geosciences, China University of Petroleum, Qingdao 266580, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Geosciences, China University of Petroleum, Qingdao 266580, China",
+              "institution_ids": [
+                "https://openalex.org/I4210162190"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5018306569",
+            "display_name": "Mohammad Alsuwaidi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2477-0654",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2477-0654"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I176601375",
+              "display_name": "Khalifa University of Science and Technology",
+              "ror": "https://ror.org/05hffr360",
+              "country_code": "AE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I176601375"
+              ]
+            }
+          ],
+          "countries": [
+            "AE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mohammad Alsuwaidi",
+          "raw_affiliation_strings": [
+            "Department of Earth Sciences, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Earth Sciences, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE",
+              "institution_ids": [
+                "https://openalex.org/I176601375"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101523737",
+            "display_name": "Naveed Ahsan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9468-126X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9468-126X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I172780181",
+              "display_name": "University of the Punjab",
+              "ror": "https://ror.org/011maz450",
+              "country_code": "PK",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I172780181"
+              ]
+            }
+          ],
+          "countries": [
+            "PK"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Naveed Ahsan",
+          "raw_affiliation_strings": [
+            "Institute of Geology, University of the Punjab, Lahore 54590, Pakistan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute of Geology, University of the Punjab, Lahore 54590, Pakistan",
+              "institution_ids": [
+                "https://openalex.org/I172780181"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5085353990",
+            "display_name": "Ritesh Ramesh Bhakta",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I176601375",
+              "display_name": "Khalifa University of Science and Technology",
+              "ror": "https://ror.org/05hffr360",
+              "country_code": "AE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I176601375"
+              ]
+            }
+          ],
+          "countries": [
+            "AE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ritesh Ramesh Bhakta",
+          "raw_affiliation_strings": [
+            "Petroleum Institute, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Petroleum Institute, Khalifa University, P.O. Box 127788, Abu Dhabi, UAE",
+              "institution_ids": [
+                "https://openalex.org/I176601375"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 4,
+      "institutions_distinct_count": 4,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 1.2867,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 29,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.7360923,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 90,
+        "max": 91
+      },
+      "biblio": {
+        "volume": "143",
+        "issue": "1",
+        "first_page": "013003",
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10491",
+        "display_name": "Enhanced Oil Recovery Techniques",
+        "score": 0.524399995803833,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2103",
+          "display_name": "Fuel Technology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10491",
+          "display_name": "Enhanced Oil Recovery Techniques",
+          "score": 0.524399995803833,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2103",
+            "display_name": "Fuel Technology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/21",
+            "display_name": "Energy"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.4609000086784363,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10271",
+          "display_name": "Seismic Imaging and Inversion Techniques",
+          "score": 0.0017000000225380063,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/fractal-dimension",
+          "display_name": "fractal dimension",
+          "score": 0.9819999933242798
+        },
+        {
+          "id": "https://openalex.org/keywords/carbonate-rocks",
+          "display_name": "carbonate rocks",
+          "score": 0.503000020980835
+        },
+        {
+          "id": "https://openalex.org/keywords/sandstone",
+          "display_name": "sandstone",
+          "score": 0.996999979019165
+        },
+        {
+          "id": "https://openalex.org/keywords/pore-size-distribution",
+          "display_name": "pore size distribution",
+          "score": 0.7760000228881836
+        },
+        {
+          "id": "https://openalex.org/keywords/pore-radius",
+          "display_name": "pore radius",
+          "score": 0.5220000147819519
+        },
+        {
+          "id": "https://openalex.org/keywords/micro-computed-tomography",
+          "display_name": "micro-computed tomography",
+          "score": 0.5899999737739563
+        },
+        {
+          "id": "https://openalex.org/keywords/scanning-electron-microscopy",
+          "display_name": "scanning electron microscopy",
+          "score": 0.6629999876022339
+        },
+        {
+          "id": "https://openalex.org/keywords/reservoir-rock-characterization",
+          "display_name": "reservoir rock characterization",
+          "score": 0.5600000023841858
+        },
+        {
+          "id": "https://openalex.org/keywords/petrophysical-properties",
+          "display_name": "petrophysical properties",
+          "score": 0.6880000233650208
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C26546657",
+          "wikidata": "https://www.wikidata.org/wiki/Q1412452",
+          "display_name": "Fractal dimension",
+          "level": 3,
+          "score": 0.8294578790664673
+        },
+        {
+          "id": "https://openalex.org/C6648577",
+          "wikidata": "https://www.wikidata.org/wiki/Q622669",
+          "display_name": "Porosity",
+          "level": 2,
+          "score": 0.8116140365600586
+        },
+        {
+          "id": "https://openalex.org/C40636538",
+          "wikidata": "https://www.wikidata.org/wiki/Q81392",
+          "display_name": "Fractal",
+          "level": 2,
+          "score": 0.6678163409233093
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.6432005763053894
+        },
+        {
+          "id": "https://openalex.org/C46293882",
+          "wikidata": "https://www.wikidata.org/wiki/Q2080707",
+          "display_name": "Petrophysics",
+          "level": 3,
+          "score": 0.6105033159255981
+        },
+        {
+          "id": "https://openalex.org/C199289684",
+          "wikidata": "https://www.wikidata.org/wiki/Q83353",
+          "display_name": "Mineralogy",
+          "level": 1,
+          "score": 0.6069861054420471
+        },
+        {
+          "id": "https://openalex.org/C26771246",
+          "wikidata": "https://www.wikidata.org/wiki/Q321095",
+          "display_name": "Scanning electron microscope",
+          "level": 2,
+          "score": 0.5011394023895264
+        },
+        {
+          "id": "https://openalex.org/C163716698",
+          "wikidata": "https://www.wikidata.org/wiki/Q841267",
+          "display_name": "Tomography",
+          "level": 2,
+          "score": 0.47777092456817627
+        },
+        {
+          "id": "https://openalex.org/C2780659211",
+          "wikidata": "https://www.wikidata.org/wiki/Q181699",
+          "display_name": "Carbonate",
+          "level": 2,
+          "score": 0.4765768051147461
+        },
+        {
+          "id": "https://openalex.org/C136534824",
+          "wikidata": "https://www.wikidata.org/wiki/Q2771020",
+          "display_name": "Lacunarity",
+          "level": 4,
+          "score": 0.45211848616600037
+        },
+        {
+          "id": "https://openalex.org/C112213829",
+          "wikidata": "https://www.wikidata.org/wiki/Q1942237",
+          "display_name": "Core sample",
+          "level": 3,
+          "score": 0.41773998737335205
+        },
+        {
+          "id": "https://openalex.org/C192562407",
+          "wikidata": "https://www.wikidata.org/wiki/Q228736",
+          "display_name": "Materials science",
+          "level": 0,
+          "score": 0.3776455819606781
+        },
+        {
+          "id": "https://openalex.org/C2524010",
+          "wikidata": "https://www.wikidata.org/wiki/Q8087",
+          "display_name": "Geometry",
+          "level": 1,
+          "score": 0.3210815191268921
+        },
+        {
+          "id": "https://openalex.org/C2164484",
+          "wikidata": "https://www.wikidata.org/wiki/Q5170150",
+          "display_name": "Core (optical fiber)",
+          "level": 2,
+          "score": 0.20760148763656616
+        },
+        {
+          "id": "https://openalex.org/C187320778",
+          "wikidata": "https://www.wikidata.org/wiki/Q1349130",
+          "display_name": "Geotechnical engineering",
+          "level": 1,
+          "score": 0.20352643728256226
+        },
+        {
+          "id": "https://openalex.org/C120665830",
+          "wikidata": "https://www.wikidata.org/wiki/Q14620",
+          "display_name": "Optics",
+          "level": 1,
+          "score": 0.15852347016334534
+        },
+        {
+          "id": "https://openalex.org/C33923547",
+          "wikidata": "https://www.wikidata.org/wiki/Q395",
+          "display_name": "Mathematics",
+          "level": 0,
+          "score": 0.13941365480422974
+        },
+        {
+          "id": "https://openalex.org/C159985019",
+          "wikidata": "https://www.wikidata.org/wiki/Q181790",
+          "display_name": "Composite material",
+          "level": 1,
+          "score": 0.11043581366539001
+        },
+        {
+          "id": "https://openalex.org/C121332964",
+          "wikidata": "https://www.wikidata.org/wiki/Q413",
+          "display_name": "Physics",
+          "level": 0,
+          "score": 0.07611879706382751
+        },
+        {
+          "id": "https://openalex.org/C134306372",
+          "wikidata": "https://www.wikidata.org/wiki/Q7754",
+          "display_name": "Mathematical analysis",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C191897082",
+          "wikidata": "https://www.wikidata.org/wiki/Q11467",
+          "display_name": "Metallurgy",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1115/1.4047589",
+          "doi": "https://doi.org/10.1115/1.4047589",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1115/1.4047589",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S17843412",
+            "display_name": "Journal of Energy Resources Technology",
+            "issn_l": "0195-0738",
+            "issn": [
+              "0195-0738",
+              "1528-8994"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-b",
+              "jufo-1",
+              "norway-1",
+              "poland-100",
+              "russia-white-list-2",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310321320",
+            "host_organization_name": "American Society of Mechanical Engineers",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310321320"
+            ],
+            "host_organization_lineage_names": [
+              "American Society of Mechanical Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of Energy Resources Technology",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320321399",
+          "display_name": "Abu Dhabi National Oil Company",
+          "ror": "https://ror.org/010e8pt90"
+        }
+      ],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 41,
+      "referenced_works": [
+        "https://openalex.org/W1495166527",
+        "https://openalex.org/W1848031541",
+        "https://openalex.org/W1912624005",
+        "https://openalex.org/W1985367258",
+        "https://openalex.org/W1991539028",
+        "https://openalex.org/W1993244566",
+        "https://openalex.org/W1993853487",
+        "https://openalex.org/W2000642171",
+        "https://openalex.org/W2006976621",
+        "https://openalex.org/W2015025790",
+        "https://openalex.org/W2019718326",
+        "https://openalex.org/W2021107886",
+        "https://openalex.org/W2033020023",
+        "https://openalex.org/W2040310312",
+        "https://openalex.org/W2044445515",
+        "https://openalex.org/W2045396540",
+        "https://openalex.org/W2049439938",
+        "https://openalex.org/W2050294846",
+        "https://openalex.org/W2056510083",
+        "https://openalex.org/W2056915518",
+        "https://openalex.org/W2068692244",
+        "https://openalex.org/W2071373230",
+        "https://openalex.org/W2076174436",
+        "https://openalex.org/W2077444120",
+        "https://openalex.org/W2080794937",
+        "https://openalex.org/W2085038711",
+        "https://openalex.org/W2094957216",
+        "https://openalex.org/W2119894005",
+        "https://openalex.org/W2190108466",
+        "https://openalex.org/W2500000134",
+        "https://openalex.org/W2552936383",
+        "https://openalex.org/W2766322708",
+        "https://openalex.org/W2767354513",
+        "https://openalex.org/W2776735662",
+        "https://openalex.org/W2783349576",
+        "https://openalex.org/W2790562400",
+        "https://openalex.org/W2794587617",
+        "https://openalex.org/W2912147005",
+        "https://openalex.org/W2922390815",
+        "https://openalex.org/W2944280515",
+        "https://openalex.org/W4240494000"
+      ],
+      "related_works": [
+        "https://openalex.org/W4298007541",
+        "https://openalex.org/W4206699756",
+        "https://openalex.org/W2804635689",
+        "https://openalex.org/W1206554051",
+        "https://openalex.org/W2190108466",
+        "https://openalex.org/W2107018484",
+        "https://openalex.org/W7005179013",
+        "https://openalex.org/W2982558200",
+        "https://openalex.org/W7150906419",
+        "https://openalex.org/W3033300794"
+      ],
+      "abstract_inverted_index": {
+        "Scaling": [
+          0
+        ],
+        "porosity": [
+          1,
+          21,
+          57,
+          183,
+          188,
+          204,
+          222,
+          235
+        ],
+        "of": [
+          2,
+          8,
+          13,
+          20,
+          30,
+          77,
+          91,
+          128,
+          148,
+          163,
+          203
+        ],
+        "sedimentary": [
+          3
+        ],
+        "rocks": [
+          4
+        ],
+        "from": [
+          5,
+          58,
+          135
+        ],
+        "the": [
+          6,
+          11,
+          40,
+          59,
+          63,
+          88,
+          103,
+          118,
+          122,
+          136,
+          149,
+          157,
+          167,
+          174,
+          187,
+          191,
+          206,
+          216
+        ],
+        "scale": [
+          7,
+          12,
+          61
+        ],
+        "measurement": [
+          9
+        ],
+        "to": [
+          10,
+          24,
+          55,
+          62,
+          73,
+          87,
+          156,
+          233
+        ],
+        "interest": [
+          14
+        ],
+        "is": [
+          15,
+          71
+        ],
+        "still": [
+          16
+        ],
+        "a": [
+          17,
+          78,
+          81,
+          161,
+          200,
+          229
+        ],
+        "challenge.": [
+          18
+        ],
+        "Upscaling": [
+          19
+        ],
+        "can": [
+          22
+        ],
+        "assist": [
+          23
+        ],
+        "accurately": [
+          25
+        ],
+        "predict": [
+          26
+        ],
+        "other": [
+          27
+        ],
+        "petrophysical": [
+          28
+        ],
+        "properties": [
+          29,
+          76
+        ],
+        "rock": [
+          31,
+          75
+        ],
+        "at": [
+          32,
+          190
+        ],
+        "multiple": [
+          33
+        ],
+        "scales.": [
+          34
+        ],
+        "In": [
+          35
+        ],
+        "this": [
+          36,
+          144,
+          153
+        ],
+        "study,": [
+          37
+        ],
+        "we": [
+          38
+        ],
+        "use": [
+          39
+        ],
+        "two-dimensional": [
+          41
+        ],
+        "(2D)": [
+          42
+        ],
+        "scanning": [
+          43
+        ],
+        "electron": [
+          44
+        ],
+        "microscope": [
+          45
+        ],
+        "(SEM)": [
+          46
+        ],
+        "and": [
+          47,
+          80,
+          131,
+          169,
+          227
+        ],
+        "three-dimensional": [
+          48
+        ],
+        "(3D)": [
+          49
+        ],
+        "X-ray": [
+          50
+        ],
+        "micro-computed": [
+          51
+        ],
+        "tomography": [
+          52
+        ],
+        "(micro-CT)": [
+          53
+        ],
+        "image": [
+          54,
+          60,
+          137
+        ],
+        "upscale": [
+          56
+        ],
+        "core": [
+          64,
+          192,
+          241
+        ],
+        "plug": [
+          65,
+          193
+        ],
+        "scale.": [
+          66,
+          194
+        ],
+        "A": [
+          67
+        ],
+        "systematic": [
+          68
+        ],
+        "imaging": [
+          69,
+          211
+        ],
+        "plan": [
+          70
+        ],
+        "deployed": [
+          72
+        ],
+        "capture": [
+          74,
+          215
+        ],
+        "carbonate": [
+          79,
+          104,
+          119,
+          175
+        ],
+        "sandstone": [
+          82,
+          108,
+          123,
+          168,
+          207
+        ],
+        "sample,": [
+          83,
+          208
+        ],
+        "which": [
+          84
+        ],
+        "are": [
+          85,
+          114,
+          139,
+          238
+        ],
+        "sensitive": [
+          86
+        ],
+        "fractal": [
+          89,
+          112,
+          132,
+          221
+        ],
+        "nature": [
+          90
+        ],
+        "these": [
+          92
+        ],
+        "rocks.": [
+          93
+        ],
+        "Image": [
+          94
+        ],
+        "analysis": [
+          95,
+          138
+        ],
+        "records": [
+          96
+        ],
+        "wider": [
+          97
+        ],
+        "pore": [
+          98,
+          129,
+          218
+        ],
+        "spectrum": [
+          99
+        ],
+        "(0.12–50": [
+          100
+        ],
+        "µm)": [
+          101
+        ],
+        "in": [
+          102,
+          107,
+          117,
+          121,
+          143,
+          166,
+          173,
+          205
+        ],
+        "sample": [
+          105,
+          176
+        ],
+        "than": [
+          106,
+          120
+        ],
+        "(0.12–30": [
+          109
+        ],
+        "µm).": [
+          110
+        ],
+        "The": [
+          111,
+          146,
+          195,
+          220
+        ],
+        "dimensions": [
+          113,
+          133
+        ],
+        "also": [
+          115
+        ],
+        "higher": [
+          116
+        ],
+        "sample.": [
+          124
+        ],
+        "Median,": [
+          125
+        ],
+        "volume-weighted": [
+          126
+        ],
+        "average": [
+          127
+        ],
+        "radius,": [
+          130
+        ],
+        "derived": [
+          134
+        ],
+        "used": [
+          140
+        ],
+        "as": [
+          141
+        ],
+        "inputs": [
+          142
+        ],
+        "equation.": [
+          145
+        ],
+        "results": [
+          147,
+          159,
+          226
+        ],
+        "present": [
+          150
+        ],
+        "study": [
+          151
+        ],
+        "using": [
+          152
+        ],
+        "equation": [
+          154,
+          223
+        ],
+        "yielded": [
+          155
+        ],
+        "best": [
+          158
+        ],
+        "on": [
+          160
+        ],
+        "resolution": [
+          162,
+          172
+        ],
+        "2.5": [
+          164
+        ],
+        "µm/voxel": [
+          165,
+          171
+        ],
+        "2.01": [
+          170
+        ],
+        "for": [
+          177
+        ],
+        "3D": [
+          178
+        ],
+        "micro-CT": [
+          179,
+          210
+        ],
+        "images,": [
+          180
+        ],
+        "where": [
+          181,
+          209
+        ],
+        "fractal-scaling": [
+          182
+        ],
+        "matches": [
+          184
+        ],
+        "well": [
+          185
+        ],
+        "with": [
+          186
+        ],
+        "measured": [
+          189
+        ],
+        "2D": [
+          196
+        ],
+        "SEM": [
+          197
+        ],
+        "images": [
+          198
+        ],
+        "provided": [
+          199
+        ],
+        "good": [
+          201
+        ],
+        "estimation": [
+          202
+        ],
+        "techniques": [
+          212
+        ],
+        "could": [
+          213
+        ],
+        "not": [
+          214
+        ],
+        "full": [
+          217
+        ],
+        "spectrum.": [
+          219
+        ],
+        "showed": [
+          224
+        ],
+        "promising": [
+          225
+        ],
+        "offers": [
+          228
+        ],
+        "potential": [
+          230
+        ],
+        "alternative": [
+          231
+        ],
+        "way": [
+          232
+        ],
+        "estimate": [
+          234
+        ],
+        "when": [
+          236
+        ],
+        "there": [
+          237
+        ],
+        "no": [
+          239
+        ],
+        "routine": [
+          240
+        ],
+        "measurements": [
+          242
+        ],
+        "available.": [
+          243
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3037512035",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 3
+        }
+      ],
+      "updated_date": "2026-12-08T11:01:30.141942",
+      "created_date": "2020-07-02T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W2942122954",
       "doi": "https://doi.org/10.1016/j.marpetgeo.2019.04.023",
       "title": "Limited thermochemical sulfate reduction in hot, anhydritic, sour gas carbonate reservoirs: The Upper Jurassic Arab Formation, United Arab Emirates",
@@ -19843,13 +19843,13 @@
         "value_usd": 3100
       },
       "apc_paid": null,
-      "fwci": 1.6819,
+      "fwci": 1.5151,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 29,
+      "cited_by_count": 28,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80741127,
+        "value": 0.78637798,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20295,14 +20295,14 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         },
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -20413,7 +20413,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 4
+          "cited_by_count": 3
         },
         {
           "year": 2021,
@@ -20424,7 +20424,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2019-05-03T00:00:00"
     },
     {
@@ -21997,9 +21997,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.821399986743927,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.821399986743927
         }
       ],
       "study_designs": [],
@@ -23032,13 +23032,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 2.1214,
+      "fwci": 2.0946,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84173311,
+        "value": 0.83927229,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -24137,9 +24137,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -28358,9 +28358,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.46149998903274536,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.46149998903274536
         }
       ],
       "study_designs": [],
@@ -30474,9 +30474,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.46149998903274536,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.46149998903274536
         }
       ],
       "study_designs": [],
@@ -31370,13 +31370,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 1.3841,
+      "fwci": 1.3667,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.76920968,
+        "value": 0.76625998,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32455,14 +32455,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.9853000044822693
         },
         {
-          "score": 0.46149998903274536,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.46149998903274536
         }
       ],
       "study_designs": [],
@@ -36599,9 +36599,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.4399999976158142,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
@@ -37589,14 +37589,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 1
         },
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -40540,17 +40540,6 @@
               "lineage": [
                 "https://openalex.org/I167576493"
               ]
-            },
-            {
-              "id": "https://openalex.org/I62856769",
-              "display_name": "Saudi Aramco (United States)",
-              "ror": "https://ror.org/035n7q728",
-              "country_code": "US",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841",
-                "https://openalex.org/I62856769"
-              ]
             }
           ],
           "countries": [
@@ -40567,8 +40556,7 @@
             {
               "raw_affiliation_string": "Colorado School of Mines, Golden, Colorado 80401 USA; Present address Aramco Research Center, Houston, Texas 77084 USA",
               "institution_ids": [
-                "https://openalex.org/I167576493",
-                "https://openalex.org/I62856769"
+                "https://openalex.org/I167576493"
               ]
             }
           ]
@@ -40754,18 +40742,18 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 3,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7504,
+      "fwci": 0.758,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66153846,
+        "value": 0.66412214,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -41899,7 +41887,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -42598,9 +42586,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -49826,9 +49814,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -52497,21 +52485,8 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I67311998",
-              "display_name": "European Organization for Nuclear Research",
-              "ror": "https://ror.org/01ggx4157",
-              "country_code": "CH",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I67311998"
-              ]
-            }
-          ],
-          "countries": [
-            "CH"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Sadoon Morad",
@@ -52522,16 +52497,14 @@
           "affiliations": [
             {
               "raw_affiliation_string": "AdTerra Group, Chemin des Vergers, 41208, Geneva, Switzerland",
-              "institution_ids": [
-                "https://openalex.org/I67311998"
-              ]
+              "institution_ids": []
             }
           ]
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 5,
-      "institutions_distinct_count": 7,
+      "countries_distinct_count": 4,
+      "institutions_distinct_count": 6,
       "corresponding_author_ids": [
         "https://openalex.org/A5061877618"
       ],
@@ -53171,7 +53144,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414398479",
       "counts_by_year": [],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -53588,9 +53561,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],

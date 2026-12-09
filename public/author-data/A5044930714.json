@@ -125,7 +125,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000228,
+        "value": 0.0000249,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -142,7 +142,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000198,
+        "value": 0.0000203,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -157,9 +157,26 @@
         }
       },
       {
+        "id": "https://openalex.org/T11354",
+        "display_name": "Evolution and Paleontology Studies",
+        "value": 0.0000186,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      {
         "id": "https://openalex.org/T10421",
         "display_name": "Pleistocene-Era Hominins and Archaeology",
-        "value": 0.0000175,
+        "value": 0.0000179,
         "subfield": {
           "id": "https://openalex.org/subfields/3314",
           "display_name": "Anthropology"
@@ -174,26 +191,9 @@
         }
       },
       {
-        "id": "https://openalex.org/T12383",
-        "display_name": "Aeolian processes and effects",
-        "value": 0.0000175,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000173,
+        "value": 0.0000177,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -351,7 +351,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5044930714",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5044930714",
-    "updated_date": "2026-12-06T13:59:19",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -699,16 +699,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I124357947",
-              "display_name": "University of London",
-              "ror": "https://ror.org/04cw6st05",
-              "country_code": "GB",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I124357947"
-              ]
-            },
-            {
               "id": "https://openalex.org/I184558857",
               "display_name": "Royal Holloway University of London",
               "ror": "https://ror.org/04g2vpn86",
@@ -746,7 +736,6 @@
             {
               "raw_affiliation_string": "Department of Geography, Royal Holloway, University of London, London, UK",
               "institution_ids": [
-                "https://openalex.org/I124357947",
                 "https://openalex.org/I184558857"
               ]
             },
@@ -771,16 +760,6 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [
-            {
-              "id": "https://openalex.org/I124357947",
-              "display_name": "University of London",
-              "ror": "https://ror.org/04cw6st05",
-              "country_code": "GB",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I124357947"
-              ]
-            },
             {
               "id": "https://openalex.org/I184558857",
               "display_name": "Royal Holloway University of London",
@@ -807,7 +786,6 @@
             {
               "raw_affiliation_string": "Department of Geography, Royal Holloway, University of London, London, UK",
               "institution_ids": [
-                "https://openalex.org/I124357947",
                 "https://openalex.org/I184558857"
               ]
             }
@@ -826,16 +804,6 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [
-            {
-              "id": "https://openalex.org/I124357947",
-              "display_name": "University of London",
-              "ror": "https://ror.org/04cw6st05",
-              "country_code": "GB",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I124357947"
-              ]
-            },
             {
               "id": "https://openalex.org/I184558857",
               "display_name": "Royal Holloway University of London",
@@ -862,7 +830,6 @@
             {
               "raw_affiliation_string": "Department of Geography, Royal Holloway, University of London, London, UK",
               "institution_ids": [
-                "https://openalex.org/I124357947",
                 "https://openalex.org/I184558857"
               ]
             }
@@ -1942,7 +1909,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 9,
-      "institutions_distinct_count": 23,
+      "institutions_distinct_count": 22,
       "corresponding_author_ids": [
         "https://openalex.org/A5037966215",
         "https://openalex.org/A5087955542"
@@ -1959,13 +1926,13 @@
         "value_usd": 12690
       },
       "apc_paid": null,
-      "fwci": 56.0569,
+      "fwci": 56.7882,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 212,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99912917,
+        "value": 0.99912795,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -3223,7 +3190,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2018-04-24T00:00:00"
     },
     {
@@ -4943,1168 +4910,6 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
-      "id": "https://openalex.org/W7133207698",
-      "doi": "https://doi.org/10.47894/mpal.72.2.04",
-      "title": "Eocene (Priabonian) agglutinated foraminiferal morphogroups from the Rashrashiyah Formation of Saudi Arabia: taxonomy and paleoenvironmental implications",
-      "display_name": "Eocene (Priabonian) agglutinated foraminiferal morphogroups from the Rashrashiyah Formation of Saudi Arabia: taxonomy and paleoenvironmental implications",
-      "alternate_titles": [],
-      "publication_year": 2026,
-      "publication_date": "2026-03-01",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W7133207698",
-        "doi": "https://doi.org/10.47894/mpal.72.2.04"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.47894/mpal.72.2.04",
-        "doi": "https://doi.org/10.47894/mpal.72.2.04",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.47894/mpal.72.2.04",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S173197029",
-          "display_name": "Micropaleontology",
-          "issn_l": "0026-2803",
-          "issn": [
-            "0026-2803",
-            "1937-2795"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-b",
-            "jufo-1",
-            "norway-1",
-            "poland-40",
-            "russia-white-list-2"
-          ],
-          "host_organization": "https://openalex.org/P4360969446",
-          "host_organization_name": "Micropaleontology Press",
-          "host_organization_lineage": [
-            "https://openalex.org/P4360969446"
-          ],
-          "host_organization_lineage_names": [
-            "Micropaleontology Press"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Micropaleontology",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W7133207698"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5076656571",
-            "display_name": "Asmaa Korin",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-9618-3849",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-9618-3849"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Asmaa Korin",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5122163086",
-            "display_name": "Abduljamiu O. Amao",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abduljamiu O. Amao",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5060256566",
-            "display_name": "Sherif Allam",
-            "type": null,
-            "orcid": "https://orcid.org/0009-0004-4049-9237",
-            "observed_orcids": [
-              "https://orcid.org/0009-0004-4049-9237"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Sherif Allam",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5067546940",
-            "display_name": "Sinatrya Diko Prayudi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4009-2232",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4009-2232"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Sinatrya D. Prayudi",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5120157906",
-            "display_name": "Mohammed I. Alnajjar",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mohammed I. Alnajjar",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5061515777",
-            "display_name": "Ahmed A. Bahameem",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Ahmed A. Bahameem",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5044930714",
-            "display_name": "Abdullah M. Memesh",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-8551-3240",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-8551-3240"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdulla M. Memesh",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5067218163",
-            "display_name": "Iyad S. Zalmout",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-1874-801X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-1874-801X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Iyad S. Zalmout",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5035815399",
-            "display_name": "Michael A. Kaminski",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-7344-5874",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-7344-5874"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Michael A. Kaminski",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 2.0026,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 1,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.73653566,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 90,
-        "max": 95
-      },
-      "biblio": {
-        "volume": "72",
-        "issue": "2",
-        "first_page": "165",
-        "last_page": "186"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10109",
-        "display_name": "Paleontology and Stratigraphy of Fossils",
-        "score": 0.9970999956130981,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1911",
-          "display_name": "Paleontology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.9970999956130981,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11354",
-          "display_name": "Evolution and Paleontology Studies",
-          "score": 0.0008999999845400453,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T14047",
-          "display_name": "Marine and environmental studies",
-          "score": 0.000699999975040555,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1910",
-            "display_name": "Oceanography"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/priabonian",
-          "display_name": "Late Eocene",
-          "score": 0.9449999928474426
-        },
-        {
-          "id": "https://openalex.org/keywords/eocene",
-          "display_name": "Eocene",
-          "score": 0.8199999928474426
-        },
-        {
-          "id": "https://openalex.org/keywords/morphogroups",
-          "display_name": "morphogroups",
-          "score": 0.8370000123977661
-        },
-        {
-          "id": "https://openalex.org/keywords/haplophragmoides",
-          "display_name": "Haplophragmoides",
-          "score": 0.8090000152587891
-        },
-        {
-          "id": "https://openalex.org/keywords/oxygen-minimum-zone",
-          "display_name": "oxygen minimum zone",
-          "score": 0.9739999771118164
-        },
-        {
-          "id": "https://openalex.org/keywords/paleoecology",
-          "display_name": "paleoecology",
-          "score": 0.7409999966621399
-        },
-        {
-          "id": "https://openalex.org/keywords/tethys-ocean",
-          "display_name": "Tethys",
-          "score": 0.5929999947547913
-        },
-        {
-          "id": "https://openalex.org/keywords/arabian-plate",
-          "display_name": "Arabian Plate",
-          "score": 0.8519999980926514
-        },
-        {
-          "id": "https://openalex.org/keywords/new-records",
-          "display_name": "new records",
-          "score": 0.5960000157356262
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C2780368712",
-          "wikidata": "https://www.wikidata.org/wiki/Q107027",
-          "display_name": "Foraminifera",
-          "level": 3,
-          "score": 0.8330000042915344
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.7702999711036682
-        },
-        {
-          "id": "https://openalex.org/C83042747",
-          "wikidata": "https://www.wikidata.org/wiki/Q686881",
-          "display_name": "Benthic zone",
-          "level": 2,
-          "score": 0.7340999841690063
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.6886000037193298
-        },
-        {
-          "id": "https://openalex.org/C125471540",
-          "wikidata": "https://www.wikidata.org/wiki/Q104021",
-          "display_name": "Fauna",
-          "level": 2,
-          "score": 0.6789000034332275
-        },
-        {
-          "id": "https://openalex.org/C177882397",
-          "wikidata": "https://www.wikidata.org/wiki/Q1337995",
-          "display_name": "Paleoecology",
-          "level": 2,
-          "score": 0.6255000233650208
-        },
-        {
-          "id": "https://openalex.org/C150117547",
-          "wikidata": "https://www.wikidata.org/wiki/Q188230",
-          "display_name": "Ecological succession",
-          "level": 2,
-          "score": 0.5917999744415283
-        },
-        {
-          "id": "https://openalex.org/C2777798969",
-          "wikidata": "https://www.wikidata.org/wiki/Q3109175",
-          "display_name": "Assemblage (archaeology)",
-          "level": 2,
-          "score": 0.5769000053405762
-        },
-        {
-          "id": "https://openalex.org/C118886033",
-          "wikidata": "https://www.wikidata.org/wiki/Q5438230",
-          "display_name": "Faunal assemblage",
-          "level": 3,
-          "score": 0.5727999806404114
-        },
-        {
-          "id": "https://openalex.org/C71640776",
-          "wikidata": "https://www.wikidata.org/wiki/Q16521",
-          "display_name": "Taxon",
-          "level": 2,
-          "score": 0.49709999561309814
-        },
-        {
-          "id": "https://openalex.org/C58642233",
-          "wikidata": "https://www.wikidata.org/wiki/Q8269924",
-          "display_name": "Taxonomy (biology)",
-          "level": 2,
-          "score": 0.4442000091075897
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.4043999910354614
-        },
-        {
-          "id": "https://openalex.org/C92927620",
-          "wikidata": "https://www.wikidata.org/wiki/Q184053",
-          "display_name": "Marl",
-          "level": 3,
-          "score": 0.35589998960494995
-        },
-        {
-          "id": "https://openalex.org/C18903297",
-          "wikidata": "https://www.wikidata.org/wiki/Q7150",
-          "display_name": "Ecology",
-          "level": 1,
-          "score": 0.3472999930381775
-        },
-        {
-          "id": "https://openalex.org/C2777461261",
-          "wikidata": "https://www.wikidata.org/wiki/Q1973416",
-          "display_name": "Type locality",
-          "level": 3,
-          "score": 0.33570000529289246
-        },
-        {
-          "id": "https://openalex.org/C61721801",
-          "wikidata": "https://www.wikidata.org/wiki/Q864826",
-          "display_name": "Biostratigraphy",
-          "level": 2,
-          "score": 0.33399999141693115
-        },
-        {
-          "id": "https://openalex.org/C63380348",
-          "wikidata": "https://www.wikidata.org/wiki/Q3417842",
-          "display_name": "Bathyal zone",
-          "level": 3,
-          "score": 0.28600001335144043
-        },
-        {
-          "id": "https://openalex.org/C2781291010",
-          "wikidata": "https://www.wikidata.org/wiki/Q178580",
-          "display_name": "Period (music)",
-          "level": 2,
-          "score": 0.2818000018596649
-        },
-        {
-          "id": "https://openalex.org/C117935615",
-          "wikidata": "https://www.wikidata.org/wiki/Q2511922",
-          "display_name": "Holocene climatic optimum",
-          "level": 3,
-          "score": 0.2709999978542328
-        },
-        {
-          "id": "https://openalex.org/C15739521",
-          "wikidata": "https://www.wikidata.org/wiki/Q602963",
-          "display_name": "Glacial period",
-          "level": 2,
-          "score": 0.26510000228881836
-        },
-        {
-          "id": "https://openalex.org/C2780030769",
-          "wikidata": "https://www.wikidata.org/wiki/Q4968575",
-          "display_name": "Plateau (mathematics)",
-          "level": 2,
-          "score": 0.262800008058548
-        },
-        {
-          "id": "https://openalex.org/C108469399",
-          "wikidata": "https://www.wikidata.org/wiki/Q25367",
-          "display_name": "Plankton",
-          "level": 2,
-          "score": 0.2524999976158142
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.47894/mpal.72.2.04",
-          "doi": "https://doi.org/10.47894/mpal.72.2.04",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.47894/mpal.72.2.04",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S173197029",
-            "display_name": "Micropaleontology",
-            "issn_l": "0026-2803",
-            "issn": [
-              "0026-2803",
-              "1937-2795"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-b",
-              "jufo-1",
-              "norway-1",
-              "poland-40",
-              "russia-white-list-2"
-            ],
-            "host_organization": "https://openalex.org/P4360969446",
-            "host_organization_name": "Micropaleontology Press",
-            "host_organization_lineage": [
-              "https://openalex.org/P4360969446"
-            ],
-            "host_organization_lineage_names": [
-              "Micropaleontology Press"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Micropaleontology",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14",
-          "score": 0.617900013923645
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W7160127788",
-        "https://openalex.org/W3203435426",
-        "https://openalex.org/W4416669882",
-        "https://openalex.org/W4415609376",
-        "https://openalex.org/W7167178790",
-        "https://openalex.org/W4409425286",
-        "https://openalex.org/W2904010359",
-        "https://openalex.org/W4377016062",
-        "https://openalex.org/W4254410303",
-        "https://openalex.org/W2189069533"
-      ],
-      "abstract_inverted_index": {
-        "The": [
-          0,
-          51,
-          98,
-          162
-        ],
-        "Middle–Upper": [
-          1
-        ],
-        "Eocene": [
-          2,
-          207
-        ],
-        "Rashrashiyah": [
-          3
-        ],
-        "Formation": [
-          4
-        ],
-        "of": [
-          5,
-          16,
-          101,
-          110,
-          131,
-          138,
-          190,
-          219
-        ],
-        "the": [
-          6,
-          22,
-          27,
-          77,
-          92,
-          102,
-          107,
-          111,
-          128,
-          132,
-          135,
-          139,
-          157,
-          185,
-          196,
-          216,
-          220
-        ],
-        "Sirhan–Turayf": [
-          7,
-          197
-        ],
-        "Basin,": [
-          8
-        ],
-        "northwestern": [
-          9
-        ],
-        "Saudi": [
-          10,
-          81
-        ],
-        "Arabia,": [
-          11
-        ],
-        "yields": [
-          12
-        ],
-        "a": [
-          13,
-          200
-        ],
-        "diverse": [
-          14
-        ],
-        "assemblage": [
-          15,
-          25,
-          163
-        ],
-        "deep-marine": [
-          17
-        ],
-        "agglutinated": [
-          18,
-          192
-        ],
-        "benthic": [
-          19,
-          208
-        ],
-        "foraminifera": [
-          20
-        ],
-        "representing": [
-          21
-        ],
-        "first": [
-          23,
-          78
-        ],
-        "well-documented": [
-          24
-        ],
-        "from": [
-          26,
-          38,
-          80,
-          175
-        ],
-        "Arabian": [
-          28
-        ],
-        "Plate.": [
-          29
-        ],
-        "Twenty-three": [
-          30
-        ],
-        "species": [
-          31
-        ],
-        "assigned": [
-          32
-        ],
-        "to": [
-          33,
-          106
-        ],
-        "ten": [
-          34
-        ],
-        "genera": [
-          35
-        ],
-        "were": [
-          36
-        ],
-        "identified": [
-          37
-        ],
-        "an": [
-          39,
-          88
-        ],
-        "~11": [
-          40
-        ],
-        "m": [
-          41
-        ],
-        "interval": [
-          42
-        ],
-        "and": [
-          43,
-          61,
-          72,
-          84,
-          114,
-          125,
-          142,
-          151,
-          167,
-          178,
-          194,
-          211
-        ],
-        "correlated": [
-          44
-        ],
-        "with": [
-          45,
-          63,
-          123,
-          156,
-          170
-        ],
-        "planktonic": [
-          46
-        ],
-        "foraminiferal": [
-          47,
-          209
-        ],
-        "Zone": [
-          48,
-          160
-        ],
-        "E14": [
-          49
-        ],
-        "(Priabonian).": [
-          50
-        ],
-        "fauna": [
-          52
-        ],
-        "is": [
-          53,
-          115,
-          143
-        ],
-        "dominated": [
-          54,
-          120,
-          147
-        ],
-        "by": [
-          55,
-          117,
-          121,
-          145,
-          148
-        ],
-        "Haplophragmoides,": [
-          56
-        ],
-        "Spiroplectammina,": [
-          57
-        ],
-        "Plectina,": [
-          58,
-          150
-        ],
-        "Pavonitina,": [
-          59
-        ],
-        "Karreriella,": [
-          60,
-          149
-        ],
-        "Flabellogaudryina,": [
-          62
-        ],
-        "Pavonitina": [
-          64
-        ],
-        "styriaca,": [
-          65
-        ],
-        "Pavopsammia": [
-          66
-        ],
-        "flabellum,": [
-          67
-        ],
-        "Plectina": [
-          68
-        ],
-        "spp.,": [
-          69
-        ],
-        "Karreriella": [
-          70
-        ],
-        "arenasensis,": [
-          71
-        ],
-        "Clavulinoides": [
-          73
-        ],
-        "alpina": [
-          74
-        ],
-        "reported": [
-          75
-        ],
-        "for": [
-          76,
-          204
-        ],
-        "time": [
-          79
-        ],
-        "Arabia.": [
-          82
-        ],
-        "Morphogroup": [
-          83
-        ],
-        "diversity": [
-          85
-        ],
-        "trends": [
-          86
-        ],
-        "reveal": [
-          87
-        ],
-        "upward": [
-          89
-        ],
-        "transition": [
-          90
-        ],
-        "within": [
-          91
-        ],
-        "upper": [
-          93,
-          112,
-          129,
-          136,
-          140
-        ],
-        "Slope": [
-          94
-        ],
-        "Marl": [
-          95
-        ],
-        "Assemblage": [
-          96
-        ],
-        "(SMA).": [
-          97
-        ],
-        "lower": [
-          99,
-          108
-        ],
-        "part": [
-          100,
-          130
-        ],
-        "studied": [
-          103
-        ],
-        "succession": [
-          104,
-          133
-        ],
-        "corresponds": [
-          105
-        ],
-        "subdivision": [
-          109,
-          137
-        ],
-        "SMA": [
-          113,
-          141
-        ],
-        "characterized": [
-          116
-        ],
-        "oxygen-stressed": [
-          118
-        ],
-        "assemblages": [
-          119
-        ],
-        "Haplophragmoides": [
-          122
-        ],
-        "Psammosphaera": [
-          124
-        ],
-        "Saccammina,": [
-          126
-        ],
-        "whereas": [
-          127
-        ],
-        "represents": [
-          134
-        ],
-        "marked": [
-          144
-        ],
-        "communities": [
-          146
-        ],
-        "pavonitinids": [
-          152
-        ],
-        "(Pavonitina,": [
-          153
-        ],
-        "Pavopsammia)": [
-          154
-        ],
-        "associated": [
-          155
-        ],
-        "Oxygen": [
-          158
-        ],
-        "Minimum": [
-          159
-        ],
-        "(OMZ).": [
-          161
-        ],
-        "shows": [
-          164
-        ],
-        "strong": [
-          165
-        ],
-        "paleoecological": [
-          166
-        ],
-        "taxonomic": [
-          168
-        ],
-        "affinity": [
-          169
-        ],
-        "OMZ-related": [
-          171
-        ],
-        "Priabonian": [
-          172
-        ],
-        "slope": [
-          173
-        ],
-        "faunas": [
-          174
-        ],
-        "Hungary,": [
-          176
-        ],
-        "Italy,": [
-          177
-        ],
-        "southern": [
-          179,
-          187,
-          217
-        ],
-        "Bulgaria.": [
-          180
-        ],
-        "These": [
-          181
-        ],
-        "findings": [
-          182
-        ],
-        "significantly": [
-          183
-        ],
-        "extend": [
-          184
-        ],
-        "known": [
-          186
-        ],
-        "Tethyan": [
-          188
-        ],
-        "distribution": [
-          189
-        ],
-        "several": [
-          191
-        ],
-        "taxa": [
-          193
-        ],
-        "establish": [
-          195
-        ],
-        "Basin": [
-          198
-        ],
-        "as": [
-          199
-        ],
-        "key": [
-          201
-        ],
-        "reference": [
-          202
-        ],
-        "locality": [
-          203
-        ],
-        "reconstructing": [
-          205
-        ],
-        "Late": [
-          206
-        ],
-        "paleoecology": [
-          210
-        ],
-        "upper-slope": [
-          212
-        ],
-        "environmental": [
-          213
-        ],
-        "conditions": [
-          214
-        ],
-        "along": [
-          215
-        ],
-        "margin": [
-          218
-        ],
-        "Tethys.": [
-          221
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7133207698",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-27T09:11:17.138145",
-      "created_date": "2026-03-03T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W2591900046",
       "doi": "https://doi.org/10.1016/j.ara.2017.02.002",
       "title": "Prehistory and palaeoenvironments of the western Nefud Desert, Saudi Arabia",
@@ -6415,16 +5220,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I124357947",
-              "display_name": "University of London",
-              "ror": "https://ror.org/04cw6st05",
-              "country_code": "GB",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I124357947"
-              ]
-            },
-            {
               "id": "https://openalex.org/I184558857",
               "display_name": "Royal Holloway University of London",
               "ror": "https://ror.org/04g2vpn86",
@@ -6450,7 +5245,6 @@
             {
               "raw_affiliation_string": "Department of Geography, Royal Holloway, University of London, UK",
               "institution_ids": [
-                "https://openalex.org/I124357947",
                 "https://openalex.org/I184558857"
               ]
             }
@@ -6752,7 +5546,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 5,
-      "institutions_distinct_count": 8,
+      "institutions_distinct_count": 7,
       "corresponding_author_ids": [
         "https://openalex.org/A5031524231"
       ],
@@ -6765,19 +5559,19 @@
         "value_usd": 2750
       },
       "apc_paid": null,
-      "fwci": 10.0496,
+      "fwci": 10.1134,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 47,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9761163,
+        "value": 0.97694955,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 93,
-        "max": 94
+        "min": 94,
+        "max": 95
       },
       "biblio": {
         "volume": "10",
@@ -7534,8 +6328,1170 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2017-03-16T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W7133207698",
+      "doi": "https://doi.org/10.47894/mpal.72.2.04",
+      "title": "Eocene (Priabonian) agglutinated foraminiferal morphogroups from the Rashrashiyah Formation of Saudi Arabia: taxonomy and paleoenvironmental implications",
+      "display_name": "Eocene (Priabonian) agglutinated foraminiferal morphogroups from the Rashrashiyah Formation of Saudi Arabia: taxonomy and paleoenvironmental implications",
+      "alternate_titles": [],
+      "publication_year": 2026,
+      "publication_date": "2026-03-01",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W7133207698",
+        "doi": "https://doi.org/10.47894/mpal.72.2.04"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.47894/mpal.72.2.04",
+        "doi": "https://doi.org/10.47894/mpal.72.2.04",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.47894/mpal.72.2.04",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S173197029",
+          "display_name": "Micropaleontology",
+          "issn_l": "0026-2803",
+          "issn": [
+            "0026-2803",
+            "1937-2795"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "norway-1",
+            "poland-40",
+            "russia-white-list-2"
+          ],
+          "host_organization": "https://openalex.org/P4360969446",
+          "host_organization_name": "Micropaleontology Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4360969446"
+          ],
+          "host_organization_lineage_names": [
+            "Micropaleontology Press"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Micropaleontology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W7133207698"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5076656571",
+            "display_name": "Asmaa Korin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9618-3849",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9618-3849"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Asmaa Korin",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5122163086",
+            "display_name": "Abduljamiu O. Amao",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abduljamiu O. Amao",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5060256566",
+            "display_name": "Sherif Allam",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0004-4049-9237",
+            "observed_orcids": [
+              "https://orcid.org/0009-0004-4049-9237"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sherif Allam",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5067546940",
+            "display_name": "Sinatrya Diko Prayudi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4009-2232",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4009-2232"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sinatrya D. Prayudi",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5120157906",
+            "display_name": "Mohammed I. Alnajjar",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mohammed I. Alnajjar",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5061515777",
+            "display_name": "Ahmed A. Bahameem",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ahmed A. Bahameem",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5044930714",
+            "display_name": "Abdullah M. Memesh",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8551-3240",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8551-3240"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdulla M. Memesh",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5067218163",
+            "display_name": "Iyad S. Zalmout",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1874-801X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1874-801X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Iyad S. Zalmout",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5035815399",
+            "display_name": "Michael A. Kaminski",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7344-5874",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7344-5874"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michael A. Kaminski",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 2.0026,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.73653566,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 90,
+        "max": 95
+      },
+      "biblio": {
+        "volume": "72",
+        "issue": "2",
+        "first_page": "165",
+        "last_page": "186"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "score": 0.9970999956130981,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.9970999956130981,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11354",
+          "display_name": "Evolution and Paleontology Studies",
+          "score": 0.0008999999845400453,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T14047",
+          "display_name": "Marine and environmental studies",
+          "score": 0.000699999975040555,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1910",
+            "display_name": "Oceanography"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/priabonian",
+          "display_name": "Late Eocene",
+          "score": 0.9449999928474426
+        },
+        {
+          "id": "https://openalex.org/keywords/eocene",
+          "display_name": "Eocene",
+          "score": 0.8199999928474426
+        },
+        {
+          "id": "https://openalex.org/keywords/morphogroups",
+          "display_name": "morphogroups",
+          "score": 0.8370000123977661
+        },
+        {
+          "id": "https://openalex.org/keywords/haplophragmoides",
+          "display_name": "Haplophragmoides",
+          "score": 0.8090000152587891
+        },
+        {
+          "id": "https://openalex.org/keywords/oxygen-minimum-zone",
+          "display_name": "oxygen minimum zone",
+          "score": 0.9739999771118164
+        },
+        {
+          "id": "https://openalex.org/keywords/paleoecology",
+          "display_name": "paleoecology",
+          "score": 0.7409999966621399
+        },
+        {
+          "id": "https://openalex.org/keywords/tethys-ocean",
+          "display_name": "Tethys",
+          "score": 0.5929999947547913
+        },
+        {
+          "id": "https://openalex.org/keywords/arabian-plate",
+          "display_name": "Arabian Plate",
+          "score": 0.8519999980926514
+        },
+        {
+          "id": "https://openalex.org/keywords/new-records",
+          "display_name": "new records",
+          "score": 0.5960000157356262
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C2780368712",
+          "wikidata": "https://www.wikidata.org/wiki/Q107027",
+          "display_name": "Foraminifera",
+          "level": 3,
+          "score": 0.8330000042915344
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.7702999711036682
+        },
+        {
+          "id": "https://openalex.org/C83042747",
+          "wikidata": "https://www.wikidata.org/wiki/Q686881",
+          "display_name": "Benthic zone",
+          "level": 2,
+          "score": 0.7340999841690063
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.6886000037193298
+        },
+        {
+          "id": "https://openalex.org/C125471540",
+          "wikidata": "https://www.wikidata.org/wiki/Q104021",
+          "display_name": "Fauna",
+          "level": 2,
+          "score": 0.6789000034332275
+        },
+        {
+          "id": "https://openalex.org/C177882397",
+          "wikidata": "https://www.wikidata.org/wiki/Q1337995",
+          "display_name": "Paleoecology",
+          "level": 2,
+          "score": 0.6255000233650208
+        },
+        {
+          "id": "https://openalex.org/C150117547",
+          "wikidata": "https://www.wikidata.org/wiki/Q188230",
+          "display_name": "Ecological succession",
+          "level": 2,
+          "score": 0.5917999744415283
+        },
+        {
+          "id": "https://openalex.org/C2777798969",
+          "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+          "display_name": "Assemblage (archaeology)",
+          "level": 2,
+          "score": 0.5769000053405762
+        },
+        {
+          "id": "https://openalex.org/C118886033",
+          "wikidata": "https://www.wikidata.org/wiki/Q5438230",
+          "display_name": "Faunal assemblage",
+          "level": 3,
+          "score": 0.5727999806404114
+        },
+        {
+          "id": "https://openalex.org/C71640776",
+          "wikidata": "https://www.wikidata.org/wiki/Q16521",
+          "display_name": "Taxon",
+          "level": 2,
+          "score": 0.49709999561309814
+        },
+        {
+          "id": "https://openalex.org/C58642233",
+          "wikidata": "https://www.wikidata.org/wiki/Q8269924",
+          "display_name": "Taxonomy (biology)",
+          "level": 2,
+          "score": 0.4442000091075897
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.4043999910354614
+        },
+        {
+          "id": "https://openalex.org/C92927620",
+          "wikidata": "https://www.wikidata.org/wiki/Q184053",
+          "display_name": "Marl",
+          "level": 3,
+          "score": 0.35589998960494995
+        },
+        {
+          "id": "https://openalex.org/C18903297",
+          "wikidata": "https://www.wikidata.org/wiki/Q7150",
+          "display_name": "Ecology",
+          "level": 1,
+          "score": 0.3472999930381775
+        },
+        {
+          "id": "https://openalex.org/C2777461261",
+          "wikidata": "https://www.wikidata.org/wiki/Q1973416",
+          "display_name": "Type locality",
+          "level": 3,
+          "score": 0.33570000529289246
+        },
+        {
+          "id": "https://openalex.org/C61721801",
+          "wikidata": "https://www.wikidata.org/wiki/Q864826",
+          "display_name": "Biostratigraphy",
+          "level": 2,
+          "score": 0.33399999141693115
+        },
+        {
+          "id": "https://openalex.org/C63380348",
+          "wikidata": "https://www.wikidata.org/wiki/Q3417842",
+          "display_name": "Bathyal zone",
+          "level": 3,
+          "score": 0.28600001335144043
+        },
+        {
+          "id": "https://openalex.org/C2781291010",
+          "wikidata": "https://www.wikidata.org/wiki/Q178580",
+          "display_name": "Period (music)",
+          "level": 2,
+          "score": 0.2818000018596649
+        },
+        {
+          "id": "https://openalex.org/C117935615",
+          "wikidata": "https://www.wikidata.org/wiki/Q2511922",
+          "display_name": "Holocene climatic optimum",
+          "level": 3,
+          "score": 0.2709999978542328
+        },
+        {
+          "id": "https://openalex.org/C15739521",
+          "wikidata": "https://www.wikidata.org/wiki/Q602963",
+          "display_name": "Glacial period",
+          "level": 2,
+          "score": 0.26510000228881836
+        },
+        {
+          "id": "https://openalex.org/C2780030769",
+          "wikidata": "https://www.wikidata.org/wiki/Q4968575",
+          "display_name": "Plateau (mathematics)",
+          "level": 2,
+          "score": 0.262800008058548
+        },
+        {
+          "id": "https://openalex.org/C108469399",
+          "wikidata": "https://www.wikidata.org/wiki/Q25367",
+          "display_name": "Plankton",
+          "level": 2,
+          "score": 0.2524999976158142
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.47894/mpal.72.2.04",
+          "doi": "https://doi.org/10.47894/mpal.72.2.04",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.47894/mpal.72.2.04",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S173197029",
+            "display_name": "Micropaleontology",
+            "issn_l": "0026-2803",
+            "issn": [
+              "0026-2803",
+              "1937-2795"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-b",
+              "jufo-1",
+              "norway-1",
+              "poland-40",
+              "russia-white-list-2"
+            ],
+            "host_organization": "https://openalex.org/P4360969446",
+            "host_organization_name": "Micropaleontology Press",
+            "host_organization_lineage": [
+              "https://openalex.org/P4360969446"
+            ],
+            "host_organization_lineage_names": [
+              "Micropaleontology Press"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Micropaleontology",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "display_name": "Life below water",
+          "score": 0.617900013923645,
+          "id": "https://metadata.un.org/sdg/14"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W7160127788",
+        "https://openalex.org/W3203435426",
+        "https://openalex.org/W4416669882",
+        "https://openalex.org/W4415609376",
+        "https://openalex.org/W7167178790",
+        "https://openalex.org/W4409425286",
+        "https://openalex.org/W2904010359",
+        "https://openalex.org/W4377016062",
+        "https://openalex.org/W4254410303",
+        "https://openalex.org/W2189069533"
+      ],
+      "abstract_inverted_index": {
+        "The": [
+          0,
+          51,
+          98,
+          162
+        ],
+        "Middle–Upper": [
+          1
+        ],
+        "Eocene": [
+          2,
+          207
+        ],
+        "Rashrashiyah": [
+          3
+        ],
+        "Formation": [
+          4
+        ],
+        "of": [
+          5,
+          16,
+          101,
+          110,
+          131,
+          138,
+          190,
+          219
+        ],
+        "the": [
+          6,
+          22,
+          27,
+          77,
+          92,
+          102,
+          107,
+          111,
+          128,
+          132,
+          135,
+          139,
+          157,
+          185,
+          196,
+          216,
+          220
+        ],
+        "Sirhan–Turayf": [
+          7,
+          197
+        ],
+        "Basin,": [
+          8
+        ],
+        "northwestern": [
+          9
+        ],
+        "Saudi": [
+          10,
+          81
+        ],
+        "Arabia,": [
+          11
+        ],
+        "yields": [
+          12
+        ],
+        "a": [
+          13,
+          200
+        ],
+        "diverse": [
+          14
+        ],
+        "assemblage": [
+          15,
+          25,
+          163
+        ],
+        "deep-marine": [
+          17
+        ],
+        "agglutinated": [
+          18,
+          192
+        ],
+        "benthic": [
+          19,
+          208
+        ],
+        "foraminifera": [
+          20
+        ],
+        "representing": [
+          21
+        ],
+        "first": [
+          23,
+          78
+        ],
+        "well-documented": [
+          24
+        ],
+        "from": [
+          26,
+          38,
+          80,
+          175
+        ],
+        "Arabian": [
+          28
+        ],
+        "Plate.": [
+          29
+        ],
+        "Twenty-three": [
+          30
+        ],
+        "species": [
+          31
+        ],
+        "assigned": [
+          32
+        ],
+        "to": [
+          33,
+          106
+        ],
+        "ten": [
+          34
+        ],
+        "genera": [
+          35
+        ],
+        "were": [
+          36
+        ],
+        "identified": [
+          37
+        ],
+        "an": [
+          39,
+          88
+        ],
+        "~11": [
+          40
+        ],
+        "m": [
+          41
+        ],
+        "interval": [
+          42
+        ],
+        "and": [
+          43,
+          61,
+          72,
+          84,
+          114,
+          125,
+          142,
+          151,
+          167,
+          178,
+          194,
+          211
+        ],
+        "correlated": [
+          44
+        ],
+        "with": [
+          45,
+          63,
+          123,
+          156,
+          170
+        ],
+        "planktonic": [
+          46
+        ],
+        "foraminiferal": [
+          47,
+          209
+        ],
+        "Zone": [
+          48,
+          160
+        ],
+        "E14": [
+          49
+        ],
+        "(Priabonian).": [
+          50
+        ],
+        "fauna": [
+          52
+        ],
+        "is": [
+          53,
+          115,
+          143
+        ],
+        "dominated": [
+          54,
+          120,
+          147
+        ],
+        "by": [
+          55,
+          117,
+          121,
+          145,
+          148
+        ],
+        "Haplophragmoides,": [
+          56
+        ],
+        "Spiroplectammina,": [
+          57
+        ],
+        "Plectina,": [
+          58,
+          150
+        ],
+        "Pavonitina,": [
+          59
+        ],
+        "Karreriella,": [
+          60,
+          149
+        ],
+        "Flabellogaudryina,": [
+          62
+        ],
+        "Pavonitina": [
+          64
+        ],
+        "styriaca,": [
+          65
+        ],
+        "Pavopsammia": [
+          66
+        ],
+        "flabellum,": [
+          67
+        ],
+        "Plectina": [
+          68
+        ],
+        "spp.,": [
+          69
+        ],
+        "Karreriella": [
+          70
+        ],
+        "arenasensis,": [
+          71
+        ],
+        "Clavulinoides": [
+          73
+        ],
+        "alpina": [
+          74
+        ],
+        "reported": [
+          75
+        ],
+        "for": [
+          76,
+          204
+        ],
+        "time": [
+          79
+        ],
+        "Arabia.": [
+          82
+        ],
+        "Morphogroup": [
+          83
+        ],
+        "diversity": [
+          85
+        ],
+        "trends": [
+          86
+        ],
+        "reveal": [
+          87
+        ],
+        "upward": [
+          89
+        ],
+        "transition": [
+          90
+        ],
+        "within": [
+          91
+        ],
+        "upper": [
+          93,
+          112,
+          129,
+          136,
+          140
+        ],
+        "Slope": [
+          94
+        ],
+        "Marl": [
+          95
+        ],
+        "Assemblage": [
+          96
+        ],
+        "(SMA).": [
+          97
+        ],
+        "lower": [
+          99,
+          108
+        ],
+        "part": [
+          100,
+          130
+        ],
+        "studied": [
+          103
+        ],
+        "succession": [
+          104,
+          133
+        ],
+        "corresponds": [
+          105
+        ],
+        "subdivision": [
+          109,
+          137
+        ],
+        "SMA": [
+          113,
+          141
+        ],
+        "characterized": [
+          116
+        ],
+        "oxygen-stressed": [
+          118
+        ],
+        "assemblages": [
+          119
+        ],
+        "Haplophragmoides": [
+          122
+        ],
+        "Psammosphaera": [
+          124
+        ],
+        "Saccammina,": [
+          126
+        ],
+        "whereas": [
+          127
+        ],
+        "represents": [
+          134
+        ],
+        "marked": [
+          144
+        ],
+        "communities": [
+          146
+        ],
+        "pavonitinids": [
+          152
+        ],
+        "(Pavonitina,": [
+          153
+        ],
+        "Pavopsammia)": [
+          154
+        ],
+        "associated": [
+          155
+        ],
+        "Oxygen": [
+          158
+        ],
+        "Minimum": [
+          159
+        ],
+        "(OMZ).": [
+          161
+        ],
+        "shows": [
+          164
+        ],
+        "strong": [
+          165
+        ],
+        "paleoecological": [
+          166
+        ],
+        "taxonomic": [
+          168
+        ],
+        "affinity": [
+          169
+        ],
+        "OMZ-related": [
+          171
+        ],
+        "Priabonian": [
+          172
+        ],
+        "slope": [
+          173
+        ],
+        "faunas": [
+          174
+        ],
+        "Hungary,": [
+          176
+        ],
+        "Italy,": [
+          177
+        ],
+        "southern": [
+          179,
+          187,
+          217
+        ],
+        "Bulgaria.": [
+          180
+        ],
+        "These": [
+          181
+        ],
+        "findings": [
+          182
+        ],
+        "significantly": [
+          183
+        ],
+        "extend": [
+          184
+        ],
+        "known": [
+          186
+        ],
+        "Tethyan": [
+          188
+        ],
+        "distribution": [
+          189
+        ],
+        "several": [
+          191
+        ],
+        "taxa": [
+          193
+        ],
+        "establish": [
+          195
+        ],
+        "Basin": [
+          198
+        ],
+        "as": [
+          199
+        ],
+        "key": [
+          201
+        ],
+        "reference": [
+          202
+        ],
+        "locality": [
+          203
+        ],
+        "reconstructing": [
+          205
+        ],
+        "Late": [
+          206
+        ],
+        "paleoecology": [
+          210
+        ],
+        "upper-slope": [
+          212
+        ],
+        "environmental": [
+          213
+        ],
+        "conditions": [
+          214
+        ],
+        "along": [
+          215
+        ],
+        "margin": [
+          218
+        ],
+        "Tethys.": [
+          221
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7133207698",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-27T09:11:17.138145",
+      "created_date": "2026-03-03T00:00:00"
     },
     {
       "id": "https://openalex.org/W4409425286",
@@ -7993,13 +7949,13 @@
         "value_usd": 2470
       },
       "apc_paid": null,
-      "fwci": 2.1214,
+      "fwci": 2.0946,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84173311,
+        "value": 0.83927229,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13471,8 +13427,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "score": 0.5351999998092651,
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -14322,13 +14278,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1031,
+      "fwci": 2.1292,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84084637,
+        "value": 0.84157509,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -17223,13 +17179,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9726,
+      "fwci": 0.9882,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66958888,
+        "value": 0.67239021,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20439,19 +20395,19 @@
         "currency": "EUR",
         "value_usd": 841
       },
-      "fwci": 0.2764,
+      "fwci": 0.2802,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.36166572,
+        "value": 0.36199031,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 83,
-        "max": 84
+        "min": 84,
+        "max": 85
       },
       "biblio": {
         "volume": "40",
@@ -22721,18 +22677,18 @@
         "currency": "USD",
         "value_usd": 2382
       },
-      "fwci": 2.6952,
+      "fwci": 2.6902,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87672899,
+        "value": 0.87620629,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 78,
+        "min": 79,
         "max": 84
       },
       "biblio": {
@@ -23053,7 +23009,7 @@
           "is_major_topic": true
         }
       ],
-      "locations_count": 10,
+      "locations_count": 12,
       "locations": [
         {
           "id": "doi:10.1371/journal.pone.0337005",
@@ -23235,6 +23191,38 @@
           "raw_type": "info:eu-repo/semantics/article"
         },
         {
+          "id": "pmh:oai:livrepository.liverpool.ac.uk:3203379",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://livrepository.liverpool.ac.uk/3203379/1/993315.pdf",
+          "pdf_url": "https://livrepository.liverpool.ac.uk/3203379/1/993315.pdf",
+          "source": {
+            "id": "https://openalex.org/S7407050768",
+            "display_name": "University of Liverpool",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I146655781",
+            "host_organization_name": "University of Liverpool",
+            "host_organization_lineage": [
+              "https://openalex.org/I146655781"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "acceptedVersion",
+          "is_accepted": true,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Article"
+        },
+        {
           "id": "pmh:oai:www.um.edu.mt:123456789/143728",
           "doi": null,
           "is_oa": true,
@@ -23265,6 +23253,38 @@
           "is_published": false,
           "raw_source_name": null,
           "raw_type": "info:eu-repo/semantics/article"
+        },
+        {
+          "id": "pmh:oai:livrepository.liverpool.ac.uk:3200037",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://livrepository.liverpool.ac.uk/3200037/",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S7407050768",
+            "display_name": "University of Liverpool",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I146655781",
+            "host_organization_name": "University of Liverpool",
+            "host_organization_lineage": [
+              "https://openalex.org/I146655781"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "acceptedVersion",
+          "is_accepted": true,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Article"
         },
         {
           "id": "pmh:oai:pure.mpg.de:item_3682202",
@@ -23987,7 +24007,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2025-11-20T00:00:00"
     },
     {
@@ -26189,13 +26209,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3386,
+      "fwci": 1.3811,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77044335,
+        "value": 0.77378641,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -29583,10 +29603,14 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4404685331",
+          "host_organization_name": "EAGE Publications bv",
+          "host_organization_lineage": [
+            "https://openalex.org/P4404685331"
+          ],
+          "host_organization_lineage_names": [
+            "EAGE Publications bv"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -29701,13 +29725,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6922,
+      "fwci": 0.7002,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69787645,
+        "value": 0.6994302,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -29880,10 +29904,14 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4404685331",
+            "host_organization_name": "EAGE Publications bv",
+            "host_organization_lineage": [
+              "https://openalex.org/P4404685331"
+            ],
+            "host_organization_lineage_names": [
+              "EAGE Publications bv"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -30225,7 +30253,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -30491,6 +30519,16 @@
               "lineage": [
                 "https://openalex.org/I192398990"
               ]
+            },
+            {
+              "id": "https://openalex.org/I4391012626",
+              "display_name": "King Salman International University",
+              "ror": "https://ror.org/04gj69425",
+              "country_code": "EG",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4391012626"
+              ]
             }
           ],
           "countries": [
@@ -30507,7 +30545,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Petroleum Chemistry Department College of Basic Science King Salman University Ras Sidr, South Sinai 46612, Egypt",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4391012626"
+              ]
             },
             {
               "raw_affiliation_string": "Geology Department College of Science Zagazig University Zagazig 2, Ash Sharqia 44519, Egypt",
@@ -30520,22 +30560,23 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 2,
+      "institutions_distinct_count": 3,
       "corresponding_author_ids": [
         "https://openalex.org/A5073580342"
       ],
       "corresponding_institution_ids": [
-        "https://openalex.org/I192398990"
+        "https://openalex.org/I192398990",
+        "https://openalex.org/I4391012626"
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4184,
+      "fwci": 0.4145,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.47748733,
+        "value": 0.47617627,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31436,7 +31477,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2023-11-01T00:00:00"
     },
     {
@@ -31659,13 +31700,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.5535,
+      "fwci": 5.6203,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9237934,
+        "value": 0.92485306,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -32013,8 +32054,8 @@
       "sustainable_development_goals": [
         {
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142
+          "score": 0.4399999976158142,
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],

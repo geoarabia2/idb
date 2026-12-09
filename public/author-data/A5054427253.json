@@ -19,7 +19,7 @@
     ],
     "full_name": "LE NINDRE, YVES-MICHEL, and JACQUES",
     "works_count": 42,
-    "cited_by_count": 1360,
+    "cited_by_count": 1361,
     "summary_stats": {
       "2yr_mean_citedness": 0.5,
       "h_index": 19,
@@ -164,7 +164,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0001102,
+        "value": 0.00011,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -181,7 +181,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000338,
+        "value": 0.0000337,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -232,7 +232,7 @@
       {
         "id": "https://openalex.org/T10967",
         "display_name": "Carbon Dioxide Capture Technologies",
-        "value": 0.0000267,
+        "value": 0.0000266,
         "subfield": {
           "id": "https://openalex.org/subfields/1506",
           "display_name": "Filtration and Separation"
@@ -410,13 +410,13 @@
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 90
+        "cited_by_count": 91
       },
       {
         "year": 2023,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 80
+        "cited_by_count": 79
       },
       {
         "year": 2024,
@@ -428,7 +428,7 @@
         "year": 2025,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 95
+        "cited_by_count": 96
       },
       {
         "year": 2026,
@@ -452,7 +452,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5054427253",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5054427253",
-    "updated_date": "2026-12-07T09:39:41",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1498,22 +1498,22 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 1
         },
         {
-          "score": 0.571399986743927,
           "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "score": 0.571399986743927
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -2562,8 +2562,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 53,
@@ -4347,8 +4347,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 13,
@@ -5486,9 +5486,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.821399986743927,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.821399986743927
         }
       ],
       "study_designs": [],
@@ -5511,8 +5511,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 38,
@@ -6265,8 +6265,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1542845244.pdf",
@@ -8104,6 +8104,16 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
+              "id": "https://openalex.org/I3130945570",
+              "display_name": "Université Bordeaux Montaigne",
+              "ror": "https://ror.org/03pbgwk21",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3130945570"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4210143841",
               "display_name": "Saudi Aramco (Saudi Arabia)",
               "ror": "https://ror.org/03ypap427",
@@ -8115,6 +8125,7 @@
             }
           ],
           "countries": [
+            "FR",
             "SA"
           ],
           "is_corresponding": true,
@@ -8128,7 +8139,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Institut IPB-ENSEGID, Université Bordeaux 3, 33607 Pessac, France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I3130945570"
+              ]
             },
             {
               "raw_affiliation_string": "Saudi Aramco, Dhahran, Saudi Arabia",
@@ -8250,8 +8263,21 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I3130945570",
+              "display_name": "Université Bordeaux Montaigne",
+              "ror": "https://ror.org/03pbgwk21",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3130945570"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Philippe Razin",
@@ -8262,7 +8288,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Institut IPB-ENSEGID, Université Bordeaux 3, 33607 Pessac, France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I3130945570"
+              ]
             }
           ]
         },
@@ -8310,11 +8338,12 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 7,
+      "institutions_distinct_count": 8,
       "corresponding_author_ids": [
         "https://openalex.org/A5015189927"
       ],
       "corresponding_institution_ids": [
+        "https://openalex.org/I3130945570",
         "https://openalex.org/I4210143841"
       ],
       "apc_list": {
@@ -8323,13 +8352,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 2.8752,
+      "fwci": 2.8908,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 59,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91725063,
+        "value": 0.91812341,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8649,9 +8678,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -8664,8 +8693,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 99,
@@ -8822,7 +8851,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2018-09-27T00:00:00"
     },
     {
@@ -9427,8 +9456,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -10111,8 +10140,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 24,
@@ -10845,16 +10874,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I21491767",
-              "display_name": "Aix-Marseille Université",
-              "ror": "https://ror.org/035xkbk20",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I21491767"
-              ]
-            },
-            {
               "id": "https://openalex.org/I4210158893",
               "display_name": "Bureau de Recherches Géologiques et Minières",
               "ror": "https://ror.org/05hnb7x64",
@@ -10904,7 +10923,6 @@
             {
               "raw_affiliation_string": "Université de Provence, Laboratoire de Géologie des Systèmes et Réservoirs Carbonatés, Marseille, France",
               "institution_ids": [
-                "https://openalex.org/I21491767",
                 "https://openalex.org/I4405265080"
               ]
             }
@@ -10923,16 +10941,6 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [
-            {
-              "id": "https://openalex.org/I21491767",
-              "display_name": "Aix-Marseille Université",
-              "ror": "https://ror.org/035xkbk20",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I21491767"
-              ]
-            },
             {
               "id": "https://openalex.org/I4405265080",
               "display_name": "Université de Provence Aix-Marseille I",
@@ -10959,7 +10967,6 @@
             {
               "raw_affiliation_string": "Université de Provence, Laboratoire de Géologie des Systèmes et Réservoirs Carbonatés, Marseille, France",
               "institution_ids": [
-                "https://openalex.org/I21491767",
                 "https://openalex.org/I4405265080"
               ]
             }
@@ -11052,12 +11059,11 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 3,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5071541848"
       ],
       "corresponding_institution_ids": [
-        "https://openalex.org/I21491767",
         "https://openalex.org/I4210158893",
         "https://openalex.org/I4405265080"
       ],
@@ -11067,13 +11073,13 @@
         "value_usd": 4100
       },
       "apc_paid": null,
-      "fwci": 2.549,
+      "fwci": 2.5329,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 58,
+      "cited_by_count": 57,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86487218,
+        "value": 0.86402745,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11426,14 +11432,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 1
         },
         {
-          "score": 0.4000000059604645,
           "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "score": 0.4000000059604645
         }
       ],
       "study_designs": [],
@@ -11451,8 +11457,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 56,
@@ -11543,7 +11549,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 6
+          "cited_by_count": 5
         },
         {
           "year": 2022,
@@ -11582,7 +11588,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11740,13 +11746,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5988,
+      "fwci": 2.5995,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 65,
+      "cited_by_count": 66,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89363369,
+        "value": 0.8936838,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12079,8 +12085,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2954113145.pdf",
@@ -12501,7 +12507,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2024,
@@ -12548,7 +12554,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2019-07-12T00:00:00"
     },
     {
@@ -12990,6 +12996,7 @@
               "raw_affiliation_string": "Institut de Géosciences, École des Mines de Paris, ARMINES, Fontainebleau - France",
               "institution_ids": [
                 "https://openalex.org/I4210091621",
+                "https://openalex.org/I4210148040",
                 "https://openalex.org/I70768539"
               ]
             },
@@ -13167,7 +13174,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Total, Pau - France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I103084370"
+              ]
             },
             {
               "raw_affiliation_string": "TOTAL S.A. (France)",
@@ -13252,13 +13261,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.6785,
+      "fwci": 3.6808,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 54,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91262672,
+        "value": 0.91234645,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -13685,9 +13694,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -13713,8 +13722,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4229578080.pdf",
@@ -14277,7 +14286,7 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-12-04T08:57:22.847569",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2022-05-11T00:00:00"
     },
     {
@@ -14964,13 +14973,13 @@
         "value_usd": 4100
       },
       "apc_paid": null,
-      "fwci": 3.6967,
+      "fwci": 3.6704,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 45,
+      "cited_by_count": 46,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91477567,
+        "value": 0.91410266,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -15335,9 +15344,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -15360,8 +15369,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -15406,7 +15415,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2021,
@@ -15445,7 +15454,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -16039,8 +16048,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 23,
@@ -17507,13 +17516,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0356,
+      "fwci": 1.0242,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 31,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73479466,
+        "value": 0.7320758,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -17837,8 +17846,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -19118,6 +19127,20 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4210148040",
+              "display_name": "Centre de Géosciences",
+              "ror": "https://ror.org/03kc13263",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I190752583",
+                "https://openalex.org/I2746051580",
+                "https://openalex.org/I4210091621",
+                "https://openalex.org/I4210148040",
+                "https://openalex.org/I70768539"
+              ]
+            },
+            {
               "id": "https://openalex.org/I70768539",
               "display_name": "École Nationale Supérieure des Mines de Paris",
               "ror": "https://ror.org/04y8cs423",
@@ -19146,6 +19169,7 @@
               "raw_affiliation_string": "Institut de Géoscience, École des Mines de Paris (ARMINES), Fontainebleau, France",
               "institution_ids": [
                 "https://openalex.org/I4210091621",
+                "https://openalex.org/I4210148040",
                 "https://openalex.org/I70768539"
               ]
             },
@@ -19153,6 +19177,7 @@
               "raw_affiliation_string": "Institut de Géosciences, École des Mines de Paris, ARMINES, Fontainebleau - France",
               "institution_ids": [
                 "https://openalex.org/I4210091621",
+                "https://openalex.org/I4210148040",
                 "https://openalex.org/I70768539"
               ]
             }
@@ -19378,18 +19403,18 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 13,
+      "institutions_distinct_count": 14,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.434,
+      "fwci": 6.496,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 27,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95691817,
+        "value": 0.95822102,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -19775,9 +19800,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -19795,8 +19820,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2112891619.pdf",
@@ -20922,7 +20947,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -21681,8 +21706,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 99,
@@ -22275,9 +22300,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -22295,8 +22320,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2188233270.pdf",
@@ -23416,8 +23441,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -24999,8 +25024,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -26414,8 +26439,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3127056474.pdf",
@@ -27044,6 +27069,27 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
+              "id": "https://openalex.org/I4210104942",
+              "display_name": "Centre de Recherche et d’Enseignement de Géosciences de l’Environnement",
+              "ror": "https://ror.org/01pa4h393",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I187986737",
+                "https://openalex.org/I21491767",
+                "https://openalex.org/I2746051580",
+                "https://openalex.org/I2802818602",
+                "https://openalex.org/I4210088668",
+                "https://openalex.org/I4210090127",
+                "https://openalex.org/I4210093025",
+                "https://openalex.org/I4210104942",
+                "https://openalex.org/I4210131494",
+                "https://openalex.org/I4210148025",
+                "https://openalex.org/I4210166444"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4210158893",
               "display_name": "Bureau de Recherches Géologiques et Minières",
               "ror": "https://ror.org/05hnb7x64",
@@ -27076,7 +27122,9 @@
             },
             {
               "raw_affiliation_string": "CEREGE -Centre europe´en de recherche et d'enseignement de ge´osciences de l'environnement , 13331 Marseille , France c rue Gustave-Flaubert , 45100 Orle´ans , France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4210104942"
+              ]
             },
             {
               "raw_affiliation_string": "Bureau de Recherches Géologiques et Minières (BRGM)",
@@ -27086,7 +27134,9 @@
             },
             {
               "raw_affiliation_string": "Centre européen de recherche et d'enseignement des géosciences de l'environnement",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4210104942"
+              ]
             }
           ]
         },
@@ -27102,8 +27152,32 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210104942",
+              "display_name": "Centre de Recherche et d’Enseignement de Géosciences de l’Environnement",
+              "ror": "https://ror.org/01pa4h393",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I187986737",
+                "https://openalex.org/I21491767",
+                "https://openalex.org/I2746051580",
+                "https://openalex.org/I2802818602",
+                "https://openalex.org/I4210088668",
+                "https://openalex.org/I4210090127",
+                "https://openalex.org/I4210093025",
+                "https://openalex.org/I4210104942",
+                "https://openalex.org/I4210131494",
+                "https://openalex.org/I4210148025",
+                "https://openalex.org/I4210166444"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Sophie Viseur",
@@ -27115,11 +27189,15 @@
           "affiliations": [
             {
               "raw_affiliation_string": "CEREGE -Centre europe´en de recherche et d'enseignement de ge´osciences de l'environnement , 13331 Marseille , France c rue Gustave-Flaubert , 45100 Orle´ans , France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4210104942"
+              ]
             },
             {
               "raw_affiliation_string": "Centre européen de recherche et d'enseignement des géosciences de l'environnement",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4210104942"
+              ]
             }
           ]
         },
@@ -27274,22 +27352,23 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5071541848"
       ],
       "corresponding_institution_ids": [
+        "https://openalex.org/I4210104942",
         "https://openalex.org/I4210158893"
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.672,
+      "fwci": 0.6647,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 18,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.67170559,
+        "value": 0.66817298,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -27678,9 +27757,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.821399986743927,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.821399986743927
         }
       ],
       "study_designs": [],
@@ -27698,8 +27777,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1056795926.pdf",
@@ -28198,7 +28277,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -28503,13 +28582,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1031,
+      "fwci": 2.1292,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84084637,
+        "value": 0.84157509,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -28787,8 +28866,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 49,
@@ -29988,8 +30067,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -31496,8 +31575,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2972134149.pdf",
@@ -32351,6 +32430,20 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4210148040",
+              "display_name": "Centre de Géosciences",
+              "ror": "https://ror.org/03kc13263",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I190752583",
+                "https://openalex.org/I2746051580",
+                "https://openalex.org/I4210091621",
+                "https://openalex.org/I4210148040",
+                "https://openalex.org/I70768539"
+              ]
+            },
+            {
               "id": "https://openalex.org/I70768539",
               "display_name": "École Nationale Supérieure des Mines de Paris",
               "ror": "https://ror.org/04y8cs423",
@@ -32378,6 +32471,7 @@
               "raw_affiliation_string": "Institut de Géosciences, École des Mines de Paris, ARMINES, Fontainebleau - France",
               "institution_ids": [
                 "https://openalex.org/I4210091621",
+                "https://openalex.org/I4210148040",
                 "https://openalex.org/I70768539"
               ]
             }
@@ -32506,8 +32600,21 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I103084370",
+              "display_name": "Total (France)",
+              "ror": "https://ror.org/04sk34n56",
+              "country_code": "FR",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I103084370"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "M. Lescanne",
@@ -32518,7 +32625,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Total, Pau - France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I103084370"
+              ]
             }
           ]
         },
@@ -32581,7 +32690,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 13,
+      "institutions_distinct_count": 15,
       "corresponding_author_ids": [
         "https://openalex.org/A5042551814"
       ],
@@ -32590,13 +32699,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2245,
+      "fwci": 1.2269,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79021171,
+        "value": 0.78936776,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32977,9 +33086,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -32997,8 +33106,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -33526,7 +33635,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -34348,22 +34457,22 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 1
         },
         {
-          "score": 0.878000020980835,
           "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "score": 0.878000020980835
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2006757505.pdf",
@@ -35489,8 +35598,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -36447,8 +36556,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2968599283.pdf",
@@ -37274,8 +37383,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2979942938.pdf",
@@ -38234,8 +38343,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 19,
@@ -38855,6 +38964,18 @@
               "lineage": [
                 "https://openalex.org/I21803372"
               ]
+            },
+            {
+              "id": "https://openalex.org/I4403386776",
+              "display_name": "Centro de Geofísica de Évora",
+              "ror": "https://ror.org/00x0kn981",
+              "country_code": "PT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I21803372",
+                "https://openalex.org/I4210117458",
+                "https://openalex.org/I4403386776"
+              ]
             }
           ],
           "countries": [
@@ -38871,7 +38992,8 @@
             {
               "raw_affiliation_string": "Geophysical Centre of Évora, University of Évora, Portugal",
               "institution_ids": [
-                "https://openalex.org/I21803372"
+                "https://openalex.org/I21803372",
+                "https://openalex.org/I4403386776"
               ]
             }
           ]
@@ -39006,20 +39128,20 @@
       ],
       "institutions": [],
       "countries_distinct_count": 4,
-      "institutions_distinct_count": 5,
+      "institutions_distinct_count": 6,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [
         "https://openalex.org/I2801710774"
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.9982,
+      "fwci": 2.0185,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83237506,
+        "value": 0.83442551,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -39415,27 +39537,27 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 1
         },
         {
-          "score": 0.5378999710083008,
           "id": "https://metadata.un.org/sdg/9",
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.5378999710083008
         },
         {
-          "score": 0.4000000059604645,
           "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "score": 0.4000000059604645
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2004187407.pdf",
@@ -39979,7 +40101,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -40916,8 +41038,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4385358246.pdf",
@@ -41753,13 +41875,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.903,
+      "fwci": 0.9148,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66062176,
+        "value": 0.66411239,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -42030,17 +42152,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -42300,13 +42422,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.5535,
+      "fwci": 5.6203,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9237934,
+        "value": 0.92485306,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -42653,17 +42775,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.4399999976158142,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -43437,8 +43559,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 40,
@@ -43872,8 +43994,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -44998,27 +45120,27 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 1
         },
         {
-          "score": 0.5690000057220459,
           "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "score": 0.5690000057220459
         },
         {
-          "score": 0.5378999710083008,
           "id": "https://metadata.un.org/sdg/9",
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.5378999710083008
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2037835118.pdf",
@@ -45904,10 +46026,14 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4404685331",
+          "host_organization_name": "EAGE Publications bv",
+          "host_organization_lineage": [
+            "https://openalex.org/P4404685331"
+          ],
+          "host_organization_lineage_names": [
+            "EAGE Publications bv"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -46190,10 +46316,14 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4404685331",
+            "host_organization_name": "EAGE Publications bv",
+            "host_organization_lineage": [
+              "https://openalex.org/P4404685331"
+            ],
+            "host_organization_lineage_names": [
+              "EAGE Publications bv"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -46211,8 +46341,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -46493,7 +46623,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2039093430",
       "counts_by_year": [],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -47008,8 +47138,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -48410,17 +48540,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "score": 0.6618000268936157
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -49823,8 +49953,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -50341,17 +50471,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.821399986743927,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.821399986743927
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

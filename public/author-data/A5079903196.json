@@ -22,7 +22,7 @@
     ],
     "full_name": "Israa S. Abu‐Mahfouz",
     "works_count": 93,
-    "cited_by_count": 956,
+    "cited_by_count": 957,
     "summary_stats": {
       "2yr_mean_citedness": 7.620689655172414,
       "h_index": 17,
@@ -193,7 +193,7 @@
       {
         "id": "https://openalex.org/T11225",
         "display_name": "Geothermal Energy Systems and Applications",
-        "value": 0.0001885,
+        "value": 0.000188,
         "subfield": {
           "id": "https://openalex.org/subfields/2105",
           "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -210,7 +210,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0001574,
+        "value": 0.0001572,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -367,7 +367,7 @@
         "year": 2026,
         "works_count": 25,
         "oa_works_count": 16,
-        "cited_by_count": 326
+        "cited_by_count": 327
       }
     ],
     "display_name_alternatives": [
@@ -386,7 +386,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5079903196",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5079903196",
-    "updated_date": "2026-12-07T09:39:41",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -985,13 +985,13 @@
         "currency": "USD",
         "value_usd": 2760
       },
-      "fwci": 9.2756,
+      "fwci": 9.0902,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 131,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9937119,
+        "value": 0.99355141,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -1374,14 +1374,14 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.9090999960899353,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.9090999960899353
         },
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -2363,764 +2363,6 @@
       "created_date": "2023-02-15T00:00:00"
     },
     {
-      "id": "https://openalex.org/W4323870306",
-      "doi": "https://doi.org/10.1016/j.est.2023.106986",
-      "title": "Organic-rich source rock/H2/brine interactions: Implications for underground hydrogen storage and methane production",
-      "display_name": "Organic-rich source rock/H2/brine interactions: Implications for underground hydrogen storage and methane production",
-      "alternate_titles": [],
-      "publication_year": 2023,
-      "publication_date": "2023-03-09",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4323870306",
-        "doi": "https://doi.org/10.1016/j.est.2023.106986"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/j.est.2023.106986",
-        "doi": "https://doi.org/10.1016/j.est.2023.106986",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/j.est.2023.106986",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S2764865925",
-          "display_name": "Journal of Energy Storage",
-          "issn_l": "2352-152X",
-          "issn": [
-            "2352-152X",
-            "2352-1538"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-c",
-            "jufo-2",
-            "norway-1",
-            "poland-100",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Journal of Energy Storage",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4323870306"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5059738250",
-            "display_name": "Ahmed Zarzor Al-Yaseri",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-9094-1258",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-9094-1258"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Ahmed Al-Yaseri",
-          "raw_affiliation_strings": [
-            "Center of Integrative Petroleum Research (CIPR), College of Petroleum Engineering and Geoscience, King Fahd University of Petroleum and Minerals, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Center of Integrative Petroleum Research (CIPR), College of Petroleum Engineering and Geoscience, King Fahd University of Petroleum and Minerals, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5079903196",
-            "display_name": "Israa S. Abu‐Mahfouz",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-5832-7354",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-5832-7354"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Israa S. Abu-Mahfouz",
-          "raw_affiliation_strings": [
-            "Department of Geosciences, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran 31261, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geosciences, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5086234953",
-            "display_name": "Nurudeen Peter Yekeen",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6738-7893",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6738-7893"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I12079687",
-              "display_name": "Edith Cowan University",
-              "ror": "https://ror.org/05jhnwe22",
-              "country_code": "AU",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I12079687"
-              ]
-            }
-          ],
-          "countries": [
-            "AU"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Nurudeen Yekeen",
-          "raw_affiliation_strings": [
-            "School of Engineering, Edith Cowan University, Joondalup 6027, WA, Australia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "School of Engineering, Edith Cowan University, Joondalup 6027, WA, Australia",
-              "institution_ids": [
-                "https://openalex.org/I12079687"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5067006188",
-            "display_name": "Domenik Wolff-Boenisch",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2993-4259",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2993-4259"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I205640436",
-              "display_name": "Curtin University",
-              "ror": "https://ror.org/02n415q13",
-              "country_code": "AU",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I205640436"
-              ]
-            }
-          ],
-          "countries": [
-            "AU"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Domenik Wolff-Boenisch",
-          "raw_affiliation_strings": [
-            "School of Earth and Planetary Sciences, Curtin University, Kensington 6151, Western Australia, Australia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "School of Earth and Planetary Sciences, Curtin University, Kensington 6151, Western Australia, Australia",
-              "institution_ids": [
-                "https://openalex.org/I205640436"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 3,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5059738250"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I134085113"
-      ],
-      "apc_list": {
-        "value": 2760,
-        "currency": "USD",
-        "value_usd": 2760
-      },
-      "apc_paid": null,
-      "fwci": 4.1778,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 59,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.95692486,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 98,
-        "max": 99
-      },
-      "biblio": {
-        "volume": "63",
-        "issue": null,
-        "first_page": "106986",
-        "last_page": "106986"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T11302",
-        "display_name": "CO2 Sequestration and Geologic Interactions",
-        "score": 0.6025000214576721,
-        "subfield": {
-          "id": "https://openalex.org/subfields/2305",
-          "display_name": "Environmental Engineering"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T11302",
-          "display_name": "CO2 Sequestration and Geologic Interactions",
-          "score": 0.6025000214576721,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2305",
-            "display_name": "Environmental Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.3662000000476837,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11007",
-          "display_name": "Hybrid Renewable Energy Systems",
-          "score": 0.00559999980032444,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2102",
-            "display_name": "Energy Engineering and Power Technology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/21",
-            "display_name": "Energy"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/underground-hydrogen-storage",
-          "display_name": "underground hydrogen storage",
-          "score": 0.9940000176429749
-        },
-        {
-          "id": "https://openalex.org/keywords/organic-rich-shale",
-          "display_name": "organic-rich shale",
-          "score": 0.8410000205039978
-        },
-        {
-          "id": "https://openalex.org/keywords/kerogen",
-          "display_name": "kerogen",
-          "score": 0.6959999799728394
-        },
-        {
-          "id": "https://openalex.org/keywords/interfacial-tension",
-          "display_name": "interfacial tension",
-          "score": 0.8090000152587891
-        },
-        {
-          "id": "https://openalex.org/keywords/contact-angle",
-          "display_name": "contact angle",
-          "score": 0.9940000176429749
-        },
-        {
-          "id": "https://openalex.org/keywords/brine",
-          "display_name": "brine",
-          "score": 0.5389999747276306
-        },
-        {
-          "id": "https://openalex.org/keywords/oil-shale",
-          "display_name": "oil shale",
-          "score": 0.6669999957084656
-        },
-        {
-          "id": "https://openalex.org/keywords/shale-fluid-interaction",
-          "display_name": "shale-fluid interaction",
-          "score": 0.7689999938011169
-        },
-        {
-          "id": "https://openalex.org/keywords/methane-production",
-          "display_name": "methane production",
-          "score": 0.6309999823570251
-        },
-        {
-          "id": "https://openalex.org/keywords/decarbonization",
-          "display_name": "decarbonization",
-          "score": 0.6579999923706055
-        },
-        {
-          "id": "https://openalex.org/keywords/shale-wettability",
-          "display_name": "shale wettability",
-          "score": 0.4970000088214874
-        },
-        {
-          "id": "https://openalex.org/keywords/high-pressure-injection",
-          "display_name": "high-pressure injection",
-          "score": 0.3619999885559082
-        },
-        {
-          "id": "https://openalex.org/keywords/hydrogen-sulfide",
-          "display_name": "hydrogen sulfide",
-          "score": 0.4180000126361847
-        },
-        {
-          "id": "https://openalex.org/keywords/hydrogen-economy",
-          "display_name": "hydrogen economy",
-          "score": 0.4519999921321869
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C153127940",
-          "wikidata": "https://www.wikidata.org/wiki/Q221378",
-          "display_name": "Oil shale",
-          "level": 2,
-          "score": 0.8055096864700317
-        },
-        {
-          "id": "https://openalex.org/C516920438",
-          "wikidata": "https://www.wikidata.org/wiki/Q37129",
-          "display_name": "Methane",
-          "level": 2,
-          "score": 0.6911619901657104
-        },
-        {
-          "id": "https://openalex.org/C2779196632",
-          "wikidata": "https://www.wikidata.org/wiki/Q938398",
-          "display_name": "Kerogen",
-          "level": 4,
-          "score": 0.6859872341156006
-        },
-        {
-          "id": "https://openalex.org/C202189072",
-          "wikidata": "https://www.wikidata.org/wiki/Q1929999",
-          "display_name": "Hydrogen production",
-          "level": 3,
-          "score": 0.6543399095535278
-        },
-        {
-          "id": "https://openalex.org/C2776957854",
-          "wikidata": "https://www.wikidata.org/wiki/Q214403",
-          "display_name": "Brine",
-          "level": 2,
-          "score": 0.6062856316566467
-        },
-        {
-          "id": "https://openalex.org/C512968161",
-          "wikidata": "https://www.wikidata.org/wiki/Q556",
-          "display_name": "Hydrogen",
-          "level": 2,
-          "score": 0.5873373746871948
-        },
-        {
-          "id": "https://openalex.org/C95950515",
-          "wikidata": "https://www.wikidata.org/wiki/Q3081242",
-          "display_name": "Shale oil",
-          "level": 3,
-          "score": 0.49118348956108093
-        },
-        {
-          "id": "https://openalex.org/C68044625",
-          "wikidata": "https://www.wikidata.org/wiki/Q1203442",
-          "display_name": "Hydrogen storage",
-          "level": 3,
-          "score": 0.46193376183509827
-        },
-        {
-          "id": "https://openalex.org/C39432304",
-          "wikidata": "https://www.wikidata.org/wiki/Q188847",
-          "display_name": "Environmental science",
-          "level": 0,
-          "score": 0.44012048840522766
-        },
-        {
-          "id": "https://openalex.org/C158787203",
-          "wikidata": "https://www.wikidata.org/wiki/Q900291",
-          "display_name": "Total organic carbon",
-          "level": 2,
-          "score": 0.4375855028629303
-        },
-        {
-          "id": "https://openalex.org/C39380314",
-          "wikidata": "https://www.wikidata.org/wiki/Q478859",
-          "display_name": "Hydrogen economy",
-          "level": 4,
-          "score": 0.42087432742118835
-        },
-        {
-          "id": "https://openalex.org/C530467964",
-          "wikidata": "https://www.wikidata.org/wiki/Q1997",
-          "display_name": "Carbon dioxide",
-          "level": 2,
-          "score": 0.4134473204612732
-        },
-        {
-          "id": "https://openalex.org/C185592680",
-          "wikidata": "https://www.wikidata.org/wiki/Q2329",
-          "display_name": "Chemistry",
-          "level": 0,
-          "score": 0.4067996144294739
-        },
-        {
-          "id": "https://openalex.org/C548081761",
-          "wikidata": "https://www.wikidata.org/wiki/Q180388",
-          "display_name": "Waste management",
-          "level": 1,
-          "score": 0.3727722764015198
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.3291545808315277
-        },
-        {
-          "id": "https://openalex.org/C107872376",
-          "wikidata": "https://www.wikidata.org/wiki/Q321355",
-          "display_name": "Environmental chemistry",
-          "level": 1,
-          "score": 0.3264228105545044
-        },
-        {
-          "id": "https://openalex.org/C126559015",
-          "wikidata": "https://www.wikidata.org/wiki/Q1988844",
-          "display_name": "Source rock",
-          "level": 3,
-          "score": 0.25841024518013
-        },
-        {
-          "id": "https://openalex.org/C178790620",
-          "wikidata": "https://www.wikidata.org/wiki/Q11351",
-          "display_name": "Organic chemistry",
-          "level": 1,
-          "score": 0.10420718789100647
-        },
-        {
-          "id": "https://openalex.org/C127413603",
-          "wikidata": "https://www.wikidata.org/wiki/Q11023",
-          "display_name": "Engineering",
-          "level": 0,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1016/j.est.2023.106986",
-          "doi": "https://doi.org/10.1016/j.est.2023.106986",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/j.est.2023.106986",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S2764865925",
-            "display_name": "Journal of Energy Storage",
-            "issn_l": "2352-152X",
-            "issn": [
-              "2352-152X",
-              "2352-1538"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-c",
-              "jufo-2",
-              "norway-1",
-              "poland-100",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Journal of Energy Storage",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "score": 0.9853000044822693,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
-        },
-        {
-          "score": 0.5351999998092651,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320322323",
-          "display_name": "King Fahd University of Petroleum and Minerals",
-          "ror": "https://ror.org/03yez3163"
-        },
-        {
-          "id": "https://openalex.org/F4320336956",
-          "display_name": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals",
-          "ror": null
-        }
-      ],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 59,
-      "referenced_works": [
-        "https://openalex.org/W2100744163",
-        "https://openalex.org/W2531450076",
-        "https://openalex.org/W2742199217",
-        "https://openalex.org/W2807040818",
-        "https://openalex.org/W2899624831",
-        "https://openalex.org/W2928283622",
-        "https://openalex.org/W2929651773",
-        "https://openalex.org/W2982988459",
-        "https://openalex.org/W2987521876",
-        "https://openalex.org/W3017837318",
-        "https://openalex.org/W3042917098",
-        "https://openalex.org/W3113047742",
-        "https://openalex.org/W3117594052",
-        "https://openalex.org/W3120083494",
-        "https://openalex.org/W3124910592",
-        "https://openalex.org/W3154481162",
-        "https://openalex.org/W3160605717",
-        "https://openalex.org/W3164382478",
-        "https://openalex.org/W3169117172",
-        "https://openalex.org/W3172870735",
-        "https://openalex.org/W3173855053",
-        "https://openalex.org/W3201622017",
-        "https://openalex.org/W3205997185",
-        "https://openalex.org/W3206913502",
-        "https://openalex.org/W3211050529",
-        "https://openalex.org/W3216421712",
-        "https://openalex.org/W4200053550",
-        "https://openalex.org/W4200344755",
-        "https://openalex.org/W4206652799",
-        "https://openalex.org/W4213030173",
-        "https://openalex.org/W4213052224",
-        "https://openalex.org/W4213297735",
-        "https://openalex.org/W4214703750",
-        "https://openalex.org/W4220663178",
-        "https://openalex.org/W4220703952",
-        "https://openalex.org/W4221004331",
-        "https://openalex.org/W4221124994",
-        "https://openalex.org/W4224124227",
-        "https://openalex.org/W4224243020",
-        "https://openalex.org/W4224254193",
-        "https://openalex.org/W4229378929",
-        "https://openalex.org/W4280491920",
-        "https://openalex.org/W4280589739",
-        "https://openalex.org/W4281646739",
-        "https://openalex.org/W4281938260",
-        "https://openalex.org/W4283019841",
-        "https://openalex.org/W4283368933",
-        "https://openalex.org/W4283396917",
-        "https://openalex.org/W4284967692",
-        "https://openalex.org/W4285007039",
-        "https://openalex.org/W4285040342",
-        "https://openalex.org/W4291335310",
-        "https://openalex.org/W4293002981",
-        "https://openalex.org/W4293433883",
-        "https://openalex.org/W4294741325",
-        "https://openalex.org/W4296181550",
-        "https://openalex.org/W4297179548",
-        "https://openalex.org/W4298624635",
-        "https://openalex.org/W4309114627"
-      ],
-      "related_works": [
-        "https://openalex.org/W4320719921",
-        "https://openalex.org/W4297179548",
-        "https://openalex.org/W4281938260",
-        "https://openalex.org/W4285040342",
-        "https://openalex.org/W4366494153",
-        "https://openalex.org/W4412990113",
-        "https://openalex.org/W4410633965",
-        "https://openalex.org/W4365812584",
-        "https://openalex.org/W4365456076",
-        "https://openalex.org/W4401480420"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4323870306",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 16
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 19
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 17
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 7
-        }
-      ],
-      "updated_date": "2026-12-01T09:48:08.866793",
-      "created_date": "2023-03-11T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W4402214631",
       "doi": "https://doi.org/10.1016/j.fuel.2024.132964",
       "title": "Hydrogen adsorption kinetics in organic-Rich shale reservoir rocks for seasonal geological storage",
@@ -4012,9 +3254,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.75
         }
       ],
       "study_designs": [],
@@ -5179,13 +4421,13 @@
         "currency": "USD",
         "value_usd": 2460
       },
-      "fwci": 12.0532,
+      "fwci": 11.8728,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98600676,
+        "value": 0.98522486,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6414,45 +5656,43 @@
       "created_date": "2026-03-03T00:00:00"
     },
     {
-      "id": "https://openalex.org/W7139968901",
-      "doi": "https://doi.org/10.1016/j.fuel.2026.139207",
-      "title": "Molecular and surface transformations governing hydrogen generation in thermally treated organic-rich mudrocks",
-      "display_name": "Molecular and surface transformations governing hydrogen generation in thermally treated organic-rich mudrocks",
+      "id": "https://openalex.org/W4323870306",
+      "doi": "https://doi.org/10.1016/j.est.2023.106986",
+      "title": "Organic-rich source rock/H2/brine interactions: Implications for underground hydrogen storage and methane production",
+      "display_name": "Organic-rich source rock/H2/brine interactions: Implications for underground hydrogen storage and methane production",
       "alternate_titles": [],
-      "publication_year": 2026,
-      "publication_date": "2026-03-21",
+      "publication_year": 2023,
+      "publication_date": "2023-03-09",
       "publication_date_precision": "day",
       "ids": {
-        "openalex": "https://openalex.org/W7139968901",
-        "doi": "https://doi.org/10.1016/j.fuel.2026.139207"
+        "openalex": "https://openalex.org/W4323870306",
+        "doi": "https://doi.org/10.1016/j.est.2023.106986"
       },
       "language": "en",
       "primary_location": {
-        "id": "doi:10.1016/j.fuel.2026.139207",
-        "doi": "https://doi.org/10.1016/j.fuel.2026.139207",
+        "id": "doi:10.1016/j.est.2023.106986",
+        "doi": "https://doi.org/10.1016/j.est.2023.106986",
         "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/j.fuel.2026.139207",
+        "landing_page_url": "https://doi.org/10.1016/j.est.2023.106986",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S164770093",
-          "display_name": "Fuel",
-          "issn_l": "0016-2361",
+          "id": "https://openalex.org/S2764865925",
+          "display_name": "Journal of Energy Storage",
+          "issn_l": "2352-152X",
           "issn": [
-            "0016-2361",
-            "1873-7153"
+            "2352-152X",
+            "2352-1538"
           ],
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
           "is_suspected_hijacked": false,
           "listed_in": [
-            "anvur-scientific",
             "cwts-core",
-            "dongbi-a",
+            "dongbi-c",
             "jufo-2",
-            "ki-jl-2",
-            "norway-2",
-            "poland-140",
+            "norway-1",
+            "poland-100",
             "russia-white-list-1",
             "vabb-shw"
           ],
@@ -6471,12 +5711,12 @@
         "version": "publishedVersion",
         "is_accepted": true,
         "is_published": true,
-        "raw_source_name": "Fuel",
+        "raw_source_name": "Journal of Energy Storage",
         "raw_type": "journal-article"
       },
       "parent_works": [],
       "lineage": [
-        "https://openalex.org/W7139968901"
+        "https://openalex.org/W4323870306"
       ],
       "child_works_count": 0,
       "pull_notice_works": [],
@@ -6495,55 +5735,12 @@
         {
           "author_position": "first",
           "author": {
-            "id": "https://openalex.org/A5106908772",
-            "display_name": "Adamu Kimayim Gaduwang",
+            "id": "https://openalex.org/A5059738250",
+            "display_name": "Ahmed Zarzor Al-Yaseri",
             "type": null,
-            "orcid": "https://orcid.org/0009-0009-8749-785X",
+            "orcid": "https://orcid.org/0000-0001-9094-1258",
             "observed_orcids": [
-              "https://orcid.org/0009-0009-8749-785X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Adamu Kimayim Gaduwang",
-          "raw_affiliation_strings": [
-            "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia"
-          ],
-          "raw_orcid": "https://orcid.org/0009-0009-8749-785X",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5074883327",
-            "display_name": "Bassam Tawabini",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-0096-2723",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-0096-2723"
+              "https://orcid.org/0000-0001-9094-1258"
             ]
           },
           "acted_on_behalf_of": [],
@@ -6564,14 +5761,14 @@
           ],
           "is_corresponding": true,
           "contributor_roles": [],
-          "raw_author_name": "Bassam Tawabini",
+          "raw_author_name": "Ahmed Al-Yaseri",
           "raw_affiliation_strings": [
-            "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia"
+            "Center of Integrative Petroleum Research (CIPR), College of Petroleum Engineering and Geoscience, King Fahd University of Petroleum and Minerals, Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
             {
-              "raw_affiliation_string": "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia",
+              "raw_affiliation_string": "Center of Integrative Petroleum Research (CIPR), College of Petroleum Engineering and Geoscience, King Fahd University of Petroleum and Minerals, Saudi Arabia",
               "institution_ids": [
                 "https://openalex.org/I134085113"
               ]
@@ -6607,14 +5804,14 @@
           ],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Israa S. Abu-Mahfouz",
+          "raw_author_name": "Israa S. Abu-Mahfouz",
           "raw_affiliation_strings": [
-            "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia"
+            "Department of Geosciences, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran 31261, Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
             {
-              "raw_affiliation_string": "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia",
+              "raw_affiliation_string": "Department of Geosciences, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals, Dhahran 31261, Saudi Arabia",
               "institution_ids": [
                 "https://openalex.org/I134085113"
               ]
@@ -6624,42 +5821,42 @@
         {
           "author_position": "middle",
           "author": {
-            "id": "https://openalex.org/A5060497833",
-            "display_name": "Kion Norrman",
+            "id": "https://openalex.org/A5086234953",
+            "display_name": "Nurudeen Peter Yekeen",
             "type": null,
-            "orcid": "https://orcid.org/0000-0001-9355-7569",
+            "orcid": "https://orcid.org/0000-0001-6738-7893",
             "observed_orcids": [
-              "https://orcid.org/0000-0001-9355-7569"
+              "https://orcid.org/0000-0001-6738-7893"
             ]
           },
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
+              "id": "https://openalex.org/I12079687",
+              "display_name": "Edith Cowan University",
+              "ror": "https://ror.org/05jhnwe22",
+              "country_code": "AU",
               "type": "education",
               "lineage": [
-                "https://openalex.org/I134085113"
+                "https://openalex.org/I12079687"
               ]
             }
           ],
           "countries": [
-            "SA"
+            "AU"
           ],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Kion Norrman",
+          "raw_author_name": "Nurudeen Yekeen",
           "raw_affiliation_strings": [
-            "Center for Integrative Petroleum Research (CIPR), College of Petroleum Engineering and Geoscience, King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia"
+            "School of Engineering, Edith Cowan University, Joondalup 6027, WA, Australia"
           ],
-          "raw_orcid": "https://orcid.org/0000-0001-9355-7569",
+          "raw_orcid": null,
           "affiliations": [
             {
-              "raw_affiliation_string": "Center for Integrative Petroleum Research (CIPR), College of Petroleum Engineering and Geoscience, King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia",
+              "raw_affiliation_string": "School of Engineering, Edith Cowan University, Joondalup 6027, WA, Australia",
               "institution_ids": [
-                "https://openalex.org/I134085113"
+                "https://openalex.org/I12079687"
               ]
             }
           ]
@@ -6667,77 +5864,69 @@
         {
           "author_position": "last",
           "author": {
-            "id": "https://openalex.org/A5059738250",
-            "display_name": "Ahmed Zarzor Al-Yaseri",
+            "id": "https://openalex.org/A5067006188",
+            "display_name": "Domenik Wolff-Boenisch",
             "type": null,
-            "orcid": "https://orcid.org/0000-0001-9094-1258",
+            "orcid": "https://orcid.org/0000-0002-2993-4259",
             "observed_orcids": [
-              "https://orcid.org/0000-0001-9094-1258"
+              "https://orcid.org/0000-0002-2993-4259"
             ]
           },
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
+              "id": "https://openalex.org/I205640436",
+              "display_name": "Curtin University",
+              "ror": "https://ror.org/02n415q13",
+              "country_code": "AU",
               "type": "education",
               "lineage": [
-                "https://openalex.org/I134085113"
+                "https://openalex.org/I205640436"
               ]
             }
           ],
           "countries": [
-            "SA"
+            "AU"
           ],
-          "is_corresponding": true,
+          "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Ahmed Al-Yaseri",
+          "raw_author_name": "Domenik Wolff-Boenisch",
           "raw_affiliation_strings": [
-            "Center for Integrative Petroleum Research (CIPR), College of Petroleum Engineering and Geoscience, King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia",
-            "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia"
+            "School of Earth and Planetary Sciences, Curtin University, Kensington 6151, Western Australia, Australia"
           ],
-          "raw_orcid": "https://orcid.org/0000-0001-9094-1258",
+          "raw_orcid": null,
           "affiliations": [
             {
-              "raw_affiliation_string": "Center for Integrative Petroleum Research (CIPR), College of Petroleum Engineering and Geoscience, King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia",
+              "raw_affiliation_string": "School of Earth and Planetary Sciences, Curtin University, Kensington 6151, Western Australia, Australia",
               "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
+                "https://openalex.org/I205640436"
               ]
             }
           ]
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 3,
       "corresponding_author_ids": [
-        "https://openalex.org/A5059738250",
-        "https://openalex.org/A5074883327"
+        "https://openalex.org/A5059738250"
       ],
       "corresponding_institution_ids": [
         "https://openalex.org/I134085113"
       ],
       "apc_list": {
-        "value": 4330,
+        "value": 2760,
         "currency": "USD",
-        "value_usd": 4330
+        "value_usd": 2760
       },
       "apc_paid": null,
-      "fwci": 6.0266,
+      "fwci": 4.0941,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 3,
+      "cited_by_count": 59,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94675056,
+        "value": 0.95603236,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6746,26 +5935,26 @@
         "max": 98
       },
       "biblio": {
-        "volume": "422",
+        "volume": "63",
         "issue": null,
-        "first_page": "139207",
-        "last_page": "139207"
+        "first_page": "106986",
+        "last_page": "106986"
       },
       "is_retracted": false,
       "is_pulled": false,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
-        "id": "https://openalex.org/T10399",
-        "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "score": 0.9980000257492065,
+        "id": "https://openalex.org/T11302",
+        "display_name": "CO2 Sequestration and Geologic Interactions",
+        "score": 0.6025000214576721,
         "subfield": {
-          "id": "https://openalex.org/subfields/1907",
-          "display_name": "Geology"
+          "id": "https://openalex.org/subfields/2305",
+          "display_name": "Environmental Engineering"
         },
         "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
         },
         "domain": {
           "id": "https://openalex.org/domains/3",
@@ -6774,9 +5963,26 @@
       },
       "topics": [
         {
+          "id": "https://openalex.org/T11302",
+          "display_name": "CO2 Sequestration and Geologic Interactions",
+          "score": 0.6025000214576721,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2305",
+            "display_name": "Environmental Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
           "id": "https://openalex.org/T10399",
           "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.9980000257492065,
+          "score": 0.3662000000476837,
           "subfield": {
             "id": "https://openalex.org/subfields/1907",
             "display_name": "Geology"
@@ -6791,12 +5997,12 @@
           }
         },
         {
-          "id": "https://openalex.org/T10088",
-          "display_name": "Thermochemical Biomass Conversion Processes",
-          "score": 0.00019999999494757503,
+          "id": "https://openalex.org/T11007",
+          "display_name": "Hybrid Renewable Energy Systems",
+          "score": 0.00559999980032444,
           "subfield": {
-            "id": "https://openalex.org/subfields/2103",
-            "display_name": "Fuel Technology"
+            "id": "https://openalex.org/subfields/2102",
+            "display_name": "Energy Engineering and Power Technology"
           },
           "field": {
             "id": "https://openalex.org/fields/21",
@@ -6806,219 +6012,256 @@
             "id": "https://openalex.org/domains/3",
             "display_name": "Physical Sciences"
           }
-        },
-        {
-          "id": "https://openalex.org/T12218",
-          "display_name": "Coal and Its By-products",
-          "score": 0.00019999999494757503,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
         }
       ],
       "keywords": [
         {
-          "id": "https://openalex.org/keywords/hydrogen-production",
-          "display_name": "hydrogen production",
-          "score": 0.8569999933242798
+          "id": "https://openalex.org/keywords/underground-hydrogen-storage",
+          "display_name": "underground hydrogen storage",
+          "score": 0.9940000176429749
         },
         {
-          "id": "https://openalex.org/keywords/organic-rich-mudrocks",
-          "display_name": "organic-rich mudrocks",
-          "score": 0.8389999866485596
+          "id": "https://openalex.org/keywords/organic-rich-shale",
+          "display_name": "organic-rich shale",
+          "score": 0.8410000205039978
         },
         {
-          "id": "https://openalex.org/keywords/heat-treatment",
-          "display_name": "heat treatment",
-          "score": 0.8320000171661377
+          "id": "https://openalex.org/keywords/kerogen",
+          "display_name": "kerogen",
+          "score": 0.6959999799728394
         },
         {
-          "id": "https://openalex.org/keywords/pyrolysis",
-          "display_name": "pyrolysis",
-          "score": 0.9169999957084656
+          "id": "https://openalex.org/keywords/interfacial-tension",
+          "display_name": "interfacial tension",
+          "score": 0.8090000152587891
         },
         {
-          "id": "https://openalex.org/keywords/dehydrogenation",
-          "display_name": "dehydrogenation",
-          "score": 0.8880000114440918
+          "id": "https://openalex.org/keywords/contact-angle",
+          "display_name": "contact angle",
+          "score": 0.9940000176429749
         },
         {
-          "id": "https://openalex.org/keywords/hydrocarbon-cracking",
-          "display_name": "hydrocarbon cracking",
-          "score": 0.7649999856948853
+          "id": "https://openalex.org/keywords/brine",
+          "display_name": "brine",
+          "score": 0.5389999747276306
         },
         {
-          "id": "https://openalex.org/keywords/decarboxylation",
-          "display_name": "decarboxylation",
-          "score": 0.996999979019165
+          "id": "https://openalex.org/keywords/oil-shale",
+          "display_name": "oil shale",
+          "score": 0.6669999957084656
         },
         {
-          "id": "https://openalex.org/keywords/aromaticity",
-          "display_name": "aromaticity",
-          "score": 0.4009999930858612
+          "id": "https://openalex.org/keywords/shale-fluid-interaction",
+          "display_name": "shale-fluid interaction",
+          "score": 0.7689999938011169
         },
         {
-          "id": "https://openalex.org/keywords/functional-group-transformation",
-          "display_name": "functional group transformation",
-          "score": 0.593999981880188
+          "id": "https://openalex.org/keywords/methane-production",
+          "display_name": "methane production",
+          "score": 0.6309999823570251
         },
         {
-          "id": "https://openalex.org/keywords/organo-mineral-interactions",
-          "display_name": "organo-mineral interactions",
-          "score": 0.7910000085830688
+          "id": "https://openalex.org/keywords/decarbonization",
+          "display_name": "decarbonization",
+          "score": 0.6579999923706055
         },
         {
-          "id": "https://openalex.org/keywords/porosity-evolution",
-          "display_name": "porosity evolution",
-          "score": 0.6420000195503235
+          "id": "https://openalex.org/keywords/shale-wettability",
+          "display_name": "shale wettability",
+          "score": 0.4970000088214874
         },
         {
-          "id": "https://openalex.org/keywords/gas-migration",
-          "display_name": "gas migration",
-          "score": 0.640999972820282
+          "id": "https://openalex.org/keywords/high-pressure-injection",
+          "display_name": "high-pressure injection",
+          "score": 0.3619999885559082
         },
         {
-          "id": "https://openalex.org/keywords/geologic-hydrogen",
-          "display_name": "geologic hydrogen",
-          "score": 0.621999979019165
+          "id": "https://openalex.org/keywords/hydrogen-sulfide",
+          "display_name": "hydrogen sulfide",
+          "score": 0.4180000126361847
         },
         {
-          "id": "https://openalex.org/keywords/clean-energy",
-          "display_name": "clean energy",
-          "score": 0.6790000200271606
+          "id": "https://openalex.org/keywords/hydrogen-economy",
+          "display_name": "hydrogen economy",
+          "score": 0.4519999921321869
         }
       ],
       "concepts": [
         {
-          "id": "https://openalex.org/C192562407",
-          "wikidata": "https://www.wikidata.org/wiki/Q228736",
-          "display_name": "Materials science",
-          "level": 0,
-          "score": 0.5435000061988831
-        },
-        {
-          "id": "https://openalex.org/C42360764",
-          "wikidata": "https://www.wikidata.org/wiki/Q83588",
-          "display_name": "Chemical engineering",
-          "level": 1,
-          "score": 0.5378999710083008
-        },
-        {
-          "id": "https://openalex.org/C512968161",
-          "wikidata": "https://www.wikidata.org/wiki/Q556",
-          "display_name": "Hydrogen",
+          "id": "https://openalex.org/C153127940",
+          "wikidata": "https://www.wikidata.org/wiki/Q221378",
+          "display_name": "Oil shale",
           "level": 2,
-          "score": 0.5336999893188477
+          "score": 0.8055096864700317
+        },
+        {
+          "id": "https://openalex.org/C516920438",
+          "wikidata": "https://www.wikidata.org/wiki/Q37129",
+          "display_name": "Methane",
+          "level": 2,
+          "score": 0.6911619901657104
+        },
+        {
+          "id": "https://openalex.org/C2779196632",
+          "wikidata": "https://www.wikidata.org/wiki/Q938398",
+          "display_name": "Kerogen",
+          "level": 4,
+          "score": 0.6859872341156006
         },
         {
           "id": "https://openalex.org/C202189072",
           "wikidata": "https://www.wikidata.org/wiki/Q1929999",
           "display_name": "Hydrogen production",
           "level": 3,
-          "score": 0.5213000178337097
+          "score": 0.6543399095535278
         },
         {
-          "id": "https://openalex.org/C2776799497",
-          "wikidata": "https://www.wikidata.org/wiki/Q484298",
-          "display_name": "Surface (topology)",
+          "id": "https://openalex.org/C2776957854",
+          "wikidata": "https://www.wikidata.org/wiki/Q214403",
+          "display_name": "Brine",
           "level": 2,
-          "score": 0.4187000095844269
+          "score": 0.6062856316566467
+        },
+        {
+          "id": "https://openalex.org/C512968161",
+          "wikidata": "https://www.wikidata.org/wiki/Q556",
+          "display_name": "Hydrogen",
+          "level": 2,
+          "score": 0.5873373746871948
+        },
+        {
+          "id": "https://openalex.org/C95950515",
+          "wikidata": "https://www.wikidata.org/wiki/Q3081242",
+          "display_name": "Shale oil",
+          "level": 3,
+          "score": 0.49118348956108093
+        },
+        {
+          "id": "https://openalex.org/C68044625",
+          "wikidata": "https://www.wikidata.org/wiki/Q1203442",
+          "display_name": "Hydrogen storage",
+          "level": 3,
+          "score": 0.46193376183509827
+        },
+        {
+          "id": "https://openalex.org/C39432304",
+          "wikidata": "https://www.wikidata.org/wiki/Q188847",
+          "display_name": "Environmental science",
+          "level": 0,
+          "score": 0.44012048840522766
+        },
+        {
+          "id": "https://openalex.org/C158787203",
+          "wikidata": "https://www.wikidata.org/wiki/Q900291",
+          "display_name": "Total organic carbon",
+          "level": 2,
+          "score": 0.4375855028629303
+        },
+        {
+          "id": "https://openalex.org/C39380314",
+          "wikidata": "https://www.wikidata.org/wiki/Q478859",
+          "display_name": "Hydrogen economy",
+          "level": 4,
+          "score": 0.42087432742118835
+        },
+        {
+          "id": "https://openalex.org/C530467964",
+          "wikidata": "https://www.wikidata.org/wiki/Q1997",
+          "display_name": "Carbon dioxide",
+          "level": 2,
+          "score": 0.4134473204612732
         },
         {
           "id": "https://openalex.org/C185592680",
           "wikidata": "https://www.wikidata.org/wiki/Q2329",
           "display_name": "Chemistry",
           "level": 0,
-          "score": 0.36340001225471497
+          "score": 0.4067996144294739
         },
         {
-          "id": "https://openalex.org/C3020116064",
-          "wikidata": "https://www.wikidata.org/wiki/Q11473",
-          "display_name": "Heat generation",
-          "level": 2,
-          "score": 0.335099995136261
-        },
-        {
-          "id": "https://openalex.org/C204530211",
-          "wikidata": "https://www.wikidata.org/wiki/Q752823",
-          "display_name": "Thermal",
-          "level": 2,
-          "score": 0.3276999890804291
-        },
-        {
-          "id": "https://openalex.org/C199289684",
-          "wikidata": "https://www.wikidata.org/wiki/Q83353",
-          "display_name": "Mineralogy",
+          "id": "https://openalex.org/C548081761",
+          "wikidata": "https://www.wikidata.org/wiki/Q180388",
+          "display_name": "Waste management",
           "level": 1,
-          "score": 0.3111000061035156
+          "score": 0.3727722764015198
         },
         {
-          "id": "https://openalex.org/C97355855",
-          "wikidata": "https://www.wikidata.org/wiki/Q11473",
-          "display_name": "Thermodynamics",
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.3291545808315277
+        },
+        {
+          "id": "https://openalex.org/C107872376",
+          "wikidata": "https://www.wikidata.org/wiki/Q321355",
+          "display_name": "Environmental chemistry",
           "level": 1,
-          "score": 0.2987000048160553
+          "score": 0.3264228105545044
         },
         {
-          "id": "https://openalex.org/C2993084020",
-          "wikidata": "https://www.wikidata.org/wiki/Q556",
-          "display_name": "Hydrogen molecule",
+          "id": "https://openalex.org/C126559015",
+          "wikidata": "https://www.wikidata.org/wiki/Q1988844",
+          "display_name": "Source rock",
           "level": 3,
-          "score": 0.28450000286102295
+          "score": 0.25841024518013
         },
         {
-          "id": "https://openalex.org/C115537861",
-          "wikidata": "https://www.wikidata.org/wiki/Q7645993",
-          "display_name": "Surface modification",
-          "level": 2,
-          "score": 0.2565000057220459
-        },
-        {
-          "id": "https://openalex.org/C179104552",
-          "wikidata": "https://www.wikidata.org/wiki/Q11165",
-          "display_name": "Inorganic chemistry",
+          "id": "https://openalex.org/C178790620",
+          "wikidata": "https://www.wikidata.org/wiki/Q11351",
+          "display_name": "Organic chemistry",
           "level": 1,
-          "score": 0.2515000104904175
+          "score": 0.10420718789100647
+        },
+        {
+          "id": "https://openalex.org/C127413603",
+          "wikidata": "https://www.wikidata.org/wiki/Q11023",
+          "display_name": "Engineering",
+          "level": 0,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0
         }
       ],
       "mesh": [],
       "locations_count": 1,
       "locations": [
         {
-          "id": "doi:10.1016/j.fuel.2026.139207",
-          "doi": "https://doi.org/10.1016/j.fuel.2026.139207",
+          "id": "doi:10.1016/j.est.2023.106986",
+          "doi": "https://doi.org/10.1016/j.est.2023.106986",
           "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/j.fuel.2026.139207",
+          "landing_page_url": "https://doi.org/10.1016/j.est.2023.106986",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S164770093",
-            "display_name": "Fuel",
-            "issn_l": "0016-2361",
+            "id": "https://openalex.org/S2764865925",
+            "display_name": "Journal of Energy Storage",
+            "issn_l": "2352-152X",
             "issn": [
-              "0016-2361",
-              "1873-7153"
+              "2352-152X",
+              "2352-1538"
             ],
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
             "is_suspected_hijacked": false,
             "listed_in": [
-              "anvur-scientific",
               "cwts-core",
-              "dongbi-a",
+              "dongbi-c",
               "jufo-2",
-              "ki-jl-2",
-              "norway-2",
-              "poland-140",
+              "norway-1",
+              "poland-100",
               "russia-white-list-1",
               "vabb-shw"
             ],
@@ -7037,111 +6280,138 @@
           "version": "publishedVersion",
           "is_accepted": true,
           "is_published": true,
-          "raw_source_name": "Fuel",
+          "raw_source_name": "Journal of Energy Storage",
           "raw_type": "journal-article"
         }
       ],
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.878000020980835,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.9853000044822693
+        },
+        {
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
       "awards": [],
-      "funders": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322323",
+          "display_name": "King Fahd University of Petroleum and Minerals",
+          "ror": "https://ror.org/03yez3163"
+        },
+        {
+          "id": "https://openalex.org/F4320336956",
+          "display_name": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals",
+          "ror": null
+        }
+      ],
       "has_content": {
         "pdf": false,
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 60,
+      "referenced_works_count": 59,
       "referenced_works": [
-        "https://openalex.org/W81898466",
-        "https://openalex.org/W1989727659",
-        "https://openalex.org/W2006371566",
-        "https://openalex.org/W2014548028",
-        "https://openalex.org/W2045805662",
-        "https://openalex.org/W2055644507",
-        "https://openalex.org/W2592146765",
-        "https://openalex.org/W2593904752",
-        "https://openalex.org/W2621021738",
-        "https://openalex.org/W2667260292",
-        "https://openalex.org/W2750655106",
-        "https://openalex.org/W2893134168",
-        "https://openalex.org/W2894163503",
-        "https://openalex.org/W2913881490",
-        "https://openalex.org/W2965019317",
-        "https://openalex.org/W3006743285",
-        "https://openalex.org/W3154568662",
-        "https://openalex.org/W3159546814",
-        "https://openalex.org/W3173570437",
-        "https://openalex.org/W3188653631",
-        "https://openalex.org/W3217737328",
+        "https://openalex.org/W2100744163",
+        "https://openalex.org/W2531450076",
+        "https://openalex.org/W2742199217",
+        "https://openalex.org/W2807040818",
+        "https://openalex.org/W2899624831",
+        "https://openalex.org/W2928283622",
+        "https://openalex.org/W2929651773",
+        "https://openalex.org/W2982988459",
+        "https://openalex.org/W2987521876",
+        "https://openalex.org/W3017837318",
+        "https://openalex.org/W3042917098",
+        "https://openalex.org/W3113047742",
+        "https://openalex.org/W3117594052",
+        "https://openalex.org/W3120083494",
+        "https://openalex.org/W3124910592",
+        "https://openalex.org/W3154481162",
+        "https://openalex.org/W3160605717",
+        "https://openalex.org/W3164382478",
+        "https://openalex.org/W3169117172",
+        "https://openalex.org/W3172870735",
+        "https://openalex.org/W3173855053",
+        "https://openalex.org/W3201622017",
+        "https://openalex.org/W3205997185",
+        "https://openalex.org/W3206913502",
+        "https://openalex.org/W3211050529",
+        "https://openalex.org/W3216421712",
+        "https://openalex.org/W4200053550",
         "https://openalex.org/W4200344755",
-        "https://openalex.org/W4200596323",
-        "https://openalex.org/W4205198406",
-        "https://openalex.org/W4211147262",
-        "https://openalex.org/W4211166119",
-        "https://openalex.org/W4213011765",
+        "https://openalex.org/W4206652799",
         "https://openalex.org/W4213030173",
-        "https://openalex.org/W4214583464",
-        "https://openalex.org/W4224246016",
-        "https://openalex.org/W4224871662",
-        "https://openalex.org/W4285606393",
-        "https://openalex.org/W4290851694",
-        "https://openalex.org/W4308697139",
-        "https://openalex.org/W4313647016",
-        "https://openalex.org/W4317624039",
-        "https://openalex.org/W4385336929",
-        "https://openalex.org/W4386399603",
-        "https://openalex.org/W4387771515",
-        "https://openalex.org/W4388024484",
-        "https://openalex.org/W4389394503",
-        "https://openalex.org/W4392179237",
-        "https://openalex.org/W4392546607",
-        "https://openalex.org/W4400108395",
-        "https://openalex.org/W4401431958",
-        "https://openalex.org/W4402100667",
-        "https://openalex.org/W4406505135",
-        "https://openalex.org/W4406606527",
-        "https://openalex.org/W4406654733",
-        "https://openalex.org/W4406812349",
-        "https://openalex.org/W4408658244",
-        "https://openalex.org/W4409589956",
-        "https://openalex.org/W4409916208",
-        "https://openalex.org/W4410912890",
-        "https://openalex.org/W4411485386",
-        "https://openalex.org/W4412427690",
-        "https://openalex.org/W4412523248",
-        "https://openalex.org/W4413308226",
-        "https://openalex.org/W4414086352",
-        "https://openalex.org/W4414620863"
+        "https://openalex.org/W4213052224",
+        "https://openalex.org/W4213297735",
+        "https://openalex.org/W4214703750",
+        "https://openalex.org/W4220663178",
+        "https://openalex.org/W4220703952",
+        "https://openalex.org/W4221004331",
+        "https://openalex.org/W4221124994",
+        "https://openalex.org/W4224124227",
+        "https://openalex.org/W4224243020",
+        "https://openalex.org/W4224254193",
+        "https://openalex.org/W4229378929",
+        "https://openalex.org/W4280491920",
+        "https://openalex.org/W4280589739",
+        "https://openalex.org/W4281646739",
+        "https://openalex.org/W4281938260",
+        "https://openalex.org/W4283019841",
+        "https://openalex.org/W4283368933",
+        "https://openalex.org/W4283396917",
+        "https://openalex.org/W4284967692",
+        "https://openalex.org/W4285007039",
+        "https://openalex.org/W4285040342",
+        "https://openalex.org/W4291335310",
+        "https://openalex.org/W4293002981",
+        "https://openalex.org/W4293433883",
+        "https://openalex.org/W4294741325",
+        "https://openalex.org/W4296181550",
+        "https://openalex.org/W4297179548",
+        "https://openalex.org/W4298624635",
+        "https://openalex.org/W4309114627"
       ],
       "related_works": [
-        "https://openalex.org/W7220851773",
-        "https://openalex.org/W7128598890",
-        "https://openalex.org/W7135183421",
-        "https://openalex.org/W4402100667",
-        "https://openalex.org/W4409916208",
-        "https://openalex.org/W7162303698",
-        "https://openalex.org/W4385336929",
-        "https://openalex.org/W4285606393",
-        "https://openalex.org/W4399186496",
-        "https://openalex.org/W7162303514"
+        "https://openalex.org/W4320719921",
+        "https://openalex.org/W4297179548",
+        "https://openalex.org/W4281938260",
+        "https://openalex.org/W4285040342",
+        "https://openalex.org/W4366494153",
+        "https://openalex.org/W4412990113",
+        "https://openalex.org/W4410633965",
+        "https://openalex.org/W4365812584",
+        "https://openalex.org/W4365456076",
+        "https://openalex.org/W4401480420"
       ],
       "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7139968901",
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4323870306",
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 3
+          "cited_by_count": 16
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 19
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 17
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 7
         }
       ],
-      "updated_date": "2026-11-16T12:05:36.265796",
-      "created_date": "2026-03-22T00:00:00"
+      "updated_date": "2026-12-01T09:48:08.866793",
+      "created_date": "2023-03-11T00:00:00"
     },
     {
       "id": "https://openalex.org/W4410633965",
@@ -7791,19 +7061,19 @@
         "value_usd": 4500
       },
       "apc_paid": null,
-      "fwci": 2.8763,
+      "fwci": 3.0565,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 15,
+      "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90780356,
+        "value": 0.91646671,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 96,
-        "max": 97
+        "min": 97,
+        "max": 98
       },
       "biblio": {
         "volume": "39",
@@ -8089,9 +7359,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.8485000133514404,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.8485000133514404
         }
       ],
       "study_designs": [],
@@ -9023,15 +8293,745 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2025,
           "cited_by_count": 11
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2025-05-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W7139968901",
+      "doi": "https://doi.org/10.1016/j.fuel.2026.139207",
+      "title": "Molecular and surface transformations governing hydrogen generation in thermally treated organic-rich mudrocks",
+      "display_name": "Molecular and surface transformations governing hydrogen generation in thermally treated organic-rich mudrocks",
+      "alternate_titles": [],
+      "publication_year": 2026,
+      "publication_date": "2026-03-21",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W7139968901",
+        "doi": "https://doi.org/10.1016/j.fuel.2026.139207"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/j.fuel.2026.139207",
+        "doi": "https://doi.org/10.1016/j.fuel.2026.139207",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.fuel.2026.139207",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S164770093",
+          "display_name": "Fuel",
+          "issn_l": "0016-2361",
+          "issn": [
+            "0016-2361",
+            "1873-7153"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-2",
+            "ki-jl-2",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Fuel",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W7139968901"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5106908772",
+            "display_name": "Adamu Kimayim Gaduwang",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0009-8749-785X",
+            "observed_orcids": [
+              "https://orcid.org/0009-0009-8749-785X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Adamu Kimayim Gaduwang",
+          "raw_affiliation_strings": [
+            "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0009-8749-785X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5074883327",
+            "display_name": "Bassam Tawabini",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0096-2723",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0096-2723"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Bassam Tawabini",
+          "raw_affiliation_strings": [
+            "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5079903196",
+            "display_name": "Israa S. Abu‐Mahfouz",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5832-7354",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5832-7354"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Israa S. Abu-Mahfouz",
+          "raw_affiliation_strings": [
+            "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5060497833",
+            "display_name": "Kion Norrman",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9355-7569",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9355-7569"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Kion Norrman",
+          "raw_affiliation_strings": [
+            "Center for Integrative Petroleum Research (CIPR), College of Petroleum Engineering and Geoscience, King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-9355-7569",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Integrative Petroleum Research (CIPR), College of Petroleum Engineering and Geoscience, King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5059738250",
+            "display_name": "Ahmed Zarzor Al-Yaseri",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9094-1258",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9094-1258"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Ahmed Al-Yaseri",
+          "raw_affiliation_strings": [
+            "Center for Integrative Petroleum Research (CIPR), College of Petroleum Engineering and Geoscience, King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia",
+            "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-9094-1258",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Integrative Petroleum Research (CIPR), College of Petroleum Engineering and Geoscience, King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Geosciences, College of Petroleum Engineering and Geosciences (CPG), King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5059738250",
+        "https://openalex.org/A5074883327"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
+      "apc_list": {
+        "value": 4330,
+        "currency": "USD",
+        "value_usd": 4330
+      },
+      "apc_paid": null,
+      "fwci": 5.9364,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 3,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.94653246,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 97,
+        "max": 98
+      },
+      "biblio": {
+        "volume": "422",
+        "issue": null,
+        "first_page": "139207",
+        "last_page": "139207"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10399",
+        "display_name": "Hydrocarbon exploration and reservoir analysis",
+        "score": 0.9980000257492065,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1907",
+          "display_name": "Geology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.9980000257492065,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10088",
+          "display_name": "Thermochemical Biomass Conversion Processes",
+          "score": 0.00019999999494757503,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2103",
+            "display_name": "Fuel Technology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/21",
+            "display_name": "Energy"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12218",
+          "display_name": "Coal and Its By-products",
+          "score": 0.00019999999494757503,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/hydrogen-production",
+          "display_name": "hydrogen production",
+          "score": 0.8569999933242798
+        },
+        {
+          "id": "https://openalex.org/keywords/organic-rich-mudrocks",
+          "display_name": "organic-rich mudrocks",
+          "score": 0.8389999866485596
+        },
+        {
+          "id": "https://openalex.org/keywords/heat-treatment",
+          "display_name": "heat treatment",
+          "score": 0.8320000171661377
+        },
+        {
+          "id": "https://openalex.org/keywords/pyrolysis",
+          "display_name": "pyrolysis",
+          "score": 0.9169999957084656
+        },
+        {
+          "id": "https://openalex.org/keywords/dehydrogenation",
+          "display_name": "dehydrogenation",
+          "score": 0.8880000114440918
+        },
+        {
+          "id": "https://openalex.org/keywords/hydrocarbon-cracking",
+          "display_name": "hydrocarbon cracking",
+          "score": 0.7649999856948853
+        },
+        {
+          "id": "https://openalex.org/keywords/decarboxylation",
+          "display_name": "decarboxylation",
+          "score": 0.996999979019165
+        },
+        {
+          "id": "https://openalex.org/keywords/aromaticity",
+          "display_name": "aromaticity",
+          "score": 0.4009999930858612
+        },
+        {
+          "id": "https://openalex.org/keywords/functional-group-transformation",
+          "display_name": "functional group transformation",
+          "score": 0.593999981880188
+        },
+        {
+          "id": "https://openalex.org/keywords/organo-mineral-interactions",
+          "display_name": "organo-mineral interactions",
+          "score": 0.7910000085830688
+        },
+        {
+          "id": "https://openalex.org/keywords/porosity-evolution",
+          "display_name": "porosity evolution",
+          "score": 0.6420000195503235
+        },
+        {
+          "id": "https://openalex.org/keywords/gas-migration",
+          "display_name": "gas migration",
+          "score": 0.640999972820282
+        },
+        {
+          "id": "https://openalex.org/keywords/geologic-hydrogen",
+          "display_name": "geologic hydrogen",
+          "score": 0.621999979019165
+        },
+        {
+          "id": "https://openalex.org/keywords/clean-energy",
+          "display_name": "clean energy",
+          "score": 0.6790000200271606
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C192562407",
+          "wikidata": "https://www.wikidata.org/wiki/Q228736",
+          "display_name": "Materials science",
+          "level": 0,
+          "score": 0.5435000061988831
+        },
+        {
+          "id": "https://openalex.org/C42360764",
+          "wikidata": "https://www.wikidata.org/wiki/Q83588",
+          "display_name": "Chemical engineering",
+          "level": 1,
+          "score": 0.5378999710083008
+        },
+        {
+          "id": "https://openalex.org/C512968161",
+          "wikidata": "https://www.wikidata.org/wiki/Q556",
+          "display_name": "Hydrogen",
+          "level": 2,
+          "score": 0.5336999893188477
+        },
+        {
+          "id": "https://openalex.org/C202189072",
+          "wikidata": "https://www.wikidata.org/wiki/Q1929999",
+          "display_name": "Hydrogen production",
+          "level": 3,
+          "score": 0.5213000178337097
+        },
+        {
+          "id": "https://openalex.org/C2776799497",
+          "wikidata": "https://www.wikidata.org/wiki/Q484298",
+          "display_name": "Surface (topology)",
+          "level": 2,
+          "score": 0.4187000095844269
+        },
+        {
+          "id": "https://openalex.org/C185592680",
+          "wikidata": "https://www.wikidata.org/wiki/Q2329",
+          "display_name": "Chemistry",
+          "level": 0,
+          "score": 0.36340001225471497
+        },
+        {
+          "id": "https://openalex.org/C3020116064",
+          "wikidata": "https://www.wikidata.org/wiki/Q11473",
+          "display_name": "Heat generation",
+          "level": 2,
+          "score": 0.335099995136261
+        },
+        {
+          "id": "https://openalex.org/C204530211",
+          "wikidata": "https://www.wikidata.org/wiki/Q752823",
+          "display_name": "Thermal",
+          "level": 2,
+          "score": 0.3276999890804291
+        },
+        {
+          "id": "https://openalex.org/C199289684",
+          "wikidata": "https://www.wikidata.org/wiki/Q83353",
+          "display_name": "Mineralogy",
+          "level": 1,
+          "score": 0.3111000061035156
+        },
+        {
+          "id": "https://openalex.org/C97355855",
+          "wikidata": "https://www.wikidata.org/wiki/Q11473",
+          "display_name": "Thermodynamics",
+          "level": 1,
+          "score": 0.2987000048160553
+        },
+        {
+          "id": "https://openalex.org/C2993084020",
+          "wikidata": "https://www.wikidata.org/wiki/Q556",
+          "display_name": "Hydrogen molecule",
+          "level": 3,
+          "score": 0.28450000286102295
+        },
+        {
+          "id": "https://openalex.org/C115537861",
+          "wikidata": "https://www.wikidata.org/wiki/Q7645993",
+          "display_name": "Surface modification",
+          "level": 2,
+          "score": 0.2565000057220459
+        },
+        {
+          "id": "https://openalex.org/C179104552",
+          "wikidata": "https://www.wikidata.org/wiki/Q11165",
+          "display_name": "Inorganic chemistry",
+          "level": 1,
+          "score": 0.2515000104904175
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/j.fuel.2026.139207",
+          "doi": "https://doi.org/10.1016/j.fuel.2026.139207",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.fuel.2026.139207",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S164770093",
+            "display_name": "Fuel",
+            "issn_l": "0016-2361",
+            "issn": [
+              "0016-2361",
+              "1873-7153"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-a",
+              "jufo-2",
+              "ki-jl-2",
+              "norway-2",
+              "poland-140",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Fuel",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.878000020980835
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 60,
+      "referenced_works": [
+        "https://openalex.org/W81898466",
+        "https://openalex.org/W1989727659",
+        "https://openalex.org/W2006371566",
+        "https://openalex.org/W2014548028",
+        "https://openalex.org/W2045805662",
+        "https://openalex.org/W2055644507",
+        "https://openalex.org/W2592146765",
+        "https://openalex.org/W2593904752",
+        "https://openalex.org/W2621021738",
+        "https://openalex.org/W2667260292",
+        "https://openalex.org/W2750655106",
+        "https://openalex.org/W2893134168",
+        "https://openalex.org/W2894163503",
+        "https://openalex.org/W2913881490",
+        "https://openalex.org/W2965019317",
+        "https://openalex.org/W3006743285",
+        "https://openalex.org/W3154568662",
+        "https://openalex.org/W3159546814",
+        "https://openalex.org/W3173570437",
+        "https://openalex.org/W3188653631",
+        "https://openalex.org/W3217737328",
+        "https://openalex.org/W4200344755",
+        "https://openalex.org/W4200596323",
+        "https://openalex.org/W4205198406",
+        "https://openalex.org/W4211147262",
+        "https://openalex.org/W4211166119",
+        "https://openalex.org/W4213011765",
+        "https://openalex.org/W4213030173",
+        "https://openalex.org/W4214583464",
+        "https://openalex.org/W4224246016",
+        "https://openalex.org/W4224871662",
+        "https://openalex.org/W4285606393",
+        "https://openalex.org/W4290851694",
+        "https://openalex.org/W4308697139",
+        "https://openalex.org/W4313647016",
+        "https://openalex.org/W4317624039",
+        "https://openalex.org/W4385336929",
+        "https://openalex.org/W4386399603",
+        "https://openalex.org/W4387771515",
+        "https://openalex.org/W4388024484",
+        "https://openalex.org/W4389394503",
+        "https://openalex.org/W4392179237",
+        "https://openalex.org/W4392546607",
+        "https://openalex.org/W4400108395",
+        "https://openalex.org/W4401431958",
+        "https://openalex.org/W4402100667",
+        "https://openalex.org/W4406505135",
+        "https://openalex.org/W4406606527",
+        "https://openalex.org/W4406654733",
+        "https://openalex.org/W4406812349",
+        "https://openalex.org/W4408658244",
+        "https://openalex.org/W4409589956",
+        "https://openalex.org/W4409916208",
+        "https://openalex.org/W4410912890",
+        "https://openalex.org/W4411485386",
+        "https://openalex.org/W4412427690",
+        "https://openalex.org/W4412523248",
+        "https://openalex.org/W4413308226",
+        "https://openalex.org/W4414086352",
+        "https://openalex.org/W4414620863"
+      ],
+      "related_works": [
+        "https://openalex.org/W7220851773",
+        "https://openalex.org/W7128598890",
+        "https://openalex.org/W7135183421",
+        "https://openalex.org/W4402100667",
+        "https://openalex.org/W4409916208",
+        "https://openalex.org/W7162303698",
+        "https://openalex.org/W4385336929",
+        "https://openalex.org/W4285606393",
+        "https://openalex.org/W4399186496",
+        "https://openalex.org/W7162303514"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7139968901",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 3
+        }
+      ],
+      "updated_date": "2026-11-16T12:05:36.265796",
+      "created_date": "2026-03-22T00:00:00"
     },
     {
       "id": "https://openalex.org/W4406901108",
@@ -9709,9 +9709,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -12258,13 +12258,13 @@
         "currency": "USD",
         "value_usd": 1260
       },
-      "fwci": 4.0177,
+      "fwci": 3.9576,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90176559,
+        "value": 0.90072952,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -14659,13 +14659,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.8138,
+      "fwci": 2.7657,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 30,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91644392,
+        "value": 0.9144357,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -16861,14 +16861,14 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.75
         },
         {
-          "score": 0.685699999332428,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],
@@ -18168,14 +18168,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.878000020980835,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.878000020980835
         },
         {
-          "score": 0.46149998903274536,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.46149998903274536
         }
       ],
       "study_designs": [],
@@ -21468,9 +21468,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -23434,13 +23434,13 @@
         "currency": "USD",
         "value_usd": 3530
       },
-      "fwci": 1.208,
+      "fwci": 1.1777,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74853419,
+        "value": 0.74170526,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23743,9 +23743,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.75
         }
       ],
       "study_designs": [],
@@ -26713,9 +26713,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.9853000044822693
         }
       ],
       "study_designs": [],
@@ -29561,14 +29561,14 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1
         },
         {
-          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -30848,9 +30848,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -33104,13 +33104,13 @@
         "value_usd": 5000
       },
       "apc_paid": null,
-      "fwci": 1.6995,
+      "fwci": 1.6654,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 24,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81371451,
+        "value": 0.80892641,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -33444,9 +33444,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.821399986743927,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.821399986743927
         }
       ],
       "study_designs": [],
@@ -37408,9 +37408,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.875,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.875
         }
       ],
       "study_designs": [],
@@ -37900,13 +37900,13 @@
         "value_usd": 3590
       },
       "apc_paid": null,
-      "fwci": 0.9927,
+      "fwci": 0.9805,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69647189,
+        "value": 0.69251587,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -38187,9 +38187,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.75
         }
       ],
       "study_designs": [],
@@ -38911,19 +38911,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.9853000044822693
         },
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         },
         {
-          "score": 0.4943999946117401,
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "score": 0.4943999946117401
         }
       ],
       "study_designs": [],
@@ -41872,9 +41872,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -44163,21 +44163,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I257179599",
-              "display_name": "Baker Hughes (United States)",
-              "ror": "https://ror.org/05ts6js78",
-              "country_code": "US",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I257179599"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Salah Al-Ofi",
@@ -44188,9 +44175,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Baker Hughes, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I257179599"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -44411,8 +44396,8 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 2,
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5064720324",
         "https://openalex.org/A5075429508"
@@ -44426,13 +44411,13 @@
         "value_usd": 4270
       },
       "apc_paid": null,
-      "fwci": 2.196,
+      "fwci": 2.176,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86211798,
+        "value": 0.86150984,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -44863,7 +44848,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2024-03-16T00:00:00"
     },
     {
@@ -45567,9 +45552,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.7778000235557556,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6"
+          "id": "https://metadata.un.org/sdg/6",
+          "score": 0.7778000235557556
         }
       ],
       "study_designs": [],
@@ -46235,14 +46220,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1
         },
         {
-          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.75
         }
       ],
       "study_designs": [],
@@ -47075,19 +47060,19 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.75
         },
         {
-          "score": 0.6000000238418579,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12"
+          "id": "https://metadata.un.org/sdg/12",
+          "score": 0.6000000238418579
         },
         {
-          "score": 0.5378999710083008,
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "score": 0.5378999710083008
         }
       ],
       "study_designs": [],
@@ -51374,13 +51359,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 26.5195,
+      "fwci": 26.0954,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99248453,
+        "value": 0.99209833,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -51665,9 +51650,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -54053,9 +54038,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -56437,9 +56422,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.75
         }
       ],
       "study_designs": [],
@@ -58995,14 +58980,14 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         },
         {
-          "score": 0.5171999931335449,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12"
+          "id": "https://metadata.un.org/sdg/12",
+          "score": 0.5171999931335449
         }
       ],
       "study_designs": [],
@@ -60370,9 +60355,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.9786999821662903,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -63231,9 +63216,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.75
         }
       ],
       "study_designs": [],
@@ -67085,13 +67070,13 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 0.3217,
+      "fwci": 0.3153,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.60525893,
+        "value": 0.59851948,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -68002,14 +67987,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.9786999821662903,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.9786999821662903
         },
         {
-          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -68892,9 +68877,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.8485000133514404,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.8485000133514404
         }
       ],
       "study_designs": [],
@@ -72353,14 +72338,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1
         },
         {
-          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -73694,14 +73679,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1
         },
         {
-          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -77050,9 +77035,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.9853000044822693
         }
       ],
       "study_designs": [],
@@ -78603,9 +78588,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -81350,13 +81335,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.0916,
+      "fwci": 5.1556,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92641879,
+        "value": 0.92769231,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -81602,9 +81587,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.878000020980835,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.878000020980835
         }
       ],
       "study_designs": [],
@@ -84776,9 +84761,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -90796,14 +90781,14 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.8485000133514404,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.8485000133514404
         },
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -92420,14 +92405,14 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.9853000044822693
         },
         {
-          "score": 0.46149998903274536,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.46149998903274536
         }
       ],
       "study_designs": [],
@@ -96196,9 +96181,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.7778000235557556,
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.7778000235557556
         }
       ],
       "study_designs": [],
@@ -100856,9 +100841,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.9786999821662903,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -104005,9 +103990,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -105460,14 +105445,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "score": 1
         },
         {
-          "score": 0.75,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.75
         }
       ],
       "study_designs": [],
@@ -106809,9 +106794,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.821399986743927,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.821399986743927
         }
       ],
       "study_designs": [],
@@ -108144,9 +108129,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.878000020980835,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.878000020980835
         }
       ],
       "study_designs": [],
@@ -110422,14 +110407,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.75
         },
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],

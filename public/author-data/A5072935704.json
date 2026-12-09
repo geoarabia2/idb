@@ -16,7 +16,7 @@
     ],
     "full_name": "Anas Muhammad Salisu",
     "works_count": 32,
-    "cited_by_count": 294,
+    "cited_by_count": 293,
     "summary_stats": {
       "2yr_mean_citedness": 7,
       "h_index": 12,
@@ -185,7 +185,7 @@
       {
         "id": "https://openalex.org/T11852",
         "display_name": "Clay minerals and soil interactions",
-        "value": 0.0000628,
+        "value": 0.0000627,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -202,7 +202,7 @@
       {
         "id": "https://openalex.org/T11740",
         "display_name": "Geochemistry and Elemental Analysis",
-        "value": 0.000048,
+        "value": 0.0000498,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -219,7 +219,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0000394,
+        "value": 0.0000393,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -236,7 +236,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000111,
+        "value": 0.0000114,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -288,7 +288,7 @@
         "year": 2022,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 3
+        "cited_by_count": 2
       },
       {
         "year": 2023,
@@ -325,7 +325,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5072935704",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5072935704",
-    "updated_date": "2026-12-03T09:59:31",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2022-04-03T00:00:00"
   },
   "works": [
@@ -11123,13 +11123,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 4.2906,
+      "fwci": 4.2368,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 31,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95413431,
+        "value": 0.9529401,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -16186,13 +16186,13 @@
         "value_usd": 3810
       },
       "apc_paid": null,
-      "fwci": 2.0089,
+      "fwci": 1.9788,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78136739,
+        "value": 0.78077385,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16943,13 +16943,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 2.3985,
+      "fwci": 2.2458,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 22,
+      "cited_by_count": 21,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87612378,
+        "value": 0.86473384,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -17444,10 +17444,10 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 3
+          "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2022-04-03T00:00:00"
     },
     {
@@ -23908,8 +23908,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.46149998903274536,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -30023,14 +30023,14 @@
       "sustainable_development_goals": [
         {
           "score": 0.98580002784729,
-          "display_name": "Good health and well-being",
-          "id": "https://metadata.un.org/sdg/3"
+          "id": "https://metadata.un.org/sdg/3",
+          "display_name": "Good health and well-being"
         }
       ],
       "study_designs": [
         {
-          "display_name": "Observational Study",
-          "id": "https://openalex.org/study-designs/observational-study"
+          "id": "https://openalex.org/study-designs/observational-study",
+          "display_name": "Observational Study"
         }
       ],
       "awards": [],
@@ -32965,8 +32965,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.75,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -35103,8 +35103,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.878000020980835,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],

@@ -207,6 +207,22 @@
       },
       {
         "institution": {
+          "id": "https://openalex.org/I4405258264",
+          "ror": "https://ror.org/00crteh33",
+          "display_name": "Université Rennes 1",
+          "country_code": "FR",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I4405258264",
+            "https://openalex.org/I56067802"
+          ]
+        },
+        "years": [
+          2009
+        ]
+      },
+      {
+        "institution": {
           "id": "https://openalex.org/I4405260085",
           "ror": "https://ror.org/0372th171",
           "display_name": "Université de Bretagne Occidentale",
@@ -371,7 +387,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000379,
+        "value": 0.0000378,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -636,7 +652,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5103799444",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5103799444",
-    "updated_date": "2026-12-07T09:39:41",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -844,6 +860,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405258264",
+              "display_name": "Université Rennes 1",
+              "ror": "https://ror.org/00crteh33",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405258264",
+                "https://openalex.org/I56067802"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4405260085",
               "display_name": "Université de Bretagne Occidentale",
               "ror": "https://ror.org/0372th171",
@@ -914,6 +941,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210096833",
+                "https://openalex.org/I4405258264",
                 "https://openalex.org/I56067802"
               ]
             }
@@ -1034,6 +1062,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405258264",
+              "display_name": "Université Rennes 1",
+              "ror": "https://ror.org/00crteh33",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405258264",
+                "https://openalex.org/I56067802"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4405260085",
               "display_name": "Université de Bretagne Occidentale",
               "ror": "https://ror.org/0372th171",
@@ -1104,6 +1143,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210096833",
+                "https://openalex.org/I4405258264",
                 "https://openalex.org/I56067802"
               ]
             }
@@ -1224,6 +1264,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405258264",
+              "display_name": "Université Rennes 1",
+              "ror": "https://ror.org/00crteh33",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405258264",
+                "https://openalex.org/I56067802"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4405260085",
               "display_name": "Université de Bretagne Occidentale",
               "ror": "https://ror.org/0372th171",
@@ -1294,6 +1345,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210096833",
+                "https://openalex.org/I4405258264",
                 "https://openalex.org/I56067802"
               ]
             }
@@ -1416,6 +1468,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405258264",
+              "display_name": "Université Rennes 1",
+              "ror": "https://ror.org/00crteh33",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405258264",
+                "https://openalex.org/I56067802"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4405260085",
               "display_name": "Université de Bretagne Occidentale",
               "ror": "https://ror.org/0372th171",
@@ -1486,6 +1549,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210096833",
+                "https://openalex.org/I4405258264",
                 "https://openalex.org/I56067802"
               ]
             }
@@ -1606,6 +1670,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405258264",
+              "display_name": "Université Rennes 1",
+              "ror": "https://ror.org/00crteh33",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405258264",
+                "https://openalex.org/I56067802"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4405260085",
               "display_name": "Université de Bretagne Occidentale",
               "ror": "https://ror.org/0372th171",
@@ -1676,6 +1751,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210096833",
+                "https://openalex.org/I4405258264",
                 "https://openalex.org/I56067802"
               ]
             }
@@ -1798,6 +1874,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405258264",
+              "display_name": "Université Rennes 1",
+              "ror": "https://ror.org/00crteh33",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405258264",
+                "https://openalex.org/I56067802"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4405260085",
               "display_name": "Université de Bretagne Occidentale",
               "ror": "https://ror.org/0372th171",
@@ -1868,6 +1955,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210096833",
+                "https://openalex.org/I4405258264",
                 "https://openalex.org/I56067802"
               ]
             }
@@ -1990,6 +2078,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405258264",
+              "display_name": "Université Rennes 1",
+              "ror": "https://ror.org/00crteh33",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405258264",
+                "https://openalex.org/I56067802"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4405260085",
               "display_name": "Université de Bretagne Occidentale",
               "ror": "https://ror.org/0372th171",
@@ -2060,6 +2159,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210096833",
+                "https://openalex.org/I4405258264",
                 "https://openalex.org/I56067802"
               ]
             }
@@ -2068,7 +2168,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 3,
-      "institutions_distinct_count": 10,
+      "institutions_distinct_count": 11,
       "corresponding_author_ids": [
         "https://openalex.org/A5044489988",
         "https://openalex.org/A5058654714"
@@ -2082,18 +2182,19 @@
         "https://openalex.org/I4210143841",
         "https://openalex.org/I4210157108",
         "https://openalex.org/I4387153566",
+        "https://openalex.org/I4405258264",
         "https://openalex.org/I4405260085",
         "https://openalex.org/I56067802"
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 17.7367,
+      "fwci": 17.7157,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 311,
       "reviewed_by_count": 1,
       "citation_normalized_percentile": {
-        "value": 0.99771246,
+        "value": 0.99771027,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -3060,7 +3161,7 @@
           "cited_by_count": 29
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -8449,13 +8550,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1868,
+      "fwci": 2.1486,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 33,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83253589,
+        "value": 0.83002746,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13997,13 +14098,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0946,
+      "fwci": 2.0732,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 24,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81866905,
+        "value": 0.8169964,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19393,10 +19494,14 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4322614974",
+          "host_organization_name": "Society of Petroleum Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4322614974"
+          ],
+          "host_organization_lineage_names": [
+            "Society of Petroleum Engineers"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -19688,13 +19793,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4044,
+      "fwci": 0.4058,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.46191589,
+        "value": 0.46372093,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19931,10 +20036,14 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4322614974",
+            "host_organization_name": "Society of Petroleum Engineers",
+            "host_organization_lineage": [
+              "https://openalex.org/P4322614974"
+            ],
+            "host_organization_lineage_names": [
+              "Society of Petroleum Engineers"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -20403,7 +20512,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -27196,8 +27305,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13",
           "score": 0.4399999976158142
         }
       ],
@@ -35346,16 +35455,6 @@
               "lineage": [
                 "https://openalex.org/I32389192"
               ]
-            },
-            {
-              "id": "https://openalex.org/I4390039250",
-              "display_name": "UAB Medicine",
-              "ror": "https://ror.org/036554539",
-              "country_code": "US",
-              "type": "healthcare",
-              "lineage": [
-                "https://openalex.org/I4390039250"
-              ]
             }
           ],
           "countries": [
@@ -35372,8 +35471,7 @@
             {
               "raw_affiliation_string": "Department of Physical Medicine and Rehabilitation, Heersink School of Medicine, University of Alabama at Birmingham, Birmingham, AL, USA",
               "institution_ids": [
-                "https://openalex.org/I32389192",
-                "https://openalex.org/I4390039250"
+                "https://openalex.org/I32389192"
               ]
             }
           ]
@@ -35398,6 +35496,16 @@
               "lineage": [
                 "https://openalex.org/I31746571"
               ]
+            },
+            {
+              "id": "https://openalex.org/I4210087284",
+              "display_name": "St Vincent's Hospital Sydney",
+              "ror": "https://ror.org/000ed3w25",
+              "country_code": "AU",
+              "type": "healthcare",
+              "lineage": [
+                "https://openalex.org/I4210087284"
+              ]
             }
           ],
           "countries": [
@@ -35414,7 +35522,8 @@
             {
               "raw_affiliation_string": "Department of Rehabilitation Medicine, St Vincent's Clinical School, University of New South Wales, Sydney, Australia",
               "institution_ids": [
-                "https://openalex.org/I31746571"
+                "https://openalex.org/I31746571",
+                "https://openalex.org/I4210087284"
               ]
             }
           ]
@@ -36311,13 +36420,13 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/17",
           "display_name": "Partnerships for the goals",
+          "id": "https://metadata.un.org/sdg/17",
           "score": 0.9900000095367432
         },
         {
-          "id": "https://metadata.un.org/sdg/3",
           "display_name": "Good health and well-being",
+          "id": "https://metadata.un.org/sdg/3",
           "score": 0.766700029373169
         }
       ],
@@ -36936,7 +37045,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7213471881",
       "counts_by_year": [],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2026-09-17T00:00:00"
     }
   ]

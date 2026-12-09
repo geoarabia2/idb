@@ -39,8 +39,7 @@
           ]
         },
         "years": [
-          2014,
-          2011
+          2014
         ]
       },
       {
@@ -163,7 +162,7 @@
       {
         "id": "https://openalex.org/T12083",
         "display_name": "Karst Systems and Hydrogeology",
-        "value": 0.0000233,
+        "value": 0.000023,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -180,7 +179,7 @@
       {
         "id": "https://openalex.org/T10894",
         "display_name": "Groundwater flow and contamination studies",
-        "value": 0.0000155,
+        "value": 0.0000154,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -197,7 +196,7 @@
       {
         "id": "https://openalex.org/T13067",
         "display_name": "Geological Modeling and Analysis",
-        "value": 0.0000152,
+        "value": 0.0000151,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -214,7 +213,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000136,
+        "value": 0.0000139,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -231,7 +230,7 @@
       {
         "id": "https://openalex.org/T10398",
         "display_name": "Groundwater and Isotope Geochemistry",
-        "value": 0.0000134,
+        "value": 0.0000135,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -405,7 +404,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5047482366",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5047482366",
-    "updated_date": "2026-12-01T10:48:37",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1254,8 +1253,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.965499997138977
+          "score": 0.965499997138977,
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -1278,8 +1277,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4407918264.pdf",
@@ -2594,16 +2593,16 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.5351999998092651
+          "score": 0.5351999998092651,
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -3351,8 +3350,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 50,
@@ -3563,8 +3562,21 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210095035",
+              "display_name": "Deutsche Gesellschaft für Internationale Zusammenarbeit",
+              "ror": "https://ror.org/00q08t645",
+              "country_code": "DE",
+              "type": "other",
+              "lineage": [
+                "https://openalex.org/I4210095035"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Randolf Rausch",
@@ -3575,7 +3587,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "GIZ International Services, P.O. Box 2730, Riyadh, 11461, Kingdom of Saudi Arabia",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4210095035"
+              ]
             }
           ]
         },
@@ -3679,24 +3693,26 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5070429780"
       ],
-      "corresponding_institution_ids": [],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I4210095035"
+      ],
       "apc_list": {
         "value": 3090,
         "currency": "USD",
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 1.6026,
+      "fwci": 1.5956,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79371069,
+        "value": 0.79238433,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3982,8 +3998,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -4047,7 +4063,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4234,17 +4250,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I193207422",
-              "display_name": "Deutsche Gesellschaft für Internationale Zusammenarbeit",
-              "ror": "https://ror.org/00m42s140",
-              "country_code": "PH",
-              "type": "other",
-              "lineage": [
-                "https://openalex.org/I193207422",
-                "https://openalex.org/I4210095035"
-              ]
-            },
-            {
               "id": "https://openalex.org/I4210095035",
               "display_name": "Deutsche Gesellschaft für Internationale Zusammenarbeit",
               "ror": "https://ror.org/00q08t645",
@@ -4256,8 +4261,7 @@
             }
           ],
           "countries": [
-            "DE",
-            "PH"
+            "DE"
           ],
           "is_corresponding": false,
           "contributor_roles": [],
@@ -4473,8 +4477,8 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 3,
-      "institutions_distinct_count": 5,
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 4,
       "corresponding_author_ids": [
         "https://openalex.org/A5006410698"
       ],
@@ -4487,13 +4491,13 @@
         "value_usd": 2290
       },
       "apc_paid": null,
-      "fwci": 1.3202,
+      "fwci": 1.3199,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 17,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77087277,
+        "value": 0.76954056,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4828,8 +4832,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -4887,7 +4891,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5099,13 +5103,13 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 0.4008,
+      "fwci": 0.3964,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.56354043,
+        "value": 0.55656109,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5422,8 +5426,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 29,
@@ -5591,13 +5595,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8885,
+      "fwci": 0.9035,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78275862,
+        "value": 0.78911565,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6026,8 +6030,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1747876392.pdf",
@@ -9297,8 +9301,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -10062,16 +10066,16 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/9",
-          "display_name": "Industry, innovation and infrastructure",
-          "score": 0.8970999717712402
+          "score": 0.8970999717712402,
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -10741,21 +10745,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210149583",
-              "display_name": "Ministry of Water and Energy",
-              "ror": "https://ror.org/041169e26",
-              "country_code": "ET",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I4210149583"
-              ]
-            }
-          ],
-          "countries": [
-            "ET"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "H. Al Ajmi",
@@ -10771,9 +10762,7 @@
             },
             {
               "raw_affiliation_string": "Ministry of Water and Electricity",
-              "institution_ids": [
-                "https://openalex.org/I4210149583"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -10789,8 +10778,21 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I181369854",
+              "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+              "ror": "https://ror.org/00f7hpc57",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I181369854"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "M. Keller",
@@ -10803,7 +10805,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Abteilung Krustendynamik, Geozentrum Nordbayern, Schlossgarten 5, 91054, Erlangen, Germany",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I181369854"
+              ]
             },
             {
               "raw_affiliation_string": "Gesellschaft für Technische Zusammenarbeit International Services (GTZ-IS), Riyadh, Saudi Arabia",
@@ -10895,19 +10899,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
+      "countries_distinct_count": 1,
       "institutions_distinct_count": 2,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7377,
+      "fwci": 0.739,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6483899,
+        "value": 0.64995678,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11175,8 +11179,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -11206,7 +11210,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11754,16 +11758,16 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.6618000268936157
+          "score": 0.6618000268936157,
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -12556,8 +12560,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -13046,8 +13050,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -13573,8 +13577,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -14093,8 +14097,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1821045717.pdf",
@@ -15086,8 +15090,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -15197,21 +15201,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4405265181",
-              "display_name": "Oman College of Health Sciences",
-              "ror": "https://ror.org/0435sem25",
-              "country_code": "OM",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4405265181"
-              ]
-            }
-          ],
-          "countries": [
-            "OM"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Gustavo A. Chinchayan",
@@ -15222,9 +15213,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Ray Oil & Gas INC, Muscat, Sultanate of Oman",
-              "institution_ids": [
-                "https://openalex.org/I4405265181"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -15238,21 +15227,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4405265181",
-              "display_name": "Oman College of Health Sciences",
-              "ror": "https://ror.org/0435sem25",
-              "country_code": "OM",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4405265181"
-              ]
-            }
-          ],
-          "countries": [
-            "OM"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mohammed Al Taiwani",
@@ -15263,9 +15239,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Ray Oil & Gas INC, Muscat, Sultanate of Oman",
-              "institution_ids": [
-                "https://openalex.org/I4405265181"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -15279,8 +15253,21 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I197773855",
+              "display_name": "Weatherford (Switzerland)",
+              "ror": "https://ror.org/000cytz87",
+              "country_code": "CH",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I197773855"
+              ]
+            }
+          ],
+          "countries": [
+            "CH"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Bilal Shaheed",
@@ -15291,7 +15278,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Weatherford International, Muscat, Sultanate of Oman",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I197773855"
+              ]
             }
           ]
         },
@@ -15305,21 +15294,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4405265181",
-              "display_name": "Oman College of Health Sciences",
-              "ror": "https://ror.org/0435sem25",
-              "country_code": "OM",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4405265181"
-              ]
-            }
-          ],
-          "countries": [
-            "OM"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peiman Ahmadzadeh",
@@ -15330,9 +15306,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Ray Oil & Gas INC, Muscat, Sultanate of Oman",
-              "institution_ids": [
-                "https://openalex.org/I4405265181"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -15346,21 +15320,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4405265181",
-              "display_name": "Oman College of Health Sciences",
-              "ror": "https://ror.org/0435sem25",
-              "country_code": "OM",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4405265181"
-              ]
-            }
-          ],
-          "countries": [
-            "OM"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Khalil Al Hinai",
@@ -15371,9 +15332,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Ray Oil & Gas INC, Muscat, Sultanate of Oman",
-              "institution_ids": [
-                "https://openalex.org/I4405265181"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -15387,21 +15346,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4405265181",
-              "display_name": "Oman College of Health Sciences",
-              "ror": "https://ror.org/0435sem25",
-              "country_code": "OM",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4405265181"
-              ]
-            }
-          ],
-          "countries": [
-            "OM"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Bader Al Bahri",
@@ -15412,9 +15358,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Ray Oil & Gas INC, Muscat, Sultanate of Oman",
-              "institution_ids": [
-                "https://openalex.org/I4405265181"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -15428,21 +15372,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4405265181",
-              "display_name": "Oman College of Health Sciences",
-              "ror": "https://ror.org/0435sem25",
-              "country_code": "OM",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4405265181"
-              ]
-            }
-          ],
-          "countries": [
-            "OM"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Fahad Al Shamli",
@@ -15453,9 +15384,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Ray Oil & Gas INC, Muscat, Sultanate of Oman",
-              "institution_ids": [
-                "https://openalex.org/I4405265181"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -15469,21 +15398,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4405265181",
-              "display_name": "Oman College of Health Sciences",
-              "ror": "https://ror.org/0435sem25",
-              "country_code": "OM",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4405265181"
-              ]
-            }
-          ],
-          "countries": [
-            "OM"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mohammed Kamali",
@@ -15494,9 +15410,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Ray Oil & Gas INC, Muscat, Sultanate of Oman",
-              "institution_ids": [
-                "https://openalex.org/I4405265181"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -15707,7 +15621,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 2,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
@@ -16047,8 +15961,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -16574,7 +16488,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7161476549",
       "counts_by_year": [],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2026-05-18T00:00:00"
     },
     {
@@ -17042,8 +16956,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

@@ -15,7 +15,7 @@
     ],
     "full_name": "Vaslet, Denis",
     "works_count": 42,
-    "cited_by_count": 1807,
+    "cited_by_count": 1808,
     "summary_stats": {
       "2yr_mean_citedness": 0.5,
       "h_index": 22,
@@ -51,6 +51,22 @@
           1997,
           1996,
           1987
+        ]
+      },
+      {
+        "institution": {
+          "id": "https://openalex.org/I4405264217",
+          "ror": "https://ror.org/019wrwh65",
+          "display_name": "Université Henri Poincaré",
+          "country_code": "FR",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I4405264217",
+            "https://openalex.org/I90183372"
+          ]
+        },
+        "years": [
+          1998
         ]
       },
       {
@@ -328,7 +344,7 @@
       {
         "year": 1998,
         "works_count": 5,
-        "oa_works_count": 1,
+        "oa_works_count": 2,
         "cited_by_count": 0
       },
       {
@@ -473,7 +489,7 @@
         "year": 2025,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 77
+        "cited_by_count": 78
       },
       {
         "year": 2026,
@@ -493,7 +509,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5038965329",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5038965329",
-    "updated_date": "2026-12-07T09:39:41",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -3186,13 +3202,13 @@
         "value_usd": 539
       },
       "apc_paid": null,
-      "fwci": 0.5025,
+      "fwci": 0.4962,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 95,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65355135,
+        "value": 0.65010352,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9278,16 +9294,6 @@
               "lineage": [
                 "https://openalex.org/I1294671590"
               ]
-            },
-            {
-              "id": "https://openalex.org/I2279609970",
-              "display_name": "Université de Lille",
-              "ror": "https://ror.org/02kzqn938",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2279609970"
-              ]
             }
           ],
           "countries": [
@@ -9304,8 +9310,7 @@
             {
               "raw_affiliation_string": "Laboratoire de Paléontologie, Université des Sciences et Technologies de Lille, URA CNRS 1365, 59655 Villeveuve d’Ascq cedex, France",
               "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2279609970"
+                "https://openalex.org/I1294671590"
               ]
             }
           ]
@@ -9554,21 +9559,10 @@
                 "https://openalex.org/I19820366",
                 "https://openalex.org/I4210103797"
               ]
-            },
-            {
-              "id": "https://openalex.org/I84653119",
-              "display_name": "Academia Sinica",
-              "ror": "https://ror.org/05bxb3784",
-              "country_code": "TW",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I84653119"
-              ]
             }
           ],
           "countries": [
-            "CN",
-            "TW"
+            "CN"
           ],
           "is_corresponding": false,
           "contributor_roles": [],
@@ -9581,8 +9575,7 @@
             {
               "raw_affiliation_string": "Nanjing Institute of Geology and Palaeontology, Academia Sinica, Nanjing 210008, PR China",
               "institution_ids": [
-                "https://openalex.org/I4210103797",
-                "https://openalex.org/I84653119"
+                "https://openalex.org/I4210103797"
               ]
             }
           ]
@@ -9670,8 +9663,8 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 8,
-      "institutions_distinct_count": 12,
+      "countries_distinct_count": 7,
+      "institutions_distinct_count": 10,
       "corresponding_author_ids": [
         "https://openalex.org/A5052512742"
       ],
@@ -9685,13 +9678,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 2.6602,
+      "fwci": 2.6645,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 78,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89034513,
+        "value": 0.89044086,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10273,7 +10266,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -12539,16 +12532,6 @@
               "lineage": [
                 "https://openalex.org/I1294671590"
               ]
-            },
-            {
-              "id": "https://openalex.org/I2279609970",
-              "display_name": "Université de Lille",
-              "ror": "https://ror.org/02kzqn938",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2279609970"
-              ]
             }
           ],
           "countries": [
@@ -12565,8 +12548,7 @@
             {
               "raw_affiliation_string": "Laboratoire de Paléontologie, Universitéde Sciences et Technologies de Lille, URA CNRS 1365, 59655 Villeneuve d'Ascq Cedex, France",
               "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2279609970"
+                "https://openalex.org/I1294671590"
               ]
             }
           ]
@@ -12591,16 +12573,6 @@
               "lineage": [
                 "https://openalex.org/I1294671590"
               ]
-            },
-            {
-              "id": "https://openalex.org/I2279609970",
-              "display_name": "Université de Lille",
-              "ror": "https://ror.org/02kzqn938",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2279609970"
-              ]
             }
           ],
           "countries": [
@@ -12617,8 +12589,7 @@
             {
               "raw_affiliation_string": "Laboratoire de Paléontologie, Universitéde Sciences et Technologies de Lille, URA CNRS 1365, 59655 Villeneuve d'Ascq Cedex, France",
               "institution_ids": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2279609970"
+                "https://openalex.org/I1294671590"
               ]
             }
           ]
@@ -12679,7 +12650,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 5,
+      "institutions_distinct_count": 4,
       "corresponding_author_ids": [
         "https://openalex.org/A5052512742"
       ],
@@ -12692,13 +12663,13 @@
         "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 4.2898,
+      "fwci": 4.2432,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 66,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92638161,
+        "value": 0.9255406,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -13173,7 +13144,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -13331,13 +13302,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5988,
+      "fwci": 2.5995,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 65,
+      "cited_by_count": 66,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89363369,
+        "value": 0.8936838,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14092,7 +14063,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2024,
@@ -14139,7 +14110,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2019-07-12T00:00:00"
     },
     {
@@ -14265,6 +14236,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405258264",
+              "display_name": "Université Rennes 1",
+              "ror": "https://ror.org/00crteh33",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405258264",
+                "https://openalex.org/I56067802"
+              ]
+            },
+            {
               "id": "https://openalex.org/I56067802",
               "display_name": "Université de Rennes",
               "ror": "https://ror.org/015m7wh34",
@@ -14291,6 +14273,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210096833",
+                "https://openalex.org/I4405258264",
                 "https://openalex.org/I56067802"
               ]
             }
@@ -14341,6 +14324,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405258264",
+              "display_name": "Université Rennes 1",
+              "ror": "https://ror.org/00crteh33",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405258264",
+                "https://openalex.org/I56067802"
+              ]
+            },
+            {
               "id": "https://openalex.org/I56067802",
               "display_name": "Université de Rennes",
               "ror": "https://ror.org/015m7wh34",
@@ -14367,6 +14361,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210096833",
+                "https://openalex.org/I4405258264",
                 "https://openalex.org/I56067802"
               ]
             }
@@ -14417,6 +14412,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405258264",
+              "display_name": "Université Rennes 1",
+              "ror": "https://ror.org/00crteh33",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405258264",
+                "https://openalex.org/I56067802"
+              ]
+            },
+            {
               "id": "https://openalex.org/I56067802",
               "display_name": "Université de Rennes",
               "ror": "https://ror.org/015m7wh34",
@@ -14443,6 +14449,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210096833",
+                "https://openalex.org/I4405258264",
                 "https://openalex.org/I56067802"
               ]
             }
@@ -14618,6 +14625,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405258264",
+              "display_name": "Université Rennes 1",
+              "ror": "https://ror.org/00crteh33",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405258264",
+                "https://openalex.org/I56067802"
+              ]
+            },
+            {
               "id": "https://openalex.org/I56067802",
               "display_name": "Université de Rennes",
               "ror": "https://ror.org/015m7wh34",
@@ -14644,6 +14662,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210096833",
+                "https://openalex.org/I4405258264",
                 "https://openalex.org/I56067802"
               ]
             }
@@ -14652,13 +14671,14 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 4,
+      "institutions_distinct_count": 5,
       "corresponding_author_ids": [
         "https://openalex.org/A5072904044"
       ],
       "corresponding_institution_ids": [
         "https://openalex.org/I1294671590",
         "https://openalex.org/I4210096833",
+        "https://openalex.org/I4405258264",
         "https://openalex.org/I56067802"
       ],
       "apc_list": {
@@ -14667,13 +14687,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 1.5496,
+      "fwci": 1.547,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 53,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79884475,
+        "value": 0.79857579,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14944,9 +14964,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
-          "score": 0.7778000235557556
+          "score": 0.7778000235557556,
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -15103,7 +15123,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -20439,9 +20459,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -20952,9 +20972,9 @@
       "primary_location": {
         "id": "mag:2515427009",
         "doi": null,
-        "is_oa": false,
+        "is_oa": true,
         "landing_page_url": "https://sciencepress.mnhn.fr/fr/periodiques/geodiversitas/20/4/correlations-stratigraphiques-dans-les-bassins-tethysiens-et-peri-tethysiens-au-carbonifere-superieur-et-au-permien-inferieur",
-        "pdf_url": null,
+        "pdf_url": "https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/g1998n4a2.pdf",
         "source": {
           "id": "https://openalex.org/S60344327",
           "display_name": "Geodiversitas",
@@ -21004,10 +21024,10 @@
       "is_traditional": true,
       "indexed_in": [],
       "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/g1998n4a2.pdf",
+        "any_repository_has_fulltext": true
       },
       "authorships": [
         {
@@ -21704,13 +21724,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3264,
+      "fwci": 0.3242,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.47914985,
+        "value": 0.47559989,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21926,9 +21946,9 @@
         {
           "id": "mag:2515427009",
           "doi": null,
-          "is_oa": false,
+          "is_oa": true,
           "landing_page_url": "https://sciencepress.mnhn.fr/fr/periodiques/geodiversitas/20/4/correlations-stratigraphiques-dans-les-bassins-tethysiens-et-peri-tethysiens-au-carbonifere-superieur-et-au-permien-inferieur",
-          "pdf_url": null,
+          "pdf_url": "https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/g1998n4a2.pdf",
           "source": {
             "id": "https://openalex.org/S60344327",
             "display_name": "Geodiversitas",
@@ -21969,7 +21989,51 @@
           "raw_type": null
         }
       ],
-      "best_oa_location": null,
+      "best_oa_location": {
+        "id": "mag:2515427009",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://sciencepress.mnhn.fr/fr/periodiques/geodiversitas/20/4/correlations-stratigraphiques-dans-les-bassins-tethysiens-et-peri-tethysiens-au-carbonifere-superieur-et-au-permien-inferieur",
+        "pdf_url": "https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/g1998n4a2.pdf",
+        "source": {
+          "id": "https://openalex.org/S60344327",
+          "display_name": "Geodiversitas",
+          "issn_l": "1280-9659",
+          "issn": [
+            "1280-9659",
+            "1638-9395"
+          ],
+          "is_oa": false,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "ddh",
+            "doaj",
+            "dongbi-c",
+            "jufo-1",
+            "poland-70",
+            "russia-white-list-2"
+          ],
+          "host_organization": "https://openalex.org/P4310311095",
+          "host_organization_name": "Muséum national d'histoire naturelle",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311095"
+          ],
+          "host_organization_lineage_names": [
+            "Muséum national d'histoire naturelle"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "Geodiversitas",
+        "raw_type": null
+      },
       "sustainable_development_goals": [],
       "study_designs": [],
       "awards": [],
@@ -22335,7 +22399,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-09-16T00:00:00"
     },
     {
@@ -28318,8 +28382,22 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405264217",
+              "display_name": "Université Henri Poincaré",
+              "ror": "https://ror.org/019wrwh65",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405264217",
+                "https://openalex.org/I90183372"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Céline Briand",
@@ -28330,7 +28408,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Universite de Nancy I, Laboratoire de Geologie des Ensembles Sedimentaires, Vandoeuvre-les-Nancy, France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4405264217"
+              ]
             }
           ]
         },
@@ -28346,8 +28426,22 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405264217",
+              "display_name": "Université Henri Poincaré",
+              "ror": "https://ror.org/019wrwh65",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405264217",
+                "https://openalex.org/I90183372"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Alain Izart",
@@ -28358,7 +28452,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Universite de Nancy I, Laboratoire de Geologie des Ensembles Sedimentaires, Vandoeuvre-les-Nancy, France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4405264217"
+              ]
             }
           ]
         },
@@ -28372,8 +28468,22 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405264217",
+              "display_name": "Université Henri Poincaré",
+              "ror": "https://ror.org/019wrwh65",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405264217",
+                "https://openalex.org/I90183372"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Denis Vaslet",
@@ -28384,7 +28494,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Universite de Nancy I, Laboratoire de Geologie des Ensembles Sedimentaires, Vandoeuvre-les-Nancy, France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4405264217"
+              ]
             }
           ]
         },
@@ -28400,8 +28512,22 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405264217",
+              "display_name": "Université Henri Poincaré",
+              "ror": "https://ror.org/019wrwh65",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405264217",
+                "https://openalex.org/I90183372"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Daniel Vachard",
@@ -28412,7 +28538,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Universite de Nancy I, Laboratoire de Geologie des Ensembles Sedimentaires, Vandoeuvre-les-Nancy, France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4405264217"
+              ]
             }
           ]
         },
@@ -28426,8 +28554,22 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405264217",
+              "display_name": "Université Henri Poincaré",
+              "ror": "https://ror.org/019wrwh65",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405264217",
+                "https://openalex.org/I90183372"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mariya KH. Makhlina",
@@ -28438,7 +28580,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Universite de Nancy I, Laboratoire de Geologie des Ensembles Sedimentaires, Vandoeuvre-les-Nancy, France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4405264217"
+              ]
             }
           ]
         },
@@ -28454,8 +28598,22 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405264217",
+              "display_name": "Université Henri Poincaré",
+              "ror": "https://ror.org/019wrwh65",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405264217",
+                "https://openalex.org/I90183372"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "N. V. Goreva",
@@ -28466,7 +28624,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Universite de Nancy I, Laboratoire de Geologie des Ensembles Sedimentaires, Vandoeuvre-les-Nancy, France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4405264217"
+              ]
             }
           ]
         },
@@ -28480,8 +28640,22 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405264217",
+              "display_name": "Université Henri Poincaré",
+              "ror": "https://ror.org/019wrwh65",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405264217",
+                "https://openalex.org/I90183372"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Tatyana N. Isakova",
@@ -28492,7 +28666,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Universite de Nancy I, Laboratoire de Geologie des Ensembles Sedimentaires, Vandoeuvre-les-Nancy, France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4405264217"
+              ]
             }
           ]
         },
@@ -28508,8 +28684,22 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405264217",
+              "display_name": "Université Henri Poincaré",
+              "ror": "https://ror.org/019wrwh65",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405264217",
+                "https://openalex.org/I90183372"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Olga L. Kossovaya",
@@ -28520,7 +28710,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Universite de Nancy I, Laboratoire de Geologie des Ensembles Sedimentaires, Vandoeuvre-les-Nancy, France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4405264217"
+              ]
             }
           ]
         },
@@ -28534,8 +28726,22 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405264217",
+              "display_name": "Université Henri Poincaré",
+              "ror": "https://ror.org/019wrwh65",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405264217",
+                "https://openalex.org/I90183372"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Alina Jaroshenko",
@@ -28546,25 +28752,29 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Universite de Nancy I, Laboratoire de Geologie des Ensembles Sedimentaires, Vandoeuvre-les-Nancy, France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4405264217"
+              ]
             }
           ]
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
       "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I4405264217"
+      ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1626,
+      "fwci": 1.1505,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71615295,
+        "value": 0.71335697,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -29699,7 +29909,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -33256,8 +33466,22 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405264217",
+              "display_name": "Université Henri Poincaré",
+              "ror": "https://ror.org/019wrwh65",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405264217",
+                "https://openalex.org/I90183372"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Alain Izart",
@@ -33268,7 +33492,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Universite de Nancy I, Laboratoire de Geologie des Ensembles Sedimentaires, Vandoeuvre-les-Nancy, France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4405264217"
+              ]
             }
           ]
         },
@@ -33402,7 +33628,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 3,
+      "institutions_distinct_count": 4,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
@@ -34684,7 +34910,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -36332,10 +36558,14 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4404685331",
+          "host_organization_name": "EAGE Publications bv",
+          "host_organization_lineage": [
+            "https://openalex.org/P4404685331"
+          ],
+          "host_organization_lineage_names": [
+            "EAGE Publications bv"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -36450,13 +36680,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6922,
+      "fwci": 0.7002,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69787645,
+        "value": 0.6994302,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -36629,10 +36859,14 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4404685331",
+            "host_organization_name": "EAGE Publications bv",
+            "host_organization_lineage": [
+              "https://openalex.org/P4404685331"
+            ],
+            "host_organization_lineage_names": [
+              "EAGE Publications bv"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -36974,7 +37208,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -37010,10 +37244,14 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4404685331",
+          "host_organization_name": "EAGE Publications bv",
+          "host_organization_lineage": [
+            "https://openalex.org/P4404685331"
+          ],
+          "host_organization_lineage_names": [
+            "EAGE Publications bv"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -37376,10 +37614,14 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4404685331",
+            "host_organization_name": "EAGE Publications bv",
+            "host_organization_lineage": [
+              "https://openalex.org/P4404685331"
+            ],
+            "host_organization_lineage_names": [
+              "EAGE Publications bv"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -37598,7 +37840,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {

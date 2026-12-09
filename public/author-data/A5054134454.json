@@ -17,7 +17,7 @@
     ],
     "full_name": "Sa’id A. Al-Hajri",
     "works_count": 33,
-    "cited_by_count": 1358,
+    "cited_by_count": 1362,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 16,
@@ -389,7 +389,7 @@
         "year": 2023,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 55
+        "cited_by_count": 58
       },
       {
         "year": 2024,
@@ -407,7 +407,7 @@
         "year": 2026,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 78
+        "cited_by_count": 79
       }
     ],
     "display_name_alternatives": [
@@ -423,7 +423,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5054134454",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5054134454",
-    "updated_date": "2026-12-07T09:39:41",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -506,8 +506,21 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I7923278",
+              "display_name": "Shell (Netherlands)",
+              "ror": "https://ror.org/00b5m4j81",
+              "country_code": "NL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I7923278"
+              ]
+            }
+          ],
+          "countries": [
+            "NL"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Konert Geert",
@@ -518,7 +531,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Shell International",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I7923278"
+              ]
             }
           ]
         },
@@ -618,8 +633,21 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I7923278",
+              "display_name": "Shell (Netherlands)",
+              "ror": "https://ror.org/00b5m4j81",
+              "country_code": "NL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I7923278"
+              ]
+            }
+          ],
+          "countries": [
+            "NL"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Henk J. Droste",
@@ -630,25 +658,27 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Shell International",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I7923278"
+              ]
             }
           ]
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.9066,
+      "fwci": 7.9629,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 610,
+      "cited_by_count": 611,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97096479,
+        "value": 0.97088492,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1901,7 +1931,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 41
+          "cited_by_count": 42
         },
         {
           "year": 2025,
@@ -1960,7 +1990,7 @@
           "cited_by_count": 22
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -5277,13 +5307,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.7368,
+      "fwci": 1.7387,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 51,
+      "cited_by_count": 52,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82429803,
+        "value": 0.82452725,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6064,6 +6094,10 @@
           "cited_by_count": 2
         },
         {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
           "year": 2021,
           "cited_by_count": 2
         },
@@ -6100,7 +6134,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2021-02-15T00:00:00"
     },
     {
@@ -7881,13 +7915,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0945,
+      "fwci": 2.0999,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 37,
+      "cited_by_count": 38,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80361757,
+        "value": 0.80412371,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8294,7 +8328,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2022,
@@ -8337,7 +8371,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -9149,6 +9183,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405258264",
+              "display_name": "Université Rennes 1",
+              "ror": "https://ror.org/00crteh33",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405258264",
+                "https://openalex.org/I56067802"
+              ]
+            },
+            {
               "id": "https://openalex.org/I56067802",
               "display_name": "Université de Rennes",
               "ror": "https://ror.org/015m7wh34",
@@ -9175,6 +9220,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210096833",
+                "https://openalex.org/I4405258264",
                 "https://openalex.org/I56067802"
               ]
             }
@@ -9183,7 +9229,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 4,
+      "institutions_distinct_count": 5,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
@@ -9192,13 +9238,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 1.9582,
+      "fwci": 1.9453,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 33,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85606672,
+        "value": 0.85494743,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9493,9 +9539,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -9583,7 +9629,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11301,13 +11347,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5709,
+      "fwci": 1.5749,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 26,
+      "cited_by_count": 27,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72609819,
+        "value": 0.72680412,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11861,6 +11907,10 @@
           "cited_by_count": 1
         },
         {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
           "year": 2021,
           "cited_by_count": 2
         },
@@ -11873,7 +11923,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2020-11-23T00:00:00"
     },
     {
@@ -13239,13 +13289,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1374,
+      "fwci": 1.155,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75,
+        "value": 0.75380711,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15484,6 +15534,16 @@
               "lineage": [
                 "https://openalex.org/I157674565"
               ]
+            },
+            {
+              "id": "https://openalex.org/I17653759",
+              "display_name": "Fund for Scientific Research",
+              "ror": "https://ror.org/03q83t159",
+              "country_code": "BE",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I17653759"
+              ]
             }
           ],
           "countries": [
@@ -15500,7 +15560,8 @@
             {
               "raw_affiliation_string": "NFSR Senior Research Associate, Department of Geology, Unit PPP, Liège University, Quartier Agora, B-18, Allée du 6-Août, 14, 4000 Liège, Belgium",
               "institution_ids": [
-                "https://openalex.org/I157674565"
+                "https://openalex.org/I157674565",
+                "https://openalex.org/I17653759"
               ]
             }
           ]
@@ -15594,7 +15655,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 4,
-      "institutions_distinct_count": 9,
+      "institutions_distinct_count": 10,
       "corresponding_author_ids": [
         "https://openalex.org/A5084822278"
       ],
@@ -15607,13 +15668,13 @@
         "value_usd": 2470
       },
       "apc_paid": null,
-      "fwci": 0.2879,
+      "fwci": 0.2869,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.41291642,
+        "value": 0.40847557,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16178,7 +16239,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -16958,13 +17019,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.716,
+      "fwci": 4.7952,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86089239,
+        "value": 0.86397985,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },

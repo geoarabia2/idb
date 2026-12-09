@@ -86,6 +86,22 @@
           1998,
           1996
         ]
+      },
+      {
+        "institution": {
+          "id": "https://openalex.org/I4405281671",
+          "ror": "https://ror.org/04q4t1369",
+          "display_name": "Robertson (UK)",
+          "country_code": "GB",
+          "type": "company",
+          "lineage": [
+            "https://openalex.org/I4405281671",
+            "https://openalex.org/I4693666"
+          ]
+        },
+        "years": [
+          1991
+        ]
       }
     ],
     "last_known_institutions": [
@@ -211,7 +227,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000335,
+        "value": 0.0000367,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -228,7 +244,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000247,
+        "value": 0.0000252,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -262,7 +278,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000162,
+        "value": 0.0000166,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -279,7 +295,7 @@
       {
         "id": "https://openalex.org/T10955",
         "display_name": "Paleontology and Evolutionary Biology",
-        "value": 0.000011,
+        "value": 0.000013,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -372,7 +388,7 @@
       {
         "year": 2008,
         "works_count": 3,
-        "oa_works_count": 1,
+        "oa_works_count": 2,
         "cited_by_count": 0
       },
       {
@@ -487,7 +503,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5055315910",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5055315910",
-    "updated_date": "2026-12-06T13:59:19",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -2075,8 +2091,22 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405281671",
+              "display_name": "Robertson (UK)",
+              "ror": "https://ror.org/04q4t1369",
+              "country_code": "GB",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4405281671",
+                "https://openalex.org/I4693666"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "G.Wyn Hughes",
@@ -2087,7 +2117,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Robertson Group, Llandudno, Gwynedd LL30 1SA, UK",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4405281671"
+              ]
             }
           ]
         },
@@ -2101,8 +2133,22 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405281671",
+              "display_name": "Robertson (UK)",
+              "ror": "https://ror.org/04q4t1369",
+              "country_code": "GB",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4405281671",
+                "https://openalex.org/I4693666"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Osman Varol",
@@ -2113,7 +2159,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Robertson Group, Llandudno, Gwynedd LL30 1SA, UK",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4405281671"
+              ]
             }
           ]
         },
@@ -2160,8 +2208,8 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
@@ -2170,13 +2218,13 @@
         "value_usd": 3440
       },
       "apc_paid": null,
-      "fwci": 4.3821,
+      "fwci": 4.373,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 100,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93335016,
+        "value": 0.93316456,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2545,7 +2593,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5670,9 +5718,9 @@
       "primary_location": {
         "id": "mag:1565182374",
         "doi": null,
-        "is_oa": false,
+        "is_oa": true,
         "landing_page_url": "https://vjs.pgi.gov.pl/article/download/26521/18228",
-        "pdf_url": null,
+        "pdf_url": "https://vjs.pgi.gov.pl/article/download/26521/18228",
         "source": {
           "id": "https://openalex.org/S4210221857",
           "display_name": "Volumina Jurassica",
@@ -5711,10 +5759,10 @@
       "is_traditional": true,
       "indexed_in": [],
       "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://vjs.pgi.gov.pl/article/download/26521/18228",
+        "any_repository_has_fulltext": true
       },
       "authorships": [
         {
@@ -5748,19 +5796,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7549,
+      "fwci": 0.7539,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 63,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64702592,
+        "value": 0.6447393,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 93,
-        "max": 94
+        "min": 94,
+        "max": 95
       },
       "biblio": {
         "volume": "6",
@@ -6055,9 +6103,9 @@
         {
           "id": "mag:1565182374",
           "doi": null,
-          "is_oa": false,
+          "is_oa": true,
           "landing_page_url": "https://vjs.pgi.gov.pl/article/download/26521/18228",
-          "pdf_url": null,
+          "pdf_url": "https://vjs.pgi.gov.pl/article/download/26521/18228",
           "source": {
             "id": "https://openalex.org/S4210221857",
             "display_name": "Volumina Jurassica",
@@ -6087,7 +6135,40 @@
           "raw_type": null
         }
       ],
-      "best_oa_location": null,
+      "best_oa_location": {
+        "id": "mag:1565182374",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://vjs.pgi.gov.pl/article/download/26521/18228",
+        "pdf_url": "https://vjs.pgi.gov.pl/article/download/26521/18228",
+        "source": {
+          "id": "https://openalex.org/S4210221857",
+          "display_name": "Volumina Jurassica",
+          "issn_l": "1731-3708",
+          "issn": [
+            "1731-3708"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core"
+          ],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "Volumina Jurassica",
+        "raw_type": null
+      },
       "sustainable_development_goals": [],
       "study_designs": [],
       "awards": [],
@@ -6892,7 +6973,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -8677,13 +8758,13 @@
         "value_usd": 3150
       },
       "apc_paid": null,
-      "fwci": 2.4875,
+      "fwci": 2.5215,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 28,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89115549,
+        "value": 0.89364129,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8995,14 +9076,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 1,
-          "display_name": "Life below water"
+          "score": 1
         },
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.685699999332428,
-          "display_name": "Climate action"
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],
@@ -9613,9 +9694,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -11340,9 +11421,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.7560999989509583,
-          "display_name": "Life below water"
+          "score": 0.7560999989509583
         }
       ],
       "study_designs": [],
@@ -14425,9 +14506,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -14944,9 +15025,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -19029,13 +19110,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1383,
+      "fwci": 0.1405,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.31161103,
+        "value": 0.30834306,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19309,9 +19390,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -20095,10 +20176,14 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4404685331",
+          "host_organization_name": "EAGE Publications bv",
+          "host_organization_lineage": [
+            "https://openalex.org/P4404685331"
+          ],
+          "host_organization_lineage_names": [
+            "EAGE Publications bv"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -20485,10 +20570,14 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4404685331",
+            "host_organization_name": "EAGE Publications bv",
+            "host_organization_lineage": [
+              "https://openalex.org/P4404685331"
+            ],
+            "host_organization_lineage_names": [
+              "EAGE Publications bv"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -20870,7 +20959,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2006020514",
       "counts_by_year": [],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -21286,9 +21375,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 1,
-          "display_name": "Life below water"
+          "score": 1
         }
       ],
       "study_designs": [],

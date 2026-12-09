@@ -14,7 +14,7 @@
     ],
     "full_name": "Camilo A. Polo",
     "works_count": 9,
-    "cited_by_count": 237,
+    "cited_by_count": 235,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 7,
@@ -345,7 +345,7 @@
         "year": 2022,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 28
+        "cited_by_count": 26
       },
       {
         "year": 2023,
@@ -382,7 +382,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5030587820",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5030587820",
-    "updated_date": "2026-12-07T09:39:41",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -927,13 +927,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 21.3893,
+      "fwci": 21.5597,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 153,
+      "cited_by_count": 152,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99544419,
+        "value": 0.99548023,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -1244,8 +1244,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 50,
@@ -1334,7 +1334,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 19
+          "cited_by_count": 18
         },
         {
           "year": 2021,
@@ -1377,7 +1377,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2017-04-28T00:00:00"
     },
     {
@@ -1722,13 +1722,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.9347,
+      "fwci": 1.9169,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 30,
+      "cited_by_count": 29,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85388976,
+        "value": 0.85211752,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2069,8 +2069,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 72,
@@ -2700,7 +2700,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 5
+          "cited_by_count": 4
         },
         {
           "year": 2021,
@@ -2727,7 +2727,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -3350,8 +3350,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 134,
@@ -4130,8 +4130,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 94,
@@ -5675,8 +5675,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 100,
@@ -7452,8 +7452,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 119,
@@ -8495,18 +8495,18 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0832,
+      "fwci": 2.1152,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82331438,
+        "value": 0.82653877,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 75,
+        "min": 76,
         "max": 77
       },
       "biblio": {
@@ -8924,8 +8924,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3005990354.pdf",
@@ -10056,8 +10056,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 117,
@@ -10623,8 +10623,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

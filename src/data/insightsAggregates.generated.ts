@@ -315,7 +315,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Aeolian processes and effects",
     "year": 2013,
     "pubs": 2,
-    "cites": 81
+    "cites": 80
   },
   {
     "topic": "Aeolian processes and effects",
@@ -327,7 +327,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Aeolian processes and effects",
     "year": 2015,
     "pubs": 3,
-    "cites": 222
+    "cites": 221
   },
   {
     "topic": "Aeolian processes and effects",
@@ -639,7 +639,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Arsenic contamination and mitigation",
     "year": 2015,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "topic": "Arsenic contamination and mitigation",
@@ -729,13 +729,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2010,
     "pubs": 3,
-    "cites": 200
+    "cites": 201
   },
   {
     "topic": "Astro and Planetary Science",
     "year": 2011,
     "pubs": 2,
-    "cites": 241
+    "cites": 240
   },
   {
     "topic": "Astro and Planetary Science",
@@ -753,7 +753,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2015,
     "pubs": 5,
-    "cites": 57
+    "cites": 58
   },
   {
     "topic": "Astro and Planetary Science",
@@ -1107,7 +1107,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2009,
     "pubs": 2,
-    "cites": 243
+    "cites": 244
   },
   {
     "topic": "Carbon Dioxide Capture Technologies",
@@ -1143,7 +1143,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2022,
     "pubs": 5,
-    "cites": 268
+    "cites": 267
   },
   {
     "topic": "Carbon Dioxide Capture Technologies",
@@ -1161,7 +1161,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2025,
     "pubs": 10,
-    "cites": 84
+    "cites": 85
   },
   {
     "topic": "Carbon Dioxide Capture Technologies",
@@ -1179,7 +1179,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Carbon dioxide utilization in catalysis",
     "year": 2025,
     "pubs": 4,
-    "cites": 31
+    "cites": 32
   },
   {
     "topic": "Carbon dioxide utilization in catalysis",
@@ -1389,7 +1389,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Climate Change Policy and Economics",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "topic": "Climate Change Policy and Economics",
@@ -1485,7 +1485,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2009,
     "pubs": 3,
-    "cites": 243
+    "cites": 244
   },
   {
     "topic": "CO2 Sequestration and Geologic Interactions",
@@ -1509,7 +1509,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2013,
     "pubs": 7,
-    "cites": 70
+    "cites": 69
   },
   {
     "topic": "CO2 Sequestration and Geologic Interactions",
@@ -1545,7 +1545,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2019,
     "pubs": 3,
-    "cites": 105
+    "cites": 102
   },
   {
     "topic": "CO2 Sequestration and Geologic Interactions",
@@ -1563,7 +1563,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2022,
     "pubs": 9,
-    "cites": 267
+    "cites": 266
   },
   {
     "topic": "CO2 Sequestration and Geologic Interactions",
@@ -1575,13 +1575,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2024,
     "pubs": 34,
-    "cites": 542
+    "cites": 543
   },
   {
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 26,
-    "cites": 166
+    "cites": 168
   },
   {
     "topic": "CO2 Sequestration and Geologic Interactions",
@@ -1653,13 +1653,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Coal and Its By-products",
     "year": 2017,
     "pubs": 4,
-    "cites": 102
+    "cites": 100
   },
   {
     "topic": "Coal and Its By-products",
     "year": 2018,
     "pubs": 5,
-    "cites": 217
+    "cites": 218
   },
   {
     "topic": "Coal and Its By-products",
@@ -1803,7 +1803,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Coastal and Marine Dynamics",
     "year": 2013,
     "pubs": 1,
-    "cites": 81
+    "cites": 80
   },
   {
     "topic": "Coastal and Marine Dynamics",
@@ -2307,7 +2307,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Drilling and Well Engineering",
     "year": 2025,
     "pubs": 4,
-    "cites": 91
+    "cites": 92
   },
   {
     "topic": "Drilling and Well Engineering",
@@ -2505,7 +2505,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "topic": "Ecosystem dynamics and resilience",
@@ -2589,7 +2589,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Energy Load and Power Forecasting",
     "year": 2021,
     "pubs": 2,
-    "cites": 77
+    "cites": 76
   },
   {
     "topic": "Energy, Environment, Economic Growth",
@@ -2667,7 +2667,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2014,
     "pubs": 3,
-    "cites": 31
+    "cites": 30
   },
   {
     "topic": "Enhanced Oil Recovery Techniques",
@@ -2697,7 +2697,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2020,
     "pubs": 7,
-    "cites": 199
+    "cites": 198
   },
   {
     "topic": "Enhanced Oil Recovery Techniques",
@@ -2727,7 +2727,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2025,
     "pubs": 18,
-    "cites": 67
+    "cites": 68
   },
   {
     "topic": "Enhanced Oil Recovery Techniques",
@@ -2859,7 +2859,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Environmental Science and Water Management",
     "year": 2020,
     "pubs": 7,
-    "cites": 111
+    "cites": 112
   },
   {
     "topic": "Environmental Toxicology and Ecotoxicology",
@@ -2955,7 +2955,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 1972,
     "pubs": 1,
-    "cites": 67
+    "cites": 66
   },
   {
     "topic": "Evolution and Paleontology Studies",
@@ -3039,7 +3039,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 1997,
     "pubs": 10,
-    "cites": 495
+    "cites": 494
   },
   {
     "topic": "Evolution and Paleontology Studies",
@@ -3051,7 +3051,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 1999,
     "pubs": 6,
-    "cites": 123
+    "cites": 122
   },
   {
     "topic": "Evolution and Paleontology Studies",
@@ -3081,13 +3081,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 2004,
     "pubs": 5,
-    "cites": 256
+    "cites": 255
   },
   {
     "topic": "Evolution and Paleontology Studies",
     "year": 2005,
     "pubs": 12,
-    "cites": 247
+    "cites": 248
   },
   {
     "topic": "Evolution and Paleontology Studies",
@@ -3111,7 +3111,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 2009,
     "pubs": 8,
-    "cites": 357
+    "cites": 355
   },
   {
     "topic": "Evolution and Paleontology Studies",
@@ -3183,7 +3183,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 2021,
     "pubs": 8,
-    "cites": 58
+    "cites": 57
   },
   {
     "topic": "Evolution and Paleontology Studies",
@@ -3237,7 +3237,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Extraction and Separation Processes",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "topic": "Extraction and Separation Processes",
@@ -3351,7 +3351,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "topic": "Forecasting Techniques and Applications",
@@ -3417,7 +3417,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Generative Adversarial Networks and Image Synthesis",
     "year": 2025,
     "pubs": 1,
-    "cites": 64
+    "cites": 65
   },
   {
     "topic": "Genomics and Phylogenetic Studies",
@@ -3573,7 +3573,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2004,
     "pubs": 8,
-    "cites": 882
+    "cites": 881
   },
   {
     "topic": "Geochemistry and Elemental Analysis",
@@ -3597,7 +3597,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2008,
     "pubs": 10,
-    "cites": 577
+    "cites": 576
   },
   {
     "topic": "Geochemistry and Elemental Analysis",
@@ -3609,13 +3609,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 13,
-    "cites": 1421
+    "cites": 1422
   },
   {
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2011,
     "pubs": 14,
-    "cites": 1522
+    "cites": 1523
   },
   {
     "topic": "Geochemistry and Elemental Analysis",
@@ -3633,7 +3633,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2014,
     "pubs": 32,
-    "cites": 1641
+    "cites": 1642
   },
   {
     "topic": "Geochemistry and Elemental Analysis",
@@ -3645,19 +3645,19 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2016,
     "pubs": 47,
-    "cites": 1242
+    "cites": 1241
   },
   {
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 38,
-    "cites": 844
+    "cites": 843
   },
   {
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2018,
     "pubs": 41,
-    "cites": 662
+    "cites": 663
   },
   {
     "topic": "Geochemistry and Elemental Analysis",
@@ -3681,13 +3681,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2022,
     "pubs": 70,
-    "cites": 628
+    "cites": 629
   },
   {
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2023,
     "pubs": 50,
-    "cites": 580
+    "cites": 573
   },
   {
     "topic": "Geochemistry and Elemental Analysis",
@@ -3704,8 +3704,8 @@ export const topicYearStats: TopicYearStats[] = [
   {
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2026,
-    "pubs": 50,
-    "cites": 37
+    "pubs": 51,
+    "cites": 38
   },
   {
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
@@ -3831,7 +3831,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2019,
     "pubs": 8,
-    "cites": 231
+    "cites": 232
   },
   {
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
@@ -3861,13 +3861,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2024,
     "pubs": 6,
-    "cites": 71
+    "cites": 72
   },
   {
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2025,
     "pubs": 3,
-    "cites": 16
+    "cites": 17
   },
   {
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
@@ -3903,7 +3903,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2003,
     "pubs": 1,
-    "cites": 165
+    "cites": 168
   },
   {
     "topic": "Geochemistry and Geologic Mapping",
@@ -3915,7 +3915,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2011,
     "pubs": 2,
-    "cites": 170
+    "cites": 173
   },
   {
     "topic": "Geochemistry and Geologic Mapping",
@@ -3927,19 +3927,19 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2013,
     "pubs": 3,
-    "cites": 130
+    "cites": 131
   },
   {
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2014,
     "pubs": 3,
-    "cites": 84
+    "cites": 85
   },
   {
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2015,
     "pubs": 2,
-    "cites": 50
+    "cites": 51
   },
   {
     "topic": "Geochemistry and Geologic Mapping",
@@ -3963,7 +3963,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2019,
     "pubs": 7,
-    "cites": 280
+    "cites": 281
   },
   {
     "topic": "Geochemistry and Geologic Mapping",
@@ -3975,7 +3975,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2021,
     "pubs": 9,
-    "cites": 211
+    "cites": 212
   },
   {
     "topic": "Geochemistry and Geologic Mapping",
@@ -3993,13 +3993,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2024,
     "pubs": 13,
-    "cites": 101
+    "cites": 102
   },
   {
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2025,
     "pubs": 18,
-    "cites": 83
+    "cites": 84
   },
   {
     "topic": "Geochemistry and Geologic Mapping",
@@ -4137,7 +4137,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 1989,
     "pubs": 2,
-    "cites": 162
+    "cites": 161
   },
   {
     "topic": "Geological and Geochemical Analysis",
@@ -4215,13 +4215,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2003,
     "pubs": 19,
-    "cites": 1508
+    "cites": 1510
   },
   {
     "topic": "Geological and Geochemical Analysis",
     "year": 2004,
     "pubs": 12,
-    "cites": 1130
+    "cites": 1129
   },
   {
     "topic": "Geological and Geochemical Analysis",
@@ -4245,7 +4245,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2008,
     "pubs": 17,
-    "cites": 930
+    "cites": 929
   },
   {
     "topic": "Geological and Geochemical Analysis",
@@ -4263,13 +4263,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2011,
     "pubs": 16,
-    "cites": 2236
+    "cites": 2238
   },
   {
     "topic": "Geological and Geochemical Analysis",
     "year": 2012,
     "pubs": 12,
-    "cites": 972
+    "cites": 973
   },
   {
     "topic": "Geological and Geochemical Analysis",
@@ -4287,7 +4287,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2015,
     "pubs": 35,
-    "cites": 1568
+    "cites": 1564
   },
   {
     "topic": "Geological and Geochemical Analysis",
@@ -4299,31 +4299,31 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 39,
-    "cites": 1796
+    "cites": 1795
   },
   {
     "topic": "Geological and Geochemical Analysis",
     "year": 2018,
     "pubs": 49,
-    "cites": 1130
+    "cites": 1129
   },
   {
     "topic": "Geological and Geochemical Analysis",
     "year": 2019,
     "pubs": 36,
-    "cites": 1111
+    "cites": 1108
   },
   {
     "topic": "Geological and Geochemical Analysis",
     "year": 2020,
     "pubs": 49,
-    "cites": 1299
+    "cites": 1296
   },
   {
     "topic": "Geological and Geochemical Analysis",
     "year": 2021,
     "pubs": 42,
-    "cites": 786
+    "cites": 787
   },
   {
     "topic": "Geological and Geochemical Analysis",
@@ -4335,25 +4335,25 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2023,
     "pubs": 38,
-    "cites": 330
+    "cites": 322
   },
   {
     "topic": "Geological and Geochemical Analysis",
     "year": 2024,
     "pubs": 36,
-    "cites": 277
+    "cites": 278
   },
   {
     "topic": "Geological and Geochemical Analysis",
     "year": 2025,
     "pubs": 40,
-    "cites": 98
+    "cites": 99
   },
   {
     "topic": "Geological and Geochemical Analysis",
     "year": 2026,
-    "pubs": 27,
-    "cites": 19
+    "pubs": 28,
+    "cites": 20
   },
   {
     "topic": "Geological and Geophysical Studies",
@@ -4437,7 +4437,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 1989,
     "pubs": 5,
-    "cites": 496
+    "cites": 495
   },
   {
     "topic": "Geological and Geophysical Studies",
@@ -4467,7 +4467,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 1994,
     "pubs": 4,
-    "cites": 338
+    "cites": 334
   },
   {
     "topic": "Geological and Geophysical Studies",
@@ -4485,7 +4485,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 1997,
     "pubs": 9,
-    "cites": 560
+    "cites": 556
   },
   {
     "topic": "Geological and Geophysical Studies",
@@ -4509,7 +4509,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2001,
     "pubs": 9,
-    "cites": 890
+    "cites": 891
   },
   {
     "topic": "Geological and Geophysical Studies",
@@ -4521,13 +4521,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2003,
     "pubs": 29,
-    "cites": 1795
+    "cites": 1794
   },
   {
     "topic": "Geological and Geophysical Studies",
     "year": 2004,
     "pubs": 10,
-    "cites": 928
+    "cites": 927
   },
   {
     "topic": "Geological and Geophysical Studies",
@@ -4551,7 +4551,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2008,
     "pubs": 10,
-    "cites": 614
+    "cites": 613
   },
   {
     "topic": "Geological and Geophysical Studies",
@@ -4563,19 +4563,19 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2010,
     "pubs": 13,
-    "cites": 1248
+    "cites": 1246
   },
   {
     "topic": "Geological and Geophysical Studies",
     "year": 2011,
     "pubs": 11,
-    "cites": 1545
+    "cites": 1547
   },
   {
     "topic": "Geological and Geophysical Studies",
     "year": 2012,
     "pubs": 12,
-    "cites": 682
+    "cites": 683
   },
   {
     "topic": "Geological and Geophysical Studies",
@@ -4593,25 +4593,25 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2015,
     "pubs": 52,
-    "cites": 1244
+    "cites": 1239
   },
   {
     "topic": "Geological and Geophysical Studies",
     "year": 2016,
     "pubs": 20,
-    "cites": 436
+    "cites": 435
   },
   {
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 30,
-    "cites": 1524
+    "cites": 1523
   },
   {
     "topic": "Geological and Geophysical Studies",
     "year": 2018,
     "pubs": 30,
-    "cites": 861
+    "cites": 860
   },
   {
     "topic": "Geological and Geophysical Studies",
@@ -4629,7 +4629,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2021,
     "pubs": 27,
-    "cites": 393
+    "cites": 394
   },
   {
     "topic": "Geological and Geophysical Studies",
@@ -4641,7 +4641,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2023,
     "pubs": 17,
-    "cites": 261
+    "cites": 251
   },
   {
     "topic": "Geological and Geophysical Studies",
@@ -4785,7 +4785,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2012,
     "pubs": 2,
-    "cites": 497
+    "cites": 498
   },
   {
     "topic": "Geological and Geophysical Studies Worldwide",
@@ -4809,7 +4809,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2016,
     "pubs": 5,
-    "cites": 52
+    "cites": 51
   },
   {
     "topic": "Geological and Geophysical Studies Worldwide",
@@ -4839,7 +4839,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2021,
     "pubs": 8,
-    "cites": 85
+    "cites": 86
   },
   {
     "topic": "Geological and Geophysical Studies Worldwide",
@@ -4851,7 +4851,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2023,
     "pubs": 4,
-    "cites": 65
+    "cites": 63
   },
   {
     "topic": "Geological and Geophysical Studies Worldwide",
@@ -4917,7 +4917,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological and Tectonic Studies in Latin America",
     "year": 2016,
     "pubs": 3,
-    "cites": 34
+    "cites": 33
   },
   {
     "topic": "Geological and Tectonic Studies in Latin America",
@@ -5073,7 +5073,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 1993,
     "pubs": 13,
-    "cites": 702
+    "cites": 703
   },
   {
     "topic": "Geological formations and processes",
@@ -5097,7 +5097,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 1997,
     "pubs": 8,
-    "cites": 667
+    "cites": 666
   },
   {
     "topic": "Geological formations and processes",
@@ -5115,7 +5115,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2000,
     "pubs": 22,
-    "cites": 725
+    "cites": 728
   },
   {
     "topic": "Geological formations and processes",
@@ -5133,13 +5133,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2003,
     "pubs": 16,
-    "cites": 1118
+    "cites": 1119
   },
   {
     "topic": "Geological formations and processes",
     "year": 2004,
     "pubs": 25,
-    "cites": 1330
+    "cites": 1331
   },
   {
     "topic": "Geological formations and processes",
@@ -5151,7 +5151,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2006,
     "pubs": 24,
-    "cites": 921
+    "cites": 922
   },
   {
     "topic": "Geological formations and processes",
@@ -5175,43 +5175,43 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2010,
     "pubs": 58,
-    "cites": 2327
+    "cites": 2326
   },
   {
     "topic": "Geological formations and processes",
     "year": 2011,
     "pubs": 26,
-    "cites": 461
+    "cites": 460
   },
   {
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 37,
-    "cites": 1748
+    "cites": 1746
   },
   {
     "topic": "Geological formations and processes",
     "year": 2013,
     "pubs": 39,
-    "cites": 1099
+    "cites": 1098
   },
   {
     "topic": "Geological formations and processes",
     "year": 2014,
     "pubs": 31,
-    "cites": 579
+    "cites": 577
   },
   {
     "topic": "Geological formations and processes",
     "year": 2015,
     "pubs": 57,
-    "cites": 1105
+    "cites": 1104
   },
   {
     "topic": "Geological formations and processes",
     "year": 2016,
     "pubs": 41,
-    "cites": 540
+    "cites": 541
   },
   {
     "topic": "Geological formations and processes",
@@ -5229,13 +5229,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2019,
     "pubs": 51,
-    "cites": 705
+    "cites": 704
   },
   {
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 53,
-    "cites": 575
+    "cites": 574
   },
   {
     "topic": "Geological formations and processes",
@@ -5247,13 +5247,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 59,
-    "cites": 709
+    "cites": 710
   },
   {
     "topic": "Geological formations and processes",
     "year": 2023,
     "pubs": 54,
-    "cites": 615
+    "cites": 616
   },
   {
     "topic": "Geological formations and processes",
@@ -5270,7 +5270,7 @@ export const topicYearStats: TopicYearStats[] = [
   {
     "topic": "Geological formations and processes",
     "year": 2026,
-    "pubs": 43,
+    "pubs": 44,
     "cites": 30
   },
   {
@@ -5361,7 +5361,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2003,
     "pubs": 2,
-    "cites": 170
+    "cites": 173
   },
   {
     "topic": "Geological Modeling and Analysis",
@@ -5397,7 +5397,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2011,
     "pubs": 5,
-    "cites": 171
+    "cites": 174
   },
   {
     "topic": "Geological Modeling and Analysis",
@@ -5421,13 +5421,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2015,
     "pubs": 5,
-    "cites": 70
+    "cites": 71
   },
   {
     "topic": "Geological Modeling and Analysis",
     "year": 2016,
     "pubs": 5,
-    "cites": 11
+    "cites": 12
   },
   {
     "topic": "Geological Modeling and Analysis",
@@ -5445,7 +5445,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2019,
     "pubs": 11,
-    "cites": 108
+    "cites": 106
   },
   {
     "topic": "Geological Modeling and Analysis",
@@ -5577,7 +5577,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 1989,
     "pubs": 7,
-    "cites": 594
+    "cites": 593
   },
   {
     "topic": "Geological Studies and Exploration",
@@ -5607,13 +5607,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 1994,
     "pubs": 10,
-    "cites": 580
+    "cites": 576
   },
   {
     "topic": "Geological Studies and Exploration",
     "year": 1995,
     "pubs": 13,
-    "cites": 381
+    "cites": 382
   },
   {
     "topic": "Geological Studies and Exploration",
@@ -5625,7 +5625,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 1997,
     "pubs": 12,
-    "cites": 721
+    "cites": 716
   },
   {
     "topic": "Geological Studies and Exploration",
@@ -5637,19 +5637,19 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 1999,
     "pubs": 4,
-    "cites": 220
+    "cites": 221
   },
   {
     "topic": "Geological Studies and Exploration",
     "year": 2000,
     "pubs": 19,
-    "cites": 869
+    "cites": 870
   },
   {
     "topic": "Geological Studies and Exploration",
     "year": 2001,
     "pubs": 17,
-    "cites": 1009
+    "cites": 1010
   },
   {
     "topic": "Geological Studies and Exploration",
@@ -5667,7 +5667,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2004,
     "pubs": 17,
-    "cites": 801
+    "cites": 802
   },
   {
     "topic": "Geological Studies and Exploration",
@@ -5679,7 +5679,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2006,
     "pubs": 11,
-    "cites": 501
+    "cites": 502
   },
   {
     "topic": "Geological Studies and Exploration",
@@ -5703,7 +5703,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2010,
     "pubs": 42,
-    "cites": 1804
+    "cites": 1802
   },
   {
     "topic": "Geological Studies and Exploration",
@@ -5721,7 +5721,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2013,
     "pubs": 23,
-    "cites": 452
+    "cites": 453
   },
   {
     "topic": "Geological Studies and Exploration",
@@ -5733,7 +5733,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2015,
     "pubs": 15,
-    "cites": 275
+    "cites": 276
   },
   {
     "topic": "Geological Studies and Exploration",
@@ -5745,19 +5745,19 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2017,
     "pubs": 39,
-    "cites": 704
+    "cites": 701
   },
   {
     "topic": "Geological Studies and Exploration",
     "year": 2018,
     "pubs": 35,
-    "cites": 694
+    "cites": 693
   },
   {
     "topic": "Geological Studies and Exploration",
     "year": 2019,
     "pubs": 38,
-    "cites": 844
+    "cites": 839
   },
   {
     "topic": "Geological Studies and Exploration",
@@ -5775,13 +5775,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2022,
     "pubs": 40,
-    "cites": 378
+    "cites": 379
   },
   {
     "topic": "Geological Studies and Exploration",
     "year": 2023,
     "pubs": 28,
-    "cites": 232
+    "cites": 230
   },
   {
     "topic": "Geological Studies and Exploration",
@@ -5798,7 +5798,7 @@ export const topicYearStats: TopicYearStats[] = [
   {
     "topic": "Geological Studies and Exploration",
     "year": 2026,
-    "pubs": 15,
+    "pubs": 16,
     "cites": 8
   },
   {
@@ -5907,7 +5907,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2000,
     "pubs": 3,
-    "cites": 86
+    "cites": 87
   },
   {
     "topic": "Geology and Paleoclimatology Research",
@@ -5961,7 +5961,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2009,
     "pubs": 10,
-    "cites": 308
+    "cites": 307
   },
   {
     "topic": "Geology and Paleoclimatology Research",
@@ -5979,7 +5979,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2012,
     "pubs": 8,
-    "cites": 370
+    "cites": 369
   },
   {
     "topic": "Geology and Paleoclimatology Research",
@@ -6027,7 +6027,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2020,
     "pubs": 14,
-    "cites": 176
+    "cites": 174
   },
   {
     "topic": "Geology and Paleoclimatology Research",
@@ -6555,7 +6555,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geothermal Energy Systems and Applications",
     "year": 2022,
     "pubs": 2,
-    "cites": 107
+    "cites": 106
   },
   {
     "topic": "Geothermal Energy Systems and Applications",
@@ -6603,7 +6603,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Geotourism and Geoheritage Conservation",
     "year": 2023,
     "pubs": 4,
-    "cites": 65
+    "cites": 63
   },
   {
     "topic": "Geotourism and Geoheritage Conservation",
@@ -6741,7 +6741,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Global Energy Security and Policy",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "topic": "Global Energy Security and Policy",
@@ -6819,7 +6819,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Groundwater and Isotope Geochemistry",
     "year": 2015,
     "pubs": 5,
-    "cites": 52
+    "cites": 53
   },
   {
     "topic": "Groundwater and Isotope Geochemistry",
@@ -6945,7 +6945,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Groundwater flow and contamination studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "topic": "Groundwater flow and contamination studies",
@@ -7119,7 +7119,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "High-pressure geophysics and materials",
     "year": 2015,
     "pubs": 4,
-    "cites": 527
+    "cites": 522
   },
   {
     "topic": "High-pressure geophysics and materials",
@@ -7395,7 +7395,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Hydraulic Fracturing and Reservoir Analysis",
     "year": 2019,
     "pubs": 10,
-    "cites": 101
+    "cites": 100
   },
   {
     "topic": "Hydraulic Fracturing and Reservoir Analysis",
@@ -7527,7 +7527,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 1994,
     "pubs": 9,
-    "cites": 424
+    "cites": 420
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
@@ -7545,7 +7545,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 1997,
     "pubs": 7,
-    "cites": 268
+    "cites": 264
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
@@ -7557,19 +7557,19 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 1999,
     "pubs": 3,
-    "cites": 357
+    "cites": 358
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2000,
     "pubs": 14,
-    "cites": 402
+    "cites": 404
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2001,
     "pubs": 7,
-    "cites": 761
+    "cites": 762
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
@@ -7581,13 +7581,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2003,
     "pubs": 7,
-    "cites": 507
+    "cites": 508
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2004,
     "pubs": 11,
-    "cites": 733
+    "cites": 734
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
@@ -7599,7 +7599,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2006,
     "pubs": 13,
-    "cites": 529
+    "cites": 530
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
@@ -7623,7 +7623,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2010,
     "pubs": 41,
-    "cites": 1473
+    "cites": 1472
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
@@ -7635,7 +7635,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2012,
     "pubs": 27,
-    "cites": 1432
+    "cites": 1431
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
@@ -7659,31 +7659,31 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2016,
     "pubs": 51,
-    "cites": 1147
+    "cites": 1148
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2017,
     "pubs": 57,
-    "cites": 1229
+    "cites": 1228
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2018,
     "pubs": 50,
-    "cites": 788
+    "cites": 789
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 65,
-    "cites": 1425
+    "cites": 1418
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2020,
     "pubs": 63,
-    "cites": 1300
+    "cites": 1299
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
@@ -7701,7 +7701,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2023,
     "pubs": 75,
-    "cites": 1173
+    "cites": 1174
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
@@ -7713,7 +7713,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 108,
-    "cites": 396
+    "cites": 398
   },
   {
     "topic": "Hydrocarbon exploration and reservoir analysis",
@@ -7839,7 +7839,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Hydrology and Sediment Transport Processes",
     "year": 2015,
     "pubs": 3,
-    "cites": 210
+    "cites": 209
   },
   {
     "topic": "Hydrology and Sediment Transport Processes",
@@ -8019,7 +8019,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Integrated Energy Systems Optimization",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "topic": "Integrated Water Resources Management",
@@ -8031,7 +8031,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Integrated Water Resources Management",
     "year": 2020,
     "pubs": 4,
-    "cites": 66
+    "cites": 67
   },
   {
     "topic": "International Maritime Law Issues",
@@ -8061,7 +8061,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Karst Systems and Hydrogeology",
     "year": 2000,
     "pubs": 1,
-    "cites": 69
+    "cites": 70
   },
   {
     "topic": "Karst Systems and Hydrogeology",
@@ -8127,7 +8127,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Karst Systems and Hydrogeology",
     "year": 2023,
     "pubs": 5,
-    "cites": 35
+    "cites": 33
   },
   {
     "topic": "Karst Systems and Hydrogeology",
@@ -8187,7 +8187,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Landslides and related hazards",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 20
   },
   {
     "topic": "Landslides and related hazards",
@@ -8469,7 +8469,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Marine and environmental studies",
     "year": 2000,
     "pubs": 2,
-    "cites": 86
+    "cites": 87
   },
   {
     "topic": "Marine and environmental studies",
@@ -9393,7 +9393,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Mining and Resource Management",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "topic": "Mining and Resource Management",
@@ -9417,7 +9417,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Model Reduction and Neural Networks",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "topic": "Model Reduction and Neural Networks",
@@ -9609,7 +9609,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Oil Spill Detection and Mitigation",
     "year": 2021,
     "pubs": 6,
-    "cites": 244
+    "cites": 245
   },
   {
     "topic": "Oil Spill Detection and Mitigation",
@@ -9729,7 +9729,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 1972,
     "pubs": 1,
-    "cites": 67
+    "cites": 66
   },
   {
     "topic": "Paleontology and Evolutionary Biology",
@@ -9783,7 +9783,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 1993,
     "pubs": 2,
-    "cites": 194
+    "cites": 195
   },
   {
     "topic": "Paleontology and Evolutionary Biology",
@@ -9807,7 +9807,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 1997,
     "pubs": 6,
-    "cites": 402
+    "cites": 401
   },
   {
     "topic": "Paleontology and Evolutionary Biology",
@@ -9819,13 +9819,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 1999,
     "pubs": 6,
-    "cites": 136
+    "cites": 135
   },
   {
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2000,
     "pubs": 5,
-    "cites": 99
+    "cites": 100
   },
   {
     "topic": "Paleontology and Evolutionary Biology",
@@ -9849,13 +9849,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2004,
     "pubs": 9,
-    "cites": 320
+    "cites": 319
   },
   {
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2005,
     "pubs": 12,
-    "cites": 279
+    "cites": 280
   },
   {
     "topic": "Paleontology and Evolutionary Biology",
@@ -9879,7 +9879,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2009,
     "pubs": 8,
-    "cites": 164
+    "cites": 163
   },
   {
     "topic": "Paleontology and Evolutionary Biology",
@@ -9951,7 +9951,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2021,
     "pubs": 14,
-    "cites": 162
+    "cites": 161
   },
   {
     "topic": "Paleontology and Evolutionary Biology",
@@ -10035,7 +10035,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1972,
     "pubs": 2,
-    "cites": 83
+    "cites": 82
   },
   {
     "topic": "Paleontology and Stratigraphy of Fossils",
@@ -10137,7 +10137,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1993,
     "pubs": 9,
-    "cites": 376
+    "cites": 377
   },
   {
     "topic": "Paleontology and Stratigraphy of Fossils",
@@ -10149,7 +10149,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1995,
     "pubs": 15,
-    "cites": 485
+    "cites": 484
   },
   {
     "topic": "Paleontology and Stratigraphy of Fossils",
@@ -10161,7 +10161,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1997,
     "pubs": 17,
-    "cites": 825
+    "cites": 823
   },
   {
     "topic": "Paleontology and Stratigraphy of Fossils",
@@ -10179,7 +10179,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2000,
     "pubs": 29,
-    "cites": 640
+    "cites": 642
   },
   {
     "topic": "Paleontology and Stratigraphy of Fossils",
@@ -10203,13 +10203,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2004,
     "pubs": 27,
-    "cites": 1167
+    "cites": 1166
   },
   {
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2005,
     "pubs": 54,
-    "cites": 1343
+    "cites": 1344
   },
   {
     "topic": "Paleontology and Stratigraphy of Fossils",
@@ -10233,13 +10233,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2009,
     "pubs": 39,
-    "cites": 1639
+    "cites": 1637
   },
   {
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2010,
     "pubs": 54,
-    "cites": 1541
+    "cites": 1542
   },
   {
     "topic": "Paleontology and Stratigraphy of Fossils",
@@ -10251,13 +10251,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2012,
     "pubs": 34,
-    "cites": 1849
+    "cites": 1848
   },
   {
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2013,
     "pubs": 35,
-    "cites": 1108
+    "cites": 1109
   },
   {
     "topic": "Paleontology and Stratigraphy of Fossils",
@@ -10299,13 +10299,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 61,
-    "cites": 724
+    "cites": 720
   },
   {
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2021,
     "pubs": 60,
-    "cites": 770
+    "cites": 769
   },
   {
     "topic": "Paleontology and Stratigraphy of Fossils",
@@ -10334,8 +10334,8 @@ export const topicYearStats: TopicYearStats[] = [
   {
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2026,
-    "pubs": 46,
-    "cites": 28
+    "pubs": 48,
+    "cites": 29
   },
   {
     "topic": "Peatlands and Wetlands Ecology",
@@ -10551,7 +10551,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Planetary Science and Exploration",
     "year": 2010,
     "pubs": 3,
-    "cites": 68
+    "cites": 66
   },
   {
     "topic": "Planetary Science and Exploration",
@@ -10569,7 +10569,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Planetary Science and Exploration",
     "year": 2015,
     "pubs": 1,
-    "cites": 0
+    "cites": 1
   },
   {
     "topic": "Planetary Science and Exploration",
@@ -10695,7 +10695,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Plant Diversity and Evolution",
     "year": 2016,
     "pubs": 3,
-    "cites": 94
+    "cites": 93
   },
   {
     "topic": "Plant Diversity and Evolution",
@@ -10947,7 +10947,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Protist diversity and phylogeny",
     "year": 2016,
     "pubs": 2,
-    "cites": 90
+    "cites": 89
   },
   {
     "topic": "Protist diversity and phylogeny",
@@ -11187,13 +11187,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2011,
     "pubs": 2,
-    "cites": 170
+    "cites": 173
   },
   {
     "topic": "Remote-Sensing Image Classification",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "topic": "Remote-Sensing Image Classification",
@@ -11205,7 +11205,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2021,
     "pubs": 6,
-    "cites": 187
+    "cites": 188
   },
   {
     "topic": "Remote-Sensing Image Classification",
@@ -11265,7 +11265,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Renewable energy and sustainable power systems",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "topic": "Renewable energy and sustainable power systems",
@@ -11421,7 +11421,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Reservoir Engineering and Simulation Methods",
     "year": 2024,
     "pubs": 10,
-    "cites": 109
+    "cites": 110
   },
   {
     "topic": "Reservoir Engineering and Simulation Methods",
@@ -11685,7 +11685,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2009,
     "pubs": 3,
-    "cites": 11
+    "cites": 9
   },
   {
     "topic": "Seismic Imaging and Inversion Techniques",
@@ -11697,13 +11697,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2011,
     "pubs": 15,
-    "cites": 164
+    "cites": 160
   },
   {
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2012,
     "pubs": 3,
-    "cites": 48
+    "cites": 46
   },
   {
     "topic": "Seismic Imaging and Inversion Techniques",
@@ -11733,7 +11733,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2017,
     "pubs": 21,
-    "cites": 328
+    "cites": 327
   },
   {
     "topic": "Seismic Imaging and Inversion Techniques",
@@ -11751,7 +11751,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2020,
     "pubs": 8,
-    "cites": 185
+    "cites": 184
   },
   {
     "topic": "Seismic Imaging and Inversion Techniques",
@@ -11793,7 +11793,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Seismic Performance and Analysis",
     "year": 2009,
     "pubs": 1,
-    "cites": 11
+    "cites": 9
   },
   {
     "topic": "Seismic Performance and Analysis",
@@ -11859,19 +11859,19 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Seismic Waves and Analysis",
     "year": 2009,
     "pubs": 1,
-    "cites": 11
+    "cites": 9
   },
   {
     "topic": "Seismic Waves and Analysis",
     "year": 2011,
     "pubs": 14,
-    "cites": 145
+    "cites": 141
   },
   {
     "topic": "Seismic Waves and Analysis",
     "year": 2012,
     "pubs": 2,
-    "cites": 44
+    "cites": 42
   },
   {
     "topic": "Seismic Waves and Analysis",
@@ -11901,7 +11901,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Seismic Waves and Analysis",
     "year": 2017,
     "pubs": 10,
-    "cites": 92
+    "cites": 90
   },
   {
     "topic": "Seismic Waves and Analysis",
@@ -11961,13 +11961,13 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Seismology and Earthquake Studies",
     "year": 2011,
     "pubs": 7,
-    "cites": 135
+    "cites": 131
   },
   {
     "topic": "Seismology and Earthquake Studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 36
+    "cites": 34
   },
   {
     "topic": "Seismology and Earthquake Studies",
@@ -12039,7 +12039,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "topic": "Social Acceptance of Renewable Energy",
@@ -12099,7 +12099,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Soil and Environmental Studies",
     "year": 2014,
     "pubs": 1,
-    "cites": 53
+    "cites": 54
   },
   {
     "topic": "Soil and Environmental Studies",
@@ -12135,7 +12135,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Soil and Environmental Studies",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "topic": "Soil and Environmental Studies",
@@ -12267,7 +12267,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Solar Radiation and Photovoltaics",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "topic": "Solar Thermal and Photovoltaic Systems",
@@ -12297,7 +12297,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Space Science and Extraterrestrial Life",
     "year": 2010,
     "pubs": 1,
-    "cites": 57
+    "cites": 55
   },
   {
     "topic": "Space Science and Extraterrestrial Life",
@@ -12381,7 +12381,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Spectroscopy Techniques in Biomedical and Chemical Research",
     "year": 2010,
     "pubs": 2,
-    "cites": 64
+    "cites": 62
   },
   {
     "topic": "Statistical Mechanics and Entropy",
@@ -12789,7 +12789,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Water Quality and Pollution Assessment",
     "year": 2015,
     "pubs": 2,
-    "cites": 52
+    "cites": 53
   },
   {
     "topic": "Water Quality and Pollution Assessment",
@@ -13005,7 +13005,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Water resources management and optimization",
     "year": 2020,
     "pubs": 11,
-    "cites": 122
+    "cites": 123
   },
   {
     "topic": "Water resources management and optimization",
@@ -13053,7 +13053,7 @@ export const topicYearStats: TopicYearStats[] = [
     "topic": "Wind Energy Research and Development",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "topic": "Wood Treatment and Properties",
@@ -13246,21 +13246,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5000055073",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5000055073",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5000065926",
@@ -14786,7 +14786,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Extraction and Separation Processes",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5001363940",
@@ -14856,7 +14856,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Global Energy Security and Policy",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5001363940",
@@ -14884,7 +14884,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Mining and Resource Management",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5001363940",
@@ -15122,21 +15122,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5001576969",
     "topic": "Geological formations and processes",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5001576969",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5001602469",
@@ -15829,7 +15829,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Extraction and Separation Processes",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5001810569",
@@ -15899,7 +15899,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Global Energy Security and Policy",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5001810569",
@@ -15913,7 +15913,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Mining and Resource Management",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5001810569",
@@ -16697,21 +16697,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5002154203",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5002154203",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5002161250",
@@ -17586,21 +17586,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5002505748",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5002505748",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5002509945",
@@ -19014,21 +19014,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5003087229",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5003087229",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5003096085",
@@ -19777,14 +19777,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2011,
     "pubs": 2,
-    "cites": 170
+    "cites": 173
   },
   {
     "authorOpenAlexId": "A5003415115",
     "topic": "Geological Modeling and Analysis",
     "year": 2011,
     "pubs": 2,
-    "cites": 170
+    "cites": 173
   },
   {
     "authorOpenAlexId": "A5003415115",
@@ -19798,7 +19798,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2011,
     "pubs": 2,
-    "cites": 170
+    "cites": 173
   },
   {
     "authorOpenAlexId": "A5003415115",
@@ -20505,14 +20505,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2010,
     "pubs": 1,
-    "cites": 198
+    "cites": 199
   },
   {
     "authorOpenAlexId": "A5004013824",
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 198
+    "cites": 199
   },
   {
     "authorOpenAlexId": "A5004013824",
@@ -20526,7 +20526,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 198
+    "cites": 199
   },
   {
     "authorOpenAlexId": "A5004013824",
@@ -21912,7 +21912,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Coal and Its By-products",
     "year": 2017,
     "pubs": 2,
-    "cites": 73
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5004366843",
@@ -22038,7 +22038,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5004366843",
@@ -22073,7 +22073,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2017,
     "pubs": 1,
-    "cites": 48
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5004366843",
@@ -22129,7 +22129,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2012,
     "pubs": 3,
-    "cites": 121
+    "cites": 120
   },
   {
     "authorOpenAlexId": "A5004366843",
@@ -22199,7 +22199,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 73
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5004366843",
@@ -22353,7 +22353,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2012,
     "pubs": 4,
-    "cites": 145
+    "cites": 144
   },
   {
     "authorOpenAlexId": "A5004366843",
@@ -24250,7 +24250,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Planetary Science and Exploration",
     "year": 2010,
     "pubs": 2,
-    "cites": 66
+    "cites": 64
   },
   {
     "authorOpenAlexId": "A5005312067",
@@ -24264,7 +24264,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Space Science and Extraterrestrial Life",
     "year": 2010,
     "pubs": 1,
-    "cites": 57
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5005312067",
@@ -24278,7 +24278,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Spectroscopy Techniques in Biomedical and Chemical Research",
     "year": 2010,
     "pubs": 1,
-    "cites": 57
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5005324517",
@@ -24523,14 +24523,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5005766058",
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5005766058",
@@ -24544,7 +24544,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5005766058",
@@ -28002,7 +28002,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Coal and Its By-products",
     "year": 2018,
     "pubs": 2,
-    "cites": 133
+    "cites": 134
   },
   {
     "authorOpenAlexId": "A5007005557",
@@ -28016,7 +28016,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2018,
     "pubs": 2,
-    "cites": 133
+    "cites": 134
   },
   {
     "authorOpenAlexId": "A5007005557",
@@ -28030,28 +28030,28 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 356
+    "cites": 352
   },
   {
     "authorOpenAlexId": "A5007005557",
     "topic": "Geological Studies and Exploration",
     "year": 2019,
     "pubs": 2,
-    "cites": 436
+    "cites": 432
   },
   {
     "authorOpenAlexId": "A5007005557",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2018,
     "pubs": 2,
-    "cites": 133
+    "cites": 134
   },
   {
     "authorOpenAlexId": "A5007005557",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 3,
-    "cites": 436
+    "cites": 432
   },
   {
     "authorOpenAlexId": "A5007016189",
@@ -28296,21 +28296,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5007168661",
     "topic": "Model Reduction and Neural Networks",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5007168661",
     "topic": "Reservoir Engineering and Simulation Methods",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5007170675",
@@ -28744,7 +28744,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Coal and Its By-products",
     "year": 2018,
     "pubs": 1,
-    "cites": 133
+    "cites": 134
   },
   {
     "authorOpenAlexId": "A5007485366",
@@ -28758,7 +28758,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2018,
     "pubs": 1,
-    "cites": 133
+    "cites": 134
   },
   {
     "authorOpenAlexId": "A5007485366",
@@ -28828,7 +28828,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2018,
     "pubs": 1,
-    "cites": 133
+    "cites": 134
   },
   {
     "authorOpenAlexId": "A5007485366",
@@ -28891,21 +28891,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5007548281",
     "topic": "Geological and Geochemical Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5007548281",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5007581940",
@@ -30109,21 +30109,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Climate Change Policy and Economics",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5007952853",
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5007952853",
     "topic": "Renewable energy and sustainable power systems",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5008017264",
@@ -30907,7 +30907,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5008297426",
@@ -30921,7 +30921,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5008297426",
@@ -30935,7 +30935,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5008297426",
@@ -31243,21 +31243,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5008430300",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5008430300",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5008439794",
@@ -31831,7 +31831,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5008820196",
@@ -31845,7 +31845,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5008820196",
@@ -31859,7 +31859,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5008843127",
@@ -32174,7 +32174,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5008927496",
@@ -32195,7 +32195,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5008927496",
@@ -32223,7 +32223,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5008931551",
@@ -33049,21 +33049,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5009457349",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5009457349",
     "topic": "Geological and Geochemical Analysis",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5009474021",
@@ -34204,7 +34204,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 3,
-    "cites": 265
+    "cites": 264
   },
   {
     "authorOpenAlexId": "A5009810098",
@@ -34232,7 +34232,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 3,
-    "cites": 265
+    "cites": 264
   },
   {
     "authorOpenAlexId": "A5009810098",
@@ -34246,7 +34246,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5009810098",
@@ -35618,7 +35618,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Environmental Science and Water Management",
     "year": 2020,
     "pubs": 7,
-    "cites": 111
+    "cites": 112
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -35800,7 +35800,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 1997,
     "pubs": 3,
-    "cites": 102
+    "cites": 98
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -35954,7 +35954,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 1995,
     "pubs": 9,
-    "cites": 347
+    "cites": 346
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -35982,7 +35982,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2000,
     "pubs": 9,
-    "cites": 155
+    "cites": 156
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -35996,14 +35996,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2003,
     "pubs": 6,
-    "cites": 477
+    "cites": 478
   },
   {
     "authorOpenAlexId": "A5010401681",
     "topic": "Geological formations and processes",
     "year": 2004,
     "pubs": 2,
-    "cites": 151
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -36171,7 +36171,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 1997,
     "pubs": 5,
-    "cites": 195
+    "cites": 191
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -36206,14 +36206,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2003,
     "pubs": 14,
-    "cites": 457
+    "cites": 458
   },
   {
     "authorOpenAlexId": "A5010401681",
     "topic": "Geological Studies and Exploration",
     "year": 2004,
     "pubs": 1,
-    "cites": 73
+    "cites": 74
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -36472,7 +36472,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 1995,
     "pubs": 8,
-    "cites": 241
+    "cites": 240
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -36486,7 +36486,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 1997,
     "pubs": 5,
-    "cites": 195
+    "cites": 191
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -36500,7 +36500,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2000,
     "pubs": 8,
-    "cites": 180
+    "cites": 181
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -36521,14 +36521,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2003,
     "pubs": 6,
-    "cites": 437
+    "cites": 438
   },
   {
     "authorOpenAlexId": "A5010401681",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2004,
     "pubs": 1,
-    "cites": 73
+    "cites": 74
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -36612,7 +36612,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Integrated Water Resources Management",
     "year": 2020,
     "pubs": 4,
-    "cites": 66
+    "cites": 67
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -36626,7 +36626,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Karst Systems and Hydrogeology",
     "year": 2000,
     "pubs": 1,
-    "cites": 69
+    "cites": 70
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -36780,7 +36780,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1995,
     "pubs": 4,
-    "cites": 169
+    "cites": 168
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -37046,7 +37046,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Water resources management and optimization",
     "year": 2020,
     "pubs": 11,
-    "cites": 122
+    "cites": 123
   },
   {
     "authorOpenAlexId": "A5010401681",
@@ -37165,14 +37165,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2019,
     "pubs": 2,
-    "cites": 72
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5010428004",
     "topic": "Geological Modeling and Analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 49
+    "cites": 48
   },
   {
     "authorOpenAlexId": "A5010428004",
@@ -37214,7 +37214,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 2,
-    "cites": 72
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5010428004",
@@ -38040,7 +38040,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5010910479",
@@ -38110,7 +38110,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 5,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5010910479",
@@ -38173,7 +38173,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5010910479",
@@ -38502,21 +38502,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5010976769",
     "topic": "Groundwater flow and contamination studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5010976769",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5010979162",
@@ -39041,7 +39041,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5011190539",
@@ -39055,7 +39055,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5011190539",
@@ -39076,7 +39076,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5011190539",
@@ -40784,7 +40784,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2011,
     "pubs": 1,
-    "cites": 54
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -40973,7 +40973,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2008,
     "pubs": 1,
-    "cites": 78
+    "cites": 77
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -40987,7 +40987,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2011,
     "pubs": 2,
-    "cites": 523
+    "cites": 524
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41008,14 +41008,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2016,
     "pubs": 7,
-    "cites": 58
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5011750653",
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41057,7 +41057,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2023,
     "pubs": 10,
-    "cites": 150
+    "cites": 142
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41113,14 +41113,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2024,
     "pubs": 4,
-    "cites": 59
+    "cites": 60
   },
   {
     "authorOpenAlexId": "A5011750653",
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41155,14 +41155,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2024,
     "pubs": 2,
-    "cites": 35
+    "cites": 36
   },
   {
     "authorOpenAlexId": "A5011750653",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2025,
     "pubs": 2,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41211,7 +41211,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2008,
     "pubs": 5,
-    "cites": 224
+    "cites": 223
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41232,14 +41232,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2011,
     "pubs": 3,
-    "cites": 523
+    "cites": 524
   },
   {
     "authorOpenAlexId": "A5011750653",
     "topic": "Geological and Geochemical Analysis",
     "year": 2012,
     "pubs": 2,
-    "cites": 535
+    "cites": 536
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41260,21 +41260,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2015,
     "pubs": 14,
-    "cites": 630
+    "cites": 625
   },
   {
     "authorOpenAlexId": "A5011750653",
     "topic": "Geological and Geochemical Analysis",
     "year": 2016,
     "pubs": 11,
-    "cites": 58
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5011750653",
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 6,
-    "cites": 305
+    "cites": 304
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41316,21 +41316,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2023,
     "pubs": 11,
-    "cites": 165
+    "cites": 157
   },
   {
     "authorOpenAlexId": "A5011750653",
     "topic": "Geological and Geochemical Analysis",
     "year": 2024,
     "pubs": 9,
-    "cites": 97
+    "cites": 98
   },
   {
     "authorOpenAlexId": "A5011750653",
     "topic": "Geological and Geochemical Analysis",
     "year": 2025,
     "pubs": 13,
-    "cites": 61
+    "cites": 62
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41372,7 +41372,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2008,
     "pubs": 2,
-    "cites": 183
+    "cites": 182
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41386,14 +41386,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2011,
     "pubs": 2,
-    "cites": 469
+    "cites": 471
   },
   {
     "authorOpenAlexId": "A5011750653",
     "topic": "Geological and Geophysical Studies",
     "year": 2012,
     "pubs": 2,
-    "cites": 535
+    "cites": 536
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41414,7 +41414,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2015,
     "pubs": 39,
-    "cites": 674
+    "cites": 669
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41428,7 +41428,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 5,
-    "cites": 250
+    "cites": 249
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41470,7 +41470,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2023,
     "pubs": 6,
-    "cites": 48
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41512,7 +41512,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2012,
     "pubs": 1,
-    "cites": 493
+    "cites": 494
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41568,7 +41568,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Tectonic Studies in Latin America",
     "year": 2016,
     "pubs": 3,
-    "cites": 34
+    "cites": 33
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -41799,7 +41799,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "High-pressure geophysics and materials",
     "year": 2015,
     "pubs": 4,
-    "cites": 527
+    "cites": 522
   },
   {
     "authorOpenAlexId": "A5011750653",
@@ -42513,21 +42513,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5012026878",
     "topic": "Groundwater flow and contamination studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5012026878",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5012048145",
@@ -44536,21 +44536,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5013023999",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5013023999",
     "topic": "Soil and Environmental Studies",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5013053211",
@@ -44956,7 +44956,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Drilling and Well Engineering",
     "year": 2025,
     "pubs": 1,
-    "cites": 64
+    "cites": 65
   },
   {
     "authorOpenAlexId": "A5013088513",
@@ -44970,7 +44970,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Generative Adversarial Networks and Image Synthesis",
     "year": 2025,
     "pubs": 1,
-    "cites": 64
+    "cites": 65
   },
   {
     "authorOpenAlexId": "A5013088513",
@@ -45033,7 +45033,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 2,
-    "cites": 86
+    "cites": 87
   },
   {
     "authorOpenAlexId": "A5013088513",
@@ -45117,7 +45117,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 1999,
     "pubs": 1,
-    "cites": 51
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5013096023",
@@ -45152,7 +45152,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 1999,
     "pubs": 1,
-    "cites": 51
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5013096023",
@@ -45173,7 +45173,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1999,
     "pubs": 1,
-    "cites": 51
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5013096023",
@@ -45376,7 +45376,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 2021,
     "pubs": 3,
-    "cites": 24
+    "cites": 23
   },
   {
     "authorOpenAlexId": "A5013195813",
@@ -45593,7 +45593,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2019,
     "pubs": 3,
-    "cites": 65
+    "cites": 64
   },
   {
     "authorOpenAlexId": "A5013195813",
@@ -45705,7 +45705,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2019,
     "pubs": 1,
-    "cites": 50
+    "cites": 49
   },
   {
     "authorOpenAlexId": "A5013195813",
@@ -45775,7 +45775,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 50
+    "cites": 49
   },
   {
     "authorOpenAlexId": "A5013195813",
@@ -45922,7 +45922,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2021,
     "pubs": 9,
-    "cites": 124
+    "cites": 123
   },
   {
     "authorOpenAlexId": "A5013195813",
@@ -46090,7 +46090,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2021,
     "pubs": 11,
-    "cites": 136
+    "cites": 135
   },
   {
     "authorOpenAlexId": "A5013195813",
@@ -46202,21 +46202,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5013283079",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5013283079",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5013301552",
@@ -46629,21 +46629,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5013528098",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5013528098",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5013528796",
@@ -47378,7 +47378,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Drilling and Well Engineering",
     "year": 2025,
     "pubs": 2,
-    "cites": 91
+    "cites": 92
   },
   {
     "authorOpenAlexId": "A5013827317",
@@ -47406,7 +47406,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Generative Adversarial Networks and Image Synthesis",
     "year": 2025,
     "pubs": 1,
-    "cites": 64
+    "cites": 65
   },
   {
     "authorOpenAlexId": "A5013827317",
@@ -47476,7 +47476,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 3,
-    "cites": 87
+    "cites": 88
   },
   {
     "authorOpenAlexId": "A5013827317",
@@ -47749,7 +47749,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2022,
     "pubs": 2,
-    "cites": 130
+    "cites": 129
   },
   {
     "authorOpenAlexId": "A5013962194",
@@ -47805,7 +47805,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2022,
     "pubs": 2,
-    "cites": 130
+    "cites": 129
   },
   {
     "authorOpenAlexId": "A5013962194",
@@ -47896,7 +47896,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geothermal Energy Systems and Applications",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5013962194",
@@ -48036,7 +48036,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 3,
-    "cites": 199
+    "cites": 198
   },
   {
     "authorOpenAlexId": "A5013976612",
@@ -48085,7 +48085,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 199
+    "cites": 198
   },
   {
     "authorOpenAlexId": "A5013976612",
@@ -48127,7 +48127,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5013976612",
@@ -48414,21 +48414,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2003,
     "pubs": 1,
-    "cites": 553
+    "cites": 552
   },
   {
     "authorOpenAlexId": "A5014025524",
     "topic": "Geological and Geophysical Studies",
     "year": 2003,
     "pubs": 1,
-    "cites": 553
+    "cites": 552
   },
   {
     "authorOpenAlexId": "A5014025524",
     "topic": "Geological Studies and Exploration",
     "year": 2003,
     "pubs": 1,
-    "cites": 553
+    "cites": 552
   },
   {
     "authorOpenAlexId": "A5014045729",
@@ -48806,7 +48806,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2019,
     "pubs": 1,
-    "cites": 36
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5014403440",
@@ -48827,7 +48827,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 36
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5014403440",
@@ -48841,7 +48841,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2019,
     "pubs": 1,
-    "cites": 36
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5014420400",
@@ -49170,14 +49170,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2025,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5014657720",
     "topic": "Carbon dioxide utilization in catalysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5014657720",
@@ -49219,7 +49219,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 2,
-    "cites": 18
+    "cites": 19
   },
   {
     "authorOpenAlexId": "A5014657720",
@@ -49317,7 +49317,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2023,
     "pubs": 8,
-    "cites": 237
+    "cites": 238
   },
   {
     "authorOpenAlexId": "A5014657720",
@@ -49457,7 +49457,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2023,
     "pubs": 9,
-    "cites": 255
+    "cites": 256
   },
   {
     "authorOpenAlexId": "A5014657720",
@@ -49569,7 +49569,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2023,
     "pubs": 11,
-    "cites": 262
+    "cites": 263
   },
   {
     "authorOpenAlexId": "A5014657720",
@@ -50990,21 +50990,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2019,
     "pubs": 1,
-    "cites": 114
+    "cites": 115
   },
   {
     "authorOpenAlexId": "A5015557176",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2019,
     "pubs": 1,
-    "cites": 114
+    "cites": 115
   },
   {
     "authorOpenAlexId": "A5015557176",
     "topic": "Geological and Geochemical Analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 114
+    "cites": 115
   },
   {
     "authorOpenAlexId": "A5015559304",
@@ -52026,7 +52026,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2023,
     "pubs": 1,
-    "cites": 46
+    "cites": 47
   },
   {
     "authorOpenAlexId": "A5016119750",
@@ -52040,7 +52040,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2023,
     "pubs": 1,
-    "cites": 46
+    "cites": 47
   },
   {
     "authorOpenAlexId": "A5016119750",
@@ -52068,7 +52068,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2023,
     "pubs": 1,
-    "cites": 46
+    "cites": 47
   },
   {
     "authorOpenAlexId": "A5016119750",
@@ -52824,21 +52824,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Climate Change Policy and Economics",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5016554320",
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5016554320",
     "topic": "Renewable energy and sustainable power systems",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5016569878",
@@ -53671,21 +53671,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5017187944",
     "topic": "Groundwater flow and contamination studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5017187944",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5017189049",
@@ -54560,7 +54560,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2016,
     "pubs": 1,
-    "cites": 32
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5017666602",
@@ -54581,7 +54581,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2016,
     "pubs": 1,
-    "cites": 32
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5017666602",
@@ -54686,7 +54686,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2016,
     "pubs": 2,
-    "cites": 32
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5017666602",
@@ -55134,21 +55134,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2014,
     "pubs": 1,
-    "cites": 80
+    "cites": 79
   },
   {
     "authorOpenAlexId": "A5017889620",
     "topic": "Geological formations and processes",
     "year": 2014,
     "pubs": 1,
-    "cites": 80
+    "cites": 79
   },
   {
     "authorOpenAlexId": "A5017889620",
     "topic": "Geological Studies and Exploration",
     "year": 2014,
     "pubs": 1,
-    "cites": 80
+    "cites": 79
   },
   {
     "authorOpenAlexId": "A5017937542",
@@ -55288,21 +55288,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5018003523",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5018003523",
     "topic": "Soil and Environmental Studies",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5018011560",
@@ -55554,7 +55554,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5018306569",
@@ -55603,7 +55603,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5018306569",
@@ -55925,14 +55925,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5018306569",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2020,
     "pubs": 3,
-    "cites": 70
+    "cites": 69
   },
   {
     "authorOpenAlexId": "A5018306569",
@@ -56016,7 +56016,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5018306569",
@@ -56086,7 +56086,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5018333726",
@@ -56261,7 +56261,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 2009,
     "pubs": 1,
-    "cites": 201
+    "cites": 200
   },
   {
     "authorOpenAlexId": "A5018450545",
@@ -56303,7 +56303,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2009,
     "pubs": 1,
-    "cites": 201
+    "cites": 200
   },
   {
     "authorOpenAlexId": "A5018450545",
@@ -56338,7 +56338,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2009,
     "pubs": 1,
-    "cites": 201
+    "cites": 200
   },
   {
     "authorOpenAlexId": "A5018450545",
@@ -56443,21 +56443,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5018588151",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5018588151",
     "topic": "Soil and Environmental Studies",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5018658605",
@@ -56814,7 +56814,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5018815834",
@@ -56856,7 +56856,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 493
+    "cites": 494
   },
   {
     "authorOpenAlexId": "A5018815834",
@@ -56877,7 +56877,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 5,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5018815834",
@@ -56912,7 +56912,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 493
+    "cites": 494
   },
   {
     "authorOpenAlexId": "A5018815834",
@@ -56933,7 +56933,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5018815834",
@@ -56968,7 +56968,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2012,
     "pubs": 1,
-    "cites": 493
+    "cites": 494
   },
   {
     "authorOpenAlexId": "A5018815834",
@@ -59698,21 +59698,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5020011043",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5020011043",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5020095913",
@@ -59761,21 +59761,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5020135880",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5020135880",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5020145003",
@@ -61021,7 +61021,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2017,
     "pubs": 1,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5020722852",
@@ -61049,7 +61049,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2017,
     "pubs": 1,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5020722852",
@@ -61070,7 +61070,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2017,
     "pubs": 1,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5020722852",
@@ -61294,7 +61294,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5020849954",
@@ -61308,7 +61308,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5020849954",
@@ -61322,7 +61322,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5020850168",
@@ -61616,21 +61616,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5021037282",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5021037282",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5021038010",
@@ -62561,21 +62561,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 69
+    "cites": 70
   },
   {
     "authorOpenAlexId": "A5021481933",
     "topic": "Geological Studies and Exploration",
     "year": 2011,
     "pubs": 1,
-    "cites": 69
+    "cites": 70
   },
   {
     "authorOpenAlexId": "A5021481933",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2011,
     "pubs": 1,
-    "cites": 69
+    "cites": 70
   },
   {
     "authorOpenAlexId": "A5021527739",
@@ -62722,7 +62722,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 2005,
     "pubs": 1,
-    "cites": 65
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5021604188",
@@ -62743,14 +62743,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2005,
     "pubs": 1,
-    "cites": 65
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5021604188",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2005,
     "pubs": 2,
-    "cites": 168
+    "cites": 169
   },
   {
     "authorOpenAlexId": "A5021628613",
@@ -63247,7 +63247,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2019,
     "pubs": 1,
-    "cites": 49
+    "cites": 48
   },
   {
     "authorOpenAlexId": "A5021951962",
@@ -63261,7 +63261,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 49
+    "cites": 48
   },
   {
     "authorOpenAlexId": "A5021951962",
@@ -63310,7 +63310,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 49
+    "cites": 48
   },
   {
     "authorOpenAlexId": "A5021951962",
@@ -63429,21 +63429,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2014,
     "pubs": 1,
-    "cites": 80
+    "cites": 79
   },
   {
     "authorOpenAlexId": "A5022078313",
     "topic": "Geological formations and processes",
     "year": 2014,
     "pubs": 1,
-    "cites": 80
+    "cites": 79
   },
   {
     "authorOpenAlexId": "A5022078313",
     "topic": "Geological Studies and Exploration",
     "year": 2014,
     "pubs": 1,
-    "cites": 80
+    "cites": 79
   },
   {
     "authorOpenAlexId": "A5022126989",
@@ -64332,7 +64332,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Aeolian processes and effects",
     "year": 2013,
     "pubs": 2,
-    "cites": 81
+    "cites": 80
   },
   {
     "authorOpenAlexId": "A5022451423",
@@ -64346,7 +64346,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Aeolian processes and effects",
     "year": 2015,
     "pubs": 1,
-    "cites": 174
+    "cites": 173
   },
   {
     "authorOpenAlexId": "A5022451423",
@@ -64360,7 +64360,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Coastal and Marine Dynamics",
     "year": 2013,
     "pubs": 1,
-    "cites": 81
+    "cites": 80
   },
   {
     "authorOpenAlexId": "A5022451423",
@@ -64388,7 +64388,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2013,
     "pubs": 2,
-    "cites": 81
+    "cites": 80
   },
   {
     "authorOpenAlexId": "A5022451423",
@@ -64402,7 +64402,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2015,
     "pubs": 1,
-    "cites": 174
+    "cites": 173
   },
   {
     "authorOpenAlexId": "A5022451423",
@@ -64458,7 +64458,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrology and Sediment Transport Processes",
     "year": 2015,
     "pubs": 1,
-    "cites": 174
+    "cites": 173
   },
   {
     "authorOpenAlexId": "A5022462746",
@@ -64486,7 +64486,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 2005,
     "pubs": 1,
-    "cites": 65
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5022478113",
@@ -64584,7 +64584,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2005,
     "pubs": 1,
-    "cites": 65
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5022478113",
@@ -64626,7 +64626,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2005,
     "pubs": 2,
-    "cites": 168
+    "cites": 169
   },
   {
     "authorOpenAlexId": "A5022482373",
@@ -68147,21 +68147,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5023826994",
     "topic": "Geological Modeling and Analysis",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5023826994",
     "topic": "Remote-Sensing Image Classification",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5023843735",
@@ -69701,21 +69701,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2011,
     "pubs": 1,
-    "cites": 40
+    "cites": 41
   },
   {
     "authorOpenAlexId": "A5024272436",
     "topic": "Geological Modeling and Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 40
+    "cites": 41
   },
   {
     "authorOpenAlexId": "A5024272436",
     "topic": "Remote-Sensing Image Classification",
     "year": 2011,
     "pubs": 1,
-    "cites": 40
+    "cites": 41
   },
   {
     "authorOpenAlexId": "A5024294177",
@@ -70170,7 +70170,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Drilling and Well Engineering",
     "year": 2025,
     "pubs": 2,
-    "cites": 91
+    "cites": 92
   },
   {
     "authorOpenAlexId": "A5024607591",
@@ -70205,7 +70205,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Generative Adversarial Networks and Image Synthesis",
     "year": 2025,
     "pubs": 1,
-    "cites": 64
+    "cites": 65
   },
   {
     "authorOpenAlexId": "A5024607591",
@@ -70415,7 +70415,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 7,
-    "cites": 94
+    "cites": 95
   },
   {
     "authorOpenAlexId": "A5024607591",
@@ -70695,14 +70695,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2025,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5024608621",
     "topic": "Carbon dioxide utilization in catalysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5024608621",
@@ -70730,7 +70730,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 2,
-    "cites": 13
+    "cites": 14
   },
   {
     "authorOpenAlexId": "A5024608621",
@@ -70926,7 +70926,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2022,
     "pubs": 2,
-    "cites": 130
+    "cites": 129
   },
   {
     "authorOpenAlexId": "A5024637239",
@@ -70982,7 +70982,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2022,
     "pubs": 2,
-    "cites": 130
+    "cites": 129
   },
   {
     "authorOpenAlexId": "A5024637239",
@@ -71073,7 +71073,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geothermal Energy Systems and Applications",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5024637239",
@@ -72116,7 +72116,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5025273046",
@@ -72130,7 +72130,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5025273046",
@@ -72144,7 +72144,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5025273046",
@@ -73159,21 +73159,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5025902503",
     "topic": "Groundwater flow and contamination studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5025902503",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5025950100",
@@ -74209,7 +74209,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2022,
     "pubs": 2,
-    "cites": 130
+    "cites": 129
   },
   {
     "authorOpenAlexId": "A5026636409",
@@ -74265,7 +74265,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2022,
     "pubs": 2,
-    "cites": 130
+    "cites": 129
   },
   {
     "authorOpenAlexId": "A5026636409",
@@ -74356,7 +74356,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geothermal Energy Systems and Applications",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5026636409",
@@ -74573,7 +74573,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geotourism and Geoheritage Conservation",
     "year": 2023,
     "pubs": 3,
-    "cites": 63
+    "cites": 61
   },
   {
     "authorOpenAlexId": "A5026735444",
@@ -74601,14 +74601,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Karst Systems and Hydrogeology",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 20
   },
   {
     "authorOpenAlexId": "A5026735444",
     "topic": "Landslides and related hazards",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 20
   },
   {
     "authorOpenAlexId": "A5026735444",
@@ -77233,21 +77233,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5027534318",
     "topic": "Model Reduction and Neural Networks",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5027534318",
     "topic": "Reservoir Engineering and Simulation Methods",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5027541537",
@@ -77331,21 +77331,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5027583077",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5027583077",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5027597767",
@@ -77429,7 +77429,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2000,
     "pubs": 1,
-    "cites": 26
+    "cites": 27
   },
   {
     "authorOpenAlexId": "A5027634361",
@@ -77443,7 +77443,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 1999,
     "pubs": 1,
-    "cites": 51
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5027634361",
@@ -77471,7 +77471,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 1999,
     "pubs": 1,
-    "cites": 51
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5027634361",
@@ -77492,7 +77492,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2000,
     "pubs": 1,
-    "cites": 26
+    "cites": 27
   },
   {
     "authorOpenAlexId": "A5027634361",
@@ -77513,14 +77513,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1999,
     "pubs": 1,
-    "cites": 51
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5027634361",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2000,
     "pubs": 5,
-    "cites": 130
+    "cites": 131
   },
   {
     "authorOpenAlexId": "A5027634361",
@@ -77786,21 +77786,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2013,
     "pubs": 1,
-    "cites": 18
+    "cites": 19
   },
   {
     "authorOpenAlexId": "A5027799960",
     "topic": "Geological Studies and Exploration",
     "year": 2013,
     "pubs": 1,
-    "cites": 18
+    "cites": 19
   },
   {
     "authorOpenAlexId": "A5027799960",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2013,
     "pubs": 1,
-    "cites": 18
+    "cites": 19
   },
   {
     "authorOpenAlexId": "A5027800100",
@@ -77856,21 +77856,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5027912829",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5027912829",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5027970152",
@@ -78052,7 +78052,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Extraction and Separation Processes",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5028061800",
@@ -78080,7 +78080,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Global Energy Security and Policy",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5028061800",
@@ -78094,7 +78094,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Mining and Resource Management",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5028061800",
@@ -78850,7 +78850,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2016,
     "pubs": 1,
-    "cites": 32
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5028390167",
@@ -78878,7 +78878,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2016,
     "pubs": 1,
-    "cites": 32
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5028390167",
@@ -78934,7 +78934,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2016,
     "pubs": 10,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5028390167",
@@ -79025,7 +79025,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2016,
     "pubs": 3,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5028390167",
@@ -79109,14 +79109,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2016,
     "pubs": 5,
-    "cites": 60
+    "cites": 59
   },
   {
     "authorOpenAlexId": "A5028390167",
     "topic": "Geological Studies and Exploration",
     "year": 2017,
     "pubs": 8,
-    "cites": 85
+    "cites": 86
   },
   {
     "authorOpenAlexId": "A5028390167",
@@ -79319,14 +79319,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2016,
     "pubs": 8,
-    "cites": 73
+    "cites": 74
   },
   {
     "authorOpenAlexId": "A5028390167",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2017,
     "pubs": 15,
-    "cites": 115
+    "cites": 116
   },
   {
     "authorOpenAlexId": "A5028390167",
@@ -79571,7 +79571,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2017,
     "pubs": 2,
-    "cites": 20
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5028390167",
@@ -80341,21 +80341,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5028703498",
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5028703498",
     "topic": "Integrated Energy Systems Optimization",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5028715975",
@@ -81468,7 +81468,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2011,
     "pubs": 1,
-    "cites": 40
+    "cites": 41
   },
   {
     "authorOpenAlexId": "A5029189031",
@@ -81545,7 +81545,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 40
+    "cites": 41
   },
   {
     "authorOpenAlexId": "A5029189031",
@@ -81699,7 +81699,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2011,
     "pubs": 1,
-    "cites": 40
+    "cites": 41
   },
   {
     "authorOpenAlexId": "A5029209380",
@@ -81776,21 +81776,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5029249791",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5029249791",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5029279962",
@@ -81937,7 +81937,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2015,
     "pubs": 3,
-    "cites": 514
+    "cites": 509
   },
   {
     "authorOpenAlexId": "A5029417559",
@@ -81965,7 +81965,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2015,
     "pubs": 1,
-    "cites": 513
+    "cites": 508
   },
   {
     "authorOpenAlexId": "A5029417559",
@@ -81993,7 +81993,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "High-pressure geophysics and materials",
     "year": 2015,
     "pubs": 3,
-    "cites": 514
+    "cites": 509
   },
   {
     "authorOpenAlexId": "A5029417559",
@@ -83610,7 +83610,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5029740838",
@@ -83659,7 +83659,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5029740838",
@@ -83701,7 +83701,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5029740838",
@@ -85164,21 +85164,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5030308886",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5030308886",
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5030314856",
@@ -86361,7 +86361,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5030587820",
@@ -86389,7 +86389,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5030587820",
@@ -86403,7 +86403,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5030587820",
@@ -86452,14 +86452,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Groundwater flow and contamination studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5030587820",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5030587820",
@@ -86473,7 +86473,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5030587820",
@@ -88349,21 +88349,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5031892247",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5031892247",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5031897318",
@@ -88608,7 +88608,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2010,
     "pubs": 1,
-    "cites": 198
+    "cites": 199
   },
   {
     "authorOpenAlexId": "A5032099830",
@@ -88643,7 +88643,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 198
+    "cites": 199
   },
   {
     "authorOpenAlexId": "A5032099830",
@@ -88671,7 +88671,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 198
+    "cites": 199
   },
   {
     "authorOpenAlexId": "A5032099830",
@@ -89903,7 +89903,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 3,
-    "cites": 199
+    "cites": 198
   },
   {
     "authorOpenAlexId": "A5032601901",
@@ -89959,7 +89959,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 199
+    "cites": 198
   },
   {
     "authorOpenAlexId": "A5032601901",
@@ -90001,7 +90001,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5032601901",
@@ -90883,7 +90883,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Environmental Science and Water Management",
     "year": 2020,
     "pubs": 7,
-    "cites": 111
+    "cites": 112
   },
   {
     "authorOpenAlexId": "A5032999052",
@@ -90946,7 +90946,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Integrated Water Resources Management",
     "year": 2020,
     "pubs": 4,
-    "cites": 66
+    "cites": 67
   },
   {
     "authorOpenAlexId": "A5032999052",
@@ -91065,7 +91065,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Water resources management and optimization",
     "year": 2020,
     "pubs": 11,
-    "cites": 122
+    "cites": 123
   },
   {
     "authorOpenAlexId": "A5032999052",
@@ -91716,7 +91716,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2016,
     "pubs": 2,
-    "cites": 30
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5033236909",
@@ -91737,7 +91737,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2016,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5033236909",
@@ -91779,7 +91779,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2016,
     "pubs": 2,
-    "cites": 30
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5033236909",
@@ -91835,7 +91835,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 69
+    "cites": 70
   },
   {
     "authorOpenAlexId": "A5033257089",
@@ -91849,7 +91849,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2011,
     "pubs": 1,
-    "cites": 69
+    "cites": 70
   },
   {
     "authorOpenAlexId": "A5033257089",
@@ -91877,7 +91877,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2011,
     "pubs": 1,
-    "cites": 69
+    "cites": 70
   },
   {
     "authorOpenAlexId": "A5033262911",
@@ -92157,63 +92157,63 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 493
+    "cites": 494
   },
   {
     "authorOpenAlexId": "A5033501796",
     "topic": "Geological and Geophysical Studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 493
+    "cites": 494
   },
   {
     "authorOpenAlexId": "A5033501796",
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2012,
     "pubs": 1,
-    "cites": 493
+    "cites": 494
   },
   {
     "authorOpenAlexId": "A5033539952",
     "topic": "Geotourism and Geoheritage Conservation",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 20
   },
   {
     "authorOpenAlexId": "A5033539952",
     "topic": "Karst Systems and Hydrogeology",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 20
   },
   {
     "authorOpenAlexId": "A5033539952",
     "topic": "Landslides and related hazards",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 20
   },
   {
     "authorOpenAlexId": "A5033541460",
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5033541460",
     "topic": "Model Reduction and Neural Networks",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5033541460",
     "topic": "Reservoir Engineering and Simulation Methods",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5033545555",
@@ -93039,7 +93039,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5033951300",
@@ -93060,7 +93060,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5033951300",
@@ -93074,7 +93074,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5033951300",
@@ -93445,7 +93445,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5034046654",
@@ -93466,7 +93466,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5034046654",
@@ -93480,7 +93480,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5034046654",
@@ -94012,7 +94012,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5034233480",
@@ -94040,7 +94040,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5034233480",
@@ -94061,7 +94061,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 212
+    "cites": 211
   },
   {
     "authorOpenAlexId": "A5034233480",
@@ -94348,21 +94348,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5034339210",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5034339210",
     "topic": "Soil and Environmental Studies",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5034460286",
@@ -94845,7 +94845,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5034527051",
@@ -94901,7 +94901,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 5,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5034527051",
@@ -94950,7 +94950,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5034527051",
@@ -95174,21 +95174,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5034536162",
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5034536162",
     "topic": "Geothermal Energy Systems and Applications",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5034540430",
@@ -97071,42 +97071,42 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2014,
     "pubs": 1,
-    "cites": 80
+    "cites": 79
   },
   {
     "authorOpenAlexId": "A5034846978",
     "topic": "Geological formations and processes",
     "year": 2014,
     "pubs": 1,
-    "cites": 80
+    "cites": 79
   },
   {
     "authorOpenAlexId": "A5034846978",
     "topic": "Geological Studies and Exploration",
     "year": 2014,
     "pubs": 1,
-    "cites": 80
+    "cites": 79
   },
   {
     "authorOpenAlexId": "A5034868118",
     "topic": "Geological formations and processes",
     "year": 2019,
     "pubs": 1,
-    "cites": 50
+    "cites": 49
   },
   {
     "authorOpenAlexId": "A5034868118",
     "topic": "Geological Studies and Exploration",
     "year": 2019,
     "pubs": 1,
-    "cites": 50
+    "cites": 49
   },
   {
     "authorOpenAlexId": "A5034868118",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 50
+    "cites": 49
   },
   {
     "authorOpenAlexId": "A5034871380",
@@ -97554,7 +97554,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2004,
     "pubs": 1,
-    "cites": 363
+    "cites": 362
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -97582,14 +97582,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5035240990",
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 469
+    "cites": 471
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -97638,7 +97638,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2003,
     "pubs": 1,
-    "cites": 165
+    "cites": 168
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -97652,14 +97652,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2003,
     "pubs": 2,
-    "cites": 253
+    "cites": 256
   },
   {
     "authorOpenAlexId": "A5035240990",
     "topic": "Geological and Geochemical Analysis",
     "year": 2004,
     "pubs": 1,
-    "cites": 363
+    "cites": 362
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -97680,21 +97680,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2010,
     "pubs": 2,
-    "cites": 852
+    "cites": 851
   },
   {
     "authorOpenAlexId": "A5035240990",
     "topic": "Geological and Geochemical Analysis",
     "year": 2011,
     "pubs": 3,
-    "cites": 1300
+    "cites": 1302
   },
   {
     "authorOpenAlexId": "A5035240990",
     "topic": "Geological and Geochemical Analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 493
+    "cites": 494
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -97715,7 +97715,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2015,
     "pubs": 3,
-    "cites": 548
+    "cites": 543
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -97736,7 +97736,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2018,
     "pubs": 1,
-    "cites": 97
+    "cites": 96
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -97778,28 +97778,28 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2004,
     "pubs": 1,
-    "cites": 363
+    "cites": 362
   },
   {
     "authorOpenAlexId": "A5035240990",
     "topic": "Geological and Geophysical Studies",
     "year": 2010,
     "pubs": 1,
-    "cites": 782
+    "cites": 780
   },
   {
     "authorOpenAlexId": "A5035240990",
     "topic": "Geological and Geophysical Studies",
     "year": 2011,
     "pubs": 2,
-    "cites": 1286
+    "cites": 1288
   },
   {
     "authorOpenAlexId": "A5035240990",
     "topic": "Geological and Geophysical Studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 493
+    "cites": 494
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -97820,7 +97820,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2015,
     "pubs": 2,
-    "cites": 548
+    "cites": 543
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -97834,7 +97834,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2018,
     "pubs": 1,
-    "cites": 97
+    "cites": 96
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -97869,7 +97869,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2012,
     "pubs": 1,
-    "cites": 493
+    "cites": 494
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -97939,7 +97939,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2003,
     "pubs": 1,
-    "cites": 165
+    "cites": 168
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -97953,7 +97953,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2010,
     "pubs": 1,
-    "cites": 782
+    "cites": 780
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -97974,14 +97974,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2018,
     "pubs": 1,
-    "cites": 97
+    "cites": 96
   },
   {
     "authorOpenAlexId": "A5035240990",
     "topic": "High-pressure geophysics and materials",
     "year": 2015,
     "pubs": 2,
-    "cites": 513
+    "cites": 508
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -98009,7 +98009,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5035240990",
@@ -99017,7 +99017,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 6,
-    "cites": 95
+    "cites": 94
   },
   {
     "authorOpenAlexId": "A5035537771",
@@ -99192,7 +99192,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2022,
     "pubs": 6,
-    "cites": 100
+    "cites": 99
   },
   {
     "authorOpenAlexId": "A5035537771",
@@ -99290,7 +99290,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2022,
     "pubs": 6,
-    "cites": 52
+    "cites": 51
   },
   {
     "authorOpenAlexId": "A5035537771",
@@ -99360,21 +99360,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5035572801",
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5035572801",
     "topic": "Integrated Energy Systems Optimization",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5035575657",
@@ -99717,21 +99717,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5035721743",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5035721743",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5035762745",
@@ -100710,7 +100710,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "authorOpenAlexId": "A5035815399",
     "topic": "Geological formations and processes",
     "year": 2026,
-    "pubs": 4,
+    "pubs": 5,
     "cites": 3
   },
   {
@@ -100880,6 +100880,13 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "year": 2024,
     "pubs": 1,
     "cites": 1
+  },
+  {
+    "authorOpenAlexId": "A5035815399",
+    "topic": "Geological Studies and Exploration",
+    "year": 2026,
+    "pubs": 1,
+    "cites": 0
   },
   {
     "authorOpenAlexId": "A5035815399",
@@ -102481,7 +102488,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "authorOpenAlexId": "A5035815399",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2026,
-    "pubs": 13,
+    "pubs": 14,
     "cites": 4
   },
   {
@@ -104701,21 +104708,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 1994,
     "pubs": 1,
-    "cites": 59
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5036338834",
     "topic": "Geological Studies and Exploration",
     "year": 1994,
     "pubs": 1,
-    "cites": 59
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5036338834",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 1994,
     "pubs": 1,
-    "cites": 59
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5036348137",
@@ -105387,28 +105394,28 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5036721168",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5036721168",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5036722705",
     "topic": "Geological and Geochemical Analysis",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5036722705",
@@ -105422,7 +105429,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5036722705",
@@ -105436,7 +105443,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5036722705",
@@ -105534,21 +105541,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5036781407",
     "topic": "Model Reduction and Neural Networks",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5036781407",
     "topic": "Reservoir Engineering and Simulation Methods",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5036829774",
@@ -106486,21 +106493,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5037373595",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5037373595",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5037392174",
@@ -107830,7 +107837,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5037898760",
@@ -107886,7 +107893,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 5,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5037898760",
@@ -107935,7 +107942,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5037898760",
@@ -109593,12 +109600,19 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "authorOpenAlexId": "A5038695661",
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2026,
-    "pubs": 1,
+    "pubs": 2,
     "cites": 0
   },
   {
     "authorOpenAlexId": "A5038695661",
     "topic": "Geological and Geochemical Analysis",
+    "year": 2026,
+    "pubs": 2,
+    "cites": 0
+  },
+  {
+    "authorOpenAlexId": "A5038695661",
+    "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2026,
     "pubs": 1,
     "cites": 0
@@ -109615,14 +109629,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2016,
     "pubs": 1,
-    "cites": 34
+    "cites": 33
   },
   {
     "authorOpenAlexId": "A5038716594",
     "topic": "Geological and Geochemical Analysis",
     "year": 2016,
     "pubs": 1,
-    "cites": 34
+    "cites": 33
   },
   {
     "authorOpenAlexId": "A5038716594",
@@ -109636,7 +109650,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Tectonic Studies in Latin America",
     "year": 2016,
     "pubs": 1,
-    "cites": 34
+    "cites": 33
   },
   {
     "authorOpenAlexId": "A5038716594",
@@ -109769,14 +109783,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5038761901",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5038761901",
@@ -109790,7 +109804,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5038761901",
@@ -110126,7 +110140,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 2005,
     "pubs": 2,
-    "cites": 157
+    "cites": 158
   },
   {
     "authorOpenAlexId": "A5038965329",
@@ -110483,7 +110497,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2005,
     "pubs": 2,
-    "cites": 157
+    "cites": 158
   },
   {
     "authorOpenAlexId": "A5038965329",
@@ -110574,7 +110588,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2005,
     "pubs": 5,
-    "cites": 260
+    "cites": 261
   },
   {
     "authorOpenAlexId": "A5038965329",
@@ -110994,7 +111008,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2019,
     "pubs": 4,
-    "cites": 47
+    "cites": 48
   },
   {
     "authorOpenAlexId": "A5039010638",
@@ -111015,7 +111029,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 15
+    "cites": 14
   },
   {
     "authorOpenAlexId": "A5039010638",
@@ -111064,7 +111078,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geotourism and Geoheritage Conservation",
     "year": 2023,
     "pubs": 3,
-    "cites": 63
+    "cites": 61
   },
   {
     "authorOpenAlexId": "A5039010638",
@@ -111113,7 +111127,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydraulic Fracturing and Reservoir Analysis",
     "year": 2019,
     "pubs": 2,
-    "cites": 19
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5039010638",
@@ -111225,14 +111239,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Karst Systems and Hydrogeology",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 20
   },
   {
     "authorOpenAlexId": "A5039010638",
     "topic": "Landslides and related hazards",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 20
   },
   {
     "authorOpenAlexId": "A5039010638",
@@ -111351,7 +111365,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2019,
     "pubs": 4,
-    "cites": 47
+    "cites": 48
   },
   {
     "authorOpenAlexId": "A5039010638",
@@ -111694,14 +111708,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5039177320",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5039177320",
@@ -111750,14 +111764,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5039177320",
     "topic": "Geological Modeling and Analysis",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5039177320",
@@ -111785,14 +111799,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5039177320",
     "topic": "Remote-Sensing Image Classification",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5039182122",
@@ -112163,7 +112177,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Coal and Its By-products",
     "year": 2017,
     "pubs": 1,
-    "cites": 48
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5039480290",
@@ -112191,7 +112205,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2017,
     "pubs": 1,
-    "cites": 48
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5039480290",
@@ -112219,7 +112233,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2017,
     "pubs": 1,
-    "cites": 48
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5039480290",
@@ -112800,7 +112814,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 2009,
     "pubs": 1,
-    "cites": 201
+    "cites": 200
   },
   {
     "authorOpenAlexId": "A5039685767",
@@ -112968,7 +112982,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 69
+    "cites": 70
   },
   {
     "authorOpenAlexId": "A5039685767",
@@ -113136,7 +113150,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5039685767",
@@ -113220,7 +113234,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2011,
     "pubs": 3,
-    "cites": 114
+    "cites": 115
   },
   {
     "authorOpenAlexId": "A5039685767",
@@ -113290,7 +113304,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2009,
     "pubs": 2,
-    "cites": 201
+    "cites": 200
   },
   {
     "authorOpenAlexId": "A5039685767",
@@ -113668,7 +113682,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2009,
     "pubs": 6,
-    "cites": 303
+    "cites": 302
   },
   {
     "authorOpenAlexId": "A5039685767",
@@ -113682,7 +113696,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2011,
     "pubs": 9,
-    "cites": 444
+    "cites": 445
   },
   {
     "authorOpenAlexId": "A5039685767",
@@ -113717,7 +113731,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2016,
     "pubs": 6,
-    "cites": 94
+    "cites": 93
   },
   {
     "authorOpenAlexId": "A5039685767",
@@ -113745,7 +113759,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5039685767",
@@ -113843,7 +113857,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Plant Diversity and Evolution",
     "year": 2016,
     "pubs": 3,
-    "cites": 94
+    "cites": 93
   },
   {
     "authorOpenAlexId": "A5039685767",
@@ -113927,7 +113941,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Protist diversity and phylogeny",
     "year": 2016,
     "pubs": 1,
-    "cites": 90
+    "cites": 89
   },
   {
     "authorOpenAlexId": "A5039685767",
@@ -113962,7 +113976,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Soil and Environmental Studies",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5039685767",
@@ -114354,7 +114368,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2006,
     "pubs": 2,
-    "cites": 136
+    "cites": 137
   },
   {
     "authorOpenAlexId": "A5039734802",
@@ -114494,7 +114508,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2006,
     "pubs": 1,
-    "cites": 96
+    "cites": 97
   },
   {
     "authorOpenAlexId": "A5039734802",
@@ -114606,7 +114620,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2006,
     "pubs": 2,
-    "cites": 136
+    "cites": 137
   },
   {
     "authorOpenAlexId": "A5039734802",
@@ -114830,7 +114844,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5039737037",
@@ -114872,14 +114886,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5039737037",
     "topic": "Soil and Environmental Studies",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5039769816",
@@ -115005,7 +115019,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2023,
     "pubs": 1,
-    "cites": 46
+    "cites": 47
   },
   {
     "authorOpenAlexId": "A5039797710",
@@ -115026,7 +115040,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2023,
     "pubs": 2,
-    "cites": 63
+    "cites": 64
   },
   {
     "authorOpenAlexId": "A5039797710",
@@ -115068,7 +115082,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2023,
     "pubs": 3,
-    "cites": 77
+    "cites": 78
   },
   {
     "authorOpenAlexId": "A5039797710",
@@ -115383,21 +115397,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5039939210",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5039939210",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5039962635",
@@ -116076,7 +116090,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Climate Change Policy and Economics",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -116118,7 +116132,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -116153,14 +116167,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Coal and Its By-products",
     "year": 2017,
     "pubs": 2,
-    "cites": 73
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5040147688",
     "topic": "Coal and Its By-products",
     "year": 2018,
     "pubs": 2,
-    "cites": 133
+    "cites": 134
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -116202,7 +116216,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -116356,7 +116370,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Extraction and Separation Processes",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -116370,7 +116384,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -116405,7 +116419,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2018,
     "pubs": 2,
-    "cites": 133
+    "cites": 134
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -116461,21 +116475,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2016,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5040147688",
     "topic": "Geological and Geochemical Analysis",
     "year": 2019,
     "pubs": 2,
-    "cites": 361
+    "cites": 357
   },
   {
     "authorOpenAlexId": "A5040147688",
     "topic": "Geological and Geochemical Analysis",
     "year": 2020,
     "pubs": 2,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -116552,7 +116566,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 2,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -116713,14 +116727,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2016,
     "pubs": 3,
-    "cites": 98
+    "cites": 99
   },
   {
     "authorOpenAlexId": "A5040147688",
     "topic": "Geological Studies and Exploration",
     "year": 2017,
     "pubs": 1,
-    "cites": 48
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -116734,14 +116748,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2019,
     "pubs": 2,
-    "cites": 436
+    "cites": 432
   },
   {
     "authorOpenAlexId": "A5040147688",
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -116832,7 +116846,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2012,
     "pubs": 3,
-    "cites": 159
+    "cites": 158
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -116965,7 +116979,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Global Energy Security and Policy",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -117056,21 +117070,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 73
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5040147688",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2018,
     "pubs": 4,
-    "cites": 172
+    "cites": 173
   },
   {
     "authorOpenAlexId": "A5040147688",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 4,
-    "cites": 466
+    "cites": 462
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -117161,7 +117175,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Mining and Resource Management",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -117385,7 +117399,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2012,
     "pubs": 4,
-    "cites": 183
+    "cites": 182
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -117413,7 +117427,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2016,
     "pubs": 6,
-    "cites": 180
+    "cites": 181
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -117441,7 +117455,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 2,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -117637,7 +117651,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Renewable energy and sustainable power systems",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -117714,7 +117728,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5040147688",
@@ -118421,14 +118435,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Arsenic contamination and mitigation",
     "year": 2015,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5040373852",
     "topic": "Groundwater and Isotope Geochemistry",
     "year": 2015,
     "pubs": 2,
-    "cites": 52
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5040373852",
@@ -118442,7 +118456,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Water Quality and Pollution Assessment",
     "year": 2015,
     "pubs": 2,
-    "cites": 52
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5040392626",
@@ -118785,21 +118799,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2019,
     "pubs": 1,
-    "cites": 36
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5040820068",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 36
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5040820068",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2019,
     "pubs": 1,
-    "cites": 36
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5040851527",
@@ -119079,7 +119093,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2016,
     "pubs": 5,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5040857714",
@@ -119093,7 +119107,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2019,
     "pubs": 3,
-    "cites": 100
+    "cites": 99
   },
   {
     "authorOpenAlexId": "A5040857714",
@@ -119114,7 +119128,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 11,
-    "cites": 93
+    "cites": 92
   },
   {
     "authorOpenAlexId": "A5040857714",
@@ -119163,14 +119177,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2016,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5040857714",
     "topic": "Geological Modeling and Analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 49
+    "cites": 48
   },
   {
     "authorOpenAlexId": "A5040857714",
@@ -119345,7 +119359,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2016,
     "pubs": 3,
-    "cites": 30
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5040857714",
@@ -119359,7 +119373,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 3,
-    "cites": 100
+    "cites": 99
   },
   {
     "authorOpenAlexId": "A5040857714",
@@ -119380,7 +119394,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2022,
     "pubs": 11,
-    "cites": 93
+    "cites": 92
   },
   {
     "authorOpenAlexId": "A5040857714",
@@ -119478,7 +119492,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2022,
     "pubs": 4,
-    "cites": 44
+    "cites": 43
   },
   {
     "authorOpenAlexId": "A5040857714",
@@ -119625,7 +119639,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5040877678",
@@ -119681,7 +119695,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2012,
     "pubs": 2,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5040877678",
@@ -119863,7 +119877,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2012,
     "pubs": 2,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5040877678",
@@ -121781,7 +121795,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Arsenic contamination and mitigation",
     "year": 2015,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5041957437",
@@ -121823,7 +121837,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Groundwater and Isotope Geochemistry",
     "year": 2015,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5041957437",
@@ -121837,7 +121851,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Water Quality and Pollution Assessment",
     "year": 2015,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5041966529",
@@ -122376,7 +122390,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2017,
     "pubs": 5,
-    "cites": 38
+    "cites": 36
   },
   {
     "authorOpenAlexId": "A5042237070",
@@ -122432,14 +122446,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2011,
     "pubs": 9,
-    "cites": 136
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5042237070",
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2012,
     "pubs": 2,
-    "cites": 44
+    "cites": 42
   },
   {
     "authorOpenAlexId": "A5042237070",
@@ -122453,7 +122467,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2017,
     "pubs": 9,
-    "cites": 47
+    "cites": 45
   },
   {
     "authorOpenAlexId": "A5042237070",
@@ -122467,14 +122481,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Waves and Analysis",
     "year": 2011,
     "pubs": 10,
-    "cites": 136
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5042237070",
     "topic": "Seismic Waves and Analysis",
     "year": 2012,
     "pubs": 2,
-    "cites": 44
+    "cites": 42
   },
   {
     "authorOpenAlexId": "A5042237070",
@@ -122488,7 +122502,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Waves and Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 42
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5042237070",
@@ -122502,14 +122516,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismology and Earthquake Studies",
     "year": 2011,
     "pubs": 7,
-    "cites": 135
+    "cites": 131
   },
   {
     "authorOpenAlexId": "A5042237070",
     "topic": "Seismology and Earthquake Studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 36
+    "cites": 34
   },
   {
     "authorOpenAlexId": "A5042237070",
@@ -122523,21 +122537,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Climate Change Policy and Economics",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5042272946",
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5042272946",
     "topic": "Renewable energy and sustainable power systems",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5042296851",
@@ -122775,14 +122789,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2011,
     "pubs": 2,
-    "cites": 170
+    "cites": 173
   },
   {
     "authorOpenAlexId": "A5042396632",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5042396632",
@@ -122803,7 +122817,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2021,
     "pubs": 3,
-    "cites": 74
+    "cites": 75
   },
   {
     "authorOpenAlexId": "A5042396632",
@@ -122838,14 +122852,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2011,
     "pubs": 2,
-    "cites": 170
+    "cites": 173
   },
   {
     "authorOpenAlexId": "A5042396632",
     "topic": "Geological Modeling and Analysis",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5042396632",
@@ -122950,7 +122964,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Oil Spill Detection and Mitigation",
     "year": 2021,
     "pubs": 4,
-    "cites": 240
+    "cites": 241
   },
   {
     "authorOpenAlexId": "A5042396632",
@@ -122992,14 +123006,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2011,
     "pubs": 2,
-    "cites": 170
+    "cites": 173
   },
   {
     "authorOpenAlexId": "A5042396632",
     "topic": "Remote-Sensing Image Classification",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5042396632",
@@ -123013,7 +123027,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2021,
     "pubs": 4,
-    "cites": 181
+    "cites": 182
   },
   {
     "authorOpenAlexId": "A5042396632",
@@ -123538,7 +123552,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Aeolian processes and effects",
     "year": 2013,
     "pubs": 2,
-    "cites": 81
+    "cites": 80
   },
   {
     "authorOpenAlexId": "A5042665751",
@@ -123552,7 +123566,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Aeolian processes and effects",
     "year": 2015,
     "pubs": 2,
-    "cites": 174
+    "cites": 173
   },
   {
     "authorOpenAlexId": "A5042665751",
@@ -123580,7 +123594,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Coastal and Marine Dynamics",
     "year": 2013,
     "pubs": 1,
-    "cites": 81
+    "cites": 80
   },
   {
     "authorOpenAlexId": "A5042665751",
@@ -123629,7 +123643,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2013,
     "pubs": 2,
-    "cites": 81
+    "cites": 80
   },
   {
     "authorOpenAlexId": "A5042665751",
@@ -123643,7 +123657,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2015,
     "pubs": 2,
-    "cites": 174
+    "cites": 173
   },
   {
     "authorOpenAlexId": "A5042665751",
@@ -123797,7 +123811,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrology and Sediment Transport Processes",
     "year": 2015,
     "pubs": 2,
-    "cites": 174
+    "cites": 173
   },
   {
     "authorOpenAlexId": "A5042665751",
@@ -124175,7 +124189,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2011,
     "pubs": 1,
-    "cites": 162
+    "cites": 161
   },
   {
     "authorOpenAlexId": "A5042844492",
@@ -124189,7 +124203,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2011,
     "pubs": 1,
-    "cites": 162
+    "cites": 161
   },
   {
     "authorOpenAlexId": "A5042844492",
@@ -124210,7 +124224,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2011,
     "pubs": 1,
-    "cites": 162
+    "cites": 161
   },
   {
     "authorOpenAlexId": "A5042844492",
@@ -124588,7 +124602,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 3,
-    "cites": 199
+    "cites": 198
   },
   {
     "authorOpenAlexId": "A5043114681",
@@ -124630,7 +124644,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 5,
-    "cites": 237
+    "cites": 236
   },
   {
     "authorOpenAlexId": "A5043114681",
@@ -124672,7 +124686,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 4,
-    "cites": 235
+    "cites": 234
   },
   {
     "authorOpenAlexId": "A5043114681",
@@ -125715,21 +125729,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5043661461",
     "topic": "Groundwater flow and contamination studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5043661461",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5043684379",
@@ -126590,21 +126604,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5044029994",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5044029994",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5044055562",
@@ -126695,21 +126709,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5044149718",
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5044149718",
     "topic": "Geothermal Energy Systems and Applications",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5044165080",
@@ -127332,7 +127346,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2016,
     "pubs": 5,
-    "cites": 79
+    "cites": 80
   },
   {
     "authorOpenAlexId": "A5044235421",
@@ -127353,7 +127367,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2019,
     "pubs": 10,
-    "cites": 103
+    "cites": 104
   },
   {
     "authorOpenAlexId": "A5044235421",
@@ -127388,7 +127402,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2016,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5044235421",
@@ -127402,7 +127416,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 15
+    "cites": 14
   },
   {
     "authorOpenAlexId": "A5044235421",
@@ -127542,7 +127556,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydraulic Fracturing and Reservoir Analysis",
     "year": 2019,
     "pubs": 3,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5044235421",
@@ -127577,7 +127591,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2016,
     "pubs": 4,
-    "cites": 38
+    "cites": 39
   },
   {
     "authorOpenAlexId": "A5044235421",
@@ -127808,7 +127822,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2019,
     "pubs": 8,
-    "cites": 59
+    "cites": 60
   },
   {
     "authorOpenAlexId": "A5044235421",
@@ -129796,14 +129810,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2011,
     "pubs": 1,
-    "cites": 40
+    "cites": 41
   },
   {
     "authorOpenAlexId": "A5044806143",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5044806143",
@@ -129978,7 +129992,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 4,
-    "cites": 34
+    "cites": 35
   },
   {
     "authorOpenAlexId": "A5044806143",
@@ -130013,14 +130027,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 40
+    "cites": 41
   },
   {
     "authorOpenAlexId": "A5044806143",
     "topic": "Geological Modeling and Analysis",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5044806143",
@@ -130048,7 +130062,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2022,
     "pubs": 6,
-    "cites": 58
+    "cites": 59
   },
   {
     "authorOpenAlexId": "A5044806143",
@@ -130216,7 +130230,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2022,
     "pubs": 3,
-    "cites": 34
+    "cites": 35
   },
   {
     "authorOpenAlexId": "A5044806143",
@@ -130370,14 +130384,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2011,
     "pubs": 1,
-    "cites": 40
+    "cites": 41
   },
   {
     "authorOpenAlexId": "A5044806143",
     "topic": "Remote-Sensing Image Classification",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5044806143",
@@ -131714,7 +131728,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2016,
     "pubs": 3,
-    "cites": 94
+    "cites": 93
   },
   {
     "authorOpenAlexId": "A5045478139",
@@ -131735,7 +131749,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Plant Diversity and Evolution",
     "year": 2016,
     "pubs": 3,
-    "cites": 94
+    "cites": 93
   },
   {
     "authorOpenAlexId": "A5045478139",
@@ -131749,7 +131763,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Protist diversity and phylogeny",
     "year": 2016,
     "pubs": 1,
-    "cites": 90
+    "cites": 89
   },
   {
     "authorOpenAlexId": "A5045496181",
@@ -131973,7 +131987,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2015,
     "pubs": 2,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5045550782",
@@ -131987,35 +132001,35 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2014,
     "pubs": 1,
-    "cites": 14
+    "cites": 15
   },
   {
     "authorOpenAlexId": "A5045550782",
     "topic": "Geological Studies and Exploration",
     "year": 2014,
     "pubs": 1,
-    "cites": 14
+    "cites": 15
   },
   {
     "authorOpenAlexId": "A5045550782",
     "topic": "Geological Studies and Exploration",
     "year": 2015,
     "pubs": 2,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5045550782",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2014,
     "pubs": 1,
-    "cites": 14
+    "cites": 15
   },
   {
     "authorOpenAlexId": "A5045550782",
     "topic": "Planetary Science and Exploration",
     "year": 2015,
     "pubs": 1,
-    "cites": 0
+    "cites": 1
   },
   {
     "authorOpenAlexId": "A5045552652",
@@ -132806,7 +132820,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5045906745",
@@ -132820,7 +132834,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5045906745",
@@ -132834,7 +132848,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5045906745",
@@ -135571,21 +135585,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5046641260",
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5046641260",
     "topic": "Geological formations and processes",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5046641260",
@@ -135606,21 +135620,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Groundwater flow and contamination studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5046641260",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5046641260",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5046641260",
@@ -135669,14 +135683,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2011,
     "pubs": 1,
-    "cites": 54
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5046664904",
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 54
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5046664904",
@@ -135711,7 +135725,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 54
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5046664904",
@@ -136117,7 +136131,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Coal and Its By-products",
     "year": 2017,
     "pubs": 1,
-    "cites": 48
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5046775739",
@@ -136131,7 +136145,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2017,
     "pubs": 1,
-    "cites": 48
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5046775739",
@@ -136152,7 +136166,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2017,
     "pubs": 1,
-    "cites": 48
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5046775739",
@@ -137174,7 +137188,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2013,
     "pubs": 2,
-    "cites": 58
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5047287014",
@@ -137195,7 +137209,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2013,
     "pubs": 2,
-    "cites": 58
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5047287014",
@@ -137209,7 +137223,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2013,
     "pubs": 1,
-    "cites": 58
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5047287014",
@@ -137265,7 +137279,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5047318535",
@@ -137279,7 +137293,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5047318535",
@@ -137300,7 +137314,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5047318535",
@@ -137531,7 +137545,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5047435631",
@@ -137559,7 +137573,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5047435631",
@@ -137573,14 +137587,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Integrated Energy Systems Optimization",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5047448597",
     "topic": "Coal and Its By-products",
     "year": 2018,
     "pubs": 2,
-    "cites": 133
+    "cites": 134
   },
   {
     "authorOpenAlexId": "A5047448597",
@@ -137594,7 +137608,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2018,
     "pubs": 2,
-    "cites": 133
+    "cites": 134
   },
   {
     "authorOpenAlexId": "A5047448597",
@@ -137608,28 +137622,28 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 356
+    "cites": 352
   },
   {
     "authorOpenAlexId": "A5047448597",
     "topic": "Geological Studies and Exploration",
     "year": 2019,
     "pubs": 2,
-    "cites": 436
+    "cites": 432
   },
   {
     "authorOpenAlexId": "A5047448597",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2018,
     "pubs": 2,
-    "cites": 133
+    "cites": 134
   },
   {
     "authorOpenAlexId": "A5047448597",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 3,
-    "cites": 436
+    "cites": 432
   },
   {
     "authorOpenAlexId": "A5047482366",
@@ -138525,21 +138539,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5047662931",
     "topic": "Model Reduction and Neural Networks",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5047662931",
     "topic": "Reservoir Engineering and Simulation Methods",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5047700623",
@@ -138595,14 +138609,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5047807640",
     "topic": "Geology and Paleoclimatology Research",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5047807640",
@@ -138616,7 +138630,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5047807640",
@@ -139117,6 +139131,13 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
   },
   {
     "authorOpenAlexId": "A5048099379",
+    "topic": "Geochemistry and Elemental Analysis",
+    "year": 2026,
+    "pubs": 1,
+    "cites": 0
+  },
+  {
+    "authorOpenAlexId": "A5048099379",
     "topic": "Geological and Geochemical Analysis",
     "year": 2024,
     "pubs": 1,
@@ -139124,10 +139145,24 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
   },
   {
     "authorOpenAlexId": "A5048099379",
+    "topic": "Geological and Geochemical Analysis",
+    "year": 2026,
+    "pubs": 1,
+    "cites": 0
+  },
+  {
+    "authorOpenAlexId": "A5048099379",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2024,
     "pubs": 1,
     "cites": 1
+  },
+  {
+    "authorOpenAlexId": "A5048099379",
+    "topic": "Paleontology and Stratigraphy of Fossils",
+    "year": 2026,
+    "pubs": 1,
+    "cites": 0
   },
   {
     "authorOpenAlexId": "A5048112525",
@@ -139519,21 +139554,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Planetary Science and Exploration",
     "year": 2010,
     "pubs": 1,
-    "cites": 57
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5048195407",
     "topic": "Space Science and Extraterrestrial Life",
     "year": 2010,
     "pubs": 1,
-    "cites": 57
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5048195407",
     "topic": "Spectroscopy Techniques in Biomedical and Chemical Research",
     "year": 2010,
     "pubs": 1,
-    "cites": 57
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5048235421",
@@ -141521,7 +141556,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5049286867",
@@ -141542,7 +141577,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5049286867",
@@ -141556,7 +141591,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5049286867",
@@ -142053,21 +142088,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5049486660",
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5049486660",
     "topic": "Integrated Energy Systems Optimization",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5049494646",
@@ -142298,21 +142333,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2010,
     "pubs": 1,
-    "cites": 198
+    "cites": 199
   },
   {
     "authorOpenAlexId": "A5049639227",
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 198
+    "cites": 199
   },
   {
     "authorOpenAlexId": "A5049639227",
     "topic": "Geological and Geochemical Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 198
+    "cites": 199
   },
   {
     "authorOpenAlexId": "A5049649985",
@@ -142361,7 +142396,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2025,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5049649985",
@@ -142375,7 +142410,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon dioxide utilization in catalysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5049649985",
@@ -142445,7 +142480,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5049649985",
@@ -143117,7 +143152,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2015,
     "pubs": 3,
-    "cites": 514
+    "cites": 509
   },
   {
     "authorOpenAlexId": "A5049736310",
@@ -143152,7 +143187,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2015,
     "pubs": 1,
-    "cites": 513
+    "cites": 508
   },
   {
     "authorOpenAlexId": "A5049736310",
@@ -143194,7 +143229,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "High-pressure geophysics and materials",
     "year": 2015,
     "pubs": 3,
-    "cites": 514
+    "cites": 509
   },
   {
     "authorOpenAlexId": "A5049736310",
@@ -144398,7 +144433,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2020,
     "pubs": 1,
-    "cites": 80
+    "cites": 78
   },
   {
     "authorOpenAlexId": "A5050324042",
@@ -144440,7 +144475,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2020,
     "pubs": 3,
-    "cites": 122
+    "cites": 120
   },
   {
     "authorOpenAlexId": "A5050324042",
@@ -144475,7 +144510,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 3,
-    "cites": 122
+    "cites": 120
   },
   {
     "authorOpenAlexId": "A5050324042",
@@ -145280,7 +145315,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5050715529",
@@ -145308,14 +145343,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5050715529",
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5050723577",
@@ -146001,21 +146036,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2001,
     "pubs": 2,
-    "cites": 626
+    "cites": 627
   },
   {
     "authorOpenAlexId": "A5051035705",
     "topic": "Geological Studies and Exploration",
     "year": 2001,
     "pubs": 2,
-    "cites": 626
+    "cites": 627
   },
   {
     "authorOpenAlexId": "A5051035705",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2001,
     "pubs": 2,
-    "cites": 626
+    "cites": 627
   },
   {
     "authorOpenAlexId": "A5051051832",
@@ -147485,7 +147520,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5051388283",
@@ -147499,7 +147534,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5051388283",
@@ -147513,7 +147548,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5051388283",
@@ -149375,7 +149410,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5052136489",
@@ -149396,7 +149431,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5052136489",
@@ -149438,7 +149473,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5052136489",
@@ -149522,7 +149557,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5052155094",
@@ -149536,7 +149571,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5052155094",
@@ -149550,7 +149585,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5052155094",
@@ -150789,14 +150824,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2024,
     "pubs": 3,
-    "cites": 40
+    "cites": 41
   },
   {
     "authorOpenAlexId": "A5052716474",
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5052716474",
@@ -150810,14 +150845,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2024,
     "pubs": 2,
-    "cites": 35
+    "cites": 36
   },
   {
     "authorOpenAlexId": "A5052716474",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5052716474",
@@ -150845,14 +150880,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2024,
     "pubs": 3,
-    "cites": 40
+    "cites": 41
   },
   {
     "authorOpenAlexId": "A5052716474",
     "topic": "Geological and Geochemical Analysis",
     "year": 2025,
     "pubs": 2,
-    "cites": 27
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5052716474",
@@ -152406,7 +152441,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2003,
     "pubs": 1,
-    "cites": 165
+    "cites": 168
   },
   {
     "authorOpenAlexId": "A5053755896",
@@ -152420,7 +152455,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2003,
     "pubs": 1,
-    "cites": 165
+    "cites": 168
   },
   {
     "authorOpenAlexId": "A5053755896",
@@ -152434,7 +152469,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2003,
     "pubs": 1,
-    "cites": 165
+    "cites": 168
   },
   {
     "authorOpenAlexId": "A5053758161",
@@ -152476,7 +152511,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5053826418",
@@ -152539,7 +152574,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5053826418",
@@ -152658,7 +152693,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2023,
     "pubs": 3,
-    "cites": 111
+    "cites": 109
   },
   {
     "authorOpenAlexId": "A5053826418",
@@ -152693,7 +152728,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2023,
     "pubs": 3,
-    "cites": 65
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5053826418",
@@ -152728,7 +152763,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2023,
     "pubs": 1,
-    "cites": 65
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5053826418",
@@ -152742,7 +152777,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geothermal Energy Systems and Applications",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5053826418",
@@ -153379,7 +153414,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2023,
     "pubs": 1,
-    "cites": 46
+    "cites": 47
   },
   {
     "authorOpenAlexId": "A5053928031",
@@ -153393,7 +153428,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2023,
     "pubs": 1,
-    "cites": 46
+    "cites": 47
   },
   {
     "authorOpenAlexId": "A5053928031",
@@ -153414,7 +153449,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2023,
     "pubs": 1,
-    "cites": 46
+    "cites": 47
   },
   {
     "authorOpenAlexId": "A5053928031",
@@ -153575,14 +153610,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5053968941",
     "topic": "Geology and Paleoclimatology Research",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5053968941",
@@ -153596,7 +153631,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5053968941",
@@ -153687,7 +153722,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geotourism and Geoheritage Conservation",
     "year": 2023,
     "pubs": 3,
-    "cites": 63
+    "cites": 61
   },
   {
     "authorOpenAlexId": "A5053999990",
@@ -153729,14 +153764,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Karst Systems and Hydrogeology",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 20
   },
   {
     "authorOpenAlexId": "A5053999990",
     "topic": "Landslides and related hazards",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 20
   },
   {
     "authorOpenAlexId": "A5053999990",
@@ -153897,7 +153932,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2023,
     "pubs": 1,
-    "cites": 65
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5054072678",
@@ -153932,7 +153967,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2023,
     "pubs": 1,
-    "cites": 65
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5054072678",
@@ -153995,7 +154030,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2023,
     "pubs": 1,
-    "cites": 65
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5054072678",
@@ -154142,7 +154177,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2001,
     "pubs": 2,
-    "cites": 626
+    "cites": 627
   },
   {
     "authorOpenAlexId": "A5054134454",
@@ -154163,7 +154198,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2000,
     "pubs": 2,
-    "cites": 49
+    "cites": 50
   },
   {
     "authorOpenAlexId": "A5054134454",
@@ -154191,21 +154226,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 1999,
     "pubs": 1,
-    "cites": 51
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5054134454",
     "topic": "Geological Studies and Exploration",
     "year": 2000,
     "pubs": 3,
-    "cites": 52
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5054134454",
     "topic": "Geological Studies and Exploration",
     "year": 2001,
     "pubs": 2,
-    "cites": 626
+    "cites": 627
   },
   {
     "authorOpenAlexId": "A5054134454",
@@ -154240,21 +154275,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 1999,
     "pubs": 1,
-    "cites": 51
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5054134454",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2000,
     "pubs": 3,
-    "cites": 75
+    "cites": 76
   },
   {
     "authorOpenAlexId": "A5054134454",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2001,
     "pubs": 2,
-    "cites": 626
+    "cites": 627
   },
   {
     "authorOpenAlexId": "A5054134454",
@@ -154289,7 +154324,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2000,
     "pubs": 2,
-    "cites": 66
+    "cites": 67
   },
   {
     "authorOpenAlexId": "A5054134454",
@@ -154359,14 +154394,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1999,
     "pubs": 1,
-    "cites": 51
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5054134454",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2000,
     "pubs": 6,
-    "cites": 141
+    "cites": 143
   },
   {
     "authorOpenAlexId": "A5054134454",
@@ -155052,7 +155087,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2017,
     "pubs": 1,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5054297272",
@@ -155080,7 +155115,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2017,
     "pubs": 1,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5054297272",
@@ -155094,7 +155129,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2017,
     "pubs": 1,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5054297272",
@@ -155108,21 +155143,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5054302045",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5054302045",
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5054305899",
@@ -155325,7 +155360,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2009,
     "pubs": 2,
-    "cites": 243
+    "cites": 244
   },
   {
     "authorOpenAlexId": "A5054427253",
@@ -155381,7 +155416,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2009,
     "pubs": 2,
-    "cites": 243
+    "cites": 244
   },
   {
     "authorOpenAlexId": "A5054427253",
@@ -155402,7 +155437,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2013,
     "pubs": 3,
-    "cites": 63
+    "cites": 62
   },
   {
     "authorOpenAlexId": "A5054427253",
@@ -155444,7 +155479,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 2005,
     "pubs": 2,
-    "cites": 157
+    "cites": 158
   },
   {
     "authorOpenAlexId": "A5054427253",
@@ -155542,7 +155577,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2013,
     "pubs": 3,
-    "cites": 58
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5054427253",
@@ -155612,7 +155647,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2013,
     "pubs": 1,
-    "cites": 58
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5054427253",
@@ -155787,7 +155822,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Integrated Energy Systems Optimization",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5054427253",
@@ -155808,7 +155843,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2005,
     "pubs": 2,
-    "cites": 157
+    "cites": 158
   },
   {
     "authorOpenAlexId": "A5054427253",
@@ -155843,7 +155878,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2005,
     "pubs": 3,
-    "cites": 260
+    "cites": 261
   },
   {
     "authorOpenAlexId": "A5054427253",
@@ -155962,7 +155997,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2015,
     "pubs": 3,
-    "cites": 514
+    "cites": 509
   },
   {
     "authorOpenAlexId": "A5054436395",
@@ -155990,7 +156025,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2015,
     "pubs": 1,
-    "cites": 513
+    "cites": 508
   },
   {
     "authorOpenAlexId": "A5054436395",
@@ -156018,7 +156053,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "High-pressure geophysics and materials",
     "year": 2015,
     "pubs": 3,
-    "cites": 514
+    "cites": 509
   },
   {
     "authorOpenAlexId": "A5054436395",
@@ -156746,7 +156781,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5054760672",
@@ -156788,7 +156823,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5054760672",
@@ -156844,7 +156879,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5054760672",
@@ -157572,7 +157607,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2017,
     "pubs": 5,
-    "cites": 38
+    "cites": 36
   },
   {
     "authorOpenAlexId": "A5054922583",
@@ -158398,14 +158433,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2011,
     "pubs": 14,
-    "cites": 164
+    "cites": 160
   },
   {
     "authorOpenAlexId": "A5054922583",
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2012,
     "pubs": 3,
-    "cites": 48
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5054922583",
@@ -158433,7 +158468,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2017,
     "pubs": 16,
-    "cites": 104
+    "cites": 102
   },
   {
     "authorOpenAlexId": "A5054922583",
@@ -158545,14 +158580,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Waves and Analysis",
     "year": 2011,
     "pubs": 14,
-    "cites": 145
+    "cites": 141
   },
   {
     "authorOpenAlexId": "A5054922583",
     "topic": "Seismic Waves and Analysis",
     "year": 2012,
     "pubs": 2,
-    "cites": 44
+    "cites": 42
   },
   {
     "authorOpenAlexId": "A5054922583",
@@ -158580,7 +158615,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Waves and Analysis",
     "year": 2017,
     "pubs": 8,
-    "cites": 88
+    "cites": 86
   },
   {
     "authorOpenAlexId": "A5054922583",
@@ -158650,14 +158685,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismology and Earthquake Studies",
     "year": 2011,
     "pubs": 7,
-    "cites": 135
+    "cites": 131
   },
   {
     "authorOpenAlexId": "A5054922583",
     "topic": "Seismology and Earthquake Studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 36
+    "cites": 34
   },
   {
     "authorOpenAlexId": "A5054922583",
@@ -160666,7 +160701,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5055756953",
@@ -160687,14 +160722,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5055756953",
     "topic": "Soil and Environmental Studies",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5055780050",
@@ -161254,21 +161289,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5056204351",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5056204351",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5056216860",
@@ -161338,7 +161373,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5056216860",
@@ -161359,7 +161394,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5056216860",
@@ -161373,7 +161408,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5056216860",
@@ -161709,14 +161744,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2019,
     "pubs": 1,
-    "cites": 114
+    "cites": 115
   },
   {
     "authorOpenAlexId": "A5056332242",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2015,
     "pubs": 1,
-    "cites": 50
+    "cites": 51
   },
   {
     "authorOpenAlexId": "A5056332242",
@@ -161730,7 +161765,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2019,
     "pubs": 1,
-    "cites": 114
+    "cites": 115
   },
   {
     "authorOpenAlexId": "A5056332242",
@@ -161744,7 +161779,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2015,
     "pubs": 1,
-    "cites": 50
+    "cites": 51
   },
   {
     "authorOpenAlexId": "A5056332242",
@@ -161758,7 +161793,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 114
+    "cites": 115
   },
   {
     "authorOpenAlexId": "A5056332242",
@@ -161772,7 +161807,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2015,
     "pubs": 1,
-    "cites": 50
+    "cites": 51
   },
   {
     "authorOpenAlexId": "A5056332242",
@@ -161968,42 +162003,42 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5056533282",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5056533282",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5056535818",
     "topic": "Geological and Geophysical Studies",
     "year": 2014,
     "pubs": 1,
-    "cites": 80
+    "cites": 79
   },
   {
     "authorOpenAlexId": "A5056535818",
     "topic": "Geological formations and processes",
     "year": 2014,
     "pubs": 1,
-    "cites": 80
+    "cites": 79
   },
   {
     "authorOpenAlexId": "A5056535818",
     "topic": "Geological Studies and Exploration",
     "year": 2014,
     "pubs": 1,
-    "cites": 80
+    "cites": 79
   },
   {
     "authorOpenAlexId": "A5056541241",
@@ -162059,7 +162094,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5056577179",
@@ -162080,7 +162115,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5056577179",
@@ -162115,7 +162150,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5056577179",
@@ -162850,21 +162885,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5056906083",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5056906083",
     "topic": "Soil and Environmental Studies",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5056941463",
@@ -162976,7 +163011,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5056982844",
@@ -162997,7 +163032,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5056982844",
@@ -163011,7 +163046,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5056982844",
@@ -163256,7 +163291,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5057027693",
@@ -163312,7 +163347,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 3,
-    "cites": 907
+    "cites": 906
   },
   {
     "authorOpenAlexId": "A5057027693",
@@ -163480,7 +163515,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2010,
     "pubs": 3,
-    "cites": 907
+    "cites": 906
   },
   {
     "authorOpenAlexId": "A5057027693",
@@ -163613,7 +163648,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2010,
     "pubs": 2,
-    "cites": 907
+    "cites": 906
   },
   {
     "authorOpenAlexId": "A5057027693",
@@ -163655,7 +163690,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5057027693",
@@ -163739,7 +163774,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5057027693",
@@ -164712,21 +164747,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5057552700",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5057552700",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5057564228",
@@ -164887,21 +164922,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5057636859",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5057636859",
     "topic": "Soil and Environmental Studies",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5057652745",
@@ -166973,7 +167008,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Extraction and Separation Processes",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5058244415",
@@ -166994,14 +167029,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Global Energy Security and Policy",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5058244415",
     "topic": "Mining and Resource Management",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5058244415",
@@ -167568,7 +167603,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2001,
     "pubs": 2,
-    "cites": 626
+    "cites": 627
   },
   {
     "authorOpenAlexId": "A5058646530",
@@ -167708,7 +167743,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2011,
     "pubs": 1,
-    "cites": 162
+    "cites": 161
   },
   {
     "authorOpenAlexId": "A5058646530",
@@ -167771,7 +167806,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2001,
     "pubs": 3,
-    "cites": 641
+    "cites": 642
   },
   {
     "authorOpenAlexId": "A5058646530",
@@ -167834,7 +167869,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2011,
     "pubs": 1,
-    "cites": 162
+    "cites": 161
   },
   {
     "authorOpenAlexId": "A5058646530",
@@ -167904,7 +167939,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2001,
     "pubs": 3,
-    "cites": 641
+    "cites": 642
   },
   {
     "authorOpenAlexId": "A5058646530",
@@ -168037,7 +168072,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2011,
     "pubs": 1,
-    "cites": 162
+    "cites": 161
   },
   {
     "authorOpenAlexId": "A5058646530",
@@ -168618,7 +168653,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5058862006",
@@ -168653,7 +168688,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5058862006",
@@ -168723,7 +168758,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5058862006",
@@ -169122,14 +169157,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2009,
     "pubs": 1,
-    "cites": 11
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5059100961",
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2011,
     "pubs": 1,
-    "cites": 66
+    "cites": 64
   },
   {
     "authorOpenAlexId": "A5059100961",
@@ -169157,7 +169192,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Performance and Analysis",
     "year": 2009,
     "pubs": 1,
-    "cites": 11
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5059100961",
@@ -169171,14 +169206,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Waves and Analysis",
     "year": 2009,
     "pubs": 1,
-    "cites": 11
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5059100961",
     "topic": "Seismic Waves and Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 66
+    "cites": 64
   },
   {
     "authorOpenAlexId": "A5059100961",
@@ -169199,7 +169234,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismology and Earthquake Studies",
     "year": 2011,
     "pubs": 1,
-    "cites": 66
+    "cites": 64
   },
   {
     "authorOpenAlexId": "A5059100961",
@@ -169668,7 +169703,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Coal and Its By-products",
     "year": 2017,
     "pubs": 2,
-    "cites": 73
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5059413560",
@@ -169738,7 +169773,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5059413560",
@@ -169759,7 +169794,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2017,
     "pubs": 1,
-    "cites": 48
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5059413560",
@@ -169780,7 +169815,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5059413560",
@@ -169808,7 +169843,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 73
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5059413560",
@@ -169843,7 +169878,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5059413560",
@@ -169976,7 +170011,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2022,
     "pubs": 2,
-    "cites": 130
+    "cites": 129
   },
   {
     "authorOpenAlexId": "A5059462821",
@@ -170032,7 +170067,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2022,
     "pubs": 2,
-    "cites": 130
+    "cites": 129
   },
   {
     "authorOpenAlexId": "A5059462821",
@@ -170123,7 +170158,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geothermal Energy Systems and Applications",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5059462821",
@@ -170417,14 +170452,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2016,
     "pubs": 1,
-    "cites": 32
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5059504799",
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2016,
     "pubs": 1,
-    "cites": 32
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5059504799",
@@ -170557,7 +170592,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2016,
     "pubs": 1,
-    "cites": 32
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5059504799",
@@ -171376,7 +171411,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5059778018",
@@ -171432,7 +171467,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 6,
-    "cites": 305
+    "cites": 304
   },
   {
     "authorOpenAlexId": "A5059778018",
@@ -171481,7 +171516,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 4,
-    "cites": 235
+    "cites": 234
   },
   {
     "authorOpenAlexId": "A5059778018",
@@ -172139,7 +172174,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Drilling and Well Engineering",
     "year": 2025,
     "pubs": 2,
-    "cites": 91
+    "cites": 92
   },
   {
     "authorOpenAlexId": "A5059881838",
@@ -172223,7 +172258,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Generative Adversarial Networks and Image Synthesis",
     "year": 2025,
     "pubs": 1,
-    "cites": 64
+    "cites": 65
   },
   {
     "authorOpenAlexId": "A5059881838",
@@ -172523,7 +172558,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "authorOpenAlexId": "A5059881838",
     "topic": "Geological formations and processes",
     "year": 2026,
-    "pubs": 7,
+    "pubs": 8,
     "cites": 1
   },
   {
@@ -172616,6 +172651,13 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "year": 2025,
     "pubs": 1,
     "cites": 2
+  },
+  {
+    "authorOpenAlexId": "A5059881838",
+    "topic": "Geological Studies and Exploration",
+    "year": 2026,
+    "pubs": 1,
+    "cites": 0
   },
   {
     "authorOpenAlexId": "A5059881838",
@@ -172797,7 +172839,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 10,
-    "cites": 102
+    "cites": 103
   },
   {
     "authorOpenAlexId": "A5059881838",
@@ -173055,7 +173097,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "authorOpenAlexId": "A5059881838",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2026,
-    "pubs": 6,
+    "pubs": 7,
     "cites": 1
   },
   {
@@ -175072,7 +175114,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5060797133",
@@ -175107,7 +175149,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5060797133",
@@ -175170,7 +175212,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2023,
     "pubs": 2,
-    "cites": 111
+    "cites": 109
   },
   {
     "authorOpenAlexId": "A5060797133",
@@ -175205,7 +175247,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2023,
     "pubs": 1,
-    "cites": 65
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5060797133",
@@ -175247,7 +175289,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2023,
     "pubs": 1,
-    "cites": 65
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5060797133",
@@ -175275,7 +175317,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geothermal Energy Systems and Applications",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5060797133",
@@ -175562,14 +175604,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5060928668",
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5060928668",
@@ -175583,7 +175625,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5060928668",
@@ -175849,7 +175891,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5061005201",
@@ -175884,7 +175926,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5061005201",
@@ -175968,7 +176010,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5061005201",
@@ -178383,7 +178425,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5061727407",
@@ -178404,7 +178446,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2022,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5061727407",
@@ -178425,7 +178467,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2022,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5061727407",
@@ -178572,21 +178614,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5061838390",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5061838390",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5061868460",
@@ -179825,7 +179867,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2015,
     "pubs": 2,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5062048732",
@@ -179839,35 +179881,35 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2014,
     "pubs": 1,
-    "cites": 14
+    "cites": 15
   },
   {
     "authorOpenAlexId": "A5062048732",
     "topic": "Geological Studies and Exploration",
     "year": 2014,
     "pubs": 1,
-    "cites": 14
+    "cites": 15
   },
   {
     "authorOpenAlexId": "A5062048732",
     "topic": "Geological Studies and Exploration",
     "year": 2015,
     "pubs": 2,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5062048732",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2014,
     "pubs": 1,
-    "cites": 14
+    "cites": 15
   },
   {
     "authorOpenAlexId": "A5062048732",
     "topic": "Planetary Science and Exploration",
     "year": 2015,
     "pubs": 1,
-    "cites": 0
+    "cites": 1
   },
   {
     "authorOpenAlexId": "A5062076169",
@@ -180077,14 +180119,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5062108247",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5062108247",
@@ -180105,7 +180147,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2021,
     "pubs": 3,
-    "cites": 74
+    "cites": 75
   },
   {
     "authorOpenAlexId": "A5062108247",
@@ -180196,14 +180238,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5062108247",
     "topic": "Geological Modeling and Analysis",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5062108247",
@@ -180259,7 +180301,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Oil Spill Detection and Mitigation",
     "year": 2021,
     "pubs": 4,
-    "cites": 240
+    "cites": 241
   },
   {
     "authorOpenAlexId": "A5062108247",
@@ -180280,14 +180322,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5062108247",
     "topic": "Remote-Sensing Image Classification",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5062108247",
@@ -180301,7 +180343,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2021,
     "pubs": 4,
-    "cites": 181
+    "cites": 182
   },
   {
     "authorOpenAlexId": "A5062108247",
@@ -180630,21 +180672,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5062451983",
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5062451983",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5062466787",
@@ -182982,7 +183024,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 907
+    "cites": 906
   },
   {
     "authorOpenAlexId": "A5064080624",
@@ -182996,7 +183038,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2010,
     "pubs": 1,
-    "cites": 907
+    "cites": 906
   },
   {
     "authorOpenAlexId": "A5064080624",
@@ -183010,7 +183052,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 907
+    "cites": 906
   },
   {
     "authorOpenAlexId": "A5064080624",
@@ -184480,7 +184522,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5064788534",
@@ -184536,7 +184578,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 5,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5064788534",
@@ -184585,7 +184627,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5064788534",
@@ -184921,14 +184963,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5064861169",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5064861169",
@@ -184942,7 +184984,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5064861169",
@@ -184956,7 +184998,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2010,
     "pubs": 1,
-    "cites": 198
+    "cites": 199
   },
   {
     "authorOpenAlexId": "A5064885805",
@@ -184970,7 +185012,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 198
+    "cites": 199
   },
   {
     "authorOpenAlexId": "A5064885805",
@@ -185019,7 +185061,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 198
+    "cites": 199
   },
   {
     "authorOpenAlexId": "A5064885805",
@@ -185481,21 +185523,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2016,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5065146131",
     "topic": "Geological Modeling and Analysis",
     "year": 2016,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5065146131",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2016,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5065157429",
@@ -185838,21 +185880,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2000,
     "pubs": 1,
-    "cites": 63
+    "cites": 64
   },
   {
     "authorOpenAlexId": "A5065340854",
     "topic": "Geology and Paleoclimatology Research",
     "year": 2000,
     "pubs": 1,
-    "cites": 63
+    "cites": 64
   },
   {
     "authorOpenAlexId": "A5065340854",
     "topic": "Marine and environmental studies",
     "year": 2000,
     "pubs": 1,
-    "cites": 63
+    "cites": 64
   },
   {
     "authorOpenAlexId": "A5065364709",
@@ -187000,7 +187042,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2021,
     "pubs": 2,
-    "cites": 63
+    "cites": 64
   },
   {
     "authorOpenAlexId": "A5066001291",
@@ -187014,7 +187056,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Oil Spill Detection and Mitigation",
     "year": 2021,
     "pubs": 4,
-    "cites": 232
+    "cites": 233
   },
   {
     "authorOpenAlexId": "A5066001291",
@@ -187028,7 +187070,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2021,
     "pubs": 4,
-    "cites": 173
+    "cites": 174
   },
   {
     "authorOpenAlexId": "A5066001291",
@@ -188323,7 +188365,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2000,
     "pubs": 1,
-    "cites": 26
+    "cites": 27
   },
   {
     "authorOpenAlexId": "A5066688203",
@@ -188372,14 +188414,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2000,
     "pubs": 1,
-    "cites": 26
+    "cites": 27
   },
   {
     "authorOpenAlexId": "A5066688203",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2000,
     "pubs": 3,
-    "cites": 41
+    "cites": 42
   },
   {
     "authorOpenAlexId": "A5066688203",
@@ -189562,14 +189604,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5067235968",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5067235968",
@@ -189583,7 +189625,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5067253108",
@@ -190304,14 +190346,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 1993,
     "pubs": 1,
-    "cites": 151
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5067677570",
     "topic": "Paleontology and Evolutionary Biology",
     "year": 1993,
     "pubs": 1,
-    "cites": 151
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5067677570",
@@ -190325,7 +190367,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1993,
     "pubs": 1,
-    "cites": 151
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5067677570",
@@ -191088,7 +191130,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5067901321",
@@ -191144,7 +191186,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 5,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5067901321",
@@ -191193,7 +191235,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5067901321",
@@ -191452,7 +191494,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2022,
     "pubs": 5,
-    "cites": 268
+    "cites": 267
   },
   {
     "authorOpenAlexId": "A5067974945",
@@ -191536,7 +191578,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2022,
     "pubs": 4,
-    "cites": 140
+    "cites": 139
   },
   {
     "authorOpenAlexId": "A5067974945",
@@ -191557,7 +191599,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 6,
-    "cites": 97
+    "cites": 98
   },
   {
     "authorOpenAlexId": "A5067974945",
@@ -191578,7 +191620,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5067974945",
@@ -191662,7 +191704,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geothermal Energy Systems and Applications",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5067974945",
@@ -191753,7 +191795,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 2,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5067974945",
@@ -192481,21 +192523,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5068233695",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5068233695",
     "topic": "Soil and Environmental Studies",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5068245759",
@@ -192733,42 +192775,42 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5068368545",
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5068368545",
     "topic": "Geological formations and processes",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5068368545",
     "topic": "Groundwater flow and contamination studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5068368545",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5068368545",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5068383258",
@@ -192936,21 +192978,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5068543937",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5068543937",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5068557314",
@@ -193013,7 +193055,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5068579961",
@@ -193069,7 +193111,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5068579961",
@@ -193174,7 +193216,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5068579961",
@@ -193426,21 +193468,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5068780776",
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5068780776",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5068810506",
@@ -193902,21 +193944,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5069112963",
     "topic": "Groundwater flow and contamination studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5069112963",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5069150719",
@@ -194406,14 +194448,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Energy Load and Power Forecasting",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5069459556",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2021,
     "pubs": 2,
-    "cites": 51
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5069459556",
@@ -194504,7 +194546,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Oil Spill Detection and Mitigation",
     "year": 2021,
     "pubs": 6,
-    "cites": 244
+    "cites": 245
   },
   {
     "authorOpenAlexId": "A5069459556",
@@ -194539,7 +194581,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2021,
     "pubs": 4,
-    "cites": 161
+    "cites": 162
   },
   {
     "authorOpenAlexId": "A5069459556",
@@ -194553,7 +194595,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Solar Radiation and Photovoltaics",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5069459556",
@@ -194567,7 +194609,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Wind Energy Research and Development",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5069473547",
@@ -194665,7 +194707,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2011,
     "pubs": 1,
-    "cites": 162
+    "cites": 161
   },
   {
     "authorOpenAlexId": "A5069580302",
@@ -194679,14 +194721,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2011,
     "pubs": 1,
-    "cites": 162
+    "cites": 161
   },
   {
     "authorOpenAlexId": "A5069580302",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2011,
     "pubs": 1,
-    "cites": 162
+    "cites": 161
   },
   {
     "authorOpenAlexId": "A5069580302",
@@ -194917,7 +194959,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5069691170",
@@ -194938,14 +194980,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5069691170",
     "topic": "Soil and Environmental Studies",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5069715427",
@@ -195701,7 +195743,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2004,
     "pubs": 2,
-    "cites": 472
+    "cites": 471
   },
   {
     "authorOpenAlexId": "A5069826985",
@@ -195729,7 +195771,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2004,
     "pubs": 2,
-    "cites": 472
+    "cites": 471
   },
   {
     "authorOpenAlexId": "A5069826985",
@@ -195764,7 +195806,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2004,
     "pubs": 1,
-    "cites": 363
+    "cites": 362
   },
   {
     "authorOpenAlexId": "A5069826985",
@@ -195792,7 +195834,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5069836166",
@@ -195869,7 +195911,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5069836166",
@@ -195890,7 +195932,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5069836166",
@@ -195925,21 +195967,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2011,
     "pubs": 1,
-    "cites": 54
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5069855310",
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 54
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5069855310",
     "topic": "Geological and Geochemical Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 54
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5069858788",
@@ -196086,7 +196128,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5069887411",
@@ -196100,7 +196142,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5069887411",
@@ -196121,7 +196163,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5069887411",
@@ -196345,21 +196387,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5070048407",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5070048407",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5070049524",
@@ -197227,7 +197269,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Energy Load and Power Forecasting",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -197402,7 +197444,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2021,
     "pubs": 3,
-    "cites": 74
+    "cites": 75
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -197493,7 +197535,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 1995,
     "pubs": 2,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -197542,14 +197584,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2003,
     "pubs": 1,
-    "cites": 123
+    "cites": 124
   },
   {
     "authorOpenAlexId": "A5070411489",
     "topic": "Geological formations and processes",
     "year": 2004,
     "pubs": 3,
-    "cites": 124
+    "cites": 125
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -197675,7 +197717,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 1995,
     "pubs": 1,
-    "cites": 37
+    "cites": 38
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -197717,14 +197759,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2003,
     "pubs": 1,
-    "cites": 123
+    "cites": 124
   },
   {
     "authorOpenAlexId": "A5070411489",
     "topic": "Geological Studies and Exploration",
     "year": 2004,
     "pubs": 3,
-    "cites": 124
+    "cites": 125
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -197913,7 +197955,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 1995,
     "pubs": 2,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -197948,14 +197990,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2003,
     "pubs": 1,
-    "cites": 123
+    "cites": 124
   },
   {
     "authorOpenAlexId": "A5070411489",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2004,
     "pubs": 2,
-    "cites": 114
+    "cites": 115
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -198249,7 +198291,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Oil Spill Detection and Mitigation",
     "year": 2021,
     "pubs": 5,
-    "cites": 241
+    "cites": 242
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -198445,7 +198487,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Planetary Science and Exploration",
     "year": 2010,
     "pubs": 2,
-    "cites": 66
+    "cites": 64
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -198501,7 +198543,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2021,
     "pubs": 4,
-    "cites": 181
+    "cites": 182
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -198669,7 +198711,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Solar Radiation and Photovoltaics",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -198697,7 +198739,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Space Science and Extraterrestrial Life",
     "year": 2010,
     "pubs": 1,
-    "cites": 57
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -198725,7 +198767,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Spectroscopy Techniques in Biomedical and Chemical Research",
     "year": 2010,
     "pubs": 1,
-    "cites": 57
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -198795,7 +198837,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Wind Energy Research and Development",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5070411489",
@@ -199124,7 +199166,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5070497387",
@@ -199145,7 +199187,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5070497387",
@@ -199159,7 +199201,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2019,
     "pubs": 1,
-    "cites": 29
+    "cites": 28
   },
   {
     "authorOpenAlexId": "A5070508764",
@@ -200391,21 +200433,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 493
+    "cites": 494
   },
   {
     "authorOpenAlexId": "A5071020559",
     "topic": "Geological and Geophysical Studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 493
+    "cites": 494
   },
   {
     "authorOpenAlexId": "A5071020559",
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2012,
     "pubs": 1,
-    "cites": 493
+    "cites": 494
   },
   {
     "authorOpenAlexId": "A5071022030",
@@ -200713,7 +200755,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5071165005",
@@ -200783,7 +200825,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Model Reduction and Neural Networks",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5071165005",
@@ -200804,7 +200846,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Reservoir Engineering and Simulation Methods",
     "year": 2024,
     "pubs": 1,
-    "cites": 62
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5071165005",
@@ -201308,7 +201350,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2013,
     "pubs": 2,
-    "cites": 58
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5071541848",
@@ -201336,7 +201378,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2013,
     "pubs": 3,
-    "cites": 58
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5071541848",
@@ -201371,7 +201413,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2013,
     "pubs": 1,
-    "cites": 58
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5071541848",
@@ -201742,7 +201784,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5071875690",
@@ -201756,14 +201798,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5071875690",
     "topic": "Geological formations and processes",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5071875690",
@@ -201791,21 +201833,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Groundwater flow and contamination studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5071875690",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5071875690",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5071875690",
@@ -201952,7 +201994,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2013,
     "pubs": 2,
-    "cites": 58
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5071977344",
@@ -201966,7 +202008,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2013,
     "pubs": 2,
-    "cites": 58
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5071977344",
@@ -201980,7 +202022,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2013,
     "pubs": 1,
-    "cites": 58
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5071977344",
@@ -202204,21 +202246,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5072081439",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5072081439",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5072087364",
@@ -202372,7 +202414,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2010,
     "pubs": 1,
-    "cites": 198
+    "cites": 199
   },
   {
     "authorOpenAlexId": "A5072203156",
@@ -202386,7 +202428,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 2,
-    "cites": 268
+    "cites": 270
   },
   {
     "authorOpenAlexId": "A5072203156",
@@ -202407,7 +202449,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2010,
     "pubs": 2,
-    "cites": 268
+    "cites": 270
   },
   {
     "authorOpenAlexId": "A5072203156",
@@ -202456,7 +202498,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5072203156",
@@ -202519,21 +202561,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5072256623",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5072256623",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5072260570",
@@ -202981,7 +203023,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Extraction and Separation Processes",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5072483532",
@@ -203009,7 +203051,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Global Energy Security and Policy",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5072483532",
@@ -203023,7 +203065,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Mining and Resource Management",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5072483532",
@@ -203674,7 +203716,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5072935704",
@@ -203709,7 +203751,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2022,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5072935704",
@@ -203751,7 +203793,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2022,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5072935704",
@@ -204234,7 +204276,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5073146745",
@@ -204255,7 +204297,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5073146745",
@@ -204269,7 +204311,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5073146745",
@@ -204731,21 +204773,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 1994,
     "pubs": 1,
-    "cites": 59
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5073310342",
     "topic": "Geological Studies and Exploration",
     "year": 1994,
     "pubs": 1,
-    "cites": 59
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5073310342",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 1994,
     "pubs": 1,
-    "cites": 59
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5073345786",
@@ -204941,7 +204983,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5073496917",
@@ -205039,7 +205081,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5073496917",
@@ -205088,7 +205130,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Soil and Environmental Studies",
     "year": 2020,
     "pubs": 1,
-    "cites": 59
+    "cites": 57
   },
   {
     "authorOpenAlexId": "A5073522953",
@@ -205326,21 +205368,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5073598089",
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5073598089",
     "topic": "Integrated Energy Systems Optimization",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5073611408",
@@ -205452,7 +205494,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2015,
     "pubs": 2,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5073646175",
@@ -205466,14 +205508,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2015,
     "pubs": 2,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5073646175",
     "topic": "Planetary Science and Exploration",
     "year": 2015,
     "pubs": 1,
-    "cites": 0
+    "cites": 1
   },
   {
     "authorOpenAlexId": "A5073646506",
@@ -205501,21 +205543,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2023,
     "pubs": 1,
-    "cites": 46
+    "cites": 47
   },
   {
     "authorOpenAlexId": "A5073656127",
     "topic": "Geological formations and processes",
     "year": 2023,
     "pubs": 1,
-    "cites": 46
+    "cites": 47
   },
   {
     "authorOpenAlexId": "A5073656127",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2023,
     "pubs": 1,
-    "cites": 46
+    "cites": 47
   },
   {
     "authorOpenAlexId": "A5073684592",
@@ -206557,6 +206599,13 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "authorOpenAlexId": "A5074504776",
     "topic": "Geological formations and processes",
     "year": 2026,
+    "pubs": 2,
+    "cites": 0
+  },
+  {
+    "authorOpenAlexId": "A5074504776",
+    "topic": "Geological Studies and Exploration",
+    "year": 2026,
     "pubs": 1,
     "cites": 0
   },
@@ -206606,7 +206655,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "authorOpenAlexId": "A5074504776",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2026,
-    "pubs": 1,
+    "pubs": 2,
     "cites": 0
   },
   {
@@ -207055,7 +207104,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2015,
     "pubs": 2,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5074794653",
@@ -207090,7 +207139,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2022,
     "pubs": 5,
-    "cites": 268
+    "cites": 267
   },
   {
     "authorOpenAlexId": "A5074794653",
@@ -207195,7 +207244,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2022,
     "pubs": 4,
-    "cites": 140
+    "cites": 139
   },
   {
     "authorOpenAlexId": "A5074794653",
@@ -207475,7 +207524,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2001,
     "pubs": 2,
-    "cites": 626
+    "cites": 627
   },
   {
     "authorOpenAlexId": "A5074794653",
@@ -207545,7 +207594,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2023,
     "pubs": 4,
-    "cites": 133
+    "cites": 131
   },
   {
     "authorOpenAlexId": "A5074794653",
@@ -207594,7 +207643,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2023,
     "pubs": 3,
-    "cites": 65
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5074794653",
@@ -207615,7 +207664,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2014,
     "pubs": 1,
-    "cites": 80
+    "cites": 79
   },
   {
     "authorOpenAlexId": "A5074794653",
@@ -207713,7 +207762,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2001,
     "pubs": 2,
-    "cites": 626
+    "cites": 627
   },
   {
     "authorOpenAlexId": "A5074794653",
@@ -207748,7 +207797,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2015,
     "pubs": 2,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5074794653",
@@ -207776,7 +207825,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2023,
     "pubs": 2,
-    "cites": 87
+    "cites": 85
   },
   {
     "authorOpenAlexId": "A5074794653",
@@ -207804,7 +207853,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geothermal Energy Systems and Applications",
     "year": 2022,
     "pubs": 1,
-    "cites": 73
+    "cites": 72
   },
   {
     "authorOpenAlexId": "A5074794653",
@@ -207881,7 +207930,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2001,
     "pubs": 2,
-    "cites": 626
+    "cites": 627
   },
   {
     "authorOpenAlexId": "A5074794653",
@@ -207909,7 +207958,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2014,
     "pubs": 1,
-    "cites": 14
+    "cites": 15
   },
   {
     "authorOpenAlexId": "A5074794653",
@@ -208035,7 +208084,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Planetary Science and Exploration",
     "year": 2015,
     "pubs": 1,
-    "cites": 0
+    "cites": 1
   },
   {
     "authorOpenAlexId": "A5074794653",
@@ -208119,14 +208168,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2025,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5074832503",
     "topic": "Carbon dioxide utilization in catalysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5074832503",
@@ -208147,7 +208196,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5074832503",
@@ -209491,7 +209540,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5075284964",
@@ -209512,7 +209561,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5075284964",
@@ -209540,7 +209589,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5075284964",
@@ -210359,7 +210408,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Energy Load and Power Forecasting",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5075463735",
@@ -210492,7 +210541,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Solar Radiation and Photovoltaics",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5075463735",
@@ -210506,7 +210555,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Wind Energy Research and Development",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5075496581",
@@ -210534,21 +210583,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Climate Change Policy and Economics",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5075525597",
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5075525597",
     "topic": "Renewable energy and sustainable power systems",
     "year": 2019,
     "pubs": 1,
-    "cites": 68
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5075565519",
@@ -211556,14 +211605,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2016,
     "pubs": 1,
-    "cites": 32
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5075867963",
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2016,
     "pubs": 1,
-    "cites": 32
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5075867963",
@@ -211626,7 +211675,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2016,
     "pubs": 3,
-    "cites": 32
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5075867963",
@@ -211948,7 +211997,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5075971327",
@@ -211969,7 +212018,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5075971327",
@@ -211983,7 +212032,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5075971327",
@@ -212340,7 +212389,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 907
+    "cites": 906
   },
   {
     "authorOpenAlexId": "A5076328375",
@@ -212361,7 +212410,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2010,
     "pubs": 1,
-    "cites": 907
+    "cites": 906
   },
   {
     "authorOpenAlexId": "A5076328375",
@@ -212382,7 +212431,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 907
+    "cites": 906
   },
   {
     "authorOpenAlexId": "A5076328375",
@@ -215266,21 +215315,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2004,
     "pubs": 1,
-    "cites": 363
+    "cites": 362
   },
   {
     "authorOpenAlexId": "A5077690571",
     "topic": "Geological and Geochemical Analysis",
     "year": 2004,
     "pubs": 1,
-    "cites": 363
+    "cites": 362
   },
   {
     "authorOpenAlexId": "A5077690571",
     "topic": "Geological and Geophysical Studies",
     "year": 2004,
     "pubs": 1,
-    "cites": 363
+    "cites": 362
   },
   {
     "authorOpenAlexId": "A5077699688",
@@ -215497,7 +215546,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 1994,
     "pubs": 1,
-    "cites": 59
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5077725431",
@@ -215728,7 +215777,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 1994,
     "pubs": 2,
-    "cites": 59
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5077725431",
@@ -215896,7 +215945,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 1994,
     "pubs": 2,
-    "cites": 59
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5077725431",
@@ -216393,7 +216442,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5078011030",
@@ -216414,7 +216463,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5078011030",
@@ -216428,7 +216477,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5078011030",
@@ -216624,14 +216673,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2026,
     "pubs": 1,
-    "cites": 0
+    "cites": 1
   },
   {
     "authorOpenAlexId": "A5078036264",
     "topic": "Geological and Geochemical Analysis",
     "year": 2026,
     "pubs": 2,
-    "cites": 0
+    "cites": 1
   },
   {
     "authorOpenAlexId": "A5078036264",
@@ -216722,7 +216771,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2026,
     "pubs": 1,
-    "cites": 0
+    "cites": 1
   },
   {
     "authorOpenAlexId": "A5078036264",
@@ -217870,7 +217919,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5078591505",
@@ -217884,14 +217933,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5078591505",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5078591505",
@@ -218633,7 +218682,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2006,
     "pubs": 1,
-    "cites": 96
+    "cites": 97
   },
   {
     "authorOpenAlexId": "A5079028256",
@@ -218647,7 +218696,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2006,
     "pubs": 1,
-    "cites": 96
+    "cites": 97
   },
   {
     "authorOpenAlexId": "A5079028256",
@@ -218661,7 +218710,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2006,
     "pubs": 1,
-    "cites": 96
+    "cites": 97
   },
   {
     "authorOpenAlexId": "A5079059280",
@@ -218689,21 +218738,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2019,
     "pubs": 1,
-    "cites": 50
+    "cites": 49
   },
   {
     "authorOpenAlexId": "A5079175759",
     "topic": "Geological Studies and Exploration",
     "year": 2019,
     "pubs": 1,
-    "cites": 50
+    "cites": 49
   },
   {
     "authorOpenAlexId": "A5079175759",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 50
+    "cites": 49
   },
   {
     "authorOpenAlexId": "A5079216968",
@@ -219032,7 +219081,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5079357095",
@@ -219046,7 +219095,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5079357095",
@@ -219067,7 +219116,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5079357095",
@@ -219424,14 +219473,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5079565767",
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5079565767",
@@ -219445,14 +219494,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5079565767",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5079565767",
@@ -219473,14 +219522,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5079565767",
     "topic": "Geological and Geochemical Analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5079565767",
@@ -219830,7 +219879,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2021,
     "pubs": 3,
-    "cites": 74
+    "cites": 75
   },
   {
     "authorOpenAlexId": "A5079669280",
@@ -220117,7 +220166,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Oil Spill Detection and Mitigation",
     "year": 2021,
     "pubs": 6,
-    "cites": 244
+    "cites": 245
   },
   {
     "authorOpenAlexId": "A5079669280",
@@ -220208,7 +220257,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2021,
     "pubs": 5,
-    "cites": 184
+    "cites": 185
   },
   {
     "authorOpenAlexId": "A5079669280",
@@ -220320,7 +220369,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 2,
-    "cites": 43
+    "cites": 44
   },
   {
     "authorOpenAlexId": "A5079698878",
@@ -220348,7 +220397,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5079698878",
@@ -220390,7 +220439,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5079698878",
@@ -220880,7 +220929,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 8,
-    "cites": 32
+    "cites": 33
   },
   {
     "authorOpenAlexId": "A5079903196",
@@ -220992,7 +221041,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2025,
     "pubs": 3,
-    "cites": 22
+    "cites": 23
   },
   {
     "authorOpenAlexId": "A5079903196",
@@ -221461,7 +221510,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 13,
-    "cites": 61
+    "cites": 62
   },
   {
     "authorOpenAlexId": "A5079903196",
@@ -221867,7 +221916,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5080138605",
@@ -221888,7 +221937,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5080138605",
@@ -221902,7 +221951,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Integrated Energy Systems Optimization",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5080209460",
@@ -222280,21 +222329,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 1999,
     "pubs": 1,
-    "cites": 51
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5080438592",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 1999,
     "pubs": 1,
-    "cites": 51
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5080438592",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1999,
     "pubs": 1,
-    "cites": 51
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5080483250",
@@ -222357,7 +222406,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Coal and Its By-products",
     "year": 2017,
     "pubs": 1,
-    "cites": 48
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5080505752",
@@ -222385,7 +222434,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2017,
     "pubs": 1,
-    "cites": 48
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5080505752",
@@ -222399,7 +222448,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2017,
     "pubs": 1,
-    "cites": 48
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5080505752",
@@ -224730,7 +224779,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5081444035",
@@ -224786,7 +224835,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 5,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5081444035",
@@ -224835,7 +224884,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5081444035",
@@ -225143,7 +225192,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2023,
     "pubs": 1,
-    "cites": 65
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5081512089",
@@ -225164,14 +225213,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2023,
     "pubs": 1,
-    "cites": 65
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5081512089",
     "topic": "Geological Studies and Exploration",
     "year": 2023,
     "pubs": 1,
-    "cites": 65
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5081528176",
@@ -225276,7 +225325,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2022,
     "pubs": 3,
-    "cites": 48
+    "cites": 49
   },
   {
     "authorOpenAlexId": "A5081623474",
@@ -225318,7 +225367,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 3,
-    "cites": 82
+    "cites": 83
   },
   {
     "authorOpenAlexId": "A5081623474",
@@ -225381,7 +225430,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2022,
     "pubs": 2,
-    "cites": 37
+    "cites": 38
   },
   {
     "authorOpenAlexId": "A5081623474",
@@ -225549,7 +225598,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2014,
     "pubs": 1,
-    "cites": 53
+    "cites": 54
   },
   {
     "authorOpenAlexId": "A5081695998",
@@ -225618,8 +225667,8 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "authorOpenAlexId": "A5081695998",
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2026,
-    "pubs": 3,
-    "cites": 1
+    "pubs": 4,
+    "cites": 2
   },
   {
     "authorOpenAlexId": "A5081695998",
@@ -225640,14 +225689,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5081695998",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2014,
     "pubs": 2,
-    "cites": 83
+    "cites": 84
   },
   {
     "authorOpenAlexId": "A5081695998",
@@ -225828,8 +225877,8 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "authorOpenAlexId": "A5081695998",
     "topic": "Geological and Geochemical Analysis",
     "year": 2026,
-    "pubs": 3,
-    "cites": 1
+    "pubs": 4,
+    "cites": 2
   },
   {
     "authorOpenAlexId": "A5081695998",
@@ -225927,7 +225976,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5081695998",
@@ -226122,8 +226171,8 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "authorOpenAlexId": "A5081695998",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2026,
-    "pubs": 1,
-    "cites": 0
+    "pubs": 2,
+    "cites": 1
   },
   {
     "authorOpenAlexId": "A5081695998",
@@ -226137,7 +226186,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5081695998",
@@ -226151,7 +226200,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Soil and Environmental Studies",
     "year": 2014,
     "pubs": 1,
-    "cites": 53
+    "cites": 54
   },
   {
     "authorOpenAlexId": "A5081695998",
@@ -226193,14 +226242,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5081730437",
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5081730437",
@@ -226235,7 +226284,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5081730437",
@@ -226466,7 +226515,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 1989,
     "pubs": 1,
-    "cites": 162
+    "cites": 161
   },
   {
     "authorOpenAlexId": "A5081811780",
@@ -226522,7 +226571,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2020,
     "pubs": 1,
-    "cites": 80
+    "cites": 78
   },
   {
     "authorOpenAlexId": "A5081811780",
@@ -226550,7 +226599,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 1989,
     "pubs": 1,
-    "cites": 162
+    "cites": 161
   },
   {
     "authorOpenAlexId": "A5081811780",
@@ -226641,7 +226690,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 1997,
     "pubs": 1,
-    "cites": 247
+    "cites": 246
   },
   {
     "authorOpenAlexId": "A5081811780",
@@ -226718,7 +226767,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2013,
     "pubs": 2,
-    "cites": 28
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5081811780",
@@ -226781,7 +226830,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 1989,
     "pubs": 1,
-    "cites": 162
+    "cites": 161
   },
   {
     "authorOpenAlexId": "A5081811780",
@@ -226809,7 +226858,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 1997,
     "pubs": 1,
-    "cites": 247
+    "cites": 246
   },
   {
     "authorOpenAlexId": "A5081811780",
@@ -226886,7 +226935,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2013,
     "pubs": 1,
-    "cites": 18
+    "cites": 19
   },
   {
     "authorOpenAlexId": "A5081811780",
@@ -226991,7 +227040,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2020,
     "pubs": 3,
-    "cites": 122
+    "cites": 120
   },
   {
     "authorOpenAlexId": "A5081811780",
@@ -227131,7 +227180,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1997,
     "pubs": 1,
-    "cites": 247
+    "cites": 246
   },
   {
     "authorOpenAlexId": "A5081811780",
@@ -227222,7 +227271,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2013,
     "pubs": 2,
-    "cites": 28
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5081811780",
@@ -227250,7 +227299,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 3,
-    "cites": 122
+    "cites": 120
   },
   {
     "authorOpenAlexId": "A5081811780",
@@ -228587,21 +228636,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2019,
     "pubs": 1,
-    "cites": 114
+    "cites": 115
   },
   {
     "authorOpenAlexId": "A5082538179",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2019,
     "pubs": 1,
-    "cites": 114
+    "cites": 115
   },
   {
     "authorOpenAlexId": "A5082538179",
     "topic": "Geological and Geochemical Analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 114
+    "cites": 115
   },
   {
     "authorOpenAlexId": "A5082543255",
@@ -228839,7 +228888,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2016,
     "pubs": 1,
-    "cites": 32
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5082642403",
@@ -228860,7 +228909,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2016,
     "pubs": 1,
-    "cites": 32
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5082642403",
@@ -228895,7 +228944,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2016,
     "pubs": 5,
-    "cites": 48
+    "cites": 49
   },
   {
     "authorOpenAlexId": "A5082642403",
@@ -228958,7 +229007,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2016,
     "pubs": 2,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5082642403",
@@ -229007,7 +229056,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2016,
     "pubs": 3,
-    "cites": 32
+    "cites": 31
   },
   {
     "authorOpenAlexId": "A5082642403",
@@ -229112,7 +229161,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2016,
     "pubs": 3,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5082642403",
@@ -230974,21 +231023,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2025,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5083699619",
     "topic": "Carbon dioxide utilization in catalysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5083699619",
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 1,
-    "cites": 8
+    "cites": 9
   },
   {
     "authorOpenAlexId": "A5083726008",
@@ -231317,21 +231366,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2019,
     "pubs": 1,
-    "cites": 36
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5083940022",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 36
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5083940022",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2019,
     "pubs": 1,
-    "cites": 36
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5083976598",
@@ -232472,7 +232521,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 1972,
     "pubs": 1,
-    "cites": 67
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -232549,7 +232598,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 1997,
     "pubs": 2,
-    "cites": 149
+    "cites": 148
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -232563,7 +232612,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 1999,
     "pubs": 2,
-    "cites": 55
+    "cites": 54
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -232584,7 +232633,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 2004,
     "pubs": 1,
-    "cites": 43
+    "cites": 42
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -232619,7 +232668,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 2009,
     "pubs": 2,
-    "cites": 53
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -233249,7 +233298,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 1972,
     "pubs": 1,
-    "cites": 67
+    "cites": 66
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -233319,7 +233368,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 1997,
     "pubs": 1,
-    "cites": 81
+    "cites": 80
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -233333,7 +233382,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 1999,
     "pubs": 3,
-    "cites": 77
+    "cites": 76
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -233354,7 +233403,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2004,
     "pubs": 1,
-    "cites": 43
+    "cites": 42
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -233389,7 +233438,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2009,
     "pubs": 2,
-    "cites": 53
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -233508,7 +233557,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1972,
     "pubs": 2,
-    "cites": 83
+    "cites": 82
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -233613,7 +233662,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1997,
     "pubs": 2,
-    "cites": 149
+    "cites": 148
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -233627,7 +233676,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1999,
     "pubs": 5,
-    "cites": 96
+    "cites": 95
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -233655,7 +233704,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2004,
     "pubs": 2,
-    "cites": 55
+    "cites": 54
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -233690,7 +233739,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2009,
     "pubs": 3,
-    "cites": 88
+    "cites": 87
   },
   {
     "authorOpenAlexId": "A5084630459",
@@ -234138,21 +234187,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Arsenic contamination and mitigation",
     "year": 2015,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5084838119",
     "topic": "Groundwater and Isotope Geochemistry",
     "year": 2015,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5084838119",
     "topic": "Water Quality and Pollution Assessment",
     "year": 2015,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5084882864",
@@ -234901,7 +234950,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 2,
-    "cites": 907
+    "cites": 906
   },
   {
     "authorOpenAlexId": "A5085007251",
@@ -234978,7 +235027,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2022,
     "pubs": 15,
-    "cites": 256
+    "cites": 257
   },
   {
     "authorOpenAlexId": "A5085007251",
@@ -235188,7 +235237,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2010,
     "pubs": 3,
-    "cites": 907
+    "cites": 906
   },
   {
     "authorOpenAlexId": "A5085007251",
@@ -235258,7 +235307,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 6,
-    "cites": 36
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5085007251",
@@ -235272,7 +235321,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 14,
-    "cites": 305
+    "cites": 306
   },
   {
     "authorOpenAlexId": "A5085007251",
@@ -235299,7 +235348,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "authorOpenAlexId": "A5085007251",
     "topic": "Geological formations and processes",
     "year": 2026,
-    "pubs": 4,
+    "pubs": 5,
     "cites": 0
   },
   {
@@ -235377,7 +235426,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5085007251",
@@ -235406,6 +235455,13 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "year": 2025,
     "pubs": 1,
     "cites": 2
+  },
+  {
+    "authorOpenAlexId": "A5085007251",
+    "topic": "Geological Studies and Exploration",
+    "year": 2026,
+    "pubs": 1,
+    "cites": 0
   },
   {
     "authorOpenAlexId": "A5085007251",
@@ -235594,7 +235650,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2010,
     "pubs": 2,
-    "cites": 907
+    "cites": 906
   },
   {
     "authorOpenAlexId": "A5085007251",
@@ -235993,7 +236049,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 5,
-    "cites": 36
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5085007251",
@@ -236007,7 +236063,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2022,
     "pubs": 9,
-    "cites": 97
+    "cites": 98
   },
   {
     "authorOpenAlexId": "A5085007251",
@@ -236034,7 +236090,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "authorOpenAlexId": "A5085007251",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2026,
-    "pubs": 3,
+    "pubs": 4,
     "cites": 0
   },
   {
@@ -236343,7 +236399,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 3,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5085026818",
@@ -236378,7 +236434,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2022,
     "pubs": 3,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5085026818",
@@ -236434,7 +236490,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5085026818",
@@ -236854,21 +236910,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5085217342",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5085217342",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5085262121",
@@ -237008,21 +237064,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5085353990",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5085353990",
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5085354192",
@@ -237568,7 +237624,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2015,
     "pubs": 2,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5085540654",
@@ -237582,14 +237638,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2015,
     "pubs": 2,
-    "cites": 17
+    "cites": 18
   },
   {
     "authorOpenAlexId": "A5085540654",
     "topic": "Planetary Science and Exploration",
     "year": 2015,
     "pubs": 1,
-    "cites": 0
+    "cites": 1
   },
   {
     "authorOpenAlexId": "A5085604445",
@@ -237813,7 +237869,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5085780088",
@@ -237848,7 +237904,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5085780088",
@@ -237897,7 +237953,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5085780088",
@@ -239220,7 +239276,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5086333789",
@@ -239255,7 +239311,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5086333789",
@@ -239276,7 +239332,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5086333789",
@@ -239864,7 +239920,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 1993,
     "pubs": 1,
-    "cites": 151
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5086485606",
@@ -240249,7 +240305,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 1993,
     "pubs": 1,
-    "cites": 151
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5086485606",
@@ -240263,7 +240319,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1993,
     "pubs": 1,
-    "cites": 151
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5086485606",
@@ -240732,7 +240788,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 1993,
     "pubs": 1,
-    "cites": 151
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5086838587",
@@ -240865,14 +240921,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 1993,
     "pubs": 1,
-    "cites": 151
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5086838587",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1993,
     "pubs": 1,
-    "cites": 151
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5086838587",
@@ -240956,7 +241012,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2006,
     "pubs": 1,
-    "cites": 96
+    "cites": 97
   },
   {
     "authorOpenAlexId": "A5086882344",
@@ -240977,7 +241033,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2006,
     "pubs": 1,
-    "cites": 96
+    "cites": 97
   },
   {
     "authorOpenAlexId": "A5086882344",
@@ -240998,7 +241054,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2006,
     "pubs": 1,
-    "cites": 96
+    "cites": 97
   },
   {
     "authorOpenAlexId": "A5086882344",
@@ -241138,7 +241194,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5086919759",
@@ -241194,7 +241250,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 5,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5086919759",
@@ -241243,7 +241299,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5086919759",
@@ -242202,14 +242258,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Drilling and Well Engineering",
     "year": 2025,
     "pubs": 1,
-    "cites": 64
+    "cites": 65
   },
   {
     "authorOpenAlexId": "A5087475730",
     "topic": "Generative Adversarial Networks and Image Synthesis",
     "year": 2025,
     "pubs": 1,
-    "cites": 64
+    "cites": 65
   },
   {
     "authorOpenAlexId": "A5087475730",
@@ -242230,7 +242286,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 64
+    "cites": 65
   },
   {
     "authorOpenAlexId": "A5087537313",
@@ -243056,7 +243112,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Arsenic contamination and mitigation",
     "year": 2015,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5087995404",
@@ -243098,7 +243154,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Groundwater and Isotope Geochemistry",
     "year": 2015,
     "pubs": 2,
-    "cites": 52
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5087995404",
@@ -243133,7 +243189,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Water Quality and Pollution Assessment",
     "year": 2015,
     "pubs": 2,
-    "cites": 52
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5088006882",
@@ -243245,7 +243301,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5088101750",
@@ -243266,7 +243322,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5088101750",
@@ -243280,7 +243336,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5088110442",
@@ -243441,7 +243497,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Coal and Its By-products",
     "year": 2018,
     "pubs": 2,
-    "cites": 133
+    "cites": 134
   },
   {
     "authorOpenAlexId": "A5088120429",
@@ -243455,7 +243511,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2018,
     "pubs": 2,
-    "cites": 133
+    "cites": 134
   },
   {
     "authorOpenAlexId": "A5088120429",
@@ -243469,28 +243525,28 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 356
+    "cites": 352
   },
   {
     "authorOpenAlexId": "A5088120429",
     "topic": "Geological Studies and Exploration",
     "year": 2019,
     "pubs": 2,
-    "cites": 436
+    "cites": 432
   },
   {
     "authorOpenAlexId": "A5088120429",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2018,
     "pubs": 2,
-    "cites": 133
+    "cites": 134
   },
   {
     "authorOpenAlexId": "A5088120429",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 3,
-    "cites": 436
+    "cites": 432
   },
   {
     "authorOpenAlexId": "A5088160566",
@@ -244155,21 +244211,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2015,
     "pubs": 1,
-    "cites": 50
+    "cites": 51
   },
   {
     "authorOpenAlexId": "A5088415590",
     "topic": "Geological and Geochemical Analysis",
     "year": 2015,
     "pubs": 1,
-    "cites": 50
+    "cites": 51
   },
   {
     "authorOpenAlexId": "A5088415590",
     "topic": "Geological Modeling and Analysis",
     "year": 2015,
     "pubs": 1,
-    "cites": 50
+    "cites": 51
   },
   {
     "authorOpenAlexId": "A5088439801",
@@ -244274,7 +244330,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5088439801",
@@ -244302,7 +244358,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5088439801",
@@ -244365,7 +244421,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5088439801",
@@ -244974,7 +245030,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2016,
     "pubs": 4,
-    "cites": 94
+    "cites": 93
   },
   {
     "authorOpenAlexId": "A5088719239",
@@ -245016,7 +245072,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Plant Diversity and Evolution",
     "year": 2016,
     "pubs": 3,
-    "cites": 94
+    "cites": 93
   },
   {
     "authorOpenAlexId": "A5088719239",
@@ -245037,7 +245093,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Protist diversity and phylogeny",
     "year": 2016,
     "pubs": 1,
-    "cites": 90
+    "cites": 89
   },
   {
     "authorOpenAlexId": "A5088735262",
@@ -245135,14 +245191,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5088883559",
     "topic": "Geology and Paleoclimatology Research",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5088883559",
@@ -245156,7 +245212,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5088883559",
@@ -245394,21 +245450,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2016,
     "pubs": 1,
-    "cites": 34
+    "cites": 33
   },
   {
     "authorOpenAlexId": "A5088970239",
     "topic": "Geological and Geochemical Analysis",
     "year": 2016,
     "pubs": 1,
-    "cites": 34
+    "cites": 33
   },
   {
     "authorOpenAlexId": "A5088970239",
     "topic": "Geological and Tectonic Studies in Latin America",
     "year": 2016,
     "pubs": 1,
-    "cites": 34
+    "cites": 33
   },
   {
     "authorOpenAlexId": "A5088978907",
@@ -248635,21 +248691,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5090226747",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5090226747",
     "topic": "Geological and Geochemical Analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5090251412",
@@ -249622,7 +249678,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2016,
     "pubs": 1,
-    "cites": 34
+    "cites": 33
   },
   {
     "authorOpenAlexId": "A5091048626",
@@ -249650,7 +249706,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2016,
     "pubs": 1,
-    "cites": 34
+    "cites": 33
   },
   {
     "authorOpenAlexId": "A5091048626",
@@ -249699,28 +249755,28 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Tectonic Studies in Latin America",
     "year": 2016,
     "pubs": 1,
-    "cites": 34
+    "cites": 33
   },
   {
     "authorOpenAlexId": "A5091076367",
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5091076367",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5091076367",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5091081848",
@@ -249804,7 +249860,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 1997,
     "pubs": 2,
-    "cites": 100
+    "cites": 96
   },
   {
     "authorOpenAlexId": "A5091125978",
@@ -249860,7 +249916,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 1997,
     "pubs": 4,
-    "cites": 193
+    "cites": 189
   },
   {
     "authorOpenAlexId": "A5091125978",
@@ -249902,7 +249958,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 1997,
     "pubs": 4,
-    "cites": 193
+    "cites": 189
   },
   {
     "authorOpenAlexId": "A5091125978",
@@ -250063,7 +250119,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2021,
     "pubs": 2,
-    "cites": 51
+    "cites": 52
   },
   {
     "authorOpenAlexId": "A5091159330",
@@ -250189,7 +250245,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Oil Spill Detection and Mitigation",
     "year": 2021,
     "pubs": 5,
-    "cites": 137
+    "cites": 138
   },
   {
     "authorOpenAlexId": "A5091159330",
@@ -250252,7 +250308,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2021,
     "pubs": 3,
-    "cites": 54
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5091159330",
@@ -250854,7 +250910,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5091663361",
@@ -250903,7 +250959,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 5,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5091663361",
@@ -250938,7 +250994,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5091663361",
@@ -251162,7 +251218,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Energy Load and Power Forecasting",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5091672367",
@@ -251253,14 +251309,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Solar Radiation and Photovoltaics",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5091672367",
     "topic": "Wind Energy Research and Development",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5091683414",
@@ -251344,7 +251400,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5091708119",
@@ -251372,7 +251428,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5091708119",
@@ -251414,7 +251470,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5091708119",
@@ -252359,7 +252415,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5092960348",
@@ -252387,7 +252443,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5092960348",
@@ -252408,7 +252464,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2022,
     "pubs": 1,
-    "cites": 10
+    "cites": 11
   },
   {
     "authorOpenAlexId": "A5092960348",
@@ -255887,7 +255943,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5100603950",
@@ -255908,7 +255964,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5100603950",
@@ -255922,7 +255978,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Integrated Energy Systems Optimization",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5100604060",
@@ -256041,7 +256097,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5100627323",
@@ -256055,7 +256111,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5100627323",
@@ -256069,7 +256125,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 26
+    "cites": 25
   },
   {
     "authorOpenAlexId": "A5100627323",
@@ -257028,28 +257084,28 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5101194084",
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5101194084",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5101194084",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5101194084",
@@ -257063,14 +257119,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5101194084",
     "topic": "Geological and Geochemical Analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5101194084",
@@ -257406,21 +257462,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5101523737",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5101523737",
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2020,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5101548202",
@@ -257511,21 +257567,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5101573914",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5101573914",
     "topic": "Geological and Geochemical Analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5101589308",
@@ -257749,21 +257805,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5101668043",
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5101668043",
     "topic": "Integrated Energy Systems Optimization",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5101670750",
@@ -258365,14 +258421,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2019,
     "pubs": 1,
-    "cites": 49
+    "cites": 48
   },
   {
     "authorOpenAlexId": "A5101907692",
     "topic": "Geological Modeling and Analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 49
+    "cites": 48
   },
   {
     "authorOpenAlexId": "A5101907692",
@@ -258386,7 +258442,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 49
+    "cites": 48
   },
   {
     "authorOpenAlexId": "A5101907692",
@@ -258456,7 +258512,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5101941241",
@@ -258470,7 +258526,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5101941241",
@@ -258491,7 +258547,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2020,
     "pubs": 1,
-    "cites": 11
+    "cites": 12
   },
   {
     "authorOpenAlexId": "A5101941241",
@@ -259373,7 +259429,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Arsenic contamination and mitigation",
     "year": 2015,
     "pubs": 1,
-    "cites": 16
+    "cites": 17
   },
   {
     "authorOpenAlexId": "A5102809672",
@@ -259814,7 +259870,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2000,
     "pubs": 1,
-    "cites": 63
+    "cites": 64
   },
   {
     "authorOpenAlexId": "A5102809672",
@@ -259975,7 +260031,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2000,
     "pubs": 2,
-    "cites": 86
+    "cites": 87
   },
   {
     "authorOpenAlexId": "A5102809672",
@@ -260024,7 +260080,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Groundwater and Isotope Geochemistry",
     "year": 2015,
     "pubs": 2,
-    "cites": 52
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5102809672",
@@ -260122,7 +260178,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Marine and environmental studies",
     "year": 2000,
     "pubs": 2,
-    "cites": 86
+    "cites": 87
   },
   {
     "authorOpenAlexId": "A5102809672",
@@ -260430,7 +260486,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Water Quality and Pollution Assessment",
     "year": 2015,
     "pubs": 2,
-    "cites": 52
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5102809672",
@@ -261270,21 +261326,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2019,
     "pubs": 1,
-    "cites": 36
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5103088101",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 36
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5103088101",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2019,
     "pubs": 1,
-    "cites": 36
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261312,7 +261368,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Astro and Planetary Science",
     "year": 2010,
     "pubs": 1,
-    "cites": 198
+    "cites": 199
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261375,7 +261431,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2004,
     "pubs": 2,
-    "cites": 366
+    "cites": 365
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261410,7 +261466,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2010,
     "pubs": 2,
-    "cites": 268
+    "cites": 270
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261473,7 +261529,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2019,
     "pubs": 1,
-    "cites": 114
+    "cites": 115
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261494,14 +261550,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2003,
     "pubs": 1,
-    "cites": 165
+    "cites": 168
   },
   {
     "authorOpenAlexId": "A5103098706",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2015,
     "pubs": 1,
-    "cites": 50
+    "cites": 51
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261515,7 +261571,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2019,
     "pubs": 1,
-    "cites": 114
+    "cites": 115
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261585,14 +261641,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2003,
     "pubs": 4,
-    "cites": 938
+    "cites": 940
   },
   {
     "authorOpenAlexId": "A5103098706",
     "topic": "Geological and Geochemical Analysis",
     "year": 2004,
     "pubs": 3,
-    "cites": 470
+    "cites": 469
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261655,7 +261711,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2015,
     "pubs": 1,
-    "cites": 50
+    "cites": 51
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261676,14 +261732,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2018,
     "pubs": 1,
-    "cites": 97
+    "cites": 96
   },
   {
     "authorOpenAlexId": "A5103098706",
     "topic": "Geological and Geochemical Analysis",
     "year": 2019,
     "pubs": 1,
-    "cites": 114
+    "cites": 115
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261697,7 +261753,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2021,
     "pubs": 1,
-    "cites": 47
+    "cites": 48
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261781,14 +261837,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2003,
     "pubs": 3,
-    "cites": 773
+    "cites": 772
   },
   {
     "authorOpenAlexId": "A5103098706",
     "topic": "Geological and Geophysical Studies",
     "year": 2004,
     "pubs": 2,
-    "cites": 467
+    "cites": 466
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261816,7 +261872,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2010,
     "pubs": 1,
-    "cites": 782
+    "cites": 780
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261858,14 +261914,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2018,
     "pubs": 1,
-    "cites": 97
+    "cites": 96
   },
   {
     "authorOpenAlexId": "A5103098706",
     "topic": "Geological and Geophysical Studies",
     "year": 2021,
     "pubs": 1,
-    "cites": 47
+    "cites": 48
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261907,7 +261963,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2021,
     "pubs": 1,
-    "cites": 47
+    "cites": 48
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -261942,14 +261998,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2003,
     "pubs": 1,
-    "cites": 165
+    "cites": 168
   },
   {
     "authorOpenAlexId": "A5103098706",
     "topic": "Geological Modeling and Analysis",
     "year": 2015,
     "pubs": 1,
-    "cites": 50
+    "cites": 51
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -262005,7 +262061,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2003,
     "pubs": 3,
-    "cites": 773
+    "cites": 772
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -262026,7 +262082,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2010,
     "pubs": 1,
-    "cites": 782
+    "cites": 780
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -262061,7 +262117,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2018,
     "pubs": 1,
-    "cites": 97
+    "cites": 96
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -262145,7 +262201,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2010,
     "pubs": 1,
-    "cites": 70
+    "cites": 71
   },
   {
     "authorOpenAlexId": "A5103098706",
@@ -262271,7 +262327,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5103178727",
@@ -262285,7 +262341,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5103178727",
@@ -262313,7 +262369,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5103178727",
@@ -262803,7 +262859,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Carbon Dioxide Capture Technologies",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5103467086",
@@ -262831,7 +262887,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5103467086",
@@ -262859,7 +262915,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Integrated Energy Systems Optimization",
     "year": 2009,
     "pubs": 1,
-    "cites": 45
+    "cites": 46
   },
   {
     "authorOpenAlexId": "A5103499964",
@@ -262873,7 +262929,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2014,
     "pubs": 2,
-    "cites": 163
+    "cites": 162
   },
   {
     "authorOpenAlexId": "A5103499964",
@@ -262894,7 +262950,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2006,
     "pubs": 1,
-    "cites": 96
+    "cites": 97
   },
   {
     "authorOpenAlexId": "A5103499964",
@@ -262915,7 +262971,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2014,
     "pubs": 2,
-    "cites": 103
+    "cites": 102
   },
   {
     "authorOpenAlexId": "A5103499964",
@@ -262943,7 +262999,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2006,
     "pubs": 1,
-    "cites": 96
+    "cites": 97
   },
   {
     "authorOpenAlexId": "A5103499964",
@@ -262964,7 +263020,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2014,
     "pubs": 2,
-    "cites": 163
+    "cites": 162
   },
   {
     "authorOpenAlexId": "A5103499964",
@@ -262978,7 +263034,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2006,
     "pubs": 1,
-    "cites": 96
+    "cites": 97
   },
   {
     "authorOpenAlexId": "A5103499964",
@@ -263566,7 +263622,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2023,
     "pubs": 1,
-    "cites": 65
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5103714859",
@@ -263587,14 +263643,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies Worldwide",
     "year": 2023,
     "pubs": 1,
-    "cites": 65
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5103714859",
     "topic": "Geological Studies and Exploration",
     "year": 2023,
     "pubs": 1,
-    "cites": 65
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5103715732",
@@ -264252,21 +264308,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Planetary Science and Exploration",
     "year": 2010,
     "pubs": 1,
-    "cites": 57
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5103811565",
     "topic": "Space Science and Extraterrestrial Life",
     "year": 2010,
     "pubs": 1,
-    "cites": 57
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5103811565",
     "topic": "Spectroscopy Techniques in Biomedical and Chemical Research",
     "year": 2010,
     "pubs": 1,
-    "cites": 57
+    "cites": 55
   },
   {
     "authorOpenAlexId": "A5103836125",
@@ -265344,21 +265400,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2014,
     "pubs": 1,
-    "cites": 14
+    "cites": 15
   },
   {
     "authorOpenAlexId": "A5105455704",
     "topic": "Geological Studies and Exploration",
     "year": 2014,
     "pubs": 1,
-    "cites": 14
+    "cites": 15
   },
   {
     "authorOpenAlexId": "A5105455704",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2014,
     "pubs": 1,
-    "cites": 14
+    "cites": 15
   },
   {
     "authorOpenAlexId": "A5105512556",
@@ -265533,21 +265589,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5105929057",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5105929057",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5106172473",
@@ -266170,7 +266226,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5107656345",
@@ -266226,7 +266282,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 5,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5107656345",
@@ -266275,7 +266331,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5107656345",
@@ -266975,21 +267031,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Energy Load and Power Forecasting",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5108134441",
     "topic": "Solar Radiation and Photovoltaics",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5108134441",
     "topic": "Wind Energy Research and Development",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5108136816",
@@ -267668,7 +267724,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 2004,
     "pubs": 1,
-    "cites": 43
+    "cites": 42
   },
   {
     "authorOpenAlexId": "A5108387603",
@@ -267710,7 +267766,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2004,
     "pubs": 1,
-    "cites": 43
+    "cites": 42
   },
   {
     "authorOpenAlexId": "A5108387603",
@@ -267738,7 +267794,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2004,
     "pubs": 1,
-    "cites": 43
+    "cites": 42
   },
   {
     "authorOpenAlexId": "A5108387603",
@@ -267969,21 +268025,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5108479961",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5108479961",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5108481153",
@@ -268088,7 +268144,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5108496764",
@@ -268102,7 +268158,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geology and Paleoclimatology Research",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5108496764",
@@ -268123,7 +268179,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2012,
     "pubs": 1,
-    "cites": 115
+    "cites": 114
   },
   {
     "authorOpenAlexId": "A5108496764",
@@ -268417,21 +268473,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Energy Load and Power Forecasting",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5108637705",
     "topic": "Solar Radiation and Photovoltaics",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5108637705",
     "topic": "Wind Energy Research and Development",
     "year": 2021,
     "pubs": 1,
-    "cites": 64
+    "cites": 63
   },
   {
     "authorOpenAlexId": "A5108676198",
@@ -268697,21 +268753,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 1993,
     "pubs": 1,
-    "cites": 151
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5108807912",
     "topic": "Paleontology and Evolutionary Biology",
     "year": 1993,
     "pubs": 1,
-    "cites": 151
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5108807912",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1993,
     "pubs": 1,
-    "cites": 151
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5108818740",
@@ -271847,7 +271903,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5110347666",
@@ -271903,7 +271959,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5110347666",
@@ -271938,7 +271994,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 2,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5110347666",
@@ -272729,14 +272785,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2000,
     "pubs": 1,
-    "cites": 26
+    "cites": 27
   },
   {
     "authorOpenAlexId": "A5110460569",
     "topic": "Geological Studies and Exploration",
     "year": 2000,
     "pubs": 2,
-    "cites": 52
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5110460569",
@@ -272757,14 +272813,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2000,
     "pubs": 2,
-    "cites": 52
+    "cites": 53
   },
   {
     "authorOpenAlexId": "A5110460569",
     "topic": "Paleontology and Evolutionary Biology",
     "year": 2000,
     "pubs": 1,
-    "cites": 26
+    "cites": 27
   },
   {
     "authorOpenAlexId": "A5110460569",
@@ -272792,7 +272848,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2000,
     "pubs": 3,
-    "cites": 78
+    "cites": 80
   },
   {
     "authorOpenAlexId": "A5110460569",
@@ -273541,21 +273597,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2000,
     "pubs": 1,
-    "cites": 69
+    "cites": 70
   },
   {
     "authorOpenAlexId": "A5110750459",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2000,
     "pubs": 1,
-    "cites": 69
+    "cites": 70
   },
   {
     "authorOpenAlexId": "A5110750459",
     "topic": "Karst Systems and Hydrogeology",
     "year": 2000,
     "pubs": 1,
-    "cites": 69
+    "cites": 70
   },
   {
     "authorOpenAlexId": "A5110750459",
@@ -274325,21 +274381,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5111324182",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5111324182",
     "topic": "Geological and Geochemical Analysis",
     "year": 2024,
     "pubs": 1,
-    "cites": 12
+    "cites": 13
   },
   {
     "authorOpenAlexId": "A5111371287",
@@ -275578,7 +275634,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5111738454",
@@ -275592,14 +275648,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological formations and processes",
     "year": 2012,
     "pubs": 2,
-    "cites": 222
+    "cites": 221
   },
   {
     "authorOpenAlexId": "A5111738454",
     "topic": "Geological formations and processes",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5111738454",
@@ -275634,7 +275690,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Groundwater flow and contamination studies",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5111738454",
@@ -275648,14 +275704,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2012,
     "pubs": 1,
-    "cites": 153
+    "cites": 152
   },
   {
     "authorOpenAlexId": "A5111738454",
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2014,
     "pubs": 1,
-    "cites": 30
+    "cites": 29
   },
   {
     "authorOpenAlexId": "A5111738454",
@@ -275816,7 +275872,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Studies and Exploration",
     "year": 2017,
     "pubs": 5,
-    "cites": 38
+    "cites": 36
   },
   {
     "authorOpenAlexId": "A5111753752",
@@ -275914,7 +275970,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Imaging and Inversion Techniques",
     "year": 2017,
     "pubs": 8,
-    "cites": 39
+    "cites": 37
   },
   {
     "authorOpenAlexId": "A5111753752",
@@ -275935,7 +275991,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Seismic Waves and Analysis",
     "year": 2017,
     "pubs": 3,
-    "cites": 34
+    "cites": 32
   },
   {
     "authorOpenAlexId": "A5111753752",
@@ -276145,21 +276201,21 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Economic and Environmental Valuation",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5111815203",
     "topic": "Focus Groups and Qualitative Methods",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5111815203",
     "topic": "Social Acceptance of Renewable Energy",
     "year": 2013,
     "pubs": 1,
-    "cites": 41
+    "cites": 40
   },
   {
     "authorOpenAlexId": "A5111829746",
@@ -277461,14 +277517,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Evolution and Paleontology Studies",
     "year": 1997,
     "pubs": 1,
-    "cites": 81
+    "cites": 80
   },
   {
     "authorOpenAlexId": "A5112292787",
     "topic": "Evolution and Paleontology Studies",
     "year": 1999,
     "pubs": 2,
-    "cites": 55
+    "cites": 54
   },
   {
     "authorOpenAlexId": "A5112292787",
@@ -277524,14 +277580,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Evolutionary Biology",
     "year": 1997,
     "pubs": 1,
-    "cites": 81
+    "cites": 80
   },
   {
     "authorOpenAlexId": "A5112292787",
     "topic": "Paleontology and Evolutionary Biology",
     "year": 1999,
     "pubs": 2,
-    "cites": 55
+    "cites": 54
   },
   {
     "authorOpenAlexId": "A5112292787",
@@ -277566,14 +277622,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1997,
     "pubs": 1,
-    "cites": 81
+    "cites": 80
   },
   {
     "authorOpenAlexId": "A5112292787",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 1999,
     "pubs": 2,
-    "cites": 55
+    "cites": 54
   },
   {
     "authorOpenAlexId": "A5112311847",
@@ -278637,7 +278693,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2011,
     "pubs": 1,
-    "cites": 40
+    "cites": 41
   },
   {
     "authorOpenAlexId": "A5112847090",
@@ -278686,7 +278742,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological Modeling and Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 40
+    "cites": 41
   },
   {
     "authorOpenAlexId": "A5112847090",
@@ -278707,7 +278763,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Remote-Sensing Image Classification",
     "year": 2011,
     "pubs": 1,
-    "cites": 40
+    "cites": 41
   },
   {
     "authorOpenAlexId": "A5112847090",
@@ -282403,14 +282459,14 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "CO2 Sequestration and Geologic Interactions",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5114625660",
     "topic": "Enhanced Oil Recovery Techniques",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5114625660",
@@ -282424,7 +282480,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Hydrocarbon exploration and reservoir analysis",
     "year": 2025,
     "pubs": 1,
-    "cites": 15
+    "cites": 16
   },
   {
     "authorOpenAlexId": "A5114625660",
@@ -285805,7 +285861,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Extraction and Separation Processes",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5133285745",
@@ -285833,7 +285889,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Global Energy Security and Policy",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5133285745",
@@ -285847,7 +285903,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Mining and Resource Management",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5133285745",
@@ -285910,7 +285966,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Extraction and Separation Processes",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5133314714",
@@ -285938,7 +285994,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Global Energy Security and Policy",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5133314714",
@@ -285952,7 +286008,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Mining and Resource Management",
     "year": 2023,
     "pubs": 1,
-    "cites": 22
+    "cites": 21
   },
   {
     "authorOpenAlexId": "A5133314714",
@@ -286225,7 +286281,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2017,
     "pubs": 4,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5134215776",
@@ -286281,7 +286337,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geochemical Analysis",
     "year": 2017,
     "pubs": 5,
-    "cites": 267
+    "cites": 266
   },
   {
     "authorOpenAlexId": "A5134215776",
@@ -286330,7 +286386,7 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geological and Geophysical Studies",
     "year": 2017,
     "pubs": 3,
-    "cites": 197
+    "cites": 196
   },
   {
     "authorOpenAlexId": "A5134215776",
@@ -286595,22 +286651,22 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "authorOpenAlexId": "A5134694763",
     "topic": "Geochemistry and Elemental Analysis",
     "year": 2026,
-    "pubs": 3,
-    "cites": 1
+    "pubs": 4,
+    "cites": 2
   },
   {
     "authorOpenAlexId": "A5134694763",
     "topic": "Geological and Geochemical Analysis",
     "year": 2026,
-    "pubs": 3,
-    "cites": 1
+    "pubs": 4,
+    "cites": 2
   },
   {
     "authorOpenAlexId": "A5134694763",
     "topic": "Paleontology and Stratigraphy of Fossils",
     "year": 2026,
-    "pubs": 1,
-    "cites": 0
+    "pubs": 2,
+    "cites": 1
   },
   {
     "authorOpenAlexId": "A5134694763",
@@ -288619,42 +288675,42 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5153139471",
     "topic": "Geochemistry and Geologic Mapping",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5153139471",
     "topic": "Geological Modeling and Analysis",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5153139471",
     "topic": "Geological Modeling and Analysis",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5153139471",
     "topic": "Remote-Sensing Image Classification",
     "year": 2011,
     "pubs": 1,
-    "cites": 130
+    "cites": 132
   },
   {
     "authorOpenAlexId": "A5153139471",
     "topic": "Remote-Sensing Image Classification",
     "year": 2013,
     "pubs": 1,
-    "cites": 100
+    "cites": 101
   },
   {
     "authorOpenAlexId": "A5153183330",
@@ -289747,5 +289803,26 @@ export const authorTopicYearStats: AuthorTopicYearStats[] = [
     "year": 2024,
     "pubs": 1,
     "cites": 1
+  },
+  {
+    "authorOpenAlexId": "A5167138155",
+    "topic": "Geological formations and processes",
+    "year": 2026,
+    "pubs": 1,
+    "cites": 0
+  },
+  {
+    "authorOpenAlexId": "A5167138155",
+    "topic": "Geological Studies and Exploration",
+    "year": 2026,
+    "pubs": 1,
+    "cites": 0
+  },
+  {
+    "authorOpenAlexId": "A5167138155",
+    "topic": "Paleontology and Stratigraphy of Fossils",
+    "year": 2026,
+    "pubs": 1,
+    "cites": 0
   }
 ];

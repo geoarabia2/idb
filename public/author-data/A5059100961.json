@@ -16,11 +16,11 @@
     ],
     "full_name": "Ayman Fazea Al-Lehyani",
     "works_count": 9,
-    "cited_by_count": 102,
+    "cited_by_count": 98,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 4,
-      "i10_index": 3
+      "i10_index": 2
     },
     "ids": {
       "openalex": "https://openalex.org/A5059100961",
@@ -48,6 +48,21 @@
           2013,
           2011,
           2009
+        ]
+      },
+      {
+        "institution": {
+          "id": "https://openalex.org/I138564716",
+          "ror": "https://ror.org/03d64na34",
+          "display_name": "Prince Mohammad bin Fahd University",
+          "country_code": "SA",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I138564716"
+          ]
+        },
+        "years": [
+          2025
         ]
       }
     ],
@@ -154,7 +169,7 @@
       {
         "id": "https://openalex.org/T10271",
         "display_name": "Seismic Imaging and Inversion Techniques",
-        "value": 0.0000241,
+        "value": 0.000024,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -171,7 +186,7 @@
       {
         "id": "https://openalex.org/T13018",
         "display_name": "Seismology and Earthquake Studies",
-        "value": 0.0000221,
+        "value": 0.000022,
         "subfield": {
           "id": "https://openalex.org/subfields/1702",
           "display_name": "Artificial Intelligence"
@@ -322,7 +337,7 @@
         "year": 2019,
         "works_count": 2,
         "oa_works_count": 0,
-        "cited_by_count": 29
+        "cited_by_count": 25
       },
       {
         "year": 2020,
@@ -377,7 +392,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5059100961",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5059100961",
-    "updated_date": "2026-12-01T10:48:37",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -632,13 +647,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5996,
+      "fwci": 0.5957,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 66,
+      "cited_by_count": 64,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70693969,
+        "value": 0.70475701,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1409,7 +1424,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 17
+          "cited_by_count": 15
         },
         {
           "year": 2018,
@@ -1432,7 +1447,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -1545,6 +1560,16 @@
               "lineage": [
                 "https://openalex.org/I134085113"
               ]
+            },
+            {
+              "id": "https://openalex.org/I138564716",
+              "display_name": "Prince Mohammad bin Fahd University",
+              "ror": "https://ror.org/03d64na34",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I138564716"
+              ]
             }
           ],
           "countries": [
@@ -1568,7 +1593,8 @@
             {
               "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia. allehyani@kfupm.edu.sa",
               "institution_ids": [
-                "https://openalex.org/I134085113"
+                "https://openalex.org/I134085113",
+                "https://openalex.org/I138564716"
               ]
             }
           ]
@@ -1769,12 +1795,13 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5059100961"
       ],
       "corresponding_institution_ids": [
-        "https://openalex.org/I134085113"
+        "https://openalex.org/I134085113",
+        "https://openalex.org/I138564716"
       ],
       "apc_list": {
         "value": 2690,
@@ -1786,13 +1813,13 @@
         "currency": "USD",
         "value_usd": 2690
       },
-      "fwci": 3.0958,
+      "fwci": 3.0903,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90548832,
+        "value": 0.90464135,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2910,7 +2937,7 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2025-05-08T00:00:00"
     },
     {
@@ -4033,12 +4060,12 @@
       "fwci": null,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 11,
+      "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": null,
       "cited_by_percentile_year": {
-        "min": 81,
-        "max": 82
+        "min": 80,
+        "max": 81
       },
       "biblio": {
         "volume": null,
@@ -4844,10 +4871,10 @@
       "counts_by_year": [
         {
           "year": 2019,
-          "cited_by_count": 11
+          "cited_by_count": 9
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5405,10 +5432,14 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4322614974",
+          "host_organization_name": "Society of Petroleum Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4322614974"
+          ],
+          "host_organization_lineage_names": [
+            "Society of Petroleum Engineers"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -5888,10 +5919,14 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4322614974",
+            "host_organization_name": "Society of Petroleum Engineers",
+            "host_organization_lineage": [
+              "https://openalex.org/P4322614974"
+            ],
+            "host_organization_lineage_names": [
+              "Society of Petroleum Engineers"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -6664,7 +6699,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2019-03-22T00:00:00"
     },
     {

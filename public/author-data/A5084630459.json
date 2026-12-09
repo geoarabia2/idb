@@ -21,10 +21,10 @@
     ],
     "full_name": "Énay, Raymond",
     "works_count": 117,
-    "cited_by_count": 1928,
+    "cited_by_count": 1922,
     "summary_stats": {
       "2yr_mean_citedness": 0,
-      "h_index": 25,
+      "h_index": 24,
       "i10_index": 56
     },
     "ids": {
@@ -137,23 +137,6 @@
       },
       {
         "institution": {
-          "id": "https://openalex.org/I4210147046",
-          "ror": "https://ror.org/0453rk787",
-          "display_name": "Laboratoire de Sciences de la Terre",
-          "country_code": "FR",
-          "type": "education",
-          "lineage": [
-            "https://openalex.org/I113428412",
-            "https://openalex.org/I203339264",
-            "https://openalex.org/I4210147046"
-          ]
-        },
-        "years": [
-          1989
-        ]
-      },
-      {
-        "institution": {
           "id": "https://openalex.org/I4210155927",
           "ror": "https://ror.org/04t89f389",
           "display_name": "Laboratoire de Géologie de Lyon : Terre, Planètes et Environnement",
@@ -175,6 +158,25 @@
           2017,
           2014,
           2011
+        ]
+      },
+      {
+        "institution": {
+          "id": "https://openalex.org/I4405259976",
+          "ror": "https://ror.org/030bahv93",
+          "display_name": "Université Jean Monnet",
+          "country_code": "FR",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I203339264",
+            "https://openalex.org/I4405259976"
+          ]
+        },
+        "years": [
+          2020,
+          2019,
+          2018,
+          2014
         ]
       },
       {
@@ -302,7 +304,7 @@
       {
         "id": "https://openalex.org/T10955",
         "display_name": "Paleontology and Evolutionary Biology",
-        "value": 0.0001913,
+        "value": 0.0001912,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -319,7 +321,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0001498,
+        "value": 0.0001497,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -353,7 +355,7 @@
       {
         "id": "https://openalex.org/T13205",
         "display_name": "Geological and Geophysical Studies Worldwide",
-        "value": 0.0000717,
+        "value": 0.0000712,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -559,7 +561,7 @@
       {
         "year": 1993,
         "works_count": 1,
-        "oa_works_count": 0,
+        "oa_works_count": 1,
         "cited_by_count": 0
       },
       {
@@ -680,7 +682,7 @@
         "year": 2013,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 49
+        "cited_by_count": 50
       },
       {
         "year": 2014,
@@ -692,7 +694,7 @@
         "year": 2015,
         "works_count": 2,
         "oa_works_count": 0,
-        "cited_by_count": 77
+        "cited_by_count": 76
       },
       {
         "year": 2016,
@@ -734,7 +736,7 @@
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 98
+        "cited_by_count": 92
       },
       {
         "year": 2023,
@@ -778,7 +780,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5084630459",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5084630459",
-    "updated_date": "2026-12-07T09:39:41",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -2749,13 +2751,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.8502,
+      "fwci": 1.8384,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 70,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7951988,
+        "value": 0.7924812,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2934,8 +2936,8 @@
           "landing_page_url": "https://www.persee.fr/doc/mhnly_0373-6636_1966_num_8_1_993",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
             "issn_l": null,
             "issn": null,
             "is_oa": false,
@@ -2943,9 +2945,11 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
             "host_organization_lineage_names": [],
             "type": "repository"
           },
@@ -2965,8 +2969,8 @@
         "landing_page_url": "https://www.persee.fr/doc/mhnly_0373-6636_1966_num_8_1_993",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
           "issn_l": null,
           "issn": null,
           "is_oa": false,
@@ -2974,9 +2978,11 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
           "host_organization_lineage_names": [],
           "type": "repository"
         },
@@ -3151,7 +3157,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2019-03-11T00:00:00"
     },
     {
@@ -3264,13 +3270,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 1.4075,
+      "fwci": 1.4057,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 67,
+      "cited_by_count": 66,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7607717,
+        "value": 0.7598197,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3699,7 +3705,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 2
+          "cited_by_count": 1
         },
         {
           "year": 2020,
@@ -3726,7 +3732,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -3914,13 +3920,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 3.3575,
+      "fwci": 3.3586,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 81,
+      "cited_by_count": 80,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91645059,
+        "value": 0.91630716,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -4375,7 +4381,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 3
+          "cited_by_count": 2
         },
         {
           "year": 2021,
@@ -4414,7 +4420,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4509,8 +4515,22 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I100532134",
+              "display_name": "Lyon 1 Université",
+              "ror": "https://ror.org/029brtt94",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I100532134",
+                "https://openalex.org/I203339264"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "R. Enay",
@@ -4521,7 +4541,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Univ. C. Bernard, dep. sci. terre, Lyon, France",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I100532134"
+              ]
             }
           ]
         },
@@ -4546,8 +4568,8 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
@@ -4556,13 +4578,13 @@
         "value_usd": 539
       },
       "apc_paid": null,
-      "fwci": 2.1346,
+      "fwci": 2.1304,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 56,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85226782,
+        "value": 0.85201212,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4836,7 +4858,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5120,13 +5142,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5427,
+      "fwci": 1.519,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 56,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.76539235,
+        "value": 0.76221498,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -7722,6 +7744,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405259976",
+              "display_name": "Université Jean Monnet",
+              "ror": "https://ror.org/030bahv93",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I203339264",
+                "https://openalex.org/I4405259976"
+              ]
+            },
+            {
               "id": "https://openalex.org/I86767153",
               "display_name": "Université Jean Monnet",
               "ror": "https://ror.org/04yznqr36",
@@ -7752,6 +7785,7 @@
                 "https://openalex.org/I113428412",
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210155927",
+                "https://openalex.org/I4405259976",
                 "https://openalex.org/I86767153"
               ]
             }
@@ -7900,7 +7934,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 9,
+      "institutions_distinct_count": 10,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
@@ -7909,13 +7943,13 @@
         "value_usd": 539
       },
       "apc_paid": null,
-      "fwci": 3.8536,
+      "fwci": 3.8264,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 50,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92004023,
+        "value": 0.91924051,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -9105,7 +9139,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2017-04-07T00:00:00"
     },
     {
@@ -10901,13 +10935,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8276,
+      "fwci": 0.8247,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 42,
+      "cited_by_count": 41,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66738033,
+        "value": 0.66590109,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11139,8 +11173,8 @@
           "landing_page_url": "https://www.persee.fr/doc/geoly_0750-6635_2009_mon_166_1",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
             "issn_l": null,
             "issn": null,
             "is_oa": false,
@@ -11148,9 +11182,11 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
             "host_organization_lineage_names": [],
             "type": "repository"
           },
@@ -11169,8 +11205,8 @@
           "landing_page_url": "https://www.persee.fr/issue/geoly_0750-6635_2009_mon_166_1",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
             "issn_l": null,
             "issn": null,
             "is_oa": false,
@@ -11178,9 +11214,11 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
             "host_organization_lineage_names": [],
             "type": "repository"
           },
@@ -11230,8 +11268,8 @@
         "landing_page_url": "https://www.persee.fr/doc/geoly_0750-6635_2009_mon_166_1",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
           "issn_l": null,
           "issn": null,
           "is_oa": false,
@@ -11239,9 +11277,11 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
           "host_organization_lineage_names": [],
           "type": "repository"
         },
@@ -13766,7 +13806,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 3
+          "cited_by_count": 2
         },
         {
           "year": 2021,
@@ -13809,7 +13849,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2021-07-05T00:00:00"
     },
     {
@@ -14416,16 +14456,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I3124059619",
-              "display_name": "China University of Geosciences",
-              "ror": "https://ror.org/04gcegc37",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3124059619"
-              ]
-            },
-            {
               "id": "https://openalex.org/I3125743391",
               "display_name": "China University of Geosciences (Beijing)",
               "ror": "https://ror.org/04q6c7p66",
@@ -14445,21 +14475,10 @@
                 "https://openalex.org/I19820366",
                 "https://openalex.org/I4210103797"
               ]
-            },
-            {
-              "id": "https://openalex.org/I84653119",
-              "display_name": "Academia Sinica",
-              "ror": "https://ror.org/05bxb3784",
-              "country_code": "TW",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I84653119"
-              ]
             }
           ],
           "countries": [
-            "CN",
-            "TW"
+            "CN"
           ],
           "is_corresponding": false,
           "contributor_roles": [],
@@ -14473,15 +14492,13 @@
             {
               "raw_affiliation_string": "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, PR China",
               "institution_ids": [
-                "https://openalex.org/I3124059619",
                 "https://openalex.org/I3125743391"
               ]
             },
             {
               "raw_affiliation_string": "Nanjing Institute of Geology and Paleontology, Academia Sinica, 38 Beijing Donglu, Nanjing 210008, PR China",
               "institution_ids": [
-                "https://openalex.org/I4210103797",
-                "https://openalex.org/I84653119"
+                "https://openalex.org/I4210103797"
               ]
             }
           ]
@@ -14541,8 +14558,8 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 3,
-      "institutions_distinct_count": 6,
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 4,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
@@ -14551,13 +14568,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 0.2089,
+      "fwci": 0.2098,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 43,
+      "cited_by_count": 42,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.40132304,
+        "value": 0.40207094,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14839,7 +14856,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 4
+          "cited_by_count": 3
         },
         {
           "year": 2021,
@@ -14878,7 +14895,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -16340,13 +16357,13 @@
         "currency": "USD",
         "value_usd": 3300
       },
-      "fwci": 1.6691,
+      "fwci": 1.6862,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 28,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80681322,
+        "value": 0.81009335,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -17335,16 +17352,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I3124059619",
-              "display_name": "China University of Geosciences",
-              "ror": "https://ror.org/04gcegc37",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3124059619"
-              ]
-            },
-            {
               "id": "https://openalex.org/I3125743391",
               "display_name": "China University of Geosciences (Beijing)",
               "ror": "https://ror.org/04q6c7p66",
@@ -17369,7 +17376,6 @@
             {
               "raw_affiliation_string": "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, China; e-mail: yjr@cugb.edu.cn",
               "institution_ids": [
-                "https://openalex.org/I3124059619",
                 "https://openalex.org/I3125743391"
               ]
             }
@@ -17524,7 +17530,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 4,
-      "institutions_distinct_count": 6,
+      "institutions_distinct_count": 5,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
@@ -17533,13 +17539,13 @@
         "value_usd": 5000
       },
       "apc_paid": null,
-      "fwci": 1.5037,
+      "fwci": 1.5077,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79660701,
+        "value": 0.79679344,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18484,7 +18490,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -18623,7 +18629,7 @@
       "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75723589,
+        "value": 0.75697211,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18816,8 +18822,8 @@
           "landing_page_url": "https://www.persee.fr/doc/geoly_0750-6635_1989_mon_107_1",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
             "issn_l": null,
             "issn": null,
             "is_oa": false,
@@ -18825,9 +18831,11 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
             "host_organization_lineage_names": [],
             "type": "repository"
           },
@@ -18846,8 +18854,8 @@
           "landing_page_url": "https://www.persee.fr/issue/geoly_0750-6635_1989_mon_107_1",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
             "issn_l": null,
             "issn": null,
             "is_oa": false,
@@ -18855,9 +18863,11 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
             "host_organization_lineage_names": [],
             "type": "repository"
           },
@@ -18907,8 +18917,8 @@
         "landing_page_url": "https://www.persee.fr/doc/geoly_0750-6635_1989_mon_107_1",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
           "issn_l": null,
           "issn": null,
           "is_oa": false,
@@ -18916,9 +18926,11 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
           "host_organization_lineage_names": [],
           "type": "repository"
         },
@@ -18948,7 +18960,6 @@
         "https://openalex.org/W7209417743",
         "https://openalex.org/W2922187935",
         "https://openalex.org/W4288623548",
-        "https://openalex.org/W2343546357",
         "https://openalex.org/W7206436150",
         "https://openalex.org/W6989657785",
         "https://openalex.org/W3013388124"
@@ -20236,7 +20247,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2020-12-07T00:00:00"
     },
     {
@@ -20803,13 +20814,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5209,
+      "fwci": 1.5457,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 25,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78417997,
+        "value": 0.7871937,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -22049,7 +22060,7 @@
       "fwci": 0,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 38,
+      "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0,
@@ -22466,7 +22477,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 3
+          "cited_by_count": 2
         },
         {
           "year": 2021,
@@ -22501,7 +22512,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -23707,21 +23718,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            }
-          ],
-          "countries": [
-            "TN"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "M. Hédi Ben Ismail",
@@ -23732,16 +23730,14 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Faculté des Sciences de TunisDépartement de Géologie 1060 Tunis, Tunisie",
-              "institution_ids": [
-                "https://openalex.org/I108714496"
-              ]
+              "institution_ids": []
             }
           ]
         }
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 3,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5040276116"
       ],
@@ -23754,13 +23750,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 0.6178,
+      "fwci": 0.6192,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 33,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59924433,
+        "value": 0.59874214,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -24096,7 +24092,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -24241,21 +24237,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I90183372",
-              "display_name": "Université de Lorraine",
-              "ror": "https://ror.org/04vfs2w97",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I90183372"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "C. Mangold",
@@ -24266,9 +24249,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Université de Nancy I, Laboratoire de Géologie des Ensembles sédimentaires, B.P. 239, 54506 Vandoeuvre-Lès-Nancy France",
-              "institution_ids": [
-                "https://openalex.org/I90183372"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -24357,7 +24338,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 3,
-      "institutions_distinct_count": 5,
+      "institutions_distinct_count": 4,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
@@ -24366,13 +24347,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 0.8749,
+      "fwci": 0.871,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68107894,
+        "value": 0.6781746,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -24682,7 +24663,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -27154,6 +27135,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405259976",
+              "display_name": "Université Jean Monnet",
+              "ror": "https://ror.org/030bahv93",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I203339264",
+                "https://openalex.org/I4405259976"
+              ]
+            },
+            {
               "id": "https://openalex.org/I86767153",
               "display_name": "Université Jean Monnet",
               "ror": "https://ror.org/04yznqr36",
@@ -27184,6 +27176,7 @@
                 "https://openalex.org/I113428412",
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210155927",
+                "https://openalex.org/I4405259976",
                 "https://openalex.org/I86767153"
               ]
             }
@@ -27488,18 +27481,18 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 14,
+      "institutions_distinct_count": 15,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8069,
+      "fwci": 0.8048,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 18,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64437242,
+        "value": 0.64277251,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -28426,7 +28419,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -28528,6 +28521,16 @@
               "lineage": [
                 "https://openalex.org/I4210160189"
               ]
+            },
+            {
+              "id": "https://openalex.org/I4210167107",
+              "display_name": "European Genomic Institute for Diabetes",
+              "ror": "https://ror.org/05n2c8735",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210167107"
+              ]
             }
           ],
           "countries": [
@@ -28550,7 +28553,9 @@
             },
             {
               "raw_affiliation_string": "Géoressources et environnement (Institut EGID 3 1, allée Daguin F-33607 Pessac cedex - France)",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4210167107"
+              ]
             }
           ]
         },
@@ -28576,6 +28581,16 @@
               "lineage": [
                 "https://openalex.org/I4210160189"
               ]
+            },
+            {
+              "id": "https://openalex.org/I4210167107",
+              "display_name": "European Genomic Institute for Diabetes",
+              "ror": "https://ror.org/05n2c8735",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210167107"
+              ]
             }
           ],
           "countries": [
@@ -28598,7 +28613,9 @@
             },
             {
               "raw_affiliation_string": "Géoressources et environnement (Institut EGID 3 1, allée Daguin F-33607 Pessac cedex - France)",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4210167107"
+              ]
             }
           ]
         },
@@ -28637,6 +28654,16 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4210118524",
+              "display_name": "Université Bourgogne Franche-Comté",
+              "ror": "https://ror.org/02dn7x778",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210118524"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4210158426",
               "display_name": "Biogéosciences",
               "ror": "https://ror.org/04mzqjs78",
@@ -28668,7 +28695,7 @@
               "raw_affiliation_string": "UMR CNRS 6282 Biogéosciences, Université de Bourgogne Franche-Comté, 6, Bd Gabriel, 21000 Dijon, France",
               "institution_ids": [
                 "https://openalex.org/I1294671590",
-                "https://openalex.org/I177064439",
+                "https://openalex.org/I4210118524",
                 "https://openalex.org/I4210158426"
               ]
             },
@@ -28714,6 +28741,16 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4210118524",
+              "display_name": "Université Bourgogne Franche-Comté",
+              "ror": "https://ror.org/02dn7x778",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210118524"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4210158426",
               "display_name": "Biogéosciences",
               "ror": "https://ror.org/04mzqjs78",
@@ -28745,7 +28782,7 @@
               "raw_affiliation_string": "UMR CNRS 6282 Biogéosciences, Université de Bourgogne Franche-Comté, 6, Bd Gabriel, 21000 Dijon, France",
               "institution_ids": [
                 "https://openalex.org/I1294671590",
-                "https://openalex.org/I177064439",
+                "https://openalex.org/I4210118524",
                 "https://openalex.org/I4210158426"
               ]
             },
@@ -28803,17 +28840,6 @@
                 "https://openalex.org/I4210097099",
                 "https://openalex.org/I4210148025"
               ]
-            },
-            {
-              "id": "https://openalex.org/I4210148025",
-              "display_name": "Institut National des Sciences de l'Univers",
-              "ror": "https://ror.org/04kdfz702",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I4210148025"
-              ]
             }
           ],
           "countries": [
@@ -28834,8 +28860,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I39804081",
-                "https://openalex.org/I4210097099",
-                "https://openalex.org/I4210148025"
+                "https://openalex.org/I4210097099"
               ]
             },
             {
@@ -28897,17 +28922,6 @@
                 "https://openalex.org/I4210097099",
                 "https://openalex.org/I4210148025"
               ]
-            },
-            {
-              "id": "https://openalex.org/I4210148025",
-              "display_name": "Institut National des Sciences de l'Univers",
-              "ror": "https://ror.org/04kdfz702",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I4210148025"
-              ]
             }
           ],
           "countries": [
@@ -28929,8 +28943,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I39804081",
-                "https://openalex.org/I4210097099",
-                "https://openalex.org/I4210148025"
+                "https://openalex.org/I4210097099"
               ]
             },
             {
@@ -28988,6 +29001,16 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4210118524",
+              "display_name": "Université Bourgogne Franche-Comté",
+              "ror": "https://ror.org/02dn7x778",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210118524"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4210158426",
               "display_name": "Biogéosciences",
               "ror": "https://ror.org/04mzqjs78",
@@ -29019,7 +29042,7 @@
               "raw_affiliation_string": "UMR CNRS 6282 Biogéosciences, Université de Bourgogne Franche-Comté, 6, Bd Gabriel, 21000 Dijon, France",
               "institution_ids": [
                 "https://openalex.org/I1294671590",
-                "https://openalex.org/I177064439",
+                "https://openalex.org/I4210118524",
                 "https://openalex.org/I4210158426"
               ]
             },
@@ -29077,17 +29100,6 @@
                 "https://openalex.org/I4210097099",
                 "https://openalex.org/I4210148025"
               ]
-            },
-            {
-              "id": "https://openalex.org/I4210148025",
-              "display_name": "Institut National des Sciences de l'Univers",
-              "ror": "https://ror.org/04kdfz702",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I4210148025"
-              ]
             }
           ],
           "countries": [
@@ -29108,8 +29120,7 @@
               "institution_ids": [
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I39804081",
-                "https://openalex.org/I4210097099",
-                "https://openalex.org/I4210148025"
+                "https://openalex.org/I4210097099"
               ]
             },
             {
@@ -29185,6 +29196,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405259976",
+              "display_name": "Université Jean Monnet",
+              "ror": "https://ror.org/030bahv93",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I203339264",
+                "https://openalex.org/I4405259976"
+              ]
+            },
+            {
               "id": "https://openalex.org/I86767153",
               "display_name": "Université Jean Monnet",
               "ror": "https://ror.org/04yznqr36",
@@ -29224,6 +29246,7 @@
                 "https://openalex.org/I113428412",
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210155927",
+                "https://openalex.org/I4405259976",
                 "https://openalex.org/I86767153"
               ]
             }
@@ -29290,6 +29313,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405259976",
+              "display_name": "Université Jean Monnet",
+              "ror": "https://ror.org/030bahv93",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I203339264",
+                "https://openalex.org/I4405259976"
+              ]
+            },
+            {
               "id": "https://openalex.org/I86767153",
               "display_name": "Université Jean Monnet",
               "ror": "https://ror.org/04yznqr36",
@@ -29329,6 +29363,7 @@
                 "https://openalex.org/I113428412",
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210155927",
+                "https://openalex.org/I4405259976",
                 "https://openalex.org/I86767153"
               ]
             }
@@ -29424,6 +29459,16 @@
               "lineage": [
                 "https://openalex.org/I4210160189"
               ]
+            },
+            {
+              "id": "https://openalex.org/I4210167107",
+              "display_name": "European Genomic Institute for Diabetes",
+              "ror": "https://ror.org/05n2c8735",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210167107"
+              ]
             }
           ],
           "countries": [
@@ -29446,7 +29491,9 @@
             },
             {
               "raw_affiliation_string": "Géoressources et environnement (Institut EGID 3 1, allée Daguin F-33607 Pessac cedex - France)",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4210167107"
+              ]
             }
           ]
         },
@@ -29495,6 +29542,16 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4210118524",
+              "display_name": "Université Bourgogne Franche-Comté",
+              "ror": "https://ror.org/02dn7x778",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210118524"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4210158426",
               "display_name": "Biogéosciences",
               "ror": "https://ror.org/04mzqjs78",
@@ -29535,7 +29592,7 @@
               "raw_affiliation_string": "UMR CNRS 6282 Biogéosciences, Université de Bourgogne Franche-Comté, 6, Bd Gabriel, 21000 Dijon, France",
               "institution_ids": [
                 "https://openalex.org/I1294671590",
-                "https://openalex.org/I177064439",
+                "https://openalex.org/I4210118524",
                 "https://openalex.org/I4210158426"
               ]
             },
@@ -29555,12 +29612,13 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 13,
+      "institutions_distinct_count": 15,
       "corresponding_author_ids": [
         "https://openalex.org/A5014127453"
       ],
       "corresponding_institution_ids": [
-        "https://openalex.org/I4210160189"
+        "https://openalex.org/I4210160189",
+        "https://openalex.org/I4210167107"
       ],
       "apc_list": {
         "value": 3150,
@@ -29568,13 +29626,13 @@
         "value_usd": 3150
       },
       "apc_paid": null,
-      "fwci": 1.2157,
+      "fwci": 1.2352,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 18,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73367594,
+        "value": 0.73697007,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30256,7 +30314,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2020-01-23T00:00:00"
     },
     {
@@ -30391,13 +30449,13 @@
         "value_usd": 539
       },
       "apc_paid": null,
-      "fwci": 0.993,
+      "fwci": 0.9808,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64861683,
+        "value": 0.64485425,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30685,8 +30743,8 @@
         "landing_page_url": "https://www.persee.fr/doc/geoly_0076-1672_1966_num_16_1_1234",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
           "issn_l": null,
           "issn": null,
           "is_oa": false,
@@ -30694,9 +30752,11 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
           "host_organization_lineage_names": [],
           "type": "repository"
         },
@@ -30898,8 +30958,8 @@
           "landing_page_url": "https://www.persee.fr/doc/geoly_0076-1672_1966_num_16_1_1234",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
             "issn_l": null,
             "issn": null,
             "is_oa": false,
@@ -30907,9 +30967,11 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
             "host_organization_lineage_names": [],
             "type": "repository"
           },
@@ -30959,8 +31021,8 @@
         "landing_page_url": "https://www.persee.fr/doc/geoly_0076-1672_1966_num_16_1_1234",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
           "issn_l": null,
           "issn": null,
           "is_oa": false,
@@ -30968,9 +31030,11 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
           "host_organization_lineage_names": [],
           "type": "repository"
         },
@@ -31096,7 +31160,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3185457005",
       "counts_by_year": [],
-      "updated_date": "2026-11-17T12:49:18.490984",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2021-08-02T00:00:00"
     },
     {
@@ -32562,8 +32626,8 @@
         "landing_page_url": "https://www.persee.fr/doc/geoly_0371-912x_1962_num_8_1_1624",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
           "issn_l": null,
           "issn": null,
           "is_oa": false,
@@ -32571,9 +32635,11 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
           "host_organization_lineage_names": [],
           "type": "repository"
         },
@@ -32830,8 +32896,8 @@
           "landing_page_url": "https://www.persee.fr/doc/geoly_0371-912x_1962_num_8_1_1624",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
             "issn_l": null,
             "issn": null,
             "is_oa": false,
@@ -32839,9 +32905,11 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
             "host_organization_lineage_names": [],
             "type": "repository"
           },
@@ -32891,8 +32959,8 @@
         "landing_page_url": "https://www.persee.fr/doc/geoly_0371-912x_1962_num_8_1_1624",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
           "issn_l": null,
           "issn": null,
           "is_oa": false,
@@ -32900,9 +32968,11 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
           "host_organization_lineage_names": [],
           "type": "repository"
         },
@@ -33115,7 +33185,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2020-02-24T00:00:00"
     },
     {
@@ -34679,21 +34749,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            }
-          ],
-          "countries": [
-            "TN"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Khaled El Asmi",
@@ -34704,9 +34761,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Département de géologie, faculté des sciences, université Tunis-2, Campus universitaire, 1060 Tunis, Tunisie",
-              "institution_ids": [
-                "https://openalex.org/I108714496"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -34874,7 +34929,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 5,
+      "institutions_distinct_count": 4,
       "corresponding_author_ids": [
         "https://openalex.org/A5084630459"
       ],
@@ -34884,13 +34939,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5299,
+      "fwci": 0.5308,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 21,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.5911965,
+        "value": 0.59025579,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -35599,7 +35654,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -35784,16 +35839,6 @@
               ]
             },
             {
-              "id": "https://openalex.org/I19894307",
-              "display_name": "Université de Montpellier",
-              "ror": "https://ror.org/051escj72",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I19894307"
-              ]
-            },
-            {
               "id": "https://openalex.org/I4210105943",
               "display_name": "Institut des Sciences de l'Evolution de Montpellier",
               "ror": "https://ror.org/01cah1n37",
@@ -35840,7 +35885,6 @@
               "raw_affiliation_string": "Laboratoire de paléontologie, institut des sciences de l'évolution (CNRS–UMR 5554), université Montpellier-2, place Eugène-Bataillon, 34095 Montpellier cedex 05, France",
               "institution_ids": [
                 "https://openalex.org/I1294671590",
-                "https://openalex.org/I19894307",
                 "https://openalex.org/I4210105943",
                 "https://openalex.org/I4387154756"
               ]
@@ -35989,18 +36033,18 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 5,
+      "institutions_distinct_count": 4,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3976,
+      "fwci": 0.3983,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.50597072,
+        "value": 0.50520632,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -36587,7 +36631,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -36664,13 +36708,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0635,
+      "fwci": 1.0566,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6440678,
+        "value": 0.64253798,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -36906,11 +36950,11 @@
           "cited_by_count": 1
         },
         {
-          "year": 2015,
+          "year": 2013,
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-16T12:05:36.265796",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2017-02-03T00:00:00"
     },
     {
@@ -37000,16 +37044,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I3124059619",
-              "display_name": "China University of Geosciences",
-              "ror": "https://ror.org/04gcegc37",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3124059619"
-              ]
-            },
-            {
               "id": "https://openalex.org/I3125743391",
               "display_name": "China University of Geosciences (Beijing)",
               "ror": "https://ror.org/04q6c7p66",
@@ -37034,7 +37068,6 @@
             {
               "raw_affiliation_string": "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, China",
               "institution_ids": [
-                "https://openalex.org/I3124059619",
                 "https://openalex.org/I3125743391"
               ]
             }
@@ -37094,16 +37127,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I3124059619",
-              "display_name": "China University of Geosciences",
-              "ror": "https://ror.org/04gcegc37",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3124059619"
-              ]
-            },
-            {
               "id": "https://openalex.org/I3125743391",
               "display_name": "China University of Geosciences (Beijing)",
               "ror": "https://ror.org/04q6c7p66",
@@ -37128,7 +37151,6 @@
             {
               "raw_affiliation_string": "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, China",
               "institution_ids": [
-                "https://openalex.org/I3124059619",
                 "https://openalex.org/I3125743391"
               ]
             }
@@ -37137,25 +37159,24 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 3,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5084630459",
         "https://openalex.org/A5108387603"
       ],
       "corresponding_institution_ids": [
         "https://openalex.org/I100532134",
-        "https://openalex.org/I3124059619",
         "https://openalex.org/I3125743391"
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8695,
+      "fwci": 0.8693,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6849277,
+        "value": 0.68548387,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -37545,7 +37566,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -38319,13 +38340,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3292,
+      "fwci": 1.3101,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 17,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74620999,
+        "value": 0.74258837,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -39992,13 +40013,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3431,
+      "fwci": 0.3423,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.47658448,
+        "value": 0.47457627,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -40241,8 +40262,8 @@
           "landing_page_url": "https://www.persee.fr/doc/geoly_0750-6635_2010_mon_168_1",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
             "issn_l": null,
             "issn": null,
             "is_oa": false,
@@ -40250,9 +40271,11 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
             "host_organization_lineage_names": [],
             "type": "repository"
           },
@@ -40302,8 +40325,8 @@
         "landing_page_url": "https://www.persee.fr/doc/geoly_0750-6635_2010_mon_168_1",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
           "issn_l": null,
           "issn": null,
           "is_oa": false,
@@ -40311,9 +40334,11 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
           "host_organization_lineage_names": [],
           "type": "repository"
         },
@@ -41190,7 +41215,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2021-01-18T00:00:00"
     },
     {
@@ -41375,21 +41400,8 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I179097149",
-              "display_name": "University of Carthage",
-              "ror": "https://ror.org/057x6za15",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I179097149"
-              ]
-            }
-          ],
-          "countries": [
-            "TN"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mabrouk Boughdiri",
@@ -41400,9 +41412,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Département de géologie, faculté des sciences de Bizerte, 7021 Jerzouna, Tunisie",
-              "institution_ids": [
-                "https://openalex.org/I179097149"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -41494,7 +41504,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 5,
+      "institutions_distinct_count": 4,
       "corresponding_author_ids": [
         "https://openalex.org/A5084630459"
       ],
@@ -41503,13 +41513,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8695,
+      "fwci": 0.8693,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6849277,
+        "value": 0.68548387,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -41830,8 +41840,588 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W3016411124",
+      "doi": "https://doi.org/10.3406/geoly.1966.1178",
+      "title": "L'Hauterivien inférieur et ses Ammonites près de Hauteville (Ain)",
+      "display_name": "L'Hauterivien inférieur et ses Ammonites près de Hauteville (Ain)",
+      "alternate_titles": [],
+      "publication_year": 1966,
+      "publication_date": "1966-01-01",
+      "publication_date_precision": "year",
+      "ids": {
+        "openalex": "https://openalex.org/W3016411124",
+        "doi": "https://doi.org/10.3406/geoly.1966.1178",
+        "mag": "3016411124"
+      },
+      "language": "fr",
+      "primary_location": {
+        "id": "doi:10.3406/geoly.1966.1178",
+        "doi": "https://doi.org/10.3406/geoly.1966.1178",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.3406/geoly.1966.1178",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S7407122261",
+          "display_name": "Travaux du Laboratoire de Géologie de la Faculté des Sciences de Lyon Ancienne série",
+          "issn_l": "0371-912X",
+          "issn": [
+            "0371-912X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Travaux du Laboratoire de Géologie de la Faculté des Sciences de Lyon Ancienne série",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W3016411124"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://www.persee.fr/doc/geoly_0371-912x_1966_num_13_1_1178",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5106317363",
+            "display_name": "Robert Busnardo",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Robert Busnardo",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5084630459",
+            "display_name": "Raymond Énay",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Raymond Énay",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5021420424",
+            "display_name": "B. Pitre",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "B. Pitre",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 8,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 81,
+        "max": 83
+      },
+      "biblio": {
+        "volume": "13",
+        "issue": "1",
+        "first_page": "229",
+        "last_page": "241"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "score": 0.9833999872207642,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.9833999872207642,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10955",
+          "display_name": "Paleontology and Evolutionary Biology",
+          "score": 0.013100000098347664,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11354",
+          "display_name": "Evolution and Paleontology Studies",
+          "score": 0.00139999995008111,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/ammonites",
+          "display_name": "ammonites",
+          "score": 0.9620000123977661
+        },
+        {
+          "id": "https://openalex.org/keywords/neocomitidae",
+          "display_name": "Neocomitidae",
+          "score": 0.9620000123977661
+        },
+        {
+          "id": "https://openalex.org/keywords/new-genus",
+          "display_name": "new genus",
+          "score": 0.7400000095367432
+        },
+        {
+          "id": "https://openalex.org/keywords/new-species",
+          "display_name": "new species",
+          "score": 0.9900000095367432
+        },
+        {
+          "id": "https://openalex.org/keywords/aptian",
+          "display_name": "Aptian",
+          "score": 0.421999990940094
+        },
+        {
+          "id": "https://openalex.org/keywords/biostratigraphy",
+          "display_name": "biostratigraphy",
+          "score": 0.6610000133514404
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C15708023",
+          "wikidata": "https://www.wikidata.org/wiki/Q80083",
+          "display_name": "Humanities",
+          "level": 1,
+          "score": 0.7028353214263916
+        },
+        {
+          "id": "https://openalex.org/C142362112",
+          "wikidata": "https://www.wikidata.org/wiki/Q735",
+          "display_name": "Art",
+          "level": 0,
+          "score": 0.40695059299468994
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.39814522862434387
+        }
+      ],
+      "mesh": [],
+      "locations_count": 3,
+      "locations": [
+        {
+          "id": "doi:10.3406/geoly.1966.1178",
+          "doi": "https://doi.org/10.3406/geoly.1966.1178",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.3406/geoly.1966.1178",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S7407122261",
+            "display_name": "Travaux du Laboratoire de Géologie de la Faculté des Sciences de Lyon Ancienne série",
+            "issn_l": "0371-912X",
+            "issn": [
+              "0371-912X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Travaux du Laboratoire de Géologie de la Faculté des Sciences de Lyon Ancienne série",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:persee:article/geoly_0371-912x_1966_num_13_1_1178",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://www.persee.fr/doc/geoly_0371-912x_1966_num_13_1_1178",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by-nc-sa",
+          "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "article"
+        },
+        {
+          "id": "mag:3016411124",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://www.persee.fr/doc/geoly_0371-912x_1966_num_13_1_1178",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306533279",
+            "display_name": "Travaux et Documents des Laboratoires de Géologie de Lyon",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "Travaux et Documents des Laboratoires de Géologie de Lyon",
+          "raw_type": null
+        }
+      ],
+      "best_oa_location": {
+        "id": "pmh:oai:persee:article/geoly_0371-912x_1966_num_13_1_1178",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://www.persee.fr/doc/geoly_0371-912x_1966_num_13_1_1178",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by-nc-sa",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "article"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W108402619",
+        "https://openalex.org/W2126833542",
+        "https://openalex.org/W2745992723",
+        "https://openalex.org/W3024911622",
+        "https://openalex.org/W4405296187",
+        "https://openalex.org/W4405206243",
+        "https://openalex.org/W4292219777",
+        "https://openalex.org/W4407038425",
+        "https://openalex.org/W2069404292",
+        "https://openalex.org/W4230369045"
+      ],
+      "abstract_inverted_index": {
+        "Des": [
+          0
+        ],
+        "ammonites": [
+          1
+        ],
+        "récoltées": [
+          2
+        ],
+        "près": [
+          3
+        ],
+        "de": [
+          4,
+          12,
+          26,
+          32
+        ],
+        "Hauteville": [
+          5
+        ],
+        "(Ain)": [
+          6
+        ],
+        "dans": [
+          7
+        ],
+        "des": [
+          8
+        ],
+        "marno-calcaires": [
+          9
+        ],
+        "glauconieux,": [
+          10
+        ],
+        "permettent": [
+          11
+        ],
+        "localiser": [
+          13
+        ],
+        "les": [
+          14
+        ],
+        "zones": [
+          15
+        ],
+        "à": [
+          16,
+          19
+        ],
+        "Lyticoceras": [
+          17,
+          43
+        ],
+        "et": [
+          18,
+          34
+        ],
+        "radiatus": [
+          20
+        ],
+        "(Hauterivien": [
+          21
+        ],
+        "inf.)": [
+          22
+        ],
+        "vers": [
+          23
+        ],
+        "le": [
+          24
+        ],
+        "sommet": [
+          25
+        ],
+        "la": [
+          27
+        ],
+        "formation.": [
+          28
+        ],
+        "Dicostella": [
+          29
+        ],
+        "nouveau": [
+          30
+        ],
+        "genre": [
+          31,
+          42
+        ],
+        "Neocomitidés": [
+          33
+        ],
+        "D.": [
+          35
+        ],
+        "pitrei": [
+          36
+        ],
+        "n.": [
+          37
+        ],
+        "sp.": [
+          38
+        ],
+        "sont": [
+          39
+        ],
+        "présentés.": [
+          40
+        ],
+        "Le": [
+          41
+        ],
+        "est": [
+          44
+        ],
+        "discuté.": [
+          45
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3016411124",
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-08T11:01:30.141942",
+      "created_date": "2020-04-24T00:00:00"
     },
     {
       "id": "https://openalex.org/W2576281654",
@@ -43978,582 +44568,6 @@
       ],
       "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W3016411124",
-      "doi": "https://doi.org/10.3406/geoly.1966.1178",
-      "title": "L'Hauterivien inférieur et ses Ammonites près de Hauteville (Ain)",
-      "display_name": "L'Hauterivien inférieur et ses Ammonites près de Hauteville (Ain)",
-      "alternate_titles": [],
-      "publication_year": 1966,
-      "publication_date": "1966-01-01",
-      "publication_date_precision": "year",
-      "ids": {
-        "openalex": "https://openalex.org/W3016411124",
-        "doi": "https://doi.org/10.3406/geoly.1966.1178",
-        "mag": "3016411124"
-      },
-      "language": "fr",
-      "primary_location": {
-        "id": "doi:10.3406/geoly.1966.1178",
-        "doi": "https://doi.org/10.3406/geoly.1966.1178",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.3406/geoly.1966.1178",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S7407122261",
-          "display_name": "Travaux du Laboratoire de Géologie de la Faculté des Sciences de Lyon Ancienne série",
-          "issn_l": "0371-912X",
-          "issn": [
-            "0371-912X"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Travaux du Laboratoire de Géologie de la Faculté des Sciences de Lyon Ancienne série",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W3016411124"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "green",
-        "oa_url": "https://www.persee.fr/doc/geoly_0371-912x_1966_num_13_1_1178",
-        "any_repository_has_fulltext": true
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5106317363",
-            "display_name": "Robert Busnardo",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Robert Busnardo",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5084630459",
-            "display_name": "Raymond Énay",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Raymond Énay",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5021420424",
-            "display_name": "B. Pitre",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "B. Pitre",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 0,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 8,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 81,
-        "max": 82
-      },
-      "biblio": {
-        "volume": "13",
-        "issue": "1",
-        "first_page": "229",
-        "last_page": "241"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10109",
-        "display_name": "Paleontology and Stratigraphy of Fossils",
-        "score": 0.9833999872207642,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1911",
-          "display_name": "Paleontology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.9833999872207642,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10955",
-          "display_name": "Paleontology and Evolutionary Biology",
-          "score": 0.013100000098347664,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11354",
-          "display_name": "Evolution and Paleontology Studies",
-          "score": 0.00139999995008111,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/ammonites",
-          "display_name": "ammonites",
-          "score": 0.9620000123977661
-        },
-        {
-          "id": "https://openalex.org/keywords/neocomitidae",
-          "display_name": "Neocomitidae",
-          "score": 0.9620000123977661
-        },
-        {
-          "id": "https://openalex.org/keywords/new-genus",
-          "display_name": "new genus",
-          "score": 0.7400000095367432
-        },
-        {
-          "id": "https://openalex.org/keywords/new-species",
-          "display_name": "new species",
-          "score": 0.9900000095367432
-        },
-        {
-          "id": "https://openalex.org/keywords/aptian",
-          "display_name": "Aptian",
-          "score": 0.421999990940094
-        },
-        {
-          "id": "https://openalex.org/keywords/biostratigraphy",
-          "display_name": "biostratigraphy",
-          "score": 0.6610000133514404
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C15708023",
-          "wikidata": "https://www.wikidata.org/wiki/Q80083",
-          "display_name": "Humanities",
-          "level": 1,
-          "score": 0.7028353214263916
-        },
-        {
-          "id": "https://openalex.org/C142362112",
-          "wikidata": "https://www.wikidata.org/wiki/Q735",
-          "display_name": "Art",
-          "level": 0,
-          "score": 0.40695059299468994
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.39814522862434387
-        }
-      ],
-      "mesh": [],
-      "locations_count": 3,
-      "locations": [
-        {
-          "id": "doi:10.3406/geoly.1966.1178",
-          "doi": "https://doi.org/10.3406/geoly.1966.1178",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.3406/geoly.1966.1178",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S7407122261",
-            "display_name": "Travaux du Laboratoire de Géologie de la Faculté des Sciences de Lyon Ancienne série",
-            "issn_l": "0371-912X",
-            "issn": [
-              "0371-912X"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Travaux du Laboratoire de Géologie de la Faculté des Sciences de Lyon Ancienne série",
-          "raw_type": "journal-article"
-        },
-        {
-          "id": "pmh:oai:persee:article/geoly_0371-912x_1966_num_13_1_1178",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "https://www.persee.fr/doc/geoly_0371-912x_1966_num_13_1_1178",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": "cc-by-nc-sa",
-          "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": "article"
-        },
-        {
-          "id": "mag:3016411124",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://www.persee.fr/doc/geoly_0371-912x_1966_num_13_1_1178",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306533279",
-            "display_name": "Travaux et Documents des Laboratoires de Géologie de Lyon",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": null,
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "Travaux et Documents des Laboratoires de Géologie de Lyon",
-          "raw_type": null
-        }
-      ],
-      "best_oa_location": {
-        "id": "pmh:oai:persee:article/geoly_0371-912x_1966_num_13_1_1178",
-        "doi": null,
-        "is_oa": true,
-        "landing_page_url": "https://www.persee.fr/doc/geoly_0371-912x_1966_num_13_1_1178",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
-          "type": "repository"
-        },
-        "license": "cc-by-nc-sa",
-        "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": null,
-        "raw_type": "article"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W108402619",
-        "https://openalex.org/W2126833542",
-        "https://openalex.org/W2745992723",
-        "https://openalex.org/W3024911622",
-        "https://openalex.org/W4405296187",
-        "https://openalex.org/W4405206243",
-        "https://openalex.org/W4292219777",
-        "https://openalex.org/W4407038425",
-        "https://openalex.org/W2069404292",
-        "https://openalex.org/W4230369045"
-      ],
-      "abstract_inverted_index": {
-        "Des": [
-          0
-        ],
-        "ammonites": [
-          1
-        ],
-        "récoltées": [
-          2
-        ],
-        "près": [
-          3
-        ],
-        "de": [
-          4,
-          12,
-          26,
-          32
-        ],
-        "Hauteville": [
-          5
-        ],
-        "(Ain)": [
-          6
-        ],
-        "dans": [
-          7
-        ],
-        "des": [
-          8
-        ],
-        "marno-calcaires": [
-          9
-        ],
-        "glauconieux,": [
-          10
-        ],
-        "permettent": [
-          11
-        ],
-        "localiser": [
-          13
-        ],
-        "les": [
-          14
-        ],
-        "zones": [
-          15
-        ],
-        "à": [
-          16,
-          19
-        ],
-        "Lyticoceras": [
-          17,
-          43
-        ],
-        "et": [
-          18,
-          34
-        ],
-        "radiatus": [
-          20
-        ],
-        "(Hauterivien": [
-          21
-        ],
-        "inf.)": [
-          22
-        ],
-        "vers": [
-          23
-        ],
-        "le": [
-          24
-        ],
-        "sommet": [
-          25
-        ],
-        "la": [
-          27
-        ],
-        "formation.": [
-          28
-        ],
-        "Dicostella": [
-          29
-        ],
-        "nouveau": [
-          30
-        ],
-        "genre": [
-          31,
-          42
-        ],
-        "Neocomitidés": [
-          33
-        ],
-        "D.": [
-          35
-        ],
-        "pitrei": [
-          36
-        ],
-        "n.": [
-          37
-        ],
-        "sp.": [
-          38
-        ],
-        "sont": [
-          39
-        ],
-        "présentés.": [
-          40
-        ],
-        "Le": [
-          41
-        ],
-        "est": [
-          44
-        ],
-        "discuté.": [
-          45
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3016411124",
-      "counts_by_year": [
-        {
-          "year": 2025,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-27T09:11:17.138145",
-      "created_date": "2020-04-24T00:00:00"
     },
     {
       "id": "https://openalex.org/W40211962",
@@ -47343,16 +47357,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I3124059619",
-              "display_name": "China University of Geosciences",
-              "ror": "https://ror.org/04gcegc37",
-              "country_code": "CN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3124059619"
-              ]
-            },
-            {
               "id": "https://openalex.org/I3125743391",
               "display_name": "China University of Geosciences (Beijing)",
               "ror": "https://ror.org/04q6c7p66",
@@ -47377,7 +47381,6 @@
             {
               "raw_affiliation_string": "China University of Geosciences, 29 Xueyuan Lu, Beijing 100083, People's Republic of China",
               "institution_ids": [
-                "https://openalex.org/I3124059619",
                 "https://openalex.org/I3125743391"
               ]
             }
@@ -47428,7 +47431,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 3,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5084630459"
       ],
@@ -47437,13 +47440,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3089,
+      "fwci": 0.3096,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.45894207,
+        "value": 0.46012579,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -47754,472 +47757,8 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2583014898",
-      "doi": "https://doi.org/10.3406/linly.1980.10445",
-      "title": "L'île Crémieu. Evolution morphologique et structurale",
-      "display_name": "L'île Crémieu. Evolution morphologique et structurale",
-      "alternate_titles": [],
-      "publication_year": 1980,
-      "publication_date": "1980-01-01",
-      "publication_date_precision": "year",
-      "ids": {
-        "openalex": "https://openalex.org/W2583014898",
-        "doi": "https://doi.org/10.3406/linly.1980.10445",
-        "mag": "2583014898"
-      },
-      "language": "fr",
-      "primary_location": {
-        "id": "doi:10.3406/linly.1980.10445",
-        "doi": "https://doi.org/10.3406/linly.1980.10445",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.3406/linly.1980.10445",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S1018670893",
-          "display_name": "Bulletin mensuel de la Société linnéenne de Lyon",
-          "issn_l": "0366-1326",
-          "issn": [
-            "0366-1326",
-            "2554-5280",
-            "2613-2958"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "dongbi-c",
-            "poland-20",
-            "russia-white-list-4"
-          ],
-          "host_organization": "https://openalex.org/P4310311376",
-          "host_organization_name": "Société linnéenne de Lyon",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310311376"
-          ],
-          "host_organization_lineage_names": [
-            "Société linnéenne de Lyon"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Bulletin mensuel de la Société linnéenne de Lyon",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2583014898"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "green",
-        "oa_url": "https://www.persee.fr/doc/linly_0366-1326_1980_num_49_8_10445",
-        "any_repository_has_fulltext": true
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5084630459",
-            "display_name": "Raymond Énay",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Raymond Enay",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5084630459"
-      ],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 0,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 9,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 78,
-        "max": 80
-      },
-      "biblio": {
-        "volume": "49",
-        "issue": "8",
-        "first_page": "482",
-        "last_page": "505"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T12618",
-        "display_name": "Botany and Plant Ecology Studies",
-        "score": 0.1793999969959259,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1110",
-          "display_name": "Plant Science"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T12618",
-          "display_name": "Botany and Plant Ecology Studies",
-          "score": 0.1793999969959259,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1110",
-            "display_name": "Plant Science"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/11",
-            "display_name": "Agricultural and Biological Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/1",
-            "display_name": "Life Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T12577",
-          "display_name": "Geography and Environmental Studies",
-          "score": 0.08609999716281891,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2312",
-            "display_name": "Water Science and Technology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10577",
-          "display_name": "Hydrology and Sediment Transport Processes",
-          "score": 0.07559999823570251,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/morphological-evolution",
-          "display_name": "morphological evolution",
-          "score": 0.8410000205039978
-        },
-        {
-          "id": "https://openalex.org/keywords/structural-evolution",
-          "display_name": "structural evolution",
-          "score": 0.9520000219345093
-        },
-        {
-          "id": "https://openalex.org/keywords/island-morphology",
-          "display_name": "island morphology",
-          "score": 0.47200000286102295
-        },
-        {
-          "id": "https://openalex.org/keywords/coastal-geomorphology",
-          "display_name": "coastal geomorphology",
-          "score": 0.5149999856948853
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C86803240",
-          "wikidata": "https://www.wikidata.org/wiki/Q420",
-          "display_name": "Biology",
-          "level": 0,
-          "score": 0.376750111579895
-        },
-        {
-          "id": "https://openalex.org/C205649164",
-          "wikidata": "https://www.wikidata.org/wiki/Q1071",
-          "display_name": "Geography",
-          "level": 0,
-          "score": 0.3471173048019409
-        },
-        {
-          "id": "https://openalex.org/C90856448",
-          "wikidata": "https://www.wikidata.org/wiki/Q431",
-          "display_name": "Zoology",
-          "level": 1,
-          "score": 0.32609307765960693
-        }
-      ],
-      "mesh": [],
-      "locations_count": 2,
-      "locations": [
-        {
-          "id": "doi:10.3406/linly.1980.10445",
-          "doi": "https://doi.org/10.3406/linly.1980.10445",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.3406/linly.1980.10445",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S1018670893",
-            "display_name": "Bulletin mensuel de la Société linnéenne de Lyon",
-            "issn_l": "0366-1326",
-            "issn": [
-              "0366-1326",
-              "2554-5280",
-              "2613-2958"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "dongbi-c",
-              "poland-20",
-              "russia-white-list-4"
-            ],
-            "host_organization": "https://openalex.org/P4310311376",
-            "host_organization_name": "Société linnéenne de Lyon",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310311376"
-            ],
-            "host_organization_lineage_names": [
-              "Société linnéenne de Lyon"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Bulletin mensuel de la Société linnéenne de Lyon",
-          "raw_type": "journal-article"
-        },
-        {
-          "id": "pmh:oai:persee:article/linly_0366-1326_1980_num_49_8_10445",
-          "doi": null,
-          "is_oa": true,
-          "landing_page_url": "https://www.persee.fr/doc/linly_0366-1326_1980_num_49_8_10445",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": "cc-by-nc-sa",
-          "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": "article"
-        }
-      ],
-      "best_oa_location": {
-        "id": "pmh:oai:persee:article/linly_0366-1326_1980_num_49_8_10445",
-        "doi": null,
-        "is_oa": true,
-        "landing_page_url": "https://www.persee.fr/doc/linly_0366-1326_1980_num_49_8_10445",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
-          "type": "repository"
-        },
-        "license": "cc-by-nc-sa",
-        "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": null,
-        "raw_type": "article"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 1,
-      "referenced_works": [
-        "https://openalex.org/W2555239351"
-      ],
-      "related_works": [
-        "https://openalex.org/W2774798530",
-        "https://openalex.org/W2531013445",
-        "https://openalex.org/W2463060163",
-        "https://openalex.org/W2084777601",
-        "https://openalex.org/W2529969106",
-        "https://openalex.org/W2791699810",
-        "https://openalex.org/W2530924342",
-        "https://openalex.org/W4231333147",
-        "https://openalex.org/W2530092868",
-        "https://openalex.org/W2325389012"
-      ],
-      "abstract_inverted_index": {
-        "Enay": [
-          0
-        ],
-        "Raymond.": [
-          1
-        ],
-        "L'île": [
-          2
-        ],
-        "Crémieu.": [
-          3
-        ],
-        "Evolution": [
-          4
-        ],
-        "morphologique": [
-          5
-        ],
-        "et": [
-          6
-        ],
-        "structurale.": [
-          7
-        ],
-        "In:": [
-          8
-        ],
-        "Bulletin": [
-          9
-        ],
-        "mensuel": [
-          10
-        ],
-        "de": [
-          11,
-          15
-        ],
-        "la": [
-          12
-        ],
-        "Société": [
-          13
-        ],
-        "linnéenne": [
-          14
-        ],
-        "Lyon,": [
-          16
-        ],
-        "49ᵉ": [
-          17
-        ],
-        "année,": [
-          18
-        ],
-        "n°8,": [
-          19
-        ],
-        "octobre": [
-          20
-        ],
-        "1980.": [
-          21
-        ],
-        "pp.": [
-          22
-        ],
-        "482-505.": [
-          23
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2583014898",
-      "counts_by_year": [
-        {
-          "year": 2024,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-28T09:27:14.034486",
-      "created_date": "2017-02-03T00:00:00"
     },
     {
       "id": "https://openalex.org/W3013599759",
@@ -48381,7 +47920,7 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 78,
+        "min": 79,
         "max": 80
       },
       "biblio": {
@@ -48547,8 +48086,8 @@
           "landing_page_url": "https://www.persee.fr/doc/geoly_0371-912x_1966_num_13_1_1177",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
             "issn_l": null,
             "issn": null,
             "is_oa": false,
@@ -48556,9 +48095,11 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
             "host_organization_lineage_names": [],
             "type": "repository"
           },
@@ -48608,8 +48149,8 @@
         "landing_page_url": "https://www.persee.fr/doc/geoly_0371-912x_1966_num_13_1_1177",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
           "issn_l": null,
           "issn": null,
           "is_oa": false,
@@ -48617,9 +48158,11 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
           "host_organization_lineage_names": [],
           "type": "repository"
         },
@@ -48772,7 +48315,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2020-04-03T00:00:00"
     },
     {
@@ -49316,6 +48859,473 @@
       ],
       "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2583014898",
+      "doi": "https://doi.org/10.3406/linly.1980.10445",
+      "title": "L'île Crémieu. Evolution morphologique et structurale",
+      "display_name": "L'île Crémieu. Evolution morphologique et structurale",
+      "alternate_titles": [],
+      "publication_year": 1980,
+      "publication_date": "1980-01-01",
+      "publication_date_precision": "year",
+      "ids": {
+        "openalex": "https://openalex.org/W2583014898",
+        "doi": "https://doi.org/10.3406/linly.1980.10445",
+        "mag": "2583014898"
+      },
+      "language": "fr",
+      "primary_location": {
+        "id": "doi:10.3406/linly.1980.10445",
+        "doi": "https://doi.org/10.3406/linly.1980.10445",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.3406/linly.1980.10445",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S1018670893",
+          "display_name": "Bulletin mensuel de la Société linnéenne de Lyon",
+          "issn_l": "0366-1326",
+          "issn": [
+            "0366-1326",
+            "2554-5280",
+            "2613-2958"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "dongbi-c",
+            "poland-20",
+            "russia-white-list-4"
+          ],
+          "host_organization": "https://openalex.org/P4310311376",
+          "host_organization_name": "Société linnéenne de Lyon",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311376"
+          ],
+          "host_organization_lineage_names": [
+            "Société linnéenne de Lyon"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Bulletin mensuel de la Société linnéenne de Lyon",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2583014898"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://www.persee.fr/doc/linly_0366-1326_1980_num_49_8_10445",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5084630459",
+            "display_name": "Raymond Énay",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Raymond Enay",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5084630459"
+      ],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 9,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 78,
+        "max": 79
+      },
+      "biblio": {
+        "volume": "49",
+        "issue": "8",
+        "first_page": "482",
+        "last_page": "505"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T12618",
+        "display_name": "Botany and Plant Ecology Studies",
+        "score": 0.1793999969959259,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1110",
+          "display_name": "Plant Science"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T12618",
+          "display_name": "Botany and Plant Ecology Studies",
+          "score": 0.1793999969959259,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1110",
+            "display_name": "Plant Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/11",
+            "display_name": "Agricultural and Biological Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/1",
+            "display_name": "Life Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12577",
+          "display_name": "Geography and Environmental Studies",
+          "score": 0.08609999716281891,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2312",
+            "display_name": "Water Science and Technology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10577",
+          "display_name": "Hydrology and Sediment Transport Processes",
+          "score": 0.07559999823570251,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/morphological-evolution",
+          "display_name": "morphological evolution",
+          "score": 0.8410000205039978
+        },
+        {
+          "id": "https://openalex.org/keywords/structural-evolution",
+          "display_name": "structural evolution",
+          "score": 0.9520000219345093
+        },
+        {
+          "id": "https://openalex.org/keywords/island-morphology",
+          "display_name": "island morphology",
+          "score": 0.47200000286102295
+        },
+        {
+          "id": "https://openalex.org/keywords/coastal-geomorphology",
+          "display_name": "coastal geomorphology",
+          "score": 0.5149999856948853
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C86803240",
+          "wikidata": "https://www.wikidata.org/wiki/Q420",
+          "display_name": "Biology",
+          "level": 0,
+          "score": 0.376750111579895
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.3471173048019409
+        },
+        {
+          "id": "https://openalex.org/C90856448",
+          "wikidata": "https://www.wikidata.org/wiki/Q431",
+          "display_name": "Zoology",
+          "level": 1,
+          "score": 0.32609307765960693
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.3406/linly.1980.10445",
+          "doi": "https://doi.org/10.3406/linly.1980.10445",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.3406/linly.1980.10445",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S1018670893",
+            "display_name": "Bulletin mensuel de la Société linnéenne de Lyon",
+            "issn_l": "0366-1326",
+            "issn": [
+              "0366-1326",
+              "2554-5280",
+              "2613-2958"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "dongbi-c",
+              "poland-20",
+              "russia-white-list-4"
+            ],
+            "host_organization": "https://openalex.org/P4310311376",
+            "host_organization_name": "Société linnéenne de Lyon",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310311376"
+            ],
+            "host_organization_lineage_names": [
+              "Société linnéenne de Lyon"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Bulletin mensuel de la Société linnéenne de Lyon",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:persee:article/linly_0366-1326_1980_num_49_8_10445",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://www.persee.fr/doc/linly_0366-1326_1980_num_49_8_10445",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by-nc-sa",
+          "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "pmh:oai:persee:article/linly_0366-1326_1980_num_49_8_10445",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://www.persee.fr/doc/linly_0366-1326_1980_num_49_8_10445",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by-nc-sa",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "article"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 1,
+      "referenced_works": [
+        "https://openalex.org/W2555239351"
+      ],
+      "related_works": [
+        "https://openalex.org/W2774798530",
+        "https://openalex.org/W2531013445",
+        "https://openalex.org/W2463060163",
+        "https://openalex.org/W2084777601",
+        "https://openalex.org/W2529969106",
+        "https://openalex.org/W2791699810",
+        "https://openalex.org/W2530924342",
+        "https://openalex.org/W4231333147",
+        "https://openalex.org/W2530092868"
+      ],
+      "abstract_inverted_index": {
+        "Enay": [
+          0
+        ],
+        "Raymond.": [
+          1
+        ],
+        "L'île": [
+          2
+        ],
+        "Crémieu.": [
+          3
+        ],
+        "Evolution": [
+          4
+        ],
+        "morphologique": [
+          5
+        ],
+        "et": [
+          6
+        ],
+        "structurale.": [
+          7
+        ],
+        "In:": [
+          8
+        ],
+        "Bulletin": [
+          9
+        ],
+        "mensuel": [
+          10
+        ],
+        "de": [
+          11,
+          15
+        ],
+        "la": [
+          12
+        ],
+        "Société": [
+          13
+        ],
+        "linnéenne": [
+          14
+        ],
+        "Lyon,": [
+          16
+        ],
+        "49ᵉ": [
+          17
+        ],
+        "année,": [
+          18
+        ],
+        "n°8,": [
+          19
+        ],
+        "octobre": [
+          20
+        ],
+        "1980.": [
+          21
+        ],
+        "pp.": [
+          22
+        ],
+        "482-505.": [
+          23
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2583014898",
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-08T11:01:30.141942",
+      "created_date": "2017-02-03T00:00:00"
     },
     {
       "id": "https://openalex.org/W2059373649",
@@ -50914,18 +50924,18 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6079,
+      "fwci": 0.6176,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.54292624,
+        "value": 0.54323051,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 75,
+        "min": 76,
         "max": 77
       },
       "biblio": {
@@ -51729,13 +51739,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.692,
+      "fwci": 0.7004,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.55451047,
+        "value": 0.55460508,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -57627,8 +57637,8 @@
           "landing_page_url": "https://www.persee.fr/doc/linly_0366-1326_1981_num_50_1_10460",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
             "issn_l": null,
             "issn": null,
             "is_oa": false,
@@ -57636,9 +57646,11 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
             "host_organization_lineage_names": [],
             "type": "repository"
           },
@@ -57658,8 +57670,8 @@
         "landing_page_url": "https://www.persee.fr/doc/linly_0366-1326_1981_num_50_1_10460",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
           "issn_l": null,
           "issn": null,
           "is_oa": false,
@@ -57667,9 +57679,11 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
           "host_organization_lineage_names": [],
           "type": "repository"
         },
@@ -57812,7 +57826,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-19T14:11:59.513116",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2017-02-10T00:00:00"
     },
     {
@@ -58551,8 +58565,8 @@
         "landing_page_url": "https://www.persee.fr/doc/geoly_0371-912x_1962_num_8_1_1626",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
           "issn_l": null,
           "issn": null,
           "is_oa": false,
@@ -58560,9 +58574,11 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
           "host_organization_lineage_names": [],
           "type": "repository"
         },
@@ -58647,7 +58663,7 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 68,
+        "min": 69,
         "max": 73
       },
       "biblio": {
@@ -58776,8 +58792,8 @@
           "landing_page_url": "https://www.persee.fr/doc/geoly_0371-912x_1962_num_8_1_1626",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
             "issn_l": null,
             "issn": null,
             "is_oa": false,
@@ -58785,9 +58801,11 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
             "host_organization_lineage_names": [],
             "type": "repository"
           },
@@ -58837,8 +58855,8 @@
         "landing_page_url": "https://www.persee.fr/doc/geoly_0371-912x_1962_num_8_1_1626",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
           "issn_l": null,
           "issn": null,
           "is_oa": false,
@@ -58846,9 +58864,11 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
           "host_organization_lineage_names": [],
           "type": "repository"
         },
@@ -59038,7 +59058,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2020-02-24T00:00:00"
     },
     {
@@ -59058,9 +59078,9 @@
       "primary_location": {
         "id": "mag:2294413436",
         "doi": null,
-        "is_oa": false,
+        "is_oa": true,
         "landing_page_url": "https://geojournals.pgi.gov.pl/agp/article/download/13623/12065",
-        "pdf_url": null,
+        "pdf_url": "https://geojournals.pgi.gov.pl/agp/article/download/13623/12065",
         "source": {
           "id": "https://openalex.org/S96739853",
           "display_name": "Acta Geologica Polonica",
@@ -59109,10 +59129,10 @@
       "is_traditional": true,
       "indexed_in": [],
       "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://geojournals.pgi.gov.pl/agp/article/download/13623/12065",
+        "any_repository_has_fulltext": true
       },
       "authorships": [
         {
@@ -59360,9 +59380,9 @@
         {
           "id": "mag:2294413436",
           "doi": null,
-          "is_oa": false,
+          "is_oa": true,
           "landing_page_url": "https://geojournals.pgi.gov.pl/agp/article/download/13623/12065",
-          "pdf_url": null,
+          "pdf_url": "https://geojournals.pgi.gov.pl/agp/article/download/13623/12065",
           "source": {
             "id": "https://openalex.org/S96739853",
             "display_name": "Acta Geologica Polonica",
@@ -59402,7 +59422,50 @@
           "raw_type": null
         }
       ],
-      "best_oa_location": null,
+      "best_oa_location": {
+        "id": "mag:2294413436",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://geojournals.pgi.gov.pl/agp/article/download/13623/12065",
+        "pdf_url": "https://geojournals.pgi.gov.pl/agp/article/download/13623/12065",
+        "source": {
+          "id": "https://openalex.org/S96739853",
+          "display_name": "Acta Geologica Polonica",
+          "issn_l": "0001-5709",
+          "issn": [
+            "0001-5709",
+            "2300-1887"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-d",
+            "jufo-1",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-2"
+          ],
+          "host_organization": "https://openalex.org/P4310313990",
+          "host_organization_name": "De Gruyter",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310313990"
+          ],
+          "host_organization_lineage_names": [
+            "De Gruyter"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "Acta Geologica Polonica",
+        "raw_type": null
+      },
       "sustainable_development_goals": [],
       "study_designs": [],
       "awards": [],
@@ -59442,7 +59505,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -61773,7 +61836,7 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 66,
+        "min": 67,
         "max": 71
       },
       "biblio": {
@@ -61954,8 +62017,8 @@
           "landing_page_url": "https://www.persee.fr/doc/mhnly_0373-6636_1966_num_8_2_994",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
             "issn_l": null,
             "issn": null,
             "is_oa": false,
@@ -61963,9 +62026,11 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
             "host_organization_lineage_names": [],
             "type": "repository"
           },
@@ -61985,8 +62050,8 @@
         "landing_page_url": "https://www.persee.fr/doc/mhnly_0373-6636_1966_num_8_2_994",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
           "issn_l": null,
           "issn": null,
           "is_oa": false,
@@ -61994,9 +62059,11 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
           "host_organization_lineage_names": [],
           "type": "repository"
         },
@@ -62125,7 +62192,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2019-04-11T00:00:00"
     },
     {
@@ -62376,31 +62443,8 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I63596082",
-              "display_name": "Tunis El Manar University",
-              "ror": "https://ror.org/029cgt552",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I63596082"
-              ]
-            }
-          ],
-          "countries": [
-            "TN"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mohamed Soussi",
@@ -62411,10 +62455,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Université El-Manar-II, faculté des sciences de Tunis, département de géologie, UR/99/10-04, environnements sédimentaires et structuraux et systèmes pétroliers, campus universitaire, CP 2092, Tunis, Tunisie",
-              "institution_ids": [
-                "https://openalex.org/I108714496",
-                "https://openalex.org/I63596082"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -62499,8 +62540,8 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 4,
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
@@ -62515,7 +62556,7 @@
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.41332027,
+        "value": 0.41231856,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -62782,7 +62823,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -67716,18 +67757,6 @@
               "lineage": [
                 "https://openalex.org/I1294671590"
               ]
-            },
-            {
-              "id": "https://openalex.org/I4210147046",
-              "display_name": "Laboratoire de Sciences de la Terre",
-              "ror": "https://ror.org/0453rk787",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I113428412",
-                "https://openalex.org/I203339264",
-                "https://openalex.org/I4210147046"
-              ]
             }
           ],
           "countries": [
@@ -67751,8 +67780,7 @@
             {
               "raw_affiliation_string": "Centre des Sciences de la Terre, Université Claude Bernard Lyon I France",
               "institution_ids": [
-                "https://openalex.org/I100532134",
-                "https://openalex.org/I4210147046"
+                "https://openalex.org/I100532134"
               ]
             }
           ]
@@ -67760,7 +67788,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 4,
+      "institutions_distinct_count": 3,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
@@ -67780,7 +67808,7 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 59,
+        "min": 58,
         "max": 63
       },
       "biblio": {
@@ -68049,7 +68077,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -68979,29 +69007,6 @@
                 "https://openalex.org/I177064439",
                 "https://openalex.org/I4405253280"
               ]
-            },
-            {
-              "id": "https://openalex.org/I4210112832",
-              "display_name": "Institut des Sciences de la Terre",
-              "ror": "https://ror.org/01cf2sz15",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I2800365227",
-                "https://openalex.org/I2802818602",
-                "https://openalex.org/I4210088668",
-                "https://openalex.org/I4210090127",
-                "https://openalex.org/I4210112832",
-                "https://openalex.org/I4210113730",
-                "https://openalex.org/I4210131494",
-                "https://openalex.org/I4210148025",
-                "https://openalex.org/I4210154111",
-                "https://openalex.org/I4210166444",
-                "https://openalex.org/I4387154391",
-                "https://openalex.org/I70900168",
-                "https://openalex.org/I899635006"
-              ]
             }
           ],
           "countries": [
@@ -69019,8 +69024,7 @@
               "raw_affiliation_string": "Université de Dijon, Institut des Sciences de la Terre, associé au CNRS (UA 157), boulevard Gabriel, F-2110 Dijon, France",
               "institution_ids": [
                 "https://openalex.org/I1294671590",
-                "https://openalex.org/I177064439",
-                "https://openalex.org/I4210112832"
+                "https://openalex.org/I177064439"
               ]
             }
           ]
@@ -69081,7 +69085,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 4,
+      "institutions_distinct_count": 3,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
@@ -69360,7 +69364,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2027659617",
       "counts_by_year": [],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -70989,20 +70993,17 @@
       "referenced_works": [],
       "related_works": [
         "https://openalex.org/W4231686322",
-        "https://openalex.org/W2610983515",
         "https://openalex.org/W2095414718",
-        "https://openalex.org/W2906692837",
         "https://openalex.org/W6989959606",
         "https://openalex.org/W7160586053",
         "https://openalex.org/W4206879949",
         "https://openalex.org/W2908940649",
-        "https://openalex.org/W7062407529",
-        "https://openalex.org/W2274656266"
+        "https://openalex.org/W7062407529"
       ],
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2047343834",
       "counts_by_year": [],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -75286,8 +75287,8 @@
           "landing_page_url": "https://www.persee.fr/doc/geoly_0076-1672_1962_num_1_1_1200",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S4406922388",
-            "display_name": "Périodiques Scientifiques en Édition Électronique",
+            "id": "https://openalex.org/S4406923040",
+            "display_name": "Persée",
             "issn_l": null,
             "issn": null,
             "is_oa": false,
@@ -75295,9 +75296,11 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
+            "host_organization": "https://openalex.org/I4405254588",
+            "host_organization_name": "Persée",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405254588"
+            ],
             "host_organization_lineage_names": [],
             "type": "repository"
           },
@@ -75347,8 +75350,8 @@
         "landing_page_url": "https://www.persee.fr/doc/geoly_0076-1672_1962_num_1_1_1200",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S4406922388",
-          "display_name": "Périodiques Scientifiques en Édition Électronique",
+          "id": "https://openalex.org/S4406923040",
+          "display_name": "Persée",
           "issn_l": null,
           "issn": null,
           "is_oa": false,
@@ -75356,9 +75359,11 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
+          "host_organization": "https://openalex.org/I4405254588",
+          "host_organization_name": "Persée",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405254588"
+          ],
           "host_organization_lineage_names": [],
           "type": "repository"
         },
@@ -75485,7 +75490,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3017479956",
       "counts_by_year": [],
-      "updated_date": "2026-11-14T11:04:58.165337",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2020-05-01T00:00:00"
     },
     {
@@ -75780,8 +75785,21 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210167107",
+              "display_name": "European Genomic Institute for Diabetes",
+              "ror": "https://ror.org/05n2c8735",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210167107"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Carmeille, Mehdi",
@@ -75792,7 +75810,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Géoressources et environnement (Institut EGID 3 1, allée Daguin F-33607 Pessac cedex - France)",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4210167107"
+              ]
             }
           ]
         },
@@ -75808,8 +75828,21 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210167107",
+              "display_name": "European Genomic Institute for Diabetes",
+              "ror": "https://ror.org/05n2c8735",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210167107"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Bourillot, Raphaël",
@@ -75820,7 +75853,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Géoressources et environnement (Institut EGID 3 1, allée Daguin F-33607 Pessac cedex - France)",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4210167107"
+              ]
             }
           ]
         },
@@ -76183,6 +76218,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405259976",
+              "display_name": "Université Jean Monnet",
+              "ror": "https://ror.org/030bahv93",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I203339264",
+                "https://openalex.org/I4405259976"
+              ]
+            },
+            {
               "id": "https://openalex.org/I86767153",
               "display_name": "Université Jean Monnet",
               "ror": "https://ror.org/04yznqr36",
@@ -76213,6 +76259,7 @@
                 "https://openalex.org/I113428412",
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210155927",
+                "https://openalex.org/I4405259976",
                 "https://openalex.org/I86767153"
               ]
             }
@@ -76279,6 +76326,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405259976",
+              "display_name": "Université Jean Monnet",
+              "ror": "https://ror.org/030bahv93",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I203339264",
+                "https://openalex.org/I4405259976"
+              ]
+            },
+            {
               "id": "https://openalex.org/I86767153",
               "display_name": "Université Jean Monnet",
               "ror": "https://ror.org/04yznqr36",
@@ -76309,6 +76367,7 @@
                 "https://openalex.org/I113428412",
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210155927",
+                "https://openalex.org/I4405259976",
                 "https://openalex.org/I86767153"
               ]
             }
@@ -76383,8 +76442,21 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210167107",
+              "display_name": "European Genomic Institute for Diabetes",
+              "ror": "https://ror.org/05n2c8735",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210167107"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Razin, Philippe",
@@ -76395,7 +76467,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Géoressources et environnement (Institut EGID 3 1, allée Daguin F-33607 Pessac cedex - France)",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4210167107"
+              ]
             }
           ]
         },
@@ -76478,7 +76552,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 10,
+      "institutions_distinct_count": 12,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
@@ -76684,7 +76758,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4319784271",
       "counts_by_year": [],
-      "updated_date": "2026-11-17T12:49:18.490984",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2023-02-11T00:00:00"
     },
     {
@@ -76758,8 +76832,21 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210167107",
+              "display_name": "European Genomic Institute for Diabetes",
+              "ror": "https://ror.org/05n2c8735",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210167107"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Carmeille, Mehdi",
@@ -76770,7 +76857,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Géoressources et environnement (Institut EGID 3 1, allée Daguin F-33607 Pessac cedex - France)",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4210167107"
+              ]
             }
           ]
         },
@@ -76786,8 +76875,21 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210167107",
+              "display_name": "European Genomic Institute for Diabetes",
+              "ror": "https://ror.org/05n2c8735",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210167107"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Bourillot, Raphaël",
@@ -76798,7 +76900,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Géoressources et environnement (Institut EGID 3 1, allée Daguin F-33607 Pessac cedex - France)",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4210167107"
+              ]
             }
           ]
         },
@@ -77122,6 +77226,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405259976",
+              "display_name": "Université Jean Monnet",
+              "ror": "https://ror.org/030bahv93",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I203339264",
+                "https://openalex.org/I4405259976"
+              ]
+            },
+            {
               "id": "https://openalex.org/I86767153",
               "display_name": "Université Jean Monnet",
               "ror": "https://ror.org/04yznqr36",
@@ -77152,6 +77267,7 @@
                 "https://openalex.org/I113428412",
                 "https://openalex.org/I1294671590",
                 "https://openalex.org/I4210155927",
+                "https://openalex.org/I4405259976",
                 "https://openalex.org/I86767153"
               ]
             }
@@ -77275,8 +77391,21 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210167107",
+              "display_name": "European Genomic Institute for Diabetes",
+              "ror": "https://ror.org/05n2c8735",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210167107"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Razin, Philippe",
@@ -77287,7 +77416,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Géoressources et environnement (Institut EGID 3 1, allée Daguin F-33607 Pessac cedex - France)",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I4210167107"
+              ]
             }
           ]
         },
@@ -77370,7 +77501,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 12,
+      "institutions_distinct_count": 14,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
@@ -78566,7 +78697,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4319784276",
       "counts_by_year": [],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2023-02-11T00:00:00"
     },
     {

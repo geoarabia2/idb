@@ -161,7 +161,7 @@
       {
         "id": "https://openalex.org/T11490",
         "display_name": "Hydrological Forecasting Using AI",
-        "value": 0.0002009,
+        "value": 0.0002003,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -178,7 +178,7 @@
       {
         "id": "https://openalex.org/T13563",
         "display_name": "Chemical Analysis and Environmental Impact",
-        "value": 0.0001459,
+        "value": 0.0001458,
         "subfield": {
           "id": "https://openalex.org/subfields/2307",
           "display_name": "Health, Toxicology and Mutagenesis"
@@ -195,7 +195,7 @@
       {
         "id": "https://openalex.org/T10398",
         "display_name": "Groundwater and Isotope Geochemistry",
-        "value": 0.0000993,
+        "value": 0.0000991,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -212,7 +212,7 @@
       {
         "id": "https://openalex.org/T11634",
         "display_name": "Water Quality and Pollution Assessment",
-        "value": 0.0000891,
+        "value": 0.0000888,
         "subfield": {
           "id": "https://openalex.org/subfields/2312",
           "display_name": "Water Science and Technology"
@@ -229,7 +229,7 @@
       {
         "id": "https://openalex.org/T12543",
         "display_name": "Groundwater and Watershed Analysis",
-        "value": 0.000059,
+        "value": 0.0000589,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -366,7 +366,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5034568196",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5034568196",
-    "updated_date": "2026-12-07T09:39:41",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1246,14 +1246,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.8560000061988831,
           "display_name": "Good health and well-being",
-          "id": "https://metadata.un.org/sdg/3",
-          "score": 0.8560000061988831
+          "id": "https://metadata.un.org/sdg/3"
         }
       ],
       "study_designs": [],
@@ -2460,14 +2460,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5666999816894531,
           "display_name": "Zero hunger",
-          "id": "https://metadata.un.org/sdg/2",
-          "score": 0.5666999816894531
+          "id": "https://metadata.un.org/sdg/2"
         }
       ],
       "study_designs": [],
@@ -4016,14 +4016,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.7811999917030334,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 0.7811999917030334
+          "id": "https://metadata.un.org/sdg/12"
         }
       ],
       "study_designs": [],
@@ -4940,19 +4940,19 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5142999887466431,
           "display_name": "Sustainable cities and communities",
-          "id": "https://metadata.un.org/sdg/11",
-          "score": 0.5142999887466431
+          "id": "https://metadata.un.org/sdg/11"
         },
         {
+          "score": 0.4399999976158142,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -6422,9 +6422,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -7073,13 +7073,13 @@
         "value_usd": 3610
       },
       "apc_paid": null,
-      "fwci": 4.5108,
+      "fwci": 4.2604,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 57,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97155266,
+        "value": 0.96915547,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7489,9 +7489,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.8580999970436096,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8580999970436096
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -8508,9 +8508,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -9779,14 +9779,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5925999879837036,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 0.5925999879837036
+          "id": "https://metadata.un.org/sdg/12"
         }
       ],
       "study_designs": [],
@@ -10520,9 +10520,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -12172,9 +12172,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9090999960899353,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -13652,9 +13652,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -15192,9 +15192,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -16754,9 +16754,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9090999960899353,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -17267,13 +17267,13 @@
         "currency": "CHF",
         "value_usd": 2447
       },
-      "fwci": 2.8322,
+      "fwci": 2.7756,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 40,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91389553,
+        "value": 0.91202564,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -17704,9 +17704,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9090999960899353,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -19143,14 +19143,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.7778000235557556,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.7778000235557556
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5690000057220459,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -20073,19 +20073,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.4359000027179718,
           "display_name": "Zero hunger",
-          "id": "https://metadata.un.org/sdg/2",
-          "score": 0.4359000027179718
+          "id": "https://metadata.un.org/sdg/2"
         }
       ],
       "study_designs": [],
@@ -21162,24 +21162,24 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Sustainable cities and communities",
-          "id": "https://metadata.un.org/sdg/11",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/11"
         },
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.4943999946117401,
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9",
-          "score": 0.4943999946117401
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -22520,14 +22520,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.965499997138977,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -23385,14 +23385,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.40450000762939453,
           "display_name": "Zero hunger",
-          "id": "https://metadata.un.org/sdg/2",
-          "score": 0.40450000762939453
+          "id": "https://metadata.un.org/sdg/2"
         }
       ],
       "study_designs": [],
@@ -24611,9 +24611,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9090999960899353,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -25540,9 +25540,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.8571000099182129,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8571000099182129
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -26372,14 +26372,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.8371999859809875,
           "display_name": "Good health and well-being",
-          "id": "https://metadata.un.org/sdg/3",
-          "score": 0.8371999859809875
+          "id": "https://metadata.un.org/sdg/3"
         }
       ],
       "study_designs": [],
@@ -26684,13 +26684,13 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 2.0709,
+      "fwci": 2.0484,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 48,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8327991,
+        "value": 0.83066981,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -27719,9 +27719,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9556000232696533,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9556000232696533
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -29142,14 +29142,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 1,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/12"
         }
       ],
       "study_designs": [],
@@ -30199,19 +30199,19 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
+          "score": 0.5142999887466431,
           "display_name": "Sustainable cities and communities",
-          "id": "https://metadata.un.org/sdg/11",
-          "score": 0.5142999887466431
+          "id": "https://metadata.un.org/sdg/11"
         }
       ],
       "study_designs": [],
@@ -31805,9 +31805,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9090999960899353,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -33522,19 +33522,19 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5171999931335449,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 0.5171999931335449
+          "id": "https://metadata.un.org/sdg/12"
         },
         {
+          "score": 0.4043000042438507,
           "display_name": "Good health and well-being",
-          "id": "https://metadata.un.org/sdg/3",
-          "score": 0.4043000042438507
+          "id": "https://metadata.un.org/sdg/3"
         }
       ],
       "study_designs": [],
@@ -34876,9 +34876,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -35947,14 +35947,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.4043000042438507,
           "display_name": "Good health and well-being",
-          "id": "https://metadata.un.org/sdg/3",
-          "score": 0.4043000042438507
+          "id": "https://metadata.un.org/sdg/3"
         }
       ],
       "study_designs": [],
@@ -37788,13 +37788,13 @@
         "currency": "USD",
         "value_usd": 2160
       },
-      "fwci": 1.6836,
+      "fwci": 1.6558,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 33,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79620363,
+        "value": 0.79292622,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -39799,9 +39799,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -41054,14 +41054,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -42546,9 +42546,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -44280,9 +44280,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -45124,9 +45124,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.75,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -45891,9 +45891,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.8485000133514404,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 0.8485000133514404
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -46910,9 +46910,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -48073,9 +48073,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9090999960899353,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -50933,9 +50933,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.4390000104904175,
           "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15",
-          "score": 0.4390000104904175
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],
@@ -52360,9 +52360,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.8999999761581421,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8999999761581421
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -53254,14 +53254,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5683000087738037,
           "display_name": "Good health and well-being",
-          "id": "https://metadata.un.org/sdg/3",
-          "score": 0.5683000087738037
+          "id": "https://metadata.un.org/sdg/3"
         }
       ],
       "study_designs": [],
@@ -54425,14 +54425,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Sustainable cities and communities",
-          "id": "https://metadata.un.org/sdg/11",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/11"
         },
         {
+          "score": 1,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -55991,13 +55991,13 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 1.2021,
+      "fwci": 1.1855,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 18,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.76034941,
+        "value": 0.75651505,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -56925,9 +56925,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -58800,13 +58800,13 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 0.7529,
+      "fwci": 0.7453,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61851097,
+        "value": 0.61542957,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -59124,14 +59124,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.8999999761581421,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8999999761581421
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -59815,14 +59815,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.8999999761581421,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8999999761581421
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.4399999976158142,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -60425,6 +60425,734 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2024-12-29T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2789499036",
+      "doi": "https://doi.org/10.1016/j.jafrearsci.2018.03.011",
+      "title": "Integrated geomechanical, petrographical and petrophysical study of the sandstones of the Wajid Group, SW Saudi Arabia",
+      "display_name": "Integrated geomechanical, petrographical and petrophysical study of the sandstones of the Wajid Group, SW Saudi Arabia",
+      "alternate_titles": [],
+      "publication_year": 2018,
+      "publication_date": "2018-03-26",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W2789499036",
+        "doi": "https://doi.org/10.1016/j.jafrearsci.2018.03.011",
+        "mag": "2789499036"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/j.jafrearsci.2018.03.011",
+        "doi": "https://doi.org/10.1016/j.jafrearsci.2018.03.011",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.jafrearsci.2018.03.011",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S125636905",
+          "display_name": "Journal of African Earth Sciences",
+          "issn_l": "0899-5362",
+          "issn": [
+            "0899-5362",
+            "1464-343X",
+            "1879-1956"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-d",
+            "jufo-1",
+            "ki-jl-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of African Earth Sciences",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2789499036"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5034568196",
+            "display_name": "Mohammed Benaafi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6246-7835",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6246-7835"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Mohammed Benaafi",
+          "raw_affiliation_strings": [
+            "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5017666602",
+            "display_name": "Mustafa Hariri",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8715-4875",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8715-4875"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mustafa Hariri",
+          "raw_affiliation_strings": [
+            "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5112224752",
+            "display_name": "Abdulaziz M. Al-Shaibani",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6591-0900",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6591-0900"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdulaziz Al-Shaibani",
+          "raw_affiliation_strings": [
+            "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5028390167",
+            "display_name": "Osman Abdullatif",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6214-5772",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6214-5772"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Osman Abdullatif",
+          "raw_affiliation_strings": [
+            "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5082642403",
+            "display_name": "Mohammad Makkawi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4649-554X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4649-554X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mohammed Makkawi",
+          "raw_affiliation_strings": [
+            "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5034568196"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
+      "apc_list": {
+        "value": 3370,
+        "currency": "USD",
+        "value_usd": 3370
+      },
+      "apc_paid": null,
+      "fwci": 0.41,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 13,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.47642625,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 83,
+        "max": 84
+      },
+      "biblio": {
+        "volume": "143",
+        "issue": null,
+        "first_page": "162",
+        "last_page": "177"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10161",
+        "display_name": "Rock Mechanics and Modeling",
+        "score": 0.8086000084877014,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2211",
+          "display_name": "Mechanics of Materials"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10161",
+          "display_name": "Rock Mechanics and Modeling",
+          "score": 0.8086000084877014,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2211",
+            "display_name": "Mechanics of Materials"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.12960000336170197,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.013500000350177288,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/sandstone",
+          "display_name": "sandstone",
+          "score": 0.7429999709129333
+        },
+        {
+          "id": "https://openalex.org/keywords/geomechanical-properties",
+          "display_name": "geomechanical properties",
+          "score": 0.9670000076293945
+        },
+        {
+          "id": "https://openalex.org/keywords/unconfined-compressive-strength",
+          "display_name": "unconfined compressive strength",
+          "score": 0.8989999890327454
+        },
+        {
+          "id": "https://openalex.org/keywords/young-s-modulus",
+          "display_name": "Young's modulus",
+          "score": 0.9980000257492065
+        },
+        {
+          "id": "https://openalex.org/keywords/petrography",
+          "display_name": "petrography",
+          "score": 0.8569999933242798
+        },
+        {
+          "id": "https://openalex.org/keywords/petrophysical-properties",
+          "display_name": "petrophysical properties",
+          "score": 0.9290000200271606
+        },
+        {
+          "id": "https://openalex.org/keywords/grain-size",
+          "display_name": "grain size",
+          "score": 0.7289999723434448
+        },
+        {
+          "id": "https://openalex.org/keywords/cement-content",
+          "display_name": "cement content",
+          "score": 0.9850000143051147
+        },
+        {
+          "id": "https://openalex.org/keywords/porosity",
+          "display_name": "porosity",
+          "score": 0.8989999890327454
+        },
+        {
+          "id": "https://openalex.org/keywords/permeability",
+          "display_name": "permeability",
+          "score": 0.9980000257492065
+        },
+        {
+          "id": "https://openalex.org/keywords/oil-reservoirs",
+          "display_name": "hydrocarbon reservoirs",
+          "score": 0.7350000143051147
+        },
+        {
+          "id": "https://openalex.org/keywords/aquifers",
+          "display_name": "aquifers",
+          "score": 0.9700000286102295
+        },
+        {
+          "id": "https://openalex.org/keywords/rub-al-khali-basin",
+          "display_name": "Rub' Al-Khali Basin",
+          "score": 0.8949999809265137
+        },
+        {
+          "id": "https://openalex.org/keywords/predictive-model",
+          "display_name": "prediction model",
+          "score": 0.43700000643730164
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.9133433103561401
+        },
+        {
+          "id": "https://openalex.org/C46293882",
+          "wikidata": "https://www.wikidata.org/wiki/Q2080707",
+          "display_name": "Petrophysics",
+          "level": 3,
+          "score": 0.6962230205535889
+        },
+        {
+          "id": "https://openalex.org/C93257316",
+          "wikidata": "https://www.wikidata.org/wiki/Q7514925",
+          "display_name": "Siliciclastic",
+          "level": 4,
+          "score": 0.5991100072860718
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.5217158198356628
+        },
+        {
+          "id": "https://openalex.org/C15739521",
+          "wikidata": "https://www.wikidata.org/wiki/Q602963",
+          "display_name": "Glacial period",
+          "level": 2,
+          "score": 0.5205974578857422
+        },
+        {
+          "id": "https://openalex.org/C5900021",
+          "wikidata": "https://www.wikidata.org/wiki/Q163082",
+          "display_name": "Petrology",
+          "level": 1,
+          "score": 0.4594780504703522
+        },
+        {
+          "id": "https://openalex.org/C200965112",
+          "wikidata": "https://www.wikidata.org/wiki/Q187971",
+          "display_name": "Wadi",
+          "level": 2,
+          "score": 0.44897595047950745
+        },
+        {
+          "id": "https://openalex.org/C114793014",
+          "wikidata": "https://www.wikidata.org/wiki/Q52109",
+          "display_name": "Geomorphology",
+          "level": 1,
+          "score": 0.3623528778553009
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.34397372603416443
+        },
+        {
+          "id": "https://openalex.org/C187320778",
+          "wikidata": "https://www.wikidata.org/wiki/Q1349130",
+          "display_name": "Geotechnical engineering",
+          "level": 1,
+          "score": 0.2544490694999695
+        },
+        {
+          "id": "https://openalex.org/C146588470",
+          "wikidata": "https://www.wikidata.org/wiki/Q742139",
+          "display_name": "Facies",
+          "level": 3,
+          "score": 0.24504956603050232
+        },
+        {
+          "id": "https://openalex.org/C6648577",
+          "wikidata": "https://www.wikidata.org/wiki/Q622669",
+          "display_name": "Porosity",
+          "level": 2,
+          "score": 0.11669635772705078
+        },
+        {
+          "id": "https://openalex.org/C58640448",
+          "wikidata": "https://www.wikidata.org/wiki/Q42515",
+          "display_name": "Cartography",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/j.jafrearsci.2018.03.011",
+          "doi": "https://doi.org/10.1016/j.jafrearsci.2018.03.011",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.jafrearsci.2018.03.011",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S125636905",
+            "display_name": "Journal of African Earth Sciences",
+            "issn_l": "0899-5362",
+            "issn": [
+              "0899-5362",
+              "1464-343X",
+              "1879-1956"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-d",
+              "jufo-1",
+              "ki-jl-1",
+              "norway-1",
+              "poland-70",
+              "russia-white-list-2",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of African Earth Sciences",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G8549066340",
+          "display_name": null,
+          "funder_award_id": "FT141013",
+          "funder_id": "https://openalex.org/F4320322323",
+          "funder_display_name": "King Fahd University of Petroleum and Minerals"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322323",
+          "display_name": "King Fahd University of Petroleum and Minerals",
+          "ror": "https://ror.org/03yez3163"
+        },
+        {
+          "id": "https://openalex.org/F4320336956",
+          "display_name": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals",
+          "ror": null
+        }
+      ],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 25,
+      "referenced_works": [
+        "https://openalex.org/W23143290",
+        "https://openalex.org/W195523536",
+        "https://openalex.org/W604057134",
+        "https://openalex.org/W1579517873",
+        "https://openalex.org/W1968879250",
+        "https://openalex.org/W1987581592",
+        "https://openalex.org/W1994342240",
+        "https://openalex.org/W1995236200",
+        "https://openalex.org/W2014304657",
+        "https://openalex.org/W2030673646",
+        "https://openalex.org/W2041876347",
+        "https://openalex.org/W2047862609",
+        "https://openalex.org/W2054921342",
+        "https://openalex.org/W2057951725",
+        "https://openalex.org/W2066120714",
+        "https://openalex.org/W2067071233",
+        "https://openalex.org/W2069526936",
+        "https://openalex.org/W2081439519",
+        "https://openalex.org/W2087614875",
+        "https://openalex.org/W2130058814",
+        "https://openalex.org/W2312257829",
+        "https://openalex.org/W2319527196",
+        "https://openalex.org/W2592077334",
+        "https://openalex.org/W3045296169",
+        "https://openalex.org/W7167924677"
+      ],
+      "related_works": [
+        "https://openalex.org/W2539001916",
+        "https://openalex.org/W1838936283",
+        "https://openalex.org/W2896628306",
+        "https://openalex.org/W2736242390",
+        "https://openalex.org/W2558487545",
+        "https://openalex.org/W4402686202",
+        "https://openalex.org/W2016533783",
+        "https://openalex.org/W1929564300",
+        "https://openalex.org/W1747876392",
+        "https://openalex.org/W2034485780"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2789499036",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-03T09:09:56.398399",
+      "created_date": "2018-03-29T00:00:00"
     },
     {
       "id": "https://openalex.org/W7117488147",
@@ -61425,14 +62153,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.7778000235557556,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.7778000235557556
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.6875,
           "display_name": "Zero hunger",
-          "id": "https://metadata.un.org/sdg/2",
-          "score": 0.6875
+          "id": "https://metadata.un.org/sdg/2"
         }
       ],
       "study_designs": [],
@@ -61563,734 +62291,6 @@
       ],
       "updated_date": "2026-11-26T09:34:50.682384",
       "created_date": "2025-12-29T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2789499036",
-      "doi": "https://doi.org/10.1016/j.jafrearsci.2018.03.011",
-      "title": "Integrated geomechanical, petrographical and petrophysical study of the sandstones of the Wajid Group, SW Saudi Arabia",
-      "display_name": "Integrated geomechanical, petrographical and petrophysical study of the sandstones of the Wajid Group, SW Saudi Arabia",
-      "alternate_titles": [],
-      "publication_year": 2018,
-      "publication_date": "2018-03-26",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W2789499036",
-        "doi": "https://doi.org/10.1016/j.jafrearsci.2018.03.011",
-        "mag": "2789499036"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/j.jafrearsci.2018.03.011",
-        "doi": "https://doi.org/10.1016/j.jafrearsci.2018.03.011",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/j.jafrearsci.2018.03.011",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S125636905",
-          "display_name": "Journal of African Earth Sciences",
-          "issn_l": "0899-5362",
-          "issn": [
-            "0899-5362",
-            "1464-343X",
-            "1879-1956"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-d",
-            "jufo-1",
-            "ki-jl-1",
-            "norway-1",
-            "poland-70",
-            "russia-white-list-2",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Journal of African Earth Sciences",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2789499036"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5034568196",
-            "display_name": "Mohammed Benaafi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6246-7835",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6246-7835"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Mohammed Benaafi",
-          "raw_affiliation_strings": [
-            "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5017666602",
-            "display_name": "Mustafa Hariri",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-8715-4875",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-8715-4875"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mustafa Hariri",
-          "raw_affiliation_strings": [
-            "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5112224752",
-            "display_name": "Abdulaziz M. Al-Shaibani",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6591-0900",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6591-0900"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdulaziz Al-Shaibani",
-          "raw_affiliation_strings": [
-            "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5028390167",
-            "display_name": "Osman Abdullatif",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6214-5772",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6214-5772"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Osman Abdullatif",
-          "raw_affiliation_strings": [
-            "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5082642403",
-            "display_name": "Mohammad Makkawi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-4649-554X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-4649-554X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mohammed Makkawi",
-          "raw_affiliation_strings": [
-            "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5034568196"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I134085113"
-      ],
-      "apc_list": {
-        "value": 3370,
-        "currency": "USD",
-        "value_usd": 3370
-      },
-      "apc_paid": null,
-      "fwci": 0.4143,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 13,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.48045943,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 82,
-        "max": 83
-      },
-      "biblio": {
-        "volume": "143",
-        "issue": null,
-        "first_page": "162",
-        "last_page": "177"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10161",
-        "display_name": "Rock Mechanics and Modeling",
-        "score": 0.8086000084877014,
-        "subfield": {
-          "id": "https://openalex.org/subfields/2211",
-          "display_name": "Mechanics of Materials"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/22",
-          "display_name": "Engineering"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10161",
-          "display_name": "Rock Mechanics and Modeling",
-          "score": 0.8086000084877014,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2211",
-            "display_name": "Mechanics of Materials"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/22",
-            "display_name": "Engineering"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.12960000336170197,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.013500000350177288,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/sandstone",
-          "display_name": "sandstone",
-          "score": 0.7429999709129333
-        },
-        {
-          "id": "https://openalex.org/keywords/geomechanical-properties",
-          "display_name": "geomechanical properties",
-          "score": 0.9670000076293945
-        },
-        {
-          "id": "https://openalex.org/keywords/unconfined-compressive-strength",
-          "display_name": "unconfined compressive strength",
-          "score": 0.8989999890327454
-        },
-        {
-          "id": "https://openalex.org/keywords/young-s-modulus",
-          "display_name": "Young's modulus",
-          "score": 0.9980000257492065
-        },
-        {
-          "id": "https://openalex.org/keywords/petrography",
-          "display_name": "petrography",
-          "score": 0.8569999933242798
-        },
-        {
-          "id": "https://openalex.org/keywords/petrophysical-properties",
-          "display_name": "petrophysical properties",
-          "score": 0.9290000200271606
-        },
-        {
-          "id": "https://openalex.org/keywords/grain-size",
-          "display_name": "grain size",
-          "score": 0.7289999723434448
-        },
-        {
-          "id": "https://openalex.org/keywords/cement-content",
-          "display_name": "cement content",
-          "score": 0.9850000143051147
-        },
-        {
-          "id": "https://openalex.org/keywords/porosity",
-          "display_name": "porosity",
-          "score": 0.8989999890327454
-        },
-        {
-          "id": "https://openalex.org/keywords/permeability",
-          "display_name": "permeability",
-          "score": 0.9980000257492065
-        },
-        {
-          "id": "https://openalex.org/keywords/oil-reservoirs",
-          "display_name": "hydrocarbon reservoirs",
-          "score": 0.7350000143051147
-        },
-        {
-          "id": "https://openalex.org/keywords/aquifers",
-          "display_name": "aquifers",
-          "score": 0.9700000286102295
-        },
-        {
-          "id": "https://openalex.org/keywords/rub-al-khali-basin",
-          "display_name": "Rub' Al-Khali Basin",
-          "score": 0.8949999809265137
-        },
-        {
-          "id": "https://openalex.org/keywords/predictive-model",
-          "display_name": "prediction model",
-          "score": 0.43700000643730164
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.9133433103561401
-        },
-        {
-          "id": "https://openalex.org/C46293882",
-          "wikidata": "https://www.wikidata.org/wiki/Q2080707",
-          "display_name": "Petrophysics",
-          "level": 3,
-          "score": 0.6962230205535889
-        },
-        {
-          "id": "https://openalex.org/C93257316",
-          "wikidata": "https://www.wikidata.org/wiki/Q7514925",
-          "display_name": "Siliciclastic",
-          "level": 4,
-          "score": 0.5991100072860718
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.5217158198356628
-        },
-        {
-          "id": "https://openalex.org/C15739521",
-          "wikidata": "https://www.wikidata.org/wiki/Q602963",
-          "display_name": "Glacial period",
-          "level": 2,
-          "score": 0.5205974578857422
-        },
-        {
-          "id": "https://openalex.org/C5900021",
-          "wikidata": "https://www.wikidata.org/wiki/Q163082",
-          "display_name": "Petrology",
-          "level": 1,
-          "score": 0.4594780504703522
-        },
-        {
-          "id": "https://openalex.org/C200965112",
-          "wikidata": "https://www.wikidata.org/wiki/Q187971",
-          "display_name": "Wadi",
-          "level": 2,
-          "score": 0.44897595047950745
-        },
-        {
-          "id": "https://openalex.org/C114793014",
-          "wikidata": "https://www.wikidata.org/wiki/Q52109",
-          "display_name": "Geomorphology",
-          "level": 1,
-          "score": 0.3623528778553009
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.34397372603416443
-        },
-        {
-          "id": "https://openalex.org/C187320778",
-          "wikidata": "https://www.wikidata.org/wiki/Q1349130",
-          "display_name": "Geotechnical engineering",
-          "level": 1,
-          "score": 0.2544490694999695
-        },
-        {
-          "id": "https://openalex.org/C146588470",
-          "wikidata": "https://www.wikidata.org/wiki/Q742139",
-          "display_name": "Facies",
-          "level": 3,
-          "score": 0.24504956603050232
-        },
-        {
-          "id": "https://openalex.org/C6648577",
-          "wikidata": "https://www.wikidata.org/wiki/Q622669",
-          "display_name": "Porosity",
-          "level": 2,
-          "score": 0.11669635772705078
-        },
-        {
-          "id": "https://openalex.org/C58640448",
-          "wikidata": "https://www.wikidata.org/wiki/Q42515",
-          "display_name": "Cartography",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C205649164",
-          "wikidata": "https://www.wikidata.org/wiki/Q1071",
-          "display_name": "Geography",
-          "level": 0,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1016/j.jafrearsci.2018.03.011",
-          "doi": "https://doi.org/10.1016/j.jafrearsci.2018.03.011",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/j.jafrearsci.2018.03.011",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S125636905",
-            "display_name": "Journal of African Earth Sciences",
-            "issn_l": "0899-5362",
-            "issn": [
-              "0899-5362",
-              "1464-343X",
-              "1879-1956"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-d",
-              "jufo-1",
-              "ki-jl-1",
-              "norway-1",
-              "poland-70",
-              "russia-white-list-2",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Journal of African Earth Sciences",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [
-        {
-          "id": "https://openalex.org/G8549066340",
-          "display_name": null,
-          "funder_award_id": "FT141013",
-          "funder_id": "https://openalex.org/F4320322323",
-          "funder_display_name": "King Fahd University of Petroleum and Minerals"
-        }
-      ],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320322323",
-          "display_name": "King Fahd University of Petroleum and Minerals",
-          "ror": "https://ror.org/03yez3163"
-        },
-        {
-          "id": "https://openalex.org/F4320336956",
-          "display_name": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals",
-          "ror": null
-        }
-      ],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 25,
-      "referenced_works": [
-        "https://openalex.org/W23143290",
-        "https://openalex.org/W195523536",
-        "https://openalex.org/W604057134",
-        "https://openalex.org/W1579517873",
-        "https://openalex.org/W1968879250",
-        "https://openalex.org/W1987581592",
-        "https://openalex.org/W1994342240",
-        "https://openalex.org/W1995236200",
-        "https://openalex.org/W2014304657",
-        "https://openalex.org/W2030673646",
-        "https://openalex.org/W2041876347",
-        "https://openalex.org/W2047862609",
-        "https://openalex.org/W2054921342",
-        "https://openalex.org/W2057951725",
-        "https://openalex.org/W2066120714",
-        "https://openalex.org/W2067071233",
-        "https://openalex.org/W2069526936",
-        "https://openalex.org/W2081439519",
-        "https://openalex.org/W2087614875",
-        "https://openalex.org/W2130058814",
-        "https://openalex.org/W2312257829",
-        "https://openalex.org/W2319527196",
-        "https://openalex.org/W2592077334",
-        "https://openalex.org/W3045296169",
-        "https://openalex.org/W7167924677"
-      ],
-      "related_works": [
-        "https://openalex.org/W2539001916",
-        "https://openalex.org/W1838936283",
-        "https://openalex.org/W2896628306",
-        "https://openalex.org/W2736242390",
-        "https://openalex.org/W2558487545",
-        "https://openalex.org/W4402686202",
-        "https://openalex.org/W2016533783",
-        "https://openalex.org/W1929564300",
-        "https://openalex.org/W1747876392",
-        "https://openalex.org/W2034485780"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2789499036",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-12-03T09:09:56.398399",
-      "created_date": "2018-03-29T00:00:00"
     },
     {
       "id": "https://openalex.org/W3009319440",
@@ -64398,9 +64398,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -64952,9 +64952,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -67018,14 +67018,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
+          "score": 0.821399986743927,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -67684,14 +67684,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9090999960899353,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5683000087738037,
           "display_name": "Good health and well-being",
-          "id": "https://metadata.un.org/sdg/3",
-          "score": 0.5683000087738037
+          "id": "https://metadata.un.org/sdg/3"
         }
       ],
       "study_designs": [],
@@ -68923,14 +68923,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.8371999859809875,
           "display_name": "Good health and well-being",
-          "id": "https://metadata.un.org/sdg/3",
-          "score": 0.8371999859809875
+          "id": "https://metadata.un.org/sdg/3"
         }
       ],
       "study_designs": [],
@@ -69359,6 +69359,1180 @@
       "created_date": "2025-03-15T00:00:00"
     },
     {
+      "id": "https://openalex.org/W4414227001",
+      "doi": "https://doi.org/10.2118/226945-ms",
+      "title": "Geochemical Evolution of Coastal Groundwater in Eastern Saudi Arabia: Insights from Lab-Scale Experiment and Inverse Geochemical Modeling",
+      "display_name": "Geochemical Evolution of Coastal Groundwater in Eastern Saudi Arabia: Insights from Lab-Scale Experiment and Inverse Geochemical Modeling",
+      "alternate_titles": [],
+      "publication_year": 2025,
+      "publication_date": "2025-09-16",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4414227001",
+        "doi": "https://doi.org/10.2118/226945-ms"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.2118/226945-ms",
+        "doi": "https://doi.org/10.2118/226945-ms",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.2118/226945-ms",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S7407086985",
+          "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4322614974",
+          "host_organization_name": "Society of Petroleum Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4322614974"
+          ],
+          "host_organization_lineage_names": [
+            "Society of Petroleum Engineers"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
+        "raw_type": "proceedings-article"
+      },
+      "parent_works": [
+        {
+          "id": "https://openalex.org/W7240129625",
+          "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
+          "link_type": "subwork"
+        }
+      ],
+      "lineage": [
+        "https://openalex.org/W4414227001",
+        "https://openalex.org/W7240129625"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-paper",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5074883327",
+            "display_name": "Bassam Tawabini",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0096-2723",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0096-2723"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bassam Tawabini",
+          "raw_affiliation_strings": [
+            "Geosciences Department, College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5034568196",
+            "display_name": "Mohammed Benaafi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6246-7835",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6246-7835"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mohammed Benaafi",
+          "raw_affiliation_strings": [
+            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5065157429",
+            "display_name": "Abdullah A. Basaleh",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5868-8579",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5868-8579"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdullah Basaleh",
+          "raw_affiliation_strings": [
+            "Geosciences Department, College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5059236531",
+            "display_name": "Abdullateef Abdullahi Ibrahim",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1586-507X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1586-507X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdullateef Ibrahim",
+          "raw_affiliation_strings": [
+            "Geosciences Department, College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 8.6985,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.93020193,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 69,
+        "max": 79
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10398",
+        "display_name": "Groundwater and Isotope Geochemistry",
+        "score": 0.9937000274658203,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1906",
+          "display_name": "Geochemistry and Petrology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10398",
+          "display_name": "Groundwater and Isotope Geochemistry",
+          "score": 0.9937000274658203,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10894",
+          "display_name": "Groundwater flow and contamination studies",
+          "score": 0.00279999990016222,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2305",
+            "display_name": "Environmental Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12773",
+          "display_name": "Water Quality and Resources Studies",
+          "score": 0.00139999995008111,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2312",
+            "display_name": "Water Science and Technology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/saltwater-intrusion",
+          "display_name": "saltwater intrusion",
+          "score": 0.9010000228881836
+        },
+        {
+          "id": "https://openalex.org/keywords/coastal-groundwater",
+          "display_name": "coastal groundwater",
+          "score": 0.7839999794960022
+        },
+        {
+          "id": "https://openalex.org/keywords/geochemical-evolution",
+          "display_name": "geochemical evolution",
+          "score": 0.8700000047683716
+        },
+        {
+          "id": "https://openalex.org/keywords/inverse-geochemical-modeling",
+          "display_name": "inverse geochemical modeling",
+          "score": 0.7919999957084656
+        },
+        {
+          "id": "https://openalex.org/keywords/mineral-dissolution-and-precipitation",
+          "display_name": "mineral dissolution and precipitation",
+          "score": 0.8399999737739563
+        },
+        {
+          "id": "https://openalex.org/keywords/cation-exchange",
+          "display_name": "cation exchange",
+          "score": 0.9990000128746033
+        },
+        {
+          "id": "https://openalex.org/keywords/adsorption",
+          "display_name": "adsorption",
+          "score": 0.7960000038146973
+        },
+        {
+          "id": "https://openalex.org/keywords/trace-element-mobilization",
+          "display_name": "trace element mobilization",
+          "score": 1
+        },
+        {
+          "id": "https://openalex.org/keywords/groundwater-quality",
+          "display_name": "groundwater quality",
+          "score": 0.7440000176429749
+        },
+        {
+          "id": "https://openalex.org/keywords/salinity-increase",
+          "display_name": "salinity increase",
+          "score": 0.6819999814033508
+        },
+        {
+          "id": "https://openalex.org/keywords/arid-regions",
+          "display_name": "arid regions",
+          "score": 0.6850000023841858
+        },
+        {
+          "id": "https://openalex.org/keywords/eastern-saudi-arabia",
+          "display_name": "eastern Saudi Arabia",
+          "score": 0.6159999966621399
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C75622301",
+          "wikidata": "https://www.wikidata.org/wiki/Q208791",
+          "display_name": "Aquifer",
+          "level": 3,
+          "score": 0.8126000165939331
+        },
+        {
+          "id": "https://openalex.org/C33556824",
+          "wikidata": "https://www.wikidata.org/wiki/Q179509",
+          "display_name": "Hydrogeology",
+          "level": 2,
+          "score": 0.7688999772071838
+        },
+        {
+          "id": "https://openalex.org/C174091901",
+          "wikidata": "https://www.wikidata.org/wiki/Q2670986",
+          "display_name": "Groundwater recharge",
+          "level": 4,
+          "score": 0.7473999857902527
+        },
+        {
+          "id": "https://openalex.org/C197248824",
+          "wikidata": "https://www.wikidata.org/wiki/Q184395",
+          "display_name": "Seawater",
+          "level": 2,
+          "score": 0.7416999936103821
+        },
+        {
+          "id": "https://openalex.org/C76177295",
+          "wikidata": "https://www.wikidata.org/wiki/Q161598",
+          "display_name": "Groundwater",
+          "level": 2,
+          "score": 0.7125999927520752
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.6481999754905701
+        },
+        {
+          "id": "https://openalex.org/C132594454",
+          "wikidata": "https://www.wikidata.org/wiki/Q2002254",
+          "display_name": "Saltwater intrusion",
+          "level": 4,
+          "score": 0.5002999901771545
+        },
+        {
+          "id": "https://openalex.org/C76886044",
+          "wikidata": "https://www.wikidata.org/wiki/Q2883300",
+          "display_name": "Hydrology (agriculture)",
+          "level": 2,
+          "score": 0.47609999775886536
+        },
+        {
+          "id": "https://openalex.org/C2780797713",
+          "wikidata": "https://www.wikidata.org/wiki/Q625376",
+          "display_name": "Water quality",
+          "level": 2,
+          "score": 0.4392000138759613
+        },
+        {
+          "id": "https://openalex.org/C129513315",
+          "wikidata": "https://www.wikidata.org/wiki/Q179615",
+          "display_name": "Salinity",
+          "level": 2,
+          "score": 0.42660000920295715
+        },
+        {
+          "id": "https://openalex.org/C2991897412",
+          "wikidata": "https://www.wikidata.org/wiki/Q2002254",
+          "display_name": "Seawater intrusion",
+          "level": 4,
+          "score": 0.41600000858306885
+        },
+        {
+          "id": "https://openalex.org/C39432304",
+          "wikidata": "https://www.wikidata.org/wiki/Q188847",
+          "display_name": "Environmental science",
+          "level": 0,
+          "score": 0.39969998598098755
+        },
+        {
+          "id": "https://openalex.org/C34682378",
+          "wikidata": "https://www.wikidata.org/wiki/Q351792",
+          "display_name": "Trace element",
+          "level": 2,
+          "score": 0.3944999873638153
+        },
+        {
+          "id": "https://openalex.org/C176650113",
+          "wikidata": "https://www.wikidata.org/wiki/Q370689",
+          "display_name": "Groundwater model",
+          "level": 5,
+          "score": 0.3630000054836273
+        },
+        {
+          "id": "https://openalex.org/C150772632",
+          "wikidata": "https://www.wikidata.org/wiki/Q1330709",
+          "display_name": "Arid",
+          "level": 2,
+          "score": 0.34529998898506165
+        },
+        {
+          "id": "https://openalex.org/C48663136",
+          "wikidata": "https://www.wikidata.org/wiki/Q5533965",
+          "display_name": "Geochemical modeling",
+          "level": 3,
+          "score": 0.3319999873638153
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.2879999876022339
+        },
+        {
+          "id": "https://openalex.org/C185734153",
+          "wikidata": "https://www.wikidata.org/wiki/Q31566",
+          "display_name": "Coastal plain",
+          "level": 2,
+          "score": 0.28130000829696655
+        },
+        {
+          "id": "https://openalex.org/C148043351",
+          "wikidata": "https://www.wikidata.org/wiki/Q4456944",
+          "display_name": "Current (fluid)",
+          "level": 2,
+          "score": 0.2800999879837036
+        },
+        {
+          "id": "https://openalex.org/C12129029",
+          "wikidata": "https://www.wikidata.org/wiki/Q5611025",
+          "display_name": "Groundwater discharge",
+          "level": 5,
+          "score": 0.2630000114440918
+        },
+        {
+          "id": "https://openalex.org/C159390177",
+          "wikidata": "https://www.wikidata.org/wiki/Q9161265",
+          "display_name": "Soil science",
+          "level": 1,
+          "score": 0.25099998712539673
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.2118/226945-ms",
+          "doi": "https://doi.org/10.2118/226945-ms",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.2118/226945-ms",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S7407086985",
+            "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4322614974",
+            "host_organization_name": "Society of Petroleum Engineers",
+            "host_organization_lineage": [
+              "https://openalex.org/P4322614974"
+            ],
+            "host_organization_lineage_names": [
+              "Society of Petroleum Engineers"
+            ],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
+          "raw_type": "proceedings-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "score": 0.8571000099182129,
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 27,
+      "referenced_works": [
+        "https://openalex.org/W1251722559",
+        "https://openalex.org/W1983913494",
+        "https://openalex.org/W2083652518",
+        "https://openalex.org/W2106174981",
+        "https://openalex.org/W2241867587",
+        "https://openalex.org/W2343945665",
+        "https://openalex.org/W2554199504",
+        "https://openalex.org/W2751752995",
+        "https://openalex.org/W2793854313",
+        "https://openalex.org/W2922809373",
+        "https://openalex.org/W2940524227",
+        "https://openalex.org/W3117699921",
+        "https://openalex.org/W3120546855",
+        "https://openalex.org/W3193436972",
+        "https://openalex.org/W4214945881",
+        "https://openalex.org/W4304806286",
+        "https://openalex.org/W4316039803",
+        "https://openalex.org/W4317932420",
+        "https://openalex.org/W4362580681",
+        "https://openalex.org/W4379878424",
+        "https://openalex.org/W4386011826",
+        "https://openalex.org/W4387519297",
+        "https://openalex.org/W4388666438",
+        "https://openalex.org/W4391052507",
+        "https://openalex.org/W4391197839",
+        "https://openalex.org/W4395010776",
+        "https://openalex.org/W4399386927"
+      ],
+      "related_works": [
+        "https://openalex.org/W4321501874",
+        "https://openalex.org/W7166021995",
+        "https://openalex.org/W7116927713",
+        "https://openalex.org/W4380590563",
+        "https://openalex.org/W4304806286",
+        "https://openalex.org/W3088284307",
+        "https://openalex.org/W4396922243",
+        "https://openalex.org/W2239324492",
+        "https://openalex.org/W4312405128",
+        "https://openalex.org/W3205039626"
+      ],
+      "abstract_inverted_index": {
+        "The": [
+          0,
+          27,
+          72,
+          134,
+          144,
+          173,
+          195,
+          211
+        ],
+        "study": [
+          1,
+          174,
+          212
+        ],
+        "aims": [
+          2
+        ],
+        "to": [
+          3,
+          58,
+          85,
+          103,
+          119,
+          140,
+          224
+        ],
+        "understand": [
+          4
+        ],
+        "the": [
+          5,
+          12,
+          32,
+          105,
+          121,
+          126,
+          130,
+          154,
+          163,
+          215,
+          226,
+          233
+        ],
+        "geochemical": [
+          6,
+          25,
+          33,
+          99,
+          115,
+          122,
+          142,
+          150,
+          197,
+          234
+        ],
+        "evolution": [
+          7,
+          235
+        ],
+        "of": [
+          8,
+          16,
+          108,
+          217,
+          228,
+          236
+        ],
+        "coastal": [
+          9,
+          14,
+          63,
+          91,
+          158,
+          237
+        ],
+        "groundwater": [
+          10,
+          87,
+          109,
+          164,
+          180,
+          205
+        ],
+        "in": [
+          11,
+          62,
+          89,
+          157,
+          179,
+          239
+        ],
+        "eastern": [
+          13
+        ],
+        "region": [
+          15
+        ],
+        "Saudi": [
+          17
+        ],
+        "Arabia": [
+          18
+        ],
+        "using": [
+          19,
+          65
+        ],
+        "integrated": [
+          20,
+          145,
+          218
+        ],
+        "lab-scale": [
+          21,
+          52,
+          146
+        ],
+        "experimental": [
+          22
+        ],
+        "and": [
+          23,
+          47,
+          70,
+          81,
+          148,
+          169,
+          186,
+          221
+        ],
+        "inverse": [
+          24,
+          149
+        ],
+        "modeling.": [
+          26
+        ],
+        "primary": [
+          28
+        ],
+        "focus": [
+          29
+        ],
+        "is": [
+          30
+        ],
+        "on": [
+          31,
+          41,
+          232
+        ],
+        "processes": [
+          34,
+          123
+        ],
+        "occurring": [
+          35
+        ],
+        "during": [
+          36,
+          111,
+          129,
+          183
+        ],
+        "seawater-groundwater": [
+          37
+        ],
+        "mixing": [
+          38,
+          193
+        ],
+        "with": [
+          39
+        ],
+        "emphasis": [
+          40
+        ],
+        "mineral": [
+          42
+        ],
+        "dissolution/precipitation,": [
+          43
+        ],
+        "cation": [
+          44
+        ],
+        "exchange,": [
+          45
+        ],
+        "adsorption,": [
+          46
+        ],
+        "trace": [
+          48,
+          170
+        ],
+        "element": [
+          49,
+          171
+        ],
+        "mobilization.": [
+          50,
+          172
+        ],
+        "3D": [
+          51
+        ],
+        "physical": [
+          53
+        ],
+        "experiments": [
+          54,
+          74,
+          220
+        ],
+        "were": [
+          55,
+          75,
+          138
+        ],
+        "carried": [
+          56
+        ],
+        "out": [
+          57
+        ],
+        "simulate": [
+          59,
+          86
+        ],
+        "seawater": [
+          60,
+          95,
+          112,
+          131,
+          155,
+          192,
+          229
+        ],
+        "intrusion": [
+          61,
+          132,
+          156
+        ],
+        "aquifers": [
+          64,
+          92,
+          159,
+          238
+        ],
+        "local": [
+          66
+        ],
+        "aquifer": [
+          67
+        ],
+        "materials,": [
+          68
+        ],
+        "groundwater,": [
+          69
+        ],
+        "seawater.": [
+          71
+        ],
+        "lab": [
+          73,
+          135,
+          219
+        ],
+        "conducted": [
+          76
+        ],
+        "under": [
+          77,
+          207
+        ],
+        "various": [
+          78
+        ],
+        "hydrogeological": [
+          79,
+          209
+        ],
+        "conditions": [
+          80
+        ],
+        "variable": [
+          82
+        ],
+        "control": [
+          83
+        ],
+        "factors": [
+          84
+        ],
+        "dynamics": [
+          88
+        ],
+        "sandy": [
+          90
+        ],
+        "impacted": [
+          93,
+          162
+        ],
+        "by": [
+          94
+        ],
+        "intrusion.": [
+          96,
+          113
+        ],
+        "Post-experiment": [
+          97
+        ],
+        "advanced": [
+          98
+        ],
+        "analysis": [
+          100
+        ],
+        "was": [
+          101,
+          117
+        ],
+        "performed": [
+          102,
+          118
+        ],
+        "describe": [
+          104
+        ],
+        "chemical": [
+          106
+        ],
+        "change": [
+          107
+        ],
+        "characteristics": [
+          110
+        ],
+        "Inverse": [
+          114
+        ],
+        "modeling": [
+          116,
+          151,
+          222
+        ],
+        "identify": [
+          120
+        ],
+        "that": [
+          124,
+          153,
+          176
+        ],
+        "controlled": [
+          125
+        ],
+        "water": [
+          127
+        ],
+        "chemistry": [
+          128
+        ],
+        "experiment.": [
+          133
+        ],
+        "experiment": [
+          136,
+          147
+        ],
+        "data": [
+          137
+        ],
+        "used": [
+          139
+        ],
+        "validate": [
+          141
+        ],
+        "models.": [
+          143
+        ],
+        "reveal": [
+          152
+        ],
+        "has": [
+          160
+        ],
+        "significantly": [
+          161
+        ],
+        "quality": [
+          165,
+          181,
+          206
+        ],
+        "through": [
+          166
+        ],
+        "increasing": [
+          167
+        ],
+        "salinity": [
+          168
+        ],
+        "showed": [
+          175
+        ],
+        "significant": [
+          177
+        ],
+        "changes": [
+          178
+        ],
+        "occurred": [
+          182
+        ],
+        "low": [
+          184
+        ],
+        "pumping": [
+          185
+        ],
+        "no": [
+          187
+        ],
+        "recharge": [
+          188
+        ],
+        "scenarios": [
+          189
+        ],
+        "within": [
+          190
+        ],
+        "high": [
+          191
+        ],
+        "zones.": [
+          194
+        ],
+        "validated": [
+          196
+        ],
+        "model": [
+          198
+        ],
+        "offers": [
+          199
+        ],
+        "a": [
+          200
+        ],
+        "reliable": [
+          201
+        ],
+        "prediction": [
+          202
+        ],
+        "tool": [
+          203
+        ],
+        "for": [
+          204
+        ],
+        "different": [
+          208
+        ],
+        "scenarios.": [
+          210
+        ],
+        "results": [
+          213
+        ],
+        "underscore": [
+          214
+        ],
+        "importance": [
+          216
+        ],
+        "approaches": [
+          223
+        ],
+        "improve": [
+          225
+        ],
+        "understanding": [
+          227
+        ],
+        "intrusion's": [
+          230
+        ],
+        "impact": [
+          231
+        ],
+        "arid": [
+          240
+        ],
+        "regions.": [
+          241
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414227001",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-07T08:38:52.554165",
+      "created_date": "2025-10-10T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W3009101121",
       "doi": null,
       "title": "Effect of Drill Cuttings Mechanical Properties on Filter Cake Properties and Mud-Filtrate Invasion",
@@ -69694,13 +70868,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.9965,
+      "fwci": 2.0179,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82971785,
+        "value": 0.83123249,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -70755,9 +71929,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9801999926567078,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9801999926567078
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -71467,1180 +72641,6 @@
       "created_date": "2024-12-14T00:00:00"
     },
     {
-      "id": "https://openalex.org/W4414227001",
-      "doi": "https://doi.org/10.2118/226945-ms",
-      "title": "Geochemical Evolution of Coastal Groundwater in Eastern Saudi Arabia: Insights from Lab-Scale Experiment and Inverse Geochemical Modeling",
-      "display_name": "Geochemical Evolution of Coastal Groundwater in Eastern Saudi Arabia: Insights from Lab-Scale Experiment and Inverse Geochemical Modeling",
-      "alternate_titles": [],
-      "publication_year": 2025,
-      "publication_date": "2025-09-16",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4414227001",
-        "doi": "https://doi.org/10.2118/226945-ms"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.2118/226945-ms",
-        "doi": "https://doi.org/10.2118/226945-ms",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.2118/226945-ms",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S7407086985",
-          "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/P4322614974",
-          "host_organization_name": "Society of Petroleum Engineers",
-          "host_organization_lineage": [
-            "https://openalex.org/P4322614974"
-          ],
-          "host_organization_lineage_names": [
-            "Society of Petroleum Engineers"
-          ],
-          "type": "conference"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
-        "raw_type": "proceedings-article"
-      },
-      "parent_works": [
-        {
-          "id": "https://openalex.org/W7240129625",
-          "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO) 2025",
-          "link_type": "subwork"
-        }
-      ],
-      "lineage": [
-        "https://openalex.org/W4414227001",
-        "https://openalex.org/W7240129625"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "conference-paper",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5074883327",
-            "display_name": "Bassam Tawabini",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-0096-2723",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-0096-2723"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Bassam Tawabini",
-          "raw_affiliation_strings": [
-            "Geosciences Department, College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5034568196",
-            "display_name": "Mohammed Benaafi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6246-7835",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6246-7835"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mohammed Benaafi",
-          "raw_affiliation_strings": [
-            "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5065157429",
-            "display_name": "Abdullah A. Basaleh",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-5868-8579",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-5868-8579"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdullah Basaleh",
-          "raw_affiliation_strings": [
-            "Geosciences Department, College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5059236531",
-            "display_name": "Abdullateef Abdullahi Ibrahim",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-1586-507X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-1586-507X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdullateef Ibrahim",
-          "raw_affiliation_strings": [
-            "Geosciences Department, College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geosciences Department, College of Petroleum Engineering & Geosciences, King Fahd University of Petroleum & Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I134085113"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 8.8295,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 1,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.93104963,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 69,
-        "max": 78
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10398",
-        "display_name": "Groundwater and Isotope Geochemistry",
-        "score": 0.9937000274658203,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1906",
-          "display_name": "Geochemistry and Petrology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10398",
-          "display_name": "Groundwater and Isotope Geochemistry",
-          "score": 0.9937000274658203,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10894",
-          "display_name": "Groundwater flow and contamination studies",
-          "score": 0.00279999990016222,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2305",
-            "display_name": "Environmental Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T12773",
-          "display_name": "Water Quality and Resources Studies",
-          "score": 0.00139999995008111,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2312",
-            "display_name": "Water Science and Technology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/saltwater-intrusion",
-          "display_name": "saltwater intrusion",
-          "score": 0.9010000228881836
-        },
-        {
-          "id": "https://openalex.org/keywords/coastal-groundwater",
-          "display_name": "coastal groundwater",
-          "score": 0.7839999794960022
-        },
-        {
-          "id": "https://openalex.org/keywords/geochemical-evolution",
-          "display_name": "geochemical evolution",
-          "score": 0.8700000047683716
-        },
-        {
-          "id": "https://openalex.org/keywords/inverse-geochemical-modeling",
-          "display_name": "inverse geochemical modeling",
-          "score": 0.7919999957084656
-        },
-        {
-          "id": "https://openalex.org/keywords/mineral-dissolution-and-precipitation",
-          "display_name": "mineral dissolution and precipitation",
-          "score": 0.8399999737739563
-        },
-        {
-          "id": "https://openalex.org/keywords/cation-exchange",
-          "display_name": "cation exchange",
-          "score": 0.9990000128746033
-        },
-        {
-          "id": "https://openalex.org/keywords/adsorption",
-          "display_name": "adsorption",
-          "score": 0.7960000038146973
-        },
-        {
-          "id": "https://openalex.org/keywords/trace-element-mobilization",
-          "display_name": "trace element mobilization",
-          "score": 1
-        },
-        {
-          "id": "https://openalex.org/keywords/groundwater-quality",
-          "display_name": "groundwater quality",
-          "score": 0.7440000176429749
-        },
-        {
-          "id": "https://openalex.org/keywords/salinity-increase",
-          "display_name": "salinity increase",
-          "score": 0.6819999814033508
-        },
-        {
-          "id": "https://openalex.org/keywords/arid-regions",
-          "display_name": "arid regions",
-          "score": 0.6850000023841858
-        },
-        {
-          "id": "https://openalex.org/keywords/eastern-saudi-arabia",
-          "display_name": "eastern Saudi Arabia",
-          "score": 0.6159999966621399
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C75622301",
-          "wikidata": "https://www.wikidata.org/wiki/Q208791",
-          "display_name": "Aquifer",
-          "level": 3,
-          "score": 0.8126000165939331
-        },
-        {
-          "id": "https://openalex.org/C33556824",
-          "wikidata": "https://www.wikidata.org/wiki/Q179509",
-          "display_name": "Hydrogeology",
-          "level": 2,
-          "score": 0.7688999772071838
-        },
-        {
-          "id": "https://openalex.org/C174091901",
-          "wikidata": "https://www.wikidata.org/wiki/Q2670986",
-          "display_name": "Groundwater recharge",
-          "level": 4,
-          "score": 0.7473999857902527
-        },
-        {
-          "id": "https://openalex.org/C197248824",
-          "wikidata": "https://www.wikidata.org/wiki/Q184395",
-          "display_name": "Seawater",
-          "level": 2,
-          "score": 0.7416999936103821
-        },
-        {
-          "id": "https://openalex.org/C76177295",
-          "wikidata": "https://www.wikidata.org/wiki/Q161598",
-          "display_name": "Groundwater",
-          "level": 2,
-          "score": 0.7125999927520752
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.6481999754905701
-        },
-        {
-          "id": "https://openalex.org/C132594454",
-          "wikidata": "https://www.wikidata.org/wiki/Q2002254",
-          "display_name": "Saltwater intrusion",
-          "level": 4,
-          "score": 0.5002999901771545
-        },
-        {
-          "id": "https://openalex.org/C76886044",
-          "wikidata": "https://www.wikidata.org/wiki/Q2883300",
-          "display_name": "Hydrology (agriculture)",
-          "level": 2,
-          "score": 0.47609999775886536
-        },
-        {
-          "id": "https://openalex.org/C2780797713",
-          "wikidata": "https://www.wikidata.org/wiki/Q625376",
-          "display_name": "Water quality",
-          "level": 2,
-          "score": 0.4392000138759613
-        },
-        {
-          "id": "https://openalex.org/C129513315",
-          "wikidata": "https://www.wikidata.org/wiki/Q179615",
-          "display_name": "Salinity",
-          "level": 2,
-          "score": 0.42660000920295715
-        },
-        {
-          "id": "https://openalex.org/C2991897412",
-          "wikidata": "https://www.wikidata.org/wiki/Q2002254",
-          "display_name": "Seawater intrusion",
-          "level": 4,
-          "score": 0.41600000858306885
-        },
-        {
-          "id": "https://openalex.org/C39432304",
-          "wikidata": "https://www.wikidata.org/wiki/Q188847",
-          "display_name": "Environmental science",
-          "level": 0,
-          "score": 0.39969998598098755
-        },
-        {
-          "id": "https://openalex.org/C34682378",
-          "wikidata": "https://www.wikidata.org/wiki/Q351792",
-          "display_name": "Trace element",
-          "level": 2,
-          "score": 0.3944999873638153
-        },
-        {
-          "id": "https://openalex.org/C176650113",
-          "wikidata": "https://www.wikidata.org/wiki/Q370689",
-          "display_name": "Groundwater model",
-          "level": 5,
-          "score": 0.3630000054836273
-        },
-        {
-          "id": "https://openalex.org/C150772632",
-          "wikidata": "https://www.wikidata.org/wiki/Q1330709",
-          "display_name": "Arid",
-          "level": 2,
-          "score": 0.34529998898506165
-        },
-        {
-          "id": "https://openalex.org/C48663136",
-          "wikidata": "https://www.wikidata.org/wiki/Q5533965",
-          "display_name": "Geochemical modeling",
-          "level": 3,
-          "score": 0.3319999873638153
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.2879999876022339
-        },
-        {
-          "id": "https://openalex.org/C185734153",
-          "wikidata": "https://www.wikidata.org/wiki/Q31566",
-          "display_name": "Coastal plain",
-          "level": 2,
-          "score": 0.28130000829696655
-        },
-        {
-          "id": "https://openalex.org/C148043351",
-          "wikidata": "https://www.wikidata.org/wiki/Q4456944",
-          "display_name": "Current (fluid)",
-          "level": 2,
-          "score": 0.2800999879837036
-        },
-        {
-          "id": "https://openalex.org/C12129029",
-          "wikidata": "https://www.wikidata.org/wiki/Q5611025",
-          "display_name": "Groundwater discharge",
-          "level": 5,
-          "score": 0.2630000114440918
-        },
-        {
-          "id": "https://openalex.org/C159390177",
-          "wikidata": "https://www.wikidata.org/wiki/Q9161265",
-          "display_name": "Soil science",
-          "level": 1,
-          "score": 0.25099998712539673
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.2118/226945-ms",
-          "doi": "https://doi.org/10.2118/226945-ms",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.2118/226945-ms",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S7407086985",
-            "display_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/P4322614974",
-            "host_organization_name": "Society of Petroleum Engineers",
-            "host_organization_lineage": [
-              "https://openalex.org/P4322614974"
-            ],
-            "host_organization_lineage_names": [
-              "Society of Petroleum Engineers"
-            ],
-            "type": "conference"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Middle East Oil, Gas and Geosciences Show (MEOS GEO)",
-          "raw_type": "proceedings-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8571000099182129
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 27,
-      "referenced_works": [
-        "https://openalex.org/W1251722559",
-        "https://openalex.org/W1983913494",
-        "https://openalex.org/W2083652518",
-        "https://openalex.org/W2106174981",
-        "https://openalex.org/W2241867587",
-        "https://openalex.org/W2343945665",
-        "https://openalex.org/W2554199504",
-        "https://openalex.org/W2751752995",
-        "https://openalex.org/W2793854313",
-        "https://openalex.org/W2922809373",
-        "https://openalex.org/W2940524227",
-        "https://openalex.org/W3117699921",
-        "https://openalex.org/W3120546855",
-        "https://openalex.org/W3193436972",
-        "https://openalex.org/W4214945881",
-        "https://openalex.org/W4304806286",
-        "https://openalex.org/W4316039803",
-        "https://openalex.org/W4317932420",
-        "https://openalex.org/W4362580681",
-        "https://openalex.org/W4379878424",
-        "https://openalex.org/W4386011826",
-        "https://openalex.org/W4387519297",
-        "https://openalex.org/W4388666438",
-        "https://openalex.org/W4391052507",
-        "https://openalex.org/W4391197839",
-        "https://openalex.org/W4395010776",
-        "https://openalex.org/W4399386927"
-      ],
-      "related_works": [
-        "https://openalex.org/W4321501874",
-        "https://openalex.org/W7166021995",
-        "https://openalex.org/W7116927713",
-        "https://openalex.org/W4380590563",
-        "https://openalex.org/W4304806286",
-        "https://openalex.org/W3088284307",
-        "https://openalex.org/W4396922243",
-        "https://openalex.org/W2239324492",
-        "https://openalex.org/W4312405128",
-        "https://openalex.org/W3205039626"
-      ],
-      "abstract_inverted_index": {
-        "The": [
-          0,
-          27,
-          72,
-          134,
-          144,
-          173,
-          195,
-          211
-        ],
-        "study": [
-          1,
-          174,
-          212
-        ],
-        "aims": [
-          2
-        ],
-        "to": [
-          3,
-          58,
-          85,
-          103,
-          119,
-          140,
-          224
-        ],
-        "understand": [
-          4
-        ],
-        "the": [
-          5,
-          12,
-          32,
-          105,
-          121,
-          126,
-          130,
-          154,
-          163,
-          215,
-          226,
-          233
-        ],
-        "geochemical": [
-          6,
-          25,
-          33,
-          99,
-          115,
-          122,
-          142,
-          150,
-          197,
-          234
-        ],
-        "evolution": [
-          7,
-          235
-        ],
-        "of": [
-          8,
-          16,
-          108,
-          217,
-          228,
-          236
-        ],
-        "coastal": [
-          9,
-          14,
-          63,
-          91,
-          158,
-          237
-        ],
-        "groundwater": [
-          10,
-          87,
-          109,
-          164,
-          180,
-          205
-        ],
-        "in": [
-          11,
-          62,
-          89,
-          157,
-          179,
-          239
-        ],
-        "eastern": [
-          13
-        ],
-        "region": [
-          15
-        ],
-        "Saudi": [
-          17
-        ],
-        "Arabia": [
-          18
-        ],
-        "using": [
-          19,
-          65
-        ],
-        "integrated": [
-          20,
-          145,
-          218
-        ],
-        "lab-scale": [
-          21,
-          52,
-          146
-        ],
-        "experimental": [
-          22
-        ],
-        "and": [
-          23,
-          47,
-          70,
-          81,
-          148,
-          169,
-          186,
-          221
-        ],
-        "inverse": [
-          24,
-          149
-        ],
-        "modeling.": [
-          26
-        ],
-        "primary": [
-          28
-        ],
-        "focus": [
-          29
-        ],
-        "is": [
-          30
-        ],
-        "on": [
-          31,
-          41,
-          232
-        ],
-        "processes": [
-          34,
-          123
-        ],
-        "occurring": [
-          35
-        ],
-        "during": [
-          36,
-          111,
-          129,
-          183
-        ],
-        "seawater-groundwater": [
-          37
-        ],
-        "mixing": [
-          38,
-          193
-        ],
-        "with": [
-          39
-        ],
-        "emphasis": [
-          40
-        ],
-        "mineral": [
-          42
-        ],
-        "dissolution/precipitation,": [
-          43
-        ],
-        "cation": [
-          44
-        ],
-        "exchange,": [
-          45
-        ],
-        "adsorption,": [
-          46
-        ],
-        "trace": [
-          48,
-          170
-        ],
-        "element": [
-          49,
-          171
-        ],
-        "mobilization.": [
-          50,
-          172
-        ],
-        "3D": [
-          51
-        ],
-        "physical": [
-          53
-        ],
-        "experiments": [
-          54,
-          74,
-          220
-        ],
-        "were": [
-          55,
-          75,
-          138
-        ],
-        "carried": [
-          56
-        ],
-        "out": [
-          57
-        ],
-        "simulate": [
-          59,
-          86
-        ],
-        "seawater": [
-          60,
-          95,
-          112,
-          131,
-          155,
-          192,
-          229
-        ],
-        "intrusion": [
-          61,
-          132,
-          156
-        ],
-        "aquifers": [
-          64,
-          92,
-          159,
-          238
-        ],
-        "local": [
-          66
-        ],
-        "aquifer": [
-          67
-        ],
-        "materials,": [
-          68
-        ],
-        "groundwater,": [
-          69
-        ],
-        "seawater.": [
-          71
-        ],
-        "lab": [
-          73,
-          135,
-          219
-        ],
-        "conducted": [
-          76
-        ],
-        "under": [
-          77,
-          207
-        ],
-        "various": [
-          78
-        ],
-        "hydrogeological": [
-          79,
-          209
-        ],
-        "conditions": [
-          80
-        ],
-        "variable": [
-          82
-        ],
-        "control": [
-          83
-        ],
-        "factors": [
-          84
-        ],
-        "dynamics": [
-          88
-        ],
-        "sandy": [
-          90
-        ],
-        "impacted": [
-          93,
-          162
-        ],
-        "by": [
-          94
-        ],
-        "intrusion.": [
-          96,
-          113
-        ],
-        "Post-experiment": [
-          97
-        ],
-        "advanced": [
-          98
-        ],
-        "analysis": [
-          100
-        ],
-        "was": [
-          101,
-          117
-        ],
-        "performed": [
-          102,
-          118
-        ],
-        "describe": [
-          104
-        ],
-        "chemical": [
-          106
-        ],
-        "change": [
-          107
-        ],
-        "characteristics": [
-          110
-        ],
-        "Inverse": [
-          114
-        ],
-        "modeling": [
-          116,
-          151,
-          222
-        ],
-        "identify": [
-          120
-        ],
-        "that": [
-          124,
-          153,
-          176
-        ],
-        "controlled": [
-          125
-        ],
-        "water": [
-          127
-        ],
-        "chemistry": [
-          128
-        ],
-        "experiment.": [
-          133
-        ],
-        "experiment": [
-          136,
-          147
-        ],
-        "data": [
-          137
-        ],
-        "used": [
-          139
-        ],
-        "validate": [
-          141
-        ],
-        "models.": [
-          143
-        ],
-        "reveal": [
-          152
-        ],
-        "has": [
-          160
-        ],
-        "significantly": [
-          161
-        ],
-        "quality": [
-          165,
-          181,
-          206
-        ],
-        "through": [
-          166
-        ],
-        "increasing": [
-          167
-        ],
-        "salinity": [
-          168
-        ],
-        "showed": [
-          175
-        ],
-        "significant": [
-          177
-        ],
-        "changes": [
-          178
-        ],
-        "occurred": [
-          182
-        ],
-        "low": [
-          184
-        ],
-        "pumping": [
-          185
-        ],
-        "no": [
-          187
-        ],
-        "recharge": [
-          188
-        ],
-        "scenarios": [
-          189
-        ],
-        "within": [
-          190
-        ],
-        "high": [
-          191
-        ],
-        "zones.": [
-          194
-        ],
-        "validated": [
-          196
-        ],
-        "model": [
-          198
-        ],
-        "offers": [
-          199
-        ],
-        "a": [
-          200
-        ],
-        "reliable": [
-          201
-        ],
-        "prediction": [
-          202
-        ],
-        "tool": [
-          203
-        ],
-        "for": [
-          204
-        ],
-        "different": [
-          208
-        ],
-        "scenarios.": [
-          210
-        ],
-        "results": [
-          213
-        ],
-        "underscore": [
-          214
-        ],
-        "importance": [
-          216
-        ],
-        "approaches": [
-          223
-        ],
-        "improve": [
-          225
-        ],
-        "understanding": [
-          227
-        ],
-        "intrusion's": [
-          230
-        ],
-        "impact": [
-          231
-        ],
-        "arid": [
-          240
-        ],
-        "regions.": [
-          241
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414227001",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-12-07T08:38:52.554165",
-      "created_date": "2025-10-10T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W4315434479",
       "doi": "https://doi.org/10.1155/2023/1093287",
       "title": "Impact of Quartz/Argillaceous Sandstone and Siliceous/Kaolinitic Claystone Contamination of Drilling Fluid and Filter Cake Properties",
@@ -72952,13 +72952,13 @@
         "currency": "USD",
         "value_usd": 2000
       },
-      "fwci": 0.2503,
+      "fwci": 0.2397,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.39181583,
+        "value": 0.36323863,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -74170,10 +74170,14 @@
           "listed_in": [
             "cwts-core"
           ],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4320800804",
+          "host_organization_name": "European Geosciences Union",
+          "host_organization_lineage": [
+            "https://openalex.org/P4320800804"
+          ],
+          "host_organization_lineage_names": [
+            "European Geosciences Union"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -74556,10 +74560,14 @@
             "listed_in": [
               "cwts-core"
             ],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4320800804",
+            "host_organization_name": "European Geosciences Union",
+            "host_organization_lineage": [
+              "https://openalex.org/P4320800804"
+            ],
+            "host_organization_lineage_names": [
+              "European Geosciences Union"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -75171,7 +75179,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2021-07-19T00:00:00"
     },
     {
@@ -75424,13 +75432,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.7153,
+      "fwci": 1.7383,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80773214,
+        "value": 0.80771858,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -76354,10 +76362,14 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4322614974",
+          "host_organization_name": "Society of Petroleum Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4322614974"
+          ],
+          "host_organization_lineage_names": [
+            "Society of Petroleum Engineers"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -76569,13 +76581,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4015,
+      "fwci": 0.4036,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.43813416,
+        "value": 0.44019608,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -76823,10 +76835,14 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4322614974",
+            "host_organization_name": "Society of Petroleum Engineers",
+            "host_organization_lineage": [
+              "https://openalex.org/P4322614974"
+            ],
+            "host_organization_lineage_names": [
+              "Society of Petroleum Engineers"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -77583,7 +77599,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2019-03-22T00:00:00"
     },
     {
@@ -78095,9 +78111,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9090999960899353,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -80341,10 +80357,14 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4404685331",
+          "host_organization_name": "EAGE Publications bv",
+          "host_organization_lineage": [
+            "https://openalex.org/P4404685331"
+          ],
+          "host_organization_lineage_names": [
+            "EAGE Publications bv"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -80881,10 +80901,14 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4404685331",
+            "host_organization_name": "EAGE Publications bv",
+            "host_organization_lineage": [
+              "https://openalex.org/P4404685331"
+            ],
+            "host_organization_lineage_names": [
+              "EAGE Publications bv"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -80914,10 +80938,14 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4404685331",
+          "host_organization_name": "EAGE Publications bv",
+          "host_organization_lineage": [
+            "https://openalex.org/P4404685331"
+          ],
+          "host_organization_lineage_names": [
+            "EAGE Publications bv"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -81606,7 +81634,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2539001916",
       "counts_by_year": [],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-10-28T00:00:00"
     },
     {
@@ -83041,10 +83069,14 @@
           "listed_in": [
             "cwts-core"
           ],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4320800804",
+          "host_organization_name": "European Geosciences Union",
+          "host_organization_lineage": [
+            "https://openalex.org/P4320800804"
+          ],
+          "host_organization_lineage_names": [
+            "European Geosciences Union"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -83339,10 +83371,14 @@
             "listed_in": [
               "cwts-core"
             ],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4320800804",
+            "host_organization_name": "European Geosciences Union",
+            "host_organization_lineage": [
+              "https://openalex.org/P4320800804"
+            ],
+            "host_organization_lineage_names": [
+              "European Geosciences Union"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -83381,7 +83417,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3028085658",
       "counts_by_year": [],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2020-05-29T00:00:00"
     },
     {
@@ -83416,10 +83452,14 @@
           "listed_in": [
             "cwts-core"
           ],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4320800804",
+          "host_organization_name": "European Geosciences Union",
+          "host_organization_lineage": [
+            "https://openalex.org/P4320800804"
+          ],
+          "host_organization_lineage_names": [
+            "European Geosciences Union"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -83757,10 +83797,14 @@
             "listed_in": [
               "cwts-core"
             ],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4320800804",
+            "host_organization_name": "European Geosciences Union",
+            "host_organization_lineage": [
+              "https://openalex.org/P4320800804"
+            ],
+            "host_organization_lineage_names": [
+              "European Geosciences Union"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -83799,7 +83843,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3043618361",
       "counts_by_year": [],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2020-07-23T00:00:00"
     },
     {
@@ -84399,9 +84443,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.6875,
           "display_name": "Zero hunger",
-          "id": "https://metadata.un.org/sdg/2",
-          "score": 0.6875
+          "id": "https://metadata.un.org/sdg/2"
         }
       ],
       "study_designs": [],
@@ -85519,9 +85563,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9090999960899353,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -87034,9 +87078,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -88345,14 +88389,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.7811999917030334,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 0.7811999917030334
+          "id": "https://metadata.un.org/sdg/12"
         }
       ],
       "study_designs": [],
@@ -89589,9 +89633,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -91007,14 +91051,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Sustainable cities and communities",
-          "id": "https://metadata.un.org/sdg/11",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/11"
         },
         {
+          "score": 0.9786999821662903,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -91849,9 +91893,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -92399,14 +92443,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 1,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/12"
         }
       ],
       "study_designs": [],
@@ -93408,9 +93452,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -93704,6 +93748,17 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
+              "id": "https://openalex.org/I118185606",
+              "display_name": "Aga Khan University",
+              "ror": "https://ror.org/03gd0dm95",
+              "country_code": "PK",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I118185606",
+                "https://openalex.org/I4210114929"
+              ]
+            },
+            {
               "id": "https://openalex.org/I134542131",
               "display_name": "University of Ilorin",
               "ror": "https://ror.org/032kdwk38",
@@ -93737,6 +93792,7 @@
           "countries": [
             "CA",
             "NG",
+            "PK",
             "TZ"
           ],
           "is_corresponding": true,
@@ -93752,6 +93808,7 @@
             {
               "raw_affiliation_string": "Arusha Climate and Environmental Research Centre, Aga Khan University, Arusha 23201, Tanzania",
               "institution_ids": [
+                "https://openalex.org/I118185606",
                 "https://openalex.org/I4210129917"
               ]
             },
@@ -93771,13 +93828,14 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 5,
-      "institutions_distinct_count": 5,
+      "countries_distinct_count": 6,
+      "institutions_distinct_count": 6,
       "corresponding_author_ids": [
         "https://openalex.org/A5004410885",
         "https://openalex.org/A5006012418"
       ],
       "corresponding_institution_ids": [
+        "https://openalex.org/I118185606",
         "https://openalex.org/I134085113",
         "https://openalex.org/I134542131",
         "https://openalex.org/I18014758",
@@ -94214,14 +94272,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.4943999946117401,
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9",
-          "score": 0.4943999946117401
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -94836,7 +94894,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7167513601",
       "counts_by_year": [],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2026-07-07T00:00:00"
     },
     {
@@ -95488,19 +95546,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Sustainable cities and communities",
-          "id": "https://metadata.un.org/sdg/11",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/11"
         },
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -98318,19 +98376,19 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9333000183105469,
           "display_name": "Sustainable cities and communities",
-          "id": "https://metadata.un.org/sdg/11",
-          "score": 0.9333000183105469
+          "id": "https://metadata.un.org/sdg/11"
         },
         {
+          "score": 0.8571000099182129,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8571000099182129
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.821399986743927,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -100008,14 +100066,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Sustainable cities and communities",
-          "id": "https://metadata.un.org/sdg/11",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/11"
         },
         {
+          "score": 0.821399986743927,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -101385,9 +101443,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9090999960899353,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -102843,9 +102901,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [
@@ -102855,7 +102913,13 @@
         }
       ],
       "awards": [],
-      "funders": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322323",
+          "display_name": "King Fahd University of Petroleum and Minerals",
+          "ror": "https://ror.org/03yez3163"
+        }
+      ],
       "has_content": {
         "pdf": true,
         "grobid_xml": true
@@ -103580,7 +103644,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7225141482",
       "counts_by_year": [],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2026-11-04T00:00:00"
     },
     {
@@ -104306,19 +104370,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9208999872207642,
           "display_name": "Zero hunger",
-          "id": "https://metadata.un.org/sdg/2",
-          "score": 0.9208999872207642
+          "id": "https://metadata.un.org/sdg/2"
         },
         {
+          "score": 0.9090999960899353,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.9090999960899353
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],

@@ -59,24 +59,7 @@
           2023,
           2022,
           2021,
-          2017,
-          2016,
-          2008
-        ]
-      },
-      {
-        "institution": {
-          "id": "https://openalex.org/I4210110695",
-          "ror": "https://ror.org/01xf5pq20",
-          "display_name": "Université Tunis Carthage",
-          "country_code": "TN",
-          "type": "education",
-          "lineage": [
-            "https://openalex.org/I4210110695"
-          ]
-        },
-        "years": [
-          2022
+          2017
         ]
       },
       {
@@ -199,7 +182,7 @@
       {
         "id": "https://openalex.org/T13205",
         "display_name": "Geological and Geophysical Studies Worldwide",
-        "value": 0.0000986,
+        "value": 0.0000979,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -216,7 +199,7 @@
       {
         "id": "https://openalex.org/T11672",
         "display_name": "Recycling and utilization of industrial and municipal waste in materials production",
-        "value": 0.0000265,
+        "value": 0.0000264,
         "subfield": {
           "id": "https://openalex.org/subfields/2215",
           "display_name": "Building and Construction"
@@ -458,7 +441,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5051221143",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5051221143",
-    "updated_date": "2026-12-07T09:39:41",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1123,8 +1106,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W176213037.pdf",
@@ -2219,8 +2202,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -2432,21 +2415,8 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I179097149",
-              "display_name": "University of Carthage",
-              "ror": "https://ror.org/057x6za15",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I179097149"
-              ]
-            }
-          ],
-          "countries": [
-            "TN"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Mohamed Benmohamed",
@@ -2458,9 +2428,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Département de Géologie, Faculté des Sciences de Bizerte, Zarzouna, 7021 Bizerte, Tunisia",
-              "institution_ids": [
-                "https://openalex.org/I179097149"
-              ]
+              "institution_ids": []
             },
             {
               "raw_affiliation_string": "UR05/13-01, Physique des Matériaux Lamellaires et Nanomatériaux Hybrides (PMLNMH), Faculté des Sciences de Bizerte, 7021 Zarzouna, Tunisia",
@@ -2478,21 +2446,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I179097149",
-              "display_name": "University of Carthage",
-              "ror": "https://ror.org/057x6za15",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I179097149"
-              ]
-            }
-          ],
-          "countries": [
-            "TN"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Rabah Alouani",
@@ -2503,9 +2458,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Département de Géologie, Faculté des Sciences de Bizerte, Zarzouna, 7021 Bizerte, Tunisia",
-              "institution_ids": [
-                "https://openalex.org/I179097149"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -2594,14 +2547,12 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
       "corresponding_author_ids": [
         "https://openalex.org/A5101690321"
       ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I179097149"
-      ],
+      "corresponding_institution_ids": [],
       "apc_list": {
         "value": 1630,
         "currency": "USD",
@@ -2612,13 +2563,13 @@
         "currency": "USD",
         "value_usd": 1630
       },
-      "fwci": 1.2795,
+      "fwci": 1.2611,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 43,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78608388,
+        "value": 0.78325877,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3035,8 +2986,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2400592313.pdf",
@@ -3457,7 +3408,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4048,8 +3999,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -4355,21 +4306,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I179097149",
-              "display_name": "University of Carthage",
-              "ror": "https://ror.org/057x6za15",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I179097149"
-              ]
-            }
-          ],
-          "countries": [
-            "TN"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Rabah Alouani",
@@ -4380,9 +4318,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Département de géologie, faculté des sciences de Bizerte, 7021 Zerzouna Bizerte, Tunisie",
-              "institution_ids": [
-                "https://openalex.org/I179097149"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -4441,7 +4377,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 4,
+      "institutions_distinct_count": 3,
       "corresponding_author_ids": [
         "https://openalex.org/A5103919369"
       ],
@@ -4656,8 +4592,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -5162,7 +5098,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5754,19 +5690,19 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/12",
+          "score": 1,
           "display_name": "Responsible consumption and production",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/12"
         },
         {
-          "id": "https://metadata.un.org/sdg/6",
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "id": "https://metadata.un.org/sdg/9",
+          "score": 0.4943999946117401,
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.4943999946117401
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -5794,8 +5730,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4403532362.pdf",
@@ -7220,8 +7156,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1966461395.pdf",
@@ -7918,8 +7854,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -8870,8 +8806,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 38,
@@ -9223,13 +9159,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5536,
+      "fwci": 0.5603,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.49821861,
+        "value": 0.49871685,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9478,8 +9414,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 46,
@@ -10120,13 +10056,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.6478,
+      "fwci": 1.6691,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.724856,
+        "value": 0.7286671,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10329,8 +10265,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -11279,8 +11215,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 44,
@@ -12162,8 +12098,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4385952766.pdf",
@@ -12982,7 +12918,7 @@
           "author_position": "middle",
           "author": {
             "id": "https://openalex.org/A5015559304",
-            "display_name": "M. Hachani",
+            "display_name": "Mondher Hachani",
             "type": null,
             "orcid": "https://orcid.org/0000-0002-9658-6346",
             "observed_orcids": [
@@ -13372,8 +13308,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -13612,7 +13548,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -14080,8 +14016,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -14836,8 +14772,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3140554541.pdf",
@@ -15337,16 +15273,6 @@
               "lineage": [
                 "https://openalex.org/I179097149"
               ]
-            },
-            {
-              "id": "https://openalex.org/I4210110695",
-              "display_name": "Université Tunis Carthage",
-              "ror": "https://ror.org/01xf5pq20",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4210110695"
-              ]
             }
           ],
           "countries": [
@@ -15364,8 +15290,7 @@
             {
               "raw_affiliation_string": "Département Des Sciences de La Terre, Faculté Des Sciences, de Bizerte, Université de Carthage, Bizerte, Tunisia",
               "institution_ids": [
-                "https://openalex.org/I179097149",
-                "https://openalex.org/I4210110695"
+                "https://openalex.org/I179097149"
               ]
             },
             {
@@ -15437,16 +15362,6 @@
               "lineage": [
                 "https://openalex.org/I179097149"
               ]
-            },
-            {
-              "id": "https://openalex.org/I4210110695",
-              "display_name": "Université Tunis Carthage",
-              "ror": "https://ror.org/01xf5pq20",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4210110695"
-              ]
             }
           ],
           "countries": [
@@ -15463,8 +15378,7 @@
             {
               "raw_affiliation_string": "Département Des Sciences de La Terre, Faculté Des Sciences, de Bizerte, Université de Carthage, Bizerte, Tunisia",
               "institution_ids": [
-                "https://openalex.org/I179097149",
-                "https://openalex.org/I4210110695"
+                "https://openalex.org/I179097149"
               ]
             }
           ]
@@ -15515,16 +15429,6 @@
               "lineage": [
                 "https://openalex.org/I179097149"
               ]
-            },
-            {
-              "id": "https://openalex.org/I4210110695",
-              "display_name": "Université Tunis Carthage",
-              "ror": "https://ror.org/01xf5pq20",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4210110695"
-              ]
             }
           ],
           "countries": [
@@ -15541,8 +15445,7 @@
             {
               "raw_affiliation_string": "Département Des Sciences de La Terre, Faculté Des Sciences, de Bizerte, Université de Carthage, Bizerte, Tunisia",
               "institution_ids": [
-                "https://openalex.org/I179097149",
-                "https://openalex.org/I4210110695"
+                "https://openalex.org/I179097149"
               ]
             }
           ]
@@ -15591,13 +15494,12 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 2,
+      "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5101690321"
       ],
       "corresponding_institution_ids": [
-        "https://openalex.org/I179097149",
-        "https://openalex.org/I4210110695"
+        "https://openalex.org/I179097149"
       ],
       "apc_list": {
         "value": 2890,
@@ -15853,8 +15755,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 40,
@@ -15914,7 +15816,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4282965061",
       "counts_by_year": [],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2022-06-17T00:00:00"
     },
     {
@@ -16555,8 +16457,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4386418130.pdf",
@@ -17318,8 +17220,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -18058,8 +17960,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7124470295.pdf",
@@ -19287,17 +19189,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/12",
+          "score": 0.7811999917030334,
           "display_name": "Responsible consumption and production",
-          "score": 0.7811999917030334
+          "id": "https://metadata.un.org/sdg/12"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 22,
@@ -19419,6 +19321,20 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
+              "id": "https://openalex.org/I4210091225",
+              "display_name": "Histoire Naturelle des Humanités Préhistoriques",
+              "ror": "https://ror.org/00c3ta789",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I151295451",
+                "https://openalex.org/I4210091225",
+                "https://openalex.org/I4210107625",
+                "https://openalex.org/I4210123595"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4405279777",
               "display_name": "Muséum de Toulouse",
               "ror": "https://ror.org/01zq1k742",
@@ -19443,6 +19359,7 @@
             {
               "raw_affiliation_string": "Centre d’ACP, 47 rue Théron Périé, BP 30205, F- 81104 Castres cedex (France) et Muséum d’Histoire Naturelle de Toulouse, F- 31000, Toulouse (France)",
               "institution_ids": [
+                "https://openalex.org/I4210091225",
                 "https://openalex.org/I4405279777"
               ]
             }
@@ -19513,16 +19430,6 @@
               "lineage": [
                 "https://openalex.org/I108714496"
               ]
-            },
-            {
-              "id": "https://openalex.org/I63596082",
-              "display_name": "Tunis El Manar University",
-              "ror": "https://ror.org/029cgt552",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I63596082"
-              ]
             }
           ],
           "countries": [
@@ -19539,8 +19446,7 @@
             {
               "raw_affiliation_string": "Département de géologie, faculté des sciences de Tunis, 1060 El Manar II, Tunis (Tunisie)",
               "institution_ids": [
-                "https://openalex.org/I108714496",
-                "https://openalex.org/I63596082"
+                "https://openalex.org/I108714496"
               ]
             }
           ]
@@ -19944,8 +19850,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -19965,7 +19871,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7128998757",
       "counts_by_year": [],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2026-02-17T00:00:00"
     },
     {
@@ -20044,6 +19950,20 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
+              "id": "https://openalex.org/I4210091225",
+              "display_name": "Histoire Naturelle des Humanités Préhistoriques",
+              "ror": "https://ror.org/00c3ta789",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I151295451",
+                "https://openalex.org/I4210091225",
+                "https://openalex.org/I4210107625",
+                "https://openalex.org/I4210123595"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4405279777",
               "display_name": "Muséum de Toulouse",
               "ror": "https://ror.org/01zq1k742",
@@ -20068,6 +19988,7 @@
             {
               "raw_affiliation_string": "Centre d’ACP, 47 rue Théron Périé, BP 30205, F- 81104 Castres cedex (France) et Muséum d’Histoire Naturelle de Toulouse, F- 31000, Toulouse (France)",
               "institution_ids": [
+                "https://openalex.org/I4210091225",
                 "https://openalex.org/I4405279777"
               ]
             }
@@ -20138,16 +20059,6 @@
               "lineage": [
                 "https://openalex.org/I108714496"
               ]
-            },
-            {
-              "id": "https://openalex.org/I63596082",
-              "display_name": "Tunis El Manar University",
-              "ror": "https://ror.org/029cgt552",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I63596082"
-              ]
             }
           ],
           "countries": [
@@ -20164,8 +20075,7 @@
             {
               "raw_affiliation_string": "Département de géologie, faculté des sciences de Tunis, 1060 El Manar II, Tunis (Tunisie)",
               "institution_ids": [
-                "https://openalex.org/I108714496",
-                "https://openalex.org/I63596082"
+                "https://openalex.org/I108714496"
               ]
             }
           ]
@@ -20452,8 +20362,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -20987,7 +20897,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7212163880",
       "counts_by_year": [],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2026-09-11T00:00:00"
     }
   ]

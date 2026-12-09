@@ -618,7 +618,6 @@
             {
               "raw_affiliation_string": "Czech Academy of Sciences, Nuclear Physics Institute",
               "institution_ids": [
-                "https://openalex.org/I202391551",
                 "https://openalex.org/I4210149327"
               ]
             }
@@ -1011,9 +1010,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.53329998254776,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.53329998254776
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -1357,7 +1356,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2026-08-03T00:00:00"
     },
     {
@@ -1857,14 +1856,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 1
+          "display_name": "Climate action"
         },
         {
+          "score": 0.5690000057220459,
           "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy",
-          "score": 0.5690000057220459
+          "display_name": "Affordable and clean energy"
         }
       ],
       "study_designs": [],
@@ -9298,6 +9297,17 @@
               "lineage": [
                 "https://openalex.org/I201841394"
               ]
+            },
+            {
+              "id": "https://openalex.org/I4400573196",
+              "display_name": "Laboratoire Polytech'Lab",
+              "ror": "https://ror.org/03d7ypa48",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I201841394",
+                "https://openalex.org/I4400573196"
+              ]
             }
           ],
           "countries": [
@@ -9314,7 +9324,8 @@
             {
               "raw_affiliation_string": "Université Côte d’Azur, Polytech’Lab - UPR 7498, 930 route des Colles, 06903, Sophia-Antipolis, France",
               "institution_ids": [
-                "https://openalex.org/I201841394"
+                "https://openalex.org/I201841394",
+                "https://openalex.org/I4400573196"
               ]
             }
           ]
@@ -9350,12 +9361,13 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5054416815"
       ],
       "corresponding_institution_ids": [
-        "https://openalex.org/I201841394"
+        "https://openalex.org/I201841394",
+        "https://openalex.org/I4400573196"
       ],
       "apc_list": {
         "value": 2990,
@@ -9363,19 +9375,19 @@
         "value_usd": 2990
       },
       "apc_paid": null,
-      "fwci": 0.4135,
+      "fwci": 0.4169,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66175448,
+        "value": 0.66162177,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 53,
-        "max": 62
+        "max": 63
       },
       "biblio": {
         "volume": "16",
@@ -9610,9 +9622,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.6000000238418579,
           "id": "https://metadata.un.org/sdg/12",
-          "display_name": "Responsible consumption and production",
-          "score": 0.6000000238418579
+          "display_name": "Responsible consumption and production"
         }
       ],
       "study_designs": [],
@@ -9672,7 +9684,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2023-07-07T00:00:00"
     },
     {

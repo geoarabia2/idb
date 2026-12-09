@@ -19,7 +19,7 @@
     ],
     "full_name": "Mohamed Omar Abouelresh",
     "works_count": 54,
-    "cited_by_count": 1210,
+    "cited_by_count": 1208,
     "summary_stats": {
       "2yr_mean_citedness": 7,
       "h_index": 19,
@@ -94,6 +94,21 @@
           2016,
           2015,
           2014
+        ]
+      },
+      {
+        "institution": {
+          "id": "https://openalex.org/I138564716",
+          "ror": "https://ror.org/03d64na34",
+          "display_name": "Prince Mohammad bin Fahd University",
+          "country_code": "SA",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I138564716"
+          ]
+        },
+        "years": [
+          2025
         ]
       },
       {
@@ -230,7 +245,7 @@
       {
         "id": "https://openalex.org/T12456",
         "display_name": "Geotourism and Geoheritage Conservation",
-        "value": 0.0001013,
+        "value": 0.0001006,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -247,7 +262,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000757,
+        "value": 0.0000756,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -281,7 +296,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0000315,
+        "value": 0.0000314,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -298,7 +313,7 @@
       {
         "id": "https://openalex.org/T12577",
         "display_name": "Geography and Environmental Studies",
-        "value": 0.0000311,
+        "value": 0.000031,
         "subfield": {
           "id": "https://openalex.org/subfields/2312",
           "display_name": "Water Science and Technology"
@@ -422,13 +437,13 @@
         "year": 2023,
         "works_count": 3,
         "oa_works_count": 1,
-        "cited_by_count": 113
+        "cited_by_count": 112
       },
       {
         "year": 2024,
         "works_count": 4,
         "oa_works_count": 1,
-        "cited_by_count": 166
+        "cited_by_count": 165
       },
       {
         "year": 2025,
@@ -456,7 +471,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5039010638",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5039010638",
-    "updated_date": "2026-12-07T09:39:41",
+    "updated_date": "2026-12-08T16:29:08",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -961,8 +976,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 25,
@@ -2417,13 +2432,13 @@
         "value_usd": 4090
       },
       "apc_paid": null,
-      "fwci": 11.6128,
+      "fwci": 11.4603,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 200,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99325416,
+        "value": 0.99326858,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -2791,8 +2806,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 24,
@@ -3623,8 +3638,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 65,
@@ -3836,16 +3851,6 @@
               "lineage": [
                 "https://openalex.org/I134085113"
               ]
-            },
-            {
-              "id": "https://openalex.org/I4210125946",
-              "display_name": "Saudi Water Authority",
-              "ror": "https://ror.org/02m5hv882",
-              "country_code": "SA",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I4210125946"
-              ]
             }
           ],
           "countries": [
@@ -3869,9 +3874,7 @@
             },
             {
               "raw_affiliation_string": "Expert Vision Consulting, Riyadh, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210125946"
-              ]
+              "institution_ids": []
             },
             {
               "raw_affiliation_string": "GeoArabia Innovation Company, Riyadh, Saudi Arabia",
@@ -3922,21 +3925,8 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210125946",
-              "display_name": "Saudi Water Authority",
-              "ror": "https://ror.org/02m5hv882",
-              "country_code": "SA",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I4210125946"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Haris Ahmed Khan",
@@ -3948,9 +3938,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Expert Vision Consulting, Riyadh, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210125946"
-              ]
+              "institution_ids": []
             },
             {
               "raw_affiliation_string": "GeoArabia Innovation Company, Riyadh, Saudi Arabia",
@@ -4179,14 +4167,13 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 3,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5026735444",
         "https://openalex.org/A5116618993"
       ],
       "corresponding_institution_ids": [
-        "https://openalex.org/I134085113",
-        "https://openalex.org/I4210125946"
+        "https://openalex.org/I134085113"
       ],
       "apc_list": {
         "value": 2490,
@@ -4194,13 +4181,13 @@
         "value_usd": 2490
       },
       "apc_paid": null,
-      "fwci": 3.9805,
+      "fwci": 3.9576,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90096868,
+        "value": 0.90072952,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -4570,8 +4557,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -4637,7 +4624,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2026-07-28T00:00:00"
     },
     {
@@ -5411,8 +5398,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2980007598.pdf",
@@ -6664,8 +6651,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 57,
@@ -7517,21 +7504,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4405264142",
-              "display_name": "NEOMAX Co., Ltd. (Japan)",
-              "ror": "https://ror.org/013cr3984",
-              "country_code": "JP",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4405264142"
-              ]
-            }
-          ],
-          "countries": [
-            "JP"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Bruno Pulido",
@@ -7542,16 +7516,14 @@
           "affiliations": [
             {
               "raw_affiliation_string": "NEOM Environment, NEOM, NEOM, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4405264142"
-              ]
+              "institution_ids": []
             }
           ]
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 2,
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5026735444"
       ],
@@ -7564,13 +7536,13 @@
         "value_usd": 3690
       },
       "apc_paid": null,
-      "fwci": 3.7925,
+      "fwci": 3.7586,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93690011,
+        "value": 0.93602694,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7896,8 +7868,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -8012,7 +7984,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2024-02-16T00:00:00"
     },
     {
@@ -9109,8 +9081,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -9331,13 +9303,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 2.0141,
+      "fwci": 1.9771,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 43,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8441889,
+        "value": 0.84087057,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9681,8 +9653,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 53,
@@ -10541,8 +10513,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 39,
@@ -11277,16 +11249,6 @@
               "lineage": [
                 "https://openalex.org/I134085113"
               ]
-            },
-            {
-              "id": "https://openalex.org/I4626487",
-              "display_name": "King Faisal University",
-              "ror": "https://ror.org/00dn43547",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4626487"
-              ]
             }
           ],
           "countries": [
@@ -11328,8 +11290,7 @@
             {
               "raw_affiliation_string": "Petroleum Engineering Department, CPG, KFUPM, Saudi Arabia",
               "institution_ids": [
-                "https://openalex.org/I134085113",
-                "https://openalex.org/I4626487"
+                "https://openalex.org/I134085113"
               ]
             }
           ]
@@ -11597,7 +11558,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 6,
-      "institutions_distinct_count": 7,
+      "institutions_distinct_count": 6,
       "corresponding_author_ids": [
         "https://openalex.org/A5039010638",
         "https://openalex.org/A5039797710"
@@ -11616,13 +11577,13 @@
         "currency": "USD",
         "value_usd": 3490
       },
-      "fwci": 3.2451,
+      "fwci": 3.2284,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 29,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92618529,
+        "value": 0.92585551,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -12150,8 +12111,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4296311853.pdf",
@@ -12974,1165 +12935,8 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2022-09-20T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W4387404935",
-      "doi": "https://doi.org/10.1007/s12371-023-00879-w",
-      "title": "Jabal Al-Qarah, Saudi Arabia—from a Local Tourist Spot and Cultural World Heritage to a Geoheritage Site of Possible Global Relevance",
-      "display_name": "Jabal Al-Qarah, Saudi Arabia—from a Local Tourist Spot and Cultural World Heritage to a Geoheritage Site of Possible Global Relevance",
-      "alternate_titles": [],
-      "publication_year": 2023,
-      "publication_date": "2023-10-06",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4387404935",
-        "doi": "https://doi.org/10.1007/s12371-023-00879-w"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1007/s12371-023-00879-w",
-        "doi": "https://doi.org/10.1007/s12371-023-00879-w",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1007/s12371-023-00879-w",
-        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12371-023-00879-w.pdf",
-        "source": {
-          "id": "https://openalex.org/S166478399",
-          "display_name": "Geoheritage",
-          "issn_l": "1867-2477",
-          "issn": [
-            "1867-2477",
-            "1867-2485"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "anvur-scientific",
-            "cwts-core",
-            "dongbi-d",
-            "jufo-1",
-            "norway-1",
-            "poland-70",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310319900",
-          "host_organization_name": "Springer Science+Business Media",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319900",
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Springer Science+Business Media",
-            "Springer Nature"
-          ],
-          "type": "journal"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Geoheritage",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4387404935"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "hybrid",
-        "oa_url": "https://link.springer.com/content/pdf/10.1007/s12371-023-00879-w.pdf",
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5026735444",
-            "display_name": "Subhajit Sen",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-8729-355X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-8729-355X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Subhajit Sen",
-          "raw_affiliation_strings": [
-            "Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0002-8729-355X",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5033539952",
-            "display_name": "Piotr Migoń",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-5232-7476",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-5232-7476"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I219388962",
-              "display_name": "University of Wrocław",
-              "ror": "https://ror.org/00yae6e25",
-              "country_code": "PL",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I219388962"
-              ]
-            }
-          ],
-          "countries": [
-            "PL"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Piotr Migoń",
-          "raw_affiliation_strings": [
-            "Institute of Geography and Regional Development, University of Wrocław, pl. Uniwersytecki 1, 50-137, Wrocław, Poland"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0001-5232-7476",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Institute of Geography and Regional Development, University of Wrocław, pl. Uniwersytecki 1, 50-137, Wrocław, Poland",
-              "institution_ids": [
-                "https://openalex.org/I219388962"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5053999990",
-            "display_name": "Ali Hassan Almusabeh",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Ali Almusabeh",
-          "raw_affiliation_strings": [
-            "Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5039010638",
-            "display_name": "Mohamed Omar Abouelresh",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4373-8713",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4373-8713"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mohamed Omar Abouelresh",
-          "raw_affiliation_strings": [
-            "Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 2,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5033539952"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I219388962"
-      ],
-      "apc_list": {
-        "value": 3490,
-        "currency": "USD",
-        "value_usd": 3490
-      },
-      "apc_paid": {
-        "value": 3490,
-        "currency": "USD",
-        "value_usd": 3490
-      },
-      "fwci": 3.0298,
-      "is_authors_truncated": false,
-      "has_fulltext": true,
-      "cited_by_count": 22,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.91544656,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 93,
-        "max": 94
-      },
-      "biblio": {
-        "volume": "15",
-        "issue": "4",
-        "first_page": "114",
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T12456",
-        "display_name": "Geotourism and Geoheritage Conservation",
-        "score": 0.9994999766349792,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1907",
-          "display_name": "Geology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T12456",
-          "display_name": "Geotourism and Geoheritage Conservation",
-          "score": 0.9994999766349792,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T12083",
-          "display_name": "Karst Systems and Hydrogeology",
-          "score": 0.00039999998989515007,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10535",
-          "display_name": "Landslides and related hazards",
-          "score": 0,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2308",
-            "display_name": "Management, Monitoring, Policy and Law"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/mass-wasting",
-          "display_name": "mass movements",
-          "score": 0.5139999985694885
-        },
-        {
-          "id": "https://openalex.org/keywords/slope-development",
-          "display_name": "slope development",
-          "score": 0.8050000071525574
-        },
-        {
-          "id": "https://openalex.org/keywords/subsurface-flow",
-          "display_name": "subsurface flow",
-          "score": 0.652999997138977
-        },
-        {
-          "id": "https://openalex.org/keywords/sinkholes",
-          "display_name": "sinkholes",
-          "score": 0.6380000114440918
-        },
-        {
-          "id": "https://openalex.org/keywords/geotourism",
-          "display_name": "geotourism",
-          "score": 0.8199999928474426
-        },
-        {
-          "id": "https://openalex.org/keywords/al-ahsa-oasis",
-          "display_name": "Al-Ahsa Oasis",
-          "score": 0.9110000133514404
-        },
-        {
-          "id": "https://openalex.org/keywords/world-heritage-nomination",
-          "display_name": "World Heritage nomination",
-          "score": 0.8769999742507935
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.7790842056274414
-        },
-        {
-          "id": "https://openalex.org/C49223487",
-          "wikidata": "https://www.wikidata.org/wiki/Q188734",
-          "display_name": "Sinkhole",
-          "level": 3,
-          "score": 0.7138800024986267
-        },
-        {
-          "id": "https://openalex.org/C171878925",
-          "wikidata": "https://www.wikidata.org/wiki/Q35509",
-          "display_name": "Cave",
-          "level": 2,
-          "score": 0.7113455533981323
-        },
-        {
-          "id": "https://openalex.org/C182348080",
-          "wikidata": "https://www.wikidata.org/wiki/Q16817",
-          "display_name": "Karst",
-          "level": 2,
-          "score": 0.6789201498031616
-        },
-        {
-          "id": "https://openalex.org/C2779343474",
-          "wikidata": "https://www.wikidata.org/wiki/Q3109175",
-          "display_name": "Context (archaeology)",
-          "level": 2,
-          "score": 0.6188908815383911
-        },
-        {
-          "id": "https://openalex.org/C2777326885",
-          "wikidata": "https://www.wikidata.org/wiki/Q3055133",
-          "display_name": "Geotourism",
-          "level": 3,
-          "score": 0.5370923280715942
-        },
-        {
-          "id": "https://openalex.org/C2993601171",
-          "wikidata": "https://www.wikidata.org/wiki/Q9259",
-          "display_name": "World heritage",
-          "level": 3,
-          "score": 0.4387647807598114
-        },
-        {
-          "id": "https://openalex.org/C2776797426",
-          "wikidata": "https://www.wikidata.org/wiki/Q15755805",
-          "display_name": "Biogeosciences",
-          "level": 2,
-          "score": 0.432248055934906
-        },
-        {
-          "id": "https://openalex.org/C2778045388",
-          "wikidata": "https://www.wikidata.org/wiki/Q4351849",
-          "display_name": "Geodiversity",
-          "level": 3,
-          "score": 0.4131772220134735
-        },
-        {
-          "id": "https://openalex.org/C18918823",
-          "wikidata": "https://www.wikidata.org/wiki/Q49389",
-          "display_name": "Tourism",
-          "level": 2,
-          "score": 0.3994739055633545
-        },
-        {
-          "id": "https://openalex.org/C166957645",
-          "wikidata": "https://www.wikidata.org/wiki/Q23498",
-          "display_name": "Archaeology",
-          "level": 1,
-          "score": 0.36373430490493774
-        },
-        {
-          "id": "https://openalex.org/C1965285",
-          "wikidata": "https://www.wikidata.org/wiki/Q8008",
-          "display_name": "Earth science",
-          "level": 1,
-          "score": 0.3284444510936737
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.323156476020813
-        },
-        {
-          "id": "https://openalex.org/C205649164",
-          "wikidata": "https://www.wikidata.org/wiki/Q1071",
-          "display_name": "Geography",
-          "level": 0,
-          "score": 0.23044538497924805
-        },
-        {
-          "id": "https://openalex.org/C130217890",
-          "wikidata": "https://www.wikidata.org/wiki/Q47041",
-          "display_name": "Biodiversity",
-          "level": 2,
-          "score": 0.09833395481109619
-        },
-        {
-          "id": "https://openalex.org/C18903297",
-          "wikidata": "https://www.wikidata.org/wiki/Q7150",
-          "display_name": "Ecology",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C86803240",
-          "wikidata": "https://www.wikidata.org/wiki/Q420",
-          "display_name": "Biology",
-          "level": 0,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1007/s12371-023-00879-w",
-          "doi": "https://doi.org/10.1007/s12371-023-00879-w",
-          "is_oa": true,
-          "landing_page_url": "https://doi.org/10.1007/s12371-023-00879-w",
-          "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12371-023-00879-w.pdf",
-          "source": {
-            "id": "https://openalex.org/S166478399",
-            "display_name": "Geoheritage",
-            "issn_l": "1867-2477",
-            "issn": [
-              "1867-2477",
-              "1867-2485"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "anvur-scientific",
-              "cwts-core",
-              "dongbi-d",
-              "jufo-1",
-              "norway-1",
-              "poland-70",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310319900",
-            "host_organization_name": "Springer Science+Business Media",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310319900",
-              "https://openalex.org/P4310319965"
-            ],
-            "host_organization_lineage_names": [
-              "Springer Science+Business Media",
-              "Springer Nature"
-            ],
-            "type": "journal"
-          },
-          "license": "cc-by",
-          "license_id": "https://openalex.org/licenses/cc-by",
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Geoheritage",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": {
-        "id": "doi:10.1007/s12371-023-00879-w",
-        "doi": "https://doi.org/10.1007/s12371-023-00879-w",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1007/s12371-023-00879-w",
-        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12371-023-00879-w.pdf",
-        "source": {
-          "id": "https://openalex.org/S166478399",
-          "display_name": "Geoheritage",
-          "issn_l": "1867-2477",
-          "issn": [
-            "1867-2477",
-            "1867-2485"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "anvur-scientific",
-            "cwts-core",
-            "dongbi-d",
-            "jufo-1",
-            "norway-1",
-            "poland-70",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310319900",
-          "host_organization_name": "Springer Science+Business Media",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319900",
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Springer Science+Business Media",
-            "Springer Nature"
-          ],
-          "type": "journal"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Geoheritage",
-        "raw_type": "journal-article"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320322323",
-          "display_name": "King Fahd University of Petroleum and Minerals",
-          "ror": "https://ror.org/03yez3163"
-        },
-        {
-          "id": "https://openalex.org/F4320324706",
-          "display_name": "Saudi Aramco",
-          "ror": "https://ror.org/03ypap427"
-        }
-      ],
-      "has_content": {
-        "grobid_xml": true,
-        "pdf": true
-      },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W4387404935.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W4387404935.grobid-xml"
-      },
-      "referenced_works_count": 50,
-      "referenced_works": [
-        "https://openalex.org/W193639892",
-        "https://openalex.org/W195523536",
-        "https://openalex.org/W196917776",
-        "https://openalex.org/W614825625",
-        "https://openalex.org/W952821868",
-        "https://openalex.org/W1132048840",
-        "https://openalex.org/W1540264021",
-        "https://openalex.org/W1966797742",
-        "https://openalex.org/W1980476920",
-        "https://openalex.org/W1980791697",
-        "https://openalex.org/W1985009365",
-        "https://openalex.org/W1995877879",
-        "https://openalex.org/W1999720051",
-        "https://openalex.org/W2007552465",
-        "https://openalex.org/W2022549667",
-        "https://openalex.org/W2041610830",
-        "https://openalex.org/W2090011438",
-        "https://openalex.org/W2093954970",
-        "https://openalex.org/W2110967222",
-        "https://openalex.org/W2228999862",
-        "https://openalex.org/W2460362857",
-        "https://openalex.org/W2461483375",
-        "https://openalex.org/W2502116901",
-        "https://openalex.org/W2562668075",
-        "https://openalex.org/W2563952981",
-        "https://openalex.org/W2598901821",
-        "https://openalex.org/W2626817823",
-        "https://openalex.org/W2721850940",
-        "https://openalex.org/W2737616086",
-        "https://openalex.org/W2744757825",
-        "https://openalex.org/W2761966725",
-        "https://openalex.org/W2763014677",
-        "https://openalex.org/W2771124488",
-        "https://openalex.org/W2774127790",
-        "https://openalex.org/W2802381757",
-        "https://openalex.org/W2884309185",
-        "https://openalex.org/W2890482201",
-        "https://openalex.org/W2902611396",
-        "https://openalex.org/W2946810933",
-        "https://openalex.org/W3036112330",
-        "https://openalex.org/W3041566456",
-        "https://openalex.org/W3137480426",
-        "https://openalex.org/W3195713118",
-        "https://openalex.org/W3199505723",
-        "https://openalex.org/W3208449623",
-        "https://openalex.org/W4206086527",
-        "https://openalex.org/W4211014737",
-        "https://openalex.org/W4289744996",
-        "https://openalex.org/W4311524999",
-        "https://openalex.org/W4386171783"
-      ],
-      "related_works": [
-        "https://openalex.org/W7223081448",
-        "https://openalex.org/W1482966896",
-        "https://openalex.org/W7099375241",
-        "https://openalex.org/W4414420317",
-        "https://openalex.org/W2228999862",
-        "https://openalex.org/W4381856447",
-        "https://openalex.org/W4391289093",
-        "https://openalex.org/W4389683017",
-        "https://openalex.org/W3199939962",
-        "https://openalex.org/W7211976908"
-      ],
-      "abstract_inverted_index": {
-        "Jabal": [
-          0,
-          93
-        ],
-        "Al-Qarah": [
-          1,
-          94
-        ],
-        "in": [
-          2,
-          42,
-          133,
-          142
-        ],
-        "the": [
-          3,
-          29,
-          43,
-          71,
-          77,
-          84,
-          122,
-          137,
-          143,
-          160,
-          166
-        ],
-        "eastern": [
-          4
-        ],
-        "part": [
-          5
-        ],
-        "of": [
-          6,
-          16,
-          22,
-          33,
-          55,
-          73,
-          79,
-          92,
-          97,
-          100,
-          106,
-          112,
-          118,
-          139,
-          165
-        ],
-        "Saudi": [
-          7
-        ],
-        "Arabia": [
-          8
-        ],
-        "is": [
-          9,
-          26,
-          50
-        ],
-        "a": [
-          10,
-          126
-        ],
-        "flat-topped": [
-          11
-        ],
-        "residual": [
-          12
-        ],
-        "hill": [
-          13
-        ],
-        "(mesa)": [
-          14
-        ],
-        "built": [
-          15
-        ],
-        "calcareous": [
-          17
-        ],
-        "sandstones,": [
-          18
-        ],
-        "mudstones,": [
-          19
-        ],
-        "and": [
-          20,
-          45,
-          66,
-          88,
-          136,
-          168
-        ],
-        "marls": [
-          21
-        ],
-        "Miocene": [
-          23
-        ],
-        "age.": [
-          24
-        ],
-        "It": [
-          25
-        ],
-        "located": [
-          27
-        ],
-        "within": [
-          28
-        ],
-        "World": [
-          30
-        ],
-        "Heritage": [
-          31
-        ],
-        "property": [
-          32
-        ],
-        "Al-Ahsa": [
-          34
-        ],
-        "Oasis,": [
-          35
-        ],
-        "but": [
-          36
-        ],
-        "geoheritage": [
-          37
-        ],
-        "values": [
-          38
-        ],
-        "were": [
-          39
-        ],
-        "not": [
-          40
-        ],
-        "considered": [
-          41
-        ],
-        "nomination": [
-          44
-        ],
-        "remained": [
-          46
-        ],
-        "overlooked.": [
-          47
-        ],
-        "The": [
-          48,
-          146
-        ],
-        "locality": [
-          49,
-          128
-        ],
-        "famous": [
-          51
-        ],
-        "for": [
-          52
-        ],
-        "its": [
-          53
-        ],
-        "systems": [
-          54
-        ],
-        "maze": [
-          56
-        ],
-        "caves": [
-          57,
-          75
-        ],
-        "developed": [
-          58
-        ],
-        "along": [
-          59
-        ],
-        "deep": [
-          60
-        ],
-        "fractures": [
-          61
-        ],
-        "by": [
-          62
-        ],
-        "mainly": [
-          63
-        ],
-        "mechanical": [
-          64
-        ],
-        "erosion": [
-          65
-        ],
-        "wall/roof": [
-          67
-        ],
-        "collapses.": [
-          68
-        ],
-        "They": [
-          69
-        ],
-        "illustrate": [
-          70
-        ],
-        "origin": [
-          72
-        ],
-        "non-karstic": [
-          74
-        ],
-        "through": [
-          76
-        ],
-        "action": [
-          78
-        ],
-        "underground": [
-          80
-        ],
-        "flows,": [
-          81
-        ],
-        "redirected": [
-          82
-        ],
-        "from": [
-          83
-        ],
-        "surface": [
-          85
-        ],
-        "via": [
-          86
-        ],
-        "sinkholes": [
-          87
-        ],
-        "open": [
-          89
-        ],
-        "cracks.": [
-          90
-        ],
-        "Hillsides": [
-          91
-        ],
-        "show": [
-          95
-        ],
-        "evidence": [
-          96
-        ],
-        "various": [
-          98
-        ],
-        "types": [
-          99
-        ],
-        "mass": [
-          101
-        ],
-        "movements,": [
-          102
-        ],
-        "including": [
-          103
-        ],
-        "spectacular": [
-          104
-        ],
-        "collapses": [
-          105
-        ],
-        "harder": [
-          107
-        ],
-        "overlying": [
-          108
-        ],
-        "strata": [
-          109,
-          114
-        ],
-        "after": [
-          110
-        ],
-        "denudation": [
-          111
-        ],
-        "weaker": [
-          113
-        ],
-        "beneath": [
-          115
-        ],
-        "caused": [
-          116
-        ],
-        "loss": [
-          117
-        ],
-        "vertical": [
-          119
-        ],
-        "support.": [
-          120
-        ],
-        "Thus,": [
-          121
-        ],
-        "mesa": [
-          123
-        ],
-        "may": [
-          124
-        ],
-        "become": [
-          125
-        ],
-        "key": [
-          127
-        ],
-        "to": [
-          129,
-          152,
-          159
-        ],
-        "understand": [
-          130
-        ],
-        "slope": [
-          131
-        ],
-        "development": [
-          132
-        ],
-        "layered": [
-          134
-        ],
-        "successions": [
-          135
-        ],
-        "role": [
-          138
-        ],
-        "subsurface": [
-          140
-        ],
-        "flows": [
-          141
-        ],
-        "global": [
-          144
-        ],
-        "context.": [
-          145
-        ],
-        "site": [
-          147
-        ],
-        "also": [
-          148
-        ],
-        "has": [
-          149
-        ],
-        "considerable": [
-          150
-        ],
-        "potential": [
-          151
-        ],
-        "develop": [
-          153
-        ],
-        "geotourism,": [
-          154
-        ],
-        "as": [
-          155
-        ],
-        "an": [
-          156
-        ],
-        "added": [
-          157
-        ],
-        "value": [
-          158
-        ],
-        "already": [
-          161
-        ],
-        "recognized": [
-          162
-        ],
-        "cultural": [
-          163
-        ],
-        "assets": [
-          164
-        ],
-        "oasis": [
-          167
-        ],
-        "scenic": [
-          169
-        ],
-        "qualities.": [
-          170
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4387404935",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 11
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 7
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2023-10-07T00:00:00"
     },
     {
       "id": "https://openalex.org/W2150830456",
@@ -14750,8 +13554,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2150830456.pdf",
@@ -15855,13 +14659,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 13.5076,
+      "fwci": 13.6443,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99262821,
+        "value": 0.99300254,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -16159,8 +14963,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 34,
@@ -17024,13 +15828,13 @@
         "value_usd": 3100
       },
       "apc_paid": null,
-      "fwci": 3.034,
+      "fwci": 3.0301,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 36,
+      "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90217296,
+        "value": 0.90182328,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -17376,8 +16180,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 99,
@@ -17506,7 +16310,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 8
+          "cited_by_count": 9
         },
         {
           "year": 2023,
@@ -17529,7 +16333,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2019-08-22T00:00:00"
     },
     {
@@ -17755,13 +16559,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 2.9066,
+      "fwci": 2.8701,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 21,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90872545,
+        "value": 0.90780662,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -18060,8 +16864,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 49,
@@ -18149,6 +16953,1163 @@
       ],
       "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2023-06-25T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4387404935",
+      "doi": "https://doi.org/10.1007/s12371-023-00879-w",
+      "title": "Jabal Al-Qarah, Saudi Arabia—from a Local Tourist Spot and Cultural World Heritage to a Geoheritage Site of Possible Global Relevance",
+      "display_name": "Jabal Al-Qarah, Saudi Arabia—from a Local Tourist Spot and Cultural World Heritage to a Geoheritage Site of Possible Global Relevance",
+      "alternate_titles": [],
+      "publication_year": 2023,
+      "publication_date": "2023-10-06",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4387404935",
+        "doi": "https://doi.org/10.1007/s12371-023-00879-w"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1007/s12371-023-00879-w",
+        "doi": "https://doi.org/10.1007/s12371-023-00879-w",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1007/s12371-023-00879-w",
+        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12371-023-00879-w.pdf",
+        "source": {
+          "id": "https://openalex.org/S166478399",
+          "display_name": "Geoheritage",
+          "issn_l": "1867-2477",
+          "issn": [
+            "1867-2477",
+            "1867-2485"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-d",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Geoheritage",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4387404935"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://link.springer.com/content/pdf/10.1007/s12371-023-00879-w.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5026735444",
+            "display_name": "Subhajit Sen",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8729-355X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8729-355X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Subhajit Sen",
+          "raw_affiliation_strings": [
+            "Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-8729-355X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5033539952",
+            "display_name": "Piotr Migoń",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5232-7476",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5232-7476"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I219388962",
+              "display_name": "University of Wrocław",
+              "ror": "https://ror.org/00yae6e25",
+              "country_code": "PL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I219388962"
+              ]
+            }
+          ],
+          "countries": [
+            "PL"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Piotr Migoń",
+          "raw_affiliation_strings": [
+            "Institute of Geography and Regional Development, University of Wrocław, pl. Uniwersytecki 1, 50-137, Wrocław, Poland"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-5232-7476",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute of Geography and Regional Development, University of Wrocław, pl. Uniwersytecki 1, 50-137, Wrocław, Poland",
+              "institution_ids": [
+                "https://openalex.org/I219388962"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5053999990",
+            "display_name": "Ali Hassan Almusabeh",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ali Almusabeh",
+          "raw_affiliation_strings": [
+            "Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5039010638",
+            "display_name": "Mohamed Omar Abouelresh",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4373-8713",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4373-8713"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mohamed Omar Abouelresh",
+          "raw_affiliation_strings": [
+            "Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5033539952"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I219388962"
+      ],
+      "apc_list": {
+        "value": 3490,
+        "currency": "USD",
+        "value_usd": 3490
+      },
+      "apc_paid": {
+        "value": 3490,
+        "currency": "USD",
+        "value_usd": 3490
+      },
+      "fwci": 2.7334,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 20,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.8998257,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 92,
+        "max": 93
+      },
+      "biblio": {
+        "volume": "15",
+        "issue": "4",
+        "first_page": "114",
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T12456",
+        "display_name": "Geotourism and Geoheritage Conservation",
+        "score": 0.9994999766349792,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1907",
+          "display_name": "Geology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T12456",
+          "display_name": "Geotourism and Geoheritage Conservation",
+          "score": 0.9994999766349792,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12083",
+          "display_name": "Karst Systems and Hydrogeology",
+          "score": 0.00039999998989515007,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10535",
+          "display_name": "Landslides and related hazards",
+          "score": 0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2308",
+            "display_name": "Management, Monitoring, Policy and Law"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/mass-wasting",
+          "display_name": "mass movements",
+          "score": 0.5139999985694885
+        },
+        {
+          "id": "https://openalex.org/keywords/slope-development",
+          "display_name": "slope development",
+          "score": 0.8050000071525574
+        },
+        {
+          "id": "https://openalex.org/keywords/subsurface-flow",
+          "display_name": "subsurface flow",
+          "score": 0.652999997138977
+        },
+        {
+          "id": "https://openalex.org/keywords/sinkholes",
+          "display_name": "sinkholes",
+          "score": 0.6380000114440918
+        },
+        {
+          "id": "https://openalex.org/keywords/geotourism",
+          "display_name": "geotourism",
+          "score": 0.8199999928474426
+        },
+        {
+          "id": "https://openalex.org/keywords/al-ahsa-oasis",
+          "display_name": "Al-Ahsa Oasis",
+          "score": 0.9110000133514404
+        },
+        {
+          "id": "https://openalex.org/keywords/world-heritage-nomination",
+          "display_name": "World Heritage nomination",
+          "score": 0.8769999742507935
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.7790842056274414
+        },
+        {
+          "id": "https://openalex.org/C49223487",
+          "wikidata": "https://www.wikidata.org/wiki/Q188734",
+          "display_name": "Sinkhole",
+          "level": 3,
+          "score": 0.7138800024986267
+        },
+        {
+          "id": "https://openalex.org/C171878925",
+          "wikidata": "https://www.wikidata.org/wiki/Q35509",
+          "display_name": "Cave",
+          "level": 2,
+          "score": 0.7113455533981323
+        },
+        {
+          "id": "https://openalex.org/C182348080",
+          "wikidata": "https://www.wikidata.org/wiki/Q16817",
+          "display_name": "Karst",
+          "level": 2,
+          "score": 0.6789201498031616
+        },
+        {
+          "id": "https://openalex.org/C2779343474",
+          "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+          "display_name": "Context (archaeology)",
+          "level": 2,
+          "score": 0.6188908815383911
+        },
+        {
+          "id": "https://openalex.org/C2777326885",
+          "wikidata": "https://www.wikidata.org/wiki/Q3055133",
+          "display_name": "Geotourism",
+          "level": 3,
+          "score": 0.5370923280715942
+        },
+        {
+          "id": "https://openalex.org/C2993601171",
+          "wikidata": "https://www.wikidata.org/wiki/Q9259",
+          "display_name": "World heritage",
+          "level": 3,
+          "score": 0.4387647807598114
+        },
+        {
+          "id": "https://openalex.org/C2776797426",
+          "wikidata": "https://www.wikidata.org/wiki/Q15755805",
+          "display_name": "Biogeosciences",
+          "level": 2,
+          "score": 0.432248055934906
+        },
+        {
+          "id": "https://openalex.org/C2778045388",
+          "wikidata": "https://www.wikidata.org/wiki/Q4351849",
+          "display_name": "Geodiversity",
+          "level": 3,
+          "score": 0.4131772220134735
+        },
+        {
+          "id": "https://openalex.org/C18918823",
+          "wikidata": "https://www.wikidata.org/wiki/Q49389",
+          "display_name": "Tourism",
+          "level": 2,
+          "score": 0.3994739055633545
+        },
+        {
+          "id": "https://openalex.org/C166957645",
+          "wikidata": "https://www.wikidata.org/wiki/Q23498",
+          "display_name": "Archaeology",
+          "level": 1,
+          "score": 0.36373430490493774
+        },
+        {
+          "id": "https://openalex.org/C1965285",
+          "wikidata": "https://www.wikidata.org/wiki/Q8008",
+          "display_name": "Earth science",
+          "level": 1,
+          "score": 0.3284444510936737
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.323156476020813
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.23044538497924805
+        },
+        {
+          "id": "https://openalex.org/C130217890",
+          "wikidata": "https://www.wikidata.org/wiki/Q47041",
+          "display_name": "Biodiversity",
+          "level": 2,
+          "score": 0.09833395481109619
+        },
+        {
+          "id": "https://openalex.org/C18903297",
+          "wikidata": "https://www.wikidata.org/wiki/Q7150",
+          "display_name": "Ecology",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C86803240",
+          "wikidata": "https://www.wikidata.org/wiki/Q420",
+          "display_name": "Biology",
+          "level": 0,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1007/s12371-023-00879-w",
+          "doi": "https://doi.org/10.1007/s12371-023-00879-w",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1007/s12371-023-00879-w",
+          "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12371-023-00879-w.pdf",
+          "source": {
+            "id": "https://openalex.org/S166478399",
+            "display_name": "Geoheritage",
+            "issn_l": "1867-2477",
+            "issn": [
+              "1867-2477",
+              "1867-2485"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-d",
+              "jufo-1",
+              "norway-1",
+              "poland-70",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310319900",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319900",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Science+Business Media",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Geoheritage",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.1007/s12371-023-00879-w",
+        "doi": "https://doi.org/10.1007/s12371-023-00879-w",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1007/s12371-023-00879-w",
+        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12371-023-00879-w.pdf",
+        "source": {
+          "id": "https://openalex.org/S166478399",
+          "display_name": "Geoheritage",
+          "issn_l": "1867-2477",
+          "issn": [
+            "1867-2477",
+            "1867-2485"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-d",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Geoheritage",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322323",
+          "display_name": "King Fahd University of Petroleum and Minerals",
+          "ror": "https://ror.org/03yez3163"
+        },
+        {
+          "id": "https://openalex.org/F4320324706",
+          "display_name": "Saudi Aramco",
+          "ror": "https://ror.org/03ypap427"
+        }
+      ],
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4387404935.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W4387404935.grobid-xml"
+      },
+      "referenced_works_count": 50,
+      "referenced_works": [
+        "https://openalex.org/W193639892",
+        "https://openalex.org/W195523536",
+        "https://openalex.org/W196917776",
+        "https://openalex.org/W614825625",
+        "https://openalex.org/W952821868",
+        "https://openalex.org/W1132048840",
+        "https://openalex.org/W1540264021",
+        "https://openalex.org/W1966797742",
+        "https://openalex.org/W1980476920",
+        "https://openalex.org/W1980791697",
+        "https://openalex.org/W1985009365",
+        "https://openalex.org/W1995877879",
+        "https://openalex.org/W1999720051",
+        "https://openalex.org/W2007552465",
+        "https://openalex.org/W2022549667",
+        "https://openalex.org/W2041610830",
+        "https://openalex.org/W2090011438",
+        "https://openalex.org/W2093954970",
+        "https://openalex.org/W2110967222",
+        "https://openalex.org/W2228999862",
+        "https://openalex.org/W2460362857",
+        "https://openalex.org/W2461483375",
+        "https://openalex.org/W2502116901",
+        "https://openalex.org/W2562668075",
+        "https://openalex.org/W2563952981",
+        "https://openalex.org/W2598901821",
+        "https://openalex.org/W2626817823",
+        "https://openalex.org/W2721850940",
+        "https://openalex.org/W2737616086",
+        "https://openalex.org/W2744757825",
+        "https://openalex.org/W2761966725",
+        "https://openalex.org/W2763014677",
+        "https://openalex.org/W2771124488",
+        "https://openalex.org/W2774127790",
+        "https://openalex.org/W2802381757",
+        "https://openalex.org/W2884309185",
+        "https://openalex.org/W2890482201",
+        "https://openalex.org/W2902611396",
+        "https://openalex.org/W2946810933",
+        "https://openalex.org/W3036112330",
+        "https://openalex.org/W3041566456",
+        "https://openalex.org/W3137480426",
+        "https://openalex.org/W3195713118",
+        "https://openalex.org/W3199505723",
+        "https://openalex.org/W3208449623",
+        "https://openalex.org/W4206086527",
+        "https://openalex.org/W4211014737",
+        "https://openalex.org/W4289744996",
+        "https://openalex.org/W4311524999",
+        "https://openalex.org/W4386171783"
+      ],
+      "related_works": [
+        "https://openalex.org/W7223081448",
+        "https://openalex.org/W1482966896",
+        "https://openalex.org/W7099375241",
+        "https://openalex.org/W4414420317",
+        "https://openalex.org/W2228999862",
+        "https://openalex.org/W4381856447",
+        "https://openalex.org/W4391289093",
+        "https://openalex.org/W4389683017",
+        "https://openalex.org/W3199939962",
+        "https://openalex.org/W7211976908"
+      ],
+      "abstract_inverted_index": {
+        "Jabal": [
+          0,
+          93
+        ],
+        "Al-Qarah": [
+          1,
+          94
+        ],
+        "in": [
+          2,
+          42,
+          133,
+          142
+        ],
+        "the": [
+          3,
+          29,
+          43,
+          71,
+          77,
+          84,
+          122,
+          137,
+          143,
+          160,
+          166
+        ],
+        "eastern": [
+          4
+        ],
+        "part": [
+          5
+        ],
+        "of": [
+          6,
+          16,
+          22,
+          33,
+          55,
+          73,
+          79,
+          92,
+          97,
+          100,
+          106,
+          112,
+          118,
+          139,
+          165
+        ],
+        "Saudi": [
+          7
+        ],
+        "Arabia": [
+          8
+        ],
+        "is": [
+          9,
+          26,
+          50
+        ],
+        "a": [
+          10,
+          126
+        ],
+        "flat-topped": [
+          11
+        ],
+        "residual": [
+          12
+        ],
+        "hill": [
+          13
+        ],
+        "(mesa)": [
+          14
+        ],
+        "built": [
+          15
+        ],
+        "calcareous": [
+          17
+        ],
+        "sandstones,": [
+          18
+        ],
+        "mudstones,": [
+          19
+        ],
+        "and": [
+          20,
+          45,
+          66,
+          88,
+          136,
+          168
+        ],
+        "marls": [
+          21
+        ],
+        "Miocene": [
+          23
+        ],
+        "age.": [
+          24
+        ],
+        "It": [
+          25
+        ],
+        "located": [
+          27
+        ],
+        "within": [
+          28
+        ],
+        "World": [
+          30
+        ],
+        "Heritage": [
+          31
+        ],
+        "property": [
+          32
+        ],
+        "Al-Ahsa": [
+          34
+        ],
+        "Oasis,": [
+          35
+        ],
+        "but": [
+          36
+        ],
+        "geoheritage": [
+          37
+        ],
+        "values": [
+          38
+        ],
+        "were": [
+          39
+        ],
+        "not": [
+          40
+        ],
+        "considered": [
+          41
+        ],
+        "nomination": [
+          44
+        ],
+        "remained": [
+          46
+        ],
+        "overlooked.": [
+          47
+        ],
+        "The": [
+          48,
+          146
+        ],
+        "locality": [
+          49,
+          128
+        ],
+        "famous": [
+          51
+        ],
+        "for": [
+          52
+        ],
+        "its": [
+          53
+        ],
+        "systems": [
+          54
+        ],
+        "maze": [
+          56
+        ],
+        "caves": [
+          57,
+          75
+        ],
+        "developed": [
+          58
+        ],
+        "along": [
+          59
+        ],
+        "deep": [
+          60
+        ],
+        "fractures": [
+          61
+        ],
+        "by": [
+          62
+        ],
+        "mainly": [
+          63
+        ],
+        "mechanical": [
+          64
+        ],
+        "erosion": [
+          65
+        ],
+        "wall/roof": [
+          67
+        ],
+        "collapses.": [
+          68
+        ],
+        "They": [
+          69
+        ],
+        "illustrate": [
+          70
+        ],
+        "origin": [
+          72
+        ],
+        "non-karstic": [
+          74
+        ],
+        "through": [
+          76
+        ],
+        "action": [
+          78
+        ],
+        "underground": [
+          80
+        ],
+        "flows,": [
+          81
+        ],
+        "redirected": [
+          82
+        ],
+        "from": [
+          83
+        ],
+        "surface": [
+          85
+        ],
+        "via": [
+          86
+        ],
+        "sinkholes": [
+          87
+        ],
+        "open": [
+          89
+        ],
+        "cracks.": [
+          90
+        ],
+        "Hillsides": [
+          91
+        ],
+        "show": [
+          95
+        ],
+        "evidence": [
+          96
+        ],
+        "various": [
+          98
+        ],
+        "types": [
+          99
+        ],
+        "mass": [
+          101
+        ],
+        "movements,": [
+          102
+        ],
+        "including": [
+          103
+        ],
+        "spectacular": [
+          104
+        ],
+        "collapses": [
+          105
+        ],
+        "harder": [
+          107
+        ],
+        "overlying": [
+          108
+        ],
+        "strata": [
+          109,
+          114
+        ],
+        "after": [
+          110
+        ],
+        "denudation": [
+          111
+        ],
+        "weaker": [
+          113
+        ],
+        "beneath": [
+          115
+        ],
+        "caused": [
+          116
+        ],
+        "loss": [
+          117
+        ],
+        "vertical": [
+          119
+        ],
+        "support.": [
+          120
+        ],
+        "Thus,": [
+          121
+        ],
+        "mesa": [
+          123
+        ],
+        "may": [
+          124
+        ],
+        "become": [
+          125
+        ],
+        "key": [
+          127
+        ],
+        "to": [
+          129,
+          152,
+          159
+        ],
+        "understand": [
+          130
+        ],
+        "slope": [
+          131
+        ],
+        "development": [
+          132
+        ],
+        "layered": [
+          134
+        ],
+        "successions": [
+          135
+        ],
+        "role": [
+          138
+        ],
+        "subsurface": [
+          140
+        ],
+        "flows": [
+          141
+        ],
+        "global": [
+          144
+        ],
+        "context.": [
+          145
+        ],
+        "site": [
+          147
+        ],
+        "also": [
+          148
+        ],
+        "has": [
+          149
+        ],
+        "considerable": [
+          150
+        ],
+        "potential": [
+          151
+        ],
+        "develop": [
+          153
+        ],
+        "geotourism,": [
+          154
+        ],
+        "as": [
+          155
+        ],
+        "an": [
+          156
+        ],
+        "added": [
+          157
+        ],
+        "value": [
+          158
+        ],
+        "already": [
+          161
+        ],
+        "recognized": [
+          162
+        ],
+        "cultural": [
+          163
+        ],
+        "assets": [
+          164
+        ],
+        "oasis": [
+          167
+        ],
+        "scenic": [
+          169
+        ],
+        "qualities.": [
+          170
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4387404935",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 11
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 5
+        }
+      ],
+      "updated_date": "2026-12-08T11:01:30.141942",
+      "created_date": "2023-10-07T00:00:00"
     },
     {
       "id": "https://openalex.org/W4389683017",
@@ -18766,8 +18727,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 56,
@@ -19702,8 +19663,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 52,
@@ -20380,8 +20341,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -21147,6 +21108,16 @@
               "lineage": [
                 "https://openalex.org/I134085113"
               ]
+            },
+            {
+              "id": "https://openalex.org/I138564716",
+              "display_name": "Prince Mohammad bin Fahd University",
+              "ror": "https://ror.org/03d64na34",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I138564716"
+              ]
             }
           ],
           "countries": [
@@ -21164,7 +21135,8 @@
             {
               "raw_affiliation_string": "Applied Research Center for Environment & Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, Kingdom of Saudi Arabia",
               "institution_ids": [
-                "https://openalex.org/I134085113"
+                "https://openalex.org/I134085113",
+                "https://openalex.org/I138564716"
               ]
             },
             {
@@ -21221,6 +21193,16 @@
               "lineage": [
                 "https://openalex.org/I134085113"
               ]
+            },
+            {
+              "id": "https://openalex.org/I138564716",
+              "display_name": "Prince Mohammad bin Fahd University",
+              "ror": "https://ror.org/03d64na34",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I138564716"
+              ]
             }
           ],
           "countries": [
@@ -21237,7 +21219,8 @@
             {
               "raw_affiliation_string": "Applied Research Center for Environment & Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, Kingdom of Saudi Arabia",
               "institution_ids": [
-                "https://openalex.org/I134085113"
+                "https://openalex.org/I134085113",
+                "https://openalex.org/I138564716"
               ]
             }
           ]
@@ -21264,6 +21247,16 @@
               "lineage": [
                 "https://openalex.org/I134085113"
               ]
+            },
+            {
+              "id": "https://openalex.org/I138564716",
+              "display_name": "Prince Mohammad bin Fahd University",
+              "ror": "https://ror.org/03d64na34",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I138564716"
+              ]
             }
           ],
           "countries": [
@@ -21280,7 +21273,8 @@
             {
               "raw_affiliation_string": "Applied Research Center for Environment & Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, Kingdom of Saudi Arabia",
               "institution_ids": [
-                "https://openalex.org/I134085113"
+                "https://openalex.org/I134085113",
+                "https://openalex.org/I138564716"
               ]
             }
           ]
@@ -21307,6 +21301,16 @@
               "lineage": [
                 "https://openalex.org/I134085113"
               ]
+            },
+            {
+              "id": "https://openalex.org/I138564716",
+              "display_name": "Prince Mohammad bin Fahd University",
+              "ror": "https://ror.org/03d64na34",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I138564716"
+              ]
             }
           ],
           "countries": [
@@ -21323,7 +21327,8 @@
             {
               "raw_affiliation_string": "Applied Research Center for Environment & Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, Kingdom of Saudi Arabia",
               "institution_ids": [
-                "https://openalex.org/I134085113"
+                "https://openalex.org/I134085113",
+                "https://openalex.org/I138564716"
               ]
             }
           ]
@@ -21331,12 +21336,13 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5026735444"
       ],
       "corresponding_institution_ids": [
-        "https://openalex.org/I134085113"
+        "https://openalex.org/I134085113",
+        "https://openalex.org/I138564716"
       ],
       "apc_list": {
         "value": 2490,
@@ -21344,13 +21350,13 @@
         "value_usd": 2490
       },
       "apc_paid": null,
-      "fwci": 2.3218,
+      "fwci": 2.3177,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85895688,
+        "value": 0.85898734,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21731,8 +21737,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -21805,7 +21811,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -22410,8 +22416,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -23968,8 +23974,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3091516652.pdf",
@@ -24963,21 +24969,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I257179599",
-              "display_name": "Baker Hughes (United States)",
-              "ror": "https://ror.org/05ts6js78",
-              "country_code": "US",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I257179599"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Salah Al-Ofi",
@@ -24988,9 +24981,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Baker Hughes, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I257179599"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -25211,8 +25202,8 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 2,
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5064720324",
         "https://openalex.org/A5075429508"
@@ -25226,13 +25217,13 @@
         "value_usd": 4270
       },
       "apc_paid": null,
-      "fwci": 2.196,
+      "fwci": 2.176,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86211798,
+        "value": 0.86150984,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -25560,8 +25551,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 68,
@@ -25663,7 +25654,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2024-03-16T00:00:00"
     },
     {
@@ -26565,8 +26556,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 47,
@@ -27304,8 +27295,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 51,
@@ -28043,8 +28034,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 49,
@@ -28786,8 +28777,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -29464,13 +29455,13 @@
         "value_usd": 3300
       },
       "apc_paid": null,
-      "fwci": 1.1773,
+      "fwci": 1.1784,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 15,
+      "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74260612,
+        "value": 0.7421108,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -29790,8 +29781,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 83,
@@ -29904,7 +29895,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 3
+          "cited_by_count": 2
         },
         {
           "year": 2022,
@@ -29915,7 +29906,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2019-12-13T00:00:00"
     },
     {
@@ -30012,6 +30003,16 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
+              "id": "https://openalex.org/I24101674",
+              "display_name": "ConocoPhillips (United States)",
+              "ror": "https://ror.org/04hadnb81",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I24101674"
+              ]
+            },
+            {
               "id": "https://openalex.org/I8692664",
               "display_name": "University of Oklahoma",
               "ror": "https://ror.org/02aqsxs83",
@@ -30036,6 +30037,7 @@
             {
               "raw_affiliation_string": "Conoco-Phillips School of Geology and Geophysics, University of Oklahoma, USA",
               "institution_ids": [
+                "https://openalex.org/I24101674",
                 "https://openalex.org/I8692664"
               ]
             }
@@ -30105,7 +30107,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 3,
-      "institutions_distinct_count": 3,
+      "institutions_distinct_count": 4,
       "corresponding_author_ids": [
         "https://openalex.org/A5039010638"
       ],
@@ -30119,13 +30121,13 @@
         "value_usd": 3370
       },
       "apc_paid": null,
-      "fwci": 1.3612,
+      "fwci": 1.3502,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80744064,
+        "value": 0.8064607,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30432,8 +30434,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 37,
@@ -30511,7 +30513,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -30805,13 +30807,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.7153,
+      "fwci": 1.7383,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80773214,
+        "value": 0.80771858,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31119,8 +31121,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -32186,13 +32188,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5417,
+      "fwci": 0.5498,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.58796203,
+        "value": 0.59321024,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32579,8 +32581,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 58,
@@ -33623,13 +33625,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.2765,
+      "fwci": 0.281,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.4095791,
+        "value": 0.40869312,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -33877,8 +33879,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -34048,13 +34050,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.2691,
+      "fwci": 3.313,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9033189,
+        "value": 0.90513274,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -34262,8 +34264,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 1,
@@ -34880,8 +34882,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -35708,8 +35710,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 18,
@@ -37135,8 +37137,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 120,
@@ -38045,8 +38047,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 50,
@@ -39089,13 +39091,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.2765,
+      "fwci": 0.281,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.4095791,
+        "value": 0.40869312,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -39434,8 +39436,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -40110,10 +40112,14 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4404685331",
+          "host_organization_name": "EAGE Publications bv",
+          "host_organization_lineage": [
+            "https://openalex.org/P4404685331"
+          ],
+          "host_organization_lineage_names": [
+            "EAGE Publications bv"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -40324,13 +40330,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8317,
+      "fwci": 0.8398,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.67463579,
+        "value": 0.67694567,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -40557,10 +40563,14 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4404685331",
+            "host_organization_name": "EAGE Publications bv",
+            "host_organization_lineage": [
+              "https://openalex.org/P4404685331"
+            ],
+            "host_organization_lineage_names": [
+              "EAGE Publications bv"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -40578,8 +40588,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -41102,7 +41112,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -41543,8 +41553,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2961227834.pdf",
@@ -42713,8 +42723,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -44054,8 +44064,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2073573915.pdf",
@@ -44632,13 +44642,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.6345,
+      "fwci": 1.6565,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80266955,
+        "value": 0.80530973,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -44865,8 +44875,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -44927,10 +44937,14 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4404685331",
+          "host_organization_name": "EAGE Publications bv",
+          "host_organization_lineage": [
+            "https://openalex.org/P4404685331"
+          ],
+          "host_organization_lineage_names": [
+            "EAGE Publications bv"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -45300,10 +45314,14 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4404685331",
+            "host_organization_name": "EAGE Publications bv",
+            "host_organization_lineage": [
+              "https://openalex.org/P4404685331"
+            ],
+            "host_organization_lineage_names": [
+              "EAGE Publications bv"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -45321,8 +45339,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -45736,7 +45754,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -45772,10 +45790,14 @@
           "is_core": false,
           "is_suspected_hijacked": false,
           "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
+          "host_organization": "https://openalex.org/P4404685331",
+          "host_organization_name": "EAGE Publications bv",
+          "host_organization_lineage": [
+            "https://openalex.org/P4404685331"
+          ],
+          "host_organization_lineage_names": [
+            "EAGE Publications bv"
+          ],
           "type": "conference"
         },
         "license": null,
@@ -45900,13 +45922,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.3571,
+      "fwci": 4.4271,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88283538,
+        "value": 0.88358887,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -46140,10 +46162,14 @@
             "is_core": false,
             "is_suspected_hijacked": false,
             "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
+            "host_organization": "https://openalex.org/P4404685331",
+            "host_organization_name": "EAGE Publications bv",
+            "host_organization_lineage": [
+              "https://openalex.org/P4404685331"
+            ],
+            "host_organization_lineage_names": [
+              "EAGE Publications bv"
+            ],
             "type": "conference"
           },
           "license": null,
@@ -46161,8 +46187,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -46333,7 +46359,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -46860,8 +46886,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -47995,8 +48021,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -49290,8 +49316,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -50044,13 +50070,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1384,
+      "fwci": 0.1401,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.27176856,
+        "value": 0.27131451,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -50325,8 +50351,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3175054679.pdf",
@@ -51576,8 +51602,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -53085,8 +53111,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -54677,11 +54703,11 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 141,
+      "referenced_works_count": 142,
       "referenced_works": [
         "https://openalex.org/W119345078",
         "https://openalex.org/W128289094",
@@ -54823,7 +54849,8 @@
         "https://openalex.org/W4416096040",
         "https://openalex.org/W7125834719",
         "https://openalex.org/W7160419789",
-        "https://openalex.org/W7161139805"
+        "https://openalex.org/W7161139805",
+        "https://openalex.org/W7247690222"
       ],
       "related_works": [
         "https://openalex.org/W3135319214",
@@ -55428,7 +55455,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7204596775",
       "counts_by_year": [],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2026-08-29T00:00:00"
     },
     {
@@ -56149,8 +56176,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7223204922.pdf",
@@ -57601,8 +57628,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 98,
