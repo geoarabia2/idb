@@ -1,5 +1,22 @@
 [
   {
+    "workId": "https://openalex.org/W4408327353",
+    "doi": "https://doi.org/10.1016/j.apgeochem.2025.106355",
+    "title": "Best practices of utilizing principal component analysis in chemostratigraphic studies",
+    "venue": "Applied Geochemistry",
+    "publicationDate": "2025-03-11",
+    "year": 2025,
+    "allAuthors": [
+      "Nikolaos A. Michael",
+      "Mustafa A. Al Ibrahim",
+      "Christian Scheibe",
+      "Neil W. Craigie"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 12
+  },
+  {
     "workId": "https://openalex.org/W2145804763",
     "doi": "https://doi.org/10.1306/04220301111",
     "title": "Stratigraphy, microfacies, and petroleum potential of the Mauddud Formation (Albian Cenomanian) in the Arabian Gulf basin",
@@ -10,54 +27,24 @@
       "Fadhil Sadooni",
       "Abdulrahman S. Alsharhan"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 124
+    "citationsTotal": 125
   },
   {
-    "workId": "https://openalex.org/W3011694704",
-    "doi": "https://doi.org/10.1007/978-3-030-31684-6",
-    "title": "Water Resources and Integrated Management of the United Arab Emirates",
+    "workId": "https://openalex.org/W3012270209",
+    "doi": "https://doi.org/10.1007/978-3-030-31684-6_12",
+    "title": "Liwa Quaternary Sand Aquifer",
     "venue": "World water resources",
-    "publicationDate": "2020-01-01",
+    "publicationDate": "2020-03-18",
     "year": 2020,
     "allAuthors": [
       "Abdulrahman S. Alsharhan",
       "Zeinelabidin E. Rizk"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 57
-  },
-  {
-    "workId": "https://openalex.org/W2131575334",
-    "doi": "https://doi.org/10.1306/12030303067",
-    "title": "Stratigraphy, lithofacies distribution, and petroleum potential of the Triassic strata of the northern Arabian plate",
-    "venue": "AAPG Bulletin",
-    "publicationDate": "2004-04-01",
-    "year": 2004,
-    "allAuthors": [
-      "Fadhil Sadooni",
-      "Abdulrahman S. Alsharhan"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 74
-  },
-  {
-    "workId": "https://openalex.org/W2208795318",
-    "doi": "https://doi.org/10.2110/pec.00.69.0185",
-    "title": "Stylolites in Lower Cretaceous Carbonate Reservoirs, U.A.E.",
-    "venue": "SEPM (Society for Sedimentary Geology) eBooks",
-    "publicationDate": "2000-01-01",
-    "year": 2000,
-    "allAuthors": [
-      "Abdulrahman S. Alsharhan",
-      "James L. Sadd"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 70
+    "citationsTotal": 4
   },
   {
     "workId": "https://openalex.org/W2036016724",
@@ -73,9 +60,9 @@
       "Yasuhiko Ohara",
       "Scott Andrew Whattam"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 494
+    "citationsTotal": 495
   },
   {
     "workId": "https://openalex.org/W2026963820",
@@ -88,285 +75,348 @@
       "Scott Andrew Whattam",
       "Robert J. Stern"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 2,
-    "citationsTotal": 471
+    "citationsTotal": 473
   },
   {
-    "workId": "https://openalex.org/W4407964081",
-    "doi": "https://doi.org/10.1016/j.gexplo.2025.107738",
-    "title": "Geochemistry, geochronology and Fe-Mg-S isotopic composition of the Liaoshang gold deposit, Jiaodong Peninsula, China: Implications for ore-forming processes and mineral exploration",
-    "venue": "Journal of Geochemical Exploration",
-    "publicationDate": "2025-02-26",
+    "workId": "https://openalex.org/W3098330206",
+    "doi": "https://doi.org/10.1029/2020gc009093",
+    "title": "Magmatic Response to Subduction Initiation, Part II: Boninites and Related Rocks of the Izu‐Bonin Arc From IODP Expedition 352",
+    "venue": "Geochemistry Geophysics Geosystems",
+    "publicationDate": "2021-01-01",
+    "year": 2021,
+    "allAuthors": [
+      "John W. Shervais",
+      "Mark K. Reagan",
+      "Marguerite Godard",
+      "Julie Prytulak",
+      "Jeffrey G. Ryan",
+      "Julian A. Pearce",
+      "Renat Almeev",
+      "Hongyan Li",
+      "Emily Haugen",
+      "Timothy Chapman",
+      "Walter Kurz",
+      "Wendy R. Nelson",
+      "Daniel E. Heaton",
+      "Maria Kirchenbaur",
+      "Kenji Shimizu",
+      "Tetsuya Sakuyama",
+      "Scott K. Vetter",
+      "Yibing Li",
+      "Scott Andrew Whattam"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 117
+  },
+  {
+    "workId": "https://openalex.org/W4306871357",
+    "doi": "https://doi.org/10.18261/let.55.3.3",
+    "title": "Names for trace fossils 2.0: theory and practice in ichnotaxonomy",
+    "venue": "Lethaia",
+    "publicationDate": "2022-10-20",
+    "year": 2022,
+    "allAuthors": [
+      "Markus Bertling",
+      "Luís A. Buatois",
+      "Dirk Knaust",
+      "Brittany A. Laing",
+      "María Gabriela Mángano",
+      "Neele Meyer",
+      "Radek Mikuláš",
+      "Nicholas J. Minter",
+      "Christian H. Neumann",
+      "Andrew K. Rindsberg",
+      "Alfred Uchman",
+      "Max Wisshak"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 130
+  },
+  {
+    "workId": "https://openalex.org/W2320630643",
+    "doi": "https://doi.org/10.1007/s005310100225",
+    "title": "Pinch-and-swell structures at the Middle/Upper Muschelkalk boundary (Triassic): evidence of earthquake effects (seismites) in the Germanic Basin",
+    "venue": "International Journal of Earth Sciences",
+    "publicationDate": "2002-03-01",
+    "year": 2002,
+    "allAuthors": [
+      "Dirk Knaust"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 2,
+    "citationsTotal": 33
+  },
+  {
+    "workId": "https://openalex.org/W4414459744",
+    "doi": "https://doi.org/10.1130/g53737.1",
+    "title": "Clay-driven dolomitization at moderate to high temperatures: Evidence from hydrothermal experiments",
+    "venue": "Geology",
+    "publicationDate": "2025-09-24",
     "year": 2025,
     "allAuthors": [
-      "Yuanlin Chen",
-      "Huan Li",
-      "Shangyi Gu",
-      "Scott Andrew Whattam",
-      "Chaoyang Zheng",
-      "Ligong Wang",
-      "Deliang Li",
-      "Liu-an Duan"
+      "Abdulwahab Muhammad Bello",
+      "Abduljamiu Olalekan Amao",
+      "Anas Muhammad Salisu",
+      "Khalid A. Al-Ramadan"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 11
+  },
+  {
+    "workId": "https://openalex.org/W7131314112",
+    "doi": "https://doi.org/10.1016/j.sedgeo.2026.107061",
+    "title": "Environmental changes during the middle to late Norian: An integrated record from the Southern Tethys, Ras Al-Khaimah, United Arab Emirates",
+    "venue": "Sedimentary Geology",
+    "publicationDate": "2026-02-24",
+    "year": 2026,
+    "allAuthors": [
+      "Azeem Shah",
+      "Aisha Al Suwaidi",
+      "Dominik Hennhoefer",
+      "Mohammad Alsuwaidi"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 2
+  },
+  {
+    "workId": "https://openalex.org/W4292342220",
+    "doi": "https://doi.org/10.1016/j.cscm.2022.e01414",
+    "title": "Carbon dioxide sequestration characteristics of concrete mixtures incorporating high-volume cement kiln dust",
+    "venue": "Case Studies in Construction Materials",
+    "publicationDate": "2022-08-17",
+    "year": 2022,
+    "allAuthors": [
+      "Wasiu Olaniyi Alimi",
+      "Saheed Kolawole Adekunle",
+      "Shamsad Ahmad",
+      "Abduljamiu Olalekan Amao"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 39
+  },
+  {
+    "workId": "https://openalex.org/W4378230836",
+    "doi": "https://doi.org/10.3997/2214-4609.202310972",
+    "title": "Chemical Treatment for Sustainable Acid Fracture Conductivity of Weak Carbonates",
+    "venue": "EAGE Annual Conference & Exhibition",
+    "publicationDate": "2023-01-01",
+    "year": 2023,
+    "allAuthors": [
+      "Mahmoud Desouky",
+      "Murtada Saleh Aljawad",
+      "Theis Ivan Sølling",
+      "Abduljamiu Olalekan Amao",
+      "Dhafer Abdullah Al Shehri",
+      "Abdulazeez Abdulraheem"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 4
+  },
+  {
+    "workId": "https://openalex.org/W2618281084",
+    "doi": "https://doi.org/10.1016/j.jafrearsci.2017.05.011",
+    "title": "Fractures system within Qusaiba shale outcrop and its relationship to the lithological properties, Qasim area, Central Saudi Arabia",
+    "venue": "Journal of African Earth Sciences",
+    "publicationDate": "2017-05-25",
+    "year": 2017,
+    "allAuthors": [
+      "Mohamed I. M. Ibrahim",
+      "Mustafa Hariri",
+      "Osman Abdullatif",
+      "Mohammad Makkawi",
+      "Hussam Eldin Elzain"
+    ],
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
     "citationsTotal": 17
   },
   {
-    "workId": "https://openalex.org/W4402468508",
-    "doi": "https://doi.org/10.1016/j.oregeorev.2024.106232",
-    "title": "The Xilaokou carbonate-sulfide vein type gold deposit: A distinct mineralization in the giant Jiaodong gold province, North China",
-    "venue": "Ore Geology Reviews",
-    "publicationDate": "2024-09-12",
-    "year": 2024,
-    "allAuthors": [
-      "Yuanlin Chen",
-      "Huan Li",
-      "Shangyi Gu",
-      "Scott Andrew Whattam",
-      "Mingchun Song",
-      "Bingqian Hu",
-      "Liuan Duan",
-      "Chaoyang Zheng",
-      "Bijuan Wu"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 13
-  },
-  {
-    "workId": "https://openalex.org/W4378190373",
-    "doi": "https://doi.org/10.1016/j.marpetgeo.2023.106337",
-    "title": "Role of depositional and diagenetic controls on reservoir quality of complex heterogenous tidal sandstone reservoirs: An example from the Lower Goru formation, Middle Indus Basin, Southwest Pakistan",
-    "venue": "Marine and Petroleum Geology",
-    "publicationDate": "2023-05-25",
-    "year": 2023,
-    "allAuthors": [
-      "Muhammad Asif Khan",
-      "Tahseenullah Khan",
-      "Aamir Ali",
-      "Abdulwahab Muhammad Bello",
-      "Ahmed E. Radwan"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 47
-  },
-  {
-    "workId": "https://openalex.org/W4412746153",
-    "doi": "https://doi.org/10.1016/j.energy.2025.137837",
-    "title": "Impact of hydrogen sulfide on CO2 mineralization and carbon storage efficiency",
-    "venue": "Energy",
-    "publicationDate": "2025-07-30",
+    "workId": "https://openalex.org/W4416868394",
+    "doi": "https://doi.org/10.1016/j.asr.2025.11.099",
+    "title": "Groundwater science in the age of AI: emerging paradigms and challenges",
+    "venue": "Advances in Space Research",
+    "publicationDate": "2025-12-01",
     "year": 2025,
     "allAuthors": [
-      "Isah Mohammed",
-      "Dhafer Abdullah Al Shehri",
-      "Abdulwahab Muhammad Bello",
-      "Mohamed Mahmoud",
-      "Sagheer A. Onaizi"
+      "Mahfuzur Rahman",
+      "Asif Raihan",
+      "Syed Masiur Rahman",
+      "Md Anuwer Hossain",
+      "Mohammed Benaafi",
+      "Isam H. Aljundi"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 9
+    "citationsTotal": 12
   },
   {
-    "workId": "https://openalex.org/W2619558735",
-    "doi": "https://doi.org/10.1016/j.marpetgeo.2017.05.029",
-    "title": "Seismic inversion as a predictive tool for porosity and facies delineation in Paleocene fluvial/lacustrine reservoirs, Melut Basin, Sudan",
-    "venue": "Marine and Petroleum Geology",
-    "publicationDate": "2017-05-25",
-    "year": 2017,
+    "workId": "https://openalex.org/W2974207299",
+    "doi": "https://doi.org/10.18814/epiiugs/1990/v13i3/002",
+    "title": "Upper Ordovician glacial deposits in Saudi Arabia",
+    "venue": "Episodes",
+    "publicationDate": "1990-09-01",
+    "year": 1990,
     "allAuthors": [
-      "Mohamed Ibrahim Mahgoub",
-      "Eswaran Padmanabhan",
-      "Osman Abdullatif"
+      "Denis Vaslet"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 18
+    "citationsTotal": 220
   },
   {
-    "workId": "https://openalex.org/W2558325082",
-    "doi": "https://doi.org/10.1016/j.petrol.2016.11.035",
-    "title": "Three-dimensional outcrop reservoir analog model: A case study of the Upper Khuff Formation oolitic carbonates, central Saudi Arabia",
-    "venue": "Journal of Petroleum Science and Engineering",
-    "publicationDate": "2016-11-30",
-    "year": 2016,
-    "allAuthors": [
-      "Hassan A. Eltom",
-      "Abdaseed K. Kubur",
-      "Asaad M. Abdulraziq",
-      "Lamidi Babalola",
-      "Mohammad Makkawi",
-      "Osman Abdullatif"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 9
-  },
-  {
-    "workId": "https://openalex.org/W2954113145",
-    "doi": "https://doi.org/10.2113/geoarabia1004137",
-    "title": "Foraminifers and algae from the Khuff Formation (late Middle Permian-Early Triassic) of central Saudi Arabia",
-    "venue": "GeoArabia",
-    "publicationDate": "2005-10-01",
+    "workId": "https://openalex.org/W1580174060",
+    "doi": "https://doi.org/10.1111/j.1475-4983.2005.00476.x",
+    "title": "OSTRACODS AS MARKERS OF THE PERMIAN/TRIASSIC BOUNDARY IN THE KHUFF FORMATION OF SAUDI ARABIA",
+    "venue": "Palaeontology",
+    "publicationDate": "2005-07-01",
     "year": 2005,
     "allAuthors": [
-      "Daniel Vachard",
-      "Jérémie Gaillot",
+      "Sylvie Crasquin",
       "Denis Vaslet",
       "Yves-Michel Le Nindre"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 66
+    "citationsTotal": 93
   },
   {
-    "workId": "https://openalex.org/W2967083983",
-    "doi": "https://doi.org/10.1016/j.marpetgeo.2019.05.001",
-    "title": "Sedimentology, geochemistry and reservoir potential of the organic-rich Qusaiba Shale, Tabuk Basin, NW Saudi Arabia",
-    "venue": "Marine and Petroleum Geology",
-    "publicationDate": "2019-08-16",
-    "year": 2019,
-    "allAuthors": [
-      "Mohamed Omar Abouelresh",
-      "Lamidi Babalola",
-      "Abdaseed Bokhari",
-      "Mohammed Omer",
-      "Thomas Koithan",
-      "Daniel Boyde"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 37
-  },
-  {
-    "workId": "https://openalex.org/W2156641583",
-    "doi": "https://doi.org/10.1016/j.revpalbo.2011.01.006",
-    "title": "Palynology and isotope geochronology of the Upper Ordovician–Silurian successions (Ghelli and Soltan Maidan Formations) in the Khoshyeilagh area, eastern Alborz Range, northern Iran; stratigraphic and palaeogeographic implications",
-    "venue": "Review of Palaeobotany and Palynology",
-    "publicationDate": "2011-01-29",
-    "year": 2011,
-    "allAuthors": [
-      "Mohammad Ghavidel‐Syooki",
-      "Jamshid Hassanzadeh",
-      "Marco Vecoli"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 70
-  },
-  {
-    "workId": "https://openalex.org/W1927598922",
-    "doi": "https://doi.org/10.1306/1215875m88576",
-    "title": "Ghawar Arab-D Reservoir: Widespread Porosity in Shoaling-upward Carbonate Cycles, Saudi Arabia",
-    "venue": "",
+    "workId": "https://openalex.org/W2972134149",
+    "doi": "https://doi.org/10.2113/geoarabia110181",
+    "title": "Nautiloids of the Permian-Triassic Khuff Formation, central Saudi Arabia",
+    "venue": "GeoArabia",
     "publicationDate": "2006-01-01",
     "year": 2006,
     "allAuthors": [
-      "Robert F. Lindsay",
-      "Dave L. Cantrell",
-      "Geraint Wyn Hughes",
-      "Thomas H. Keith",
-      "Harry W. Mueller III",
-      "S. Duffy Russell"
+      "Régis Chirat",
+      "Denis Vaslet",
+      "Yves-Michel Le Nindre"
     ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 97
+    "addedAt": "2026-12-10",
+    "citedByCount": 2,
+    "citationsTotal": 19
   },
   {
-    "workId": "https://openalex.org/W2793424403",
-    "doi": "https://doi.org/10.1016/j.coal.2018.03.005",
-    "title": "Assessing low-maturity organic matter in shales using Raman spectroscopy: Effects of sample preparation and operating procedure",
-    "venue": "International Journal of Coal Geology",
-    "publicationDate": "2018-03-16",
-    "year": 2018,
+    "workId": "https://openalex.org/W4391289093",
+    "doi": "https://doi.org/10.1016/j.ijgeop.2024.01.004",
+    "title": "Potential geoheritage resources in Saudi Arabia for geotourism development: In the context of IUCN theme",
+    "venue": "International Journal of Geoheritage and Parks",
+    "publicationDate": "2024-01-28",
+    "year": 2024,
     "allAuthors": [
-      "Delano G. Henry",
-      "Ian Jarvis",
-      "Gavin K. Gillmore",
-      "Michael H. Stephenson",
-      "Joseph F. Emmings"
+      "Subhajit Sen",
+      "Mohamed Omar Abouelresh",
+      "Ali Hassan Almusabeh",
+      "Fahad Saleh Al–Ismail"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 134
+    "citationsTotal": 26
   },
   {
-    "workId": "https://openalex.org/W2560194642",
-    "doi": "https://doi.org/10.1144/sp450.2",
-    "title": "Permian palynostratigraphy: a global overview",
-    "venue": "Geological Society London Special Publications",
-    "publicationDate": "2016-12-08",
-    "year": 2016,
+    "workId": "https://openalex.org/W4381856447",
+    "doi": "https://doi.org/10.1007/s12371-023-00861-6",
+    "title": "Geoheritage and Geotourism Potential of Tuwaiq Mountain, Saudi Arabia",
+    "venue": "Geoheritage",
+    "publicationDate": "2023-06-24",
+    "year": 2023,
+    "allAuthors": [
+      "Subhajit Sen",
+      "Ali Hassan Almusabeh",
+      "Mohamed Omar Abouelresh"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 22
+  },
+  {
+    "workId": "https://openalex.org/W4387404935",
+    "doi": "https://doi.org/10.1007/s12371-023-00879-w",
+    "title": "Jabal Al-Qarah, Saudi Arabia—from a Local Tourist Spot and Cultural World Heritage to a Geoheritage Site of Possible Global Relevance",
+    "venue": "Geoheritage",
+    "publicationDate": "2023-10-06",
+    "year": 2023,
+    "allAuthors": [
+      "Subhajit Sen",
+      "Piotr Migoń",
+      "Ali Hassan Almusabeh",
+      "Mohamed Omar Abouelresh"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 21
+  },
+  {
+    "workId": "https://openalex.org/W2941825081",
+    "doi": "https://doi.org/10.2113/geoarabia090211",
+    "title": "Genesis and characterization of dolomite, Arab-D Reservoir, Ghawar field, Saudi Arabia",
+    "venue": "GeoArabia",
+    "publicationDate": "2004-04-01",
+    "year": 2004,
+    "allAuthors": [
+      "Dave L. Cantrell",
+      "Peter Koenraad Swart",
+      "Royal M. Hagerty"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 136
+  },
+  {
+    "workId": "https://openalex.org/W2097185532",
+    "doi": "https://doi.org/10.2113/geoarabia180317",
+    "title": "Palynology and alluvial architecture in the Permian Umm Irna Formation, Dead Sea, Jordan",
+    "venue": "GeoArabia",
+    "publicationDate": "2013-07-01",
+    "year": 2013,
+    "allAuthors": [
+      "Michael H. Stephenson",
+      "J. H. Powell"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 40
+  },
+  {
+    "workId": "https://openalex.org/W2794963534",
+    "doi": "https://doi.org/10.1016/b978-0-12-812021-7.00005-1",
+    "title": "Geology and the Reduction of Emissions",
+    "venue": "Elsevier eBooks",
+    "publicationDate": "2018-01-01",
+    "year": 2018,
     "allAuthors": [
       "Michael H. Stephenson"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 71
+    "citationsTotal": 3
   },
   {
-    "workId": "https://openalex.org/W1988588474",
-    "doi": "https://doi.org/10.1016/j.oregeorev.2013.02.008",
-    "title": "Detection of hydrothermal mineralized zones associated with listwaenites in Central Oman using ASTER data",
-    "venue": "Ore Geology Reviews",
-    "publicationDate": "2013-03-04",
-    "year": 2013,
+    "workId": "https://openalex.org/W7165752919",
+    "doi": "https://doi.org/10.1038/s41598-026-56404-w",
+    "title": "Integrated hyperspectral-multispectral mapping of shear-associated hydrothermal alteration and gold mineralization validated by geochemical and isotopic data, southern Arabian Shield",
+    "venue": "Scientific Reports",
+    "publicationDate": "2026-06-24",
+    "year": 2026,
     "allAuthors": [
-      "Sankaran Rajendran",
-      "Sobhi Jaber Nasir",
-      "Timothy Kusky",
-      "Abduwasit Ghulam",
-      "Safwat S. Gabr",
-      "Mohamed A. K. El‐Ghali"
+      "Ahmed Hammam",
+      "Basem Zoheir",
+      "Ardiansyah Ibnu Koeshidayatullah",
+      "Adhipa Herlambang",
+      "Biswajeet Pradhan",
+      "Sergey Kuznetsov",
+      "Khalid A. Al-Ramadan"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 101
-  },
-  {
-    "workId": "https://openalex.org/W1984970527",
-    "doi": "https://doi.org/10.1007/s13146-011-0071-4",
-    "title": "Capability of advanced spaceborne thermal emission and reflection radiometer (ASTER) on discrimination of carbonates and associated rocks and mineral identification of eastern mountain region (Saih Hatat window) of Sultanate of Oman",
-    "venue": "Carbonates and Evaporites",
-    "publicationDate": "2011-11-12",
-    "year": 2011,
-    "allAuthors": [
-      "Sankaran Rajendran",
-      "Osman Salad Hersi",
-      "Abdulrahman Al-Harthy",
-      "Mohammed Al-Wardi",
-      "Mohamed A. K. El‐Ghali",
-      "Amani Humaid Al Abri"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 41
-  },
-  {
-    "workId": "https://openalex.org/W4313419763",
-    "doi": "https://doi.org/10.1016/j.marpetgeo.2022.106066",
-    "title": "Microfacies and depositional model of the Lower Mahil Formation (outcrop Khuff-equivalent (KS-1)) in Jabal Akhdar, Northern Oman: Implications for reservoir characterization",
-    "venue": "Marine and Petroleum Geology",
-    "publicationDate": "2022-12-10",
-    "year": 2022,
-    "allAuthors": [
-      "Rasha Al Raqaishi",
-      "Mohamed S. H. Moustafa",
-      "Mohamed A. K. El‐Ghali",
-      "İftikhar Ahmed Abbasi",
-      "Hezam Al-Awah",
-      "Musaab Al-Sarmi",
-      "Abdulrazak Al‐Sayigh",
-      "Marwa Al-Shukaili"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 11
+    "citationsTotal": 1
   },
   {
     "workId": "https://openalex.org/W2939888277",
@@ -381,467 +431,618 @@
       "Sa’id A. Al-Hajri",
       "Henk Droste"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 611
+    "citationsTotal": 612
   },
   {
-    "workId": "https://openalex.org/W3128695080",
-    "doi": "https://doi.org/10.2113/geoarabia040153",
-    "title": "Stratigraphy and Operational Palynology of the Devonian System in Saudi Arabia",
+    "workId": "https://openalex.org/W1542845244",
+    "doi": "https://doi.org/10.2113/geoarabia190381",
+    "title": "Cambrian stratigraphy of Jordan",
     "venue": "GeoArabia",
-    "publicationDate": "1999-01-01",
-    "year": 1999,
+    "publicationDate": "2014-07-01",
+    "year": 2014,
     "allAuthors": [
-      "Sa’id A. Al-Hajri",
-      "John Filatoff",
-      "Lawrence E. Wender",
-      "A. Kent Norton"
+      "J. H. Powell",
+      "Abdulkader M. Abed",
+      "Yves-Michel Le Nindre"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 52
+    "citationsTotal": 70
   },
   {
-    "workId": "https://openalex.org/W2303823290",
-    "doi": "https://doi.org/10.2113/9781733475709-01",
-    "title": "Sub-surface Palynostratigraphy of the Palaeozoic of Saudi Arabia",
-    "venue": "",
-    "publicationDate": "2000-01-01",
-    "year": 2000,
+    "workId": "https://openalex.org/W2943308556",
+    "doi": "https://doi.org/10.2113/geoarabia130339",
+    "title": "Outcrop sedimentology of the Natih Formation, northern Oman: A field guide to selected outcrops in the Adam Foothills and Al Jabal al Akhdar areas",
+    "venue": "GeoArabia",
+    "publicationDate": "2008-07-01",
+    "year": 2008,
     "allAuthors": [
-      "Sa’id A. Al-Hajri",
-      "Bernard Owens"
+      "Peter W. Homewood",
+      "Philippe Razin",
+      "Carine Grélaud",
+      "Henk Droste",
+      "Volker Vahrenkamp",
+      "Monique Mettraux",
+      "Joerg Mattner"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 38
+    "citationsTotal": 72
   },
   {
-    "workId": "https://openalex.org/W3103362397",
-    "doi": "https://doi.org/10.2113/9781733475709-09",
-    "title": "Latest Devonian and Early Carboniferous Miospore Assemblages from Saudi Arabia",
-    "venue": "",
-    "publicationDate": "2000-01-01",
-    "year": 2000,
+    "workId": "https://openalex.org/W3025546462",
+    "doi": "https://doi.org/10.1016/j.epsl.2020.116291",
+    "title": "Origin and evolution of fault-controlled hydrothermal dolomitization fronts: A new insight",
+    "venue": "Earth and Planetary Science Letters",
+    "publicationDate": "2020-05-12",
+    "year": 2020,
     "allAuthors": [
-      "Geoff Clayton",
-      "Bernard Owens",
-      "Sa’id A. Al-Hajri",
-      "John Filatoff"
+      "Ardiansyah Ibnu Koeshidayatullah",
+      "Hilary Corlett",
+      "Jack Stacey",
+      "Peter Koenraad Swart",
+      "Adrian Joseph Boyce",
+      "Cathy Hollis"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 27
+    "citationsTotal": 89
   },
   {
-    "workId": "https://openalex.org/W1979422933",
-    "doi": "https://doi.org/10.1016/j.ijggc.2009.09.001",
-    "title": "CCS scenarios optimization by spatial multi-criteria analysis: Application to multiple source sink matching in Hebei province",
-    "venue": "International journal of greenhouse gas control",
-    "publicationDate": "2009-09-26",
-    "year": 2009,
-    "allAuthors": [
-      "Wenying Chen",
-      "Yves-Michel Le Nindre",
-      "Ruina Xu",
-      "Delphine Allier",
-      "Fei Teng",
-      "Kim Domptail",
-      "Xing Xiang",
-      "Laura Guillon",
-      "Jiyong Chen",
-      "Lingyan Huang",
-      "Rongshu Zeng"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 46
-  },
-  {
-    "workId": "https://openalex.org/W4409086284",
-    "doi": "https://doi.org/10.1038/s41598-025-95709-0",
-    "title": "Well log data generation and imputation using sequence based generative adversarial networks",
-    "venue": "Scientific Reports",
-    "publicationDate": "2025-03-31",
-    "year": 2025,
+    "workId": "https://openalex.org/W4388953038",
+    "doi": "https://doi.org/10.1109/access.2023.3336623",
+    "title": "Reservoir Property Prediction in the North Sea Using Machine Learning",
+    "venue": "IEEE Access",
+    "publicationDate": "2023-01-01",
+    "year": 2023,
     "allAuthors": [
       "Abdulrahman Al‐Fakih",
-      "Ardiansyah Ibnu Koeshidayatullah",
-      "Tapan Mukerji",
-      "Sadam Al-Azani",
-      "SanLinn I. Kaka"
+      "SanLinn I. Kaka",
+      "Ardiansyah Ibnu Koeshidayatullah"
     ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 65
-  },
-  {
-    "workId": "https://openalex.org/W3145666038",
-    "doi": "https://doi.org/10.1016/j.mex.2021.101327",
-    "title": "Sentinel-2 image transformation methods for mapping oil spill – A case study with Wakashio oil spill in the Indian Ocean, off Mauritius",
-    "venue": "MethodsX",
-    "publicationDate": "2021-01-01",
-    "year": 2021,
-    "allAuthors": [
-      "Sankaran Rajendran",
-      "Ponnumony Vethamony",
-      "Fadhil Sadooni",
-      "Hamad Al-Saad Al-Kuwari",
-      "Jassim Abdulla A Al-Khayat",
-      "Himanshu Govil",
-      "Sobhi Jaber Nasir"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
+    "addedAt": "2026-12-10",
+    "citedByCount": 2,
     "citationsTotal": 41
   },
   {
-    "workId": "https://openalex.org/W2117807273",
-    "doi": "https://doi.org/10.1111/j.1747-5457.1995.tb00896.x",
-    "title": "PETROLEUM PROSPECTS OF UPPER TRIASSIC CARBONATES IN NORTHERN IRAQ",
-    "venue": "Journal of Petroleum Geology",
-    "publicationDate": "1995-04-01",
-    "year": 1995,
+    "workId": "https://openalex.org/W4288081119",
+    "doi": "https://doi.org/10.1038/s41598-022-16034-4",
+    "title": "On the generation of realistic synthetic petrographic datasets using a style-based GAN",
+    "venue": "Scientific Reports",
+    "publicationDate": "2022-07-27",
+    "year": 2022,
     "allAuthors": [
-      "Fadhil Sadooni"
+      "Ivan Ferreira",
+      "L. H. Ochoa Gutierrez",
+      "Ardiansyah Ibnu Koeshidayatullah"
     ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 38
+    "addedAt": "2026-12-10",
+    "citedByCount": 2,
+    "citationsTotal": 42
   },
   {
-    "workId": "https://openalex.org/W4402326942",
-    "doi": "https://doi.org/10.1016/j.cageo.2024.105711",
-    "title": "Learning CO 2 plume migration in faulted reservoirs with Graph Neural Networks",
-    "venue": "Computers & Geosciences",
-    "publicationDate": "2024-09-07",
-    "year": 2024,
+    "workId": "https://openalex.org/W4224245468",
+    "doi": "https://doi.org/10.1111/sed.12998",
+    "title": "Quantitative evaluation of the roles of ocean chemistry and climate on ooid size across the Phanerozoic: Global versus local controls",
+    "venue": "Sedimentology",
+    "publicationDate": "2022-05-19",
+    "year": 2022,
     "allAuthors": [
-      "Xin Ju",
-      "François P. Hamon",
-      "Gege Wen",
-      "Rayan Kanfar",
-      "Mauricio Araya–Polo",
-      "Hamdi A. Tchelepi"
+      "Ardiansyah Ibnu Koeshidayatullah",
+      "Elizabeth J. Trower",
+      "Xiaowei Li",
+      "Tapan Mukerji",
+      "Daniel J. Lehrmann",
+      "Michele Morsilli",
+      "Khalid A. Al-Ramadan",
+      "Jonathan L. Payne"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 63
+    "citationsTotal": 32
   },
   {
-    "workId": "https://openalex.org/W2993803229",
-    "doi": "https://doi.org/10.2113/geoarabia190117",
-    "title": "Five buried crater structures imaged on reflection seismic data in Saudi Arabia",
-    "venue": "GeoArabia",
-    "publicationDate": "2014-01-01",
-    "year": 2014,
+    "workId": "https://openalex.org/W4292689594",
+    "doi": "https://doi.org/10.1016/j.petrol.2022.110919",
+    "title": "Source rock evaluation and petroleum generation of the Lower Cretaceous Yamama Formation: Its ability to contribute to generating and expelling petroleum to cretaceous reservoirs of the Mesopotamian Basin, Iraq",
+    "venue": "Journal of Petroleum Science and Engineering",
+    "publicationDate": "2022-08-10",
+    "year": 2022,
     "allAuthors": [
-      "Allen S. Neville",
-      "Douglas J. Cook",
-      "Abdulkader M. Afifi",
-      "Simon A. Stewart"
+      "Amer Jassim Al-Khafaji",
+      "Fahad M. Al-Najm",
+      "Rana A. K. Al-Refai’a",
+      "Fadhil Sadooni",
+      "Mohanad R. A. Al-Owaidi",
+      "Hamid Alsultan"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 24
+  },
+  {
+    "workId": "https://openalex.org/W4386471238",
+    "doi": "https://doi.org/10.1089/ast.2023.0003",
+    "title": "Raman Spectroscopic and Microbial Study of Biofilms Hosted Gypsum Deposits in the Hypersaline Wetlands: Astrobiological Perspective",
+    "venue": "Astrobiology",
+    "publicationDate": "2023-09-01",
+    "year": 2023,
+    "allAuthors": [
+      "Zach A. DiLoreto",
+      "Mirza Shaharyar Ahmad",
+      "Hamad Al-Saad Al-Kuwari",
+      "Fadhil Sadooni",
+      "Tomaso R. R. Bontognali",
+      "Maria Dittrich"
+    ],
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
     "citationsTotal": 15
   },
   {
-    "workId": "https://openalex.org/W3030834469",
-    "doi": "",
-    "title": "Saqqar Impact Structure: A Buried 34 km Crater in Saudi Arabia",
-    "venue": "LPICo",
-    "publicationDate": "2015-09-01",
-    "year": 2015,
+    "workId": "https://openalex.org/W3086377645",
+    "doi": "https://doi.org/10.5194/egusphere-egu2020-21629",
+    "title": "The sabkhas of Qatar: modern analogues for studying early life on Earth and on Mars",
+    "venue": "",
+    "publicationDate": "2020-03-23",
+    "year": 2020,
     "allAuthors": [
-      "T. Kenkmann",
-      "Abdulkader M. Afifi",
-      "Simon A. Stewart",
-      "M. H. Poelchau",
-      "David J. Cook",
-      "Allen S. Neville"
+      "Tomaso R. R. Bontognali",
+      "Franziska R. Blattmann",
+      "Zulfa Ali Al Disi",
+      "Hamad Al Saad Al Kuwari",
+      "Zach A. DiLoreto",
+      "Maria Dittrich",
+      "Jean‐Luc Josset",
+      "Nikolaus J. Kuhn",
+      "Judith Ann McKenzie",
+      "Fadhil Sadooni",
+      "Kenneth H. Williford"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 1
+    "citationsTotal": 3
   },
   {
-    "workId": "https://openalex.org/W4410633965",
-    "doi": "https://doi.org/10.1021/acs.energyfuels.4c06211",
-    "title": "Enhancing Hydrogen Storage Efficiency in Organic-Rich Shales Using Silica Nanofluids: A Comprehensive Study on Wettability Alteration",
-    "venue": "Energy & Fuels",
-    "publicationDate": "2025-05-23",
+    "workId": "https://openalex.org/W4407066027",
+    "doi": "https://doi.org/10.1190/tle44020142.1",
+    "title": "Intelligent seismic workflows: The power of generative AI and language models",
+    "venue": "The Leading Edge",
+    "publicationDate": "2025-02-01",
     "year": 2025,
     "allAuthors": [
+      "Rayan Kanfar",
+      "Abdulmohsen Alali",
+      "Thierry Tonellot",
+      "Hussain Salim",
+      "Oleg Ovcharenko"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 11
+  },
+  {
+    "workId": "https://openalex.org/W7140321960",
+    "doi": "https://doi.org/10.1038/s41586-026-10130-5",
+    "title": "CO2 subsurface mineral storage by its co-injection with recirculating water",
+    "venue": "Nature",
+    "publicationDate": "2026-03-25",
+    "year": 2026,
+    "allAuthors": [
+      "Éric H. Oelkers",
+      "Serguey Arkadakskiy",
+      "Zeyad Tareq Ahmed",
+      "Noushad Kunnummal",
+      "Jakub Fedorik",
+      "Massimo Marchesi",
+      "Mouadh Addassi",
+      "Abdirizak Mohamed Omar",
+      "Niccolò Menegoni",
+      "Sigurdur Reynir Gislason",
+      "Grímur Björnsson",
+      "Davide Berno",
+      "Thomas Finkbeiner",
+      "Abdulkader M. Afifi",
+      "Hussein Hoteit"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 50
+  },
+  {
+    "workId": "https://openalex.org/W2099548869",
+    "doi": "https://doi.org/10.2113/gsecongeo.83.2.377",
+    "title": "Phase relations among tellurides, sulfides, and oxides; I, Thermochemical data and calculated equilibria",
+    "venue": "Economic Geology",
+    "publicationDate": "1988-04-01",
+    "year": 1988,
+    "allAuthors": [
+      "Abdulkader M. Afifi",
+      "William Crowley Kelly",
+      "Eric J. Essene"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 252
+  },
+  {
+    "workId": "https://openalex.org/W2998459675",
+    "doi": "https://doi.org/10.2113/geoarabia1403199",
+    "title": "New insights into the Hercynian Orogeny, and their implications for the Paleozoic Hydrocarbon System in the Arabian Plate",
+    "venue": "GeoArabia",
+    "publicationDate": "2009-07-01",
+    "year": 2009,
+    "allAuthors": [
+      "Mohammad Faqira",
+      "Martin Rademakers",
+      "Abdulkader M. Afifi"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 156
+  },
+  {
+    "workId": "https://openalex.org/W4310197281",
+    "doi": "https://doi.org/10.1038/s41598-022-24623-6",
+    "title": "Assessing the potential of solubility trapping in unconfined aquifers for subsurface carbon storage",
+    "venue": "Scientific Reports",
+    "publicationDate": "2022-11-28",
+    "year": 2022,
+    "allAuthors": [
+      "Mouadh Addassi",
+      "Abdirizak Omar",
+      "Hussein Hoteit",
+      "Abdulkader M. Afifi",
+      "Serguey Arkadakskiy",
+      "Zeyad Tareq Ahmed",
+      "Noushad Kunnummal",
+      "Sigurður R. Gíslason",
+      "Éric H. Oelkers"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 58
+  },
+  {
+    "workId": "https://openalex.org/W4315472881",
+    "doi": "https://doi.org/10.3389/feart.2022.946532",
+    "title": "Structure and fracture characterization of the Jizan group: Implications for subsurface CO2 basalt mineralization",
+    "venue": "Frontiers in Earth Science",
+    "publicationDate": "2023-01-10",
+    "year": 2023,
+    "allAuthors": [
+      "Jakub Fedorik",
+      "Antoine Delaunay",
+      "Giacomo Losi",
+      "Yuri Panara",
+      "Niccolò Menegoni",
+      "Abdulkader M. Afifi",
+      "Serguey Arkadakskiy",
+      "Murtadha Al Malallah",
+      "Éric H. Oelkers",
+      "Sigurður R. Gíslason",
+      "Zeyad Tareq Ahmed",
+      "Noushad Kunnummal"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 47
+  },
+  {
+    "workId": "https://openalex.org/W4320719921",
+    "doi": "https://doi.org/10.1016/j.est.2023.106865",
+    "title": "Influence of organics and gas mixing on hydrogen/brine and methane/brine wettability using Jordanian oil shale rocks: Implications for hydrogen geological storage",
+    "venue": "Journal of Energy Storage",
+    "publicationDate": "2023-02-14",
+    "year": 2023,
+    "allAuthors": [
       "Amer Alanazi",
+      "Nurudeen Peter Yekeen",
       "Mujahid Ali",
-      "Saleh A. Bawazeer",
       "Muhammad Ali",
       "Israa S. Abu‐Mahfouz",
-      "Zeeshan Tariq",
-      "Norah Aljeban",
-      "Hussein Rasool Abid",
       "Alireza Keshavarz",
       "Stefan Iglauer",
       "Hussein Hoteit"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 16
-  },
-  {
-    "workId": "https://openalex.org/W2054796881",
-    "doi": "https://doi.org/10.1016/j.oregeorev.2011.09.010",
-    "title": "ASTER detection of chromite bearing mineralized zones in Semail Ophiolite Massifs of the northern Oman Mountains: Exploration strategy",
-    "venue": "Ore Geology Reviews",
-    "publicationDate": "2011-09-19",
-    "year": 2011,
-    "allAuthors": [
-      "Sankaran Rajendran",
-      "Salah Al‐Khirbash",
-      "Bernhard Pracejus",
-      "Sobhi Jaber Nasir",
-      "Amani Humaid Al Abri",
-      "Timothy Kusky",
-      "Abduwasit Ghulam"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 2,
     "citationsTotal": 132
   },
   {
-    "workId": "https://openalex.org/W1998093513",
-    "doi": "https://doi.org/10.1016/j.oregeorev.2014.09.022",
-    "title": "Genesis and mineralogical classification of Ni-laterites, Oman Mountains",
-    "venue": "Ore Geology Reviews",
-    "publicationDate": "2014-09-28",
-    "year": 2014,
+    "workId": "https://openalex.org/W4402214631",
+    "doi": "https://doi.org/10.1016/j.fuel.2024.132964",
+    "title": "Hydrogen adsorption kinetics in organic-Rich shale reservoir rocks for seasonal geological storage",
+    "venue": "Fuel",
+    "publicationDate": "2024-09-04",
+    "year": 2024,
     "allAuthors": [
-      "Salah Al‐Khirbash"
+      "Amer Alanazi",
+      "Hussein Rasool Abid",
+      "Israa S. Abu‐Mahfouz",
+      "Saleh A. Bawazeer",
+      "Tawanda Matamba",
+      "Alireza Keshavarz",
+      "Stefan Iglauer",
+      "Hussein Hoteit"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 54
+    "citationsTotal": 57
   },
   {
-    "workId": "https://openalex.org/W7160451049",
-    "doi": "https://doi.org/10.53539/2414-536x.1427",
-    "title": "Global Distribution and Origin of Manganese Deposits: Insights into Oman's Role in Production and Economic Significance",
-    "venue": "Maǧallaẗ ǧāmiʿaẗ al-Sulṭān Qābūs li-l-ʿulūm/Sultan Qaboos University journal for science",
-    "publicationDate": "2026-04-29",
-    "year": 2026,
+    "workId": "https://openalex.org/W4404328718",
+    "doi": "https://doi.org/10.1021/acs.energyfuels.4c04405",
+    "title": "Hydrogen and Carbon Dioxide Kinetic Adsorption and Diffusion Behavior into Organic-Rich Shale: Implications of Mineralogy and Organic Content",
+    "venue": "Energy & Fuels",
+    "publicationDate": "2024-11-13",
+    "year": 2024,
     "allAuthors": [
-      "Abdulrahman  Kayode Shehu",
-      "Salah Al‐Khirbash",
-      "Mohammed Farfour"
+      "Amer Alanazi",
+      "Hussein Rasool Abid",
+      "Saleh A. Bawazeer",
+      "Norah Aljeban",
+      "Israa S. Abu‐Mahfouz",
+      "Alireza Keshavarz",
+      "Stefan Iglauer",
+      "Hussein Hoteit"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 1
+    "citationsTotal": 26
   },
   {
-    "workId": "https://openalex.org/W2574973601",
-    "doi": "https://doi.org/10.2113/geoarabia1803103",
-    "title": "Chrono- and sequence-stratigraphy of the Mid-Permian to Early Triassic Khuff sequences of the Arabian Plate",
-    "venue": "GeoArabia",
-    "publicationDate": "2013-07-01",
-    "year": 2013,
+    "workId": "https://openalex.org/W4403439932",
+    "doi": "https://doi.org/10.1038/s41598-024-74462-w",
+    "title": "Lithium enrichment in high-enthalpy geothermal system influenced by seawater, Indonesia",
+    "venue": "Scientific Reports",
+    "publicationDate": "2024-10-15",
+    "year": 2024,
     "allAuthors": [
-      "Moujahed I. Al-Husseini",
-      "Bastian Koehrer"
+      "Daffa Arrofi",
+      "Israa S. Abu‐Mahfouz",
+      "Sinatrya Diko Prayudi"
     ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 19
-  },
-  {
-    "workId": "https://openalex.org/W4280633470",
-    "doi": "https://doi.org/10.3390/jmse10050682",
-    "title": "Organic Matter Burial in Deep-Sea Fans: A Depositional Process-Based Perspective",
-    "venue": "Journal of Marine Science and Engineering",
-    "publicationDate": "2022-05-17",
-    "year": 2022,
-    "allAuthors": [
-      "Arif Hussain",
-      "Khalid A. Al-Ramadan"
-    ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
     "citationsTotal": 22
   },
   {
-    "workId": "https://openalex.org/W3017675009",
-    "doi": "https://doi.org/10.1016/j.marpetgeo.2020.104416",
-    "title": "Interactions between sediment production and transport in the geometry of carbonate platforms: Insights from forward modeling of the Great Bank of Guizhou (Early to Middle Triassic), south China",
-    "venue": "Marine and Petroleum Geology",
-    "publicationDate": "2020-04-27",
+    "workId": "https://openalex.org/W3007461299",
+    "doi": "https://doi.org/10.1016/j.oregeorev.2020.103429",
+    "title": "Mineralogical characterization of low-grade nickel laterites from the North Oman Mountains: Using mineral liberation analyses – scanning electron microscopy-based automated quantitative mineralogy",
+    "venue": "Ore Geology Reviews",
+    "publicationDate": "2020-02-25",
     "year": 2020,
     "allAuthors": [
-      "Xiaowei Li",
-      "Oriol Falivene",
-      "Marcello Minzoni",
-      "Daniel J. Lehrmann",
-      "John J. G. Reijmer",
-      "Michele Morsilli",
-      "Khalid A. Al-Ramadan",
-      "Meiyi Yu",
-      "Jonathan L. Payne"
+      "Salah Al‐Khirbash"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 12
+    "citationsTotal": 39
   },
   {
-    "workId": "https://openalex.org/W2008659547",
-    "doi": "https://doi.org/10.1007/bf02539736",
-    "title": "Anisian (middle triassic) buildups of the Northern Dolomites (Italy): The recovery of reef communities after the permian/triassic crisis",
-    "venue": "Facies",
-    "publicationDate": "1993-12-01",
-    "year": 1993,
-    "allAuthors": [
-      "Baba Senowbari‐Daryan",
-      "Rainer Zühlke",
-      "Thilo Bechstädt",
-      "Erik Flügel"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 152
-  },
-  {
-    "workId": "https://openalex.org/W2082197446",
-    "doi": "https://doi.org/10.1016/s0031-0182(00)00042-0",
-    "title": "On the paleoclimate of Jordan during the last glacial maximum",
-    "venue": "Palaeogeography Palaeoclimatology Palaeoecology",
-    "publicationDate": "2000-07-01",
-    "year": 2000,
-    "allAuthors": [
-      "Abdulkader M. Abed",
-      "Rima Yaghan"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 64
-  },
-  {
-    "workId": "https://openalex.org/W1963654006",
-    "doi": "https://doi.org/10.1007/s12517-015-1919-z",
-    "title": "Hydrogeochemistry of groundwater from karstic limestone aquifer highlighting arsenic contamination: case study from Jordan",
-    "venue": "Arabian Journal of Geosciences",
-    "publicationDate": "2015-04-28",
-    "year": 2015,
-    "allAuthors": [
-      "Mustafa Al Kuisi",
-      "Abdulkader M. Abed",
-      "Kholoud Mashal",
-      "Ghazi A. Saffarini",
-      "Fathi Saqhour"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 17
-  },
-  {
-    "workId": "https://openalex.org/W2150913154",
-    "doi": "https://doi.org/10.2475/09.2010.02",
-    "title": "Distribution and significance of pre-Neoproterozoic zircons in juvenile Neoproterozoic igneous rocks of the Arabian-Nubian Shield",
-    "venue": "American Journal of Science",
-    "publicationDate": "2010-11-01",
-    "year": 2010,
-    "allAuthors": [
-      "Robert J. Stern",
-      "Kamal Ahmed Ali",
-      "Jean-Paul Liégeois",
-      "Peter R. Johnson",
-      "Wiesław Kozdrój",
-      "Fayek H. Kattan"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 199
-  },
-  {
-    "workId": "https://openalex.org/W2952598493",
-    "doi": "https://doi.org/10.1016/j.gr.2019.06.002",
-    "title": "Orogenic gold in the Egyptian Eastern Desert: Widespread gold mineralization in the late stages of Neoproterozoic orogeny",
-    "venue": "Gondwana Research",
-    "publicationDate": "2019-06-18",
+    "workId": "https://openalex.org/W2946528701",
+    "doi": "https://doi.org/10.24200/squjs.vol24iss1pp36-46",
+    "title": "Radiometric Surveys for Detection of Uranium in Dhofar Region, Sultanate of Oman",
+    "venue": "Maǧallaẗ ǧāmiʿaẗ al-Sulṭān Qābūs li-l-ʿulūm/Sultan Qaboos University journal for science",
+    "publicationDate": "2019-05-21",
     "year": 2019,
     "allAuthors": [
-      "Basem Zoheir",
-      "Peter R. Johnson",
-      "Richard J. Goldfarb",
-      "Dietrich D. Klemm"
+      "Narasimman Sundararajan",
+      "Bernhard Pracejus",
+      "Salah Al‐Khirbash",
+      "Talal K. Al-Hosni",
+      "A. Ebrahimi",
+      "Ali I. Al-Lazki",
+      "Musallam Al-Mushani"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 115
+    "citationsTotal": 3
   },
   {
-    "workId": "https://openalex.org/W2150606133",
-    "doi": "https://doi.org/10.1016/s0301-9268(03)00070-6",
-    "title": "Geological control of massive sulfide mineralization in the Neoproterozoic Wadi Bidah shear zone, southwestern Saudi Arabia, inferences from orbital remote sensing and field studies",
-    "venue": "Precambrian Research",
-    "publicationDate": "2003-05-13",
-    "year": 2003,
+    "workId": "https://openalex.org/W2948813096",
+    "doi": "https://doi.org/10.2113/geoarabia120335",
+    "title": "Review of Middle East Paleozoic plate tectonics",
+    "venue": "GeoArabia",
+    "publicationDate": "2007-07-01",
+    "year": 2007,
     "allAuthors": [
-      "John C. Volesky",
-      "Robert J. Stern",
-      "Peter R. Johnson"
+      "Dmitry A. Ruban",
+      "Moujahed I. Al-Husseini",
+      "Yumiko Iwasaki"
     ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 3,
-    "citationsTotal": 168
+    "addedAt": "2026-12-10",
+    "citedByCount": 2,
+    "citationsTotal": 239
   },
   {
-    "workId": "https://openalex.org/W2055763048",
-    "doi": "https://doi.org/10.1016/j.lithos.2010.08.024",
-    "title": "Geochemical, U–Pb zircon, and Nd isotope investigations of the Neoproterozoic Ghawjah Metavolcanic rocks, Northwestern Saudi Arabia",
-    "venue": "Lithos",
-    "publicationDate": "2010-09-02",
+    "workId": "https://openalex.org/W2160865574",
+    "doi": "https://doi.org/10.1306/44b4a54b-170a-11d7-8645000102c1865d",
+    "title": "Tectonic and Deposition Model of Late Precambrian-Cambrian Arabian and Adjoining Plates",
+    "venue": "AAPG Bulletin",
+    "publicationDate": "1989-09-01",
+    "year": 1989,
+    "allAuthors": [
+      "Moujahed I. Al-Husseini"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 162
+  },
+  {
+    "workId": "https://openalex.org/W2068299560",
+    "doi": "https://doi.org/10.1016/0040-1951(88)90163-1",
+    "title": "The Arabian Infracambrian extensional system",
+    "venue": "Tectonophysics",
+    "publicationDate": "1988-04-01",
+    "year": 1988,
+    "allAuthors": [
+      "Moujahed I. Al-Husseini"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 139
+  },
+  {
+    "workId": "https://openalex.org/W1994180156",
+    "doi": "https://doi.org/10.1306/0c9b274f-1710-11d7-8645000102c1865d",
+    "title": "Tectonic and Depositional Model of the Arabian and Adjoining Plates During the Silurian–Devonian",
+    "venue": "AAPG Bulletin",
+    "publicationDate": "1991-01-01",
+    "year": 1991,
+    "allAuthors": [
+      "Moujahed I. Al-Husseini"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 75
+  },
+  {
+    "workId": "https://openalex.org/W2138821921",
+    "doi": "https://doi.org/10.1306/04211009178",
+    "title": "The impact of diagenesis on the heterogeneity of sandstone reservoirs: A review of the role of depositional facies and sequence stratigraphy",
+    "venue": "AAPG Bulletin",
+    "publicationDate": "2010-08-01",
     "year": 2010,
     "allAuthors": [
-      "Kamal Ahmed Ali",
+      "Sadoon Morad",
+      "Khalid A. Al-Ramadan",
+      "Marcelo Ketzer",
+      "Luiz Fernando De Ros"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 907
+  },
+  {
+    "workId": "https://openalex.org/W2032902645",
+    "doi": "https://doi.org/10.1016/0037-0738(94)90084-1",
+    "title": "Evolving fluvial—transitional—marine deposition through the Cambrian sequence of Jordan",
+    "venue": "Sedimentary Geology",
+    "publicationDate": "1994-02-01",
+    "year": 1994,
+    "allAuthors": [
+      "Belal S. Amireh",
+      "Werner Schneider",
+      "Abdulkader M. Abed"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 74
+  },
+  {
+    "workId": "https://openalex.org/W2112850090",
+    "doi": "https://doi.org/10.1016/s1367-9120(00)00010-9",
+    "title": "Fluvial-shallow marine-glaciofluvial depositional environments of the Ordovician System in Jordan",
+    "venue": "Journal of Asian Earth Sciences",
+    "publicationDate": "2001-02-01",
+    "year": 2001,
+    "allAuthors": [
+      "Belal S. Amireh",
+      "Werner Schneider",
+      "Abdulkader M. Abed"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 66
+  },
+  {
+    "workId": "https://openalex.org/W2081290253",
+    "doi": "https://doi.org/10.1016/0037-0738(91)90026-a",
+    "title": "Depositional facies and environments in the Permian Umm Irna formation, Dead Sea area, Jordan",
+    "venue": "Sedimentary Geology",
+    "publicationDate": "1991-09-01",
+    "year": 1991,
+    "allAuthors": [
+      "Issa M. Makhlouf",
+      "Brian R. Turner",
+      "Abdulkader M. Abed"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 38
+  },
+  {
+    "workId": "https://openalex.org/W1981600579",
+    "doi": "https://doi.org/10.1016/j.jseaes.2007.11.003",
+    "title": "Tectono sedimentary evolution of the Umm Ghaddah Formation (late Ediacaran-early Cambrian) in Jordan",
+    "venue": "Journal of Asian Earth Sciences",
+    "publicationDate": "2007-12-05",
+    "year": 2007,
+    "allAuthors": [
+      "Belal S. Amireh",
+      "Mazen N. Amaireh",
+      "Abdulkader M. Abed"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 22
+  },
+  {
+    "workId": "https://openalex.org/W2187754093",
+    "doi": "",
+    "title": "Lithostratigraphy and Microfacies Analysis of the Ajlun Group (Cenomanian to Turonian) in Wadi Sirhan Basin, SE Jordan",
+    "venue": "",
+    "publicationDate": "2010-01-01",
+    "year": 2010,
+    "allAuthors": [
+      "Mohamed Ka",
+      "Abdulkader M. Abed"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 5
+  },
+  {
+    "workId": "https://openalex.org/W2029292238",
+    "doi": "https://doi.org/10.1016/j.earscirev.2010.01.002",
+    "title": "Continental lithosphere of the Arabian Plate: A geologic, petrologic, and geophysical synthesis",
+    "venue": "Earth-Science Reviews",
+    "publicationDate": "2010-02-20",
+    "year": 2010,
+    "allAuthors": [
       "Robert J. Stern",
-      "William I. Manton",
-      "Jun‐Ichi Kimura",
-      "Martin John Whitehouse",
-      "Sumit K. Mukherjee",
+      "Peter R. Johnson"
+    ],
+    "addedAt": "2026-12-10",
+    "citedByCount": 1,
+    "citationsTotal": 781
+  },
+  {
+    "workId": "https://openalex.org/W2076675713",
+    "doi": "https://doi.org/10.3390/geosciences3030389",
+    "title": "Volcanosedimentary Basins in the Arabian-Nubian Shield: Markers of Repeated Exhumation and Denudation in a Neoproterozoic Accretionary Orogen",
+    "venue": "Geosciences",
+    "publicationDate": "2013-07-09",
+    "year": 2013,
+    "allAuthors": [
       "Peter R. Johnson",
-      "William R. Griffin"
+      "Galen P. Halverson",
+      "Timothy Kusky",
+      "Robert J. Stern",
+      "Victoria Pease"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 71
+    "citationsTotal": 122
   },
   {
-    "workId": "https://openalex.org/W3203604015",
-    "doi": "https://doi.org/10.1007/978-3-030-72995-0_1",
-    "title": "The Arabian–Nubian Shield, an Introduction: Historic Overview, Concepts, Interpretations, and Future Issues",
-    "venue": "Regional geology reviews",
-    "publicationDate": "2021-07-31",
-    "year": 2021,
+    "workId": "https://openalex.org/W2902242958",
+    "doi": "https://doi.org/10.1007/978-3-319-99408-6_4",
+    "title": "Constraining the Opening of the Red Sea: Evidence from the Neoproterozoic Margins and Cenozoic Magmatism for a Volcanic Rifted Margin",
+    "venue": "Springer eBooks",
+    "publicationDate": "2018-12-05",
+    "year": 2018,
     "allAuthors": [
+      "Robert J. Stern",
       "Peter R. Johnson"
     ],
-    "addedAt": "2026-12-09",
+    "addedAt": "2026-12-10",
     "citedByCount": 1,
-    "citationsTotal": 48
-  },
-  {
-    "workId": "https://openalex.org/W2231770731",
-    "doi": "https://doi.org/10.1080/00206814.2015.1094382",
-    "title": "ASTER-based mapping of ophiolitic rocks: examples from the Allaqi–Heiani suture, SE Egypt",
-    "venue": "International Geology Review",
-    "publicationDate": "2015-10-07",
-    "year": 2015,
-    "allAuthors": [
-      "Ashraf Emam",
-      "Basem Zoheir",
-      "Peter R. Johnson"
-    ],
-    "addedAt": "2026-12-09",
-    "citedByCount": 1,
-    "citationsTotal": 51
+    "citationsTotal": 97
   }
 ]

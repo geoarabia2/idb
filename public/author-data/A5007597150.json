@@ -2596,7 +2596,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mohammed Al Kindi",
@@ -2622,7 +2624,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Omer Al Mashaykhi",
@@ -2809,7 +2813,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5136225181"
@@ -2827,13 +2831,13 @@
         "currency": "USD",
         "value_usd": 5330
       },
-      "fwci": 1.2376,
+      "fwci": 1.24,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70200522,
+        "value": 0.70296335,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3987,7 +3991,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2025-05-28T00:00:00"
     },
     {
@@ -8809,13 +8813,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 0.8275,
+      "fwci": 0.8366,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72662771,
+        "value": 0.72872928,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12887,14 +12891,14 @@
       ],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "fwci": 0,
       "is_authors_truncated": false,
@@ -13758,7 +13762,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7162646169",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2026-05-29T00:00:00"
     }
   ]

@@ -21,7 +21,7 @@
     ],
     "full_name": "Fadhil Nomas Sadooni",
     "works_count": 127,
-    "cited_by_count": 2086,
+    "cited_by_count": 2090,
     "summary_stats": {
       "2yr_mean_citedness": 2.9565217391304346,
       "h_index": 24,
@@ -318,7 +318,7 @@
       {
         "id": "https://openalex.org/T12316",
         "display_name": "Oil Spill Detection and Mitigation",
-        "value": 0.0000837,
+        "value": 0.0000836,
         "subfield": {
           "id": "https://openalex.org/subfields/2310",
           "display_name": "Pollution"
@@ -335,7 +335,7 @@
       {
         "id": "https://openalex.org/T12247",
         "display_name": "Microbial Applications in Construction Materials",
-        "value": 0.0000716,
+        "value": 0.0000715,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -607,7 +607,7 @@
         "year": 2026,
         "works_count": 5,
         "oa_works_count": 4,
-        "cited_by_count": 343
+        "cited_by_count": 347
       }
     ],
     "display_name_alternatives": [
@@ -625,7 +625,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5070411489",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5070411489",
-    "updated_date": "2026-12-08T16:29:08",
+    "updated_date": "2026-12-09T09:54:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -11655,7 +11655,7 @@
       "fwci": 2.0052,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 124,
+      "cited_by_count": 125,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0.85037594,
@@ -12476,7 +12476,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2025,
@@ -12535,7 +12535,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -13849,18 +13849,18 @@
         "https://openalex.org/I4405253391"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 1.6469,
+      "fwci": 1.6435,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 83,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78888508,
+        "value": 0.7867128,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14413,7 +14413,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -28138,18 +28138,18 @@
         "https://openalex.org/I60342839"
       ],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
-      "fwci": 2.2847,
+      "fwci": 2.2688,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 40,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86918091,
+        "value": 0.86820331,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -29039,7 +29039,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -29388,13 +29388,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 2.3866,
+      "fwci": 2.3853,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 23,
+      "cited_by_count": 24,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87609535,
+        "value": 0.8757132,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -29778,7 +29778,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2025,
@@ -29793,7 +29793,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2022-08-23T00:00:00"
     },
     {
@@ -37018,9 +37018,9 @@
         "https://openalex.org/I201726411"
       ],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
       "fwci": 0,
@@ -37796,7 +37796,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -37937,18 +37937,18 @@
         "https://openalex.org/I85507684"
       ],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
-      "fwci": 1.9265,
+      "fwci": 1.9262,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 38,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83249097,
+        "value": 0.8322503,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -38667,7 +38667,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -39016,18 +39016,18 @@
         "https://openalex.org/I139894009"
       ],
       "apc_list": {
-        "value": 3990,
+        "value": 4090,
         "currency": "USD",
-        "value_usd": 3990
+        "value_usd": 4090
       },
       "apc_paid": null,
-      "fwci": 0.7038,
+      "fwci": 0.7018,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65178423,
+        "value": 0.65080685,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -39695,7 +39695,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -42731,13 +42731,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.4488,
+      "fwci": 2.5982,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 14,
+      "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86974749,
+        "value": 0.8792512,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -43847,7 +43847,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 5
+          "cited_by_count": 6
         },
         {
           "year": 2025,
@@ -43858,7 +43858,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2023-09-07T00:00:00"
     },
     {
@@ -43997,18 +43997,18 @@
         "https://openalex.org/I85507684"
       ],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
-      "fwci": 1.4144,
+      "fwci": 1.415,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 35,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75091799,
+        "value": 0.75081566,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -44695,7 +44695,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -44868,9 +44868,9 @@
         "https://openalex.org/I60342839"
       ],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
       "fwci": 0,
@@ -45850,7 +45850,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -58605,13 +58605,13 @@
         "value_usd": 3530
       },
       "apc_paid": null,
-      "fwci": 1.2395,
+      "fwci": 1.2264,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7454246,
+        "value": 0.74323208,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -62112,13 +62112,13 @@
         "value_usd": 3450
       },
       "apc_paid": null,
-      "fwci": 1.1978,
+      "fwci": 1.1854,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74040512,
+        "value": 0.73780057,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -63645,13 +63645,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.964,
+      "fwci": 0.9539,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6875,
+        "value": 0.68450032,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -64653,18 +64653,18 @@
         "https://openalex.org/I60342839"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.1976,
+      "fwci": 0.1975,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.47735359,
+        "value": 0.4770651,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -65109,7 +65109,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2017-05-05T00:00:00"
     },
     {
@@ -67094,18 +67094,18 @@
         "currency": "USD",
         "value_usd": 2590
       },
-      "fwci": 1.0374,
+      "fwci": 1.0261,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71297815,
+        "value": 0.71017651,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 79,
+        "min": 78,
         "max": 81
       },
       "biblio": {
@@ -68231,7 +68231,7 @@
         "doi": "https://doi.org/10.1016/j.scitotenv.2024.174714",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1016/j.scitotenv.2024.174714",
-        "pdf_url": null,
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0048969724048630/pdf",
         "source": {
           "id": "https://openalex.org/S86852077",
           "display_name": "The Science of The Total Environment",
@@ -68288,7 +68288,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "hybrid",
-        "oa_url": "https://doi.org/10.1016/j.scitotenv.2024.174714",
+        "oa_url": "https://www.sciencedirect.com/science/article/pii/S0048969724048630/pdf",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -68515,18 +68515,18 @@
         "currency": "USD",
         "value_usd": 3990
       },
-      "fwci": 0.8636,
+      "fwci": 0.8538,
       "is_authors_truncated": false,
-      "has_fulltext": false,
+      "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61834769,
+        "value": 0.61614629,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 79,
+        "min": 78,
         "max": 81
       },
       "biblio": {
@@ -68810,7 +68810,7 @@
           "doi": "https://doi.org/10.1016/j.scitotenv.2024.174714",
           "is_oa": true,
           "landing_page_url": "https://doi.org/10.1016/j.scitotenv.2024.174714",
-          "pdf_url": null,
+          "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0048969724048630/pdf",
           "source": {
             "id": "https://openalex.org/S86852077",
             "display_name": "The Science of The Total Environment",
@@ -68954,7 +68954,7 @@
         "doi": "https://doi.org/10.1016/j.scitotenv.2024.174714",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1016/j.scitotenv.2024.174714",
-        "pdf_url": null,
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0048969724048630/pdf",
         "source": {
           "id": "https://openalex.org/S86852077",
           "display_name": "The Science of The Total Environment",
@@ -69025,10 +69025,13 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "pdf": true,
+        "grobid_xml": true
       },
-      "content_urls": null,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4400487522.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W4400487522.grobid-xml"
+      },
       "referenced_works_count": 58,
       "referenced_works": [
         "https://openalex.org/W190250267",
@@ -69630,7 +69633,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2024-07-11T00:00:00"
     },
     {
@@ -69867,9 +69870,9 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
       "fwci": 0,
@@ -70280,7 +70283,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -72020,1274 +72023,6 @@
       ],
       "updated_date": "2026-11-23T12:01:36.302904",
       "created_date": "2016-06-24T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W4405637401",
-      "doi": "https://doi.org/10.2112/jcr-si113-039.1",
-      "title": "Sea-Level Rise along the Coast of Qatar, Central Arabian Gulf under Ongoing Global Warming and Climate Change",
-      "display_name": "Sea-Level Rise along the Coast of Qatar, Central Arabian Gulf under Ongoing Global Warming and Climate Change",
-      "alternate_titles": [],
-      "publication_year": 2024,
-      "publication_date": "2024-12-20",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4405637401",
-        "doi": "https://doi.org/10.2112/jcr-si113-039.1"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.2112/jcr-si113-039.1",
-        "doi": "https://doi.org/10.2112/jcr-si113-039.1",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.2112/jcr-si113-039.1",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S130567056",
-          "display_name": "Journal of Coastal Research",
-          "issn_l": "0749-0208",
-          "issn": [
-            "0749-0208",
-            "1551-5036"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "anvur-scientific",
-            "cwts-core",
-            "poland-20",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4320800577",
-          "host_organization_name": "Coastal Education and Research Foundation",
-          "host_organization_lineage": [
-            "https://openalex.org/P4320800577"
-          ],
-          "host_organization_lineage_names": [
-            "Coastal Education and Research Foundation"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Journal of Coastal Research",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4405637401"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5079560983",
-            "display_name": "Cheriyeri Poyil Abdulla",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-3388-0716",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-3388-0716"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "C.P. Abdulla",
-          "raw_affiliation_strings": [
-            "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5079669280",
-            "display_name": "Hamad Al-Saad Al-Kuwari",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6787-3533",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6787-3533"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Hamad Al-Saad Al-Kuwari",
-          "raw_affiliation_strings": [
-            "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5091672367",
-            "display_name": "Valliyil Mohammed Aboobacker",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-0385-6918",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-0385-6918"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "V.M. Aboobacker",
-          "raw_affiliation_strings": [
-            "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5070411489",
-            "display_name": "Fadhil Sadooni",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-5027-0648",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-5027-0648"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Fadhil N. Sadooni",
-          "raw_affiliation_strings": [
-            "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5069459556",
-            "display_name": "Ponnumony Vethamony",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2747-7568",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2747-7568",
-              "https://orcid.org/0000-0002-2849-5370"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "P. Vethamony",
-          "raw_affiliation_strings": [
-            "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5069459556"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I60342839"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 0.7872,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 4,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.58676329,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 75,
-        "max": 79
-      },
-      "biblio": {
-        "volume": "113",
-        "issue": "sp1",
-        "first_page": "195",
-        "last_page": "199"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10647",
-        "display_name": "Coastal and Marine Dynamics",
-        "score": 0.9945999979972839,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10647",
-          "display_name": "Coastal and Marine Dynamics",
-          "score": 0.9945999979972839,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10255",
-          "display_name": "Oceanographic and Atmospheric Processes",
-          "score": 0.0027000000700354576,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1910",
-            "display_name": "Oceanography"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11405",
-          "display_name": "Geophysics and Gravity Measurements",
-          "score": 0.0005000000237487257,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/sea-level-rise",
-          "display_name": "sea level rise",
-          "score": 0.996999979019165
-        },
-        {
-          "id": "https://openalex.org/keywords/qatar-coast",
-          "display_name": "Qatar coast",
-          "score": 0.8700000047683716
-        },
-        {
-          "id": "https://openalex.org/keywords/persian-gulf",
-          "display_name": "Persian Gulf",
-          "score": 0.9160000085830688
-        },
-        {
-          "id": "https://openalex.org/keywords/satellite-altimetry",
-          "display_name": "satellite altimetry",
-          "score": 0.871999979019165
-        },
-        {
-          "id": "https://openalex.org/keywords/aviso",
-          "display_name": "AVISO",
-          "score": 0.6439999938011169
-        },
-        {
-          "id": "https://openalex.org/keywords/cmip6-projections",
-          "display_name": "CMIP6 projections",
-          "score": 0.9509999752044678
-        },
-        {
-          "id": "https://openalex.org/keywords/interannual-sea-level-variability",
-          "display_name": "interannual sea level variability",
-          "score": 0.8960000276565552
-        },
-        {
-          "id": "https://openalex.org/keywords/compound-effects",
-          "display_name": "compound effects",
-          "score": 0.4050000011920929
-        },
-        {
-          "id": "https://openalex.org/keywords/coastal-hydrodynamics",
-          "display_name": "coastal hydrodynamics",
-          "score": 0.6150000095367432
-        },
-        {
-          "id": "https://openalex.org/keywords/sea-level-rise-projections",
-          "display_name": "sea level projections",
-          "score": 0.4690000116825104
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C25022447",
-          "wikidata": "https://www.wikidata.org/wiki/Q5178021",
-          "display_name": "Coupled model intercomparison project",
-          "level": 4,
-          "score": 0.689063549041748
-        },
-        {
-          "id": "https://openalex.org/C74501621",
-          "wikidata": "https://www.wikidata.org/wiki/Q125465",
-          "display_name": "Sea level",
-          "level": 2,
-          "score": 0.6275554299354553
-        },
-        {
-          "id": "https://openalex.org/C49204034",
-          "wikidata": "https://www.wikidata.org/wiki/Q52139",
-          "display_name": "Climatology",
-          "level": 1,
-          "score": 0.6158671975135803
-        },
-        {
-          "id": "https://openalex.org/C132651083",
-          "wikidata": "https://www.wikidata.org/wiki/Q7942",
-          "display_name": "Climate change",
-          "level": 2,
-          "score": 0.6020722985267639
-        },
-        {
-          "id": "https://openalex.org/C111368507",
-          "wikidata": "https://www.wikidata.org/wiki/Q43518",
-          "display_name": "Oceanography",
-          "level": 1,
-          "score": 0.5262505412101746
-        },
-        {
-          "id": "https://openalex.org/C2777774347",
-          "wikidata": "https://www.wikidata.org/wiki/Q841083",
-          "display_name": "Sea level rise",
-          "level": 3,
-          "score": 0.5246251225471497
-        },
-        {
-          "id": "https://openalex.org/C2778760939",
-          "wikidata": "https://www.wikidata.org/wiki/Q7314241",
-          "display_name": "Representative Concentration Pathways",
-          "level": 4,
-          "score": 0.4823695719242096
-        },
-        {
-          "id": "https://openalex.org/C39432304",
-          "wikidata": "https://www.wikidata.org/wiki/Q188847",
-          "display_name": "Environmental science",
-          "level": 0,
-          "score": 0.4762599468231201
-        },
-        {
-          "id": "https://openalex.org/C168754636",
-          "wikidata": "https://www.wikidata.org/wiki/Q620920",
-          "display_name": "Climate model",
-          "level": 3,
-          "score": 0.472151517868042
-        },
-        {
-          "id": "https://openalex.org/C115343472",
-          "wikidata": "https://www.wikidata.org/wiki/Q7942",
-          "display_name": "Global warming",
-          "level": 3,
-          "score": 0.4672762155532837
-        },
-        {
-          "id": "https://openalex.org/C205649164",
-          "wikidata": "https://www.wikidata.org/wiki/Q1071",
-          "display_name": "Geography",
-          "level": 0,
-          "score": 0.37910428643226624
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.30822014808654785
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.2112/jcr-si113-039.1",
-          "doi": "https://doi.org/10.2112/jcr-si113-039.1",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.2112/jcr-si113-039.1",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S130567056",
-            "display_name": "Journal of Coastal Research",
-            "issn_l": "0749-0208",
-            "issn": [
-              "0749-0208",
-              "1551-5036"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "anvur-scientific",
-              "cwts-core",
-              "poland-20",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4320800577",
-            "host_organization_name": "Coastal Education and Research Foundation",
-            "host_organization_lineage": [
-              "https://openalex.org/P4320800577"
-            ],
-            "host_organization_lineage_names": [
-              "Coastal Education and Research Foundation"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Journal of Coastal Research",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13",
-          "score": 1
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W7204998030",
-        "https://openalex.org/W7131649512",
-        "https://openalex.org/W4393340005",
-        "https://openalex.org/W3212068196",
-        "https://openalex.org/W1804302927",
-        "https://openalex.org/W4409258833",
-        "https://openalex.org/W7163010628",
-        "https://openalex.org/W6922499830",
-        "https://openalex.org/W4412154575",
-        "https://openalex.org/W7033260812"
-      ],
-      "abstract_inverted_index": {
-        "6": [
-          115
-        ],
-        "2024": [
-          50
-        ],
-        "Abdulla,": [
-          0
-        ],
-        "C.P.;": [
-          1
-        ],
-        "Hamad,": [
-          2
-        ],
-        "A.A.;": [
-          3
-        ],
-        "Aboobacker,": [
-          4
-        ],
-        "V.M.;": [
-          5
-        ],
-        "Sadooni,": [
-          6
-        ],
-        "F.N.,": [
-          7
-        ],
-        "and": [
-          8,
-          27,
-          35,
-          90,
-          252
-        ],
-        "Vethamony,": [
-          9
-        ],
-        "P.,": [
-          10
-        ],
-        "2024.": [
-          11
-        ],
-        "Sea-level": [
-          12
-        ],
-        "rise": [
-          13,
-          72
-        ],
-        "along": [
-          14,
-          74
-        ],
-        "the": [
-          15,
-          23,
-          45,
-          75,
-          98,
-          121,
-          132,
-          141,
-          164,
-          179,
-          190,
-          223,
-          227,
-          238
-        ],
-        "coast": [
-          16,
-          77
-        ],
-        "of": [
-          17,
-          54,
-          70,
-          84,
-          92,
-          105,
-          143,
-          158,
-          182,
-          199,
-          230,
-          240
-        ],
-        "Qatar,": [
-          18
-        ],
-        "central": [
-          19
-        ],
-        "Arabian": [
-          20
-        ],
-        "Gulf": [
-          21
-        ],
-        "under": [
-          22,
-          40
-        ],
-        "ongoing": [
-          24
-        ],
-        "global": [
-          25
-        ],
-        "warming": [
-          26
-        ],
-        "climate": [
-          28,
-          102
-        ],
-        "change.": [
-          29
-        ],
-        "In:": [
-          30
-        ],
-        "Phillips,": [
-          31
-        ],
-        "M.R.;": [
-          32
-        ],
-        "Al-Naemi,": [
-          33
-        ],
-        "S.,": [
-          34
-        ],
-        "Duarte,": [
-          36
-        ],
-        "C.M.": [
-          37
-        ],
-        "(eds.),": [
-          38
-        ],
-        "Coastlines": [
-          39
-        ],
-        "Global": [
-          41
-        ],
-        "Change:": [
-          42
-        ],
-        "Proceedings": [
-          43
-        ],
-        "from": [
-          44,
-          87,
-          109,
-          148,
-          172
-        ],
-        "International": [
-          46
-        ],
-        "Coastal": [
-          47,
-          55
-        ],
-        "Symposium": [
-          48
-        ],
-        "(ICS)": [
-          49
-        ],
-        "(Doha,": [
-          51
-        ],
-        "Qatar).": [
-          52
-        ],
-        "Journal": [
-          53
-        ],
-        "Research,": [
-          56
-        ],
-        "Special": [
-          57
-        ],
-        "Issue": [
-          58
-        ],
-        "No.": [
-          59
-        ],
-        "113,": [
-          60
-        ],
-        "pp.": [
-          61
-        ],
-        "195-199.": [
-          62
-        ],
-        "Charlotte": [
-          63
-        ],
-        "(North": [
-          64
-        ],
-        "Carolina),": [
-          65
-        ],
-        "ISSN": [
-          66
-        ],
-        "0749-0208.": [
-          67
-        ],
-        "The": [
-          68,
-          101,
-          160
-        ],
-        "rate": [
-          69,
-          142,
-          181,
-          198,
-          229
-        ],
-        "sea-level": [
-          71
-        ],
-        "(SLR)": [
-          73
-        ],
-        "Qatar": [
-          76,
-          133
-        ],
-        "has": [
-          78
-        ],
-        "been": [
-          79
-        ],
-        "analyzed": [
-          80
-        ],
-        "using": [
-          81
-        ],
-        "altimetry": [
-          82
-        ],
-        "observations": [
-          83
-        ],
-        "sea": [
-          85,
-          106,
-          127,
-          193
-        ],
-        "level": [
-          86,
-          107,
-          128
-        ],
-        "Archiving,": [
-          88
-        ],
-        "Validation": [
-          89
-        ],
-        "Interpretation": [
-          91
-        ],
-        "Satellite": [
-          93
-        ],
-        "Oceanographic": [
-          94
-        ],
-        "(AVISO)": [
-          95
-        ],
-        "data": [
-          96
-        ],
-        "for": [
-          97,
-          221
-        ],
-        "period": [
-          99
-        ],
-        "1993-2023.": [
-          100
-        ],
-        "model": [
-          103,
-          216,
-          225
-        ],
-        "projections": [
-          104
-        ],
-        "(SL)": [
-          108
-        ],
-        "Coupled": [
-          110
-        ],
-        "Model": [
-          111
-        ],
-        "Intercomparison": [
-          112
-        ],
-        "Project": [
-          113
-        ],
-        "Phase": [
-          114
-        ],
-        "(CMIP6)": [
-          116
-        ],
-        "are": [
-          117,
-          138,
-          187
-        ],
-        "also": [
-          118
-        ],
-        "used": [
-          119
-        ],
-        "in": [
-          120,
-          140,
-          189,
-          203,
-          243
-        ],
-        "analysis.": [
-          122
-        ],
-        "Our": [
-          123
-        ],
-        "analysis": [
-          124
-        ],
-        "shows": [
-          125
-        ],
-        "that": [
-          126
-        ],
-        "is": [
-          129,
-          201
-        ],
-        "rising": [
-          130
-        ],
-        "throughout": [
-          131
-        ],
-        "coastal": [
-          134
-        ],
-        "region.": [
-          135
-        ],
-        "Regional": [
-          136
-        ],
-        "differences": [
-          137
-        ],
-        "noticed": [
-          139,
-          202
-        ],
-        "SLR,": [
-          144
-        ],
-        "with": [
-          145
-        ],
-        "values": [
-          146
-        ],
-        "ranging": [
-          147
-        ],
-        "3.48": [
-          149
-        ],
-        "mm/year": [
-          150,
-          155
-        ],
-        "at": [
-          151,
-          156,
-          214,
-          232
-        ],
-        "north": [
-          152
-        ],
-        "to": [
-          153
-        ],
-        "4.52": [
-          154
-        ],
-        "south": [
-          157
-        ],
-        "Qatar.": [
-          159
-        ],
-        "southwest": [
-          161
-        ],
-        "region,": [
-          162
-        ],
-        "witnessing": [
-          163
-        ],
-        "higher": [
-          165
-        ],
-        "rate,": [
-          166
-        ],
-        "may": [
-          167
-        ],
-        "be": [
-          168
-        ],
-        "experiencing": [
-          169
-        ],
-        "compound": [
-          170
-        ],
-        "effects": [
-          171
-        ],
-        "local": [
-          173,
-          247
-        ],
-        "hydrodynamic": [
-          174
-        ],
-        "conditions,": [
-          175
-        ],
-        "which": [
-          176
-        ],
-        "can": [
-          177
-        ],
-        "exacerbate": [
-          178
-        ],
-        "perceived": [
-          180
-        ],
-        "SLR.": [
-          183
-        ],
-        "Considerable": [
-          184
-        ],
-        "interannual": [
-          185
-        ],
-        "variations": [
-          186
-        ],
-        "observed": [
-          188
-        ],
-        "annual": [
-          191
-        ],
-        "mean": [
-          192
-        ],
-        "level.": [
-          194
-        ],
-        "A": [
-          195
-        ],
-        "relatively": [
-          196
-        ],
-        "moderate": [
-          197
-        ],
-        "SLR": [
-          200,
-          231,
-          242
-        ],
-        "future": [
-          204
-        ],
-        "projection": [
-          205
-        ],
-        "based": [
-          206
-        ],
-        "on": [
-          207
-        ],
-        "multi-model": [
-          208
-        ],
-        "mean.": [
-          209
-        ],
-        "However,": [
-          210
-        ],
-        "a": [
-          211
-        ],
-        "closer": [
-          212
-        ],
-        "look": [
-          213
-        ],
-        "individual": [
-          215
-        ],
-        "outputs": [
-          217
-        ],
-        "reveals": [
-          218
-        ],
-        "significant": [
-          219
-        ],
-        "variability,": [
-          220
-        ],
-        "example,": [
-          222
-        ],
-        "NorESM": [
-          224
-        ],
-        "projects": [
-          226
-        ],
-        "highest": [
-          228
-        ],
-        "2.39": [
-          233
-        ],
-        "mm/year.": [
-          234
-        ],
-        "This": [
-          235
-        ],
-        "variability": [
-          236
-        ],
-        "underscores": [
-          237
-        ],
-        "complexity": [
-          239
-        ],
-        "predicting": [
-          241
-        ],
-        "regional": [
-          244,
-          253
-        ],
-        "settings,": [
-          245
-        ],
-        "where": [
-          246
-        ],
-        "factors": [
-          248
-        ],
-        "such": [
-          249
-        ],
-        "water": [
-          250
-        ],
-        "salinity,": [
-          251
-        ],
-        "current": [
-          254
-        ],
-        "changes": [
-          255
-        ],
-        "might": [
-          256
-        ],
-        "influence": [
-          257
-        ],
-        "outcomes": [
-          258
-        ],
-        "significantly.": [
-          259
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4405637401",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-27T09:11:17.138145",
-      "created_date": "2024-12-21T00:00:00"
     },
     {
       "id": "https://openalex.org/W4405637625",
@@ -77251,9 +75986,9 @@
         "https://openalex.org/I60342839"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
       "fwci": 0,
@@ -77641,8 +76376,1276 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4405637401",
+      "doi": "https://doi.org/10.2112/jcr-si113-039.1",
+      "title": "Sea-Level Rise along the Coast of Qatar, Central Arabian Gulf under Ongoing Global Warming and Climate Change",
+      "display_name": "Sea-Level Rise along the Coast of Qatar, Central Arabian Gulf under Ongoing Global Warming and Climate Change",
+      "alternate_titles": [],
+      "publication_year": 2024,
+      "publication_date": "2024-12-20",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4405637401",
+        "doi": "https://doi.org/10.2112/jcr-si113-039.1"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.2112/jcr-si113-039.1",
+        "doi": "https://doi.org/10.2112/jcr-si113-039.1",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.2112/jcr-si113-039.1",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S130567056",
+          "display_name": "Journal of Coastal Research",
+          "issn_l": "0749-0208",
+          "issn": [
+            "0749-0208",
+            "1551-5036"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "poland-20",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4320800577",
+          "host_organization_name": "Coastal Education and Research Foundation",
+          "host_organization_lineage": [
+            "https://openalex.org/P4320800577"
+          ],
+          "host_organization_lineage_names": [
+            "Coastal Education and Research Foundation"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Coastal Research",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4405637401"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5079560983",
+            "display_name": "Cheriyeri Poyil Abdulla",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3388-0716",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3388-0716"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "C.P. Abdulla",
+          "raw_affiliation_strings": [
+            "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5079669280",
+            "display_name": "Hamad Al-Saad Al-Kuwari",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6787-3533",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6787-3533"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hamad Al-Saad Al-Kuwari",
+          "raw_affiliation_strings": [
+            "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5091672367",
+            "display_name": "Valliyil Mohammed Aboobacker",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0385-6918",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0385-6918"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "V.M. Aboobacker",
+          "raw_affiliation_strings": [
+            "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5070411489",
+            "display_name": "Fadhil Sadooni",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5027-0648",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5027-0648"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Fadhil N. Sadooni",
+          "raw_affiliation_strings": [
+            "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5069459556",
+            "display_name": "Ponnumony Vethamony",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2747-7568",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2747-7568",
+              "https://orcid.org/0000-0002-2849-5370"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "P. Vethamony",
+          "raw_affiliation_strings": [
+            "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UNESCO Chair in Marine Sciences Environmental Science Center Qatar University Doha 2713, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5069459556"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I60342839"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0.7794,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 4,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.58500721,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 75,
+        "max": 78
+      },
+      "biblio": {
+        "volume": "113",
+        "issue": "sp1",
+        "first_page": "195",
+        "last_page": "199"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10647",
+        "display_name": "Coastal and Marine Dynamics",
+        "score": 0.9945999979972839,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1904",
+          "display_name": "Earth-Surface Processes"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10647",
+          "display_name": "Coastal and Marine Dynamics",
+          "score": 0.9945999979972839,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10255",
+          "display_name": "Oceanographic and Atmospheric Processes",
+          "score": 0.0027000000700354576,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1910",
+            "display_name": "Oceanography"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11405",
+          "display_name": "Geophysics and Gravity Measurements",
+          "score": 0.0005000000237487257,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/sea-level-rise",
+          "display_name": "sea level rise",
+          "score": 0.996999979019165
+        },
+        {
+          "id": "https://openalex.org/keywords/qatar-coast",
+          "display_name": "Qatar coast",
+          "score": 0.8700000047683716
+        },
+        {
+          "id": "https://openalex.org/keywords/persian-gulf",
+          "display_name": "Persian Gulf",
+          "score": 0.9160000085830688
+        },
+        {
+          "id": "https://openalex.org/keywords/satellite-altimetry",
+          "display_name": "satellite altimetry",
+          "score": 0.871999979019165
+        },
+        {
+          "id": "https://openalex.org/keywords/aviso",
+          "display_name": "AVISO",
+          "score": 0.6439999938011169
+        },
+        {
+          "id": "https://openalex.org/keywords/cmip6-projections",
+          "display_name": "CMIP6 projections",
+          "score": 0.9509999752044678
+        },
+        {
+          "id": "https://openalex.org/keywords/interannual-sea-level-variability",
+          "display_name": "interannual sea level variability",
+          "score": 0.8960000276565552
+        },
+        {
+          "id": "https://openalex.org/keywords/compound-effects",
+          "display_name": "compound effects",
+          "score": 0.4050000011920929
+        },
+        {
+          "id": "https://openalex.org/keywords/coastal-hydrodynamics",
+          "display_name": "coastal hydrodynamics",
+          "score": 0.6150000095367432
+        },
+        {
+          "id": "https://openalex.org/keywords/sea-level-rise-projections",
+          "display_name": "sea level projections",
+          "score": 0.4690000116825104
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C25022447",
+          "wikidata": "https://www.wikidata.org/wiki/Q5178021",
+          "display_name": "Coupled model intercomparison project",
+          "level": 4,
+          "score": 0.689063549041748
+        },
+        {
+          "id": "https://openalex.org/C74501621",
+          "wikidata": "https://www.wikidata.org/wiki/Q125465",
+          "display_name": "Sea level",
+          "level": 2,
+          "score": 0.6275554299354553
+        },
+        {
+          "id": "https://openalex.org/C49204034",
+          "wikidata": "https://www.wikidata.org/wiki/Q52139",
+          "display_name": "Climatology",
+          "level": 1,
+          "score": 0.6158671975135803
+        },
+        {
+          "id": "https://openalex.org/C132651083",
+          "wikidata": "https://www.wikidata.org/wiki/Q7942",
+          "display_name": "Climate change",
+          "level": 2,
+          "score": 0.6020722985267639
+        },
+        {
+          "id": "https://openalex.org/C111368507",
+          "wikidata": "https://www.wikidata.org/wiki/Q43518",
+          "display_name": "Oceanography",
+          "level": 1,
+          "score": 0.5262505412101746
+        },
+        {
+          "id": "https://openalex.org/C2777774347",
+          "wikidata": "https://www.wikidata.org/wiki/Q841083",
+          "display_name": "Sea level rise",
+          "level": 3,
+          "score": 0.5246251225471497
+        },
+        {
+          "id": "https://openalex.org/C2778760939",
+          "wikidata": "https://www.wikidata.org/wiki/Q7314241",
+          "display_name": "Representative Concentration Pathways",
+          "level": 4,
+          "score": 0.4823695719242096
+        },
+        {
+          "id": "https://openalex.org/C39432304",
+          "wikidata": "https://www.wikidata.org/wiki/Q188847",
+          "display_name": "Environmental science",
+          "level": 0,
+          "score": 0.4762599468231201
+        },
+        {
+          "id": "https://openalex.org/C168754636",
+          "wikidata": "https://www.wikidata.org/wiki/Q620920",
+          "display_name": "Climate model",
+          "level": 3,
+          "score": 0.472151517868042
+        },
+        {
+          "id": "https://openalex.org/C115343472",
+          "wikidata": "https://www.wikidata.org/wiki/Q7942",
+          "display_name": "Global warming",
+          "level": 3,
+          "score": 0.4672762155532837
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.37910428643226624
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.30822014808654785
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.2112/jcr-si113-039.1",
+          "doi": "https://doi.org/10.2112/jcr-si113-039.1",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.2112/jcr-si113-039.1",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S130567056",
+            "display_name": "Journal of Coastal Research",
+            "issn_l": "0749-0208",
+            "issn": [
+              "0749-0208",
+              "1551-5036"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "poland-20",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4320800577",
+            "host_organization_name": "Coastal Education and Research Foundation",
+            "host_organization_lineage": [
+              "https://openalex.org/P4320800577"
+            ],
+            "host_organization_lineage_names": [
+              "Coastal Education and Research Foundation"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of Coastal Research",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W7204998030",
+        "https://openalex.org/W7131649512",
+        "https://openalex.org/W4393340005",
+        "https://openalex.org/W3212068196",
+        "https://openalex.org/W1804302927",
+        "https://openalex.org/W4409258833",
+        "https://openalex.org/W7163010628",
+        "https://openalex.org/W6922499830",
+        "https://openalex.org/W4412154575",
+        "https://openalex.org/W7033260812"
+      ],
+      "abstract_inverted_index": {
+        "6": [
+          115
+        ],
+        "2024": [
+          50
+        ],
+        "Abdulla,": [
+          0
+        ],
+        "C.P.;": [
+          1
+        ],
+        "Hamad,": [
+          2
+        ],
+        "A.A.;": [
+          3
+        ],
+        "Aboobacker,": [
+          4
+        ],
+        "V.M.;": [
+          5
+        ],
+        "Sadooni,": [
+          6
+        ],
+        "F.N.,": [
+          7
+        ],
+        "and": [
+          8,
+          27,
+          35,
+          90,
+          252
+        ],
+        "Vethamony,": [
+          9
+        ],
+        "P.,": [
+          10
+        ],
+        "2024.": [
+          11
+        ],
+        "Sea-level": [
+          12
+        ],
+        "rise": [
+          13,
+          72
+        ],
+        "along": [
+          14,
+          74
+        ],
+        "the": [
+          15,
+          23,
+          45,
+          75,
+          98,
+          121,
+          132,
+          141,
+          164,
+          179,
+          190,
+          223,
+          227,
+          238
+        ],
+        "coast": [
+          16,
+          77
+        ],
+        "of": [
+          17,
+          54,
+          70,
+          84,
+          92,
+          105,
+          143,
+          158,
+          182,
+          199,
+          230,
+          240
+        ],
+        "Qatar,": [
+          18
+        ],
+        "central": [
+          19
+        ],
+        "Arabian": [
+          20
+        ],
+        "Gulf": [
+          21
+        ],
+        "under": [
+          22,
+          40
+        ],
+        "ongoing": [
+          24
+        ],
+        "global": [
+          25
+        ],
+        "warming": [
+          26
+        ],
+        "climate": [
+          28,
+          102
+        ],
+        "change.": [
+          29
+        ],
+        "In:": [
+          30
+        ],
+        "Phillips,": [
+          31
+        ],
+        "M.R.;": [
+          32
+        ],
+        "Al-Naemi,": [
+          33
+        ],
+        "S.,": [
+          34
+        ],
+        "Duarte,": [
+          36
+        ],
+        "C.M.": [
+          37
+        ],
+        "(eds.),": [
+          38
+        ],
+        "Coastlines": [
+          39
+        ],
+        "Global": [
+          41
+        ],
+        "Change:": [
+          42
+        ],
+        "Proceedings": [
+          43
+        ],
+        "from": [
+          44,
+          87,
+          109,
+          148,
+          172
+        ],
+        "International": [
+          46
+        ],
+        "Coastal": [
+          47,
+          55
+        ],
+        "Symposium": [
+          48
+        ],
+        "(ICS)": [
+          49
+        ],
+        "(Doha,": [
+          51
+        ],
+        "Qatar).": [
+          52
+        ],
+        "Journal": [
+          53
+        ],
+        "Research,": [
+          56
+        ],
+        "Special": [
+          57
+        ],
+        "Issue": [
+          58
+        ],
+        "No.": [
+          59
+        ],
+        "113,": [
+          60
+        ],
+        "pp.": [
+          61
+        ],
+        "195-199.": [
+          62
+        ],
+        "Charlotte": [
+          63
+        ],
+        "(North": [
+          64
+        ],
+        "Carolina),": [
+          65
+        ],
+        "ISSN": [
+          66
+        ],
+        "0749-0208.": [
+          67
+        ],
+        "The": [
+          68,
+          101,
+          160
+        ],
+        "rate": [
+          69,
+          142,
+          181,
+          198,
+          229
+        ],
+        "sea-level": [
+          71
+        ],
+        "(SLR)": [
+          73
+        ],
+        "Qatar": [
+          76,
+          133
+        ],
+        "has": [
+          78
+        ],
+        "been": [
+          79
+        ],
+        "analyzed": [
+          80
+        ],
+        "using": [
+          81
+        ],
+        "altimetry": [
+          82
+        ],
+        "observations": [
+          83
+        ],
+        "sea": [
+          85,
+          106,
+          127,
+          193
+        ],
+        "level": [
+          86,
+          107,
+          128
+        ],
+        "Archiving,": [
+          88
+        ],
+        "Validation": [
+          89
+        ],
+        "Interpretation": [
+          91
+        ],
+        "Satellite": [
+          93
+        ],
+        "Oceanographic": [
+          94
+        ],
+        "(AVISO)": [
+          95
+        ],
+        "data": [
+          96
+        ],
+        "for": [
+          97,
+          221
+        ],
+        "period": [
+          99
+        ],
+        "1993-2023.": [
+          100
+        ],
+        "model": [
+          103,
+          216,
+          225
+        ],
+        "projections": [
+          104
+        ],
+        "(SL)": [
+          108
+        ],
+        "Coupled": [
+          110
+        ],
+        "Model": [
+          111
+        ],
+        "Intercomparison": [
+          112
+        ],
+        "Project": [
+          113
+        ],
+        "Phase": [
+          114
+        ],
+        "(CMIP6)": [
+          116
+        ],
+        "are": [
+          117,
+          138,
+          187
+        ],
+        "also": [
+          118
+        ],
+        "used": [
+          119
+        ],
+        "in": [
+          120,
+          140,
+          189,
+          203,
+          243
+        ],
+        "analysis.": [
+          122
+        ],
+        "Our": [
+          123
+        ],
+        "analysis": [
+          124
+        ],
+        "shows": [
+          125
+        ],
+        "that": [
+          126
+        ],
+        "is": [
+          129,
+          201
+        ],
+        "rising": [
+          130
+        ],
+        "throughout": [
+          131
+        ],
+        "coastal": [
+          134
+        ],
+        "region.": [
+          135
+        ],
+        "Regional": [
+          136
+        ],
+        "differences": [
+          137
+        ],
+        "noticed": [
+          139,
+          202
+        ],
+        "SLR,": [
+          144
+        ],
+        "with": [
+          145
+        ],
+        "values": [
+          146
+        ],
+        "ranging": [
+          147
+        ],
+        "3.48": [
+          149
+        ],
+        "mm/year": [
+          150,
+          155
+        ],
+        "at": [
+          151,
+          156,
+          214,
+          232
+        ],
+        "north": [
+          152
+        ],
+        "to": [
+          153
+        ],
+        "4.52": [
+          154
+        ],
+        "south": [
+          157
+        ],
+        "Qatar.": [
+          159
+        ],
+        "southwest": [
+          161
+        ],
+        "region,": [
+          162
+        ],
+        "witnessing": [
+          163
+        ],
+        "higher": [
+          165
+        ],
+        "rate,": [
+          166
+        ],
+        "may": [
+          167
+        ],
+        "be": [
+          168
+        ],
+        "experiencing": [
+          169
+        ],
+        "compound": [
+          170
+        ],
+        "effects": [
+          171
+        ],
+        "local": [
+          173,
+          247
+        ],
+        "hydrodynamic": [
+          174
+        ],
+        "conditions,": [
+          175
+        ],
+        "which": [
+          176
+        ],
+        "can": [
+          177
+        ],
+        "exacerbate": [
+          178
+        ],
+        "perceived": [
+          180
+        ],
+        "SLR.": [
+          183
+        ],
+        "Considerable": [
+          184
+        ],
+        "interannual": [
+          185
+        ],
+        "variations": [
+          186
+        ],
+        "observed": [
+          188
+        ],
+        "annual": [
+          191
+        ],
+        "mean": [
+          192
+        ],
+        "level.": [
+          194
+        ],
+        "A": [
+          195
+        ],
+        "relatively": [
+          196
+        ],
+        "moderate": [
+          197
+        ],
+        "SLR": [
+          200,
+          231,
+          242
+        ],
+        "future": [
+          204
+        ],
+        "projection": [
+          205
+        ],
+        "based": [
+          206
+        ],
+        "on": [
+          207
+        ],
+        "multi-model": [
+          208
+        ],
+        "mean.": [
+          209
+        ],
+        "However,": [
+          210
+        ],
+        "a": [
+          211
+        ],
+        "closer": [
+          212
+        ],
+        "look": [
+          213
+        ],
+        "individual": [
+          215
+        ],
+        "outputs": [
+          217
+        ],
+        "reveals": [
+          218
+        ],
+        "significant": [
+          219
+        ],
+        "variability,": [
+          220
+        ],
+        "example,": [
+          222
+        ],
+        "NorESM": [
+          224
+        ],
+        "projects": [
+          226
+        ],
+        "highest": [
+          228
+        ],
+        "2.39": [
+          233
+        ],
+        "mm/year.": [
+          234
+        ],
+        "This": [
+          235
+        ],
+        "variability": [
+          236
+        ],
+        "underscores": [
+          237
+        ],
+        "complexity": [
+          239
+        ],
+        "predicting": [
+          241
+        ],
+        "regional": [
+          244,
+          253
+        ],
+        "settings,": [
+          245
+        ],
+        "where": [
+          246
+        ],
+        "factors": [
+          248
+        ],
+        "such": [
+          249
+        ],
+        "water": [
+          250
+        ],
+        "salinity,": [
+          251
+        ],
+        "current": [
+          254
+        ],
+        "changes": [
+          255
+        ],
+        "might": [
+          256
+        ],
+        "influence": [
+          257
+        ],
+        "outcomes": [
+          258
+        ],
+        "significantly.": [
+          259
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4405637401",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-27T09:11:17.138145",
+      "created_date": "2024-12-21T00:00:00"
     },
     {
       "id": "https://openalex.org/W4414525693",
@@ -77655,7 +77658,11 @@
       "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4414525693",
-        "doi": "https://doi.org/10.1007/978-3-031-94394-2"
+        "doi": "https://doi.org/10.1007/978-3-031-94394-2",
+        "isbn": [
+          "9783031943935",
+          "9783031943942"
+        ]
       },
       "language": "en",
       "primary_location": {
@@ -77814,13 +77821,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2941,
+      "fwci": 1.3081,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73515982,
+        "value": 0.74107143,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -78079,7 +78086,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -80030,18 +80037,18 @@
         "https://openalex.org/I60342839"
       ],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
-      "fwci": 0.2471,
+      "fwci": 0.2469,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.55588262,
+        "value": 0.55562494,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -81028,7 +81035,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-09-16T00:00:00"
     },
     {
@@ -81164,9 +81171,9 @@
         "https://openalex.org/I85507684"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
       "fwci": 0,
@@ -81546,7 +81553,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -81568,7 +81575,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://hdl.handle.net/10576/9869",
-        "pdf_url": null,
+        "pdf_url": "https://qspace.qu.edu.qa/server/api/core/bitstreams/bb478294-bbc9-42f9-baf2-798b843dd158/content",
         "source": {
           "id": "https://openalex.org/S4306400014",
           "display_name": "Qatar University QSpace (Qatar University)",
@@ -81607,7 +81614,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "green",
-        "oa_url": "http://hdl.handle.net/10576/9869",
+        "oa_url": "https://qspace.qu.edu.qa/server/api/core/bitstreams/bb478294-bbc9-42f9-baf2-798b843dd158/content",
         "any_repository_has_fulltext": true
       },
       "authorships": [
@@ -81939,7 +81946,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "http://hdl.handle.net/10576/9869",
-          "pdf_url": null,
+          "pdf_url": "https://qspace.qu.edu.qa/server/api/core/bitstreams/bb478294-bbc9-42f9-baf2-798b843dd158/content",
           "source": {
             "id": "https://openalex.org/S4306400014",
             "display_name": "Qatar University QSpace (Qatar University)",
@@ -81987,7 +81994,7 @@
         "doi": null,
         "is_oa": true,
         "landing_page_url": "http://hdl.handle.net/10576/9869",
-        "pdf_url": null,
+        "pdf_url": "https://qspace.qu.edu.qa/server/api/core/bitstreams/bb478294-bbc9-42f9-baf2-798b843dd158/content",
         "source": {
           "id": "https://openalex.org/S4306400014",
           "display_name": "Qatar University QSpace (Qatar University)",
@@ -82753,7 +82760,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -83057,13 +83064,13 @@
         "currency": "USD",
         "value_usd": 2390
       },
-      "fwci": 0.5509,
+      "fwci": 0.5451,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.55691801,
+        "value": 0.55428099,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -93830,6 +93837,1737 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
+      "id": "https://openalex.org/W3086377645",
+      "doi": "https://doi.org/10.5194/egusphere-egu2020-21629",
+      "title": "The sabkhas of Qatar: modern analogues for studying early life on Earth and on Mars",
+      "display_name": "The sabkhas of Qatar: modern analogues for studying early life on Earth and on Mars",
+      "alternate_titles": [],
+      "publication_year": 2020,
+      "publication_date": "2020-03-23",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W3086377645",
+        "doi": "https://doi.org/10.5194/egusphere-egu2020-21629",
+        "mag": "3086377645"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.5194/egusphere-egu2020-21629",
+        "doi": "https://doi.org/10.5194/egusphere-egu2020-21629",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.5194/egusphere-egu2020-21629",
+        "pdf_url": null,
+        "source": null,
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "posted-content"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W3086377645"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-abstract",
+      "is_traditional": false,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "gold",
+        "oa_url": "https://doi.org/10.5194/egusphere-egu2020-21629",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5069824368",
+            "display_name": "Tomaso R. R. Bontognali",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4917-0388",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4917-0388"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1850255",
+              "display_name": "University of Basel",
+              "ror": "https://ror.org/02s6k3f65",
+              "country_code": "CH",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I1850255"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "CH",
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Tomaso Bontognali",
+          "raw_affiliation_strings": [
+            "Qatar University, Doha, Qatar",
+            "Space Exploration Institute, Neuchatel, Switzerland, tomaso.bontognali@space-x.ch",
+            "University of Basel, Basel, Switzerland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Qatar University, Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Space Exploration Institute, Neuchatel, Switzerland, tomaso.bontognali@space-x.ch",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "University of Basel, Basel, Switzerland",
+              "institution_ids": [
+                "https://openalex.org/I1850255"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5104033949",
+            "display_name": "Franziska R. Blattmann",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0004-0668-5802",
+            "observed_orcids": [
+              "https://orcid.org/0009-0004-0668-5802"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97565354",
+              "display_name": "University of Lausanne",
+              "ror": "https://ror.org/019whta54",
+              "country_code": "CH",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97565354"
+              ]
+            }
+          ],
+          "countries": [
+            "CH"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Franziska Blattmann",
+          "raw_affiliation_strings": [
+            "University of Lausanne, Lausanne, Switzerland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Lausanne, Lausanne, Switzerland",
+              "institution_ids": [
+                "https://openalex.org/I97565354"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5085989529",
+            "display_name": "Zulfa Ali Al Disi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0935-4545",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0935-4545"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zulfa Al Disi",
+          "raw_affiliation_strings": [
+            "Qatar University, Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Qatar University, Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5037734458",
+            "display_name": "Hamad Al Saad Al Kuwari",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hamad Al Saad Al Kuwari",
+          "raw_affiliation_strings": [
+            "Qatar University, Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Qatar University, Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5063023865",
+            "display_name": "Zach A. DiLoreto",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0295-2764",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0295-2764"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I185261750",
+              "display_name": "University of Toronto",
+              "ror": "https://ror.org/03dbr7087",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I185261750"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zach DiLoreto",
+          "raw_affiliation_strings": [
+            "University of Toronto, Toronto, Canada"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Toronto, Toronto, Canada",
+              "institution_ids": [
+                "https://openalex.org/I185261750"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5030411046",
+            "display_name": "Maria Dittrich",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8112-2661",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8112-2661"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I185261750",
+              "display_name": "University of Toronto",
+              "ror": "https://ror.org/03dbr7087",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I185261750"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Maria Dittrich",
+          "raw_affiliation_strings": [
+            "University of Toronto, Toronto, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-8112-2661",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Toronto, Toronto, Canada",
+              "institution_ids": [
+                "https://openalex.org/I185261750"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5087681745",
+            "display_name": "Jean‐Luc Josset",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jean-Luc Josset",
+          "raw_affiliation_strings": [
+            "Space Exploration Institute, Neuchatel, Switzerland, tomaso.bontognali@space-x.ch"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Space Exploration Institute, Neuchatel, Switzerland, tomaso.bontognali@space-x.ch",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5079216968",
+            "display_name": "Nikolaus J. Kuhn",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4869-098X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4869-098X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1850255",
+              "display_name": "University of Basel",
+              "ror": "https://ror.org/02s6k3f65",
+              "country_code": "CH",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I1850255"
+              ]
+            }
+          ],
+          "countries": [
+            "CH"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nikolaus Kuhn",
+          "raw_affiliation_strings": [
+            "University of Basel, Basel, Switzerland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Basel, Basel, Switzerland",
+              "institution_ids": [
+                "https://openalex.org/I1850255"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5112740310",
+            "display_name": "Judith Ann McKenzie",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I35440088",
+              "display_name": "ETH Zurich",
+              "ror": "https://ror.org/05a28rw58",
+              "country_code": "CH",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2799323385",
+                "https://openalex.org/I35440088"
+              ]
+            }
+          ],
+          "countries": [
+            "CH"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Judith McKenzie",
+          "raw_affiliation_strings": [
+            "ETH, Zurich, Switzerland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "ETH, Zurich, Switzerland",
+              "institution_ids": [
+                "https://openalex.org/I35440088"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5070411489",
+            "display_name": "Fadhil Sadooni",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5027-0648",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5027-0648"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Fadhil Sadooni",
+          "raw_affiliation_strings": [
+            "Qatar University, Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Qatar University, Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5036436018",
+            "display_name": "Kenneth H. Williford",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0633-408X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0633-408X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1334627681",
+              "display_name": "Jet Propulsion Laboratory",
+              "ror": "https://ror.org/027k65916",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I122411786",
+                "https://openalex.org/I1334627681",
+                "https://openalex.org/I4210124779"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210124779",
+              "display_name": "National Aeronautics and Space Administration",
+              "ror": "https://ror.org/027ka1x80",
+              "country_code": "US",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I4210124779"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Kenneth Williford",
+          "raw_affiliation_strings": [
+            "NASA JPL, Pasadena, CA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "NASA JPL, Pasadena, CA",
+              "institution_ids": [
+                "https://openalex.org/I1334627681",
+                "https://openalex.org/I4210124779"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 4,
+      "institutions_distinct_count": 7,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5030411046"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I185261750"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": null,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 3,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": null,
+      "cited_by_percentile_year": {
+        "min": 65,
+        "max": 69
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "score": 0.5717999935150146,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.5717999935150146,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10406",
+          "display_name": "Planetary Science and Exploration",
+          "score": 0.3003000020980835,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1912",
+            "display_name": "Space and Planetary Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11445",
+          "display_name": "Origins and Evolution of Life",
+          "score": 0.03869999945163727,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3103",
+            "display_name": "Astronomy and Astrophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/31",
+            "display_name": "Physics and Astronomy"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/sabkha",
+          "display_name": "sabkha",
+          "score": 0.9440000057220459
+        },
+        {
+          "id": "https://openalex.org/keywords/modern-analogues",
+          "display_name": "modern analogues",
+          "score": 0.843999981880188
+        },
+        {
+          "id": "https://openalex.org/keywords/early-earth",
+          "display_name": "early Earth",
+          "score": 0.6359999775886536
+        },
+        {
+          "id": "https://openalex.org/keywords/microbial-mats",
+          "display_name": "microbial mats",
+          "score": 0.8420000076293945
+        },
+        {
+          "id": "https://openalex.org/keywords/biosignatures",
+          "display_name": "biosignatures",
+          "score": 0.8820000290870667
+        },
+        {
+          "id": "https://openalex.org/keywords/intertidal-zone",
+          "display_name": "intertidal zone",
+          "score": 0.8659999966621399
+        },
+        {
+          "id": "https://openalex.org/keywords/anoxygenic-phototrophs",
+          "display_name": "anoxygenic phototrophs",
+          "score": 0.8849999904632568
+        },
+        {
+          "id": "https://openalex.org/keywords/authigenic-carbonates",
+          "display_name": "authigenic carbonates",
+          "score": 0.7229999899864197
+        },
+        {
+          "id": "https://openalex.org/keywords/extracellular-polymeric-substances",
+          "display_name": "extracellular polymeric substances",
+          "score": 0.8619999885559082
+        },
+        {
+          "id": "https://openalex.org/keywords/mars-landing-site",
+          "display_name": "Mars landing site",
+          "score": 0.4659999907016754
+        },
+        {
+          "id": "https://openalex.org/keywords/astrobiology",
+          "display_name": "astrobiology",
+          "score": 0.5889999866485596
+        },
+        {
+          "id": "https://openalex.org/keywords/geobiology",
+          "display_name": "geobiology",
+          "score": 0.8429999947547913
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C89944131",
+          "wikidata": "https://www.wikidata.org/wiki/Q1964349",
+          "display_name": "Microbial mat",
+          "level": 4,
+          "score": 0.8614455461502075
+        },
+        {
+          "id": "https://openalex.org/C83260615",
+          "wikidata": "https://www.wikidata.org/wiki/Q6773121",
+          "display_name": "Mars Exploration Program",
+          "level": 2,
+          "score": 0.6653661727905273
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.5941470265388489
+        },
+        {
+          "id": "https://openalex.org/C2776744078",
+          "wikidata": "https://www.wikidata.org/wiki/Q5326645",
+          "display_name": "Early Earth",
+          "level": 2,
+          "score": 0.5562557578086853
+        },
+        {
+          "id": "https://openalex.org/C2776608160",
+          "wikidata": "https://www.wikidata.org/wiki/Q4785462",
+          "display_name": "Natural (archaeology)",
+          "level": 2,
+          "score": 0.5408149361610413
+        },
+        {
+          "id": "https://openalex.org/C193539361",
+          "wikidata": "https://www.wikidata.org/wiki/Q1887426",
+          "display_name": "Geologic record",
+          "level": 2,
+          "score": 0.47912096977233887
+        },
+        {
+          "id": "https://openalex.org/C2778172956",
+          "wikidata": "https://www.wikidata.org/wiki/Q601319",
+          "display_name": "Life on Mars",
+          "level": 4,
+          "score": 0.4746059775352478
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.4666796922683716
+        },
+        {
+          "id": "https://openalex.org/C87355193",
+          "wikidata": "https://www.wikidata.org/wiki/Q411",
+          "display_name": "Astrobiology",
+          "level": 1,
+          "score": 0.4590972065925598
+        },
+        {
+          "id": "https://openalex.org/C174580923",
+          "wikidata": "https://www.wikidata.org/wiki/Q421069",
+          "display_name": "Intertidal zone",
+          "level": 2,
+          "score": 0.45822039246559143
+        },
+        {
+          "id": "https://openalex.org/C2781119444",
+          "wikidata": "https://www.wikidata.org/wiki/Q176739",
+          "display_name": "Stromatolite",
+          "level": 3,
+          "score": 0.4404311776161194
+        },
+        {
+          "id": "https://openalex.org/C97316735",
+          "wikidata": "https://www.wikidata.org/wiki/Q342747",
+          "display_name": "Acritarch",
+          "level": 2,
+          "score": 0.4226077198982239
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.41999173164367676
+        },
+        {
+          "id": "https://openalex.org/C149347711",
+          "wikidata": "https://www.wikidata.org/wiki/Q104168",
+          "display_name": "Archean",
+          "level": 2,
+          "score": 0.41949886083602905
+        },
+        {
+          "id": "https://openalex.org/C2779669040",
+          "wikidata": "https://www.wikidata.org/wiki/Q93315",
+          "display_name": "Cyanobacteria",
+          "level": 3,
+          "score": 0.3902037441730499
+        },
+        {
+          "id": "https://openalex.org/C1965285",
+          "wikidata": "https://www.wikidata.org/wiki/Q8008",
+          "display_name": "Earth science",
+          "level": 1,
+          "score": 0.33679381012916565
+        },
+        {
+          "id": "https://openalex.org/C111368507",
+          "wikidata": "https://www.wikidata.org/wiki/Q43518",
+          "display_name": "Oceanography",
+          "level": 1,
+          "score": 0.3220369219779968
+        },
+        {
+          "id": "https://openalex.org/C2780659211",
+          "wikidata": "https://www.wikidata.org/wiki/Q181699",
+          "display_name": "Carbonate",
+          "level": 2,
+          "score": 0.18234586715698242
+        },
+        {
+          "id": "https://openalex.org/C2778600265",
+          "wikidata": "https://www.wikidata.org/wiki/Q913850",
+          "display_name": "Martian",
+          "level": 3,
+          "score": 0.16573983430862427
+        },
+        {
+          "id": "https://openalex.org/C86803240",
+          "wikidata": "https://www.wikidata.org/wiki/Q420",
+          "display_name": "Biology",
+          "level": 0,
+          "score": 0.1603129804134369
+        },
+        {
+          "id": "https://openalex.org/C185592680",
+          "wikidata": "https://www.wikidata.org/wiki/Q2329",
+          "display_name": "Chemistry",
+          "level": 0,
+          "score": 0.09333553910255432
+        },
+        {
+          "id": "https://openalex.org/C178790620",
+          "wikidata": "https://www.wikidata.org/wiki/Q11351",
+          "display_name": "Organic chemistry",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C523546767",
+          "wikidata": "https://www.wikidata.org/wiki/Q10876",
+          "display_name": "Bacteria",
+          "level": 2,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.5194/egusphere-egu2020-21629",
+          "doi": "https://doi.org/10.5194/egusphere-egu2020-21629",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.5194/egusphere-egu2020-21629",
+          "pdf_url": null,
+          "source": null,
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "posted-content"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.5194/egusphere-egu2020-21629",
+        "doi": "https://doi.org/10.5194/egusphere-egu2020-21629",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.5194/egusphere-egu2020-21629",
+        "pdf_url": null,
+        "source": null,
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "posted-content"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W7221524910",
+        "https://openalex.org/W7155190194",
+        "https://openalex.org/W65836702",
+        "https://openalex.org/W2788052048",
+        "https://openalex.org/W763546282",
+        "https://openalex.org/W4387261829",
+        "https://openalex.org/W4408429535",
+        "https://openalex.org/W2008405094",
+        "https://openalex.org/W7200516922"
+      ],
+      "abstract_inverted_index": {
+        "The": [
+          0,
+          39,
+          96,
+          184
+        ],
+        "study": [
+          1,
+          40
+        ],
+        "of": [
+          2,
+          17,
+          41,
+          75,
+          92,
+          99,
+          115,
+          122,
+          187,
+          189,
+          230,
+          257,
+          283,
+          288,
+          307,
+          316,
+          333,
+          355
+        ],
+        "early": [
+          3,
+          34,
+          37
+        ],
+        "life": [
+          4,
+          11,
+          213
+        ],
+        "on": [
+          5,
+          12,
+          32,
+          47,
+          267,
+          330
+        ],
+        "Earth": [
+          6,
+          35
+        ],
+        "and": [
+          7,
+          36,
+          52,
+          94,
+          130,
+          272,
+          297,
+          310,
+          345
+        ],
+        "the": [
+          8,
+          33,
+          59,
+          73,
+          90,
+          100,
+          113,
+          162,
+          165,
+          190,
+          215,
+          221,
+          226,
+          242,
+          248,
+          255,
+          289,
+          305,
+          314,
+          317,
+          327,
+          353
+        ],
+        "search": [
+          9
+        ],
+        "for": [
+          10,
+          57,
+          89,
+          141,
+          211,
+          254,
+          352
+        ],
+        "Mars": [
+          13,
+          294,
+          298
+        ],
+        "often": [
+          14,
+          152
+        ],
+        "includes": [
+          15
+        ],
+        "investigations": [
+          16
+        ],
+        "modern": [
+          18,
+          42,
+          69,
+          232
+        ],
+        "analogues:": [
+          19
+        ],
+        "natural": [
+          20
+        ],
+        "environments": [
+          21,
+          83
+        ],
+        "that": [
+          22,
+          79,
+          171,
+          203,
+          223
+        ],
+        "share": [
+          23
+        ],
+        "similarities": [
+          24
+        ],
+        "to": [
+          25,
+          112,
+          164,
+          278,
+          293,
+          325
+        ],
+        "what": [
+          26
+        ],
+        "we": [
+          27
+        ],
+        "hypothesize": [
+          28
+        ],
+        "may": [
+          29,
+          336
+        ],
+        "have": [
+          30,
+          77,
+          337
+        ],
+        "existed": [
+          31
+        ],
+        "Mars.": [
+          38
+        ],
+        "analogues": [
+          43
+        ],
+        "provides": [
+          44
+        ],
+        "key": [
+          45
+        ],
+        "information": [
+          46
+        ],
+        "how": [
+          48
+        ],
+        "biosignatures": [
+          49
+        ],
+        "are": [
+          50,
+          103
+        ],
+        "formed": [
+          51,
+          338
+        ],
+        "preserved,": [
+          53
+        ],
+        "which": [
+          54
+        ],
+        "is": [
+          55,
+          282
+        ],
+        "essential": [
+          56
+        ],
+        "interpreting": [
+          58
+        ],
+        "geological": [
+          60
+        ],
+        "record.": [
+          61
+        ],
+        "Research": [
+          62
+        ],
+        "conducted": [
+          63
+        ],
+        "in": [
+          64,
+          67,
+          154,
+          214,
+          286,
+          313
+        ],
+        "recent": [
+          65
+        ],
+        "years": [
+          66
+        ],
+        "various": [
+          68
+        ],
+        "sabkhas": [
+          70,
+          102
+        ],
+        "located": [
+          71
+        ],
+        "along": [
+          72,
+          158
+        ],
+        "coast": [
+          74
+        ],
+        "Qatar": [
+          76
+        ],
+        "demonstrated": [
+          78
+        ],
+        "these": [
+          80,
+          261,
+          276,
+          334
+        ],
+        "extreme": [
+          81
+        ],
+        "evaporitic": [
+          82
+        ],
+        "represent": [
+          84,
+          206,
+          348
+        ],
+        "an": [
+          85,
+          194
+        ],
+        "inspirational": [
+          86
+        ],
+        "gold": [
+          87
+        ],
+        "mine": [
+          88
+        ],
+        "field": [
+          91
+        ],
+        "geobiology": [
+          93
+        ],
+        "astrobiology.": [
+          95
+        ],
+        "intertidal": [
+          97,
+          167
+        ],
+        "zones": [
+          98
+        ],
+        "Qatari": [
+          101
+        ],
+        "typically": [
+          104
+        ],
+        "colonized": [
+          105
+        ],
+        "by": [
+          106,
+          198
+        ],
+        "microbial": [
+          107,
+          132,
+          280
+        ],
+        "mats.": [
+          108,
+          133
+        ],
+        "Their": [
+          109
+        ],
+        "presence": [
+          110,
+          306
+        ],
+        "leads": [
+          111
+        ],
+        "formation": [
+          114
+        ],
+        "Microbially": [
+          116
+        ],
+        "Influenced": [
+          117
+        ],
+        "Sedimentary": [
+          118
+        ],
+        "Structures": [
+          119
+        ],
+        "(MISS).": [
+          120
+        ],
+        "Examples": [
+          121
+        ],
+        "studied": [
+          123,
+          191
+        ],
+        "MISS": [
+          124,
+          151,
+          173
+        ],
+        "include": [
+          125
+        ],
+        "polygonal,": [
+          126
+        ],
+        "domical,": [
+          127
+        ],
+        "blistered,": [
+          128
+        ],
+        "tufted": [
+          129
+        ],
+        "crinkled": [
+          131
+        ],
+        "We": [
+          134,
+          169,
+          201
+        ],
+        "discuss": [
+          135
+        ],
+        "biological": [
+          136
+        ],
+        "vs.": [
+          137
+        ],
+        "physiochemical": [
+          138
+        ],
+        "factors": [
+          139
+        ],
+        "responsible": [
+          140
+        ],
+        "their": [
+          142,
+          147
+        ],
+        "formation,": [
+          143
+        ],
+        "as": [
+          144,
+          146,
+          251
+        ],
+        "well": [
+          145
+        ],
+        "fossilization": [
+          148
+        ],
+        "potential.": [
+          149
+        ],
+        "These": [
+          150
+        ],
+        "occur": [
+          153
+        ],
+        "a": [
+          155,
+          159,
+          172,
+          176,
+          181,
+          207,
+          218,
+          279,
+          349
+        ],
+        "precise": [
+          156
+        ],
+        "sequence": [
+          157,
+          174
+        ],
+        "transect": [
+          160
+        ],
+        "from": [
+          161,
+          342
+        ],
+        "lower": [
+          163
+        ],
+        "upper": [
+          166
+        ],
+        "zone.": [
+          168
+        ],
+        "propose": [
+          170,
+          202
+        ],
+        "represents": [
+          175
+        ],
+        "stronger": [
+          177
+        ],
+        "morphological": [
+          178
+        ],
+        "biosignature": [
+          179
+        ],
+        "than": [
+          180
+        ],
+        "single": [
+          182
+        ],
+        "MISS.": [
+          183
+        ],
+        "community": [
+          185
+        ],
+        "composition": [
+          186
+        ],
+        "some": [
+          188,
+          332
+        ],
+        "mats": [
+          192,
+          205,
+          233,
+          249
+        ],
+        "revealed": [
+          193,
+          304
+        ],
+        "uppermost": [
+          195,
+          227
+        ],
+        "layer": [
+          196,
+          229
+        ],
+        "dominated": [
+          197
+        ],
+        "anoxygenic": [
+          199
+        ],
+        "phototrophs.": [
+          200
+        ],
+        "such": [
+          204
+        ],
+        "particularly": [
+          208
+        ],
+        "good": [
+          209
+        ],
+        "analogue": [
+          210
+        ],
+        "studying": [
+          212
+        ],
+        "Early": [
+          216
+        ],
+        "Archean,": [
+          217
+        ],
+        "time": [
+          219
+        ],
+        "when": [
+          220
+        ],
+        "cyanobacteria": [
+          222
+        ],
+        "usually": [
+          224
+        ],
+        "dominate": [
+          225
+        ],
+        "photo-oxic": [
+          228
+        ],
+        "most": [
+          231
+        ],
+        "probably": [
+          234
+        ],
+        "did": [
+          235
+        ],
+        "not": [
+          236
+        ],
+        "exist.": [
+          237
+        ],
+        "Besides": [
+          238
+        ],
+        "influencing": [
+          239
+        ],
+        "sediment": [
+          240
+        ],
+        "morphology,": [
+          241
+        ],
+        "extracellular": [
+          243
+        ],
+        "polymeric": [
+          244
+        ],
+        "substances": [
+          245
+        ],
+        "(EPS)": [
+          246
+        ],
+        "constituting": [
+          247
+        ],
+        "serve": [
+          250
+        ],
+        "nucleation": [
+          252
+        ],
+        "sites": [
+          253
+        ],
+        "precipitation": [
+          256
+        ],
+        "authigenic": [
+          258
+        ],
+        "minerals.": [
+          259
+        ],
+        "Among": [
+          260
+        ],
+        "possible": [
+          262
+        ],
+        "precipitates,": [
+          263
+        ],
+        "our": [
+          264
+        ],
+        "research": [
+          265
+        ],
+        "focused": [
+          266
+        ],
+        "microbially": [
+          268
+        ],
+        "influenced": [
+          269
+        ],
+        "Mg-rich": [
+          270,
+          273,
+          308,
+          311
+        ],
+        "carbonates": [
+          271,
+          312
+        ],
+        "silicates.": [
+          274
+        ],
+        "Linking": [
+          275
+        ],
+        "minerals": [
+          277,
+          335
+        ],
+        "process": [
+          281
+        ],
+        "particular": [
+          284
+        ],
+        "interest": [
+          285
+        ],
+        "view": [
+          287
+        ],
+        "forthcoming": [
+          290
+        ],
+        "rover": [
+          291
+        ],
+        "missions": [
+          292
+        ],
+        "(i.e.,": [
+          295
+        ],
+        "ExoMars": [
+          296
+        ],
+        "2020).": [
+          299
+        ],
+        "Indeed,": [
+          300
+        ],
+        "orbital": [
+          301
+        ],
+        "spectral": [
+          302
+        ],
+        "analyses": [
+          303
+        ],
+        "clays": [
+          309
+        ],
+        "surroundings": [
+          315
+        ],
+        "proposed": [
+          318
+        ],
+        "landing": [
+          319
+        ],
+        "sites.": [
+          320
+        ],
+        "It": [
+          321
+        ],
+        "will": [
+          322
+        ],
+        "be": [
+          323
+        ],
+        "exciting": [
+          324
+        ],
+        "test": [
+          326
+        ],
+        "hypothesis": [
+          328
+        ],
+        "that,": [
+          329
+        ],
+        "Mars,": [
+          331
+        ],
+        "at": [
+          339
+        ],
+        "low": [
+          340
+        ],
+        "temperatures": [
+          341
+        ],
+        "liquid": [
+          343
+        ],
+        "water": [
+          344
+        ],
+        "may,": [
+          346
+        ],
+        "therefore,": [
+          347
+        ],
+        "target": [
+          350
+        ],
+        "phase": [
+          351
+        ],
+        "investigation": [
+          354
+        ],
+        "biosignatures.": [
+          356
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3086377645",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-09T08:50:49.936800",
+      "created_date": "2020-09-21T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W2541560110",
       "doi": "https://doi.org/10.5339/qfarc.2016.eepp2895",
       "title": "Microbial Mats from the Khor Al-Adaid Sabkha, Qatar: Morphotypes and Association with Authigenic Minerals",
@@ -97998,13 +99736,13 @@
         "currency": "USD",
         "value_usd": 2890
       },
-      "fwci": 0.2754,
+      "fwci": 0.2725,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.414806,
+        "value": 0.41167294,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -100724,1737 +102462,6 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2020-10-08T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W3086377645",
-      "doi": "https://doi.org/10.5194/egusphere-egu2020-21629",
-      "title": "The sabkhas of Qatar: modern analogues for studying early life on Earth and on Mars",
-      "display_name": "The sabkhas of Qatar: modern analogues for studying early life on Earth and on Mars",
-      "alternate_titles": [],
-      "publication_year": 2020,
-      "publication_date": "2020-03-23",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W3086377645",
-        "doi": "https://doi.org/10.5194/egusphere-egu2020-21629",
-        "mag": "3086377645"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.5194/egusphere-egu2020-21629",
-        "doi": "https://doi.org/10.5194/egusphere-egu2020-21629",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.5194/egusphere-egu2020-21629",
-        "pdf_url": null,
-        "source": null,
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": null,
-        "raw_type": "posted-content"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W3086377645"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "conference-abstract",
-      "is_traditional": false,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "gold",
-        "oa_url": "https://doi.org/10.5194/egusphere-egu2020-21629",
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5069824368",
-            "display_name": "Tomaso R. R. Bontognali",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-4917-0388",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-4917-0388"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1850255",
-              "display_name": "University of Basel",
-              "ror": "https://ror.org/02s6k3f65",
-              "country_code": "CH",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I1850255"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "CH",
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Tomaso Bontognali",
-          "raw_affiliation_strings": [
-            "Qatar University, Doha, Qatar",
-            "Space Exploration Institute, Neuchatel, Switzerland, tomaso.bontognali@space-x.ch",
-            "University of Basel, Basel, Switzerland"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Qatar University, Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Space Exploration Institute, Neuchatel, Switzerland, tomaso.bontognali@space-x.ch",
-              "institution_ids": []
-            },
-            {
-              "raw_affiliation_string": "University of Basel, Basel, Switzerland",
-              "institution_ids": [
-                "https://openalex.org/I1850255"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5104033949",
-            "display_name": "Franziska R. Blattmann",
-            "type": null,
-            "orcid": "https://orcid.org/0009-0004-0668-5802",
-            "observed_orcids": [
-              "https://orcid.org/0009-0004-0668-5802"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I97565354",
-              "display_name": "University of Lausanne",
-              "ror": "https://ror.org/019whta54",
-              "country_code": "CH",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I97565354"
-              ]
-            }
-          ],
-          "countries": [
-            "CH"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Franziska Blattmann",
-          "raw_affiliation_strings": [
-            "University of Lausanne, Lausanne, Switzerland"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "University of Lausanne, Lausanne, Switzerland",
-              "institution_ids": [
-                "https://openalex.org/I97565354"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5085989529",
-            "display_name": "Zulfa Ali Al Disi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-0935-4545",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-0935-4545"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Zulfa Al Disi",
-          "raw_affiliation_strings": [
-            "Qatar University, Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Qatar University, Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5037734458",
-            "display_name": "Hamad Al Saad Al Kuwari",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Hamad Al Saad Al Kuwari",
-          "raw_affiliation_strings": [
-            "Qatar University, Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Qatar University, Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5063023865",
-            "display_name": "Zach A. DiLoreto",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-0295-2764",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-0295-2764"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I185261750",
-              "display_name": "University of Toronto",
-              "ror": "https://ror.org/03dbr7087",
-              "country_code": "CA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I185261750"
-              ]
-            }
-          ],
-          "countries": [
-            "CA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Zach DiLoreto",
-          "raw_affiliation_strings": [
-            "University of Toronto, Toronto, Canada"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "University of Toronto, Toronto, Canada",
-              "institution_ids": [
-                "https://openalex.org/I185261750"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5030411046",
-            "display_name": "Maria Dittrich",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-8112-2661",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-8112-2661"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I185261750",
-              "display_name": "University of Toronto",
-              "ror": "https://ror.org/03dbr7087",
-              "country_code": "CA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I185261750"
-              ]
-            }
-          ],
-          "countries": [
-            "CA"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Maria Dittrich",
-          "raw_affiliation_strings": [
-            "University of Toronto, Toronto, Canada"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0002-8112-2661",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "University of Toronto, Toronto, Canada",
-              "institution_ids": [
-                "https://openalex.org/I185261750"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5087681745",
-            "display_name": "Jean‐Luc Josset",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Jean-Luc Josset",
-          "raw_affiliation_strings": [
-            "Space Exploration Institute, Neuchatel, Switzerland, tomaso.bontognali@space-x.ch"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Space Exploration Institute, Neuchatel, Switzerland, tomaso.bontognali@space-x.ch",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5079216968",
-            "display_name": "Nikolaus J. Kuhn",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-4869-098X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-4869-098X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1850255",
-              "display_name": "University of Basel",
-              "ror": "https://ror.org/02s6k3f65",
-              "country_code": "CH",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I1850255"
-              ]
-            }
-          ],
-          "countries": [
-            "CH"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Nikolaus Kuhn",
-          "raw_affiliation_strings": [
-            "University of Basel, Basel, Switzerland"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "University of Basel, Basel, Switzerland",
-              "institution_ids": [
-                "https://openalex.org/I1850255"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5112740310",
-            "display_name": "Judith Ann McKenzie",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I35440088",
-              "display_name": "ETH Zurich",
-              "ror": "https://ror.org/05a28rw58",
-              "country_code": "CH",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I2799323385",
-                "https://openalex.org/I35440088"
-              ]
-            }
-          ],
-          "countries": [
-            "CH"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Judith McKenzie",
-          "raw_affiliation_strings": [
-            "ETH, Zurich, Switzerland"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "ETH, Zurich, Switzerland",
-              "institution_ids": [
-                "https://openalex.org/I35440088"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5070411489",
-            "display_name": "Fadhil Sadooni",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-5027-0648",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-5027-0648"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Fadhil Sadooni",
-          "raw_affiliation_strings": [
-            "Qatar University, Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Qatar University, Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5036436018",
-            "display_name": "Kenneth H. Williford",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-0633-408X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-0633-408X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1334627681",
-              "display_name": "Jet Propulsion Laboratory",
-              "ror": "https://ror.org/027k65916",
-              "country_code": "US",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I122411786",
-                "https://openalex.org/I1334627681",
-                "https://openalex.org/I4210124779"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210124779",
-              "display_name": "National Aeronautics and Space Administration",
-              "ror": "https://ror.org/027ka1x80",
-              "country_code": "US",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I4210124779"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Kenneth Williford",
-          "raw_affiliation_strings": [
-            "NASA JPL, Pasadena, CA"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "NASA JPL, Pasadena, CA",
-              "institution_ids": [
-                "https://openalex.org/I1334627681",
-                "https://openalex.org/I4210124779"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 4,
-      "institutions_distinct_count": 7,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5030411046"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I185261750"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": null,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 2,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": null,
-      "cited_by_percentile_year": {
-        "min": 60,
-        "max": 65
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10109",
-        "display_name": "Paleontology and Stratigraphy of Fossils",
-        "score": 0.5717999935150146,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1911",
-          "display_name": "Paleontology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.5717999935150146,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10406",
-          "display_name": "Planetary Science and Exploration",
-          "score": 0.3003000020980835,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1912",
-            "display_name": "Space and Planetary Science"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11445",
-          "display_name": "Origins and Evolution of Life",
-          "score": 0.03869999945163727,
-          "subfield": {
-            "id": "https://openalex.org/subfields/3103",
-            "display_name": "Astronomy and Astrophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/31",
-            "display_name": "Physics and Astronomy"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/sabkha",
-          "display_name": "sabkha",
-          "score": 0.9440000057220459
-        },
-        {
-          "id": "https://openalex.org/keywords/modern-analogues",
-          "display_name": "modern analogues",
-          "score": 0.843999981880188
-        },
-        {
-          "id": "https://openalex.org/keywords/early-earth",
-          "display_name": "early Earth",
-          "score": 0.6359999775886536
-        },
-        {
-          "id": "https://openalex.org/keywords/microbial-mats",
-          "display_name": "microbial mats",
-          "score": 0.8420000076293945
-        },
-        {
-          "id": "https://openalex.org/keywords/biosignatures",
-          "display_name": "biosignatures",
-          "score": 0.8820000290870667
-        },
-        {
-          "id": "https://openalex.org/keywords/intertidal-zone",
-          "display_name": "intertidal zone",
-          "score": 0.8659999966621399
-        },
-        {
-          "id": "https://openalex.org/keywords/anoxygenic-phototrophs",
-          "display_name": "anoxygenic phototrophs",
-          "score": 0.8849999904632568
-        },
-        {
-          "id": "https://openalex.org/keywords/authigenic-carbonates",
-          "display_name": "authigenic carbonates",
-          "score": 0.7229999899864197
-        },
-        {
-          "id": "https://openalex.org/keywords/extracellular-polymeric-substances",
-          "display_name": "extracellular polymeric substances",
-          "score": 0.8619999885559082
-        },
-        {
-          "id": "https://openalex.org/keywords/mars-landing-site",
-          "display_name": "Mars landing site",
-          "score": 0.4659999907016754
-        },
-        {
-          "id": "https://openalex.org/keywords/astrobiology",
-          "display_name": "astrobiology",
-          "score": 0.5889999866485596
-        },
-        {
-          "id": "https://openalex.org/keywords/geobiology",
-          "display_name": "geobiology",
-          "score": 0.8429999947547913
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C89944131",
-          "wikidata": "https://www.wikidata.org/wiki/Q1964349",
-          "display_name": "Microbial mat",
-          "level": 4,
-          "score": 0.8614455461502075
-        },
-        {
-          "id": "https://openalex.org/C83260615",
-          "wikidata": "https://www.wikidata.org/wiki/Q6773121",
-          "display_name": "Mars Exploration Program",
-          "level": 2,
-          "score": 0.6653661727905273
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.5941470265388489
-        },
-        {
-          "id": "https://openalex.org/C2776744078",
-          "wikidata": "https://www.wikidata.org/wiki/Q5326645",
-          "display_name": "Early Earth",
-          "level": 2,
-          "score": 0.5562557578086853
-        },
-        {
-          "id": "https://openalex.org/C2776608160",
-          "wikidata": "https://www.wikidata.org/wiki/Q4785462",
-          "display_name": "Natural (archaeology)",
-          "level": 2,
-          "score": 0.5408149361610413
-        },
-        {
-          "id": "https://openalex.org/C193539361",
-          "wikidata": "https://www.wikidata.org/wiki/Q1887426",
-          "display_name": "Geologic record",
-          "level": 2,
-          "score": 0.47912096977233887
-        },
-        {
-          "id": "https://openalex.org/C2778172956",
-          "wikidata": "https://www.wikidata.org/wiki/Q601319",
-          "display_name": "Life on Mars",
-          "level": 4,
-          "score": 0.4746059775352478
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.4666796922683716
-        },
-        {
-          "id": "https://openalex.org/C87355193",
-          "wikidata": "https://www.wikidata.org/wiki/Q411",
-          "display_name": "Astrobiology",
-          "level": 1,
-          "score": 0.4590972065925598
-        },
-        {
-          "id": "https://openalex.org/C174580923",
-          "wikidata": "https://www.wikidata.org/wiki/Q421069",
-          "display_name": "Intertidal zone",
-          "level": 2,
-          "score": 0.45822039246559143
-        },
-        {
-          "id": "https://openalex.org/C2781119444",
-          "wikidata": "https://www.wikidata.org/wiki/Q176739",
-          "display_name": "Stromatolite",
-          "level": 3,
-          "score": 0.4404311776161194
-        },
-        {
-          "id": "https://openalex.org/C97316735",
-          "wikidata": "https://www.wikidata.org/wiki/Q342747",
-          "display_name": "Acritarch",
-          "level": 2,
-          "score": 0.4226077198982239
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.41999173164367676
-        },
-        {
-          "id": "https://openalex.org/C149347711",
-          "wikidata": "https://www.wikidata.org/wiki/Q104168",
-          "display_name": "Archean",
-          "level": 2,
-          "score": 0.41949886083602905
-        },
-        {
-          "id": "https://openalex.org/C2779669040",
-          "wikidata": "https://www.wikidata.org/wiki/Q93315",
-          "display_name": "Cyanobacteria",
-          "level": 3,
-          "score": 0.3902037441730499
-        },
-        {
-          "id": "https://openalex.org/C1965285",
-          "wikidata": "https://www.wikidata.org/wiki/Q8008",
-          "display_name": "Earth science",
-          "level": 1,
-          "score": 0.33679381012916565
-        },
-        {
-          "id": "https://openalex.org/C111368507",
-          "wikidata": "https://www.wikidata.org/wiki/Q43518",
-          "display_name": "Oceanography",
-          "level": 1,
-          "score": 0.3220369219779968
-        },
-        {
-          "id": "https://openalex.org/C2780659211",
-          "wikidata": "https://www.wikidata.org/wiki/Q181699",
-          "display_name": "Carbonate",
-          "level": 2,
-          "score": 0.18234586715698242
-        },
-        {
-          "id": "https://openalex.org/C2778600265",
-          "wikidata": "https://www.wikidata.org/wiki/Q913850",
-          "display_name": "Martian",
-          "level": 3,
-          "score": 0.16573983430862427
-        },
-        {
-          "id": "https://openalex.org/C86803240",
-          "wikidata": "https://www.wikidata.org/wiki/Q420",
-          "display_name": "Biology",
-          "level": 0,
-          "score": 0.1603129804134369
-        },
-        {
-          "id": "https://openalex.org/C185592680",
-          "wikidata": "https://www.wikidata.org/wiki/Q2329",
-          "display_name": "Chemistry",
-          "level": 0,
-          "score": 0.09333553910255432
-        },
-        {
-          "id": "https://openalex.org/C178790620",
-          "wikidata": "https://www.wikidata.org/wiki/Q11351",
-          "display_name": "Organic chemistry",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C523546767",
-          "wikidata": "https://www.wikidata.org/wiki/Q10876",
-          "display_name": "Bacteria",
-          "level": 2,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.5194/egusphere-egu2020-21629",
-          "doi": "https://doi.org/10.5194/egusphere-egu2020-21629",
-          "is_oa": true,
-          "landing_page_url": "https://doi.org/10.5194/egusphere-egu2020-21629",
-          "pdf_url": null,
-          "source": null,
-          "license": "cc-by",
-          "license_id": "https://openalex.org/licenses/cc-by",
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": "posted-content"
-        }
-      ],
-      "best_oa_location": {
-        "id": "doi:10.5194/egusphere-egu2020-21629",
-        "doi": "https://doi.org/10.5194/egusphere-egu2020-21629",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.5194/egusphere-egu2020-21629",
-        "pdf_url": null,
-        "source": null,
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": null,
-        "raw_type": "posted-content"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W7221524910",
-        "https://openalex.org/W7155190194",
-        "https://openalex.org/W65836702",
-        "https://openalex.org/W2788052048",
-        "https://openalex.org/W763546282",
-        "https://openalex.org/W4387261829",
-        "https://openalex.org/W4408429535",
-        "https://openalex.org/W2008405094",
-        "https://openalex.org/W7200516922"
-      ],
-      "abstract_inverted_index": {
-        "The": [
-          0,
-          39,
-          96,
-          184
-        ],
-        "study": [
-          1,
-          40
-        ],
-        "of": [
-          2,
-          17,
-          41,
-          75,
-          92,
-          99,
-          115,
-          122,
-          187,
-          189,
-          230,
-          257,
-          283,
-          288,
-          307,
-          316,
-          333,
-          355
-        ],
-        "early": [
-          3,
-          34,
-          37
-        ],
-        "life": [
-          4,
-          11,
-          213
-        ],
-        "on": [
-          5,
-          12,
-          32,
-          47,
-          267,
-          330
-        ],
-        "Earth": [
-          6,
-          35
-        ],
-        "and": [
-          7,
-          36,
-          52,
-          94,
-          130,
-          272,
-          297,
-          310,
-          345
-        ],
-        "the": [
-          8,
-          33,
-          59,
-          73,
-          90,
-          100,
-          113,
-          162,
-          165,
-          190,
-          215,
-          221,
-          226,
-          242,
-          248,
-          255,
-          289,
-          305,
-          314,
-          317,
-          327,
-          353
-        ],
-        "search": [
-          9
-        ],
-        "for": [
-          10,
-          57,
-          89,
-          141,
-          211,
-          254,
-          352
-        ],
-        "Mars": [
-          13,
-          294,
-          298
-        ],
-        "often": [
-          14,
-          152
-        ],
-        "includes": [
-          15
-        ],
-        "investigations": [
-          16
-        ],
-        "modern": [
-          18,
-          42,
-          69,
-          232
-        ],
-        "analogues:": [
-          19
-        ],
-        "natural": [
-          20
-        ],
-        "environments": [
-          21,
-          83
-        ],
-        "that": [
-          22,
-          79,
-          171,
-          203,
-          223
-        ],
-        "share": [
-          23
-        ],
-        "similarities": [
-          24
-        ],
-        "to": [
-          25,
-          112,
-          164,
-          278,
-          293,
-          325
-        ],
-        "what": [
-          26
-        ],
-        "we": [
-          27
-        ],
-        "hypothesize": [
-          28
-        ],
-        "may": [
-          29,
-          336
-        ],
-        "have": [
-          30,
-          77,
-          337
-        ],
-        "existed": [
-          31
-        ],
-        "Mars.": [
-          38
-        ],
-        "analogues": [
-          43
-        ],
-        "provides": [
-          44
-        ],
-        "key": [
-          45
-        ],
-        "information": [
-          46
-        ],
-        "how": [
-          48
-        ],
-        "biosignatures": [
-          49
-        ],
-        "are": [
-          50,
-          103
-        ],
-        "formed": [
-          51,
-          338
-        ],
-        "preserved,": [
-          53
-        ],
-        "which": [
-          54
-        ],
-        "is": [
-          55,
-          282
-        ],
-        "essential": [
-          56
-        ],
-        "interpreting": [
-          58
-        ],
-        "geological": [
-          60
-        ],
-        "record.": [
-          61
-        ],
-        "Research": [
-          62
-        ],
-        "conducted": [
-          63
-        ],
-        "in": [
-          64,
-          67,
-          154,
-          214,
-          286,
-          313
-        ],
-        "recent": [
-          65
-        ],
-        "years": [
-          66
-        ],
-        "various": [
-          68
-        ],
-        "sabkhas": [
-          70,
-          102
-        ],
-        "located": [
-          71
-        ],
-        "along": [
-          72,
-          158
-        ],
-        "coast": [
-          74
-        ],
-        "Qatar": [
-          76
-        ],
-        "demonstrated": [
-          78
-        ],
-        "these": [
-          80,
-          261,
-          276,
-          334
-        ],
-        "extreme": [
-          81
-        ],
-        "evaporitic": [
-          82
-        ],
-        "represent": [
-          84,
-          206,
-          348
-        ],
-        "an": [
-          85,
-          194
-        ],
-        "inspirational": [
-          86
-        ],
-        "gold": [
-          87
-        ],
-        "mine": [
-          88
-        ],
-        "field": [
-          91
-        ],
-        "geobiology": [
-          93
-        ],
-        "astrobiology.": [
-          95
-        ],
-        "intertidal": [
-          97,
-          167
-        ],
-        "zones": [
-          98
-        ],
-        "Qatari": [
-          101
-        ],
-        "typically": [
-          104
-        ],
-        "colonized": [
-          105
-        ],
-        "by": [
-          106,
-          198
-        ],
-        "microbial": [
-          107,
-          132,
-          280
-        ],
-        "mats.": [
-          108,
-          133
-        ],
-        "Their": [
-          109
-        ],
-        "presence": [
-          110,
-          306
-        ],
-        "leads": [
-          111
-        ],
-        "formation": [
-          114
-        ],
-        "Microbially": [
-          116
-        ],
-        "Influenced": [
-          117
-        ],
-        "Sedimentary": [
-          118
-        ],
-        "Structures": [
-          119
-        ],
-        "(MISS).": [
-          120
-        ],
-        "Examples": [
-          121
-        ],
-        "studied": [
-          123,
-          191
-        ],
-        "MISS": [
-          124,
-          151,
-          173
-        ],
-        "include": [
-          125
-        ],
-        "polygonal,": [
-          126
-        ],
-        "domical,": [
-          127
-        ],
-        "blistered,": [
-          128
-        ],
-        "tufted": [
-          129
-        ],
-        "crinkled": [
-          131
-        ],
-        "We": [
-          134,
-          169,
-          201
-        ],
-        "discuss": [
-          135
-        ],
-        "biological": [
-          136
-        ],
-        "vs.": [
-          137
-        ],
-        "physiochemical": [
-          138
-        ],
-        "factors": [
-          139
-        ],
-        "responsible": [
-          140
-        ],
-        "their": [
-          142,
-          147
-        ],
-        "formation,": [
-          143
-        ],
-        "as": [
-          144,
-          146,
-          251
-        ],
-        "well": [
-          145
-        ],
-        "fossilization": [
-          148
-        ],
-        "potential.": [
-          149
-        ],
-        "These": [
-          150
-        ],
-        "occur": [
-          153
-        ],
-        "a": [
-          155,
-          159,
-          172,
-          176,
-          181,
-          207,
-          218,
-          279,
-          349
-        ],
-        "precise": [
-          156
-        ],
-        "sequence": [
-          157,
-          174
-        ],
-        "transect": [
-          160
-        ],
-        "from": [
-          161,
-          342
-        ],
-        "lower": [
-          163
-        ],
-        "upper": [
-          166
-        ],
-        "zone.": [
-          168
-        ],
-        "propose": [
-          170,
-          202
-        ],
-        "represents": [
-          175
-        ],
-        "stronger": [
-          177
-        ],
-        "morphological": [
-          178
-        ],
-        "biosignature": [
-          179
-        ],
-        "than": [
-          180
-        ],
-        "single": [
-          182
-        ],
-        "MISS.": [
-          183
-        ],
-        "community": [
-          185
-        ],
-        "composition": [
-          186
-        ],
-        "some": [
-          188,
-          332
-        ],
-        "mats": [
-          192,
-          205,
-          233,
-          249
-        ],
-        "revealed": [
-          193,
-          304
-        ],
-        "uppermost": [
-          195,
-          227
-        ],
-        "layer": [
-          196,
-          229
-        ],
-        "dominated": [
-          197
-        ],
-        "anoxygenic": [
-          199
-        ],
-        "phototrophs.": [
-          200
-        ],
-        "such": [
-          204
-        ],
-        "particularly": [
-          208
-        ],
-        "good": [
-          209
-        ],
-        "analogue": [
-          210
-        ],
-        "studying": [
-          212
-        ],
-        "Early": [
-          216
-        ],
-        "Archean,": [
-          217
-        ],
-        "time": [
-          219
-        ],
-        "when": [
-          220
-        ],
-        "cyanobacteria": [
-          222
-        ],
-        "usually": [
-          224
-        ],
-        "dominate": [
-          225
-        ],
-        "photo-oxic": [
-          228
-        ],
-        "most": [
-          231
-        ],
-        "probably": [
-          234
-        ],
-        "did": [
-          235
-        ],
-        "not": [
-          236
-        ],
-        "exist.": [
-          237
-        ],
-        "Besides": [
-          238
-        ],
-        "influencing": [
-          239
-        ],
-        "sediment": [
-          240
-        ],
-        "morphology,": [
-          241
-        ],
-        "extracellular": [
-          243
-        ],
-        "polymeric": [
-          244
-        ],
-        "substances": [
-          245
-        ],
-        "(EPS)": [
-          246
-        ],
-        "constituting": [
-          247
-        ],
-        "serve": [
-          250
-        ],
-        "nucleation": [
-          252
-        ],
-        "sites": [
-          253
-        ],
-        "precipitation": [
-          256
-        ],
-        "authigenic": [
-          258
-        ],
-        "minerals.": [
-          259
-        ],
-        "Among": [
-          260
-        ],
-        "possible": [
-          262
-        ],
-        "precipitates,": [
-          263
-        ],
-        "our": [
-          264
-        ],
-        "research": [
-          265
-        ],
-        "focused": [
-          266
-        ],
-        "microbially": [
-          268
-        ],
-        "influenced": [
-          269
-        ],
-        "Mg-rich": [
-          270,
-          273,
-          308,
-          311
-        ],
-        "carbonates": [
-          271,
-          312
-        ],
-        "silicates.": [
-          274
-        ],
-        "Linking": [
-          275
-        ],
-        "minerals": [
-          277,
-          335
-        ],
-        "process": [
-          281
-        ],
-        "particular": [
-          284
-        ],
-        "interest": [
-          285
-        ],
-        "view": [
-          287
-        ],
-        "forthcoming": [
-          290
-        ],
-        "rover": [
-          291
-        ],
-        "missions": [
-          292
-        ],
-        "(i.e.,": [
-          295
-        ],
-        "ExoMars": [
-          296
-        ],
-        "2020).": [
-          299
-        ],
-        "Indeed,": [
-          300
-        ],
-        "orbital": [
-          301
-        ],
-        "spectral": [
-          302
-        ],
-        "analyses": [
-          303
-        ],
-        "clays": [
-          309
-        ],
-        "surroundings": [
-          315
-        ],
-        "proposed": [
-          318
-        ],
-        "landing": [
-          319
-        ],
-        "sites.": [
-          320
-        ],
-        "It": [
-          321
-        ],
-        "will": [
-          322
-        ],
-        "be": [
-          323
-        ],
-        "exciting": [
-          324
-        ],
-        "test": [
-          326
-        ],
-        "hypothesis": [
-          328
-        ],
-        "that,": [
-          329
-        ],
-        "Mars,": [
-          331
-        ],
-        "at": [
-          339
-        ],
-        "low": [
-          340
-        ],
-        "temperatures": [
-          341
-        ],
-        "liquid": [
-          343
-        ],
-        "water": [
-          344
-        ],
-        "may,": [
-          346
-        ],
-        "therefore,": [
-          347
-        ],
-        "target": [
-          350
-        ],
-        "phase": [
-          351
-        ],
-        "investigation": [
-          354
-        ],
-        "biosignatures.": [
-          356
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3086377645",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-12-08T11:01:30.141942",
-      "created_date": "2020-09-21T00:00:00"
     },
     {
       "id": "https://openalex.org/W3113164394",
@@ -106720,9 +106727,9 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
       "fwci": 0,
@@ -106736,7 +106743,7 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 52,
+        "min": 53,
         "max": 61
       },
       "biblio": {
@@ -107055,7 +107062,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -134780,7 +134787,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "CH"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Axel Bouquety",
@@ -134806,7 +134815,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "CH"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Ottaviano Rüsch",
@@ -135002,7 +135013,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "CH"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Jean‐Luc Josset",
@@ -135072,14 +135085,14 @@
         "https://openalex.org/I60342839"
       ],
       "apc_list": {
-        "value": 4250,
+        "value": 4460,
         "currency": "USD",
-        "value_usd": 4250
+        "value_usd": 4460
       },
       "apc_paid": {
-        "value": 4250,
+        "value": 4460,
         "currency": "USD",
-        "value_usd": 4250
+        "value_usd": 4460
       },
       "fwci": 0,
       "is_authors_truncated": false,
@@ -136295,7 +136308,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7155190194",
       "counts_by_year": [],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2026-04-23T00:00:00"
     },
     {

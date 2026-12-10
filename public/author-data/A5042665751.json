@@ -1589,8 +1589,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.4399999976158142,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -3872,13 +3872,13 @@
         "value_usd": 3390
       },
       "apc_paid": null,
-      "fwci": 2.3952,
+      "fwci": 2.3707,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87522218,
+        "value": 0.87349717,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -7001,7 +7001,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Hakima Ali Lahmar",
@@ -7072,7 +7074,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Aimen Amer",
@@ -7095,13 +7099,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.5373,
+      "fwci": 6.454,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95482234,
+        "value": 0.95509586,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8141,7 +8145,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2024-02-28T00:00:00"
     },
     {

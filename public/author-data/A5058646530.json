@@ -21,7 +21,7 @@
     ],
     "full_name": "DROSTE, HENK, Shell Research B.V.,",
     "works_count": 50,
-    "cited_by_count": 2789,
+    "cited_by_count": 2790,
     "summary_stats": {
       "2yr_mean_citedness": 2.6666666666666665,
       "h_index": 22,
@@ -67,6 +67,22 @@
           2024,
           2023,
           2021
+        ]
+      },
+      {
+        "institution": {
+          "id": "https://openalex.org/I4210142912",
+          "ror": "https://ror.org/04kt6g810",
+          "display_name": "Shell (France)",
+          "country_code": "FR",
+          "type": "company",
+          "lineage": [
+            "https://openalex.org/I4210142912",
+            "https://openalex.org/I7923278"
+          ]
+        },
+        "years": [
+          2008
         ]
       },
       {
@@ -534,7 +550,7 @@
         "year": 2024,
         "works_count": 5,
         "oa_works_count": 5,
-        "cited_by_count": 204
+        "cited_by_count": 205
       },
       {
         "year": 2025,
@@ -564,7 +580,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5058646530",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5058646530",
-    "updated_date": "2026-12-08T16:29:08",
+    "updated_date": "2026-12-09T09:54:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -813,13 +829,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.9629,
+      "fwci": 7.9611,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 611,
+      "cited_by_count": 612,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97088492,
+        "value": 0.97087824,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1193,8 +1209,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2939888277.pdf",
@@ -2080,7 +2096,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 64
+          "cited_by_count": 65
         },
         {
           "year": 2023,
@@ -2131,7 +2147,7 @@
           "cited_by_count": 22
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -2943,8 +2959,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2774779682.pdf",
@@ -4402,8 +4418,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 120,
@@ -5897,8 +5913,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 66,
@@ -7252,18 +7268,18 @@
         "https://openalex.org/I265217849"
       ],
       "apc_list": {
-        "value": 4250,
+        "value": 4460,
         "currency": "USD",
-        "value_usd": 4250
+        "value_usd": 4460
       },
       "apc_paid": null,
-      "fwci": 4.5129,
+      "fwci": 4.5123,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 161,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92915691,
+        "value": 0.92914654,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7642,8 +7658,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 64,
@@ -8161,7 +8177,7 @@
           "cited_by_count": 10
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -8466,18 +8482,18 @@
         "https://openalex.org/I904495901"
       ],
       "apc_list": {
-        "value": 4250,
+        "value": 4460,
         "currency": "USD",
-        "value_usd": 4250
+        "value_usd": 4460
       },
       "apc_paid": null,
-      "fwci": 7.5529,
+      "fwci": 7.5293,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 149,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98127899,
+        "value": 0.98138917,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8756,8 +8772,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 86,
@@ -9737,7 +9753,7 @@
           "cited_by_count": 13
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -10155,8 +10171,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -11084,8 +11100,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -11099,8 +11115,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 79,
@@ -12543,8 +12559,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -13932,8 +13948,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2773138833.pdf",
@@ -15199,7 +15215,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "GB"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Michael D. Bidgood",
@@ -15225,7 +15243,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "GB"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Roger B. Davies",
@@ -15430,13 +15450,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.5308,
+      "fwci": 5.5111,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98384728,
+        "value": 0.98337369,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -15735,11 +15755,11 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
-      "referenced_works_count": 409,
+      "referenced_works_count": 411,
       "referenced_works": [
         "https://openalex.org/W81898466",
         "https://openalex.org/W100342389",
@@ -16149,7 +16169,9 @@
         "https://openalex.org/W4392155945",
         "https://openalex.org/W4393149815",
         "https://openalex.org/W6893578865",
-        "https://openalex.org/W7167724021"
+        "https://openalex.org/W6898455586",
+        "https://openalex.org/W7167724021",
+        "https://openalex.org/W7250082626"
       ],
       "related_works": [
         "https://openalex.org/W2167454550",
@@ -17011,7 +17033,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2024-06-05T00:00:00"
     },
     {
@@ -17095,14 +17117,36 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I47818738",
+              "display_name": "Sultan Qaboos University",
+              "ror": "https://ror.org/04wq8zb47",
+              "country_code": "OM",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I47818738"
+              ]
+            }
+          ],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter Homewood",
-          "raw_affiliation_strings": [],
+          "raw_affiliation_strings": [
+            "SQU - Sultan Qaboos University (Sultan Qaboos University P.O. Box 50 Muscat 123 Sultanate of Oman - Oman)"
+          ],
           "raw_orcid": null,
-          "affiliations": []
+          "affiliations": [
+            {
+              "raw_affiliation_string": "SQU - Sultan Qaboos University (Sultan Qaboos University P.O. Box 50 Muscat 123 Sultanate of Oman - Oman)",
+              "institution_ids": [
+                "https://openalex.org/I47818738"
+              ]
+            }
+          ]
         },
         {
           "author_position": "middle",
@@ -17118,13 +17162,22 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Philippe Razin",
-          "raw_affiliation_strings": [],
+          "raw_affiliation_strings": [
+            "Géoressources et environnement (Institut EGID 3 1, allée Daguin F-33607 Pessac cedex - France)"
+          ],
           "raw_orcid": null,
-          "affiliations": []
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Géoressources et environnement (Institut EGID 3 1, allée Daguin F-33607 Pessac cedex - France)",
+              "institution_ids": []
+            }
+          ]
         },
         {
           "author_position": "middle",
@@ -17139,13 +17192,22 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Carine Grélaud",
-          "raw_affiliation_strings": [],
+          "raw_affiliation_strings": [
+            "Géoressources et environnement (Institut EGID 3 1, allée Daguin F-33607 Pessac cedex - France)"
+          ],
           "raw_orcid": null,
-          "affiliations": []
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Géoressources et environnement (Institut EGID 3 1, allée Daguin F-33607 Pessac cedex - France)",
+              "institution_ids": []
+            }
+          ]
         },
         {
           "author_position": "middle",
@@ -17159,14 +17221,37 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210142912",
+              "display_name": "Shell (France)",
+              "ror": "https://ror.org/04kt6g810",
+              "country_code": "FR",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210142912",
+                "https://openalex.org/I7923278"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Henk Droste",
-          "raw_affiliation_strings": [],
+          "raw_affiliation_strings": [
+            "SHELL (France)"
+          ],
           "raw_orcid": null,
-          "affiliations": []
+          "affiliations": [
+            {
+              "raw_affiliation_string": "SHELL (France)",
+              "institution_ids": [
+                "https://openalex.org/I4210142912"
+              ]
+            }
+          ]
         },
         {
           "author_position": "middle",
@@ -17180,14 +17265,37 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210142912",
+              "display_name": "Shell (France)",
+              "ror": "https://ror.org/04kt6g810",
+              "country_code": "FR",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210142912",
+                "https://openalex.org/I7923278"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Volker Vahrenkamp",
-          "raw_affiliation_strings": [],
+          "raw_affiliation_strings": [
+            "SHELL (France)"
+          ],
           "raw_orcid": null,
-          "affiliations": []
+          "affiliations": [
+            {
+              "raw_affiliation_string": "SHELL (France)",
+              "institution_ids": [
+                "https://openalex.org/I4210142912"
+              ]
+            }
+          ]
         },
         {
           "author_position": "middle",
@@ -17229,19 +17337,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.4236,
+      "fwci": 5.7747,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 71,
+      "cited_by_count": 72,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94902716,
+        "value": 0.95524206,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -17593,8 +17701,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -18612,7 +18720,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2019-05-09T00:00:00"
     },
     {
@@ -19115,8 +19223,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -20806,8 +20914,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 79,
@@ -22210,8 +22318,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 40,
@@ -23743,7 +23851,11 @@
       "ids": {
         "openalex": "https://openalex.org/W3122357362",
         "doi": "https://doi.org/10.2113/9789990110593",
-        "mag": "3122357362"
+        "mag": "3122357362",
+        "isbn": [
+          "9781733475754",
+          "9789990110593"
+        ]
       },
       "language": "en",
       "primary_location": {
@@ -23867,7 +23979,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 10.2293,
+      "fwci": 10.2121,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 53,
@@ -24092,8 +24204,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -24174,7 +24286,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2021-02-01T00:00:00"
     },
     {
@@ -24645,8 +24757,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -25825,8 +25937,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 46,
@@ -26916,8 +27028,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -28874,8 +28986,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 12,
@@ -29974,8 +30086,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 32,
@@ -31819,8 +31931,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 61,
@@ -32938,8 +33050,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -33803,8 +33915,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -34037,13 +34149,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2106,
+      "fwci": 1.2273,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.67205543,
+        "value": 0.67653759,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -34328,8 +34440,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
           "display_name": "Life below water",
+          "score": 1,
           "id": "https://metadata.un.org/sdg/14"
         }
       ],
@@ -34337,8 +34449,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -34994,8 +35106,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -35889,8 +36001,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -37141,8 +37253,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -37673,8 +37785,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -38105,8 +38217,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 1,
@@ -38242,7 +38354,10 @@
       "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W7213224513",
-        "doi": "https://doi.org/10.2113/9781733475761"
+        "doi": "https://doi.org/10.2113/9781733475761",
+        "isbn": [
+          "9781733475761"
+        ]
       },
       "language": "en",
       "primary_location": {
@@ -38366,7 +38481,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.9781,
+      "fwci": 3.9714,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
@@ -38589,8 +38704,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -38619,7 +38734,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-16T12:05:36.265796",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2026-09-16T00:00:00"
     },
     {
@@ -38906,8 +39021,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -39281,8 +39396,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -40608,8 +40723,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -41756,8 +41871,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -42234,8 +42349,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -43367,8 +43482,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -43854,8 +43969,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -44274,8 +44389,21 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I7923278",
+              "display_name": "Shell (Netherlands)",
+              "ror": "https://ror.org/00b5m4j81",
+              "country_code": "NL",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I7923278"
+              ]
+            }
+          ],
+          "countries": [
+            "NL"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "G. Warrlich",
@@ -44286,7 +44414,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Shell",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I7923278"
+              ]
             }
           ]
         },
@@ -44729,8 +44859,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2314467085.pdf",
@@ -45460,7 +45590,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2314467085",
       "counts_by_year": [],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -45833,8 +45963,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -46532,8 +46662,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -47422,8 +47552,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -48057,8 +48187,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.4399999976158142,
           "display_name": "Climate action",
+          "score": 0.4399999976158142,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -48066,8 +48196,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -49116,8 +49246,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -50326,8 +50456,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

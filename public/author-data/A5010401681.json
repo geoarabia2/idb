@@ -23,7 +23,7 @@
     ],
     "full_name": "Abdulrahman S. Alsharhan",
     "works_count": 173,
-    "cited_by_count": 4544,
+    "cited_by_count": 4546,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 37,
@@ -530,31 +530,31 @@
         "year": 2022,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 260
+        "cited_by_count": 259
       },
       {
         "year": 2023,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 259
+        "cited_by_count": 260
       },
       {
         "year": 2024,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 354
+        "cited_by_count": 352
       },
       {
         "year": 2025,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 356
+        "cited_by_count": 358
       },
       {
         "year": 2026,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 258
+        "cited_by_count": 260
       }
     ],
     "display_name_alternatives": [
@@ -576,7 +576,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5010401681",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5010401681",
-    "updated_date": "2026-12-08T16:29:08",
+    "updated_date": "2026-12-09T09:54:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -756,13 +756,13 @@
         "value_usd": 5120
       },
       "apc_paid": null,
-      "fwci": 4.343,
+      "fwci": 4.3131,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 348,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92542556,
+        "value": 0.92467992,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1062,9 +1062,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -1169,11 +1169,11 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 26
+          "cited_by_count": 27
         },
         {
           "year": 2024,
-          "cited_by_count": 18
+          "cited_by_count": 17
         },
         {
           "year": 2023,
@@ -1224,7 +1224,7 @@
           "cited_by_count": 11
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -2784,9 +2784,9 @@
         "https://openalex.org/I201726411"
       ],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
       "fwci": 3.6427,
@@ -3817,7 +3817,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -3986,9 +3986,9 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
       "fwci": 4.335,
@@ -4759,7 +4759,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -6538,18 +6538,18 @@
         "https://openalex.org/I201726411"
       ],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
-      "fwci": 3.5809,
+      "fwci": 3.5886,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 130,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9038755,
+        "value": 0.90408039,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7232,7 +7232,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2022-05-12T00:00:00"
     },
     {
@@ -7424,7 +7424,7 @@
       "fwci": 2.0052,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 124,
+      "cited_by_count": 125,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0.85037594,
@@ -8245,7 +8245,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2025,
@@ -8304,7 +8304,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -12513,18 +12513,18 @@
       ],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 4.1022,
+      "fwci": 4.0527,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89772492,
+        "value": 0.89710513,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12934,7 +12934,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2026-03-26T00:00:00"
     },
     {
@@ -13496,9 +13496,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 1
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -14039,14 +14039,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "display_name": "Life below water"
         },
         {
+          "score": 0.4399999976158142,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.4399999976158142
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -14592,18 +14592,18 @@
         "https://openalex.org/I201726411"
       ],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
-      "fwci": 3.3631,
+      "fwci": 3.3391,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 86,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90870989,
+        "value": 0.90829063,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -15562,7 +15562,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -15577,7 +15577,11 @@
       "ids": {
         "openalex": "https://openalex.org/W3011694704",
         "doi": "https://doi.org/10.1007/978-3-030-31684-6",
-        "mag": "3011694704"
+        "mag": "3011694704",
+        "isbn": [
+          "9783030316839",
+          "9783030316846"
+        ]
       },
       "language": "en",
       "primary_location": {
@@ -15713,13 +15717,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.4469,
+      "fwci": 6.4511,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 57,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97849462,
+        "value": 0.97852349,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -15980,9 +15984,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.6618000268936157
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -16061,7 +16065,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2020-03-23T00:00:00"
     },
     {
@@ -23553,18 +23557,18 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
-      "fwci": 2.1863,
+      "fwci": 2.1872,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 59,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83000739,
+        "value": 0.83013294,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -24345,7 +24349,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2022-05-12T00:00:00"
     },
     {
@@ -29721,18 +29725,18 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.6103,
+      "fwci": 0.6089,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 57,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.67192812,
+        "value": 0.6715364,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30117,7 +30121,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -34092,9 +34096,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.6618000268936157
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -34999,18 +35003,18 @@
         "https://openalex.org/I201726411"
       ],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
-      "fwci": 1.2234,
+      "fwci": 1.2177,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 43,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.773873,
+        "value": 0.77282688,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -35777,7 +35781,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -36398,9 +36402,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.5351999998092651
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -37421,9 +37425,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.7778000235557556,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.7778000235557556
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -44689,14 +44693,36 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I201726411",
+              "display_name": "United Arab Emirates University",
+              "ror": "https://ror.org/01km6p862",
+              "country_code": "AE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I201726411"
+              ]
+            }
+          ],
+          "countries": [
+            "AE"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Abdulrahman S. Alsharhan",
-          "raw_affiliation_strings": [],
+          "raw_affiliation_strings": [
+            "Desert and Marine Environment Research Centre, U.A.E. University, P.O. Box 17777, Al Ain, United Arab Emirates"
+          ],
           "raw_orcid": null,
-          "affiliations": []
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Desert and Marine Environment Research Centre, U.A.E. University, P.O. Box 17777, Al Ain, United Arab Emirates",
+              "institution_ids": [
+                "https://openalex.org/I201726411"
+              ]
+            }
+          ]
         },
         {
           "author_position": "last",
@@ -44708,19 +44734,41 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I155781252",
+              "display_name": "University of South Carolina",
+              "ror": "https://ror.org/02b6qw903",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I155781252"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "A.E.M. Nairn",
-          "raw_affiliation_strings": [],
+          "raw_affiliation_strings": [
+            "Earth Science and Resources Institute, University of South Carolina, Columbia, South Carolina 29208, USA"
+          ],
           "raw_orcid": null,
-          "affiliations": []
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Earth Science and Resources Institute, University of South Carolina, Columbia, South Carolina 29208, USA",
+              "institution_ids": [
+                "https://openalex.org/I155781252"
+              ]
+            }
+          ]
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
@@ -44733,13 +44781,13 @@
         "currency": "USD",
         "value_usd": 1725
       },
-      "fwci": 1.6576,
+      "fwci": 1.6655,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 35,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81672026,
+        "value": 0.81747935,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -45783,7 +45831,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2021-02-15T00:00:00"
     },
     {
@@ -46016,9 +46064,9 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
       "fwci": 0,
@@ -46314,9 +46362,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -46417,7 +46465,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -46555,13 +46603,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 0.7046,
+      "fwci": 0.705,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 33,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6116144,
+        "value": 0.61179475,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -46979,11 +47027,11 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2022,
-          "cited_by_count": 5
+          "cited_by_count": 4
         },
         {
           "year": 2021,
@@ -47018,7 +47066,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-04T08:57:22.847569",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -47461,9 +47509,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.5351999998092651
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -48089,18 +48137,18 @@
         "https://openalex.org/I201726411"
       ],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
-      "fwci": 0.6169,
+      "fwci": 0.6139,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 30,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68313953,
+        "value": 0.68133204,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -49157,7 +49205,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -49494,9 +49542,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -52729,9 +52777,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.965499997138977
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -61080,14 +61128,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "display_name": "Life below water"
         },
         {
+          "score": 0.4399999976158142,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.4399999976158142
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -62032,18 +62080,18 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.6998,
+      "fwci": 0.7004,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 18,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63154561,
+        "value": 0.63172327,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -62362,9 +62410,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.4399999976158142,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.4399999976158142
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -62448,7 +62496,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -62670,9 +62718,9 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
       "fwci": 0,
@@ -63083,7 +63131,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -64106,9 +64154,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.965499997138977
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -66403,9 +66451,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.7778000235557556,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.7778000235557556
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -66491,7 +66539,11 @@
       "ids": {
         "openalex": "https://openalex.org/W634411109",
         "doi": "https://doi.org/10.1002/9781444392326",
-        "mag": "634411109"
+        "mag": "634411109",
+        "isbn": [
+          "9781444339109",
+          "9781444392326"
+        ]
       },
       "language": "en",
       "primary_location": {
@@ -66943,9 +66995,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.46149998903274536,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.46149998903274536
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -68005,11 +68057,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 1
+          "cited_by_count": 4
         },
         {
           "year": 2023,
@@ -68024,7 +68072,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -68498,9 +68546,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.965499997138977
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -68761,9 +68809,9 @@
         "https://openalex.org/I201726411"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
       "fwci": 0,
@@ -69184,7 +69232,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -69198,7 +69246,10 @@
       "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W626713448",
-        "mag": "626713448"
+        "mag": "626713448",
+        "isbn": [
+          "9789054105978"
+        ]
       },
       "language": "en",
       "primary_location": {
@@ -69276,13 +69327,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.44,
+      "fwci": 1.4467,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80930233,
+        "value": 0.81018519,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -69675,7 +69726,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -70460,19 +70511,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 1
+          "display_name": "Clean water and sanitation"
         },
         {
+          "score": 0.833299994468689,
           "id": "https://metadata.un.org/sdg/12",
-          "display_name": "Responsible consumption and production",
-          "score": 0.833299994468689
+          "display_name": "Responsible consumption and production"
         },
         {
+          "score": 0.5142999887466431,
           "id": "https://metadata.un.org/sdg/11",
-          "display_name": "Sustainable cities and communities",
-          "score": 0.5142999887466431
+          "display_name": "Sustainable cities and communities"
         }
       ],
       "study_designs": [],
@@ -73480,14 +73531,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.9786999821662903
+          "display_name": "Climate action"
         },
         {
+          "score": 0.4390000104904175,
           "id": "https://metadata.un.org/sdg/15",
-          "display_name": "Life on land",
-          "score": 0.4390000104904175
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],
@@ -75157,9 +75208,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -76623,9 +76674,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.53329998254776,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.53329998254776
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -76687,7 +76738,11 @@
       "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4242811202",
-        "doi": "https://doi.org/10.2110/pec.00.69"
+        "doi": "https://doi.org/10.2110/pec.00.69",
+        "isbn": [
+          "9781565760752",
+          "9781565761919"
+        ]
       },
       "language": "en",
       "primary_location": {
@@ -77511,7 +77566,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2022-05-12T00:00:00"
     },
     {
@@ -78925,14 +78980,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9090999960899353,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.9090999960899353
+          "display_name": "Clean water and sanitation"
         },
         {
+          "score": 0.4399999976158142,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.4399999976158142
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -80599,9 +80654,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.6618000268936157
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -82944,9 +82999,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 1
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -86062,14 +86117,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.8571000099182129,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.8571000099182129
+          "display_name": "Clean water and sanitation"
         },
         {
+          "score": 0.6601999998092651,
           "id": "https://metadata.un.org/sdg/16",
-          "display_name": "Peace, justice, and strong institutions",
-          "score": 0.6601999998092651
+          "display_name": "Peace, justice, and strong institutions"
         }
       ],
       "study_designs": [],
@@ -86613,9 +86668,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 1
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -86686,6 +86741,498 @@
         }
       ],
       "updated_date": "2026-12-07T08:38:52.554165",
+      "created_date": "2020-03-23T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W3012270209",
+      "doi": "https://doi.org/10.1007/978-3-030-31684-6_12",
+      "title": "Liwa Quaternary Sand Aquifer",
+      "display_name": "Liwa Quaternary Sand Aquifer",
+      "alternate_titles": [],
+      "publication_year": 2020,
+      "publication_date": "2020-03-18",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W3012270209",
+        "doi": "https://doi.org/10.1007/978-3-030-31684-6_12",
+        "mag": "3012270209"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1007/978-3-030-31684-6_12",
+        "doi": "https://doi.org/10.1007/978-3-030-31684-6_12",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/978-3-030-31684-6_12",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210185371",
+          "display_name": "World water resources",
+          "issn_l": "2509-7393",
+          "issn": [
+            "2509-7393",
+            "2509-7385"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310319972",
+          "host_organization_name": "Springer International Publishing",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319972",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer International Publishing",
+            "Springer Nature"
+          ],
+          "type": "book series"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "World Water Resources",
+        "raw_type": "book-chapter"
+      },
+      "parent_works": [
+        {
+          "id": "https://openalex.org/W3011694704",
+          "display_name": "Water Resources and Integrated Management of the United Arab Emirates",
+          "link_type": "subwork"
+        }
+      ],
+      "lineage": [
+        "https://openalex.org/W3012270209",
+        "https://openalex.org/W3011694704"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "book-chapter",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5010401681",
+            "display_name": "Abdulrahman S. Alsharhan",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdulrahman S. Alsharhan",
+          "raw_affiliation_strings": [
+            "Middle East Geological and Environmental Establishment, Dubai, United Arab Emirates"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Middle East Geological and Environmental Establishment, Dubai, United Arab Emirates",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5032999052",
+            "display_name": "Zeinelabidin E. Rizk",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4388891817",
+              "display_name": "University of Science and Technology of Fujairah",
+              "ror": "https://ror.org/00dgnn742",
+              "country_code": "AE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4388891817",
+                "https://openalex.org/I4405252669"
+              ]
+            }
+          ],
+          "countries": [
+            "AE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zeinelabidin E. Rizk",
+          "raw_affiliation_strings": [
+            "University of Science and Technology of Fujairah, Fujairah, United Arab Emirates"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Science and Technology of Fujairah, Fujairah, United Arab Emirates",
+              "institution_ids": [
+                "https://openalex.org/I4388891817"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0.5787,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 4,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.61016949,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 69,
+        "max": 72
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "395",
+        "last_page": "426"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10398",
+        "display_name": "Groundwater and Isotope Geochemistry",
+        "score": 0.9071999788284302,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1906",
+          "display_name": "Geochemistry and Petrology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10398",
+          "display_name": "Groundwater and Isotope Geochemistry",
+          "score": 0.9071999788284302,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12773",
+          "display_name": "Water Quality and Resources Studies",
+          "score": 0.0674000009894371,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2312",
+            "display_name": "Water Science and Technology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10894",
+          "display_name": "Groundwater flow and contamination studies",
+          "score": 0.01590000092983246,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2305",
+            "display_name": "Environmental Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/groundwater-mound",
+          "display_name": "groundwater mound",
+          "score": 0.6990000009536743
+        },
+        {
+          "id": "https://openalex.org/keywords/hydrogeology",
+          "display_name": "hydrogeology",
+          "score": 0.6129999756813049
+        },
+        {
+          "id": "https://openalex.org/keywords/groundwater-hydrochemistry",
+          "display_name": "hydrogeochemistry",
+          "score": 0.9660000205039978
+        },
+        {
+          "id": "https://openalex.org/keywords/hydraulic-properties",
+          "display_name": "hydraulic properties",
+          "score": 0.4779999852180481
+        },
+        {
+          "id": "https://openalex.org/keywords/groundwater-salinity",
+          "display_name": "groundwater salinity",
+          "score": 0.5379999876022339
+        },
+        {
+          "id": "https://openalex.org/keywords/sodium-adsorption-ratio",
+          "display_name": "sodium adsorption ratio",
+          "score": 0.8870000243186951
+        },
+        {
+          "id": "https://openalex.org/keywords/water-quality",
+          "display_name": "water quality",
+          "score": 0.3799999952316284
+        },
+        {
+          "id": "https://openalex.org/keywords/isotopic-hydrology",
+          "display_name": "isotopic hydrology",
+          "score": 0.4659999907016754
+        },
+        {
+          "id": "https://openalex.org/keywords/pluvial-periods",
+          "display_name": "pluvial periods",
+          "score": 0.671999990940094
+        },
+        {
+          "id": "https://openalex.org/keywords/paleo-aquifers",
+          "display_name": "paleo-aquifers",
+          "score": 0.7639999985694885
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C75622301",
+          "wikidata": "https://www.wikidata.org/wiki/Q208791",
+          "display_name": "Aquifer",
+          "level": 3,
+          "score": 0.9540004730224609
+        },
+        {
+          "id": "https://openalex.org/C160464908",
+          "wikidata": "https://www.wikidata.org/wiki/Q26185",
+          "display_name": "Quaternary",
+          "level": 2,
+          "score": 0.7500860691070557
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.7241294384002686
+        },
+        {
+          "id": "https://openalex.org/C63184880",
+          "wikidata": "https://www.wikidata.org/wiki/Q2783041",
+          "display_name": "Hydraulic conductivity",
+          "level": 3,
+          "score": 0.6350226402282715
+        },
+        {
+          "id": "https://openalex.org/C76177295",
+          "wikidata": "https://www.wikidata.org/wiki/Q161598",
+          "display_name": "Groundwater",
+          "level": 2,
+          "score": 0.6215476393699646
+        },
+        {
+          "id": "https://openalex.org/C33556824",
+          "wikidata": "https://www.wikidata.org/wiki/Q179509",
+          "display_name": "Hydrogeology",
+          "level": 2,
+          "score": 0.48924875259399414
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.38287803530693054
+        },
+        {
+          "id": "https://openalex.org/C76886044",
+          "wikidata": "https://www.wikidata.org/wiki/Q2883300",
+          "display_name": "Hydrology (agriculture)",
+          "level": 2,
+          "score": 0.33415687084198
+        },
+        {
+          "id": "https://openalex.org/C159390177",
+          "wikidata": "https://www.wikidata.org/wiki/Q9161265",
+          "display_name": "Soil science",
+          "level": 1,
+          "score": 0.19018980860710144
+        },
+        {
+          "id": "https://openalex.org/C187320778",
+          "wikidata": "https://www.wikidata.org/wiki/Q1349130",
+          "display_name": "Geotechnical engineering",
+          "level": 1,
+          "score": 0.14203178882598877
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.09015366435050964
+        },
+        {
+          "id": "https://openalex.org/C159750122",
+          "wikidata": "https://www.wikidata.org/wiki/Q96621023",
+          "display_name": "Soil water",
+          "level": 2,
+          "score": 0.05160707235336304
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1007/978-3-030-31684-6_12",
+          "doi": "https://doi.org/10.1007/978-3-030-31684-6_12",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/978-3-030-31684-6_12",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4210185371",
+            "display_name": "World water resources",
+            "issn_l": "2509-7393",
+            "issn": [
+              "2509-7393",
+              "2509-7385"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4310319972",
+            "host_organization_name": "Springer International Publishing",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319972",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Springer International Publishing",
+              "Springer Nature"
+            ],
+            "type": "book series"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "World Water Resources",
+          "raw_type": "book-chapter"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "score": 0.896399974822998,
+          "id": "https://metadata.un.org/sdg/6",
+          "display_name": "Clean water and sanitation"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 12,
+      "referenced_works": [
+        "https://openalex.org/W85092935",
+        "https://openalex.org/W649820064",
+        "https://openalex.org/W1565736867",
+        "https://openalex.org/W1569148305",
+        "https://openalex.org/W1574976299",
+        "https://openalex.org/W1575843133",
+        "https://openalex.org/W1969848610",
+        "https://openalex.org/W1971381271",
+        "https://openalex.org/W2029583187",
+        "https://openalex.org/W2060905767",
+        "https://openalex.org/W2624826671",
+        "https://openalex.org/W2768037660"
+      ],
+      "related_works": [
+        "https://openalex.org/W2226304873",
+        "https://openalex.org/W2886522091",
+        "https://openalex.org/W3012191245",
+        "https://openalex.org/W4205448805",
+        "https://openalex.org/W2172053158",
+        "https://openalex.org/W2016349259",
+        "https://openalex.org/W2765731790",
+        "https://openalex.org/W4280571780",
+        "https://openalex.org/W4387358561",
+        "https://openalex.org/W4210549394"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3012270209",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2020-03-23T00:00:00"
     },
     {
@@ -87299,9 +87846,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.7778000235557556,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.7778000235557556
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -87942,9 +88489,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9878000020980835,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.9878000020980835
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -89135,14 +89682,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.965499997138977
+          "display_name": "Clean water and sanitation"
         },
         {
+          "score": 0.46149998903274536,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.46149998903274536
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -91883,9 +92430,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.46149998903274536,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.46149998903274536
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -92463,9 +93010,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 1
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -93038,14 +93585,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 1
+          "display_name": "Climate action"
         },
         {
+          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.6618000268936157
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -93545,9 +94092,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.965499997138977
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -94001,9 +94548,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.6618000268936157
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -94061,494 +94608,6 @@
         {
           "year": 2022,
           "cited_by_count": 1
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-12-07T08:38:52.554165",
-      "created_date": "2020-03-23T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W3012270209",
-      "doi": "https://doi.org/10.1007/978-3-030-31684-6_12",
-      "title": "Liwa Quaternary Sand Aquifer",
-      "display_name": "Liwa Quaternary Sand Aquifer",
-      "alternate_titles": [],
-      "publication_year": 2020,
-      "publication_date": "2020-03-18",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W3012270209",
-        "doi": "https://doi.org/10.1007/978-3-030-31684-6_12",
-        "mag": "3012270209"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1007/978-3-030-31684-6_12",
-        "doi": "https://doi.org/10.1007/978-3-030-31684-6_12",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1007/978-3-030-31684-6_12",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4210185371",
-          "display_name": "World water resources",
-          "issn_l": "2509-7393",
-          "issn": [
-            "2509-7393",
-            "2509-7385"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/P4310319972",
-          "host_organization_name": "Springer International Publishing",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319972",
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Springer International Publishing",
-            "Springer Nature"
-          ],
-          "type": "book series"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "World Water Resources",
-        "raw_type": "book-chapter"
-      },
-      "parent_works": [
-        {
-          "id": "https://openalex.org/W3011694704",
-          "display_name": "Water Resources and Integrated Management of the United Arab Emirates",
-          "link_type": "subwork"
-        }
-      ],
-      "lineage": [
-        "https://openalex.org/W3012270209",
-        "https://openalex.org/W3011694704"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "book-chapter",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5010401681",
-            "display_name": "Abdulrahman S. Alsharhan",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdulrahman S. Alsharhan",
-          "raw_affiliation_strings": [
-            "Middle East Geological and Environmental Establishment, Dubai, United Arab Emirates"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Middle East Geological and Environmental Establishment, Dubai, United Arab Emirates",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5032999052",
-            "display_name": "Zeinelabidin E. Rizk",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4388891817",
-              "display_name": "University of Science and Technology of Fujairah",
-              "ror": "https://ror.org/00dgnn742",
-              "country_code": "AE",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4388891817",
-                "https://openalex.org/I4405252669"
-              ]
-            }
-          ],
-          "countries": [
-            "AE"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Zeinelabidin E. Rizk",
-          "raw_affiliation_strings": [
-            "University of Science and Technology of Fujairah, Fujairah, United Arab Emirates"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "University of Science and Technology of Fujairah, Fujairah, United Arab Emirates",
-              "institution_ids": [
-                "https://openalex.org/I4388891817"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 0.5771,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 3,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.61060948,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 65,
-        "max": 69
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": "395",
-        "last_page": "426"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10398",
-        "display_name": "Groundwater and Isotope Geochemistry",
-        "score": 0.9071999788284302,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1906",
-          "display_name": "Geochemistry and Petrology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10398",
-          "display_name": "Groundwater and Isotope Geochemistry",
-          "score": 0.9071999788284302,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T12773",
-          "display_name": "Water Quality and Resources Studies",
-          "score": 0.0674000009894371,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2312",
-            "display_name": "Water Science and Technology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10894",
-          "display_name": "Groundwater flow and contamination studies",
-          "score": 0.01590000092983246,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2305",
-            "display_name": "Environmental Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/groundwater-mound",
-          "display_name": "groundwater mound",
-          "score": 0.6990000009536743
-        },
-        {
-          "id": "https://openalex.org/keywords/hydrogeology",
-          "display_name": "hydrogeology",
-          "score": 0.6129999756813049
-        },
-        {
-          "id": "https://openalex.org/keywords/groundwater-hydrochemistry",
-          "display_name": "hydrogeochemistry",
-          "score": 0.9660000205039978
-        },
-        {
-          "id": "https://openalex.org/keywords/hydraulic-properties",
-          "display_name": "hydraulic properties",
-          "score": 0.4779999852180481
-        },
-        {
-          "id": "https://openalex.org/keywords/groundwater-salinity",
-          "display_name": "groundwater salinity",
-          "score": 0.5379999876022339
-        },
-        {
-          "id": "https://openalex.org/keywords/sodium-adsorption-ratio",
-          "display_name": "sodium adsorption ratio",
-          "score": 0.8870000243186951
-        },
-        {
-          "id": "https://openalex.org/keywords/water-quality",
-          "display_name": "water quality",
-          "score": 0.3799999952316284
-        },
-        {
-          "id": "https://openalex.org/keywords/isotopic-hydrology",
-          "display_name": "isotopic hydrology",
-          "score": 0.4659999907016754
-        },
-        {
-          "id": "https://openalex.org/keywords/pluvial-periods",
-          "display_name": "pluvial periods",
-          "score": 0.671999990940094
-        },
-        {
-          "id": "https://openalex.org/keywords/paleo-aquifers",
-          "display_name": "paleo-aquifers",
-          "score": 0.7639999985694885
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C75622301",
-          "wikidata": "https://www.wikidata.org/wiki/Q208791",
-          "display_name": "Aquifer",
-          "level": 3,
-          "score": 0.9540004730224609
-        },
-        {
-          "id": "https://openalex.org/C160464908",
-          "wikidata": "https://www.wikidata.org/wiki/Q26185",
-          "display_name": "Quaternary",
-          "level": 2,
-          "score": 0.7500860691070557
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.7241294384002686
-        },
-        {
-          "id": "https://openalex.org/C63184880",
-          "wikidata": "https://www.wikidata.org/wiki/Q2783041",
-          "display_name": "Hydraulic conductivity",
-          "level": 3,
-          "score": 0.6350226402282715
-        },
-        {
-          "id": "https://openalex.org/C76177295",
-          "wikidata": "https://www.wikidata.org/wiki/Q161598",
-          "display_name": "Groundwater",
-          "level": 2,
-          "score": 0.6215476393699646
-        },
-        {
-          "id": "https://openalex.org/C33556824",
-          "wikidata": "https://www.wikidata.org/wiki/Q179509",
-          "display_name": "Hydrogeology",
-          "level": 2,
-          "score": 0.48924875259399414
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.38287803530693054
-        },
-        {
-          "id": "https://openalex.org/C76886044",
-          "wikidata": "https://www.wikidata.org/wiki/Q2883300",
-          "display_name": "Hydrology (agriculture)",
-          "level": 2,
-          "score": 0.33415687084198
-        },
-        {
-          "id": "https://openalex.org/C159390177",
-          "wikidata": "https://www.wikidata.org/wiki/Q9161265",
-          "display_name": "Soil science",
-          "level": 1,
-          "score": 0.19018980860710144
-        },
-        {
-          "id": "https://openalex.org/C187320778",
-          "wikidata": "https://www.wikidata.org/wiki/Q1349130",
-          "display_name": "Geotechnical engineering",
-          "level": 1,
-          "score": 0.14203178882598877
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.09015366435050964
-        },
-        {
-          "id": "https://openalex.org/C159750122",
-          "wikidata": "https://www.wikidata.org/wiki/Q96621023",
-          "display_name": "Soil water",
-          "level": 2,
-          "score": 0.05160707235336304
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1007/978-3-030-31684-6_12",
-          "doi": "https://doi.org/10.1007/978-3-030-31684-6_12",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1007/978-3-030-31684-6_12",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4210185371",
-            "display_name": "World water resources",
-            "issn_l": "2509-7393",
-            "issn": [
-              "2509-7393",
-              "2509-7385"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/P4310319972",
-            "host_organization_name": "Springer International Publishing",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310319972",
-              "https://openalex.org/P4310319965"
-            ],
-            "host_organization_lineage_names": [
-              "Springer International Publishing",
-              "Springer Nature"
-            ],
-            "type": "book series"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "World Water Resources",
-          "raw_type": "book-chapter"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.896399974822998
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 12,
-      "referenced_works": [
-        "https://openalex.org/W85092935",
-        "https://openalex.org/W649820064",
-        "https://openalex.org/W1565736867",
-        "https://openalex.org/W1569148305",
-        "https://openalex.org/W1574976299",
-        "https://openalex.org/W1575843133",
-        "https://openalex.org/W1969848610",
-        "https://openalex.org/W1971381271",
-        "https://openalex.org/W2029583187",
-        "https://openalex.org/W2060905767",
-        "https://openalex.org/W2624826671",
-        "https://openalex.org/W2768037660"
-      ],
-      "related_works": [
-        "https://openalex.org/W2226304873",
-        "https://openalex.org/W2886522091",
-        "https://openalex.org/W3012191245",
-        "https://openalex.org/W4205448805",
-        "https://openalex.org/W2172053158",
-        "https://openalex.org/W2016349259",
-        "https://openalex.org/W2765731790",
-        "https://openalex.org/W4280571780",
-        "https://openalex.org/W4387358561",
-        "https://openalex.org/W4210549394"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3012270209",
-      "counts_by_year": [
-        {
-          "year": 2025,
-          "cited_by_count": 2
         },
         {
           "year": 2020,
@@ -96378,9 +96437,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.8571000099182129,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.8571000099182129
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -99484,9 +99543,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.8999999761581421,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.8999999761581421
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -100077,19 +100136,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.9208999872207642,
           "id": "https://metadata.un.org/sdg/2",
-          "display_name": "Zero hunger",
-          "score": 0.9208999872207642
+          "display_name": "Zero hunger"
         },
         {
+          "score": 0.8999999761581421,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.8999999761581421
+          "display_name": "Clean water and sanitation"
         },
         {
+          "score": 0.4390000104904175,
           "id": "https://metadata.un.org/sdg/15",
-          "display_name": "Life on land",
-          "score": 0.4390000104904175
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],
@@ -100610,9 +100669,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 1
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -101158,14 +101217,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.965499997138977
+          "display_name": "Clean water and sanitation"
         },
         {
+          "score": 0.4399999976158142,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.4399999976158142
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -101615,9 +101674,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.965499997138977
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -103563,9 +103622,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.8571000099182129,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.8571000099182129
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -104304,18 +104363,18 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
-      "fwci": 0.5752,
+      "fwci": 0.5749,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.58195429,
+        "value": 0.58159243,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -104631,7 +104690,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -106304,9 +106363,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 1
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -106772,14 +106831,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 1,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 1
+          "display_name": "Clean water and sanitation"
         },
         {
+          "score": 0.8999999761581421,
           "id": "https://metadata.un.org/sdg/16",
-          "display_name": "Peace, justice, and strong institutions",
-          "score": 0.8999999761581421
+          "display_name": "Peace, justice, and strong institutions"
         }
       ],
       "study_designs": [],
@@ -107921,9 +107980,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.6618000268936157
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -108918,14 +108977,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.965499997138977
+          "display_name": "Clean water and sanitation"
         },
         {
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.5351999998092651
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -109443,9 +109502,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.6618000268936157
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -109980,9 +110039,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.6618000268936157
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -110510,9 +110569,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.965499997138977
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -111023,9 +111082,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.8571000099182129,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.8571000099182129
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -114700,9 +114759,9 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
       "fwci": 0,
@@ -114913,9 +114972,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.5351999998092651
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -114942,7 +115001,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2072897688",
       "counts_by_year": [],
-      "updated_date": "2026-11-14T11:04:58.165337",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -117560,9 +117619,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.4555000066757202,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.4555000066757202
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -120380,9 +120439,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.965499997138977
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -122904,9 +122963,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.965499997138977,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.965499997138977
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -123445,9 +123504,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation",
-          "score": 0.6618000268936157
+          "display_name": "Clean water and sanitation"
         }
       ],
       "study_designs": [],
@@ -125073,9 +125132,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -128731,9 +128790,9 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3890,
+        "value": 3990,
         "currency": "USD",
-        "value_usd": 3890
+        "value_usd": 3990
       },
       "apc_paid": null,
       "fwci": null,
@@ -128843,7 +128902,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4251331976",
       "counts_by_year": [],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2022-05-12T00:00:00"
     },
     {
@@ -129186,9 +129245,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.5351999998092651
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],

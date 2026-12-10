@@ -22,7 +22,7 @@
     ],
     "full_name": "Abdulkader M. Abed",
     "works_count": 66,
-    "cited_by_count": 1876,
+    "cited_by_count": 1882,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 26,
@@ -271,7 +271,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.000047,
+        "value": 0.0000469,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -542,7 +542,7 @@
         "year": 2013,
         "works_count": 2,
         "oa_works_count": 1,
-        "cited_by_count": 81
+        "cited_by_count": 86
       },
       {
         "year": 2014,
@@ -620,7 +620,7 @@
         "year": 2026,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 78
+        "cited_by_count": 79
       }
     ],
     "display_name_alternatives": [
@@ -639,7 +639,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5102809672",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5102809672",
-    "updated_date": "2026-12-08T16:29:08",
+    "updated_date": "2026-12-09T09:54:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -4341,9 +4341,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.46149998903274536,
-          "display_name": "Climate action"
+          "score": 0.46149998903274536
         }
       ],
       "study_designs": [],
@@ -4663,13 +4663,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.4814,
+      "fwci": 3.4507,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 69,
+      "cited_by_count": 70,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90647603,
+        "value": 0.90572903,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6781,7 +6781,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2025,
@@ -6832,7 +6832,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -7057,7 +7057,7 @@
       "fwci": 0,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 73,
+      "cited_by_count": 74,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0,
@@ -7511,14 +7511,14 @@
         },
         {
           "year": 2013,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2012,
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -7696,18 +7696,18 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3400,
+        "value": 3570,
         "currency": "USD",
-        "value_usd": 3400
+        "value_usd": 3570
       },
       "apc_paid": null,
-      "fwci": 1.1183,
+      "fwci": 1.1136,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 65,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78061413,
+        "value": 0.7802974,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8374,7 +8374,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -12342,13 +12342,13 @@
         "value_usd": 3330
       },
       "apc_paid": null,
-      "fwci": 1.045,
+      "fwci": 1.0447,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 65,
+      "cited_by_count": 66,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74538402,
+        "value": 0.74517134,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12695,14 +12695,14 @@
         },
         {
           "year": 2013,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2012,
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -13237,9 +13237,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -14603,9 +14603,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8999999761581421,
-          "display_name": "Clean water and sanitation"
+          "score": 0.8999999761581421
         }
       ],
       "study_designs": [],
@@ -16263,18 +16263,18 @@
         "https://openalex.org/I114972647"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 1.219,
+      "fwci": 1.207,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 31,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72833411,
+        "value": 0.72587911,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16708,7 +16708,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -17188,9 +17188,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "id": "https://metadata.un.org/sdg/14",
-          "score": 1,
-          "display_name": "Life below water"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -17971,18 +17971,18 @@
         "https://openalex.org/I114972647"
       ],
       "apc_list": {
-        "value": 2990,
+        "value": 3090,
         "currency": "USD",
-        "value_usd": 2990
+        "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 1.5942,
+      "fwci": 1.5876,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 39,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79182042,
+        "value": 0.79081633,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18300,14 +18300,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977,
-          "display_name": "Clean water and sanitation"
+          "score": 0.965499997138977
         },
         {
+          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
-          "score": 0.7811999917030334,
-          "display_name": "Responsible consumption and production"
+          "score": 0.7811999917030334
         }
       ],
       "study_designs": [],
@@ -18416,7 +18416,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -19243,13 +19243,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 0.7046,
+      "fwci": 0.705,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 37,
+      "cited_by_count": 38,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6116144,
+        "value": 0.61179475,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19657,10 +19657,10 @@
         },
         {
           "year": 2013,
-          "cited_by_count": 2
+          "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -26071,13 +26071,13 @@
         "value_usd": 3330
       },
       "apc_paid": null,
-      "fwci": 0.3744,
+      "fwci": 0.3732,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 21,
+      "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59236225,
+        "value": 0.58936614,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -26540,14 +26540,14 @@
         },
         {
           "year": 2013,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2012,
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -26885,18 +26885,18 @@
         "https://openalex.org/I114972647"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.6026,
+      "fwci": 0.6024,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 17,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.58451834,
+        "value": 0.58442947,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -27204,9 +27204,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.965499997138977,
-          "display_name": "Clean water and sanitation"
+          "score": 0.965499997138977
         }
       ],
       "study_designs": [],
@@ -27328,7 +27328,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -29001,18 +29001,18 @@
         "https://openalex.org/I114972647"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.8194,
+      "fwci": 0.8138,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 17,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68540728,
+        "value": 0.68337969,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -29468,7 +29468,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -33200,9 +33200,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "score": 0.6618000268936157
         }
       ],
       "study_designs": [],
@@ -36749,18 +36749,18 @@
         "https://openalex.org/I114972647"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.6541,
+      "fwci": 0.6573,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.5815719,
+        "value": 0.58030778,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -37089,7 +37089,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2018-08-22T00:00:00"
     },
     {
@@ -39870,18 +39870,18 @@
         "https://openalex.org/I114432678"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.752,
+      "fwci": 0.7511,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7034614,
+        "value": 0.70073915,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -40308,7 +40308,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -42031,18 +42031,18 @@
         "https://openalex.org/I114972647"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.5002,
+      "fwci": 0.5012,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.57129703,
+        "value": 0.5714097,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -42445,7 +42445,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -43105,680 +43105,6 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
-      "id": "https://openalex.org/W3039724339",
-      "doi": null,
-      "title": "New data for an Eemian lacustrine phase in southern Jordan",
-      "display_name": "New data for an Eemian lacustrine phase in southern Jordan",
-      "alternate_titles": [],
-      "publication_year": 2002,
-      "publication_date": "2002-01-01",
-      "publication_date_precision": "year",
-      "ids": {
-        "openalex": "https://openalex.org/W3039724339",
-        "mag": "3039724339"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "pmh:oai:HAL:hal-02884811v1",
-        "doi": null,
-        "is_oa": false,
-        "landing_page_url": "https://hal.science/hal-02884811",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306402512",
-          "display_name": "HAL",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/I4405252976",
-          "host_organization_name": "Centre pour la Communication Scientifique Directe",
-          "host_organization_lineage": [
-            "https://openalex.org/I4405252976"
-          ],
-          "host_organization_lineage_names": [],
-          "type": "repository"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": "Episodes Journal of International Geoscience, 2002, 25, pp.279-280",
-        "raw_type": "info:eu-repo/semantics/article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W3039724339"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5088968533",
-            "display_name": "Nicole Petit-Maire",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210091225",
-              "display_name": "Histoire Naturelle des Humanités Préhistoriques",
-              "ror": "https://ror.org/00c3ta789",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I151295451",
-                "https://openalex.org/I4210091225",
-                "https://openalex.org/I4210107625",
-                "https://openalex.org/I4210123595"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4387154704",
-              "display_name": "Maison méditerranéenne des sciences de l'Homme",
-              "ror": "https://ror.org/01ejp3f31",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I21491767",
-                "https://openalex.org/I4387154704"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Petit-Maire, Nicole",
-          "raw_affiliation_strings": [
-            "ESEP - Economies, sociétés et environnements préhistoriques (MMSH 5 Rue du château de l'Horloge BP 647 13094 AIX EN PROVENCE CEDEX 2 - France)"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "ESEP - Economies, sociétés et environnements préhistoriques (MMSH 5 Rue du château de l'Horloge BP 647 13094 AIX EN PROVENCE CEDEX 2 - France)",
-              "institution_ids": [
-                "https://openalex.org/I4210091225",
-                "https://openalex.org/I4387154704"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5091421822",
-            "display_name": "Paul Sanlaville",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Sanlaville, Paul",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5102809672",
-            "display_name": "Abdulkader M. Abed",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-7843-4218",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-7843-4218"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abed, ِabdulkader",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5111725569",
-            "display_name": "Suha Yasin",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Yasin, Suha",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5019704726",
-            "display_name": "Robert Bourrouilh",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Bourrouilh, Robert",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5113666102",
-            "display_name": "Pierre Carbonel",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Carbonel, Pierre",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5061761849",
-            "display_name": "Michel Fontugne",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6056-4850",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6056-4850"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I2738703131",
-              "display_name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
-              "ror": "https://ror.org/00jjx8s55",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I2738703131"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I2801360556",
-              "display_name": "CEA Paris-Saclay - Etablissement de Saclay",
-              "ror": "https://ror.org/01fv25t22",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I2738703131",
-                "https://openalex.org/I277688954",
-                "https://openalex.org/I2801360556",
-                "https://openalex.org/I4210128565"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210124937",
-              "display_name": "Laboratoire des Sciences du Climat et de l'Environnement",
-              "ror": "https://ror.org/03dsd0g48",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I195731000",
-                "https://openalex.org/I2738703131",
-                "https://openalex.org/I277688954",
-                "https://openalex.org/I4210113668",
-                "https://openalex.org/I4210124937",
-                "https://openalex.org/I4210148025"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210128565",
-              "display_name": "CEA Paris-Saclay",
-              "ror": "https://ror.org/03n15ch10",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I2738703131",
-                "https://openalex.org/I277688954",
-                "https://openalex.org/I4210128565"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Fontugne, Michel",
-          "raw_affiliation_strings": [
-            "GEOTRAC - Géochrononologie Traceurs Archéométrie (LSCE. CEA Paris-Saclay. Orme des merisiers.  91190 Saint-Aubin. - France)",
-            "LSCE - Laboratoire des Sciences du Climat et de l'Environnement [Gif-sur-Yvette] (Bât. 12,\r\navenue de la Terrasse, \r\nF-91198 GIF-SUR-YVETTE CEDEX\r\n - France)"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "GEOTRAC - Géochrononologie Traceurs Archéométrie (LSCE. CEA Paris-Saclay. Orme des merisiers.  91190 Saint-Aubin. - France)",
-              "institution_ids": [
-                "https://openalex.org/I2738703131",
-                "https://openalex.org/I2801360556",
-                "https://openalex.org/I4210124937",
-                "https://openalex.org/I4210128565"
-              ]
-            },
-            {
-              "raw_affiliation_string": "LSCE - Laboratoire des Sciences du Climat et de l'Environnement [Gif-sur-Yvette] (Bât. 12,\r\navenue de la Terrasse, \r\nF-91198 GIF-SUR-YVETTE CEDEX\r\n - France)",
-              "institution_ids": [
-                "https://openalex.org/I4210124937"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5108205016",
-            "display_name": "Jean‐Louis Reyss",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I2738703131",
-              "display_name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
-              "ror": "https://ror.org/00jjx8s55",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I2738703131"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I2801360556",
-              "display_name": "CEA Paris-Saclay - Etablissement de Saclay",
-              "ror": "https://ror.org/01fv25t22",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I2738703131",
-                "https://openalex.org/I277688954",
-                "https://openalex.org/I2801360556",
-                "https://openalex.org/I4210128565"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210124937",
-              "display_name": "Laboratoire des Sciences du Climat et de l'Environnement",
-              "ror": "https://ror.org/03dsd0g48",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I195731000",
-                "https://openalex.org/I2738703131",
-                "https://openalex.org/I277688954",
-                "https://openalex.org/I4210113668",
-                "https://openalex.org/I4210124937",
-                "https://openalex.org/I4210148025"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210128565",
-              "display_name": "CEA Paris-Saclay",
-              "ror": "https://ror.org/03n15ch10",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I2738703131",
-                "https://openalex.org/I277688954",
-                "https://openalex.org/I4210128565"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Reyss, J.L.",
-          "raw_affiliation_strings": [
-            "LSCE - Laboratoire des Sciences du Climat et de l'Environnement [Gif-sur-Yvette] (Bât. 12,\r\navenue de la Terrasse, \r\nF-91198 GIF-SUR-YVETTE CEDEX\r\n - France)",
-            "OCEANIS - Océan et Interfaces (LSCE. CEA Paris-Saclay. Orme des merisiers.  91190 Saint-Aubin. - France)"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "LSCE - Laboratoire des Sciences du Climat et de l'Environnement [Gif-sur-Yvette] (Bât. 12,\r\navenue de la Terrasse, \r\nF-91198 GIF-SUR-YVETTE CEDEX\r\n - France)",
-              "institution_ids": [
-                "https://openalex.org/I4210124937"
-              ]
-            },
-            {
-              "raw_affiliation_string": "OCEANIS - Océan et Interfaces (LSCE. CEA Paris-Saclay. Orme des merisiers.  91190 Saint-Aubin. - France)",
-              "institution_ids": [
-                "https://openalex.org/I2738703131",
-                "https://openalex.org/I2801360556",
-                "https://openalex.org/I4210124937",
-                "https://openalex.org/I4210128565"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 6,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 0.1865,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 7,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.43483673,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 74,
-        "max": 75
-      },
-      "biblio": {
-        "volume": "25",
-        "issue": null,
-        "first_page": "279",
-        "last_page": "280."
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10017",
-        "display_name": "Geology and Paleoclimatology Research",
-        "score": 0.9496999979019165,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1902",
-          "display_name": "Atmospheric Science"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10017",
-          "display_name": "Geology and Paleoclimatology Research",
-          "score": 0.9496999979019165,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1902",
-            "display_name": "Atmospheric Science"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T14047",
-          "display_name": "Marine and environmental studies",
-          "score": 0.035999998450279236,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1910",
-            "display_name": "Oceanography"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.0035000001080334187,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/last-interglacial",
-          "display_name": "Last Interglacial",
-          "score": 0.9570000171661377
-        },
-        {
-          "id": "https://openalex.org/keywords/late-pleistocene",
-          "display_name": "Late Pleistocene",
-          "score": 0.6740000247955322
-        },
-        {
-          "id": "https://openalex.org/keywords/southern-jordan",
-          "display_name": "southern Jordan",
-          "score": 0.593999981880188
-        },
-        {
-          "id": "https://openalex.org/keywords/paleolimnology",
-          "display_name": "paleolimnology",
-          "score": 0.640999972820282
-        },
-        {
-          "id": "https://openalex.org/keywords/paleoclimate",
-          "display_name": "paleoclimate",
-          "score": 0.527999997138977
-        },
-        {
-          "id": "https://openalex.org/keywords/holocene",
-          "display_name": "Holocene",
-          "score": 0.3959999978542328
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C62611706",
-          "wikidata": "https://www.wikidata.org/wiki/Q1295340",
-          "display_name": "Eemian",
-          "level": 4,
-          "score": 0.8593913316726685
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.6006381511688232
-        },
-        {
-          "id": "https://openalex.org/C44280652",
-          "wikidata": "https://www.wikidata.org/wiki/Q104837",
-          "display_name": "Phase (matter)",
-          "level": 2,
-          "score": 0.5749905705451965
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.22993266582489014
-        },
-        {
-          "id": "https://openalex.org/C121332964",
-          "wikidata": "https://www.wikidata.org/wiki/Q413",
-          "display_name": "Physics",
-          "level": 0,
-          "score": 0.0895351767539978
-        },
-        {
-          "id": "https://openalex.org/C160464908",
-          "wikidata": "https://www.wikidata.org/wiki/Q26185",
-          "display_name": "Quaternary",
-          "level": 2,
-          "score": 0.07908505201339722
-        },
-        {
-          "id": "https://openalex.org/C186240526",
-          "wikidata": "https://www.wikidata.org/wiki/Q487294",
-          "display_name": "Interglacial",
-          "level": 3,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C62520636",
-          "wikidata": "https://www.wikidata.org/wiki/Q944",
-          "display_name": "Quantum mechanics",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "pmh:oai:HAL:hal-02884811v1",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://hal.science/hal-02884811",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306402512",
-            "display_name": "HAL",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I4405252976",
-            "host_organization_name": "Centre pour la Communication Scientifique Directe",
-            "host_organization_lineage": [
-              "https://openalex.org/I4405252976"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "Episodes Journal of International Geoscience, 2002, 25, pp.279-280",
-          "raw_type": "info:eu-repo/semantics/article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W2071387726",
-        "https://openalex.org/W2312253658",
-        "https://openalex.org/W4294292345",
-        "https://openalex.org/W7065515362",
-        "https://openalex.org/W78424053",
-        "https://openalex.org/W4389561518",
-        "https://openalex.org/W2758552311",
-        "https://openalex.org/W3016156728",
-        "https://openalex.org/W2974796042",
-        "https://openalex.org/W3213973408"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3039724339",
-      "counts_by_year": [
-        {
-          "year": 2017,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2012,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-12-08T11:01:30.141942",
-      "created_date": "2020-07-10T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W2187754093",
       "doi": null,
       "title": "Lithostratigraphy and Microfacies Analysis of the Ajlun Group (Cenomanian to Turonian) in Wadi Sirhan Basin, SE Jordan",
@@ -43893,19 +43219,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0,
+      "fwci": 0.353,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0,
+        "value": 0.59363619,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 73,
-        "max": 75
+        "min": 75,
+        "max": 76
       },
       "biblio": {
         "volume": null,
@@ -44668,10 +43994,673 @@
         {
           "year": 2020,
           "cited_by_count": 2
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W3039724339",
+      "doi": null,
+      "title": "New data for an Eemian lacustrine phase in southern Jordan",
+      "display_name": "New data for an Eemian lacustrine phase in southern Jordan",
+      "alternate_titles": [],
+      "publication_year": 2002,
+      "publication_date": "2002-01-01",
+      "publication_date_precision": "year",
+      "ids": {
+        "openalex": "https://openalex.org/W3039724339",
+        "mag": "3039724339"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "pmh:oai:HAL:hal-02884811v1",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "https://hal.science/hal-02884811",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306402512",
+          "display_name": "HAL",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4405252976",
+          "host_organization_name": "Centre pour la Communication Scientifique Directe",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405252976"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "Episodes Journal of International Geoscience, 2002, 25, pp.279-280",
+        "raw_type": "info:eu-repo/semantics/article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W3039724339"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5088968533",
+            "display_name": "Nicole Petit-Maire",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4387154704",
+              "display_name": "Maison méditerranéenne des sciences de l'Homme",
+              "ror": "https://ror.org/01ejp3f31",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I21491767",
+                "https://openalex.org/I4387154704"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Petit-Maire, Nicole",
+          "raw_affiliation_strings": [
+            "ESEP - Economies, sociétés et environnements préhistoriques (MMSH 5 Rue du château de l'Horloge BP 647 13094 AIX EN PROVENCE CEDEX 2 - France)"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "ESEP - Economies, sociétés et environnements préhistoriques (MMSH 5 Rue du château de l'Horloge BP 647 13094 AIX EN PROVENCE CEDEX 2 - France)",
+              "institution_ids": [
+                "https://openalex.org/I4387154704"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5091421822",
+            "display_name": "Paul Sanlaville",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sanlaville, Paul",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5102809672",
+            "display_name": "Abdulkader M. Abed",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7843-4218",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7843-4218"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abed, ِabdulkader",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5111725569",
+            "display_name": "Suha Yasin",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yasin, Suha",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5019704726",
+            "display_name": "Robert Bourrouilh",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bourrouilh, Robert",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5113666102",
+            "display_name": "Pierre Carbonel",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Carbonel, Pierre",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5061761849",
+            "display_name": "Michel Fontugne",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6056-4850",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6056-4850"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2738703131",
+              "display_name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+              "ror": "https://ror.org/00jjx8s55",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I2738703131"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2801360556",
+              "display_name": "CEA Paris-Saclay - Etablissement de Saclay",
+              "ror": "https://ror.org/01fv25t22",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I277688954",
+                "https://openalex.org/I2801360556",
+                "https://openalex.org/I4210128565"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210124937",
+              "display_name": "Laboratoire des Sciences du Climat et de l'Environnement",
+              "ror": "https://ror.org/03dsd0g48",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I195731000",
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I277688954",
+                "https://openalex.org/I4210113668",
+                "https://openalex.org/I4210124937",
+                "https://openalex.org/I4210148025"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210128565",
+              "display_name": "CEA Paris-Saclay",
+              "ror": "https://ror.org/03n15ch10",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I277688954",
+                "https://openalex.org/I4210128565"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Fontugne, Michel",
+          "raw_affiliation_strings": [
+            "GEOTRAC - Géochrononologie Traceurs Archéométrie (LSCE. CEA Paris-Saclay. Orme des merisiers.  91190 Saint-Aubin. - France)",
+            "LSCE - Laboratoire des Sciences du Climat et de l'Environnement [Gif-sur-Yvette] (Bât. 12,\r\navenue de la Terrasse, \r\nF-91198 GIF-SUR-YVETTE CEDEX\r\n - France)"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "GEOTRAC - Géochrononologie Traceurs Archéométrie (LSCE. CEA Paris-Saclay. Orme des merisiers.  91190 Saint-Aubin. - France)",
+              "institution_ids": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I2801360556",
+                "https://openalex.org/I4210124937",
+                "https://openalex.org/I4210128565"
+              ]
+            },
+            {
+              "raw_affiliation_string": "LSCE - Laboratoire des Sciences du Climat et de l'Environnement [Gif-sur-Yvette] (Bât. 12,\r\navenue de la Terrasse, \r\nF-91198 GIF-SUR-YVETTE CEDEX\r\n - France)",
+              "institution_ids": [
+                "https://openalex.org/I4210124937"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5108205016",
+            "display_name": "Jean‐Louis Reyss",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2738703131",
+              "display_name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+              "ror": "https://ror.org/00jjx8s55",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I2738703131"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2801360556",
+              "display_name": "CEA Paris-Saclay - Etablissement de Saclay",
+              "ror": "https://ror.org/01fv25t22",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I277688954",
+                "https://openalex.org/I2801360556",
+                "https://openalex.org/I4210128565"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210124937",
+              "display_name": "Laboratoire des Sciences du Climat et de l'Environnement",
+              "ror": "https://ror.org/03dsd0g48",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I195731000",
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I277688954",
+                "https://openalex.org/I4210113668",
+                "https://openalex.org/I4210124937",
+                "https://openalex.org/I4210148025"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210128565",
+              "display_name": "CEA Paris-Saclay",
+              "ror": "https://ror.org/03n15ch10",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I277688954",
+                "https://openalex.org/I4210128565"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Reyss, J.L.",
+          "raw_affiliation_strings": [
+            "LSCE - Laboratoire des Sciences du Climat et de l'Environnement [Gif-sur-Yvette] (Bât. 12,\r\navenue de la Terrasse, \r\nF-91198 GIF-SUR-YVETTE CEDEX\r\n - France)",
+            "OCEANIS - Océan et Interfaces (LSCE. CEA Paris-Saclay. Orme des merisiers.  91190 Saint-Aubin. - France)"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "LSCE - Laboratoire des Sciences du Climat et de l'Environnement [Gif-sur-Yvette] (Bât. 12,\r\navenue de la Terrasse, \r\nF-91198 GIF-SUR-YVETTE CEDEX\r\n - France)",
+              "institution_ids": [
+                "https://openalex.org/I4210124937"
+              ]
+            },
+            {
+              "raw_affiliation_string": "OCEANIS - Océan et Interfaces (LSCE. CEA Paris-Saclay. Orme des merisiers.  91190 Saint-Aubin. - France)",
+              "institution_ids": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I2801360556",
+                "https://openalex.org/I4210124937",
+                "https://openalex.org/I4210128565"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 5,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0.1865,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 7,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.43472847,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 74,
+        "max": 75
+      },
+      "biblio": {
+        "volume": "25",
+        "issue": null,
+        "first_page": "279",
+        "last_page": "280."
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10017",
+        "display_name": "Geology and Paleoclimatology Research",
+        "score": 0.9496999979019165,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1902",
+          "display_name": "Atmospheric Science"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10017",
+          "display_name": "Geology and Paleoclimatology Research",
+          "score": 0.9496999979019165,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1902",
+            "display_name": "Atmospheric Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T14047",
+          "display_name": "Marine and environmental studies",
+          "score": 0.035999998450279236,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1910",
+            "display_name": "Oceanography"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.0035000001080334187,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/last-interglacial",
+          "display_name": "Last Interglacial",
+          "score": 0.9570000171661377
+        },
+        {
+          "id": "https://openalex.org/keywords/late-pleistocene",
+          "display_name": "Late Pleistocene",
+          "score": 0.6740000247955322
+        },
+        {
+          "id": "https://openalex.org/keywords/southern-jordan",
+          "display_name": "southern Jordan",
+          "score": 0.593999981880188
+        },
+        {
+          "id": "https://openalex.org/keywords/paleolimnology",
+          "display_name": "paleolimnology",
+          "score": 0.640999972820282
+        },
+        {
+          "id": "https://openalex.org/keywords/paleoclimate",
+          "display_name": "paleoclimate",
+          "score": 0.527999997138977
+        },
+        {
+          "id": "https://openalex.org/keywords/holocene",
+          "display_name": "Holocene",
+          "score": 0.3959999978542328
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C62611706",
+          "wikidata": "https://www.wikidata.org/wiki/Q1295340",
+          "display_name": "Eemian",
+          "level": 4,
+          "score": 0.8593913316726685
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.6006381511688232
+        },
+        {
+          "id": "https://openalex.org/C44280652",
+          "wikidata": "https://www.wikidata.org/wiki/Q104837",
+          "display_name": "Phase (matter)",
+          "level": 2,
+          "score": 0.5749905705451965
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.22993266582489014
+        },
+        {
+          "id": "https://openalex.org/C121332964",
+          "wikidata": "https://www.wikidata.org/wiki/Q413",
+          "display_name": "Physics",
+          "level": 0,
+          "score": 0.0895351767539978
+        },
+        {
+          "id": "https://openalex.org/C160464908",
+          "wikidata": "https://www.wikidata.org/wiki/Q26185",
+          "display_name": "Quaternary",
+          "level": 2,
+          "score": 0.07908505201339722
+        },
+        {
+          "id": "https://openalex.org/C186240526",
+          "wikidata": "https://www.wikidata.org/wiki/Q487294",
+          "display_name": "Interglacial",
+          "level": 3,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C62520636",
+          "wikidata": "https://www.wikidata.org/wiki/Q944",
+          "display_name": "Quantum mechanics",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "pmh:oai:HAL:hal-02884811v1",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://hal.science/hal-02884811",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306402512",
+            "display_name": "HAL",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I4405252976",
+            "host_organization_name": "Centre pour la Communication Scientifique Directe",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405252976"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "Episodes Journal of International Geoscience, 2002, 25, pp.279-280",
+          "raw_type": "info:eu-repo/semantics/article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W2071387726",
+        "https://openalex.org/W2312253658",
+        "https://openalex.org/W4294292345",
+        "https://openalex.org/W7065515362",
+        "https://openalex.org/W78424053",
+        "https://openalex.org/W4389561518",
+        "https://openalex.org/W2758552311",
+        "https://openalex.org/W3016156728",
+        "https://openalex.org/W2974796042",
+        "https://openalex.org/W3213973408"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3039724339",
+      "counts_by_year": [
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-09T08:50:49.936800",
+      "created_date": "2020-07-10T00:00:00"
     },
     {
       "id": "https://openalex.org/W2300271227",
@@ -46524,9 +46513,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
-          "score": 1,
-          "display_name": "Clean water and sanitation"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -48689,7 +48678,10 @@
       "publication_date_precision": null,
       "ids": {
         "openalex": "https://openalex.org/W582958366",
-        "mag": "582958366"
+        "mag": "582958366",
+        "isbn": [
+          "9789067641753"
+        ]
       },
       "language": "en",
       "primary_location": {
@@ -48816,7 +48808,7 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 57,
+        "min": 58,
         "max": 62
       },
       "biblio": {
@@ -49801,7 +49793,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-04T08:57:22.847569",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -51477,9 +51469,9 @@
         "https://openalex.org/I114972647"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
       "fwci": 0,
@@ -51825,7 +51817,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2511294880",
       "counts_by_year": [],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-09-16T00:00:00"
     },
     {

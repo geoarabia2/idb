@@ -22,7 +22,7 @@
     ],
     "full_name": "Johnson, Peter Roland Andrew",
     "works_count": 64,
-    "cited_by_count": 6174,
+    "cited_by_count": 6178,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 31,
@@ -231,7 +231,7 @@
       {
         "id": "https://openalex.org/T13205",
         "display_name": "Geological and Geophysical Studies Worldwide",
-        "value": 0.0000712,
+        "value": 0.0000711,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -282,7 +282,7 @@
       {
         "id": "https://openalex.org/T12157",
         "display_name": "Geochemistry and Geologic Mapping",
-        "value": 0.0000464,
+        "value": 0.0000463,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -471,7 +471,7 @@
         "year": 2013,
         "works_count": 5,
         "oa_works_count": 2,
-        "cited_by_count": 212
+        "cited_by_count": 213
       },
       {
         "year": 2014,
@@ -543,13 +543,13 @@
         "year": 2025,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 581
+        "cited_by_count": 582
       },
       {
         "year": 2026,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 556
+        "cited_by_count": 558
       }
     ],
     "display_name_alternatives": [
@@ -568,7 +568,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5103098706",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5103098706",
-    "updated_date": "2026-12-08T16:29:08",
+    "updated_date": "2026-12-09T09:54:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1004,10 +1004,10 @@
         "value_usd": 3370
       },
       "apc_paid": null,
-      "fwci": 20.8884,
+      "fwci": 20.8888,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 883,
+      "cited_by_count": 884,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0.99890949,
@@ -1772,7 +1772,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 98
+          "cited_by_count": 99
         },
         {
           "year": 2025,
@@ -1831,7 +1831,7 @@
           "cited_by_count": 16
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4359,10 +4359,10 @@
         "value_usd": 5120
       },
       "apc_paid": null,
-      "fwci": 41.4393,
+      "fwci": 41.9732,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 780,
+      "cited_by_count": 781,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 1,
@@ -5026,14 +5026,14 @@
         },
         {
           "year": 2013,
-          "cited_by_count": 38
+          "cited_by_count": 39
         },
         {
           "year": 2012,
           "cited_by_count": 16
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -10815,13 +10815,13 @@
         "currency": "CHF",
         "value_usd": 2172
       },
-      "fwci": 3.4773,
+      "fwci": 3.4585,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 121,
+      "cited_by_count": 122,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91588072,
+        "value": 0.9150904,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -11816,7 +11816,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 14
+          "cited_by_count": 15
         },
         {
           "year": 2025,
@@ -11871,7 +11871,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -15365,13 +15365,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 10.3657,
+      "fwci": 10.3578,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 96,
+      "cited_by_count": 97,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98781417,
+        "value": 0.98780488,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -15831,7 +15831,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 20
+          "cited_by_count": 21
         },
         {
           "year": 2024,
@@ -15862,7 +15862,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2018-12-11T00:00:00"
     },
     {
@@ -16147,18 +16147,18 @@
         "https://openalex.org/I146416000"
       ],
       "apc_list": {
-        "value": 4070,
+        "value": 4190,
         "currency": "USD",
-        "value_usd": 4070
+        "value_usd": 4190
       },
       "apc_paid": null,
-      "fwci": 3.707,
+      "fwci": 3.7041,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 87,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91909732,
+        "value": 0.91908288,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -17184,7 +17184,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-11-30T00:00:00"
     },
     {
@@ -17873,13 +17873,13 @@
         "currency": "USD",
         "value_usd": 5120
       },
-      "fwci": 5.508,
+      "fwci": 5.4386,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94249964,
+        "value": 0.94104585,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -18153,7 +18153,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "https://hal.science/hal-05727872v1",
-          "pdf_url": null,
+          "pdf_url": "https://brgm.hal.science/hal-05727872v1/file/1-s2.0-S001282522600262X-main.pdf",
           "source": {
             "id": "https://openalex.org/S4306402512",
             "display_name": "HAL",
@@ -18922,7 +18922,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2026-08-12T00:00:00"
     },
     {
@@ -19815,18 +19815,18 @@
         "https://openalex.org/I162577319"
       ],
       "apc_list": {
-        "value": 3890,
+        "value": 3990,
         "currency": "USD",
-        "value_usd": 3890
+        "value_usd": 3990
       },
       "apc_paid": null,
-      "fwci": 3.3723,
+      "fwci": 3.3447,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 99,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90382827,
+        "value": 0.90248462,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -20259,7 +20259,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -26710,18 +26710,18 @@
         "https://openalex.org/I5681781"
       ],
       "apc_list": {
-        "value": 3720,
+        "value": 3910,
         "currency": "USD",
-        "value_usd": 3720
+        "value_usd": 3910
       },
       "apc_paid": null,
-      "fwci": 1.0244,
+      "fwci": 1.0199,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 49,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69538729,
+        "value": 0.69339348,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -27599,7 +27599,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -32070,18 +32070,18 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3490,
+        "value": 3690,
         "currency": "USD",
-        "value_usd": 3490
+        "value_usd": 3690
       },
       "apc_paid": null,
-      "fwci": 1.1324,
+      "fwci": 1.1306,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 39,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73876562,
+        "value": 0.73831776,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32869,7 +32869,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -35313,18 +35313,18 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 2020,
+        "value": 2320,
         "currency": "USD",
-        "value_usd": 2020
+        "value_usd": 2320
       },
       "apc_paid": null,
-      "fwci": 3.4708,
+      "fwci": 3.5047,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87207207,
+        "value": 0.87278107,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -35821,7 +35821,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {

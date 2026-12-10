@@ -2554,22 +2554,22 @@
       ],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 1630,
+        "value": 2060,
         "currency": "USD",
-        "value_usd": 1630
+        "value_usd": 2060
       },
       "apc_paid": {
-        "value": 1630,
+        "value": 2060,
         "currency": "USD",
-        "value_usd": 1630
+        "value_usd": 2060
       },
-      "fwci": 1.2611,
+      "fwci": 1.261,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 43,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78325877,
+        "value": 0.78329105,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3408,7 +3408,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5690,19 +5690,19 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 1,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12"
+          "id": "https://metadata.un.org/sdg/12",
+          "score": 1
         },
         {
-          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6"
+          "id": "https://metadata.un.org/sdg/6",
+          "score": 0.6618000268936157
         },
         {
-          "score": 0.4943999946117401,
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "id": "https://metadata.un.org/sdg/9",
+          "score": 0.4943999946117401
         }
       ],
       "study_designs": [],
@@ -8487,18 +8487,18 @@
         "https://openalex.org/I179097149"
       ],
       "apc_list": {
-        "value": 3890,
+        "value": 3990,
         "currency": "USD",
-        "value_usd": 3890
+        "value_usd": 3990
       },
       "apc_paid": null,
-      "fwci": 0.2761,
+      "fwci": 0.2747,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.43835818,
+        "value": 0.43278372,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8891,7 +8891,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2017-04-07T00:00:00"
     },
     {
@@ -10925,9 +10925,9 @@
         "https://openalex.org/I179097149"
       ],
       "apc_list": {
-        "value": 3890,
+        "value": 3990,
         "currency": "USD",
-        "value_usd": 3890
+        "value_usd": 3990
       },
       "apc_paid": null,
       "fwci": 0,
@@ -11294,7 +11294,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-16T12:05:36.265796",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2017-12-22T00:00:00"
     },
     {
@@ -18767,9 +18767,9 @@
         "https://openalex.org/I179097149"
       ],
       "apc_list": {
-        "value": 3290,
+        "value": 3390,
         "currency": "USD",
-        "value_usd": 3290
+        "value_usd": 3390
       },
       "apc_paid": null,
       "fwci": 0,
@@ -19189,9 +19189,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.7811999917030334,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12"
+          "id": "https://metadata.un.org/sdg/12",
+          "score": 0.7811999917030334
         }
       ],
       "study_designs": [],
@@ -19242,7 +19242,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7125433129",
       "counts_by_year": [],
-      "updated_date": "2026-11-20T13:11:24.684918",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2026-01-23T00:00:00"
     },
     {

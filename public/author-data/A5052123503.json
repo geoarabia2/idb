@@ -1178,8 +1178,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -2342,8 +2342,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -3689,8 +3689,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4210484148.pdf",
@@ -4522,13 +4522,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1894,
+      "fwci": 1.1768,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72747208,
+        "value": 0.72399723,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4800,8 +4800,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -6086,8 +6086,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -7233,8 +7233,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -8222,8 +8222,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 32,
@@ -9410,8 +9410,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -9688,874 +9688,6 @@
       ],
       "updated_date": "2026-11-23T12:01:36.302904",
       "created_date": "2023-05-26T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W4412775537",
-      "doi": "https://doi.org/10.3997/2214-4609.2025641005",
-      "title": "The Reconstruction of Robust Shallow Velocity Profile using a Disposable Fibre",
-      "display_name": "The Reconstruction of Robust Shallow Velocity Profile using a Disposable Fibre",
-      "alternate_titles": [],
-      "publication_year": 2025,
-      "publication_date": "2025-01-01",
-      "publication_date_precision": "year",
-      "ids": {
-        "openalex": "https://openalex.org/W4412775537",
-        "doi": "https://doi.org/10.3997/2214-4609.2025641005"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.3997/2214-4609.2025641005",
-        "doi": "https://doi.org/10.3997/2214-4609.2025641005",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.3997/2214-4609.2025641005",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S7407106264",
-          "display_name": "EAGE Borehole Geophysics Workshop",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
-          "type": "conference"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Eighth EAGE Borehole Geophysics Workshop",
-        "raw_type": "proceedings-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4412775537"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "conference-paper",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5085456170",
-            "display_name": "Ahmed Al-Dawood",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-9531-4093",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-9531-4093"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "A. AlDawood",
-          "raw_affiliation_strings": [
-            "Aramco"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5052123503",
-            "display_name": "Ezzedeen Alfataierge",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-4543-530X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-4543-530X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "E. Alfataierge",
-          "raw_affiliation_strings": [
-            "Aramco"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5020766559",
-            "display_name": "Ali Shaiban",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "A. Shaiban",
-          "raw_affiliation_strings": [
-            "Aramco"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I4210143841"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 3.5221,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 1,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.82774002,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 69,
-        "max": 79
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": "1",
-        "last_page": "3"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10271",
-        "display_name": "Seismic Imaging and Inversion Techniques",
-        "score": 0.7827000021934509,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1908",
-          "display_name": "Geophysics"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10271",
-          "display_name": "Seismic Imaging and Inversion Techniques",
-          "score": 0.7827000021934509,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11757",
-          "display_name": "Seismic Waves and Analysis",
-          "score": 0.21080000698566437,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10205",
-          "display_name": "Advanced Fiber Optic Sensors",
-          "score": 0.0006000000284984708,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2208",
-            "display_name": "Electrical and Electronic Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/22",
-            "display_name": "Engineering"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/near-surface-velocity-model",
-          "display_name": "near-surface velocity model",
-          "score": 0.859000027179718
-        },
-        {
-          "id": "https://openalex.org/keywords/distributed-acoustic-sensing",
-          "display_name": "distributed acoustic sensing",
-          "score": 0.8560000061988831
-        },
-        {
-          "id": "https://openalex.org/keywords/vertical-seismic-profiling",
-          "display_name": "vertical seismic profiling",
-          "score": 0.7720000147819519
-        },
-        {
-          "id": "https://openalex.org/keywords/water-wells",
-          "display_name": "water wells",
-          "score": 0.8199999928474426
-        },
-        {
-          "id": "https://openalex.org/keywords/rate-of-penetration",
-          "display_name": "rate of penetration",
-          "score": 0.6499999761581421
-        },
-        {
-          "id": "https://openalex.org/keywords/seismic-refraction",
-          "display_name": "seismic refraction",
-          "score": 0.6990000009536743
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C41008148",
-          "wikidata": "https://www.wikidata.org/wiki/Q21198",
-          "display_name": "Computer science",
-          "level": 0,
-          "score": 0.4015546441078186
-        },
-        {
-          "id": "https://openalex.org/C192562407",
-          "wikidata": "https://www.wikidata.org/wiki/Q228736",
-          "display_name": "Materials science",
-          "level": 0,
-          "score": 0.390083909034729
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.3612252473831177
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.3997/2214-4609.2025641005",
-          "doi": "https://doi.org/10.3997/2214-4609.2025641005",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.3997/2214-4609.2025641005",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S7407106264",
-            "display_name": "EAGE Borehole Geophysics Workshop",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
-            "type": "conference"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Eighth EAGE Borehole Geophysics Workshop",
-          "raw_type": "proceedings-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 8,
-      "referenced_works": [
-        "https://openalex.org/W1500184085",
-        "https://openalex.org/W1900713400",
-        "https://openalex.org/W2146625715",
-        "https://openalex.org/W2971261180",
-        "https://openalex.org/W2993286645",
-        "https://openalex.org/W4310733814",
-        "https://openalex.org/W4317201232",
-        "https://openalex.org/W4387268437"
-      ],
-      "related_works": [
-        "https://openalex.org/W7147633932",
-        "https://openalex.org/W2922024297",
-        "https://openalex.org/W7204531081",
-        "https://openalex.org/W3038977861",
-        "https://openalex.org/W4401645241",
-        "https://openalex.org/W4405431644",
-        "https://openalex.org/W4382816380",
-        "https://openalex.org/W1787142869",
-        "https://openalex.org/W7160268409"
-      ],
-      "abstract_inverted_index": {
-        "22": [
-          129
-        ],
-        "471": [
-          88
-        ],
-        "479": [
-          78
-        ],
-        "Summary": [
-          0
-        ],
-        "Determining": [
-          1
-        ],
-        "accurate": [
-          2
-        ],
-        "near-surface": [
-          3,
-          28,
-          60,
-          149
-        ],
-        "velocity": [
-          4,
-          29,
-          61
-        ],
-        "models": [
-          5
-        ],
-        "in": [
-          6,
-          38,
-          50,
-          80
-        ],
-        "exploratory": [
-          7,
-          52
-        ],
-        "areas": [
-          8
-        ],
-        "is": [
-          9
-        ],
-        "quite": [
-          10
-        ],
-        "challenging.": [
-          11
-        ],
-        "It": [
-          12
-        ],
-        "often": [
-          13
-        ],
-        "requires": [
-          14
-        ],
-        "on-demand": [
-          15
-        ],
-        "high-resolution": [
-          16
-        ],
-        "seismic": [
-          17,
-          19,
-          85
-        ],
-        "refraction": [
-          18
-        ],
-        "experiment": [
-          20
-        ],
-        "and/or": [
-          21
-        ],
-        "drilling": [
-          22
-        ],
-        "and": [
-          23,
-          44,
-          58,
-          162
-        ],
-        "logging": [
-          24
-        ],
-        "numerous": [
-          25
-        ],
-        "upholes,": [
-          26
-        ],
-        "for": [
-          27
-        ],
-        "model": [
-          30,
-          153
-        ],
-        "building.": [
-          31
-        ],
-        "We": [
-          32,
-          114,
-          138
-        ],
-        "capitalised": [
-          33
-        ],
-        "on": [
-          34
-        ],
-        "the": [
-          35,
-          70,
-          84,
-          93,
-          97,
-          135
-        ],
-        "recent": [
-          36
-        ],
-        "advancements": [
-          37
-        ],
-        "Distributed": [
-          39
-        ],
-        "Acoustic": [
-          40
-        ],
-        "Sensing": [
-          41
-        ],
-        "(DAS)": [
-          42
-        ],
-        "technology": [
-          43
-        ],
-        "used": [
-          45,
-          139
-        ],
-        "a": [
-          46,
-          56,
-          74,
-          100,
-          116,
-          140,
-          146
-        ],
-        "pre-drilled": [
-          47
-        ],
-        "water-supply": [
-          48,
-          71,
-          136
-        ],
-        "well": [
-          49,
-          72
-        ],
-        "an": [
-          51
-        ],
-        "area": [
-          53
-        ],
-        "to": [
-          54,
-          73,
-          82,
-          110,
-          170
-        ],
-        "reconstruct": [
-          55
-        ],
-        "robust": [
-          57,
-          147
-        ],
-        "cost-effective": [
-          59
-        ],
-        "model.": [
-          62,
-          150
-        ],
-        "A": [
-          63
-        ],
-        "disposable": [
-          64
-        ],
-        "fibre-optic": [
-          65
-        ],
-        "cable": [
-          66
-        ],
-        "was": [
-          67,
-          154
-        ],
-        "unspooled": [
-          68
-        ],
-        "inside": [
-          69
-        ],
-        "depth": [
-          75
-        ],
-        "of": [
-          76,
-          99,
-          119
-        ],
-        "approximately": [
-          77,
-          158
-        ],
-        "meter": [
-          79
-        ],
-        "order": [
-          81
-        ],
-        "record": [
-          83
-        ],
-        "wavefield": [
-          86
-        ],
-        "along": [
-          87,
-          92
-        ],
-        "densely": [
-          89
-        ],
-        "spaced": [
-          90
-        ],
-        "points": [
-          91
-        ],
-        "fibre.": [
-          94
-        ],
-        "This": [
-          95
-        ],
-        "enabled": [
-          96
-        ],
-        "acquisition": [
-          98
-        ],
-        "DAS": [
-          101
-        ],
-        "Vertical-Seismic-Profiling": [
-          102
-        ],
-        "(VSP)": [
-          103
-        ],
-        "survey": [
-          104
-        ],
-        "that": [
-          105,
-          168
-        ],
-        "delivers": [
-          106
-        ],
-        "superior": [
-          107
-        ],
-        "sampling": [
-          108
-        ],
-        "compared": [
-          109
-        ],
-        "conventional": [
-          111
-        ],
-        "uphole": [
-          112
-        ],
-        "surveys.": [
-          113
-        ],
-        "extracted": [
-          115
-        ],
-        "large": [
-          117
-        ],
-        "ensemble": [
-          118
-        ],
-        "first-break": [
-          120
-        ],
-        "traveltimes": [
-          121
-        ],
-        "from": [
-          122,
-          156
-        ],
-        "all": [
-          123,
-          126
-        ],
-        "gathers": [
-          124
-        ],
-        "using": [
-          125
-        ],
-        "sweeps": [
-          127
-        ],
-        "across": [
-          128
-        ],
-        "shot": [
-          130
-        ],
-        "point": [
-          131
-        ],
-        "positions": [
-          132
-        ],
-        "centred": [
-          133
-        ],
-        "around": [
-          134
-        ],
-        "well.": [
-          137
-        ],
-        "least-squares": [
-          141
-        ],
-        "tomographic": [
-          142
-        ],
-        "inversion,": [
-          143
-        ],
-        "which": [
-          144
-        ],
-        "yields": [
-          145
-        ],
-        "shallow": [
-          148
-        ],
-        "The": [
-          151
-        ],
-        "final": [
-          152
-        ],
-        "constructed": [
-          155
-        ],
-        "inverting": [
-          157
-        ],
-        "25,700": [
-          159
-        ],
-        "traveltime": [
-          160
-        ],
-        "picks,": [
-          161
-        ],
-        "it": [
-          163
-        ],
-        "revealed": [
-          164
-        ],
-        "key": [
-          165
-        ],
-        "lithological": [
-          166
-        ],
-        "horizons": [
-          167
-        ],
-        "correspond": [
-          169
-        ],
-        "abrupt": [
-          171
-        ],
-        "rate-of-penetration": [
-          172
-        ],
-        "(ROP)": [
-          173
-        ],
-        "sudden": [
-          174
-        ],
-        "changes": [
-          175
-        ],
-        "while": [
-          176
-        ],
-        "drilling.": [
-          177
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4412775537",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-30T10:53:49.223530",
-      "created_date": "2025-10-10T00:00:00"
     },
     {
       "id": "https://openalex.org/W4291755119",
@@ -10980,8 +10112,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 13,
@@ -12074,17 +11206,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/9",
           "score": 0.8970999717712402,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -12486,6 +11618,874 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2025-04-03T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4412775537",
+      "doi": "https://doi.org/10.3997/2214-4609.2025641005",
+      "title": "The Reconstruction of Robust Shallow Velocity Profile using a Disposable Fibre",
+      "display_name": "The Reconstruction of Robust Shallow Velocity Profile using a Disposable Fibre",
+      "alternate_titles": [],
+      "publication_year": 2025,
+      "publication_date": "2025-01-01",
+      "publication_date_precision": "year",
+      "ids": {
+        "openalex": "https://openalex.org/W4412775537",
+        "doi": "https://doi.org/10.3997/2214-4609.2025641005"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.3997/2214-4609.2025641005",
+        "doi": "https://doi.org/10.3997/2214-4609.2025641005",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.3997/2214-4609.2025641005",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S7407106264",
+          "display_name": "EAGE Borehole Geophysics Workshop",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Eighth EAGE Borehole Geophysics Workshop",
+        "raw_type": "proceedings-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4412775537"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-paper",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5085456170",
+            "display_name": "Ahmed Al-Dawood",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9531-4093",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9531-4093"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "A. AlDawood",
+          "raw_affiliation_strings": [
+            "Aramco"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Aramco",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5052123503",
+            "display_name": "Ezzedeen Alfataierge",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4543-530X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4543-530X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "E. Alfataierge",
+          "raw_affiliation_strings": [
+            "Aramco"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Aramco",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5020766559",
+            "display_name": "Ali Shaiban",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "A. Shaiban",
+          "raw_affiliation_strings": [
+            "Aramco"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Aramco",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I4210143841"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 3.4794,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.82599492,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 69,
+        "max": 78
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "1",
+        "last_page": "3"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10271",
+        "display_name": "Seismic Imaging and Inversion Techniques",
+        "score": 0.7827000021934509,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1908",
+          "display_name": "Geophysics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10271",
+          "display_name": "Seismic Imaging and Inversion Techniques",
+          "score": 0.7827000021934509,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11757",
+          "display_name": "Seismic Waves and Analysis",
+          "score": 0.21080000698566437,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10205",
+          "display_name": "Advanced Fiber Optic Sensors",
+          "score": 0.0006000000284984708,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2208",
+            "display_name": "Electrical and Electronic Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/near-surface-velocity-model",
+          "display_name": "near-surface velocity model",
+          "score": 0.859000027179718
+        },
+        {
+          "id": "https://openalex.org/keywords/distributed-acoustic-sensing",
+          "display_name": "distributed acoustic sensing",
+          "score": 0.8560000061988831
+        },
+        {
+          "id": "https://openalex.org/keywords/vertical-seismic-profiling",
+          "display_name": "vertical seismic profiling",
+          "score": 0.7720000147819519
+        },
+        {
+          "id": "https://openalex.org/keywords/water-wells",
+          "display_name": "water wells",
+          "score": 0.8199999928474426
+        },
+        {
+          "id": "https://openalex.org/keywords/rate-of-penetration",
+          "display_name": "rate of penetration",
+          "score": 0.6499999761581421
+        },
+        {
+          "id": "https://openalex.org/keywords/seismic-refraction",
+          "display_name": "seismic refraction",
+          "score": 0.6990000009536743
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.4015546441078186
+        },
+        {
+          "id": "https://openalex.org/C192562407",
+          "wikidata": "https://www.wikidata.org/wiki/Q228736",
+          "display_name": "Materials science",
+          "level": 0,
+          "score": 0.390083909034729
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.3612252473831177
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.3997/2214-4609.2025641005",
+          "doi": "https://doi.org/10.3997/2214-4609.2025641005",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.3997/2214-4609.2025641005",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S7407106264",
+            "display_name": "EAGE Borehole Geophysics Workshop",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Eighth EAGE Borehole Geophysics Workshop",
+          "raw_type": "proceedings-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 8,
+      "referenced_works": [
+        "https://openalex.org/W1500184085",
+        "https://openalex.org/W1900713400",
+        "https://openalex.org/W2146625715",
+        "https://openalex.org/W2971261180",
+        "https://openalex.org/W2993286645",
+        "https://openalex.org/W4310733814",
+        "https://openalex.org/W4317201232",
+        "https://openalex.org/W4387268437"
+      ],
+      "related_works": [
+        "https://openalex.org/W7147633932",
+        "https://openalex.org/W2922024297",
+        "https://openalex.org/W7204531081",
+        "https://openalex.org/W3038977861",
+        "https://openalex.org/W4401645241",
+        "https://openalex.org/W4405431644",
+        "https://openalex.org/W4382816380",
+        "https://openalex.org/W1787142869",
+        "https://openalex.org/W7160268409"
+      ],
+      "abstract_inverted_index": {
+        "22": [
+          129
+        ],
+        "471": [
+          88
+        ],
+        "479": [
+          78
+        ],
+        "Summary": [
+          0
+        ],
+        "Determining": [
+          1
+        ],
+        "accurate": [
+          2
+        ],
+        "near-surface": [
+          3,
+          28,
+          60,
+          149
+        ],
+        "velocity": [
+          4,
+          29,
+          61
+        ],
+        "models": [
+          5
+        ],
+        "in": [
+          6,
+          38,
+          50,
+          80
+        ],
+        "exploratory": [
+          7,
+          52
+        ],
+        "areas": [
+          8
+        ],
+        "is": [
+          9
+        ],
+        "quite": [
+          10
+        ],
+        "challenging.": [
+          11
+        ],
+        "It": [
+          12
+        ],
+        "often": [
+          13
+        ],
+        "requires": [
+          14
+        ],
+        "on-demand": [
+          15
+        ],
+        "high-resolution": [
+          16
+        ],
+        "seismic": [
+          17,
+          19,
+          85
+        ],
+        "refraction": [
+          18
+        ],
+        "experiment": [
+          20
+        ],
+        "and/or": [
+          21
+        ],
+        "drilling": [
+          22
+        ],
+        "and": [
+          23,
+          44,
+          58,
+          162
+        ],
+        "logging": [
+          24
+        ],
+        "numerous": [
+          25
+        ],
+        "upholes,": [
+          26
+        ],
+        "for": [
+          27
+        ],
+        "model": [
+          30,
+          153
+        ],
+        "building.": [
+          31
+        ],
+        "We": [
+          32,
+          114,
+          138
+        ],
+        "capitalised": [
+          33
+        ],
+        "on": [
+          34
+        ],
+        "the": [
+          35,
+          70,
+          84,
+          93,
+          97,
+          135
+        ],
+        "recent": [
+          36
+        ],
+        "advancements": [
+          37
+        ],
+        "Distributed": [
+          39
+        ],
+        "Acoustic": [
+          40
+        ],
+        "Sensing": [
+          41
+        ],
+        "(DAS)": [
+          42
+        ],
+        "technology": [
+          43
+        ],
+        "used": [
+          45,
+          139
+        ],
+        "a": [
+          46,
+          56,
+          74,
+          100,
+          116,
+          140,
+          146
+        ],
+        "pre-drilled": [
+          47
+        ],
+        "water-supply": [
+          48,
+          71,
+          136
+        ],
+        "well": [
+          49,
+          72
+        ],
+        "an": [
+          51
+        ],
+        "area": [
+          53
+        ],
+        "to": [
+          54,
+          73,
+          82,
+          110,
+          170
+        ],
+        "reconstruct": [
+          55
+        ],
+        "robust": [
+          57,
+          147
+        ],
+        "cost-effective": [
+          59
+        ],
+        "model.": [
+          62,
+          150
+        ],
+        "A": [
+          63
+        ],
+        "disposable": [
+          64
+        ],
+        "fibre-optic": [
+          65
+        ],
+        "cable": [
+          66
+        ],
+        "was": [
+          67,
+          154
+        ],
+        "unspooled": [
+          68
+        ],
+        "inside": [
+          69
+        ],
+        "depth": [
+          75
+        ],
+        "of": [
+          76,
+          99,
+          119
+        ],
+        "approximately": [
+          77,
+          158
+        ],
+        "meter": [
+          79
+        ],
+        "order": [
+          81
+        ],
+        "record": [
+          83
+        ],
+        "wavefield": [
+          86
+        ],
+        "along": [
+          87,
+          92
+        ],
+        "densely": [
+          89
+        ],
+        "spaced": [
+          90
+        ],
+        "points": [
+          91
+        ],
+        "fibre.": [
+          94
+        ],
+        "This": [
+          95
+        ],
+        "enabled": [
+          96
+        ],
+        "acquisition": [
+          98
+        ],
+        "DAS": [
+          101
+        ],
+        "Vertical-Seismic-Profiling": [
+          102
+        ],
+        "(VSP)": [
+          103
+        ],
+        "survey": [
+          104
+        ],
+        "that": [
+          105,
+          168
+        ],
+        "delivers": [
+          106
+        ],
+        "superior": [
+          107
+        ],
+        "sampling": [
+          108
+        ],
+        "compared": [
+          109
+        ],
+        "conventional": [
+          111
+        ],
+        "uphole": [
+          112
+        ],
+        "surveys.": [
+          113
+        ],
+        "extracted": [
+          115
+        ],
+        "large": [
+          117
+        ],
+        "ensemble": [
+          118
+        ],
+        "first-break": [
+          120
+        ],
+        "traveltimes": [
+          121
+        ],
+        "from": [
+          122,
+          156
+        ],
+        "all": [
+          123,
+          126
+        ],
+        "gathers": [
+          124
+        ],
+        "using": [
+          125
+        ],
+        "sweeps": [
+          127
+        ],
+        "across": [
+          128
+        ],
+        "shot": [
+          130
+        ],
+        "point": [
+          131
+        ],
+        "positions": [
+          132
+        ],
+        "centred": [
+          133
+        ],
+        "around": [
+          134
+        ],
+        "well.": [
+          137
+        ],
+        "least-squares": [
+          141
+        ],
+        "tomographic": [
+          142
+        ],
+        "inversion,": [
+          143
+        ],
+        "which": [
+          144
+        ],
+        "yields": [
+          145
+        ],
+        "shallow": [
+          148
+        ],
+        "The": [
+          151
+        ],
+        "final": [
+          152
+        ],
+        "constructed": [
+          155
+        ],
+        "inverting": [
+          157
+        ],
+        "25,700": [
+          159
+        ],
+        "traveltime": [
+          160
+        ],
+        "picks,": [
+          161
+        ],
+        "it": [
+          163
+        ],
+        "revealed": [
+          164
+        ],
+        "key": [
+          165
+        ],
+        "lithological": [
+          166
+        ],
+        "horizons": [
+          167
+        ],
+        "correspond": [
+          169
+        ],
+        "abrupt": [
+          171
+        ],
+        "rate-of-penetration": [
+          172
+        ],
+        "(ROP)": [
+          173
+        ],
+        "sudden": [
+          174
+        ],
+        "changes": [
+          175
+        ],
+        "while": [
+          176
+        ],
+        "drilling.": [
+          177
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4412775537",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-30T10:53:49.223530",
+      "created_date": "2025-10-10T00:00:00"
     },
     {
       "id": "https://openalex.org/W4413944571",
@@ -13036,8 +13036,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 31,
@@ -13679,7 +13679,9 @@
             },
             {
               "raw_affiliation_string": "Aramco Services Company",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I62856769"
+              ]
             }
           ]
         },
@@ -13728,7 +13730,9 @@
             },
             {
               "raw_affiliation_string": "Aramco Services Company",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I62856769"
+              ]
             }
           ]
         },
@@ -13842,13 +13846,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.8066,
+      "fwci": 4.8067,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95177254,
+        "value": 0.95174649,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -14098,8 +14102,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 18,
@@ -14481,7 +14485,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2021-09-13T00:00:00"
     },
     {
@@ -14989,8 +14993,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -16311,17 +16315,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/9",
           "score": 0.7207000255584717,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -17126,8 +17130,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 2,
@@ -18129,17 +18133,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/15",
           "score": 0.4390000104904175,
-          "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -19035,8 +19039,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -20010,8 +20014,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -20734,8 +20738,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -21617,17 +21621,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/9",
           "score": 0.7207000255584717,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -22550,17 +22554,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/9",
           "score": 0.4943999946117401,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -23624,8 +23628,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -24610,8 +24614,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -25823,8 +25827,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -26174,8 +26178,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -26774,8 +26778,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 12,
@@ -27516,8 +27520,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -28086,8 +28090,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -29063,8 +29067,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -30474,8 +30478,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -31625,8 +31629,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 44,
@@ -32728,8 +32732,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -33780,17 +33784,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/15",
           "score": 0.75,
-          "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -34395,8 +34399,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -35127,8 +35131,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 1,
@@ -35851,22 +35855,22 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/9",
           "score": 0.5378999710083008,
-          "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "display_name": "Industry, innovation and infrastructure"
         },
         {
+          "id": "https://metadata.un.org/sdg/15",
           "score": 0.4390000104904175,
-          "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 6,

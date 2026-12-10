@@ -26,7 +26,7 @@
     ],
     "full_name": "Salah A. Al‐Khirbash",
     "works_count": 65,
-    "cited_by_count": 1135,
+    "cited_by_count": 1137,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 18,
@@ -40,6 +40,21 @@
       ]
     },
     "affiliations": [
+      {
+        "institution": {
+          "id": "https://openalex.org/I114395901",
+          "ror": "https://ror.org/043mer456",
+          "display_name": "University of Nebraska–Lincoln",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I114395901"
+          ]
+        },
+        "years": [
+          1987
+        ]
+      },
       {
         "institution": {
           "id": "https://openalex.org/I170535673",
@@ -87,6 +102,21 @@
           2009,
           2007,
           2005
+        ]
+      },
+      {
+        "institution": {
+          "id": "https://openalex.org/I6750721",
+          "ror": "https://ror.org/0078xmk34",
+          "display_name": "University of Montana",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I6750721"
+          ]
+        },
+        "years": [
+          1982
         ]
       }
     ],
@@ -193,7 +223,7 @@
       {
         "id": "https://openalex.org/T11740",
         "display_name": "Geochemistry and Elemental Analysis",
-        "value": 0.0000901,
+        "value": 0.00009,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -457,7 +487,7 @@
         "year": 2023,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 72
+        "cited_by_count": 73
       },
       {
         "year": 2024,
@@ -475,7 +505,7 @@
         "year": 2026,
         "works_count": 4,
         "oa_works_count": 3,
-        "cited_by_count": 76
+        "cited_by_count": 77
       }
     ],
     "display_name_alternatives": [
@@ -498,7 +528,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5081695998",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5081695998",
-    "updated_date": "2026-12-08T16:29:08",
+    "updated_date": "2026-12-09T09:54:34",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -6346,13 +6376,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0527,
+      "fwci": 2.0322,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78786654,
+        "value": 0.78665795,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11501,13 +11531,13 @@
         "value_usd": 2600
       },
       "apc_paid": null,
-      "fwci": 2.1088,
+      "fwci": 2.2317,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 38,
+      "cited_by_count": 39,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85215636,
+        "value": 0.86212344,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11971,7 +12001,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2022,
@@ -11986,7 +12016,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2020-03-06T00:00:00"
     },
     {
@@ -13948,18 +13978,18 @@
         "https://openalex.org/I47818738"
       ],
       "apc_list": {
-        "value": 3890,
+        "value": 3990,
         "currency": "USD",
-        "value_usd": 3890
+        "value_usd": 3990
       },
       "apc_paid": null,
-      "fwci": 1.0675,
+      "fwci": 1.0622,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 40,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74012638,
+        "value": 0.73919931,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14308,13 +14338,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Responsible consumption and production",
           "id": "https://metadata.un.org/sdg/12",
+          "display_name": "Responsible consumption and production",
           "score": 0.7811999917030334
         },
         {
-          "display_name": "Life on land",
           "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land",
           "score": 0.4390000104904175
         }
       ],
@@ -14442,7 +14472,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -16876,18 +16906,18 @@
         "https://openalex.org/I47818738"
       ],
       "apc_list": {
-        "value": 3990,
+        "value": 4190,
         "currency": "USD",
-        "value_usd": 3990
+        "value_usd": 4190
       },
       "apc_paid": null,
-      "fwci": 1.4579,
+      "fwci": 1.4474,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 36,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78093306,
+        "value": 0.77920451,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -17441,7 +17471,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -17988,8 +18018,8 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 1
         }
       ],
@@ -18536,9 +18566,9 @@
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3720,
+        "value": 3910,
         "currency": "USD",
-        "value_usd": 3720
+        "value_usd": 3910
       },
       "apc_paid": null,
       "fwci": 1.9849,
@@ -19238,7 +19268,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -19516,18 +19546,18 @@
         "https://openalex.org/I47818738"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 1.0242,
+      "fwci": 1.0172,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 24,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71778163,
+        "value": 0.71599444,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19949,7 +19979,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -20958,18 +20988,18 @@
         "https://openalex.org/I47818738"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.2594,
+      "fwci": 0.2573,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.54053007,
+        "value": 0.53750292,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21351,7 +21381,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -21668,18 +21698,18 @@
         "https://openalex.org/I47818738"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.6136,
+      "fwci": 0.6103,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64174757,
+        "value": 0.64012517,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -22085,7 +22115,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -30505,18 +30535,18 @@
         "https://openalex.org/I47818738"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.1511,
+      "fwci": 0.1506,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.37176516,
+        "value": 0.36691114,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30860,7 +30890,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2018-11-29T00:00:00"
     },
     {
@@ -31115,7 +31145,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Khadija Semhi",
@@ -31137,7 +31169,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 3,
+      "countries_distinct_count": 4,
       "institutions_distinct_count": 4,
       "corresponding_author_ids": [
         "https://openalex.org/A5054422299",
@@ -31152,13 +31184,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3454,
+      "fwci": 0.3446,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.40040547,
+        "value": 0.40655271,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32302,347 +32334,8 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2024-10-19T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W3114582657",
-      "doi": null,
-      "title": "Origin of Late Cretaceous ironstones Deposits, Northern Oman Mountains, Oman: REE geochemistry approach",
-      "display_name": "Origin of Late Cretaceous ironstones Deposits, Northern Oman Mountains, Oman: REE geochemistry approach",
-      "alternate_titles": [],
-      "publication_year": 2018,
-      "publication_date": "2018-04-01",
-      "publication_date_precision": null,
-      "ids": {
-        "openalex": "https://openalex.org/W3114582657",
-        "mag": "3114582657"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "mag:3114582657",
-        "doi": null,
-        "is_oa": false,
-        "landing_page_url": "https://ui.adsabs.harvard.edu/abs/2018EGUGA..20.2095A/abstract",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306508951",
-          "display_name": "EGU General Assembly Conference Abstracts",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/P4310313756",
-          "host_organization_name": "Copernicus Publications",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310313756"
-          ],
-          "host_organization_lineage_names": [
-            "Copernicus Publications"
-          ],
-          "type": "conference"
-        },
-        "license": null,
-        "license_id": null,
-        "version": null,
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": "EGU General Assembly Conference Abstracts",
-        "raw_type": null
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W3114582657"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "conference-paper",
-      "is_traditional": true,
-      "indexed_in": [],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5081695998",
-            "display_name": "Salah Al‐Khirbash",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-8467-4528",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-8467-4528"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Salah Al‐Khirbash",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5054422299",
-            "display_name": "Khadija Semhi",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Khadija Semhi",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 2.737,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 3,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.8329367,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 66,
-        "max": 70
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": "2095",
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T11740",
-        "display_name": "Geochemistry and Elemental Analysis",
-        "score": 0.9384999871253967,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1906",
-          "display_name": "Geochemistry and Petrology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T11740",
-          "display_name": "Geochemistry and Elemental Analysis",
-          "score": 0.9384999871253967,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.04749999940395355,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10001",
-          "display_name": "Geological and Geochemical Analysis",
-          "score": 0.009800000116229057,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/rare-earth-elements",
-          "display_name": "rare earth elements",
-          "score": 0.8299999833106995
-        },
-        {
-          "id": "https://openalex.org/keywords/ree-geochemistry",
-          "display_name": "rare earth element geochemistry",
-          "score": 0.8799999952316284
-        },
-        {
-          "id": "https://openalex.org/keywords/ore-genesis",
-          "display_name": "ore genesis",
-          "score": 0.6940000057220459
-        },
-        {
-          "id": "https://openalex.org/keywords/oman-mountains",
-          "display_name": "Oman Mountains",
-          "score": 0.6650000214576721
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8547431230545044
-        },
-        {
-          "id": "https://openalex.org/C12294951",
-          "wikidata": "https://www.wikidata.org/wiki/Q44626",
-          "display_name": "Cretaceous",
-          "level": 2,
-          "score": 0.8054534196853638
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.6674366593360901
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.41356295347213745
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "mag:3114582657",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://ui.adsabs.harvard.edu/abs/2018EGUGA..20.2095A/abstract",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306508951",
-            "display_name": "EGU General Assembly Conference Abstracts",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/P4310313756",
-            "host_organization_name": "Copernicus Publications",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310313756"
-            ],
-            "host_organization_lineage_names": [
-              "Copernicus Publications"
-            ],
-            "type": "conference"
-          },
-          "license": null,
-          "license_id": null,
-          "version": null,
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "EGU General Assembly Conference Abstracts",
-          "raw_type": null
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W4403538850",
-        "https://openalex.org/W2800680228",
-        "https://openalex.org/W1999756059",
-        "https://openalex.org/W3008356886",
-        "https://openalex.org/W4403437155",
-        "https://openalex.org/W1537425267",
-        "https://openalex.org/W37131178",
-        "https://openalex.org/W2010996396",
-        "https://openalex.org/W3137208363",
-        "https://openalex.org/W83272211"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3114582657",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-21T10:27:49.728292",
-      "created_date": "2021-01-05T00:00:00"
     },
     {
       "id": "https://openalex.org/W2946528701",
@@ -33028,16 +32721,16 @@
       "fwci": 0.1302,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.30968613,
+        "value": 0.30973272,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 61,
-        "max": 67
+        "min": 67,
+        "max": 70
       },
       "biblio": {
         "volume": "24",
@@ -34125,6 +33818,10 @@
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2946528701",
       "counts_by_year": [
         {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
           "year": 2023,
           "cited_by_count": 1
         },
@@ -34133,8 +33830,347 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2019-05-29T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W3114582657",
+      "doi": null,
+      "title": "Origin of Late Cretaceous ironstones Deposits, Northern Oman Mountains, Oman: REE geochemistry approach",
+      "display_name": "Origin of Late Cretaceous ironstones Deposits, Northern Oman Mountains, Oman: REE geochemistry approach",
+      "alternate_titles": [],
+      "publication_year": 2018,
+      "publication_date": "2018-04-01",
+      "publication_date_precision": null,
+      "ids": {
+        "openalex": "https://openalex.org/W3114582657",
+        "mag": "3114582657"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "mag:3114582657",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "https://ui.adsabs.harvard.edu/abs/2018EGUGA..20.2095A/abstract",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306508951",
+          "display_name": "EGU General Assembly Conference Abstracts",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310313756",
+          "host_organization_name": "Copernicus Publications",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310313756"
+          ],
+          "host_organization_lineage_names": [
+            "Copernicus Publications"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "EGU General Assembly Conference Abstracts",
+        "raw_type": null
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W3114582657"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-paper",
+      "is_traditional": true,
+      "indexed_in": [],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5081695998",
+            "display_name": "Salah Al‐Khirbash",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8467-4528",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8467-4528"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Salah Al‐Khirbash",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5054422299",
+            "display_name": "Khadija Semhi",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Khadija Semhi",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 2.737,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 3,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.8329367,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 66,
+        "max": 70
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "2095",
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T11740",
+        "display_name": "Geochemistry and Elemental Analysis",
+        "score": 0.9384999871253967,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1906",
+          "display_name": "Geochemistry and Petrology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T11740",
+          "display_name": "Geochemistry and Elemental Analysis",
+          "score": 0.9384999871253967,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.04749999940395355,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10001",
+          "display_name": "Geological and Geochemical Analysis",
+          "score": 0.009800000116229057,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/rare-earth-elements",
+          "display_name": "rare earth elements",
+          "score": 0.8299999833106995
+        },
+        {
+          "id": "https://openalex.org/keywords/ree-geochemistry",
+          "display_name": "rare earth element geochemistry",
+          "score": 0.8799999952316284
+        },
+        {
+          "id": "https://openalex.org/keywords/ore-genesis",
+          "display_name": "ore genesis",
+          "score": 0.6940000057220459
+        },
+        {
+          "id": "https://openalex.org/keywords/oman-mountains",
+          "display_name": "Oman Mountains",
+          "score": 0.6650000214576721
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8547431230545044
+        },
+        {
+          "id": "https://openalex.org/C12294951",
+          "wikidata": "https://www.wikidata.org/wiki/Q44626",
+          "display_name": "Cretaceous",
+          "level": 2,
+          "score": 0.8054534196853638
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.6674366593360901
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.41356295347213745
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "mag:3114582657",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://ui.adsabs.harvard.edu/abs/2018EGUGA..20.2095A/abstract",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306508951",
+            "display_name": "EGU General Assembly Conference Abstracts",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4310313756",
+            "host_organization_name": "Copernicus Publications",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310313756"
+            ],
+            "host_organization_lineage_names": [
+              "Copernicus Publications"
+            ],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "EGU General Assembly Conference Abstracts",
+          "raw_type": null
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W4403538850",
+        "https://openalex.org/W2800680228",
+        "https://openalex.org/W1999756059",
+        "https://openalex.org/W3008356886",
+        "https://openalex.org/W4403437155",
+        "https://openalex.org/W1537425267",
+        "https://openalex.org/W37131178",
+        "https://openalex.org/W2010996396",
+        "https://openalex.org/W3137208363",
+        "https://openalex.org/W83272211"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3114582657",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-21T10:27:49.728292",
+      "created_date": "2021-01-05T00:00:00"
     },
     {
       "id": "https://openalex.org/W4392685312",
@@ -36276,23 +36312,47 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I114395901",
+              "display_name": "University of Nebraska–Lincoln",
+              "ror": "https://ror.org/043mer456",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I114395901"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Salah Al‐Khirbash",
-          "raw_affiliation_strings": [],
+          "raw_affiliation_strings": [
+            "University of Nebraska - Lincoln"
+          ],
           "raw_orcid": null,
-          "affiliations": []
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Nebraska - Lincoln",
+              "institution_ids": [
+                "https://openalex.org/I114395901"
+              ]
+            }
+          ]
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5081695998"
       ],
-      "corresponding_institution_ids": [],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I114395901"
+      ],
       "apc_list": null,
       "apc_paid": null,
       "fwci": null,
@@ -37385,7 +37445,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2278301637",
       "counts_by_year": [],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -39024,23 +39084,47 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I6750721",
+              "display_name": "University of Montana",
+              "ror": "https://ror.org/0078xmk34",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I6750721"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Salah Al‐Khirbash",
-          "raw_affiliation_strings": [],
+          "raw_affiliation_strings": [
+            "The University of Montana"
+          ],
           "raw_orcid": null,
-          "affiliations": []
+          "affiliations": [
+            {
+              "raw_affiliation_string": "The University of Montana",
+              "institution_ids": [
+                "https://openalex.org/I6750721"
+              ]
+            }
+          ]
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5081695998"
       ],
-      "corresponding_institution_ids": [],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I6750721"
+      ],
       "apc_list": null,
       "apc_paid": null,
       "fwci": null,
@@ -39288,7 +39372,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2463796432",
       "counts_by_year": [],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-07-22T00:00:00"
     },
     {
@@ -49773,8 +49857,10 @@
             "id": "https://openalex.org/A5038695661",
             "display_name": "Soqra Rasti",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0000-0002-8163-6101",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8163-6101"
+            ]
           },
           "acted_on_behalf_of": [],
           "institutions": [
@@ -50445,7 +50531,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7155875033",
       "counts_by_year": [],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2026-04-28T00:00:00"
     },
     {
@@ -51711,12 +51797,27 @@
             "id": "https://openalex.org/A5038695661",
             "display_name": "Soqra Rasti",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0000-0002-8163-6101",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8163-6101"
+            ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139264467",
+              "display_name": "Seoul National University",
+              "ror": "https://ror.org/04h9pn542",
+              "country_code": "KR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I139264467"
+              ]
+            }
+          ],
+          "countries": [
+            "KR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Soqra Rasti",
@@ -51727,7 +51828,9 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Institute for Data Innovation in Science, Seoul National University, S. Korea",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I139264467"
+              ]
             }
           ]
         },
@@ -51776,8 +51879,8 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5081695998"
       ],
@@ -52293,11 +52396,22 @@
         "https://openalex.org/W7160451049",
         "https://openalex.org/W7221154708"
       ],
-      "related_works": [],
+      "related_works": [
+        "https://openalex.org/W2064908863",
+        "https://openalex.org/W2067408998",
+        "https://openalex.org/W7203768741",
+        "https://openalex.org/W4310070371",
+        "https://openalex.org/W100383516",
+        "https://openalex.org/W7160451049",
+        "https://openalex.org/W6926365753",
+        "https://openalex.org/W7129076549",
+        "https://openalex.org/W2743321551",
+        "https://openalex.org/W2323848254"
+      ],
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7247674412",
       "counts_by_year": [],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2026-12-08T00:00:00"
     }
   ]

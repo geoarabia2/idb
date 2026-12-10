@@ -1941,8 +1941,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -2518,13 +2518,13 @@
         "value_usd": 4150
       },
       "apc_paid": null,
-      "fwci": 1.9127,
+      "fwci": 1.8853,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86737254,
+        "value": 0.86590943,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4177,7 +4177,11 @@
       "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4246686308",
-        "doi": "https://doi.org/10.1007/978-3-031-02534-1"
+        "doi": "https://doi.org/10.1007/978-3-031-02534-1",
+        "isbn": [
+          "9783031014062",
+          "9783031025341"
+        ]
       },
       "language": "en",
       "primary_location": {
@@ -4767,7 +4771,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2022-05-12T00:00:00"
     },
     {
@@ -6043,18 +6047,18 @@
         "https://openalex.org/I134085113"
       ],
       "apc_list": {
-        "value": 3490,
+        "value": 3590,
         "currency": "USD",
-        "value_usd": 3490
+        "value_usd": 3590
       },
       "apc_paid": null,
-      "fwci": 1.2733,
+      "fwci": 1.2639,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 47,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74863362,
+        "value": 0.74622268,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6419,8 +6423,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -6569,7 +6573,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2018-03-29T00:00:00"
     },
     {
@@ -7107,8 +7111,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -7626,13 +7630,13 @@
         "currency": "USD",
         "value_usd": 3400
       },
-      "fwci": 4.1924,
+      "fwci": 4.1488,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 21,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94749467,
+        "value": 0.94598656,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7913,13 +7917,13 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.75,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "score": 0.75
         },
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
@@ -10551,8 +10555,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.46149998903274536,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.46149998903274536
         }
       ],
       "study_designs": [],
@@ -11191,6 +11195,731 @@
       ],
       "updated_date": "2026-12-05T11:01:43.913822",
       "created_date": "2020-12-07T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2786985122",
+      "doi": "https://doi.org/10.1007/s00024-018-1775-3",
+      "title": "Observation-Driven Method Based on IIR Wiener Filter for Microseismic Data Denoising",
+      "display_name": "Observation-Driven Method Based on IIR Wiener Filter for Microseismic Data Denoising",
+      "alternate_titles": [],
+      "publication_year": 2018,
+      "publication_date": "2018-01-25",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W2786985122",
+        "doi": "https://doi.org/10.1007/s00024-018-1775-3",
+        "mag": "2786985122"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1007/s00024-018-1775-3",
+        "doi": "https://doi.org/10.1007/s00024-018-1775-3",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/s00024-018-1775-3",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S78180602",
+          "display_name": "Pure and Applied Geophysics",
+          "issn_l": "0033-4553",
+          "issn": [
+            "0033-4553",
+            "0033-4533",
+            "1420-9136"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-2"
+          ],
+          "host_organization": "https://openalex.org/P4310320186",
+          "host_organization_name": "Birkhäuser",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320186",
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Birkhäuser",
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Pure and Applied Geophysics",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2786985122"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5056812780",
+            "display_name": "Naveed Iqbal",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2633-9761",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2633-9761"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Naveed Iqbal",
+          "raw_affiliation_strings": [
+            "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5016405871",
+            "display_name": "Azzedine Zerguine",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2621-4969",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2621-4969"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Azzedine Zerguine",
+          "raw_affiliation_strings": [
+            "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5024607591",
+            "display_name": "SanLinn I. Kaka",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1229-4627",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1229-4627"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "SanLinn Kaka",
+          "raw_affiliation_strings": [
+            "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5054922583",
+            "display_name": "Abdullatif Abdulrahman Al-Shuhail",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2171-0154",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2171-0154"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdullatif Al-Shuhail",
+          "raw_affiliation_strings": [
+            "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5056812780"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
+      "apc_list": {
+        "value": 3890,
+        "currency": "USD",
+        "value_usd": 3890
+      },
+      "apc_paid": null,
+      "fwci": 1.3196,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 40,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.81243448,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 93,
+        "max": 94
+      },
+      "biblio": {
+        "volume": "175",
+        "issue": "6",
+        "first_page": "2057",
+        "last_page": "2075"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10688",
+        "display_name": "Image and Signal Denoising Methods",
+        "score": 0.4713999927043915,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1707",
+          "display_name": "Computer Vision and Pattern Recognition"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/17",
+          "display_name": "Computer Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10688",
+          "display_name": "Image and Signal Denoising Methods",
+          "score": 0.4713999927043915,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1707",
+            "display_name": "Computer Vision and Pattern Recognition"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11757",
+          "display_name": "Seismic Waves and Analysis",
+          "score": 0.26170000433921814,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13018",
+          "display_name": "Seismology and Earthquake Studies",
+          "score": 0.17110000550746918,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1702",
+            "display_name": "Artificial Intelligence"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/low-signal-to-noise-ratio",
+          "display_name": "low signal-to-noise ratio",
+          "score": 0.824999988079071
+        },
+        {
+          "id": "https://openalex.org/keywords/second-order-statistics",
+          "display_name": "second-order statistics",
+          "score": 0.6909999847412109
+        },
+        {
+          "id": "https://openalex.org/keywords/mean-squared-error-minimization",
+          "display_name": "mean square error minimization",
+          "score": 0.7860000133514404
+        },
+        {
+          "id": "https://openalex.org/keywords/seismic-noise",
+          "display_name": "seismic noise",
+          "score": 0.5809999704360962
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C7266685",
+          "wikidata": "https://www.wikidata.org/wiki/Q1303250",
+          "display_name": "Microseism",
+          "level": 2,
+          "score": 0.7717902660369873
+        },
+        {
+          "id": "https://openalex.org/C18537770",
+          "wikidata": "https://www.wikidata.org/wiki/Q25523",
+          "display_name": "Wiener filter",
+          "level": 2,
+          "score": 0.6373735666275024
+        },
+        {
+          "id": "https://openalex.org/C163294075",
+          "wikidata": "https://www.wikidata.org/wiki/Q581861",
+          "display_name": "Noise reduction",
+          "level": 2,
+          "score": 0.5947691798210144
+        },
+        {
+          "id": "https://openalex.org/C183816354",
+          "wikidata": "https://www.wikidata.org/wiki/Q665617",
+          "display_name": "Infinite impulse response",
+          "level": 4,
+          "score": 0.5795693397521973
+        },
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.5391379594802856
+        },
+        {
+          "id": "https://openalex.org/C4199805",
+          "wikidata": "https://www.wikidata.org/wiki/Q2725903",
+          "display_name": "Gaussian noise",
+          "level": 2,
+          "score": 0.513338029384613
+        },
+        {
+          "id": "https://openalex.org/C99498987",
+          "wikidata": "https://www.wikidata.org/wiki/Q2210247",
+          "display_name": "Noise (video)",
+          "level": 3,
+          "score": 0.5070099830627441
+        },
+        {
+          "id": "https://openalex.org/C106131492",
+          "wikidata": "https://www.wikidata.org/wiki/Q3072260",
+          "display_name": "Filter (signal processing)",
+          "level": 2,
+          "score": 0.472243994474411
+        },
+        {
+          "id": "https://openalex.org/C72279823",
+          "wikidata": "https://www.wikidata.org/wiki/Q1139726",
+          "display_name": "Impulse response",
+          "level": 2,
+          "score": 0.4684351086616516
+        },
+        {
+          "id": "https://openalex.org/C198386975",
+          "wikidata": "https://www.wikidata.org/wiki/Q117785",
+          "display_name": "Finite impulse response",
+          "level": 2,
+          "score": 0.43505680561065674
+        },
+        {
+          "id": "https://openalex.org/C11413529",
+          "wikidata": "https://www.wikidata.org/wiki/Q8366",
+          "display_name": "Algorithm",
+          "level": 1,
+          "score": 0.4060896039009094
+        },
+        {
+          "id": "https://openalex.org/C33923547",
+          "wikidata": "https://www.wikidata.org/wiki/Q395",
+          "display_name": "Mathematics",
+          "level": 0,
+          "score": 0.3086104989051819
+        },
+        {
+          "id": "https://openalex.org/C36390408",
+          "wikidata": "https://www.wikidata.org/wiki/Q1163067",
+          "display_name": "Digital filter",
+          "level": 3,
+          "score": 0.24660757184028625
+        },
+        {
+          "id": "https://openalex.org/C154945302",
+          "wikidata": "https://www.wikidata.org/wiki/Q11660",
+          "display_name": "Artificial intelligence",
+          "level": 1,
+          "score": 0.22785049676895142
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.22413787245750427
+        },
+        {
+          "id": "https://openalex.org/C165205528",
+          "wikidata": "https://www.wikidata.org/wiki/Q83371",
+          "display_name": "Seismology",
+          "level": 1,
+          "score": 0.10406571626663208
+        },
+        {
+          "id": "https://openalex.org/C134306372",
+          "wikidata": "https://www.wikidata.org/wiki/Q7754",
+          "display_name": "Mathematical analysis",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C31972630",
+          "wikidata": "https://www.wikidata.org/wiki/Q844240",
+          "display_name": "Computer vision",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C115961682",
+          "wikidata": "https://www.wikidata.org/wiki/Q860623",
+          "display_name": "Image (mathematics)",
+          "level": 2,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1007/s00024-018-1775-3",
+          "doi": "https://doi.org/10.1007/s00024-018-1775-3",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/s00024-018-1775-3",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S78180602",
+            "display_name": "Pure and Applied Geophysics",
+            "issn_l": "0033-4553",
+            "issn": [
+              "0033-4553",
+              "0033-4533",
+              "1420-9136"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-b",
+              "jufo-1",
+              "norway-1",
+              "poland-70",
+              "russia-white-list-2"
+            ],
+            "host_organization": "https://openalex.org/P4310320186",
+            "host_organization_name": "Birkhäuser",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320186",
+              "https://openalex.org/P4310319900",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Birkhäuser",
+              "Springer Science+Business Media",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Pure and Applied Geophysics",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G1971868107",
+          "display_name": null,
+          "funder_award_id": "GTEC1311",
+          "funder_id": "https://openalex.org/F4320322323",
+          "funder_display_name": "King Fahd University of Petroleum and Minerals"
+        },
+        {
+          "id": "https://openalex.org/G3844254381",
+          "display_name": null,
+          "funder_award_id": "GTEC1311",
+          "funder_id": "https://openalex.org/F4320309321",
+          "funder_display_name": "Georgia Institute of Technology"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320309321",
+          "display_name": "Georgia Institute of Technology",
+          "ror": "https://ror.org/01zkghx44"
+        },
+        {
+          "id": "https://openalex.org/F4320322323",
+          "display_name": "King Fahd University of Petroleum and Minerals",
+          "ror": "https://ror.org/03yez3163"
+        },
+        {
+          "id": "https://openalex.org/F4320324706",
+          "display_name": "Saudi Aramco",
+          "ror": "https://ror.org/03ypap427"
+        }
+      ],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 52,
+      "referenced_works": [
+        "https://openalex.org/W72012584",
+        "https://openalex.org/W1532214277",
+        "https://openalex.org/W1967326147",
+        "https://openalex.org/W1970252221",
+        "https://openalex.org/W1972253275",
+        "https://openalex.org/W1977608649",
+        "https://openalex.org/W1981034034",
+        "https://openalex.org/W1999322057",
+        "https://openalex.org/W2004689702",
+        "https://openalex.org/W2012099328",
+        "https://openalex.org/W2015587009",
+        "https://openalex.org/W2018906199",
+        "https://openalex.org/W2037580812",
+        "https://openalex.org/W2044395496",
+        "https://openalex.org/W2046245205",
+        "https://openalex.org/W2054640142",
+        "https://openalex.org/W2062024414",
+        "https://openalex.org/W2071870076",
+        "https://openalex.org/W2077664060",
+        "https://openalex.org/W2113131123",
+        "https://openalex.org/W2120233755",
+        "https://openalex.org/W2132984323",
+        "https://openalex.org/W2133016812",
+        "https://openalex.org/W2139459523",
+        "https://openalex.org/W2145996801",
+        "https://openalex.org/W2146324387",
+        "https://openalex.org/W2155998647",
+        "https://openalex.org/W2158336491",
+        "https://openalex.org/W2158439383",
+        "https://openalex.org/W2166670247",
+        "https://openalex.org/W2169147844",
+        "https://openalex.org/W2169253388",
+        "https://openalex.org/W2183994282",
+        "https://openalex.org/W2186316592",
+        "https://openalex.org/W2282317064",
+        "https://openalex.org/W2306039239",
+        "https://openalex.org/W2315845954",
+        "https://openalex.org/W2323570810",
+        "https://openalex.org/W2324936197",
+        "https://openalex.org/W2346114779",
+        "https://openalex.org/W2403089413",
+        "https://openalex.org/W2405502762",
+        "https://openalex.org/W2412205031",
+        "https://openalex.org/W2416739439",
+        "https://openalex.org/W2460847425",
+        "https://openalex.org/W2475005008",
+        "https://openalex.org/W2517333886",
+        "https://openalex.org/W2555981623",
+        "https://openalex.org/W2588217779",
+        "https://openalex.org/W2602807606",
+        "https://openalex.org/W4239240501",
+        "https://openalex.org/W6960065235"
+      ],
+      "related_works": [
+        "https://openalex.org/W2953843149",
+        "https://openalex.org/W2884579092",
+        "https://openalex.org/W2366700371",
+        "https://openalex.org/W2509114847",
+        "https://openalex.org/W2998319369",
+        "https://openalex.org/W2475005008",
+        "https://openalex.org/W2367532616",
+        "https://openalex.org/W7161126838",
+        "https://openalex.org/W2790849013",
+        "https://openalex.org/W4290026088"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2786985122",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        }
+      ],
+      "updated_date": "2026-12-09T08:50:49.936800",
+      "created_date": "2018-02-23T00:00:00"
     },
     {
       "id": "https://openalex.org/W4293103392",
@@ -12140,23 +12869,23 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8999999761581421,
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "score": 0.8999999761581421
         },
         {
           "id": "https://metadata.un.org/sdg/15",
-          "score": 0.8518999814987183,
-          "display_name": "Life on land"
+          "display_name": "Life on land",
+          "score": 0.8518999814987183
         },
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.821399986743927,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.821399986743927
         },
         {
           "id": "https://metadata.un.org/sdg/11",
-          "score": 0.7250000238418579,
-          "display_name": "Sustainable cities and communities"
+          "display_name": "Sustainable cities and communities",
+          "score": 0.7250000238418579
         }
       ],
       "study_designs": [],
@@ -15905,731 +16634,6 @@
       ],
       "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2025-05-08T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2786985122",
-      "doi": "https://doi.org/10.1007/s00024-018-1775-3",
-      "title": "Observation-Driven Method Based on IIR Wiener Filter for Microseismic Data Denoising",
-      "display_name": "Observation-Driven Method Based on IIR Wiener Filter for Microseismic Data Denoising",
-      "alternate_titles": [],
-      "publication_year": 2018,
-      "publication_date": "2018-01-25",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W2786985122",
-        "doi": "https://doi.org/10.1007/s00024-018-1775-3",
-        "mag": "2786985122"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1007/s00024-018-1775-3",
-        "doi": "https://doi.org/10.1007/s00024-018-1775-3",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1007/s00024-018-1775-3",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S78180602",
-          "display_name": "Pure and Applied Geophysics",
-          "issn_l": "0033-4553",
-          "issn": [
-            "0033-4553",
-            "0033-4533",
-            "1420-9136"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-b",
-            "jufo-1",
-            "norway-1",
-            "poland-70",
-            "russia-white-list-2"
-          ],
-          "host_organization": "https://openalex.org/P4310320186",
-          "host_organization_name": "Birkhäuser",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320186",
-            "https://openalex.org/P4310319900",
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Birkhäuser",
-            "Springer Science+Business Media",
-            "Springer Nature"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Pure and Applied Geophysics",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2786985122"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5056812780",
-            "display_name": "Naveed Iqbal",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2633-9761",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2633-9761"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Naveed Iqbal",
-          "raw_affiliation_strings": [
-            "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5016405871",
-            "display_name": "Azzedine Zerguine",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2621-4969",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2621-4969"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Azzedine Zerguine",
-          "raw_affiliation_strings": [
-            "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5024607591",
-            "display_name": "SanLinn I. Kaka",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-1229-4627",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-1229-4627"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "SanLinn Kaka",
-          "raw_affiliation_strings": [
-            "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5054922583",
-            "display_name": "Abdullatif Abdulrahman Al-Shuhail",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2171-0154",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2171-0154"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdullatif Al-Shuhail",
-          "raw_affiliation_strings": [
-            "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Center for Energy and Geo Processing, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5056812780"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I134085113"
-      ],
-      "apc_list": {
-        "value": 3790,
-        "currency": "USD",
-        "value_usd": 3790
-      },
-      "apc_paid": null,
-      "fwci": 1.3224,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 40,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.81290266,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 92,
-        "max": 93
-      },
-      "biblio": {
-        "volume": "175",
-        "issue": "6",
-        "first_page": "2057",
-        "last_page": "2075"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10688",
-        "display_name": "Image and Signal Denoising Methods",
-        "score": 0.4713999927043915,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1707",
-          "display_name": "Computer Vision and Pattern Recognition"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/17",
-          "display_name": "Computer Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10688",
-          "display_name": "Image and Signal Denoising Methods",
-          "score": 0.4713999927043915,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1707",
-            "display_name": "Computer Vision and Pattern Recognition"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/17",
-            "display_name": "Computer Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11757",
-          "display_name": "Seismic Waves and Analysis",
-          "score": 0.26170000433921814,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13018",
-          "display_name": "Seismology and Earthquake Studies",
-          "score": 0.17110000550746918,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1702",
-            "display_name": "Artificial Intelligence"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/17",
-            "display_name": "Computer Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/low-signal-to-noise-ratio",
-          "display_name": "low signal-to-noise ratio",
-          "score": 0.824999988079071
-        },
-        {
-          "id": "https://openalex.org/keywords/second-order-statistics",
-          "display_name": "second-order statistics",
-          "score": 0.6909999847412109
-        },
-        {
-          "id": "https://openalex.org/keywords/mean-squared-error-minimization",
-          "display_name": "mean square error minimization",
-          "score": 0.7860000133514404
-        },
-        {
-          "id": "https://openalex.org/keywords/seismic-noise",
-          "display_name": "seismic noise",
-          "score": 0.5809999704360962
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C7266685",
-          "wikidata": "https://www.wikidata.org/wiki/Q1303250",
-          "display_name": "Microseism",
-          "level": 2,
-          "score": 0.7717902660369873
-        },
-        {
-          "id": "https://openalex.org/C18537770",
-          "wikidata": "https://www.wikidata.org/wiki/Q25523",
-          "display_name": "Wiener filter",
-          "level": 2,
-          "score": 0.6373735666275024
-        },
-        {
-          "id": "https://openalex.org/C163294075",
-          "wikidata": "https://www.wikidata.org/wiki/Q581861",
-          "display_name": "Noise reduction",
-          "level": 2,
-          "score": 0.5947691798210144
-        },
-        {
-          "id": "https://openalex.org/C183816354",
-          "wikidata": "https://www.wikidata.org/wiki/Q665617",
-          "display_name": "Infinite impulse response",
-          "level": 4,
-          "score": 0.5795693397521973
-        },
-        {
-          "id": "https://openalex.org/C41008148",
-          "wikidata": "https://www.wikidata.org/wiki/Q21198",
-          "display_name": "Computer science",
-          "level": 0,
-          "score": 0.5391379594802856
-        },
-        {
-          "id": "https://openalex.org/C4199805",
-          "wikidata": "https://www.wikidata.org/wiki/Q2725903",
-          "display_name": "Gaussian noise",
-          "level": 2,
-          "score": 0.513338029384613
-        },
-        {
-          "id": "https://openalex.org/C99498987",
-          "wikidata": "https://www.wikidata.org/wiki/Q2210247",
-          "display_name": "Noise (video)",
-          "level": 3,
-          "score": 0.5070099830627441
-        },
-        {
-          "id": "https://openalex.org/C106131492",
-          "wikidata": "https://www.wikidata.org/wiki/Q3072260",
-          "display_name": "Filter (signal processing)",
-          "level": 2,
-          "score": 0.472243994474411
-        },
-        {
-          "id": "https://openalex.org/C72279823",
-          "wikidata": "https://www.wikidata.org/wiki/Q1139726",
-          "display_name": "Impulse response",
-          "level": 2,
-          "score": 0.4684351086616516
-        },
-        {
-          "id": "https://openalex.org/C198386975",
-          "wikidata": "https://www.wikidata.org/wiki/Q117785",
-          "display_name": "Finite impulse response",
-          "level": 2,
-          "score": 0.43505680561065674
-        },
-        {
-          "id": "https://openalex.org/C11413529",
-          "wikidata": "https://www.wikidata.org/wiki/Q8366",
-          "display_name": "Algorithm",
-          "level": 1,
-          "score": 0.4060896039009094
-        },
-        {
-          "id": "https://openalex.org/C33923547",
-          "wikidata": "https://www.wikidata.org/wiki/Q395",
-          "display_name": "Mathematics",
-          "level": 0,
-          "score": 0.3086104989051819
-        },
-        {
-          "id": "https://openalex.org/C36390408",
-          "wikidata": "https://www.wikidata.org/wiki/Q1163067",
-          "display_name": "Digital filter",
-          "level": 3,
-          "score": 0.24660757184028625
-        },
-        {
-          "id": "https://openalex.org/C154945302",
-          "wikidata": "https://www.wikidata.org/wiki/Q11660",
-          "display_name": "Artificial intelligence",
-          "level": 1,
-          "score": 0.22785049676895142
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.22413787245750427
-        },
-        {
-          "id": "https://openalex.org/C165205528",
-          "wikidata": "https://www.wikidata.org/wiki/Q83371",
-          "display_name": "Seismology",
-          "level": 1,
-          "score": 0.10406571626663208
-        },
-        {
-          "id": "https://openalex.org/C134306372",
-          "wikidata": "https://www.wikidata.org/wiki/Q7754",
-          "display_name": "Mathematical analysis",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C31972630",
-          "wikidata": "https://www.wikidata.org/wiki/Q844240",
-          "display_name": "Computer vision",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C115961682",
-          "wikidata": "https://www.wikidata.org/wiki/Q860623",
-          "display_name": "Image (mathematics)",
-          "level": 2,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1007/s00024-018-1775-3",
-          "doi": "https://doi.org/10.1007/s00024-018-1775-3",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1007/s00024-018-1775-3",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S78180602",
-            "display_name": "Pure and Applied Geophysics",
-            "issn_l": "0033-4553",
-            "issn": [
-              "0033-4553",
-              "0033-4533",
-              "1420-9136"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-b",
-              "jufo-1",
-              "norway-1",
-              "poland-70",
-              "russia-white-list-2"
-            ],
-            "host_organization": "https://openalex.org/P4310320186",
-            "host_organization_name": "Birkhäuser",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320186",
-              "https://openalex.org/P4310319900",
-              "https://openalex.org/P4310319965"
-            ],
-            "host_organization_lineage_names": [
-              "Birkhäuser",
-              "Springer Science+Business Media",
-              "Springer Nature"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Pure and Applied Geophysics",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [
-        {
-          "id": "https://openalex.org/G1971868107",
-          "display_name": null,
-          "funder_award_id": "GTEC1311",
-          "funder_id": "https://openalex.org/F4320322323",
-          "funder_display_name": "King Fahd University of Petroleum and Minerals"
-        },
-        {
-          "id": "https://openalex.org/G3844254381",
-          "display_name": null,
-          "funder_award_id": "GTEC1311",
-          "funder_id": "https://openalex.org/F4320309321",
-          "funder_display_name": "Georgia Institute of Technology"
-        }
-      ],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320309321",
-          "display_name": "Georgia Institute of Technology",
-          "ror": "https://ror.org/01zkghx44"
-        },
-        {
-          "id": "https://openalex.org/F4320322323",
-          "display_name": "King Fahd University of Petroleum and Minerals",
-          "ror": "https://ror.org/03yez3163"
-        },
-        {
-          "id": "https://openalex.org/F4320324706",
-          "display_name": "Saudi Aramco",
-          "ror": "https://ror.org/03ypap427"
-        }
-      ],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 52,
-      "referenced_works": [
-        "https://openalex.org/W72012584",
-        "https://openalex.org/W1532214277",
-        "https://openalex.org/W1967326147",
-        "https://openalex.org/W1970252221",
-        "https://openalex.org/W1972253275",
-        "https://openalex.org/W1977608649",
-        "https://openalex.org/W1981034034",
-        "https://openalex.org/W1999322057",
-        "https://openalex.org/W2004689702",
-        "https://openalex.org/W2012099328",
-        "https://openalex.org/W2015587009",
-        "https://openalex.org/W2018906199",
-        "https://openalex.org/W2037580812",
-        "https://openalex.org/W2044395496",
-        "https://openalex.org/W2046245205",
-        "https://openalex.org/W2054640142",
-        "https://openalex.org/W2062024414",
-        "https://openalex.org/W2071870076",
-        "https://openalex.org/W2077664060",
-        "https://openalex.org/W2113131123",
-        "https://openalex.org/W2120233755",
-        "https://openalex.org/W2132984323",
-        "https://openalex.org/W2133016812",
-        "https://openalex.org/W2139459523",
-        "https://openalex.org/W2145996801",
-        "https://openalex.org/W2146324387",
-        "https://openalex.org/W2155998647",
-        "https://openalex.org/W2158336491",
-        "https://openalex.org/W2158439383",
-        "https://openalex.org/W2166670247",
-        "https://openalex.org/W2169147844",
-        "https://openalex.org/W2169253388",
-        "https://openalex.org/W2183994282",
-        "https://openalex.org/W2186316592",
-        "https://openalex.org/W2282317064",
-        "https://openalex.org/W2306039239",
-        "https://openalex.org/W2315845954",
-        "https://openalex.org/W2323570810",
-        "https://openalex.org/W2324936197",
-        "https://openalex.org/W2346114779",
-        "https://openalex.org/W2403089413",
-        "https://openalex.org/W2405502762",
-        "https://openalex.org/W2412205031",
-        "https://openalex.org/W2416739439",
-        "https://openalex.org/W2460847425",
-        "https://openalex.org/W2475005008",
-        "https://openalex.org/W2517333886",
-        "https://openalex.org/W2555981623",
-        "https://openalex.org/W2588217779",
-        "https://openalex.org/W2602807606",
-        "https://openalex.org/W4239240501",
-        "https://openalex.org/W6960065235"
-      ],
-      "related_works": [
-        "https://openalex.org/W2953843149",
-        "https://openalex.org/W2884579092",
-        "https://openalex.org/W2366700371",
-        "https://openalex.org/W2509114847",
-        "https://openalex.org/W2998319369",
-        "https://openalex.org/W2475005008",
-        "https://openalex.org/W2367532616",
-        "https://openalex.org/W7161126838",
-        "https://openalex.org/W2790849013",
-        "https://openalex.org/W4290026088"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2786985122",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 8
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 2
-        }
-      ],
-      "updated_date": "2026-12-06T13:09:03.798945",
-      "created_date": "2018-02-23T00:00:00"
     },
     {
       "id": "https://openalex.org/W2550543467",
@@ -20881,7 +20885,7 @@
         "doi": "https://doi.org/10.1109/access.2018.2830975",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1109/access.2018.2830975",
-        "pdf_url": "https://xplorestaging.ieee.org/ielx7/6287639/8274985/08351950.pdf?arnumber=8351950",
+        "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8274985/08351950.pdf?arnumber=8351950",
         "source": {
           "id": "https://openalex.org/S2485537415",
           "display_name": "IEEE Access",
@@ -20938,7 +20942,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "gold",
-        "oa_url": "https://xplorestaging.ieee.org/ielx7/6287639/8274985/08351950.pdf?arnumber=8351950",
+        "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/8274985/08351950.pdf?arnumber=8351950",
         "any_repository_has_fulltext": false
       },
       "authorships": [
@@ -21220,13 +21224,13 @@
         "currency": "USD",
         "value_usd": 2075
       },
-      "fwci": 1.0788,
+      "fwci": 1.1043,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66052632,
+        "value": 0.66838046,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21606,7 +21610,7 @@
           "doi": "https://doi.org/10.1109/access.2018.2830975",
           "is_oa": true,
           "landing_page_url": "https://doi.org/10.1109/access.2018.2830975",
-          "pdf_url": "https://xplorestaging.ieee.org/ielx7/6287639/8274985/08351950.pdf?arnumber=8351950",
+          "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8274985/08351950.pdf?arnumber=8351950",
           "source": {
             "id": "https://openalex.org/S2485537415",
             "display_name": "IEEE Access",
@@ -21684,7 +21688,7 @@
         "doi": "https://doi.org/10.1109/access.2018.2830975",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1109/access.2018.2830975",
-        "pdf_url": "https://xplorestaging.ieee.org/ielx7/6287639/8274985/08351950.pdf?arnumber=8351950",
+        "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8274985/08351950.pdf?arnumber=8351950",
         "source": {
           "id": "https://openalex.org/S2485537415",
           "display_name": "IEEE Access",
@@ -22338,7 +22342,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2018-05-17T00:00:00"
     },
     {
@@ -22353,7 +22357,11 @@
       "ids": {
         "openalex": "https://openalex.org/W2620867814",
         "doi": "https://doi.org/10.1002/9781119125594",
-        "mag": "2620867814"
+        "mag": "2620867814",
+        "isbn": [
+          "9781118881781",
+          "9781119125594"
+        ]
       },
       "language": "en",
       "primary_location": {
@@ -22820,7 +22828,7 @@
           "cited_by_count": 12
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2017-06-09T00:00:00"
     },
     {
@@ -23205,15 +23213,15 @@
         "currency": "USD",
         "value_usd": 2590
       },
-      "fwci": 2.7331,
+      "fwci": 2.728,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90081285,
+        "value": 0.8993753,
         "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
+        "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 91,
@@ -24298,7 +24306,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2024-08-10T00:00:00"
     },
     {
@@ -25995,8 +26003,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.4399999976158142,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
@@ -26680,8 +26688,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.685699999332428,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],
@@ -33235,8 +33243,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -35584,8 +35592,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.685699999332428,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],
@@ -38054,13 +38062,13 @@
         "currency": "USD",
         "value_usd": 3490
       },
-      "fwci": 1.6652,
+      "fwci": 1.6475,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81689851,
+        "value": 0.81466113,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -41791,18 +41799,18 @@
         "https://openalex.org/I134085113"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.5996,
+      "fwci": 0.5952,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70693969,
+        "value": 0.7048397,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -42176,7 +42184,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -55586,18 +55594,18 @@
         "https://openalex.org/I134085113"
       ],
       "apc_list": {
-        "value": 3490,
+        "value": 3690,
         "currency": "USD",
-        "value_usd": 3490
+        "value_usd": 3690
       },
       "apc_paid": null,
-      "fwci": 0.7556,
+      "fwci": 0.7531,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63164671,
+        "value": 0.62789641,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -55919,7 +55927,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2018-03-06T00:00:00"
     },
     {
@@ -56095,9 +56103,9 @@
         "https://openalex.org/I134085113"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
       "fwci": 0,
@@ -56572,7 +56580,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-07-22T00:00:00"
     },
     {
@@ -58350,8 +58358,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -69187,18 +69195,18 @@
         "https://openalex.org/I134085113"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 1.015,
+      "fwci": 1.0131,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74015432,
+        "value": 0.73816493,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -69617,7 +69625,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -73620,8 +73628,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.428600013256073,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.428600013256073
         }
       ],
       "study_designs": [],
@@ -78755,7 +78763,11 @@
       "ids": {
         "openalex": "https://openalex.org/W2985349608",
         "doi": "https://doi.org/10.1007/978-3-030-32948-8",
-        "mag": "2985349608"
+        "mag": "2985349608",
+        "isbn": [
+          "9783030329471",
+          "9783030329488"
+        ]
       },
       "language": "en",
       "primary_location": {
@@ -78911,13 +78923,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3828,
+      "fwci": 0.3859,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.64666667,
+        "value": 0.64473684,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -79228,7 +79240,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2019-11-22T00:00:00"
     },
     {
@@ -81457,8 +81469,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/11",
-          "score": 0.5142999887466431,
-          "display_name": "Sustainable cities and communities"
+          "display_name": "Sustainable cities and communities",
+          "score": 0.5142999887466431
         }
       ],
       "study_designs": [],
@@ -84877,8 +84889,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -86847,8 +86859,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.7822999954223633,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.7822999954223633
         }
       ],
       "study_designs": [],
@@ -93617,13 +93629,13 @@
         "value_usd": 3090
       },
       "apc_paid": null,
-      "fwci": 0.4758,
+      "fwci": 0.4707,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.46926609,
+        "value": 0.46355463,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -96483,9 +96495,9 @@
         "https://openalex.org/I134085113"
       ],
       "apc_list": {
-        "value": 3390,
+        "value": 3490,
         "currency": "USD",
-        "value_usd": 3390
+        "value_usd": 3490
       },
       "apc_paid": null,
       "fwci": 0,
@@ -96864,7 +96876,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -97023,9 +97035,9 @@
       ],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
       "fwci": 0,
@@ -97393,7 +97405,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -99861,13 +99873,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1618,
+      "fwci": 1.1751,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77419355,
+        "value": 0.7756779,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -100584,10 +100596,10 @@
       },
       "language": "en",
       "primary_location": {
-        "id": "pmh:oai:tudelft.nl:uuid:3746fbe1-fd8a-4b5e-aa0b-a09c69ac0abc",
+        "id": "pmh:oai:oai.tudelft.nl:uuid:3746fbe1-fd8a-4b5e-aa0b-a09c69ac0abc",
         "doi": null,
         "is_oa": false,
-        "landing_page_url": "http://resolver.tudelft.nl/uuid:3746fbe1-fd8a-4b5e-aa0b-a09c69ac0abc",
+        "landing_page_url": "https://resolver.tudelft.nl/3746fbe1-fd8a-4b5e-aa0b-a09c69ac0abc",
         "pdf_url": null,
         "source": {
           "id": "https://openalex.org/S4306400906",
@@ -100612,7 +100624,7 @@
         "version": "submittedVersion",
         "is_accepted": false,
         "is_published": false,
-        "raw_source_name": "",
+        "raw_source_name": null,
         "raw_type": "doctoral thesis"
       },
       "parent_works": [],
@@ -100695,7 +100707,7 @@
       "reviewed_by_count": 0,
       "citation_normalized_percentile": null,
       "cited_by_percentile_year": {
-        "min": 68,
+        "min": 67,
         "max": 71
       },
       "biblio": {
@@ -100942,10 +100954,10 @@
       "locations_count": 3,
       "locations": [
         {
-          "id": "pmh:oai:tudelft.nl:uuid:3746fbe1-fd8a-4b5e-aa0b-a09c69ac0abc",
+          "id": "pmh:oai:oai.tudelft.nl:uuid:3746fbe1-fd8a-4b5e-aa0b-a09c69ac0abc",
           "doi": null,
           "is_oa": false,
-          "landing_page_url": "http://resolver.tudelft.nl/uuid:3746fbe1-fd8a-4b5e-aa0b-a09c69ac0abc",
+          "landing_page_url": "https://resolver.tudelft.nl/3746fbe1-fd8a-4b5e-aa0b-a09c69ac0abc",
           "pdf_url": null,
           "source": {
             "id": "https://openalex.org/S4306400906",
@@ -100970,7 +100982,7 @@
           "version": "submittedVersion",
           "is_accepted": false,
           "is_published": false,
-          "raw_source_name": "",
+          "raw_source_name": null,
           "raw_type": "doctoral thesis"
         },
         {
@@ -101333,7 +101345,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2017-07-14T00:00:00"
     },
     {
@@ -103365,9 +103377,9 @@
         "https://openalex.org/I134085113"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
       "fwci": 0,
@@ -103694,7 +103706,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -113356,8 +113368,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/6",
-          "score": 0.8999999761581421,
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "score": 0.8999999761581421
         }
       ],
       "study_designs": [],
@@ -113589,9 +113601,9 @@
         "https://openalex.org/I134085113"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": null,
       "fwci": 0,
@@ -113605,7 +113617,7 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 56,
+        "min": 55,
         "max": 64
       },
       "biblio": {
@@ -113923,7 +113935,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -117980,6 +117992,909 @@
       "created_date": "2022-05-12T00:00:00"
     },
     {
+      "id": "https://openalex.org/W4324056902",
+      "doi": "https://doi.org/10.1007/s13137-023-00214-z",
+      "title": "Approximation of seismic velocities from the spectrum of weighted graphs",
+      "display_name": "Approximation of seismic velocities from the spectrum of weighted graphs",
+      "alternate_titles": [],
+      "publication_year": 2023,
+      "publication_date": "2023-03-13",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4324056902",
+        "doi": "https://doi.org/10.1007/s13137-023-00214-z"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1007/s13137-023-00214-z",
+        "doi": "https://doi.org/10.1007/s13137-023-00214-z",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1007/s13137-023-00214-z",
+        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s13137-023-00214-z.pdf",
+        "source": {
+          "id": "https://openalex.org/S110753411",
+          "display_name": "GEM - International Journal on Geomathematics",
+          "issn_l": "1869-2672",
+          "issn": [
+            "1869-2672",
+            "1869-2680"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "norway-1",
+            "poland-40",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "GEM - International Journal on Geomathematics",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4324056902"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://link.springer.com/content/pdf/10.1007/s13137-023-00214-z.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5056146807",
+            "display_name": "Monther Rashed Alfuraidan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3641-290X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3641-290X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Monther Rashed Alfuraidan",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Interdisciplinary Center of Smart Mobility and Logistics, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-3641-290X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Interdisciplinary Center of Smart Mobility and Logistics, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5054922583",
+            "display_name": "Abdullatif Abdulrahman Al-Shuhail",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2171-0154",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2171-0154"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdullatif Al-Shuhail",
+          "raw_affiliation_strings": [
+            "Geosciences Department, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geosciences Department, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5077467560",
+            "display_name": "Sherif M. Hanafy",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4568-2941",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4568-2941"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sherif M. Hanafy",
+          "raw_affiliation_strings": [
+            "Geosciences Department, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geosciences Department, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5064308430",
+            "display_name": "Ibrahim O. Sarumi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8202-4708",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8202-4708"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Ibrahim O. Sarumi",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Center for Refining and Advanced Chemicals, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-8202-4708",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Center for Refining and Advanced Chemicals, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5064308430"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
+      "apc_list": {
+        "value": 3090,
+        "currency": "USD",
+        "value_usd": 3090
+      },
+      "apc_paid": {
+        "value": 3090,
+        "currency": "USD",
+        "value_usd": 3090
+      },
+      "fwci": 0.1177,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.22544952,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 53,
+        "max": 63
+      },
+      "biblio": {
+        "volume": "14",
+        "issue": "1",
+        "first_page": "5",
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10271",
+        "display_name": "Seismic Imaging and Inversion Techniques",
+        "score": 0.9721999764442444,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1908",
+          "display_name": "Geophysics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10271",
+          "display_name": "Seismic Imaging and Inversion Techniques",
+          "score": 0.9721999764442444,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11757",
+          "display_name": "Seismic Waves and Analysis",
+          "score": 0.020600000396370888,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11476",
+          "display_name": "Graph theory and applications",
+          "score": 0.0010000000474974513,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2607",
+            "display_name": "Discrete Mathematics and Combinatorics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/26",
+            "display_name": "Mathematics"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/seismic-velocity-estimation",
+          "display_name": "seismic velocity estimation",
+          "score": 0.9610000252723694
+        },
+        {
+          "id": "https://openalex.org/keywords/weighted-graphs",
+          "display_name": "weighted graphs",
+          "score": 0.9330000281333923
+        },
+        {
+          "id": "https://openalex.org/keywords/largest-eigenvalue",
+          "display_name": "largest eigenvalue",
+          "score": 0.9049999713897705
+        },
+        {
+          "id": "https://openalex.org/keywords/velocity-spectra",
+          "display_name": "velocity spectra",
+          "score": 0.5770000219345093
+        },
+        {
+          "id": "https://openalex.org/keywords/regression-models",
+          "display_name": "regression models",
+          "score": 0.6460000276565552
+        },
+        {
+          "id": "https://openalex.org/keywords/near-surface-geology",
+          "display_name": "near-surface geology",
+          "score": 0.6439999938011169
+        },
+        {
+          "id": "https://openalex.org/keywords/synthetic-seismic-data",
+          "display_name": "synthetic seismic data",
+          "score": 0.8019999861717224
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.6037260293960571
+        },
+        {
+          "id": "https://openalex.org/C158693339",
+          "wikidata": "https://www.wikidata.org/wiki/Q190524",
+          "display_name": "Eigenvalues and eigenvectors",
+          "level": 2,
+          "score": 0.5470318794250488
+        },
+        {
+          "id": "https://openalex.org/C132525143",
+          "wikidata": "https://www.wikidata.org/wiki/Q141488",
+          "display_name": "Graph",
+          "level": 2,
+          "score": 0.527096152305603
+        },
+        {
+          "id": "https://openalex.org/C28719098",
+          "wikidata": "https://www.wikidata.org/wiki/Q44946",
+          "display_name": "Point (geometry)",
+          "level": 2,
+          "score": 0.4591502547264099
+        },
+        {
+          "id": "https://openalex.org/C165205528",
+          "wikidata": "https://www.wikidata.org/wiki/Q83371",
+          "display_name": "Seismology",
+          "level": 1,
+          "score": 0.3926770091056824
+        },
+        {
+          "id": "https://openalex.org/C13280743",
+          "wikidata": "https://www.wikidata.org/wiki/Q131089",
+          "display_name": "Geodesy",
+          "level": 1,
+          "score": 0.34740525484085083
+        },
+        {
+          "id": "https://openalex.org/C33923547",
+          "wikidata": "https://www.wikidata.org/wiki/Q395",
+          "display_name": "Mathematics",
+          "level": 0,
+          "score": 0.2830239534378052
+        },
+        {
+          "id": "https://openalex.org/C2524010",
+          "wikidata": "https://www.wikidata.org/wiki/Q8087",
+          "display_name": "Geometry",
+          "level": 1,
+          "score": 0.23765957355499268
+        },
+        {
+          "id": "https://openalex.org/C114614502",
+          "wikidata": "https://www.wikidata.org/wiki/Q76592",
+          "display_name": "Combinatorics",
+          "level": 1,
+          "score": 0.14148375391960144
+        },
+        {
+          "id": "https://openalex.org/C121332964",
+          "wikidata": "https://www.wikidata.org/wiki/Q413",
+          "display_name": "Physics",
+          "level": 0,
+          "score": 0.1109595000743866
+        },
+        {
+          "id": "https://openalex.org/C62520636",
+          "wikidata": "https://www.wikidata.org/wiki/Q944",
+          "display_name": "Quantum mechanics",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1007/s13137-023-00214-z",
+          "doi": "https://doi.org/10.1007/s13137-023-00214-z",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1007/s13137-023-00214-z",
+          "pdf_url": "https://link.springer.com/content/pdf/10.1007/s13137-023-00214-z.pdf",
+          "source": {
+            "id": "https://openalex.org/S110753411",
+            "display_name": "GEM - International Journal on Geomathematics",
+            "issn_l": "1869-2672",
+            "issn": [
+              "1869-2672",
+              "1869-2680"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-b",
+              "jufo-1",
+              "norway-1",
+              "poland-40",
+              "russia-white-list-1"
+            ],
+            "host_organization": "https://openalex.org/P4310319900",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319900",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Science+Business Media",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "GEM - International Journal on Geomathematics",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.1007/s13137-023-00214-z",
+        "doi": "https://doi.org/10.1007/s13137-023-00214-z",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1007/s13137-023-00214-z",
+        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s13137-023-00214-z.pdf",
+        "source": {
+          "id": "https://openalex.org/S110753411",
+          "display_name": "GEM - International Journal on Geomathematics",
+          "issn_l": "1869-2672",
+          "issn": [
+            "1869-2672",
+            "1869-2680"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "norway-1",
+            "poland-40",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "GEM - International Journal on Geomathematics",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G2471559958",
+          "display_name": null,
+          "funder_award_id": "SF18060",
+          "funder_id": "https://openalex.org/F4320336956",
+          "funder_display_name": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals"
+        },
+        {
+          "id": "https://openalex.org/G5959064157",
+          "display_name": null,
+          "funder_award_id": "SF18060",
+          "funder_id": "https://openalex.org/F4320322323",
+          "funder_display_name": "King Fahd University of Petroleum and Minerals"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322323",
+          "display_name": "King Fahd University of Petroleum and Minerals",
+          "ror": "https://ror.org/03yez3163"
+        },
+        {
+          "id": "https://openalex.org/F4320336956",
+          "display_name": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals",
+          "ror": null
+        }
+      ],
+      "has_content": {
+        "grobid_xml": true,
+        "pdf": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4324056902.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W4324056902.grobid-xml"
+      },
+      "referenced_works_count": 13,
+      "referenced_works": [
+        "https://openalex.org/W1608411866",
+        "https://openalex.org/W1996180498",
+        "https://openalex.org/W2032587589",
+        "https://openalex.org/W2066947547",
+        "https://openalex.org/W2127165009",
+        "https://openalex.org/W2140092250",
+        "https://openalex.org/W2767836378",
+        "https://openalex.org/W2928875671",
+        "https://openalex.org/W2939860376",
+        "https://openalex.org/W4236430992",
+        "https://openalex.org/W4252593548",
+        "https://openalex.org/W4280493540",
+        "https://openalex.org/W4303709840"
+      ],
+      "related_works": [
+        "https://openalex.org/W4410049630",
+        "https://openalex.org/W3018925753",
+        "https://openalex.org/W3197033084",
+        "https://openalex.org/W4321600970",
+        "https://openalex.org/W2329904322",
+        "https://openalex.org/W2488411248",
+        "https://openalex.org/W3150531308",
+        "https://openalex.org/W3213710201",
+        "https://openalex.org/W2939860376",
+        "https://openalex.org/W7095268561"
+      ],
+      "abstract_inverted_index": {
+        "Extracting": [
+          0
+        ],
+        "seismic": [
+          1,
+          5,
+          36,
+          56,
+          66,
+          86,
+          102
+        ],
+        "velocities": [
+          2
+        ],
+        "from": [
+          3,
+          40,
+          68
+        ],
+        "recorded": [
+          4
+        ],
+        "data": [
+          6,
+          47,
+          87
+        ],
+        "requires": [
+          7
+        ],
+        "converting": [
+          8
+        ],
+        "the": [
+          9,
+          16,
+          21,
+          35,
+          41,
+          55,
+          65,
+          69,
+          73,
+          76,
+          101,
+          105
+        ],
+        "shot": [
+          10
+        ],
+        "gathers": [
+          11
+        ],
+        "to": [
+          12,
+          29,
+          33,
+          63,
+          99
+        ],
+        "mid-point": [
+          13,
+          42
+        ],
+        "gathers,": [
+          14
+        ],
+        "calculating": [
+          15
+        ],
+        "velocity": [
+          17,
+          22,
+          37,
+          67,
+          103
+        ],
+        "spectrum,": [
+          18
+        ],
+        "and": [
+          19
+        ],
+        "picking": [
+          20
+        ],
+        "values.": [
+          23
+        ],
+        "In": [
+          24
+        ],
+        "this": [
+          25
+        ],
+        "paper,": [
+          26
+        ],
+        "we": [
+          27
+        ],
+        "propose": [
+          28
+        ],
+        "use": [
+          30,
+          45
+        ],
+        "graph": [
+          31,
+          51,
+          74
+        ],
+        "theory": [
+          32
+        ],
+        "extract": [
+          34
+        ],
+        "values": [
+          38
+        ],
+        "directly": [
+          39
+        ],
+        "gathers.": [
+          43
+        ],
+        "We": [
+          44,
+          58
+        ],
+        "spectral": [
+          46
+        ],
+        "of": [
+          48,
+          72,
+          104
+        ],
+        "a": [
+          49,
+          60,
+          84,
+          90
+        ],
+        "weighted": [
+          50
+        ],
+        "model": [
+          52,
+          62
+        ],
+        "for": [
+          53
+        ],
+        "approximating": [
+          54
+        ],
+        "velocity.": [
+          57
+        ],
+        "develop": [
+          59
+        ],
+        "regression": [
+          61
+        ],
+        "predict": [
+          64,
+          100
+        ],
+        "largest": [
+          70
+        ],
+        "eigenvalue": [
+          71
+        ],
+        "representing": [
+          75
+        ],
+        "physical": [
+          77
+        ],
+        "system.": [
+          78
+        ],
+        "The": [
+          79,
+          95
+        ],
+        "approach": [
+          80
+        ],
+        "is": [
+          81
+        ],
+        "tested": [
+          82
+        ],
+        "on": [
+          83
+        ],
+        "synthetic": [
+          85
+        ],
+        "that": [
+          88
+        ],
+        "represent": [
+          89
+        ],
+        "typical": [
+          91
+        ],
+        "near-surface": [
+          92
+        ],
+        "geological": [
+          93
+        ],
+        "situation.": [
+          94
+        ],
+        "method": [
+          96
+        ],
+        "was": [
+          97
+        ],
+        "able": [
+          98
+        ],
+        "second": [
+          106
+        ],
+        "layer": [
+          107
+        ],
+        "with": [
+          108
+        ],
+        "99.4%": [
+          109
+        ],
+        "accuracy.": [
+          110
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4324056902",
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2023-03-14T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W2953843149",
       "doi": "https://doi.org/10.1080/08123985.2019.1624479",
       "title": "Blind noise estimation and denoising filter for recovery of microquake signals",
@@ -120039,909 +120954,6 @@
       ],
       "updated_date": "2026-11-30T10:53:49.223530",
       "created_date": "2019-09-05T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W4324056902",
-      "doi": "https://doi.org/10.1007/s13137-023-00214-z",
-      "title": "Approximation of seismic velocities from the spectrum of weighted graphs",
-      "display_name": "Approximation of seismic velocities from the spectrum of weighted graphs",
-      "alternate_titles": [],
-      "publication_year": 2023,
-      "publication_date": "2023-03-13",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4324056902",
-        "doi": "https://doi.org/10.1007/s13137-023-00214-z"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1007/s13137-023-00214-z",
-        "doi": "https://doi.org/10.1007/s13137-023-00214-z",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1007/s13137-023-00214-z",
-        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s13137-023-00214-z.pdf",
-        "source": {
-          "id": "https://openalex.org/S110753411",
-          "display_name": "GEM - International Journal on Geomathematics",
-          "issn_l": "1869-2672",
-          "issn": [
-            "1869-2672",
-            "1869-2680"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-b",
-            "jufo-1",
-            "norway-1",
-            "poland-40",
-            "russia-white-list-1"
-          ],
-          "host_organization": "https://openalex.org/P4310319900",
-          "host_organization_name": "Springer Science+Business Media",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319900",
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Springer Science+Business Media",
-            "Springer Nature"
-          ],
-          "type": "journal"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "GEM - International Journal on Geomathematics",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4324056902"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "hybrid",
-        "oa_url": "https://link.springer.com/content/pdf/10.1007/s13137-023-00214-z.pdf",
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5056146807",
-            "display_name": "Monther Rashed Alfuraidan",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-3641-290X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-3641-290X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Monther Rashed Alfuraidan",
-          "raw_affiliation_strings": [
-            "Department of Mathematics, Interdisciplinary Center of Smart Mobility and Logistics, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0002-3641-290X",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Mathematics, Interdisciplinary Center of Smart Mobility and Logistics, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5054922583",
-            "display_name": "Abdullatif Abdulrahman Al-Shuhail",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2171-0154",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2171-0154"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdullatif Al-Shuhail",
-          "raw_affiliation_strings": [
-            "Geosciences Department, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geosciences Department, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5077467560",
-            "display_name": "Sherif M. Hanafy",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-4568-2941",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-4568-2941"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Sherif M. Hanafy",
-          "raw_affiliation_strings": [
-            "Geosciences Department, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geosciences Department, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5064308430",
-            "display_name": "Ibrahim O. Sarumi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-8202-4708",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-8202-4708"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Ibrahim O. Sarumi",
-          "raw_affiliation_strings": [
-            "Department of Mathematics, Center for Refining and Advanced Chemicals, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia"
-          ],
-          "raw_orcid": "https://orcid.org/0000-0001-8202-4708",
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Mathematics, Center for Refining and Advanced Chemicals, King Fahd University of Petroleum and Minerals, 31261, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5064308430"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I134085113"
-      ],
-      "apc_list": {
-        "value": 3090,
-        "currency": "USD",
-        "value_usd": 3090
-      },
-      "apc_paid": {
-        "value": 3090,
-        "currency": "USD",
-        "value_usd": 3090
-      },
-      "fwci": 0.1189,
-      "is_authors_truncated": false,
-      "has_fulltext": true,
-      "cited_by_count": 1,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.23339958,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 53,
-        "max": 62
-      },
-      "biblio": {
-        "volume": "14",
-        "issue": "1",
-        "first_page": "5",
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10271",
-        "display_name": "Seismic Imaging and Inversion Techniques",
-        "score": 0.9721999764442444,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1908",
-          "display_name": "Geophysics"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10271",
-          "display_name": "Seismic Imaging and Inversion Techniques",
-          "score": 0.9721999764442444,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11757",
-          "display_name": "Seismic Waves and Analysis",
-          "score": 0.020600000396370888,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11476",
-          "display_name": "Graph theory and applications",
-          "score": 0.0010000000474974513,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2607",
-            "display_name": "Discrete Mathematics and Combinatorics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/26",
-            "display_name": "Mathematics"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/seismic-velocity-estimation",
-          "display_name": "seismic velocity estimation",
-          "score": 0.9610000252723694
-        },
-        {
-          "id": "https://openalex.org/keywords/weighted-graphs",
-          "display_name": "weighted graphs",
-          "score": 0.9330000281333923
-        },
-        {
-          "id": "https://openalex.org/keywords/largest-eigenvalue",
-          "display_name": "largest eigenvalue",
-          "score": 0.9049999713897705
-        },
-        {
-          "id": "https://openalex.org/keywords/velocity-spectra",
-          "display_name": "velocity spectra",
-          "score": 0.5770000219345093
-        },
-        {
-          "id": "https://openalex.org/keywords/regression-models",
-          "display_name": "regression models",
-          "score": 0.6460000276565552
-        },
-        {
-          "id": "https://openalex.org/keywords/near-surface-geology",
-          "display_name": "near-surface geology",
-          "score": 0.6439999938011169
-        },
-        {
-          "id": "https://openalex.org/keywords/synthetic-seismic-data",
-          "display_name": "synthetic seismic data",
-          "score": 0.8019999861717224
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.6037260293960571
-        },
-        {
-          "id": "https://openalex.org/C158693339",
-          "wikidata": "https://www.wikidata.org/wiki/Q190524",
-          "display_name": "Eigenvalues and eigenvectors",
-          "level": 2,
-          "score": 0.5470318794250488
-        },
-        {
-          "id": "https://openalex.org/C132525143",
-          "wikidata": "https://www.wikidata.org/wiki/Q141488",
-          "display_name": "Graph",
-          "level": 2,
-          "score": 0.527096152305603
-        },
-        {
-          "id": "https://openalex.org/C28719098",
-          "wikidata": "https://www.wikidata.org/wiki/Q44946",
-          "display_name": "Point (geometry)",
-          "level": 2,
-          "score": 0.4591502547264099
-        },
-        {
-          "id": "https://openalex.org/C165205528",
-          "wikidata": "https://www.wikidata.org/wiki/Q83371",
-          "display_name": "Seismology",
-          "level": 1,
-          "score": 0.3926770091056824
-        },
-        {
-          "id": "https://openalex.org/C13280743",
-          "wikidata": "https://www.wikidata.org/wiki/Q131089",
-          "display_name": "Geodesy",
-          "level": 1,
-          "score": 0.34740525484085083
-        },
-        {
-          "id": "https://openalex.org/C33923547",
-          "wikidata": "https://www.wikidata.org/wiki/Q395",
-          "display_name": "Mathematics",
-          "level": 0,
-          "score": 0.2830239534378052
-        },
-        {
-          "id": "https://openalex.org/C2524010",
-          "wikidata": "https://www.wikidata.org/wiki/Q8087",
-          "display_name": "Geometry",
-          "level": 1,
-          "score": 0.23765957355499268
-        },
-        {
-          "id": "https://openalex.org/C114614502",
-          "wikidata": "https://www.wikidata.org/wiki/Q76592",
-          "display_name": "Combinatorics",
-          "level": 1,
-          "score": 0.14148375391960144
-        },
-        {
-          "id": "https://openalex.org/C121332964",
-          "wikidata": "https://www.wikidata.org/wiki/Q413",
-          "display_name": "Physics",
-          "level": 0,
-          "score": 0.1109595000743866
-        },
-        {
-          "id": "https://openalex.org/C62520636",
-          "wikidata": "https://www.wikidata.org/wiki/Q944",
-          "display_name": "Quantum mechanics",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1007/s13137-023-00214-z",
-          "doi": "https://doi.org/10.1007/s13137-023-00214-z",
-          "is_oa": true,
-          "landing_page_url": "https://doi.org/10.1007/s13137-023-00214-z",
-          "pdf_url": "https://link.springer.com/content/pdf/10.1007/s13137-023-00214-z.pdf",
-          "source": {
-            "id": "https://openalex.org/S110753411",
-            "display_name": "GEM - International Journal on Geomathematics",
-            "issn_l": "1869-2672",
-            "issn": [
-              "1869-2672",
-              "1869-2680"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-b",
-              "jufo-1",
-              "norway-1",
-              "poland-40",
-              "russia-white-list-1"
-            ],
-            "host_organization": "https://openalex.org/P4310319900",
-            "host_organization_name": "Springer Science+Business Media",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310319900",
-              "https://openalex.org/P4310319965"
-            ],
-            "host_organization_lineage_names": [
-              "Springer Science+Business Media",
-              "Springer Nature"
-            ],
-            "type": "journal"
-          },
-          "license": "cc-by",
-          "license_id": "https://openalex.org/licenses/cc-by",
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "GEM - International Journal on Geomathematics",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": {
-        "id": "doi:10.1007/s13137-023-00214-z",
-        "doi": "https://doi.org/10.1007/s13137-023-00214-z",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1007/s13137-023-00214-z",
-        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s13137-023-00214-z.pdf",
-        "source": {
-          "id": "https://openalex.org/S110753411",
-          "display_name": "GEM - International Journal on Geomathematics",
-          "issn_l": "1869-2672",
-          "issn": [
-            "1869-2672",
-            "1869-2680"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-b",
-            "jufo-1",
-            "norway-1",
-            "poland-40",
-            "russia-white-list-1"
-          ],
-          "host_organization": "https://openalex.org/P4310319900",
-          "host_organization_name": "Springer Science+Business Media",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319900",
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Springer Science+Business Media",
-            "Springer Nature"
-          ],
-          "type": "journal"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "GEM - International Journal on Geomathematics",
-        "raw_type": "journal-article"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [
-        {
-          "id": "https://openalex.org/G2471559958",
-          "display_name": null,
-          "funder_award_id": "SF18060",
-          "funder_id": "https://openalex.org/F4320336956",
-          "funder_display_name": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals"
-        },
-        {
-          "id": "https://openalex.org/G5959064157",
-          "display_name": null,
-          "funder_award_id": "SF18060",
-          "funder_id": "https://openalex.org/F4320322323",
-          "funder_display_name": "King Fahd University of Petroleum and Minerals"
-        }
-      ],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320322323",
-          "display_name": "King Fahd University of Petroleum and Minerals",
-          "ror": "https://ror.org/03yez3163"
-        },
-        {
-          "id": "https://openalex.org/F4320336956",
-          "display_name": "College of Petroleum Engineering and Geosciences, King Fahd University of Petroleum and Minerals",
-          "ror": null
-        }
-      ],
-      "has_content": {
-        "grobid_xml": true,
-        "pdf": true
-      },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W4324056902.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W4324056902.grobid-xml"
-      },
-      "referenced_works_count": 13,
-      "referenced_works": [
-        "https://openalex.org/W1608411866",
-        "https://openalex.org/W1996180498",
-        "https://openalex.org/W2032587589",
-        "https://openalex.org/W2066947547",
-        "https://openalex.org/W2127165009",
-        "https://openalex.org/W2140092250",
-        "https://openalex.org/W2767836378",
-        "https://openalex.org/W2928875671",
-        "https://openalex.org/W2939860376",
-        "https://openalex.org/W4236430992",
-        "https://openalex.org/W4252593548",
-        "https://openalex.org/W4280493540",
-        "https://openalex.org/W4303709840"
-      ],
-      "related_works": [
-        "https://openalex.org/W4410049630",
-        "https://openalex.org/W3018925753",
-        "https://openalex.org/W3197033084",
-        "https://openalex.org/W4321600970",
-        "https://openalex.org/W2329904322",
-        "https://openalex.org/W2488411248",
-        "https://openalex.org/W3150531308",
-        "https://openalex.org/W3213710201",
-        "https://openalex.org/W2939860376",
-        "https://openalex.org/W7095268561"
-      ],
-      "abstract_inverted_index": {
-        "Extracting": [
-          0
-        ],
-        "seismic": [
-          1,
-          5,
-          36,
-          56,
-          66,
-          86,
-          102
-        ],
-        "velocities": [
-          2
-        ],
-        "from": [
-          3,
-          40,
-          68
-        ],
-        "recorded": [
-          4
-        ],
-        "data": [
-          6,
-          47,
-          87
-        ],
-        "requires": [
-          7
-        ],
-        "converting": [
-          8
-        ],
-        "the": [
-          9,
-          16,
-          21,
-          35,
-          41,
-          55,
-          65,
-          69,
-          73,
-          76,
-          101,
-          105
-        ],
-        "shot": [
-          10
-        ],
-        "gathers": [
-          11
-        ],
-        "to": [
-          12,
-          29,
-          33,
-          63,
-          99
-        ],
-        "mid-point": [
-          13,
-          42
-        ],
-        "gathers,": [
-          14
-        ],
-        "calculating": [
-          15
-        ],
-        "velocity": [
-          17,
-          22,
-          37,
-          67,
-          103
-        ],
-        "spectrum,": [
-          18
-        ],
-        "and": [
-          19
-        ],
-        "picking": [
-          20
-        ],
-        "values.": [
-          23
-        ],
-        "In": [
-          24
-        ],
-        "this": [
-          25
-        ],
-        "paper,": [
-          26
-        ],
-        "we": [
-          27
-        ],
-        "propose": [
-          28
-        ],
-        "use": [
-          30,
-          45
-        ],
-        "graph": [
-          31,
-          51,
-          74
-        ],
-        "theory": [
-          32
-        ],
-        "extract": [
-          34
-        ],
-        "values": [
-          38
-        ],
-        "directly": [
-          39
-        ],
-        "gathers.": [
-          43
-        ],
-        "We": [
-          44,
-          58
-        ],
-        "spectral": [
-          46
-        ],
-        "of": [
-          48,
-          72,
-          104
-        ],
-        "a": [
-          49,
-          60,
-          84,
-          90
-        ],
-        "weighted": [
-          50
-        ],
-        "model": [
-          52,
-          62
-        ],
-        "for": [
-          53
-        ],
-        "approximating": [
-          54
-        ],
-        "velocity.": [
-          57
-        ],
-        "develop": [
-          59
-        ],
-        "regression": [
-          61
-        ],
-        "predict": [
-          64,
-          100
-        ],
-        "largest": [
-          70
-        ],
-        "eigenvalue": [
-          71
-        ],
-        "representing": [
-          75
-        ],
-        "physical": [
-          77
-        ],
-        "system.": [
-          78
-        ],
-        "The": [
-          79,
-          95
-        ],
-        "approach": [
-          80
-        ],
-        "is": [
-          81
-        ],
-        "tested": [
-          82
-        ],
-        "on": [
-          83
-        ],
-        "synthetic": [
-          85
-        ],
-        "that": [
-          88
-        ],
-        "represent": [
-          89
-        ],
-        "typical": [
-          91
-        ],
-        "near-surface": [
-          92
-        ],
-        "geological": [
-          93
-        ],
-        "situation.": [
-          94
-        ],
-        "method": [
-          96
-        ],
-        "was": [
-          97
-        ],
-        "able": [
-          98
-        ],
-        "second": [
-          106
-        ],
-        "layer": [
-          107
-        ],
-        "with": [
-          108
-        ],
-        "99.4%": [
-          109
-        ],
-        "accuracy.": [
-          110
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4324056902",
-      "counts_by_year": [
-        {
-          "year": 2025,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2023-03-14T00:00:00"
     },
     {
       "id": "https://openalex.org/W2985484151",
@@ -123610,8 +123622,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -127108,8 +127120,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.5378999710083008,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.5378999710083008
         }
       ],
       "study_designs": [],
@@ -140336,8 +140348,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -149954,13 +149966,13 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.9786999821662903
         },
         {
           "id": "https://metadata.un.org/sdg/7",
-          "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -155585,8 +155597,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.4943999946117401,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.4943999946117401
         }
       ],
       "study_designs": [],
@@ -159223,8 +159235,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -160065,14 +160077,14 @@
         "https://openalex.org/I134085113"
       ],
       "apc_list": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "apc_paid": {
-        "value": 3090,
+        "value": 3190,
         "currency": "USD",
-        "value_usd": 3090
+        "value_usd": 3190
       },
       "fwci": 0,
       "is_authors_truncated": false,
@@ -161134,7 +161146,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7162439439",
       "counts_by_year": [],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2026-05-27T00:00:00"
     },
     {
@@ -161687,8 +161699,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/13",
-          "score": 0.685699999332428,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],

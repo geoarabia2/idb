@@ -11,7 +11,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5002041459",
     "year": 2025,
-    "citations": 11
+    "citations": 12
   },
   {
     "authorId": "A5002041459",
@@ -500,6 +500,11 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5010401681",
+    "year": 2020,
+    "citations": 4
+  },
+  {
+    "authorId": "A5010401681",
     "year": 2001,
     "citations": 4
   },
@@ -526,11 +531,6 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5010401681",
     "year": 2001,
-    "citations": 3
-  },
-  {
-    "authorId": "A5010401681",
-    "year": 2020,
     "citations": 3
   },
   {
@@ -1501,7 +1501,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5013195813",
     "year": 2022,
-    "citations": 129
+    "citations": 130
   },
   {
     "authorId": "A5013195813",
@@ -1630,6 +1630,11 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5013195813",
+    "year": 2002,
+    "citations": 33
+  },
+  {
+    "authorId": "A5013195813",
     "year": 2007,
     "citations": 31
   },
@@ -1642,11 +1647,6 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
     "authorId": "A5013195813",
     "year": 2024,
     "citations": 10
-  },
-  {
-    "authorId": "A5013195813",
-    "year": 2002,
-    "citations": 31
   },
   {
     "authorId": "A5013195813",
@@ -1831,7 +1831,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5014657720",
     "year": 2025,
-    "citations": 10
+    "citations": 11
   },
   {
     "authorId": "A5014657720",
@@ -2111,7 +2111,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5027197211",
     "year": 2022,
-    "citations": 38
+    "citations": 39
   },
   {
     "authorId": "A5027197211",
@@ -2170,13 +2170,13 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5027197211",
-    "year": 2024,
-    "citations": 13
+    "year": 2022,
+    "citations": 21
   },
   {
     "authorId": "A5027197211",
-    "year": 2022,
-    "citations": 21
+    "year": 2024,
+    "citations": 13
   },
   {
     "authorId": "A5027197211",
@@ -2235,16 +2235,6 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5027197211",
-    "year": 2024,
-    "citations": 8
-  },
-  {
-    "authorId": "A5027197211",
-    "year": 2024,
-    "citations": 8
-  },
-  {
-    "authorId": "A5027197211",
     "year": 2025,
     "citations": 3
   },
@@ -2252,6 +2242,16 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
     "authorId": "A5027197211",
     "year": 2020,
     "citations": 17
+  },
+  {
+    "authorId": "A5027197211",
+    "year": 2024,
+    "citations": 8
+  },
+  {
+    "authorId": "A5027197211",
+    "year": 2024,
+    "citations": 8
   },
   {
     "authorId": "A5027197211",
@@ -2365,13 +2365,13 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5027197211",
-    "year": 2019,
+    "year": 2023,
     "citations": 4
   },
   {
     "authorId": "A5027197211",
-    "year": 2023,
-    "citations": 3
+    "year": 2019,
+    "citations": 4
   },
   {
     "authorId": "A5027197211",
@@ -3075,6 +3075,11 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5034568196",
+    "year": 2025,
+    "citations": 12
+  },
+  {
+    "authorId": "A5034568196",
     "year": 2026,
     "citations": 2
   },
@@ -3087,11 +3092,6 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
     "authorId": "A5034568196",
     "year": 2023,
     "citations": 30
-  },
-  {
-    "authorId": "A5034568196",
-    "year": 2025,
-    "citations": 11
   },
   {
     "authorId": "A5034568196",
@@ -3195,11 +3195,6 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5034568196",
-    "year": 2024,
-    "citations": 4
-  },
-  {
-    "authorId": "A5034568196",
     "year": 2025,
     "citations": 1
   },
@@ -3217,6 +3212,11 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
     "authorId": "A5034568196",
     "year": 2019,
     "citations": 7
+  },
+  {
+    "authorId": "A5034568196",
+    "year": 2024,
+    "citations": 4
   },
   {
     "authorId": "A5034568196",
@@ -4506,7 +4506,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5038965329",
     "year": 1990,
-    "citations": 219
+    "citations": 220
   },
   {
     "authorId": "A5038965329",
@@ -4526,7 +4526,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5038965329",
     "year": 2005,
-    "citations": 92
+    "citations": 93
   },
   {
     "authorId": "A5038965329",
@@ -4626,7 +4626,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5039010638",
     "year": 2024,
-    "citations": 25
+    "citations": 26
   },
   {
     "authorId": "A5039010638",
@@ -5340,13 +5340,13 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5040147688",
-    "year": 2024,
-    "citations": 8
+    "year": 2025,
+    "citations": 3
   },
   {
     "authorId": "A5040147688",
-    "year": 2025,
-    "citations": 3
+    "year": 2024,
+    "citations": 8
   },
   {
     "authorId": "A5040147688",
@@ -5435,17 +5435,17 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5040147688",
-    "year": 2013,
-    "citations": 2
-  },
-  {
-    "authorId": "A5040147688",
-    "year": 2013,
-    "citations": 2
-  },
-  {
-    "authorId": "A5040147688",
     "year": 2018,
+    "citations": 3
+  },
+  {
+    "authorId": "A5040147688",
+    "year": 2013,
+    "citations": 2
+  },
+  {
+    "authorId": "A5040147688",
+    "year": 2013,
     "citations": 2
   },
   {
@@ -7315,13 +7315,13 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5052123503",
-    "year": 2025,
-    "citations": 1
+    "year": 2022,
+    "citations": 7
   },
   {
     "authorId": "A5052123503",
-    "year": 2022,
-    "citations": 7
+    "year": 2025,
+    "citations": 1
   },
   {
     "authorId": "A5052123503",
@@ -7456,7 +7456,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5054134454",
     "year": 2001,
-    "citations": 611
+    "citations": 612
   },
   {
     "authorId": "A5054134454",
@@ -7571,7 +7571,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5054427253",
     "year": 2014,
-    "citations": 69
+    "citations": 70
   },
   {
     "authorId": "A5054427253",
@@ -7695,6 +7695,11 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5054922583",
+    "year": 2018,
+    "citations": 40
+  },
+  {
+    "authorId": "A5054922583",
     "year": 2022,
     "citations": 32
   },
@@ -7702,11 +7707,6 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
     "authorId": "A5054922583",
     "year": 2025,
     "citations": 8
-  },
-  {
-    "authorId": "A5054922583",
-    "year": 2018,
-    "citations": 40
   },
   {
     "authorId": "A5054922583",
@@ -8140,17 +8140,17 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5054922583",
-    "year": 2019,
-    "citations": 1
-  },
-  {
-    "authorId": "A5054922583",
-    "year": 2019,
-    "citations": 1
-  },
-  {
-    "authorId": "A5054922583",
     "year": 2023,
+    "citations": 1
+  },
+  {
+    "authorId": "A5054922583",
+    "year": 2019,
+    "citations": 1
+  },
+  {
+    "authorId": "A5054922583",
+    "year": 2019,
     "citations": 1
   },
   {
@@ -8661,7 +8661,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5059881838",
     "year": 2020,
-    "citations": 88
+    "citations": 89
   },
   {
     "authorId": "A5059881838",
@@ -8686,7 +8686,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5059881838",
     "year": 2023,
-    "citations": 39
+    "citations": 41
   },
   {
     "authorId": "A5059881838",
@@ -8716,7 +8716,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5059881838",
     "year": 2022,
-    "citations": 40
+    "citations": 42
   },
   {
     "authorId": "A5059881838",
@@ -8746,7 +8746,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5059881838",
     "year": 2022,
-    "citations": 31
+    "citations": 32
   },
   {
     "authorId": "A5059881838",
@@ -8825,13 +8825,13 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5059881838",
-    "year": 2024,
-    "citations": 8
+    "year": 2025,
+    "citations": 3
   },
   {
     "authorId": "A5059881838",
-    "year": 2025,
-    "citations": 3
+    "year": 2024,
+    "citations": 8
   },
   {
     "authorId": "A5059881838",
@@ -9261,7 +9261,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5070411489",
     "year": 2023,
-    "citations": 14
+    "citations": 15
   },
   {
     "authorId": "A5070411489",
@@ -9420,12 +9420,12 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5070411489",
-    "year": 2018,
-    "citations": 2
+    "year": 2020,
+    "citations": 3
   },
   {
     "authorId": "A5070411489",
-    "year": 2020,
+    "year": 2018,
     "citations": 2
   },
   {
@@ -9616,7 +9616,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5071165005",
     "year": 2025,
-    "citations": 10
+    "citations": 11
   },
   {
     "authorId": "A5071165005",
@@ -9686,7 +9686,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5074794653",
     "year": 2026,
-    "citations": 49
+    "citations": 50
   },
   {
     "authorId": "A5074794653",
@@ -9711,22 +9711,17 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5074794653",
     "year": 2022,
-    "citations": 57
+    "citations": 58
   },
   {
     "authorId": "A5074794653",
     "year": 2023,
-    "citations": 46
+    "citations": 47
   },
   {
     "authorId": "A5074794653",
     "year": 2025,
     "citations": 17
-  },
-  {
-    "authorId": "A5074794653",
-    "year": 2024,
-    "citations": 26
   },
   {
     "authorId": "A5074794653",
@@ -9742,6 +9737,11 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
     "authorId": "A5074794653",
     "year": 2026,
     "citations": 2
+  },
+  {
+    "authorId": "A5074794653",
+    "year": 2024,
+    "citations": 26
   },
   {
     "authorId": "A5074794653",
@@ -10251,12 +10251,12 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5079903196",
     "year": 2023,
-    "citations": 131
+    "citations": 132
   },
   {
     "authorId": "A5079903196",
     "year": 2024,
-    "citations": 56
+    "citations": 57
   },
   {
     "authorId": "A5079903196",
@@ -10296,7 +10296,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5079903196",
     "year": 2024,
-    "citations": 25
+    "citations": 26
   },
   {
     "authorId": "A5079903196",
@@ -10355,18 +10355,18 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   },
   {
     "authorId": "A5079903196",
+    "year": 2025,
+    "citations": 3
+  },
+  {
+    "authorId": "A5079903196",
+    "year": 2025,
+    "citations": 3
+  },
+  {
+    "authorId": "A5079903196",
     "year": 2024,
     "citations": 8
-  },
-  {
-    "authorId": "A5079903196",
-    "year": 2025,
-    "citations": 3
-  },
-  {
-    "authorId": "A5079903196",
-    "year": 2025,
-    "citations": 3
   },
   {
     "authorId": "A5079903196",
@@ -10601,7 +10601,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5081695998",
     "year": 2020,
-    "citations": 38
+    "citations": 39
   },
   {
     "authorId": "A5081695998",
@@ -10666,12 +10666,12 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5081811780",
     "year": 2007,
-    "citations": 237
+    "citations": 239
   },
   {
     "authorId": "A5081811780",
     "year": 1989,
-    "citations": 161
+    "citations": 162
   },
   {
     "authorId": "A5081811780",
@@ -10681,7 +10681,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5081811780",
     "year": 1988,
-    "citations": 138
+    "citations": 139
   },
   {
     "authorId": "A5081811780",
@@ -10701,7 +10701,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5081811780",
     "year": 1991,
-    "citations": 74
+    "citations": 75
   },
   {
     "authorId": "A5081811780",
@@ -11241,7 +11241,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5085007251",
     "year": 2010,
-    "citations": 906
+    "citations": 907
   },
   {
     "authorId": "A5085007251",
@@ -11456,7 +11456,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5102809672",
     "year": 1994,
-    "citations": 73
+    "citations": 74
   },
   {
     "authorId": "A5102809672",
@@ -11481,7 +11481,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5102809672",
     "year": 2001,
-    "citations": 65
+    "citations": 66
   },
   {
     "authorId": "A5102809672",
@@ -11521,7 +11521,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5102809672",
     "year": 2007,
-    "citations": 21
+    "citations": 22
   },
   {
     "authorId": "A5102809672",
@@ -11641,7 +11641,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5103098706",
     "year": 2013,
-    "citations": 121
+    "citations": 122
   },
   {
     "authorId": "A5103098706",
@@ -11656,7 +11656,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5103098706",
     "year": 2018,
-    "citations": 96
+    "citations": 97
   },
   {
     "authorId": "A5103098706",

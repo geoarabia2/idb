@@ -13,7 +13,7 @@
     ],
     "full_name": "Kanfar, Rayan",
     "works_count": 7,
-    "cited_by_count": 182,
+    "cited_by_count": 183,
     "summary_stats": {
       "2yr_mean_citedness": 6,
       "h_index": 5,
@@ -319,7 +319,7 @@
         "year": 2026,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 67
+        "cited_by_count": 68
       }
     ],
     "display_name_alternatives": [
@@ -329,7 +329,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5071165005",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5071165005",
-    "updated_date": "2026-12-08T16:29:08",
+    "updated_date": "2026-12-09T09:54:34",
     "created_date": "2020-02-07T00:00:00"
   },
   "works": [
@@ -945,9 +945,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.685699999332428,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.685699999332428
         }
       ],
       "study_designs": [],
@@ -1308,13 +1308,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 19.3687,
+      "fwci": 19.5667,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 83,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99937206,
+        "value": 0.9993785,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -2813,19 +2813,19 @@
         "currency": "USD",
         "value_usd": 3640
       },
-      "fwci": 5.8046,
+      "fwci": 6.2293,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 15,
+      "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96761548,
+        "value": 0.97171298,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 96,
-        "max": 97
+        "min": 97,
+        "max": 98
       },
       "biblio": {
         "volume": "258",
@@ -4039,10 +4039,10 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 15
+          "cited_by_count": 16
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2025-12-12T00:00:00"
     },
     {
@@ -4379,13 +4379,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.3997,
+      "fwci": 3.7263,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 10,
+      "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92801638,
+        "value": 0.93911007,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -5104,14 +5104,14 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2025,
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2025-02-02T00:00:00"
     },
     {
