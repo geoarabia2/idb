@@ -22,7 +22,7 @@
     ],
     "full_name": "Johnson, Peter Roland Andrew",
     "works_count": 64,
-    "cited_by_count": 6178,
+    "cited_by_count": 6193,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 31,
@@ -231,7 +231,7 @@
       {
         "id": "https://openalex.org/T13205",
         "display_name": "Geological and Geophysical Studies Worldwide",
-        "value": 0.0000711,
+        "value": 0.000071,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -248,7 +248,7 @@
       {
         "id": "https://openalex.org/T10001",
         "display_name": "Geological and Geochemical Analysis",
-        "value": 0.0000674,
+        "value": 0.0000673,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -265,7 +265,7 @@
       {
         "id": "https://openalex.org/T13177",
         "display_name": "Geological and Geophysical Studies",
-        "value": 0.0000522,
+        "value": 0.0000521,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -282,7 +282,7 @@
       {
         "id": "https://openalex.org/T12157",
         "display_name": "Geochemistry and Geologic Mapping",
-        "value": 0.0000463,
+        "value": 0.0000462,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -316,33 +316,38 @@
     ],
     "x_concepts": [
       {
-        "id": "150999391",
+        "id": "https://openalex.org/C150999391",
         "wikidata": "https://www.wikidata.org/wiki/Q509037",
         "display_name": "Terrane",
+        "level": 3,
         "score": 0.9566919803619385
       },
       {
-        "id": "127313418",
+        "id": "https://openalex.org/C127313418",
         "wikidata": "https://www.wikidata.org/wiki/Q1069",
         "display_name": "Geology",
+        "level": 0,
         "score": 0.943726122379303
       },
       {
-        "id": "17409809",
+        "id": "https://openalex.org/C17409809",
         "wikidata": "https://www.wikidata.org/wiki/Q161764",
         "display_name": "Geochemistry",
+        "level": 1,
         "score": 0.7983607649803162
       },
       {
-        "id": "151730666",
+        "id": "https://openalex.org/C151730666",
         "wikidata": "https://www.wikidata.org/wiki/Q7205",
         "display_name": "Paleontology",
+        "level": 1,
         "score": 0.737407386302948
       },
       {
-        "id": "77928131",
+        "id": "https://openalex.org/C77928131",
         "wikidata": "https://www.wikidata.org/wiki/Q193343",
         "display_name": "Tectonics",
+        "level": 2,
         "score": 0.7334078550338745
       }
     ],
@@ -495,7 +500,7 @@
         "year": 2017,
         "works_count": 6,
         "oa_works_count": 2,
-        "cited_by_count": 323
+        "cited_by_count": 324
       },
       {
         "year": 2018,
@@ -507,7 +512,7 @@
         "year": 2019,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 378
+        "cited_by_count": 379
       },
       {
         "year": 2020,
@@ -525,13 +530,13 @@
         "year": 2022,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 448
+        "cited_by_count": 449
       },
       {
         "year": 2023,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 468
+        "cited_by_count": 470
       },
       {
         "year": 2024,
@@ -543,7 +548,7 @@
         "year": 2025,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 582
+        "cited_by_count": 583
       },
       {
         "year": 2026,
@@ -568,7 +573,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5103098706",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5103098706",
-    "updated_date": "2026-12-09T09:54:34",
+    "updated_date": "2026-12-10T09:15:10",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -665,7 +670,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "P.R. Johnson",
@@ -1004,13 +1011,13 @@
         "value_usd": 3370
       },
       "apc_paid": null,
-      "fwci": 20.8888,
+      "fwci": 20.8653,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 884,
+      "cited_by_count": 885,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99890949,
+        "value": 0.99883214,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -1465,8 +1472,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 283,
@@ -1831,7 +1838,7 @@
           "cited_by_count": 16
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -2271,7 +2278,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "P.R. Johnson",
@@ -2554,10 +2563,10 @@
         "currency": "USD",
         "value_usd": 3370
       },
-      "fwci": 2.851,
+      "fwci": 2.8453,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 865,
+      "cited_by_count": 866,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0.92592593,
@@ -3077,8 +3086,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 288,
@@ -4152,7 +4161,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 60
+          "cited_by_count": 61
         },
         {
           "year": 2021,
@@ -4191,7 +4200,7 @@
           "cited_by_count": 11
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4328,7 +4337,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter Johnson",
@@ -4359,10 +4370,10 @@
         "value_usd": 5120
       },
       "apc_paid": null,
-      "fwci": 41.9732,
+      "fwci": 41.8029,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 781,
+      "cited_by_count": 782,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 1,
@@ -4767,8 +4778,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 183,
@@ -4978,7 +4989,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 71
+          "cited_by_count": 72
         },
         {
           "year": 2024,
@@ -5033,7 +5044,7 @@
           "cited_by_count": 16
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5125,13 +5136,15 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
           "raw_affiliation_strings": [
             "Saudi Geological Survey\rPO Box 54141, Jiddah 21514, Saudi Arabia",
-            "Saudi Geological Survey#N#PO Box 54141, Jiddah 21514, Saudi Arabia#N#petergeo@dmp.net.sa"
+            "Saudi Geological Survey PO Box 54141, Jiddah 21514, Saudi Arabia petergeo@dmp.net.sa"
           ],
           "raw_orcid": null,
           "affiliations": [
@@ -5140,7 +5153,7 @@
               "institution_ids": []
             },
             {
-              "raw_affiliation_string": "Saudi Geological Survey#N#PO Box 54141, Jiddah 21514, Saudi Arabia#N#petergeo@dmp.net.sa",
+              "raw_affiliation_string": "Saudi Geological Survey PO Box 54141, Jiddah 21514, Saudi Arabia petergeo@dmp.net.sa",
               "institution_ids": []
             }
           ]
@@ -5175,7 +5188,7 @@
           "raw_author_name": "Beraki Woldehaimanot",
           "raw_affiliation_strings": [
             "College of Science, University of Asmara\rPO Box 1220, Asmara, Eritrea",
-            "College of Science, University of Asmara#N#PO Box 1220, Asmara, Eritrea#N#beraki@asmaram.uoa.edu.er"
+            "College of Science, University of Asmara PO Box 1220, Asmara, Eritrea beraki@asmaram.uoa.edu.er"
           ],
           "raw_orcid": null,
           "affiliations": [
@@ -5186,7 +5199,7 @@
               ]
             },
             {
-              "raw_affiliation_string": "College of Science, University of Asmara#N#PO Box 1220, Asmara, Eritrea#N#beraki@asmaram.uoa.edu.er",
+              "raw_affiliation_string": "College of Science, University of Asmara PO Box 1220, Asmara, Eritrea beraki@asmaram.uoa.edu.er",
               "institution_ids": [
                 "https://openalex.org/I86539363"
               ]
@@ -5195,19 +5208,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 1,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.2806,
+      "fwci": 6.2374,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 552,
+      "cited_by_count": 555,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97351351,
+        "value": 0.97254351,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -5484,8 +5497,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 151,
@@ -6168,7 +6181,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 36
+          "cited_by_count": 37
         },
         {
           "year": 2018,
@@ -6199,7 +6212,7 @@
           "cited_by_count": 12
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -6331,7 +6344,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -6400,7 +6415,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "ZA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Bisrat Yibas",
@@ -6417,19 +6434,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
+      "countries_distinct_count": 4,
       "institutions_distinct_count": 2,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 9.373,
+      "fwci": 9.3494,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 362,
+      "cited_by_count": 363,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98986486,
+        "value": 0.98819562,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6651,8 +6668,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 74,
@@ -6761,7 +6778,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 18
+          "cited_by_count": 19
         },
         {
           "year": 2022,
@@ -6808,7 +6825,7 @@
           "cited_by_count": 14
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -7071,7 +7088,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "P.R. Johnson",
@@ -7088,7 +7107,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
+      "countries_distinct_count": 3,
       "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5020686584"
@@ -7102,13 +7121,13 @@
         "value_usd": 4670
       },
       "apc_paid": null,
-      "fwci": 6.4389,
+      "fwci": 6.6291,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 306,
+      "cited_by_count": 307,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97291218,
+        "value": 0.97426022,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7432,8 +7451,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 59,
@@ -7574,7 +7593,7 @@
           "cited_by_count": 7
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -7787,7 +7806,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "J. P. Liegeois",
@@ -7815,7 +7836,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "P. R. Johnson",
@@ -7926,7 +7949,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 3,
+      "countries_distinct_count": 4,
       "institutions_distinct_count": 3,
       "corresponding_author_ids": [
         "https://openalex.org/A5032099830"
@@ -7937,13 +7960,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.7913,
+      "fwci": 5.7808,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 199,
+      "cited_by_count": 200,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96381862,
+        "value": 0.96376585,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8280,8 +8303,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2150913154.pdf",
@@ -8957,7 +8980,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 16
+          "cited_by_count": 17
         },
         {
           "year": 2016,
@@ -8980,7 +9003,7 @@
           "cited_by_count": 10
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -9135,7 +9158,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -9248,7 +9273,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 3,
+      "countries_distinct_count": 4,
       "institutions_distinct_count": 5,
       "corresponding_author_ids": [
         "https://openalex.org/A5056332242"
@@ -9263,13 +9288,13 @@
         "value_usd": 3300
       },
       "apc_paid": null,
-      "fwci": 5.0787,
+      "fwci": 5.0808,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 115,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97219035,
+        "value": 0.97243192,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -9588,8 +9613,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 192,
@@ -9831,7 +9856,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2019-06-27T00:00:00"
     },
     {
@@ -10009,7 +10034,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter R Johnson",
@@ -10026,7 +10053,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5035240990"
@@ -10040,13 +10067,13 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 0.5461,
+      "fwci": 0.5424,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 168,
+      "cited_by_count": 169,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61383784,
+        "value": 0.61290671,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10388,8 +10415,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 22,
@@ -10493,7 +10520,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -10587,7 +10614,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Peter Johnson",
@@ -10815,13 +10844,13 @@
         "currency": "CHF",
         "value_usd": 2172
       },
-      "fwci": 3.4585,
+      "fwci": 3.4525,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 122,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9150904,
+        "value": 0.91483001,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -11215,8 +11244,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 78,
@@ -11871,7 +11900,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11958,7 +11987,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -11975,7 +12006,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 1,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [
         "https://openalex.org/A5103098706"
@@ -11983,13 +12014,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.6118,
+      "fwci": 3.5921,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 120,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92002162,
+        "value": 0.91936141,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -12297,8 +12328,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2064300797.pdf",
@@ -13167,7 +13198,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -13431,7 +13462,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -13462,13 +13495,13 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 2.8934,
+      "fwci": 2.8876,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 109,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90527231,
+        "value": 0.90605003,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -13750,8 +13783,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -13907,7 +13940,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -14002,7 +14035,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "P.R. Johnson",
@@ -14155,7 +14190,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "CA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "C.T. Barrie",
@@ -14181,7 +14218,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "R.D. Hamer",
@@ -14198,19 +14237,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
+      "countries_distinct_count": 4,
       "institutions_distinct_count": 3,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.8993,
+      "fwci": 2.8846,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 101,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90425141,
+        "value": 0.90348665,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -14465,8 +14504,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 45,
@@ -15205,7 +15244,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2017-11-10T00:00:00"
     },
     {
@@ -15338,7 +15377,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -15365,7 +15406,7 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 10.3578,
+      "fwci": 10.3147,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 97,
@@ -15698,8 +15739,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 105,
@@ -15862,7 +15903,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2018-12-11T00:00:00"
     },
     {
@@ -16063,7 +16104,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "P. R. Johnson",
@@ -16152,13 +16195,13 @@
         "value_usd": 4190
       },
       "apc_paid": null,
-      "fwci": 3.7041,
+      "fwci": 3.6997,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 87,
+      "cited_by_count": 88,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91908288,
+        "value": 0.91891169,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -16466,8 +16509,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 142,
@@ -17157,7 +17200,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 23
+          "cited_by_count": 24
         },
         {
           "year": 2022,
@@ -17184,7 +17227,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-11-30T00:00:00"
     },
     {
@@ -17332,7 +17375,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mahrous M. Abu El-Enen",
@@ -17528,7 +17573,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Fayek H. Kattan",
@@ -17638,7 +17685,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Saad M. Al Garni",
@@ -17664,7 +17713,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mohammed B. Elkomi",
@@ -17692,7 +17743,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -17759,7 +17812,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Fahd M.H. Harbi",
@@ -17785,7 +17840,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Nawaf N. Rimi",
@@ -17811,7 +17868,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Ashraf N. Al Qubsani",
@@ -17837,7 +17896,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Wadee A. Kashghari",
@@ -17873,13 +17934,13 @@
         "currency": "USD",
         "value_usd": 5120
       },
-      "fwci": 5.4386,
+      "fwci": 5.5027,
       "is_authors_truncated": false,
-      "has_fulltext": false,
+      "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94104585,
+        "value": 0.94178926,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -18257,13 +18318,17 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": true,
+        "pdf": true
       },
-      "content_urls": null,
-      "referenced_works_count": 121,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W7202169806.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W7202169806.grobid-xml"
+      },
+      "referenced_works_count": 124,
       "referenced_works": [
         "https://openalex.org/W135661281",
+        "https://openalex.org/W200608550",
         "https://openalex.org/W397990422",
         "https://openalex.org/W1488157699",
         "https://openalex.org/W1534191068",
@@ -18341,6 +18406,7 @@
         "https://openalex.org/W2782406074",
         "https://openalex.org/W2794137943",
         "https://openalex.org/W2795250968",
+        "https://openalex.org/W2970027149",
         "https://openalex.org/W2979223134",
         "https://openalex.org/W2999006960",
         "https://openalex.org/W3007306544",
@@ -18355,6 +18421,7 @@
         "https://openalex.org/W3205436623",
         "https://openalex.org/W4214911357",
         "https://openalex.org/W4225001827",
+        "https://openalex.org/W4225006738",
         "https://openalex.org/W4226051093",
         "https://openalex.org/W4226090706",
         "https://openalex.org/W4306194637",
@@ -18922,7 +18989,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2026-08-12T00:00:00"
     },
     {
@@ -19016,7 +19083,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -19033,7 +19102,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 1,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [
         "https://openalex.org/A5103098706"
@@ -19045,13 +19114,13 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 2.2008,
+      "fwci": 2.1695,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 132,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83721683,
+        "value": 0.83547725,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19373,8 +19442,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 37,
@@ -19492,1358 +19561,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2013617939",
-      "doi": "https://doi.org/10.1007/s00531-009-0427-3",
-      "title": "Neoproterozoic diamictite in the Eastern Desert of Egypt and Northern Saudi Arabia: evidence of ~750 Ma glaciation in the Arabian–Nubian Shield?",
-      "display_name": "Neoproterozoic diamictite in the Eastern Desert of Egypt and Northern Saudi Arabia: evidence of ~750 Ma glaciation in the Arabian–Nubian Shield?",
-      "alternate_titles": [],
-      "publication_year": 2009,
-      "publication_date": "2009-02-26",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W2013617939",
-        "doi": "https://doi.org/10.1007/s00531-009-0427-3",
-        "mag": "2013617939"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1007/s00531-009-0427-3",
-        "doi": "https://doi.org/10.1007/s00531-009-0427-3",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1007/s00531-009-0427-3",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S94429145",
-          "display_name": "International Journal of Earth Sciences",
-          "issn_l": "1437-3254",
-          "issn": [
-            "1437-3254",
-            "1437-3262"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "anvur-scientific",
-            "cwts-core",
-            "dongbi-c",
-            "jufo-1",
-            "norway-1",
-            "poland-100",
-            "russia-white-list-1"
-          ],
-          "host_organization": "https://openalex.org/P4310319900",
-          "host_organization_name": "Springer Science+Business Media",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319900",
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Springer Science+Business Media",
-            "Springer Nature"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "International Journal of Earth Sciences",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2013617939"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5072203156",
-            "display_name": "Kamal Ahmed Ali",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-7332-7843",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-7332-7843"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I162577319",
-              "display_name": "The University of Texas at Dallas",
-              "ror": "https://ror.org/049emcs32",
-              "country_code": "US",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I162577319"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Kamal A. Ali",
-          "raw_affiliation_strings": [
-            "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
-            "University of Texas at Dallas"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
-              "institution_ids": [
-                "https://openalex.org/I162577319"
-              ]
-            },
-            {
-              "raw_affiliation_string": "University of Texas at Dallas",
-              "institution_ids": [
-                "https://openalex.org/I162577319"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5035240990",
-            "display_name": "Robert J. Stern",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-8083-4632",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-8083-4632"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I162577319",
-              "display_name": "The University of Texas at Dallas",
-              "ror": "https://ror.org/049emcs32",
-              "country_code": "US",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I162577319"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Robert J. Stern",
-          "raw_affiliation_strings": [
-            "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
-            "Department of Geosciences, University of Texas at Dallas,Richardson,USA"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
-              "institution_ids": [
-                "https://openalex.org/I162577319"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Department of Geosciences, University of Texas at Dallas,Richardson,USA",
-              "institution_ids": [
-                "https://openalex.org/I162577319"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5088101750",
-            "display_name": "William I. Manton",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I162577319",
-              "display_name": "The University of Texas at Dallas",
-              "ror": "https://ror.org/049emcs32",
-              "country_code": "US",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I162577319"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "William I. Manton",
-          "raw_affiliation_strings": [
-            "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
-            "Department of Geosciences, University of Texas at Dallas,Richardson,USA"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
-              "institution_ids": [
-                "https://openalex.org/I162577319"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Department of Geosciences, University of Texas at Dallas,Richardson,USA",
-              "institution_ids": [
-                "https://openalex.org/I162577319"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5103098706",
-            "display_name": "Peter R. Johnson",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4697-3882",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4697-3882"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Peter R. Johnson",
-          "raw_affiliation_strings": [
-            "Geological Consulting, Johnson and Vranas Associates Ltd, 1242 Tenth Street, NW, Washington, DC, 20001-4214, USA",
-            "Geological Consulting, Johnson and Vranas Associates Ltd, Washington, USA"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geological Consulting, Johnson and Vranas Associates Ltd, 1242 Tenth Street, NW, Washington, DC, 20001-4214, USA",
-              "institution_ids": []
-            },
-            {
-              "raw_affiliation_string": "Geological Consulting, Johnson and Vranas Associates Ltd, Washington, USA",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5056577179",
-            "display_name": "Sumit K. Mukherjee",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I162577319",
-              "display_name": "The University of Texas at Dallas",
-              "ror": "https://ror.org/049emcs32",
-              "country_code": "US",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I162577319"
-              ]
-            }
-          ],
-          "countries": [
-            "US"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Sumit K. Mukherjee",
-          "raw_affiliation_strings": [
-            "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
-            "University of Texas at Dallas"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
-              "institution_ids": [
-                "https://openalex.org/I162577319"
-              ]
-            },
-            {
-              "raw_affiliation_string": "University of Texas at Dallas",
-              "institution_ids": [
-                "https://openalex.org/I162577319"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5072203156"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I162577319"
-      ],
-      "apc_list": {
-        "value": 3990,
-        "currency": "USD",
-        "value_usd": 3990
-      },
-      "apc_paid": null,
-      "fwci": 3.3447,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 99,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.90248462,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 96,
-        "max": 97
-      },
-      "biblio": {
-        "volume": "99",
-        "issue": "4",
-        "first_page": "705",
-        "last_page": "726"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10001",
-        "display_name": "Geological and Geochemical Analysis",
-        "score": 0.9872999787330627,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1906",
-          "display_name": "Geochemistry and Petrology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10001",
-          "display_name": "Geological and Geochemical Analysis",
-          "score": 0.9872999787330627,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.005100000184029341,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11740",
-          "display_name": "Geochemistry and Elemental Analysis",
-          "score": 0.00279999990016222,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/sturtian-glaciation",
-          "display_name": "Sturtian glaciation",
-          "score": 0.8930000066757202
-        },
-        {
-          "id": "https://openalex.org/keywords/snowball-earth",
-          "display_name": "Snowball Earth",
-          "score": 0.8820000290870667
-        },
-        {
-          "id": "https://openalex.org/keywords/cryogenian",
-          "display_name": "Cryogenian",
-          "score": 0.656000018119812
-        },
-        {
-          "id": "https://openalex.org/keywords/arabian-nubian-shield",
-          "display_name": "Arabian-Nubian Shield",
-          "score": 0.8309999704360962
-        },
-        {
-          "id": "https://openalex.org/keywords/zircon-u-pb-geochronology",
-          "display_name": "zircon U-Pb geochronology",
-          "score": 0.9150000214576721
-        },
-        {
-          "id": "https://openalex.org/keywords/eastern-desert-of-egypt",
-          "display_name": "Eastern Desert of Egypt",
-          "score": 0.7269999980926514
-        },
-        {
-          "id": "https://openalex.org/keywords/saharan-metacraton",
-          "display_name": "Saharan Metacraton",
-          "score": 0.8489999771118164
-        },
-        {
-          "id": "https://openalex.org/keywords/paleoclimate",
-          "display_name": "paleoclimate",
-          "score": 0.4790000021457672
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C2778648423",
-          "wikidata": "https://www.wikidata.org/wiki/Q840899",
-          "display_name": "Diamictite",
-          "level": 4,
-          "score": 0.9873565435409546
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.9041308164596558
-        },
-        {
-          "id": "https://openalex.org/C2778849375",
-          "wikidata": "https://www.wikidata.org/wiki/Q178928",
-          "display_name": "Zircon",
-          "level": 2,
-          "score": 0.7643969655036926
-        },
-        {
-          "id": "https://openalex.org/C138170599",
-          "wikidata": "https://www.wikidata.org/wiki/Q612133",
-          "display_name": "Clastic rock",
-          "level": 3,
-          "score": 0.6690899133682251
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.6682145595550537
-        },
-        {
-          "id": "https://openalex.org/C59235061",
-          "wikidata": "https://www.wikidata.org/wiki/Q289600",
-          "display_name": "Petrography",
-          "level": 2,
-          "score": 0.5586000084877014
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.4791940152645111
-        },
-        {
-          "id": "https://openalex.org/C168816792",
-          "wikidata": "https://www.wikidata.org/wiki/Q214689",
-          "display_name": "Snowball Earth",
-          "level": 3,
-          "score": 0.46111205220222473
-        },
-        {
-          "id": "https://openalex.org/C171991868",
-          "wikidata": "https://www.wikidata.org/wiki/Q304213",
-          "display_name": "Banded iron formation",
-          "level": 3,
-          "score": 0.45640599727630615
-        },
-        {
-          "id": "https://openalex.org/C15739521",
-          "wikidata": "https://www.wikidata.org/wiki/Q602963",
-          "display_name": "Glacial period",
-          "level": 2,
-          "score": 0.43828973174095154
-        },
-        {
-          "id": "https://openalex.org/C173776410",
-          "wikidata": "https://www.wikidata.org/wiki/Q103910",
-          "display_name": "Precambrian",
-          "level": 2,
-          "score": 0.3157934546470642
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.21415328979492188
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1007/s00531-009-0427-3",
-          "doi": "https://doi.org/10.1007/s00531-009-0427-3",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1007/s00531-009-0427-3",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S94429145",
-            "display_name": "International Journal of Earth Sciences",
-            "issn_l": "1437-3254",
-            "issn": [
-              "1437-3254",
-              "1437-3262"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "anvur-scientific",
-              "cwts-core",
-              "dongbi-c",
-              "jufo-1",
-              "norway-1",
-              "poland-100",
-              "russia-white-list-1"
-            ],
-            "host_organization": "https://openalex.org/P4310319900",
-            "host_organization_name": "Springer Science+Business Media",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310319900",
-              "https://openalex.org/P4310319965"
-            ],
-            "host_organization_lineage_names": [
-              "Springer Science+Business Media",
-              "Springer Nature"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "International Journal of Earth Sciences",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [
-        {
-          "id": "https://openalex.org/G655337682",
-          "display_name": "Field, Remote Sensing and Geochemical Studies of Neoproterozoic Banded Iron Formation in the Eastern Desert of Egypt",
-          "funder_award_id": "0509486",
-          "funder_id": "https://openalex.org/F4320306076",
-          "funder_display_name": "National Science Foundation"
-        }
-      ],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320306076",
-          "display_name": "National Science Foundation",
-          "ror": "https://ror.org/021nxhr62"
-        },
-        {
-          "id": "https://openalex.org/F4320327708",
-          "display_name": "University of Texas at Dallas",
-          "ror": "https://ror.org/049emcs32"
-        },
-        {
-          "id": "https://openalex.org/F4320331052",
-          "display_name": "Nuclear Materials Authority",
-          "ror": "https://ror.org/00jgcnx83"
-        },
-        {
-          "id": "https://openalex.org/F4320332183",
-          "display_name": "U.S. Geological Survey",
-          "ror": "https://ror.org/035a68863"
-        }
-      ],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 48,
-      "referenced_works": [
-        "https://openalex.org/W5804572",
-        "https://openalex.org/W1975840640",
-        "https://openalex.org/W1978638081",
-        "https://openalex.org/W1991090713",
-        "https://openalex.org/W1993585594",
-        "https://openalex.org/W1995396514",
-        "https://openalex.org/W1996314509",
-        "https://openalex.org/W1998668642",
-        "https://openalex.org/W2001488468",
-        "https://openalex.org/W2005390624",
-        "https://openalex.org/W2011346948",
-        "https://openalex.org/W2012546453",
-        "https://openalex.org/W2013478313",
-        "https://openalex.org/W2014534744",
-        "https://openalex.org/W2023644752",
-        "https://openalex.org/W2026324572",
-        "https://openalex.org/W2028696915",
-        "https://openalex.org/W2034472228",
-        "https://openalex.org/W2036174339",
-        "https://openalex.org/W2043043810",
-        "https://openalex.org/W2045412784",
-        "https://openalex.org/W2055823769",
-        "https://openalex.org/W2056065853",
-        "https://openalex.org/W2057248218",
-        "https://openalex.org/W2058184799",
-        "https://openalex.org/W2060303663",
-        "https://openalex.org/W2063208379",
-        "https://openalex.org/W2063931846",
-        "https://openalex.org/W2063937191",
-        "https://openalex.org/W2064111162",
-        "https://openalex.org/W2072833969",
-        "https://openalex.org/W2079838310",
-        "https://openalex.org/W2081729613",
-        "https://openalex.org/W2084527765",
-        "https://openalex.org/W2087425204",
-        "https://openalex.org/W2094644442",
-        "https://openalex.org/W2112644791",
-        "https://openalex.org/W2127039475",
-        "https://openalex.org/W2129795443",
-        "https://openalex.org/W2130284970",
-        "https://openalex.org/W2145047298",
-        "https://openalex.org/W2159008758",
-        "https://openalex.org/W2164351497",
-        "https://openalex.org/W2174216460",
-        "https://openalex.org/W2320498059",
-        "https://openalex.org/W2518005364",
-        "https://openalex.org/W3033506710",
-        "https://openalex.org/W4231047911"
-      ],
-      "related_works": [
-        "https://openalex.org/W4414922384",
-        "https://openalex.org/W2099819294",
-        "https://openalex.org/W4414916763",
-        "https://openalex.org/W2103240374",
-        "https://openalex.org/W7126111649",
-        "https://openalex.org/W2316672829",
-        "https://openalex.org/W1653804522",
-        "https://openalex.org/W4384665898",
-        "https://openalex.org/W3093374301",
-        "https://openalex.org/W2043043810"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2013617939",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 7
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 11
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 10
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 11
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 5
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 8
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2012,
-          "cited_by_count": 3
-        }
-      ],
-      "updated_date": "2026-12-09T08:50:49.936800",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W1523307635",
-      "doi": "https://doi.org/10.1016/s0166-2635(04)13004-1",
-      "title": "Neoproterozoic Ophiolites in the Arabian Shield: Field Relations and Structure",
-      "display_name": "Neoproterozoic Ophiolites in the Arabian Shield: Field Relations and Structure",
-      "alternate_titles": [],
-      "publication_year": 2004,
-      "publication_date": "2004-01-01",
-      "publication_date_precision": "year",
-      "ids": {
-        "openalex": "https://openalex.org/W1523307635",
-        "doi": "https://doi.org/10.1016/s0166-2635(04)13004-1",
-        "mag": "1523307635"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/s0166-2635(04)13004-1",
-        "doi": "https://doi.org/10.1016/s0166-2635(04)13004-1",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/s0166-2635(04)13004-1",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S2764354524",
-          "display_name": "Developments in precambrian geology",
-          "issn_l": "0166-2635",
-          "issn": [
-            "0166-2635",
-            "2452-1892"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "jufo-1"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "book series"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Developments in Precambrian Geology",
-        "raw_type": "book-chapter"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W1523307635"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "book-chapter",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5103098706",
-            "display_name": "Peter R. Johnson",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4697-3882",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4697-3882"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Peter R. Johnson",
-          "raw_affiliation_strings": [
-            "Saudi Geological Survey, PO Box 54141, Jiddah 21514, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Saudi Geological Survey, PO Box 54141, Jiddah 21514, Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5064885805",
-            "display_name": "Fayek H. Kattan",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Fayek H. Kattan",
-          "raw_affiliation_strings": [
-            "Saudi Geological Survey, PO Box 54141, Jiddah 21514, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Saudi Geological Survey, PO Box 54141, Jiddah 21514, Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5040851527",
-            "display_name": "Ahmad M. Al-Saleh",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4623-8589",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4623-8589"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I28022161",
-              "display_name": "King Saud University",
-              "ror": "https://ror.org/02f81g417",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I28022161"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Ahmed M. Al-Saleh",
-          "raw_affiliation_strings": [
-            "Geology Department, King Saud University, PO Box 2009, Riyadh, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Geology Department, King Saud University, PO Box 2009, Riyadh, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I28022161"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 3.7366,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 104,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.9220339,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 95,
-        "max": 96
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": "129",
-        "last_page": "162"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10001",
-        "display_name": "Geological and Geochemical Analysis",
-        "score": 0.9688000082969666,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1906",
-          "display_name": "Geochemistry and Petrology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10001",
-          "display_name": "Geological and Geochemical Analysis",
-          "score": 0.9688000082969666,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13177",
-          "display_name": "Geological and Geophysical Studies",
-          "score": 0.019899999722838402,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0.005400000140070915,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/arabian-shield",
-          "display_name": "Arabian Shield",
-          "score": 0.9750000238418579
-        },
-        {
-          "id": "https://openalex.org/keywords/peridotite",
-          "display_name": "peridotite",
-          "score": 0.9240000247955322
-        },
-        {
-          "id": "https://openalex.org/keywords/dunite",
-          "display_name": "dunite",
-          "score": 0.9940000176429749
-        },
-        {
-          "id": "https://openalex.org/keywords/chromite",
-          "display_name": "chromite",
-          "score": 0.8790000081062317
-        },
-        {
-          "id": "https://openalex.org/keywords/podiform-chromite",
-          "display_name": "podiform chromite",
-          "score": 0.8130000233650208
-        },
-        {
-          "id": "https://openalex.org/keywords/chromian-spinel",
-          "display_name": "chromian spinel",
-          "score": 0.8840000033378601
-        },
-        {
-          "id": "https://openalex.org/keywords/spreading-ridge",
-          "display_name": "spreading ridge",
-          "score": 0.7979999780654907
-        },
-        {
-          "id": "https://openalex.org/keywords/metamorphic-foliation",
-          "display_name": "metamorphic foliation",
-          "score": 0.6620000004768372
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C23923706",
-          "wikidata": "https://www.wikidata.org/wiki/Q605396",
-          "display_name": "Ophiolite",
-          "level": 3,
-          "score": 0.9854614734649658
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.9149653911590576
-        },
-        {
-          "id": "https://openalex.org/C84372278",
-          "wikidata": "https://www.wikidata.org/wiki/Q239918",
-          "display_name": "Peridotite",
-          "level": 3,
-          "score": 0.7427853345870972
-        },
-        {
-          "id": "https://openalex.org/C139498673",
-          "wikidata": "https://www.wikidata.org/wiki/Q843705",
-          "display_name": "Tectonite",
-          "level": 4,
-          "score": 0.7354874610900879
-        },
-        {
-          "id": "https://openalex.org/C2781150389",
-          "wikidata": "https://www.wikidata.org/wiki/Q107172",
-          "display_name": "Chromite",
-          "level": 2,
-          "score": 0.5887773633003235
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.5763636231422424
-        },
-        {
-          "id": "https://openalex.org/C2779743592",
-          "wikidata": "https://www.wikidata.org/wiki/Q3642838",
-          "display_name": "Chromitite",
-          "level": 4,
-          "score": 0.556998074054718
-        },
-        {
-          "id": "https://openalex.org/C98742433",
-          "wikidata": "https://www.wikidata.org/wiki/Q1798991",
-          "display_name": "Lineation",
-          "level": 3,
-          "score": 0.4653530716896057
-        },
-        {
-          "id": "https://openalex.org/C199007388",
-          "wikidata": "https://www.wikidata.org/wiki/Q943898",
-          "display_name": "Diapir",
-          "level": 3,
-          "score": 0.4616905450820923
-        },
-        {
-          "id": "https://openalex.org/C67236022",
-          "wikidata": "https://www.wikidata.org/wiki/Q4364434",
-          "display_name": "Mantle (geology)",
-          "level": 2,
-          "score": 0.44005000591278076
-        },
-        {
-          "id": "https://openalex.org/C122792734",
-          "wikidata": "https://www.wikidata.org/wiki/Q6538759",
-          "display_name": "Lithology",
-          "level": 2,
-          "score": 0.43610531091690063
-        },
-        {
-          "id": "https://openalex.org/C169212394",
-          "wikidata": "https://www.wikidata.org/wiki/Q531953",
-          "display_name": "Outcrop",
-          "level": 2,
-          "score": 0.4217022955417633
-        },
-        {
-          "id": "https://openalex.org/C23295444",
-          "wikidata": "https://www.wikidata.org/wiki/Q1578160",
-          "display_name": "Shear zone",
-          "level": 3,
-          "score": 0.355829119682312
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.31118685007095337
-        },
-        {
-          "id": "https://openalex.org/C77928131",
-          "wikidata": "https://www.wikidata.org/wiki/Q193343",
-          "display_name": "Tectonics",
-          "level": 2,
-          "score": 0.1596168875694275
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1016/s0166-2635(04)13004-1",
-          "doi": "https://doi.org/10.1016/s0166-2635(04)13004-1",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/s0166-2635(04)13004-1",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S2764354524",
-            "display_name": "Developments in precambrian geology",
-            "issn_l": "0166-2635",
-            "issn": [
-              "0166-2635",
-              "2452-1892"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "jufo-1"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "book series"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Developments in Precambrian Geology",
-          "raw_type": "book-chapter"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 27,
-      "referenced_works": [
-        "https://openalex.org/W1517478645",
-        "https://openalex.org/W1963707156",
-        "https://openalex.org/W1975540972",
-        "https://openalex.org/W1988069735",
-        "https://openalex.org/W1992174251",
-        "https://openalex.org/W1995375859",
-        "https://openalex.org/W2009798783",
-        "https://openalex.org/W2032905075",
-        "https://openalex.org/W2037891760",
-        "https://openalex.org/W2046904619",
-        "https://openalex.org/W2048464517",
-        "https://openalex.org/W2055980863",
-        "https://openalex.org/W2065471838",
-        "https://openalex.org/W2071652858",
-        "https://openalex.org/W2077850576",
-        "https://openalex.org/W2083253928",
-        "https://openalex.org/W2087556095",
-        "https://openalex.org/W2088396347",
-        "https://openalex.org/W2095633464",
-        "https://openalex.org/W2139025935",
-        "https://openalex.org/W2139564482",
-        "https://openalex.org/W2140184546",
-        "https://openalex.org/W2160382910",
-        "https://openalex.org/W2162123627",
-        "https://openalex.org/W2253120919",
-        "https://openalex.org/W2618532199",
-        "https://openalex.org/W6944200223"
-      ],
-      "related_works": [
-        "https://openalex.org/W4401798252",
-        "https://openalex.org/W2994515017",
-        "https://openalex.org/W2139564482",
-        "https://openalex.org/W2212489355",
-        "https://openalex.org/W3089719376",
-        "https://openalex.org/W2087556095",
-        "https://openalex.org/W2041448778",
-        "https://openalex.org/W2809343118",
-        "https://openalex.org/W4392616153",
-        "https://openalex.org/W3089739324"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1523307635",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 11
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 10
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 10
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 9
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 5
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 7
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2012,
-          "cited_by_count": 5
-        }
-      ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -20979,7 +19697,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Abdullah M. Al-Jehani",
@@ -21005,7 +19725,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Alim A. Siddiqui",
@@ -21117,7 +19839,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -21134,7 +19858,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5009519783"
@@ -21148,19 +19872,19 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 1.5155,
+      "fwci": 1.7562,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 97,
+      "cited_by_count": 99,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78258134,
+        "value": 0.80706644,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 95,
-        "max": 96
+        "min": 96,
+        "max": 97
       },
       "biblio": {
         "volume": "158",
@@ -21498,8 +20222,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 66,
@@ -21647,7 +20371,1364 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2013617939",
+      "doi": "https://doi.org/10.1007/s00531-009-0427-3",
+      "title": "Neoproterozoic diamictite in the Eastern Desert of Egypt and Northern Saudi Arabia: evidence of ~750 Ma glaciation in the Arabian–Nubian Shield?",
+      "display_name": "Neoproterozoic diamictite in the Eastern Desert of Egypt and Northern Saudi Arabia: evidence of ~750 Ma glaciation in the Arabian–Nubian Shield?",
+      "alternate_titles": [],
+      "publication_year": 2009,
+      "publication_date": "2009-02-26",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W2013617939",
+        "doi": "https://doi.org/10.1007/s00531-009-0427-3",
+        "mag": "2013617939"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1007/s00531-009-0427-3",
+        "doi": "https://doi.org/10.1007/s00531-009-0427-3",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/s00531-009-0427-3",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S94429145",
+          "display_name": "International Journal of Earth Sciences",
+          "issn_l": "1437-3254",
+          "issn": [
+            "1437-3254",
+            "1437-3262"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "International Journal of Earth Sciences",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2013617939"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5072203156",
+            "display_name": "Kamal Ahmed Ali",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7332-7843",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7332-7843"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162577319",
+              "display_name": "The University of Texas at Dallas",
+              "ror": "https://ror.org/049emcs32",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162577319"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Kamal A. Ali",
+          "raw_affiliation_strings": [
+            "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
+            "University of Texas at Dallas"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
+              "institution_ids": [
+                "https://openalex.org/I162577319"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of Texas at Dallas",
+              "institution_ids": [
+                "https://openalex.org/I162577319"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035240990",
+            "display_name": "Robert J. Stern",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8083-4632",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8083-4632"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162577319",
+              "display_name": "The University of Texas at Dallas",
+              "ror": "https://ror.org/049emcs32",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162577319"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Robert J. Stern",
+          "raw_affiliation_strings": [
+            "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
+            "Department of Geosciences, University of Texas at Dallas,Richardson,USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
+              "institution_ids": [
+                "https://openalex.org/I162577319"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Geosciences, University of Texas at Dallas,Richardson,USA",
+              "institution_ids": [
+                "https://openalex.org/I162577319"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5088101750",
+            "display_name": "William I. Manton",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162577319",
+              "display_name": "The University of Texas at Dallas",
+              "ror": "https://ror.org/049emcs32",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162577319"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "William I. Manton",
+          "raw_affiliation_strings": [
+            "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
+            "Department of Geosciences, University of Texas at Dallas,Richardson,USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
+              "institution_ids": [
+                "https://openalex.org/I162577319"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Geosciences, University of Texas at Dallas,Richardson,USA",
+              "institution_ids": [
+                "https://openalex.org/I162577319"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5103098706",
+            "display_name": "Peter R. Johnson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4697-3882",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4697-3882"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Peter R. Johnson",
+          "raw_affiliation_strings": [
+            "Geological Consulting, Johnson and Vranas Associates Ltd, 1242 Tenth Street, NW, Washington, DC, 20001-4214, USA",
+            "Geological Consulting, Johnson and Vranas Associates Ltd, Washington, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geological Consulting, Johnson and Vranas Associates Ltd, 1242 Tenth Street, NW, Washington, DC, 20001-4214, USA",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "Geological Consulting, Johnson and Vranas Associates Ltd, Washington, USA",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5056577179",
+            "display_name": "Sumit K. Mukherjee",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162577319",
+              "display_name": "The University of Texas at Dallas",
+              "ror": "https://ror.org/049emcs32",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162577319"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sumit K. Mukherjee",
+          "raw_affiliation_strings": [
+            "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
+            "University of Texas at Dallas"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geosciences, University of Texas at Dallas, Richardson, TX, 75080, USA",
+              "institution_ids": [
+                "https://openalex.org/I162577319"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of Texas at Dallas",
+              "institution_ids": [
+                "https://openalex.org/I162577319"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5072203156"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I162577319"
+      ],
+      "apc_list": {
+        "value": 3990,
+        "currency": "USD",
+        "value_usd": 3990
+      },
+      "apc_paid": null,
+      "fwci": 3.3348,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 99,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.90198521,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 96,
+        "max": 97
+      },
+      "biblio": {
+        "volume": "99",
+        "issue": "4",
+        "first_page": "705",
+        "last_page": "726"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10001",
+        "display_name": "Geological and Geochemical Analysis",
+        "score": 0.9872999787330627,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1906",
+          "display_name": "Geochemistry and Petrology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10001",
+          "display_name": "Geological and Geochemical Analysis",
+          "score": 0.9872999787330627,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.005100000184029341,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11740",
+          "display_name": "Geochemistry and Elemental Analysis",
+          "score": 0.00279999990016222,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/sturtian-glaciation",
+          "display_name": "Sturtian glaciation",
+          "score": 0.8930000066757202
+        },
+        {
+          "id": "https://openalex.org/keywords/snowball-earth",
+          "display_name": "Snowball Earth",
+          "score": 0.8820000290870667
+        },
+        {
+          "id": "https://openalex.org/keywords/cryogenian",
+          "display_name": "Cryogenian",
+          "score": 0.656000018119812
+        },
+        {
+          "id": "https://openalex.org/keywords/arabian-nubian-shield",
+          "display_name": "Arabian-Nubian Shield",
+          "score": 0.8309999704360962
+        },
+        {
+          "id": "https://openalex.org/keywords/zircon-u-pb-geochronology",
+          "display_name": "zircon U-Pb geochronology",
+          "score": 0.9150000214576721
+        },
+        {
+          "id": "https://openalex.org/keywords/eastern-desert-of-egypt",
+          "display_name": "Eastern Desert of Egypt",
+          "score": 0.7269999980926514
+        },
+        {
+          "id": "https://openalex.org/keywords/saharan-metacraton",
+          "display_name": "Saharan Metacraton",
+          "score": 0.8489999771118164
+        },
+        {
+          "id": "https://openalex.org/keywords/paleoclimate",
+          "display_name": "paleoclimate",
+          "score": 0.4790000021457672
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C2778648423",
+          "wikidata": "https://www.wikidata.org/wiki/Q840899",
+          "display_name": "Diamictite",
+          "level": 4,
+          "score": 0.9873565435409546
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.9041308164596558
+        },
+        {
+          "id": "https://openalex.org/C2778849375",
+          "wikidata": "https://www.wikidata.org/wiki/Q178928",
+          "display_name": "Zircon",
+          "level": 2,
+          "score": 0.7643969655036926
+        },
+        {
+          "id": "https://openalex.org/C138170599",
+          "wikidata": "https://www.wikidata.org/wiki/Q612133",
+          "display_name": "Clastic rock",
+          "level": 3,
+          "score": 0.6690899133682251
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.6682145595550537
+        },
+        {
+          "id": "https://openalex.org/C59235061",
+          "wikidata": "https://www.wikidata.org/wiki/Q289600",
+          "display_name": "Petrography",
+          "level": 2,
+          "score": 0.5586000084877014
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.4791940152645111
+        },
+        {
+          "id": "https://openalex.org/C168816792",
+          "wikidata": "https://www.wikidata.org/wiki/Q214689",
+          "display_name": "Snowball Earth",
+          "level": 3,
+          "score": 0.46111205220222473
+        },
+        {
+          "id": "https://openalex.org/C171991868",
+          "wikidata": "https://www.wikidata.org/wiki/Q304213",
+          "display_name": "Banded iron formation",
+          "level": 3,
+          "score": 0.45640599727630615
+        },
+        {
+          "id": "https://openalex.org/C15739521",
+          "wikidata": "https://www.wikidata.org/wiki/Q602963",
+          "display_name": "Glacial period",
+          "level": 2,
+          "score": 0.43828973174095154
+        },
+        {
+          "id": "https://openalex.org/C173776410",
+          "wikidata": "https://www.wikidata.org/wiki/Q103910",
+          "display_name": "Precambrian",
+          "level": 2,
+          "score": 0.3157934546470642
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.21415328979492188
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1007/s00531-009-0427-3",
+          "doi": "https://doi.org/10.1007/s00531-009-0427-3",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/s00531-009-0427-3",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S94429145",
+            "display_name": "International Journal of Earth Sciences",
+            "issn_l": "1437-3254",
+            "issn": [
+              "1437-3254",
+              "1437-3262"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-c",
+              "jufo-1",
+              "norway-1",
+              "poland-100",
+              "russia-white-list-1"
+            ],
+            "host_organization": "https://openalex.org/P4310319900",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319900",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Science+Business Media",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "International Journal of Earth Sciences",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G655337682",
+          "display_name": "Field, Remote Sensing and Geochemical Studies of Neoproterozoic Banded Iron Formation in the Eastern Desert of Egypt",
+          "funder_award_id": "0509486",
+          "funder_id": "https://openalex.org/F4320306076",
+          "funder_display_name": "National Science Foundation"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320306076",
+          "display_name": "National Science Foundation",
+          "ror": "https://ror.org/021nxhr62"
+        },
+        {
+          "id": "https://openalex.org/F4320327708",
+          "display_name": "University of Texas at Dallas",
+          "ror": "https://ror.org/049emcs32"
+        },
+        {
+          "id": "https://openalex.org/F4320331052",
+          "display_name": "Nuclear Materials Authority",
+          "ror": "https://ror.org/00jgcnx83"
+        },
+        {
+          "id": "https://openalex.org/F4320332183",
+          "display_name": "U.S. Geological Survey",
+          "ror": "https://ror.org/035a68863"
+        }
+      ],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 48,
+      "referenced_works": [
+        "https://openalex.org/W5804572",
+        "https://openalex.org/W1975840640",
+        "https://openalex.org/W1978638081",
+        "https://openalex.org/W1991090713",
+        "https://openalex.org/W1993585594",
+        "https://openalex.org/W1995396514",
+        "https://openalex.org/W1996314509",
+        "https://openalex.org/W1998668642",
+        "https://openalex.org/W2001488468",
+        "https://openalex.org/W2005390624",
+        "https://openalex.org/W2011346948",
+        "https://openalex.org/W2012546453",
+        "https://openalex.org/W2013478313",
+        "https://openalex.org/W2014534744",
+        "https://openalex.org/W2023644752",
+        "https://openalex.org/W2026324572",
+        "https://openalex.org/W2028696915",
+        "https://openalex.org/W2034472228",
+        "https://openalex.org/W2036174339",
+        "https://openalex.org/W2043043810",
+        "https://openalex.org/W2045412784",
+        "https://openalex.org/W2055823769",
+        "https://openalex.org/W2056065853",
+        "https://openalex.org/W2057248218",
+        "https://openalex.org/W2058184799",
+        "https://openalex.org/W2060303663",
+        "https://openalex.org/W2063208379",
+        "https://openalex.org/W2063931846",
+        "https://openalex.org/W2063937191",
+        "https://openalex.org/W2064111162",
+        "https://openalex.org/W2072833969",
+        "https://openalex.org/W2079838310",
+        "https://openalex.org/W2081729613",
+        "https://openalex.org/W2084527765",
+        "https://openalex.org/W2087425204",
+        "https://openalex.org/W2094644442",
+        "https://openalex.org/W2112644791",
+        "https://openalex.org/W2127039475",
+        "https://openalex.org/W2129795443",
+        "https://openalex.org/W2130284970",
+        "https://openalex.org/W2145047298",
+        "https://openalex.org/W2159008758",
+        "https://openalex.org/W2164351497",
+        "https://openalex.org/W2174216460",
+        "https://openalex.org/W2320498059",
+        "https://openalex.org/W2518005364",
+        "https://openalex.org/W3033506710",
+        "https://openalex.org/W4231047911"
+      ],
+      "related_works": [
+        "https://openalex.org/W4414922384",
+        "https://openalex.org/W2099819294",
+        "https://openalex.org/W4414916763",
+        "https://openalex.org/W2103240374",
+        "https://openalex.org/W7126111649",
+        "https://openalex.org/W2316672829",
+        "https://openalex.org/W1653804522",
+        "https://openalex.org/W4384665898",
+        "https://openalex.org/W3093374301",
+        "https://openalex.org/W2043043810"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2013617939",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 11
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 10
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 11
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 3
+        }
+      ],
+      "updated_date": "2026-12-10T08:27:13.731797",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W1523307635",
+      "doi": "https://doi.org/10.1016/s0166-2635(04)13004-1",
+      "title": "Neoproterozoic Ophiolites in the Arabian Shield: Field Relations and Structure",
+      "display_name": "Neoproterozoic Ophiolites in the Arabian Shield: Field Relations and Structure",
+      "alternate_titles": [],
+      "publication_year": 2004,
+      "publication_date": "2004-01-01",
+      "publication_date_precision": "year",
+      "ids": {
+        "openalex": "https://openalex.org/W1523307635",
+        "doi": "https://doi.org/10.1016/s0166-2635(04)13004-1",
+        "mag": "1523307635"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/s0166-2635(04)13004-1",
+        "doi": "https://doi.org/10.1016/s0166-2635(04)13004-1",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/s0166-2635(04)13004-1",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S2764354524",
+          "display_name": "Developments in precambrian geology",
+          "issn_l": "0166-2635",
+          "issn": [
+            "0166-2635",
+            "2452-1892"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "jufo-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "book series"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Developments in Precambrian Geology",
+        "raw_type": "book-chapter"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W1523307635"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "book-chapter",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5103098706",
+            "display_name": "Peter R. Johnson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4697-3882",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4697-3882"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Peter R. Johnson",
+          "raw_affiliation_strings": [
+            "Saudi Geological Survey, PO Box 54141, Jiddah 21514, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Saudi Geological Survey, PO Box 54141, Jiddah 21514, Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5064885805",
+            "display_name": "Fayek H. Kattan",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Fayek H. Kattan",
+          "raw_affiliation_strings": [
+            "Saudi Geological Survey, PO Box 54141, Jiddah 21514, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Saudi Geological Survey, PO Box 54141, Jiddah 21514, Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5040851527",
+            "display_name": "Ahmad M. Al-Saleh",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4623-8589",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4623-8589"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I28022161",
+              "display_name": "King Saud University",
+              "ror": "https://ror.org/02f81g417",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I28022161"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ahmed M. Al-Saleh",
+          "raw_affiliation_strings": [
+            "Geology Department, King Saud University, PO Box 2009, Riyadh, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Geology Department, King Saud University, PO Box 2009, Riyadh, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I28022161"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 3.7098,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 105,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.92163543,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 95,
+        "max": 96
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "129",
+        "last_page": "162"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10001",
+        "display_name": "Geological and Geochemical Analysis",
+        "score": 0.9688000082969666,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1906",
+          "display_name": "Geochemistry and Petrology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10001",
+          "display_name": "Geological and Geochemical Analysis",
+          "score": 0.9688000082969666,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13177",
+          "display_name": "Geological and Geophysical Studies",
+          "score": 0.019899999722838402,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0.005400000140070915,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/arabian-shield",
+          "display_name": "Arabian Shield",
+          "score": 0.9750000238418579
+        },
+        {
+          "id": "https://openalex.org/keywords/peridotite",
+          "display_name": "peridotite",
+          "score": 0.9240000247955322
+        },
+        {
+          "id": "https://openalex.org/keywords/dunite",
+          "display_name": "dunite",
+          "score": 0.9940000176429749
+        },
+        {
+          "id": "https://openalex.org/keywords/chromite",
+          "display_name": "chromite",
+          "score": 0.8790000081062317
+        },
+        {
+          "id": "https://openalex.org/keywords/podiform-chromite",
+          "display_name": "podiform chromite",
+          "score": 0.8130000233650208
+        },
+        {
+          "id": "https://openalex.org/keywords/chromian-spinel",
+          "display_name": "chromian spinel",
+          "score": 0.8840000033378601
+        },
+        {
+          "id": "https://openalex.org/keywords/spreading-ridge",
+          "display_name": "spreading ridge",
+          "score": 0.7979999780654907
+        },
+        {
+          "id": "https://openalex.org/keywords/metamorphic-foliation",
+          "display_name": "metamorphic foliation",
+          "score": 0.6620000004768372
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C23923706",
+          "wikidata": "https://www.wikidata.org/wiki/Q605396",
+          "display_name": "Ophiolite",
+          "level": 3,
+          "score": 0.9854614734649658
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.9149653911590576
+        },
+        {
+          "id": "https://openalex.org/C84372278",
+          "wikidata": "https://www.wikidata.org/wiki/Q239918",
+          "display_name": "Peridotite",
+          "level": 3,
+          "score": 0.7427853345870972
+        },
+        {
+          "id": "https://openalex.org/C139498673",
+          "wikidata": "https://www.wikidata.org/wiki/Q843705",
+          "display_name": "Tectonite",
+          "level": 4,
+          "score": 0.7354874610900879
+        },
+        {
+          "id": "https://openalex.org/C2781150389",
+          "wikidata": "https://www.wikidata.org/wiki/Q107172",
+          "display_name": "Chromite",
+          "level": 2,
+          "score": 0.5887773633003235
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.5763636231422424
+        },
+        {
+          "id": "https://openalex.org/C2779743592",
+          "wikidata": "https://www.wikidata.org/wiki/Q3642838",
+          "display_name": "Chromitite",
+          "level": 4,
+          "score": 0.556998074054718
+        },
+        {
+          "id": "https://openalex.org/C98742433",
+          "wikidata": "https://www.wikidata.org/wiki/Q1798991",
+          "display_name": "Lineation",
+          "level": 3,
+          "score": 0.4653530716896057
+        },
+        {
+          "id": "https://openalex.org/C199007388",
+          "wikidata": "https://www.wikidata.org/wiki/Q943898",
+          "display_name": "Diapir",
+          "level": 3,
+          "score": 0.4616905450820923
+        },
+        {
+          "id": "https://openalex.org/C67236022",
+          "wikidata": "https://www.wikidata.org/wiki/Q4364434",
+          "display_name": "Mantle (geology)",
+          "level": 2,
+          "score": 0.44005000591278076
+        },
+        {
+          "id": "https://openalex.org/C122792734",
+          "wikidata": "https://www.wikidata.org/wiki/Q6538759",
+          "display_name": "Lithology",
+          "level": 2,
+          "score": 0.43610531091690063
+        },
+        {
+          "id": "https://openalex.org/C169212394",
+          "wikidata": "https://www.wikidata.org/wiki/Q531953",
+          "display_name": "Outcrop",
+          "level": 2,
+          "score": 0.4217022955417633
+        },
+        {
+          "id": "https://openalex.org/C23295444",
+          "wikidata": "https://www.wikidata.org/wiki/Q1578160",
+          "display_name": "Shear zone",
+          "level": 3,
+          "score": 0.355829119682312
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.31118685007095337
+        },
+        {
+          "id": "https://openalex.org/C77928131",
+          "wikidata": "https://www.wikidata.org/wiki/Q193343",
+          "display_name": "Tectonics",
+          "level": 2,
+          "score": 0.1596168875694275
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/s0166-2635(04)13004-1",
+          "doi": "https://doi.org/10.1016/s0166-2635(04)13004-1",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/s0166-2635(04)13004-1",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S2764354524",
+            "display_name": "Developments in precambrian geology",
+            "issn_l": "0166-2635",
+            "issn": [
+              "0166-2635",
+              "2452-1892"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "jufo-1"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "book series"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Developments in Precambrian Geology",
+          "raw_type": "book-chapter"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 27,
+      "referenced_works": [
+        "https://openalex.org/W1517478645",
+        "https://openalex.org/W1963707156",
+        "https://openalex.org/W1975540972",
+        "https://openalex.org/W1988069735",
+        "https://openalex.org/W1992174251",
+        "https://openalex.org/W1995375859",
+        "https://openalex.org/W2009798783",
+        "https://openalex.org/W2032905075",
+        "https://openalex.org/W2037891760",
+        "https://openalex.org/W2046904619",
+        "https://openalex.org/W2048464517",
+        "https://openalex.org/W2055980863",
+        "https://openalex.org/W2065471838",
+        "https://openalex.org/W2071652858",
+        "https://openalex.org/W2077850576",
+        "https://openalex.org/W2083253928",
+        "https://openalex.org/W2087556095",
+        "https://openalex.org/W2088396347",
+        "https://openalex.org/W2095633464",
+        "https://openalex.org/W2139025935",
+        "https://openalex.org/W2139564482",
+        "https://openalex.org/W2140184546",
+        "https://openalex.org/W2160382910",
+        "https://openalex.org/W2162123627",
+        "https://openalex.org/W2253120919",
+        "https://openalex.org/W2618532199",
+        "https://openalex.org/W6944200223"
+      ],
+      "related_works": [
+        "https://openalex.org/W4401798252",
+        "https://openalex.org/W2994515017",
+        "https://openalex.org/W2139564482",
+        "https://openalex.org/W2212489355",
+        "https://openalex.org/W3089719376",
+        "https://openalex.org/W2087556095",
+        "https://openalex.org/W2041448778",
+        "https://openalex.org/W2809343118",
+        "https://openalex.org/W4392616153",
+        "https://openalex.org/W3089739324"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1523307635",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 11
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 10
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 10
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 9
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 5
+        }
+      ],
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -21996,7 +22077,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -22068,13 +22151,13 @@
         "value_usd": 3350
       },
       "apc_paid": null,
-      "fwci": 3.3782,
+      "fwci": 3.3721,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 71,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90727543,
+        "value": 0.9070277,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -22378,8 +22461,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 77,
@@ -22538,7 +22621,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -22636,7 +22719,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -22653,7 +22738,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 1,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [
         "https://openalex.org/A5103098706"
@@ -22661,13 +22746,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.0123,
+      "fwci": 5.0128,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 48,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95952381,
+        "value": 0.95947557,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -23000,8 +23085,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 192,
@@ -23235,7 +23320,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2021-10-11T00:00:00"
     },
     {
@@ -23371,7 +23456,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Fayek Kattan",
@@ -23388,7 +23475,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5103098706"
@@ -23402,13 +23489,13 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 4.2131,
+      "fwci": 4.1719,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 96,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93352395,
+        "value": 0.93311077,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -23708,8 +23795,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -23829,7 +23916,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -23923,7 +24010,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "P.R. Johnson",
@@ -24026,7 +24115,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5103098706"
@@ -24038,13 +24127,13 @@
         "value_usd": 3700
       },
       "apc_paid": null,
-      "fwci": 0.8201,
+      "fwci": 0.8136,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 88,
+      "cited_by_count": 89,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.67430796,
+        "value": 0.67290023,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -24360,8 +24449,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -24462,7 +24551,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -25007,8 +25096,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 43,
@@ -25620,8 +25709,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 52,
@@ -26581,19 +26670,12 @@
           "contributor_roles": [],
           "raw_author_name": "Mark Schmitz",
           "raw_affiliation_strings": [
-            "Department of Geosciences Boise State University Boise ID 83725 USA",
-            "Department of Geosciences, Boise State University, Boise, ID 83725,#N#USA"
+            "Department of Geosciences, Boise State University, Boise, ID 83725, USA"
           ],
           "raw_orcid": null,
           "affiliations": [
             {
-              "raw_affiliation_string": "Department of Geosciences Boise State University Boise ID 83725 USA",
-              "institution_ids": [
-                "https://openalex.org/I120156002"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Department of Geosciences, Boise State University, Boise, ID 83725,#N#USA",
+              "raw_affiliation_string": "Department of Geosciences, Boise State University, Boise, ID 83725, USA",
               "institution_ids": [
                 "https://openalex.org/I120156002"
               ]
@@ -26656,7 +26738,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -26682,7 +26766,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Khalid Kadi",
@@ -26699,7 +26785,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 3,
+      "countries_distinct_count": 4,
       "institutions_distinct_count": 5,
       "corresponding_author_ids": [
         "https://openalex.org/A5043756168"
@@ -26715,13 +26801,13 @@
         "value_usd": 3910
       },
       "apc_paid": null,
-      "fwci": 1.0199,
+      "fwci": 1.0192,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 49,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69339348,
+        "value": 0.69328098,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -27079,8 +27165,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 29,
@@ -27599,7 +27685,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -27694,7 +27780,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -27720,7 +27808,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "AU"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Erwin Scheibner",
@@ -27748,7 +27838,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "GB"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "E. Alan Smith",
@@ -27765,19 +27857,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 3,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.9865,
+      "fwci": 3.9776,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 45,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91913215,
+        "value": 0.91715976,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -28006,8 +28098,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 41,
@@ -28099,7 +28191,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -28281,7 +28373,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -28348,7 +28442,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Khalid Kadi",
@@ -28365,7 +28461,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
+      "countries_distinct_count": 4,
       "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5004013824"
@@ -28375,13 +28471,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8309,
+      "fwci": 0.8242,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 39,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63116022,
+        "value": 0.6272997,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -28750,8 +28846,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 74,
@@ -29543,7 +29639,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2017-11-10T00:00:00"
     },
     {
@@ -29825,7 +29921,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Fayek H. Kattan",
@@ -30084,7 +30182,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Ashraf Al Qubsani",
@@ -30110,7 +30210,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Abdullah Yazedi",
@@ -30181,7 +30283,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter Johnson",
@@ -30402,7 +30506,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 5,
+      "countries_distinct_count": 6,
       "institutions_distinct_count": 13,
       "corresponding_author_ids": [
         "https://openalex.org/A5080418265"
@@ -30419,13 +30523,13 @@
         "value_usd": 3070
       },
       "apc_paid": null,
-      "fwci": 2.4468,
+      "fwci": 2.4493,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89255948,
+        "value": 0.8940743,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30746,6 +30850,38 @@
           "raw_type": "journal-article"
         },
         {
+          "id": "pmh:oai:vubissmart:VUBISSMART:2000:129022",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://biblio.vub.ac.be/vubir/primary-or-secondary-a-dichotomy-of-the-strontium-isotope-anomalies-in-the-ediacaran-carbonates-of-saudi-arabia(f4868abc-485e-4811-89f9-b53fd2465306).html",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306402573",
+            "display_name": "VUBIR (Vrije Universiteit Brussel)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I13469542",
+            "host_organization_name": "Vrije Universiteit Brussel",
+            "host_organization_lineage": [
+              "https://openalex.org/I13469542"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "acceptedVersion",
+          "is_accepted": true,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "acceptedVersion"
+        },
+        {
           "id": "pmh:cdr.lib.unc.edu:1257b3264",
           "doi": null,
           "is_oa": true,
@@ -30776,38 +30912,6 @@
           "is_published": false,
           "raw_source_name": "Precambrian Research, 343",
           "raw_type": "Article"
-        },
-        {
-          "id": "pmh:oai:vubissmart:VUBISSMART:2000:129022",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://biblio.vub.ac.be/vubir/primary-or-secondary-a-dichotomy-of-the-strontium-isotope-anomalies-in-the-ediacaran-carbonates-of-saudi-arabia(f4868abc-485e-4811-89f9-b53fd2465306).html",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306402573",
-            "display_name": "VUBIR (Vrije Universiteit Brussel)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I13469542",
-            "host_organization_name": "Vrije Universiteit Brussel",
-            "host_organization_lineage": [
-              "https://openalex.org/I13469542"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": "article"
         },
         {
           "id": "doi:10.17615/qtez-fm16",
@@ -30893,8 +30997,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3014422248.pdf",
@@ -31066,7 +31170,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2020-04-10T00:00:00"
     },
     {
@@ -31760,8 +31864,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 66,
@@ -32316,8 +32420,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -33180,7 +33284,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "CA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Sarah Rice",
@@ -33256,7 +33362,7 @@
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.43281587,
+        "value": 0.43323442,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -33568,8 +33674,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 72,
@@ -34324,7 +34430,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2017-04-14T00:00:00"
     },
     {
@@ -34824,8 +34930,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -35586,8 +35692,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -35937,13 +36043,13 @@
         "value_usd": 3700
       },
       "apc_paid": null,
-      "fwci": 0.3016,
+      "fwci": 0.298,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 30,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.5158834,
+        "value": 0.51329438,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -36203,8 +36309,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -36413,7 +36519,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -36556,13 +36664,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4817,
+      "fwci": 0.4822,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.52941176,
+        "value": 0.52921253,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -36800,8 +36908,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 39,
@@ -37827,7 +37935,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -37959,7 +38067,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "P R Johnson",
@@ -37982,13 +38092,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.6414,
+      "fwci": 3.6428,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90381232,
+        "value": 0.90423032,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -38394,8 +38504,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2121511827.pdf",
@@ -39101,7 +39211,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -39238,7 +39348,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Peter R. Johnson",
@@ -39255,7 +39367,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5041673378"
@@ -39473,8 +39585,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 11,
@@ -39535,7 +39647,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -39629,7 +39741,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "P.R. Johnson",
@@ -39655,7 +39769,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "G.J. Vranas",
@@ -39672,7 +39788,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 1,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
@@ -39682,13 +39798,13 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 0.9014,
+      "fwci": 0.901,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6751334,
+        "value": 0.67470137,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -39940,8 +40056,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -39995,7 +40111,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -40257,7 +40373,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "YE"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mahfood A. O. Ba-Bttat",
@@ -40274,19 +40392,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 4,
+      "countries_distinct_count": 5,
       "institutions_distinct_count": 4,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3786,
+      "fwci": 0.3775,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.50308833,
+        "value": 0.50354391,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -40567,8 +40685,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -41397,7 +41515,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-04T08:57:22.847569",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2022-05-12T00:00:00"
     },
     {
@@ -41612,13 +41730,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0031,
+      "fwci": 1.9818,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84806559,
+        "value": 0.84683053,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -41892,8 +42010,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -42467,7 +42585,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "P. James LeAnderson",
@@ -42543,7 +42663,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 1,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
@@ -42798,8 +42918,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -43451,7 +43571,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-20T13:11:24.684918",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -43855,8 +43975,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -44338,8 +44458,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -45341,8 +45461,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -45373,6 +45493,448 @@
       ],
       "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2019-12-05T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W3170022927",
+      "doi": null,
+      "title": "Possible Recent Volcanic Activity on the East Pacific Rise at 9° 32'N",
+      "display_name": "Possible Recent Volcanic Activity on the East Pacific Rise at 9° 32'N",
+      "alternate_titles": [],
+      "publication_year": 2002,
+      "publication_date": "2002-12-01",
+      "publication_date_precision": null,
+      "ids": {
+        "openalex": "https://openalex.org/W3170022927",
+        "mag": "3170022927"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "mag:3170022927",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "http://ui.adsabs.harvard.edu/abs/2002AGUFM.V52A1283K/abstract",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306501062",
+          "display_name": "AGU Fall Meeting Abstracts",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310315809",
+          "host_organization_name": "American Geophysical Union",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315809"
+          ],
+          "host_organization_lineage_names": [
+            "American Geophysical Union"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "AGU Fall Meeting Abstracts",
+        "raw_type": null
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W3170022927"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-abstract",
+      "is_traditional": false,
+      "indexed_in": [],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": null,
+            "display_name": "T Kurokawa",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "T Kurokawa",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5077563794",
+            "display_name": "Margo H. Edwards",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Margo H. Edwards",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5103098706",
+            "display_name": "Peter R. Johnson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4697-3882",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4697-3882"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Peter R. Johnson",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5089269182",
+            "display_name": "Daniel J. Fornari",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2121-9357",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2121-9357"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Daniel J. Fornari",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5084979688",
+            "display_name": "M. R. Perfit",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1399-8928",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1399-8928"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "M. R. Perfit",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5021125003",
+            "display_name": "Hans A. Schouten",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2913-2643",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2913-2643"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hans Schouten",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5020258837",
+            "display_name": "Maurice A. Tivey",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0821-1155",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0821-1155"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Maurice A. Tivey",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": null,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 2,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": null,
+      "cited_by_percentile_year": {
+        "min": 61,
+        "max": 65
+      },
+      "biblio": {
+        "volume": "2002",
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T13177",
+        "display_name": "Geological and Geophysical Studies",
+        "score": 0.9848999977111816,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1907",
+          "display_name": "Geology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T13177",
+          "display_name": "Geological and Geophysical Studies",
+          "score": 0.9848999977111816,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10110",
+          "display_name": "earthquake and tectonic studies",
+          "score": 0.008500000461935997,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10001",
+          "display_name": "Geological and Geochemical Analysis",
+          "score": 0.0019000000320374966,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/recent-volcanic-activity",
+          "display_name": "recent volcanic activity",
+          "score": 0.8939999938011169
+        },
+        {
+          "id": "https://openalex.org/keywords/east-pacific-rise",
+          "display_name": "East Pacific Rise",
+          "score": 0.9700000286102295
+        },
+        {
+          "id": "https://openalex.org/keywords/mid-ocean-ridge-volcanism",
+          "display_name": "mid-ocean ridge volcanism",
+          "score": 0.8859999775886536
+        },
+        {
+          "id": "https://openalex.org/keywords/seafloor-volcanoes",
+          "display_name": "seafloor volcanoes",
+          "score": 0.6309999823570251
+        },
+        {
+          "id": "https://openalex.org/keywords/oceanic-crust",
+          "display_name": "oceanic crust",
+          "score": 0.34700000286102295
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.6387600302696228
+        },
+        {
+          "id": "https://openalex.org/C120806208",
+          "wikidata": "https://www.wikidata.org/wiki/Q8072",
+          "display_name": "Volcano",
+          "level": 2,
+          "score": 0.6257758140563965
+        },
+        {
+          "id": "https://openalex.org/C100970517",
+          "wikidata": "https://www.wikidata.org/wiki/Q52107",
+          "display_name": "Physical geography",
+          "level": 1,
+          "score": 0.3268672823905945
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.26782649755477905
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.24655407667160034
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "mag:3170022927",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "http://ui.adsabs.harvard.edu/abs/2002AGUFM.V52A1283K/abstract",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306501062",
+            "display_name": "AGU Fall Meeting Abstracts",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4310315809",
+            "host_organization_name": "American Geophysical Union",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310315809"
+            ],
+            "host_organization_lineage_names": [
+              "American Geophysical Union"
+            ],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "AGU Fall Meeting Abstracts",
+          "raw_type": null
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W2994696064",
+        "https://openalex.org/W2584098990",
+        "https://openalex.org/W2995415884",
+        "https://openalex.org/W3178054730",
+        "https://openalex.org/W3047980871",
+        "https://openalex.org/W3095783901",
+        "https://openalex.org/W3159467578",
+        "https://openalex.org/W3132269366",
+        "https://openalex.org/W2162440072",
+        "https://openalex.org/W3180155084"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3170022927",
+      "counts_by_year": [
+        {
+          "year": 2013,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-10T08:27:13.731797",
+      "created_date": "2021-06-22T00:00:00"
     },
     {
       "id": "https://openalex.org/W3024748811",
@@ -45773,8 +46335,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -46289,8 +46851,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -47556,8 +48118,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -48266,448 +48828,6 @@
       "created_date": "2017-12-04T00:00:00"
     },
     {
-      "id": "https://openalex.org/W3170022927",
-      "doi": null,
-      "title": "Possible Recent Volcanic Activity on the East Pacific Rise at 9° 32'N",
-      "display_name": "Possible Recent Volcanic Activity on the East Pacific Rise at 9° 32'N",
-      "alternate_titles": [],
-      "publication_year": 2002,
-      "publication_date": "2002-12-01",
-      "publication_date_precision": null,
-      "ids": {
-        "openalex": "https://openalex.org/W3170022927",
-        "mag": "3170022927"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "mag:3170022927",
-        "doi": null,
-        "is_oa": false,
-        "landing_page_url": "http://ui.adsabs.harvard.edu/abs/2002AGUFM.V52A1283K/abstract",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306501062",
-          "display_name": "AGU Fall Meeting Abstracts",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/P4310315809",
-          "host_organization_name": "American Geophysical Union",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310315809"
-          ],
-          "host_organization_lineage_names": [
-            "American Geophysical Union"
-          ],
-          "type": "conference"
-        },
-        "license": null,
-        "license_id": null,
-        "version": null,
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": "AGU Fall Meeting Abstracts",
-        "raw_type": null
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W3170022927"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "conference-abstract",
-      "is_traditional": false,
-      "indexed_in": [],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": null,
-            "display_name": "T Kurokawa",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "T Kurokawa",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5077563794",
-            "display_name": "Margo H. Edwards",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Margo H. Edwards",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5103098706",
-            "display_name": "Peter R. Johnson",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4697-3882",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4697-3882"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Peter R. Johnson",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5089269182",
-            "display_name": "Daniel J. Fornari",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2121-9357",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2121-9357"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Daniel J. Fornari",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5084979688",
-            "display_name": "M. R. Perfit",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-1399-8928",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-1399-8928"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "M. R. Perfit",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5021125003",
-            "display_name": "Hans A. Schouten",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2913-2643",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2913-2643"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Hans Schouten",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5020258837",
-            "display_name": "Maurice A. Tivey",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-0821-1155",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-0821-1155"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Maurice A. Tivey",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": null,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 1,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": null,
-      "cited_by_percentile_year": {
-        "min": 53,
-        "max": 61
-      },
-      "biblio": {
-        "volume": "2002",
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T13177",
-        "display_name": "Geological and Geophysical Studies",
-        "score": 0.9848999977111816,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1907",
-          "display_name": "Geology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T13177",
-          "display_name": "Geological and Geophysical Studies",
-          "score": 0.9848999977111816,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10110",
-          "display_name": "earthquake and tectonic studies",
-          "score": 0.008500000461935997,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10001",
-          "display_name": "Geological and Geochemical Analysis",
-          "score": 0.0019000000320374966,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/recent-volcanic-activity",
-          "display_name": "recent volcanic activity",
-          "score": 0.8939999938011169
-        },
-        {
-          "id": "https://openalex.org/keywords/east-pacific-rise",
-          "display_name": "East Pacific Rise",
-          "score": 0.9700000286102295
-        },
-        {
-          "id": "https://openalex.org/keywords/mid-ocean-ridge-volcanism",
-          "display_name": "mid-ocean ridge volcanism",
-          "score": 0.8859999775886536
-        },
-        {
-          "id": "https://openalex.org/keywords/seafloor-volcanoes",
-          "display_name": "seafloor volcanoes",
-          "score": 0.6309999823570251
-        },
-        {
-          "id": "https://openalex.org/keywords/oceanic-crust",
-          "display_name": "oceanic crust",
-          "score": 0.34700000286102295
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.6387600302696228
-        },
-        {
-          "id": "https://openalex.org/C120806208",
-          "wikidata": "https://www.wikidata.org/wiki/Q8072",
-          "display_name": "Volcano",
-          "level": 2,
-          "score": 0.6257758140563965
-        },
-        {
-          "id": "https://openalex.org/C100970517",
-          "wikidata": "https://www.wikidata.org/wiki/Q52107",
-          "display_name": "Physical geography",
-          "level": 1,
-          "score": 0.3268672823905945
-        },
-        {
-          "id": "https://openalex.org/C205649164",
-          "wikidata": "https://www.wikidata.org/wiki/Q1071",
-          "display_name": "Geography",
-          "level": 0,
-          "score": 0.26782649755477905
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.24655407667160034
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "mag:3170022927",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "http://ui.adsabs.harvard.edu/abs/2002AGUFM.V52A1283K/abstract",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306501062",
-            "display_name": "AGU Fall Meeting Abstracts",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/P4310315809",
-            "host_organization_name": "American Geophysical Union",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310315809"
-            ],
-            "host_organization_lineage_names": [
-              "American Geophysical Union"
-            ],
-            "type": "conference"
-          },
-          "license": null,
-          "license_id": null,
-          "version": null,
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "AGU Fall Meeting Abstracts",
-          "raw_type": null
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W2994696064",
-        "https://openalex.org/W2584098990",
-        "https://openalex.org/W2995415884",
-        "https://openalex.org/W3178054730",
-        "https://openalex.org/W3047980871",
-        "https://openalex.org/W3095783901",
-        "https://openalex.org/W3159467578",
-        "https://openalex.org/W3132269366",
-        "https://openalex.org/W2162440072",
-        "https://openalex.org/W3180155084"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3170022927",
-      "counts_by_year": [
-        {
-          "year": 2013,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-12-08T11:01:30.141942",
-      "created_date": "2021-06-22T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W76976277",
       "doi": null,
       "title": "Geology and Petrophysics of the Ozouri Group, Central Gabon",
@@ -49185,8 +49305,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -49961,8 +50081,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W94473743.pdf",
@@ -51222,8 +51342,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W154232170.pdf",
@@ -52094,8 +52214,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -52662,8 +52782,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2259552435.pdf",
@@ -53935,8 +54055,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -54384,8 +54504,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -54910,8 +55030,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -55825,7 +55945,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Fayek H. Kattan",
@@ -56032,7 +56154,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Ashraf Al Qubsani",
@@ -56058,7 +56182,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Abdullah Yazedi",
@@ -56292,7 +56418,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 5,
+      "countries_distinct_count": 6,
       "institutions_distinct_count": 11,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
@@ -56559,8 +56685,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -57160,7 +57286,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3096839933",
       "counts_by_year": [],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2020-11-09T00:00:00"
     },
     {
@@ -57759,8 +57885,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

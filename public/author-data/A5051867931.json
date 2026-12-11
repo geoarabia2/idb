@@ -12,7 +12,7 @@
     ],
     "full_name": "Jacques Manivit",
     "works_count": 8,
-    "cited_by_count": 372,
+    "cited_by_count": 376,
     "summary_stats": {
       "2yr_mean_citedness": 1,
       "h_index": 6,
@@ -230,33 +230,38 @@
     ],
     "x_concepts": [
       {
-        "id": "127313418",
+        "id": "https://openalex.org/C127313418",
         "wikidata": "https://www.wikidata.org/wiki/Q1069",
         "display_name": "Geology",
+        "level": 0,
         "score": 0.9186423420906067
       },
       {
-        "id": "15708023",
+        "id": "https://openalex.org/C15708023",
         "wikidata": "https://www.wikidata.org/wiki/Q80083",
         "display_name": "Humanities",
+        "level": 1,
         "score": 0.838090181350708
       },
       {
-        "id": "151730666",
+        "id": "https://openalex.org/C151730666",
         "wikidata": "https://www.wikidata.org/wiki/Q7205",
         "display_name": "Paleontology",
+        "level": 1,
         "score": 0.8352782726287842
       },
       {
-        "id": "142362112",
+        "id": "https://openalex.org/C142362112",
         "wikidata": "https://www.wikidata.org/wiki/Q735",
         "display_name": "Art",
+        "level": 0,
         "score": 0.2603055536746979
       },
       {
-        "id": "109007969",
+        "id": "https://openalex.org/C109007969",
         "wikidata": "https://www.wikidata.org/wiki/Q749565",
         "display_name": "Structural basin",
+        "level": 2,
         "score": 0.19536641240119934
       }
     ],
@@ -390,7 +395,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5051867931",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5051867931",
-    "updated_date": "2026-12-08T16:29:08",
+    "updated_date": "2026-12-10T09:15:10",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -576,7 +581,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Charles Mangold",
@@ -685,13 +692,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 1.3103,
+      "fwci": 1.307,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 125,
+      "cited_by_count": 126,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77027027,
+        "value": 0.76993257,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1013,7 +1020,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -1208,13 +1215,13 @@
         "value_usd": 539
       },
       "apc_paid": null,
-      "fwci": 0.4962,
+      "fwci": 0.4955,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 95,
+      "cited_by_count": 97,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65010352,
+        "value": 0.65019405,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2167,7 +2174,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4093,7 +4100,7 @@
           "countries": [
             "FR"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Yves-Michel Le Nindre",
           "raw_affiliation_strings": [
@@ -4303,7 +4310,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Abdullah Memesh",
@@ -4329,7 +4338,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "GB"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Roger Brett Davies",
@@ -4346,19 +4357,23 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
+      "countries_distinct_count": 4,
       "institutions_distinct_count": 4,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
+      "corresponding_author_ids": [
+        "https://openalex.org/A5054427253"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I4210158893"
+      ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.9139,
+      "fwci": 1.8874,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83870443,
+        "value": 0.83637847,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4762,9 +4777,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Comptes Rendus. Géoscience, Vol 355, Iss S2, Pp 67-97 (2023)",
           "raw_type": "article"
         },
@@ -5766,7 +5781,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-06-23T00:00:00"
     },
     {
@@ -6698,7 +6713,7 @@
       "fwci": 0,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0,
@@ -6706,8 +6721,8 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 74,
-        "max": 77
+        "min": 77,
+        "max": 79
       },
       "biblio": {
         "volume": "S7-VIII",
@@ -7144,7 +7159,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-20T13:11:24.684918",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2017-07-14T00:00:00"
     },
     {

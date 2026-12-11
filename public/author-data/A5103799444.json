@@ -13,7 +13,7 @@
     ],
     "full_name": "John Melvin (2)",
     "works_count": 36,
-    "cited_by_count": 846,
+    "cited_by_count": 856,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 15,
@@ -404,7 +404,7 @@
       {
         "id": "https://openalex.org/T14224",
         "display_name": "Oil, Gas, and Environmental Issues",
-        "value": 0.0000256,
+        "value": 0.0000255,
         "subfield": {
           "id": "https://openalex.org/subfields/2105",
           "display_name": "Renewable Energy, Sustainability and the Environment"
@@ -455,33 +455,38 @@
     ],
     "x_concepts": [
       {
-        "id": "127313418",
+        "id": "https://openalex.org/C127313418",
         "wikidata": "https://www.wikidata.org/wiki/Q1069",
         "display_name": "Geology",
+        "level": 0,
         "score": 0.9346187114715576
       },
       {
-        "id": "146588470",
+        "id": "https://openalex.org/C146588470",
         "wikidata": "https://www.wikidata.org/wiki/Q742139",
         "display_name": "Facies",
+        "level": 3,
         "score": 0.8359025716781616
       },
       {
-        "id": "151730666",
+        "id": "https://openalex.org/C151730666",
         "wikidata": "https://www.wikidata.org/wiki/Q7205",
         "display_name": "Paleontology",
+        "level": 1,
         "score": 0.8249448537826538
       },
       {
-        "id": "109007969",
+        "id": "https://openalex.org/C109007969",
         "wikidata": "https://www.wikidata.org/wiki/Q749565",
         "display_name": "Structural basin",
+        "level": 2,
         "score": 0.6110826134681702
       },
       {
-        "id": "114793014",
+        "id": "https://openalex.org/C114793014",
         "wikidata": "https://www.wikidata.org/wiki/Q52109",
         "display_name": "Geomorphology",
+        "level": 1,
         "score": 0.44807058572769165
       }
     ],
@@ -586,7 +591,7 @@
         "year": 2017,
         "works_count": 2,
         "oa_works_count": 0,
-        "cited_by_count": 41
+        "cited_by_count": 42
       },
       {
         "year": 2018,
@@ -604,7 +609,7 @@
         "year": 2020,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 58
+        "cited_by_count": 59
       },
       {
         "year": 2021,
@@ -640,7 +645,7 @@
         "year": 2026,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 35
+        "cited_by_count": 36
       }
     ],
     "display_name_alternatives": [
@@ -652,7 +657,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5103799444",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5103799444",
-    "updated_date": "2026-12-08T16:29:08",
+    "updated_date": "2026-12-10T09:15:10",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -2188,13 +2193,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 17.7157,
+      "fwci": 17.6968,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 311,
+      "cited_by_count": 316,
       "reviewed_by_count": 1,
       "citation_normalized_percentile": {
-        "value": 0.99771027,
+        "value": 0.9976722,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -3102,7 +3107,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 10
+          "cited_by_count": 11
         },
         {
           "year": 2025,
@@ -3126,7 +3131,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 16
+          "cited_by_count": 17
         },
         {
           "year": 2019,
@@ -3138,7 +3143,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 18
+          "cited_by_count": 19
         },
         {
           "year": 2016,
@@ -3161,7 +3166,7 @@
           "cited_by_count": 29
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -3279,13 +3284,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.1135,
+      "fwci": 3.0821,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 75,
+      "cited_by_count": 76,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89060911,
+        "value": 0.88944212,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4447,7 +4452,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2019-07-12T00:00:00"
     },
     {
@@ -4657,13 +4662,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.0845,
+      "fwci": 4.1174,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 54,
+      "cited_by_count": 55,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93693694,
+        "value": 0.93392857,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -5250,7 +5255,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5479,7 +5484,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Merrell A. Miller",
@@ -5621,7 +5628,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 4,
+      "countries_distinct_count": 5,
       "institutions_distinct_count": 7,
       "corresponding_author_ids": [
         "https://openalex.org/A5111534349"
@@ -5638,13 +5645,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 2.4152,
+      "fwci": 2.4121,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 44,
+      "cited_by_count": 45,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88332595,
+        "value": 0.88290155,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6134,7 +6141,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -6273,13 +6280,13 @@
         "value_usd": 3260
       },
       "apc_paid": null,
-      "fwci": 4.0455,
+      "fwci": 4.023,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 37,
+      "cited_by_count": 38,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9238031,
+        "value": 0.92328489,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6638,7 +6645,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -6756,13 +6763,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.9303,
+      "fwci": 1.9148,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 31,
+      "cited_by_count": 32,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82184874,
+        "value": 0.82043943,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8432,7 +8439,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -8525,7 +8532,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "John Melvin",
@@ -8542,7 +8551,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 1,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [
         "https://openalex.org/A5103799444"
@@ -8550,13 +8559,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1486,
+      "fwci": 2.1527,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 33,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83002746,
+        "value": 0.83038977,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9523,7 +9532,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -12504,13 +12513,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0679,
+      "fwci": 1.0552,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75059405,
+        "value": 0.74782109,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13990,6 +13999,620 @@
       ],
       "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2020-05-13T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2770805832",
+      "doi": "https://doi.org/10.1016/b978-0-08-100524-8.00002-6",
+      "title": "The Early Palaeozoic Glacial Deposits of Gondwana",
+      "display_name": "The Early Palaeozoic Glacial Deposits of Gondwana",
+      "alternate_titles": [],
+      "publication_year": 2017,
+      "publication_date": "2017-11-28",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W2770805832",
+        "doi": "https://doi.org/10.1016/b978-0-08-100524-8.00002-6",
+        "mag": "2770805832"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/b978-0-08-100524-8.00002-6",
+        "doi": "https://doi.org/10.1016/b978-0-08-100524-8.00002-6",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/b978-0-08-100524-8.00002-6",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463230",
+          "display_name": "Elsevier eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Past Glacial Environments",
+        "raw_type": "book-chapter"
+      },
+      "parent_works": [
+        {
+          "id": "https://openalex.org/W4235085602",
+          "display_name": "Past Glacial Environments",
+          "link_type": "subwork"
+        }
+      ],
+      "lineage": [
+        "https://openalex.org/W2770805832",
+        "https://openalex.org/W4235085602"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "book-chapter",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5039701585",
+            "display_name": "Daniel Paul Le Heron",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7213-5874",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7213-5874"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I184558857",
+              "display_name": "Royal Holloway University of London",
+              "ror": "https://ror.org/04g2vpn86",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I184558857"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "D.P. Le Heron",
+          "raw_affiliation_strings": [
+            "Royal Holloway, University of London, Surrey, United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Royal Holloway, University of London, Surrey, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I184558857"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5068207422",
+            "display_name": "S. Tofaif",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3241-1261",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3241-1261"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I184558857",
+              "display_name": "Royal Holloway University of London",
+              "ror": "https://ror.org/04g2vpn86",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I184558857"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "S. Tofaif",
+          "raw_affiliation_strings": [
+            "Royal Holloway, University of London, Surrey, United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Royal Holloway, University of London, Surrey, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I184558857"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5103799444",
+            "display_name": "John Melvin",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "J. Melvin",
+          "raw_affiliation_strings": [
+            "Saudi Aramco, Dhahran, Eastern Province, Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Saudi Aramco, Dhahran, Eastern Province, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 4.2484,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 18,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.9330254,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 86,
+        "max": 87
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "47",
+        "last_page": "73"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10965",
+        "display_name": "Geological formations and processes",
+        "score": 0.3910999894142151,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1904",
+          "display_name": "Earth-Surface Processes"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.3910999894142151,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.3594000041484833,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10017",
+          "display_name": "Geology and Paleoclimatology Research",
+          "score": 0.20759999752044678,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1902",
+            "display_name": "Atmospheric Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/gondwana",
+          "display_name": "Gondwana",
+          "score": 0.9330000281333923
+        },
+        {
+          "id": "https://openalex.org/keywords/ordovician-glaciation",
+          "display_name": "Ordovician glaciation",
+          "score": 0.746999979019165
+        },
+        {
+          "id": "https://openalex.org/keywords/hirnantian",
+          "display_name": "Hirnantian",
+          "score": 0.847000002861023
+        },
+        {
+          "id": "https://openalex.org/keywords/glacial-deposits",
+          "display_name": "glacial deposits",
+          "score": 0.7070000171661377
+        },
+        {
+          "id": "https://openalex.org/keywords/ice-sheet",
+          "display_name": "ice sheets",
+          "score": 0.8040000200271606
+        },
+        {
+          "id": "https://openalex.org/keywords/palaeo-ice-streams",
+          "display_name": "palaeo-ice streams",
+          "score": 0.9039999842643738
+        },
+        {
+          "id": "https://openalex.org/keywords/tunnel-valleys",
+          "display_name": "tunnel valleys",
+          "score": 0.9929999709129333
+        },
+        {
+          "id": "https://openalex.org/keywords/warm-based-ice",
+          "display_name": "warm-based ice",
+          "score": 0.6179999709129333
+        },
+        {
+          "id": "https://openalex.org/keywords/cold-based-ice",
+          "display_name": "cold-based ice",
+          "score": 0.9340000152587891
+        },
+        {
+          "id": "https://openalex.org/keywords/north-africa",
+          "display_name": "North Africa",
+          "score": 0.628000020980835
+        },
+        {
+          "id": "https://openalex.org/keywords/arabian-peninsula",
+          "display_name": "Arabian Peninsula",
+          "score": 0.6439999938011169
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C2781148125",
+          "wikidata": "https://www.wikidata.org/wiki/Q80583",
+          "display_name": "Gondwana",
+          "level": 3,
+          "score": 0.9375970363616943
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8767160177230835
+        },
+        {
+          "id": "https://openalex.org/C15739521",
+          "wikidata": "https://www.wikidata.org/wiki/Q602963",
+          "display_name": "Glacial period",
+          "level": 2,
+          "score": 0.8653428554534912
+        },
+        {
+          "id": "https://openalex.org/C13106087",
+          "wikidata": "https://www.wikidata.org/wiki/Q75507",
+          "display_name": "Paleozoic",
+          "level": 2,
+          "score": 0.7958723306655884
+        },
+        {
+          "id": "https://openalex.org/C91442348",
+          "wikidata": "https://www.wikidata.org/wiki/Q62100",
+          "display_name": "Ordovician",
+          "level": 2,
+          "score": 0.7263815999031067
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.6713516712188721
+        },
+        {
+          "id": "https://openalex.org/C39996641",
+          "wikidata": "https://www.wikidata.org/wiki/Q49367",
+          "display_name": "Ice age",
+          "level": 3,
+          "score": 0.548255443572998
+        },
+        {
+          "id": "https://openalex.org/C123750103",
+          "wikidata": "https://www.wikidata.org/wiki/Q12599",
+          "display_name": "Ice sheet",
+          "level": 2,
+          "score": 0.5318163633346558
+        },
+        {
+          "id": "https://openalex.org/C114793014",
+          "wikidata": "https://www.wikidata.org/wiki/Q52109",
+          "display_name": "Geomorphology",
+          "level": 1,
+          "score": 0.2693006694316864
+        },
+        {
+          "id": "https://openalex.org/C77928131",
+          "wikidata": "https://www.wikidata.org/wiki/Q193343",
+          "display_name": "Tectonics",
+          "level": 2,
+          "score": 0.1487215757369995
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/b978-0-08-100524-8.00002-6",
+          "doi": "https://doi.org/10.1016/b978-0-08-100524-8.00002-6",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/b978-0-08-100524-8.00002-6",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306463230",
+            "display_name": "Elsevier eBooks",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "ebook platform"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Past Glacial Environments",
+          "raw_type": "book-chapter"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 82,
+      "referenced_works": [
+        "https://openalex.org/W130845816",
+        "https://openalex.org/W303902128",
+        "https://openalex.org/W623651028",
+        "https://openalex.org/W1499677798",
+        "https://openalex.org/W1528621231",
+        "https://openalex.org/W1550978638",
+        "https://openalex.org/W1964578975",
+        "https://openalex.org/W1967307262",
+        "https://openalex.org/W1967333001",
+        "https://openalex.org/W1970995000",
+        "https://openalex.org/W1971774447",
+        "https://openalex.org/W1971928833",
+        "https://openalex.org/W1974098441",
+        "https://openalex.org/W1977337460",
+        "https://openalex.org/W1981316624",
+        "https://openalex.org/W1983330130",
+        "https://openalex.org/W1984463353",
+        "https://openalex.org/W1984560388",
+        "https://openalex.org/W1985089835",
+        "https://openalex.org/W1987504989",
+        "https://openalex.org/W1993090420",
+        "https://openalex.org/W1996996518",
+        "https://openalex.org/W1999473536",
+        "https://openalex.org/W1999924690",
+        "https://openalex.org/W2003091363",
+        "https://openalex.org/W2005195812",
+        "https://openalex.org/W2006803785",
+        "https://openalex.org/W2007218904",
+        "https://openalex.org/W2008160096",
+        "https://openalex.org/W2009659900",
+        "https://openalex.org/W2019629786",
+        "https://openalex.org/W2019663851",
+        "https://openalex.org/W2020974273",
+        "https://openalex.org/W2021314785",
+        "https://openalex.org/W2028018572",
+        "https://openalex.org/W2028733027",
+        "https://openalex.org/W2032249959",
+        "https://openalex.org/W2038596967",
+        "https://openalex.org/W2039191189",
+        "https://openalex.org/W2043858545",
+        "https://openalex.org/W2045770900",
+        "https://openalex.org/W2047711976",
+        "https://openalex.org/W2047794692",
+        "https://openalex.org/W2050244254",
+        "https://openalex.org/W2056081263",
+        "https://openalex.org/W2057925567",
+        "https://openalex.org/W2059178180",
+        "https://openalex.org/W2059307407",
+        "https://openalex.org/W2063199842",
+        "https://openalex.org/W2064705856",
+        "https://openalex.org/W2074032242",
+        "https://openalex.org/W2076340378",
+        "https://openalex.org/W2077509528",
+        "https://openalex.org/W2079472735",
+        "https://openalex.org/W2081330066",
+        "https://openalex.org/W2087038088",
+        "https://openalex.org/W2089539728",
+        "https://openalex.org/W2094801005",
+        "https://openalex.org/W2094876925",
+        "https://openalex.org/W2096363225",
+        "https://openalex.org/W2104121056",
+        "https://openalex.org/W2106824497",
+        "https://openalex.org/W2114628991",
+        "https://openalex.org/W2114691436",
+        "https://openalex.org/W2119050110",
+        "https://openalex.org/W2122273339",
+        "https://openalex.org/W2123011008",
+        "https://openalex.org/W2139766125",
+        "https://openalex.org/W2139992053",
+        "https://openalex.org/W2145325796",
+        "https://openalex.org/W2153318330",
+        "https://openalex.org/W2166035437",
+        "https://openalex.org/W2171233292",
+        "https://openalex.org/W2265750753",
+        "https://openalex.org/W2313468971",
+        "https://openalex.org/W2557579669",
+        "https://openalex.org/W2559476081",
+        "https://openalex.org/W2741842780",
+        "https://openalex.org/W2974207299",
+        "https://openalex.org/W2974796042",
+        "https://openalex.org/W3142643523",
+        "https://openalex.org/W3173305377"
+      ],
+      "related_works": [
+        "https://openalex.org/W2063094376",
+        "https://openalex.org/W2121465065",
+        "https://openalex.org/W2557579669",
+        "https://openalex.org/W7001722916",
+        "https://openalex.org/W2038789477",
+        "https://openalex.org/W2025331393",
+        "https://openalex.org/W3003809206",
+        "https://openalex.org/W2741146918",
+        "https://openalex.org/W2079472735",
+        "https://openalex.org/W2079868346"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2770805832",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 3
+        }
+      ],
+      "updated_date": "2026-12-11T08:11:17.765722",
+      "created_date": "2017-12-04T00:00:00"
     },
     {
       "id": "https://openalex.org/W1991443707",
@@ -15650,616 +16273,6 @@
       ],
       "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2016-06-24T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2770805832",
-      "doi": "https://doi.org/10.1016/b978-0-08-100524-8.00002-6",
-      "title": "The Early Palaeozoic Glacial Deposits of Gondwana",
-      "display_name": "The Early Palaeozoic Glacial Deposits of Gondwana",
-      "alternate_titles": [],
-      "publication_year": 2017,
-      "publication_date": "2017-11-28",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W2770805832",
-        "doi": "https://doi.org/10.1016/b978-0-08-100524-8.00002-6",
-        "mag": "2770805832"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/b978-0-08-100524-8.00002-6",
-        "doi": "https://doi.org/10.1016/b978-0-08-100524-8.00002-6",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/b978-0-08-100524-8.00002-6",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306463230",
-          "display_name": "Elsevier eBooks",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "ebook platform"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Past Glacial Environments",
-        "raw_type": "book-chapter"
-      },
-      "parent_works": [
-        {
-          "id": "https://openalex.org/W4235085602",
-          "display_name": "Past Glacial Environments",
-          "link_type": "subwork"
-        }
-      ],
-      "lineage": [
-        "https://openalex.org/W2770805832",
-        "https://openalex.org/W4235085602"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "book-chapter",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5039701585",
-            "display_name": "Daniel Paul Le Heron",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-7213-5874",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-7213-5874"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I184558857",
-              "display_name": "Royal Holloway University of London",
-              "ror": "https://ror.org/04g2vpn86",
-              "country_code": "GB",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I124357947",
-                "https://openalex.org/I184558857"
-              ]
-            }
-          ],
-          "countries": [
-            "GB"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "D.P. Le Heron",
-          "raw_affiliation_strings": [
-            "Royal Holloway, University of London, Surrey, United Kingdom"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Royal Holloway, University of London, Surrey, United Kingdom",
-              "institution_ids": [
-                "https://openalex.org/I184558857"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5068207422",
-            "display_name": "S. Tofaif",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-3241-1261",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-3241-1261"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I184558857",
-              "display_name": "Royal Holloway University of London",
-              "ror": "https://ror.org/04g2vpn86",
-              "country_code": "GB",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I124357947",
-                "https://openalex.org/I184558857"
-              ]
-            }
-          ],
-          "countries": [
-            "GB"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "S. Tofaif",
-          "raw_affiliation_strings": [
-            "Royal Holloway, University of London, Surrey, United Kingdom"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Royal Holloway, University of London, Surrey, United Kingdom",
-              "institution_ids": [
-                "https://openalex.org/I184558857"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5103799444",
-            "display_name": "John Melvin",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "J. Melvin",
-          "raw_affiliation_strings": [
-            "Saudi Aramco, Dhahran, Eastern Province, Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Saudi Aramco, Dhahran, Eastern Province, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 2,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 4.2591,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 17,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.93092863,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 85,
-        "max": 86
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": "47",
-        "last_page": "73"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10965",
-        "display_name": "Geological formations and processes",
-        "score": 0.3910999894142151,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.3910999894142151,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.3594000041484833,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10017",
-          "display_name": "Geology and Paleoclimatology Research",
-          "score": 0.20759999752044678,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1902",
-            "display_name": "Atmospheric Science"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/gondwana",
-          "display_name": "Gondwana",
-          "score": 0.9330000281333923
-        },
-        {
-          "id": "https://openalex.org/keywords/ordovician-glaciation",
-          "display_name": "Ordovician glaciation",
-          "score": 0.746999979019165
-        },
-        {
-          "id": "https://openalex.org/keywords/hirnantian",
-          "display_name": "Hirnantian",
-          "score": 0.847000002861023
-        },
-        {
-          "id": "https://openalex.org/keywords/glacial-deposits",
-          "display_name": "glacial deposits",
-          "score": 0.7070000171661377
-        },
-        {
-          "id": "https://openalex.org/keywords/ice-sheet",
-          "display_name": "ice sheets",
-          "score": 0.8040000200271606
-        },
-        {
-          "id": "https://openalex.org/keywords/palaeo-ice-streams",
-          "display_name": "palaeo-ice streams",
-          "score": 0.9039999842643738
-        },
-        {
-          "id": "https://openalex.org/keywords/tunnel-valleys",
-          "display_name": "tunnel valleys",
-          "score": 0.9929999709129333
-        },
-        {
-          "id": "https://openalex.org/keywords/warm-based-ice",
-          "display_name": "warm-based ice",
-          "score": 0.6179999709129333
-        },
-        {
-          "id": "https://openalex.org/keywords/cold-based-ice",
-          "display_name": "cold-based ice",
-          "score": 0.9340000152587891
-        },
-        {
-          "id": "https://openalex.org/keywords/north-africa",
-          "display_name": "North Africa",
-          "score": 0.628000020980835
-        },
-        {
-          "id": "https://openalex.org/keywords/arabian-peninsula",
-          "display_name": "Arabian Peninsula",
-          "score": 0.6439999938011169
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C2781148125",
-          "wikidata": "https://www.wikidata.org/wiki/Q80583",
-          "display_name": "Gondwana",
-          "level": 3,
-          "score": 0.9375970363616943
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8767160177230835
-        },
-        {
-          "id": "https://openalex.org/C15739521",
-          "wikidata": "https://www.wikidata.org/wiki/Q602963",
-          "display_name": "Glacial period",
-          "level": 2,
-          "score": 0.8653428554534912
-        },
-        {
-          "id": "https://openalex.org/C13106087",
-          "wikidata": "https://www.wikidata.org/wiki/Q75507",
-          "display_name": "Paleozoic",
-          "level": 2,
-          "score": 0.7958723306655884
-        },
-        {
-          "id": "https://openalex.org/C91442348",
-          "wikidata": "https://www.wikidata.org/wiki/Q62100",
-          "display_name": "Ordovician",
-          "level": 2,
-          "score": 0.7263815999031067
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.6713516712188721
-        },
-        {
-          "id": "https://openalex.org/C39996641",
-          "wikidata": "https://www.wikidata.org/wiki/Q49367",
-          "display_name": "Ice age",
-          "level": 3,
-          "score": 0.548255443572998
-        },
-        {
-          "id": "https://openalex.org/C123750103",
-          "wikidata": "https://www.wikidata.org/wiki/Q12599",
-          "display_name": "Ice sheet",
-          "level": 2,
-          "score": 0.5318163633346558
-        },
-        {
-          "id": "https://openalex.org/C114793014",
-          "wikidata": "https://www.wikidata.org/wiki/Q52109",
-          "display_name": "Geomorphology",
-          "level": 1,
-          "score": 0.2693006694316864
-        },
-        {
-          "id": "https://openalex.org/C77928131",
-          "wikidata": "https://www.wikidata.org/wiki/Q193343",
-          "display_name": "Tectonics",
-          "level": 2,
-          "score": 0.1487215757369995
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1016/b978-0-08-100524-8.00002-6",
-          "doi": "https://doi.org/10.1016/b978-0-08-100524-8.00002-6",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/b978-0-08-100524-8.00002-6",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306463230",
-            "display_name": "Elsevier eBooks",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "ebook platform"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Past Glacial Environments",
-          "raw_type": "book-chapter"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 82,
-      "referenced_works": [
-        "https://openalex.org/W130845816",
-        "https://openalex.org/W303902128",
-        "https://openalex.org/W623651028",
-        "https://openalex.org/W1499677798",
-        "https://openalex.org/W1528621231",
-        "https://openalex.org/W1550978638",
-        "https://openalex.org/W1964578975",
-        "https://openalex.org/W1967307262",
-        "https://openalex.org/W1967333001",
-        "https://openalex.org/W1970995000",
-        "https://openalex.org/W1971774447",
-        "https://openalex.org/W1971928833",
-        "https://openalex.org/W1974098441",
-        "https://openalex.org/W1977337460",
-        "https://openalex.org/W1981316624",
-        "https://openalex.org/W1983330130",
-        "https://openalex.org/W1984463353",
-        "https://openalex.org/W1984560388",
-        "https://openalex.org/W1985089835",
-        "https://openalex.org/W1987504989",
-        "https://openalex.org/W1993090420",
-        "https://openalex.org/W1996996518",
-        "https://openalex.org/W1999473536",
-        "https://openalex.org/W1999924690",
-        "https://openalex.org/W2003091363",
-        "https://openalex.org/W2005195812",
-        "https://openalex.org/W2006803785",
-        "https://openalex.org/W2007218904",
-        "https://openalex.org/W2008160096",
-        "https://openalex.org/W2009659900",
-        "https://openalex.org/W2019629786",
-        "https://openalex.org/W2019663851",
-        "https://openalex.org/W2020974273",
-        "https://openalex.org/W2021314785",
-        "https://openalex.org/W2028018572",
-        "https://openalex.org/W2028733027",
-        "https://openalex.org/W2032249959",
-        "https://openalex.org/W2038596967",
-        "https://openalex.org/W2039191189",
-        "https://openalex.org/W2043858545",
-        "https://openalex.org/W2045770900",
-        "https://openalex.org/W2047711976",
-        "https://openalex.org/W2047794692",
-        "https://openalex.org/W2050244254",
-        "https://openalex.org/W2056081263",
-        "https://openalex.org/W2057925567",
-        "https://openalex.org/W2059178180",
-        "https://openalex.org/W2059307407",
-        "https://openalex.org/W2063199842",
-        "https://openalex.org/W2064705856",
-        "https://openalex.org/W2074032242",
-        "https://openalex.org/W2076340378",
-        "https://openalex.org/W2077509528",
-        "https://openalex.org/W2079472735",
-        "https://openalex.org/W2081330066",
-        "https://openalex.org/W2087038088",
-        "https://openalex.org/W2089539728",
-        "https://openalex.org/W2094801005",
-        "https://openalex.org/W2094876925",
-        "https://openalex.org/W2096363225",
-        "https://openalex.org/W2104121056",
-        "https://openalex.org/W2106824497",
-        "https://openalex.org/W2114628991",
-        "https://openalex.org/W2114691436",
-        "https://openalex.org/W2119050110",
-        "https://openalex.org/W2122273339",
-        "https://openalex.org/W2123011008",
-        "https://openalex.org/W2139766125",
-        "https://openalex.org/W2139992053",
-        "https://openalex.org/W2145325796",
-        "https://openalex.org/W2153318330",
-        "https://openalex.org/W2166035437",
-        "https://openalex.org/W2171233292",
-        "https://openalex.org/W2265750753",
-        "https://openalex.org/W2313468971",
-        "https://openalex.org/W2557579669",
-        "https://openalex.org/W2559476081",
-        "https://openalex.org/W2741842780",
-        "https://openalex.org/W2974207299",
-        "https://openalex.org/W2974796042",
-        "https://openalex.org/W3142643523",
-        "https://openalex.org/W3173305377"
-      ],
-      "related_works": [
-        "https://openalex.org/W2063094376",
-        "https://openalex.org/W2121465065",
-        "https://openalex.org/W2557579669",
-        "https://openalex.org/W7001722916",
-        "https://openalex.org/W2038789477",
-        "https://openalex.org/W2025331393",
-        "https://openalex.org/W3003809206",
-        "https://openalex.org/W2741146918",
-        "https://openalex.org/W2079472735",
-        "https://openalex.org/W2079868346"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2770805832",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 3
-        }
-      ],
-      "updated_date": "2026-12-07T08:38:52.554165",
-      "created_date": "2017-12-04T00:00:00"
     },
     {
       "id": "https://openalex.org/W2792359833",
@@ -20972,17 +20985,10 @@
           "contributor_roles": [],
           "raw_author_name": "Camilo A. Polo",
           "raw_affiliation_strings": [
-            "1 Saudi Aramco, Exploration Technical Services Department, Dhahran, Saudi Arabia",
             "Saudi Aramco, Exploration Technical Services Department, Dhahran, Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Saudi Aramco, Exploration Technical Services Department, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco, Exploration Technical Services Department, Dhahran, Saudi Arabia",
               "institution_ids": [
@@ -21068,17 +21074,10 @@
           "contributor_roles": [],
           "raw_author_name": "Nigel P. Hooker",
           "raw_affiliation_strings": [
-            "1 Saudi Aramco, Exploration Technical Services Department, Dhahran, Saudi Arabia",
             "Saudi Aramco, Exploration Technical Services Department, Dhahran, Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Saudi Aramco, Exploration Technical Services Department, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco, Exploration Technical Services Department, Dhahran, Saudi Arabia",
               "institution_ids": [
@@ -21118,17 +21117,10 @@
           "contributor_roles": [],
           "raw_author_name": "Andrew J. Rees",
           "raw_affiliation_strings": [
-            "3 Saudi Aramco, Unconventional Resources Exploration & Development Department, Dhahran, Saudi Arabia",
             "Saudi Aramco, Unconventional Resources Exploration & Development Department, Dhahran, Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "3 Saudi Aramco, Unconventional Resources Exploration & Development Department, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco, Unconventional Resources Exploration & Development Department, Dhahran, Saudi Arabia",
               "institution_ids": [
@@ -21168,17 +21160,10 @@
           "contributor_roles": [],
           "raw_author_name": "Murray K. Gingras",
           "raw_affiliation_strings": [
-            "4 Ichnology Research Group, Department of Earth and Atmospheric Sciences, University of Alberta, Edmonton, Alberta, Canada",
             "Ichnology Research Group, Department of Earth and Atmospheric Sciences, University of Alberta, Edmonton, Alberta, Canada"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "4 Ichnology Research Group, Department of Earth and Atmospheric Sciences, University of Alberta, Edmonton, Alberta, Canada",
-              "institution_ids": [
-                "https://openalex.org/I154425047"
-              ]
-            },
             {
               "raw_affiliation_string": "Ichnology Research Group, Department of Earth and Atmospheric Sciences, University of Alberta, Edmonton, Alberta, Canada",
               "institution_ids": [
@@ -21216,17 +21201,10 @@
           "contributor_roles": [],
           "raw_author_name": "S. George Pemberton",
           "raw_affiliation_strings": [
-            "4 Ichnology Research Group, Department of Earth and Atmospheric Sciences, University of Alberta, Edmonton, Alberta, Canada",
             "Ichnology Research Group, Department of Earth and Atmospheric Sciences, University of Alberta, Edmonton, Alberta, Canada"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "4 Ichnology Research Group, Department of Earth and Atmospheric Sciences, University of Alberta, Edmonton, Alberta, Canada",
-              "institution_ids": [
-                "https://openalex.org/I154425047"
-              ]
-            },
             {
               "raw_affiliation_string": "Ichnology Research Group, Department of Earth and Atmospheric Sciences, University of Alberta, Edmonton, Alberta, Canada",
               "institution_ids": [
@@ -21243,13 +21221,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9383,
+      "fwci": 0.932,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68624014,
+        "value": 0.68259295,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -22669,7 +22647,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2018-09-27T00:00:00"
     },
     {
@@ -27305,9 +27283,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.4399999976158142,
           "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action",
-          "score": 0.4399999976158142
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -35208,7 +35186,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "QA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Fary KHAN",
@@ -35236,7 +35216,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "QA"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Bhasker AMATYA",
@@ -35913,7 +35895,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 9,
+      "countries_distinct_count": 10,
       "institutions_distinct_count": 18,
       "corresponding_author_ids": [
         "https://openalex.org/A5071481389"
@@ -36420,14 +36402,14 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.9900000095367432,
           "id": "https://metadata.un.org/sdg/17",
-          "display_name": "Partnerships for the goals",
-          "score": 0.9900000095367432
+          "display_name": "Partnerships for the goals"
         },
         {
+          "score": 0.766700029373169,
           "id": "https://metadata.un.org/sdg/3",
-          "display_name": "Good health and well-being",
-          "score": 0.766700029373169
+          "display_name": "Good health and well-being"
         }
       ],
       "study_designs": [],
@@ -37045,7 +37027,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7213471881",
       "counts_by_year": [],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2026-09-17T00:00:00"
     }
   ]

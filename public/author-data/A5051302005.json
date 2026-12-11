@@ -166,7 +166,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000378,
+        "value": 0.0000377,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -183,7 +183,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000323,
+        "value": 0.0000322,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -217,7 +217,7 @@
       {
         "id": "https://openalex.org/T11740",
         "display_name": "Geochemistry and Elemental Analysis",
-        "value": 0.0000211,
+        "value": 0.000021,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -251,33 +251,38 @@
     ],
     "x_concepts": [
       {
-        "id": "127313418",
+        "id": "https://openalex.org/C127313418",
         "wikidata": "https://www.wikidata.org/wiki/Q1069",
         "display_name": "Geology",
+        "level": 0,
         "score": 0.9237001538276672
       },
       {
-        "id": "2780659211",
+        "id": "https://openalex.org/C2780659211",
         "wikidata": "https://www.wikidata.org/wiki/Q181699",
         "display_name": "Carbonate",
+        "level": 2,
         "score": 0.8754698038101196
       },
       {
-        "id": "17409809",
+        "id": "https://openalex.org/C17409809",
         "wikidata": "https://www.wikidata.org/wiki/Q161764",
         "display_name": "Geochemistry",
+        "level": 1,
         "score": 0.7368999719619751
       },
       {
-        "id": "151730666",
+        "id": "https://openalex.org/C151730666",
         "wikidata": "https://www.wikidata.org/wiki/Q7205",
         "display_name": "Paleontology",
+        "level": 1,
         "score": 0.7236999869346619
       },
       {
-        "id": "109007969",
+        "id": "https://openalex.org/C109007969",
         "wikidata": "https://www.wikidata.org/wiki/Q749565",
         "display_name": "Structural basin",
+        "level": 2,
         "score": 0.7063162326812744
       }
     ],
@@ -617,13 +622,13 @@
         "currency": "USD",
         "value_usd": 3120
       },
-      "fwci": 1.9965,
+      "fwci": 1.9694,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73627075,
+        "value": 0.73432602,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1036,40 +1041,19 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 1,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 1
         }
       ],
       "study_designs": [],
       "awards": [
-        {
-          "id": "https://openalex.org/G1338257350",
-          "display_name": null,
-          "funder_award_id": "MCIN / AEI / 10.13039/501100011033",
-          "funder_id": "https://openalex.org/F4320321705",
-          "funder_display_name": "Eusko Jaurlaritza"
-        },
         {
           "id": "https://openalex.org/G2049988948",
           "display_name": null,
           "funder_award_id": "00349",
           "funder_id": "https://openalex.org/F4320335322",
           "funder_display_name": "European Regional Development Fund"
-        },
-        {
-          "id": "https://openalex.org/G2064873908",
-          "display_name": null,
-          "funder_award_id": "10.13039/501100011033",
-          "funder_id": "https://openalex.org/F4320321505",
-          "funder_display_name": "Generalitat de Catalunya"
-        },
-        {
-          "id": "https://openalex.org/G2462415295",
-          "display_name": null,
-          "funder_award_id": "13039/501100011033",
-          "funder_id": "https://openalex.org/F4320321505",
-          "funder_display_name": "Generalitat de Catalunya"
         },
         {
           "id": "https://openalex.org/G2668057966",
@@ -1086,48 +1070,6 @@
           "funder_display_name": "Generalitat de Catalunya"
         },
         {
-          "id": "https://openalex.org/G3005324705",
-          "display_name": null,
-          "funder_award_id": "501100011033",
-          "funder_id": "https://openalex.org/F4320321505",
-          "funder_display_name": "Generalitat de Catalunya"
-        },
-        {
-          "id": "https://openalex.org/G3428307696",
-          "display_name": null,
-          "funder_award_id": "AEI/10.13039/501100011033",
-          "funder_id": "https://openalex.org/F4320321705",
-          "funder_display_name": "Eusko Jaurlaritza"
-        },
-        {
-          "id": "https://openalex.org/G3546882995",
-          "display_name": null,
-          "funder_award_id": "AEI/10.13039/501100011033",
-          "funder_id": "https://openalex.org/F4320321505",
-          "funder_display_name": "Generalitat de Catalunya"
-        },
-        {
-          "id": "https://openalex.org/G4033406476",
-          "display_name": null,
-          "funder_award_id": "501100011033",
-          "funder_id": "https://openalex.org/F4320321705",
-          "funder_display_name": "Eusko Jaurlaritza"
-        },
-        {
-          "id": "https://openalex.org/G410571670",
-          "display_name": null,
-          "funder_award_id": "10.13039/501100011033",
-          "funder_id": "https://openalex.org/F4320335322",
-          "funder_display_name": "European Regional Development Fund"
-        },
-        {
-          "id": "https://openalex.org/G451917667",
-          "display_name": null,
-          "funder_award_id": "13039/501100011033",
-          "funder_id": "https://openalex.org/F4320335322",
-          "funder_display_name": "European Regional Development Fund"
-        },
-        {
           "id": "https://openalex.org/G5047375632",
           "display_name": null,
           "funder_award_id": "PID2024-159218NB-I00",
@@ -1142,46 +1084,11 @@
           "funder_display_name": "Eusko Jaurlaritza"
         },
         {
-          "id": "https://openalex.org/G5539308778",
-          "display_name": null,
-          "funder_award_id": "AEI/10.13039/501100011033",
-          "funder_id": "https://openalex.org/F4320335322",
-          "funder_display_name": "European Regional Development Fund"
-        },
-        {
-          "id": "https://openalex.org/G5943232429",
-          "display_name": null,
-          "funder_award_id": "13039/501100011033",
-          "funder_id": "https://openalex.org/F4320321705",
-          "funder_display_name": "Eusko Jaurlaritza"
-        },
-        {
-          "id": "https://openalex.org/G5967599077",
-          "display_name": null,
-          "funder_award_id": "501100011033",
-          "funder_id": "https://openalex.org/F4320335322",
-          "funder_display_name": "European Regional Development Fund"
-        },
-        {
           "id": "https://openalex.org/G6364510025",
           "display_name": null,
           "funder_award_id": "2021 SGR-Cat 00349",
           "funder_id": "https://openalex.org/F4320321505",
           "funder_display_name": "Generalitat de Catalunya"
-        },
-        {
-          "id": "https://openalex.org/G69051668",
-          "display_name": null,
-          "funder_award_id": "MCIN /AEI/10.13039/501100011033",
-          "funder_id": "https://openalex.org/F4320321505",
-          "funder_display_name": "Generalitat de Catalunya"
-        },
-        {
-          "id": "https://openalex.org/G7162266856",
-          "display_name": null,
-          "funder_award_id": "MCIN/AEI/10.13039/501100011033",
-          "funder_id": "https://openalex.org/F4320321919",
-          "funder_display_name": "Euskal Herriko Unibertsitatea"
         },
         {
           "id": "https://openalex.org/G817027699",
@@ -1196,13 +1103,6 @@
           "funder_award_id": "PID2024-159218NB-I00",
           "funder_id": "https://openalex.org/F4320335598",
           "funder_display_name": "Agencia Estatal de Investigación"
-        },
-        {
-          "id": "https://openalex.org/G929308097",
-          "display_name": null,
-          "funder_award_id": "MCIN/ AEI/ 10.13039/501100011033",
-          "funder_id": "https://openalex.org/F4320335322",
-          "funder_display_name": "European Regional Development Fund"
         }
       ],
       "funders": [
@@ -1253,8 +1153,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 53,
@@ -1838,7 +1738,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2026-04-28T00:00:00"
     },
     {
@@ -2259,7 +2159,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [
             {
@@ -2378,13 +2280,13 @@
         "currency": "USD",
         "value_usd": 2850
       },
-      "fwci": 1.8129,
+      "fwci": 1.8342,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72120344,
+        "value": 0.72457239,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2794,8 +2696,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7165752919.pdf",
@@ -3681,7 +3583,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2026-06-25T00:00:00"
     },
     {
@@ -4142,19 +4044,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.95,
+      "fwci": 2.9137,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90818784,
+        "value": 0.90645113,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
         "min": 92,
-        "max": 94
+        "max": 93
       },
       "biblio": {
         "volume": "95",
@@ -4486,8 +4388,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 90,
@@ -5762,13 +5664,13 @@
         "currency": "USD",
         "value_usd": 3295
       },
-      "fwci": 2.5967,
+      "fwci": 2.5789,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89221172,
+        "value": 0.89123451,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6080,9 +5982,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Frontiers in Earth Science, Vol 11 (2023)",
           "raw_type": "article"
         }
@@ -6145,8 +6047,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4365516011.pdf",
@@ -7113,7 +7015,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-04-15T00:00:00"
     },
     {
@@ -7398,13 +7300,13 @@
         "currency": "USD",
         "value_usd": 2400
       },
-      "fwci": 1.9349,
+      "fwci": 1.9261,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82580535,
+        "value": 0.8251526,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -7789,9 +7691,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "The Depositional Record, Vol 12, Iss 1, Pp n/a-n/a (2026)",
           "raw_type": "article"
         }
@@ -7871,8 +7773,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4414373385.pdf",
@@ -8741,7 +8643,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -9471,8 +9373,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -9997,13 +9899,13 @@
         "currency": "USD",
         "value_usd": 2950
       },
-      "fwci": 1.552,
+      "fwci": 1.5455,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78887101,
+        "value": 0.7882007,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10307,9 +10209,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Frontiers in Earth Science, Vol 10 (2022)",
           "raw_type": "article"
         }
@@ -10377,8 +10279,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4309609812.pdf",
@@ -11261,7 +11163,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2022-11-28T00:00:00"
     },
     {
@@ -11522,7 +11424,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mohammed I. Alnajjar",
@@ -11548,7 +11452,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Ahmed A. Bahameem",
@@ -11576,7 +11482,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Abdullah M. Memesh",
@@ -11604,7 +11512,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Iyad S. Zalmout",
@@ -11646,7 +11556,7 @@
           "countries": [
             "SA"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Michael A. Kaminski",
           "raw_affiliation_strings": [
@@ -11666,17 +11576,21 @@
       "institutions": [],
       "countries_distinct_count": 1,
       "institutions_distinct_count": 1,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
+      "corresponding_author_ids": [
+        "https://openalex.org/A5035815399"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2643,
+      "fwci": 1.2487,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69987959,
+        "value": 0.69495584,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12027,17 +11941,17 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4415698517.pdf",
@@ -12574,7 +12488,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2025-10-30T00:00:00"
     },
     {
@@ -12904,13 +12818,13 @@
         "currency": "USD",
         "value_usd": 900
       },
-      "fwci": 1.3661,
+      "fwci": 1.3681,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75520382,
+        "value": 0.75583315,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13202,9 +13116,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Egyptian Journal of Remote Sensing and Space Sciences, Vol 27, Iss 2, Pp 436-455 (2024)",
           "raw_type": "article"
         }
@@ -13276,8 +13190,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 41,
@@ -13946,7 +13860,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2024-04-28T00:00:00"
     },
     {
@@ -14714,8 +14628,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 72,
@@ -16378,8 +16292,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 106,
@@ -17011,9 +16925,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 1
         }
       ],
       "study_designs": [],
@@ -17034,8 +16948,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 75,
@@ -17810,8 +17724,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 121,
@@ -18447,8 +18361,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -19754,8 +19668,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 68,
@@ -20353,8 +20267,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 66,
@@ -20691,13 +20605,13 @@
         "currency": "USD",
         "value_usd": 2000
       },
-      "fwci": 0.2973,
+      "fwci": 0.2951,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.35089995,
+        "value": 0.34571522,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21034,9 +20948,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Geofluids, Vol 2023 (2023)",
           "raw_type": "article"
         }
@@ -21091,9 +21005,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -21237,8 +21151,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4324354736.pdf",
@@ -21808,7 +21722,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-03-16T00:00:00"
     },
     {
@@ -22349,8 +22263,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 48,
@@ -23763,9 +23677,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
@@ -23817,8 +23731,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 76,
@@ -24538,17 +24452,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.4399999976158142,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -26099,8 +26013,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -27534,8 +27448,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -28103,17 +28017,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
-          "id": "https://metadata.un.org/sdg/14"
+          "score": 0.5769000053405762
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -29577,8 +29491,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -30416,8 +30330,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 13,
@@ -31790,8 +31704,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 25,
@@ -33059,8 +32973,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 18,
@@ -34536,9 +34450,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -34556,8 +34470,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 122,
@@ -35371,8 +35285,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 112,
@@ -36304,8 +36218,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -37407,7 +37321,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "IR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Roghayeh Fallah-Bagtash",
@@ -37866,8 +37782,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 159,
@@ -38046,7 +37962,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7212177385",
       "counts_by_year": [],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2026-09-11T00:00:00"
     },
     {
@@ -38849,8 +38765,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -40028,17 +39944,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

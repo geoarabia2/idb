@@ -21,7 +21,7 @@
     ],
     "full_name": "DROSTE, HENK, Shell Research B.V.,",
     "works_count": 50,
-    "cited_by_count": 2790,
+    "cited_by_count": 2809,
     "summary_stats": {
       "2yr_mean_citedness": 2.6666666666666665,
       "h_index": 22,
@@ -291,7 +291,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000496,
+        "value": 0.0000495,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -308,7 +308,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000467,
+        "value": 0.0000466,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -359,33 +359,38 @@
     ],
     "x_concepts": [
       {
-        "id": "126753816",
+        "id": "https://openalex.org/C126753816",
         "wikidata": "https://www.wikidata.org/wiki/Q1994702",
         "display_name": "Sedimentary depositional environment",
+        "level": 3,
         "score": 0.9572877883911133
       },
       {
-        "id": "127313418",
+        "id": "https://openalex.org/C127313418",
         "wikidata": "https://www.wikidata.org/wiki/Q1069",
         "display_name": "Geology",
+        "level": 0,
         "score": 0.9361240863800049
       },
       {
-        "id": "12294951",
+        "id": "https://openalex.org/C12294951",
         "wikidata": "https://www.wikidata.org/wiki/Q44626",
         "display_name": "Cretaceous",
+        "level": 2,
         "score": 0.930756688117981
       },
       {
-        "id": "151730666",
+        "id": "https://openalex.org/C151730666",
         "wikidata": "https://www.wikidata.org/wiki/Q7205",
         "display_name": "Paleontology",
+        "level": 1,
         "score": 0.8552865982055664
       },
       {
-        "id": "109007969",
+        "id": "https://openalex.org/C109007969",
         "wikidata": "https://www.wikidata.org/wiki/Q749565",
         "display_name": "Structural basin",
+        "level": 2,
         "score": 0.7260254621505737
       }
     ],
@@ -508,13 +513,13 @@
         "year": 2017,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 135
+        "cited_by_count": 136
       },
       {
         "year": 2018,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 116
+        "cited_by_count": 117
       },
       {
         "year": 2019,
@@ -580,7 +585,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5058646530",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5058646530",
-    "updated_date": "2026-12-09T09:54:34",
+    "updated_date": "2026-12-10T09:15:10",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -829,13 +834,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.9611,
+      "fwci": 7.8462,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 612,
+      "cited_by_count": 616,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97087824,
+        "value": 0.96954315,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1209,8 +1214,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2939888277.pdf",
@@ -1218,7 +1223,6 @@
       },
       "referenced_works_count": 36,
       "referenced_works": [
-        "https://openalex.org/W1597901632",
         "https://openalex.org/W1963906122",
         "https://openalex.org/W1967191496",
         "https://openalex.org/W1994180156",
@@ -1239,6 +1243,7 @@
         "https://openalex.org/W2166039370",
         "https://openalex.org/W2298570460",
         "https://openalex.org/W2303823290",
+        "https://openalex.org/W2331874689",
         "https://openalex.org/W2462802418",
         "https://openalex.org/W2938243655",
         "https://openalex.org/W2944320642",
@@ -2088,7 +2093,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 42
+          "cited_by_count": 41
         },
         {
           "year": 2025,
@@ -2100,7 +2105,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 34
+          "cited_by_count": 35
         },
         {
           "year": 2022,
@@ -2147,7 +2152,7 @@
           "cited_by_count": 22
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -2574,13 +2579,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 9.9284,
+      "fwci": 9.8631,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 247,
+      "cited_by_count": 249,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98785129,
+        "value": 0.98784951,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2959,8 +2964,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2774779682.pdf",
@@ -3955,7 +3960,7 @@
           "cited_by_count": 9
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2017-12-22T00:00:00"
     },
     {
@@ -4418,8 +4423,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 120,
@@ -5523,7 +5528,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "GB"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "M. D. Simmons",
@@ -5592,7 +5599,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "GB"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "R. B. Davies",
@@ -5609,19 +5618,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
+      "countries_distinct_count": 3,
       "institutions_distinct_count": 2,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.1385,
+      "fwci": 5.1284,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 161,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94443452,
+        "value": 0.94426113,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -5913,8 +5922,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 66,
@@ -6885,7 +6894,7 @@
           "cited_by_count": 7
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -7177,7 +7186,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "AE"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Jürgen Grötsch",
@@ -7259,7 +7270,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 3,
+      "countries_distinct_count": 4,
       "institutions_distinct_count": 6,
       "corresponding_author_ids": [
         "https://openalex.org/A5105512556"
@@ -7273,13 +7284,13 @@
         "value_usd": 4460
       },
       "apc_paid": null,
-      "fwci": 4.5123,
+      "fwci": 4.4477,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 161,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92914654,
+        "value": 0.92721893,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7658,8 +7669,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 64,
@@ -8146,7 +8157,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 13
+          "cited_by_count": 10
         },
         {
           "year": 2018,
@@ -8177,7 +8188,7 @@
           "cited_by_count": 10
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -8407,7 +8418,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "HEIKO HILLGÄRTNER",
@@ -8487,13 +8500,13 @@
         "value_usd": 4460
       },
       "apc_paid": null,
-      "fwci": 7.5293,
+      "fwci": 7.6859,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 149,
+      "cited_by_count": 150,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98138917,
+        "value": 0.98172757,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8772,8 +8785,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 86,
@@ -9753,7 +9766,7 @@
           "cited_by_count": 13
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -9893,13 +9906,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 3.6439,
+      "fwci": 3.6433,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 139,
+      "cited_by_count": 140,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9004681,
+        "value": 0.90054161,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -10171,8 +10184,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -10270,7 +10283,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -10453,17 +10466,10 @@
           "contributor_roles": [],
           "raw_author_name": "Frans S.P. van Buchem",
           "raw_affiliation_strings": [
-            "2Institut Français de Pétrole, 1 and 4 avenue de Bois-Preau, BP 311-92506 Rueil-Malmaison Cedex, France",
             "Institut Français de Pétrole, 1 and 4 avenue de Bois-Preau, BP 311-92506 Rueil-Malmaison Cedex, France"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "2Institut Français de Pétrole, 1 and 4 avenue de Bois-Preau, BP 311-92506 Rueil-Malmaison Cedex, France",
-              "institution_ids": [
-                "https://openalex.org/I265217849"
-              ]
-            },
             {
               "raw_affiliation_string": "Institut Français de Pétrole, 1 and 4 avenue de Bois-Preau, BP 311-92506 Rueil-Malmaison Cedex, France",
               "institution_ids": [
@@ -10501,17 +10507,10 @@
           "contributor_roles": [],
           "raw_author_name": "Fabrice Gaumet",
           "raw_affiliation_strings": [
-            "3Institut Français de Pétrole, 1 and 4 avenue de Bois-Preau, BP 311-92506 Rueil-Malmaison Cedex, France",
             "Institut Français de Pétrole, 1 and 4 avenue de Bois-Preau, BP 311-92506 Rueil-Malmaison Cedex, France"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "3Institut Français de Pétrole, 1 and 4 avenue de Bois-Preau, BP 311-92506 Rueil-Malmaison Cedex, France",
-              "institution_ids": [
-                "https://openalex.org/I265217849"
-              ]
-            },
             {
               "raw_affiliation_string": "Institut Français de Pétrole, 1 and 4 avenue de Bois-Preau, BP 311-92506 Rueil-Malmaison Cedex, France",
               "institution_ids": [
@@ -10562,18 +10561,10 @@
           "contributor_roles": [],
           "raw_author_name": "Philippe Razin",
           "raw_affiliation_strings": [
-            "4EGID-Université Bordeaux 3, F-33407 Pessac, Cedex, France",
             "EGID-Université Bordeaux 3, F-33407 Pessac, Cedex, France"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "4EGID-Université Bordeaux 3, F-33407 Pessac, Cedex, France",
-              "institution_ids": [
-                "https://openalex.org/I3130945570",
-                "https://openalex.org/I4210167107"
-              ]
-            },
             {
               "raw_affiliation_string": "EGID-Université Bordeaux 3, F-33407 Pessac, Cedex, France",
               "institution_ids": [
@@ -10656,20 +10647,17 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "AE"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Jürgen Grötsch",
           "raw_affiliation_strings": [
-            "6Abu Dhabi Company for Onshore Oil Operations (ADCO), Geological Department, P.O. Box 270, Abu Dhabi, U.A.E",
             "Abu Dhabi Company for Onshore Oil Operations (ADCO), Geological Department, P.O. Box 270, Abu Dhabi, U.A.E"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "6Abu Dhabi Company for Onshore Oil Operations (ADCO), Geological Department, P.O. Box 270, Abu Dhabi, U.A.E",
-              "institution_ids": []
-            },
             {
               "raw_affiliation_string": "Abu Dhabi Company for Onshore Oil Operations (ADCO), Geological Department, P.O. Box 270, Abu Dhabi, U.A.E",
               "institution_ids": []
@@ -10707,17 +10695,10 @@
           "contributor_roles": [],
           "raw_author_name": "Henk Droste",
           "raw_affiliation_strings": [
-            "7Petroleum Development Oman, Exploration Lab, P.O. Box 81, Postal Code 113, Muscat, Sultanate of Oman",
             "Petroleum Development Oman, Exploration Lab, P.O. Box 81, Postal Code 113, Muscat, Sultanate of Oman"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "7Petroleum Development Oman, Exploration Lab, P.O. Box 81, Postal Code 113, Muscat, Sultanate of Oman",
-              "institution_ids": [
-                "https://openalex.org/I4405272748"
-              ]
-            },
             {
               "raw_affiliation_string": "Petroleum Development Oman, Exploration Lab, P.O. Box 81, Postal Code 113, Muscat, Sultanate of Oman",
               "institution_ids": [
@@ -10728,19 +10709,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 3,
+      "countries_distinct_count": 4,
       "institutions_distinct_count": 7,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.6059,
+      "fwci": 5.5798,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 142,
+      "cited_by_count": 144,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95298446,
+        "value": 0.95262083,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -11100,9 +11081,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
@@ -11115,8 +11096,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 79,
@@ -12089,7 +12070,7 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -12216,13 +12197,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.692,
+      "fwci": 4.6554,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 136,
+      "cited_by_count": 137,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93530787,
+        "value": 0.93477407,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -12559,8 +12540,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -13109,7 +13090,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-04T08:57:22.847569",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -13562,19 +13543,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.9088,
+      "fwci": 6.8273,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 114,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9678736,
+        "value": 0.96706349,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 95,
-        "max": 96
+        "min": 96,
+        "max": 97
       },
       "biblio": {
         "volume": "9",
@@ -13948,8 +13929,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2773138833.pdf",
@@ -15755,8 +15736,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 411,
@@ -17701,8 +17682,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -19223,8 +19204,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 42,
@@ -20914,8 +20895,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 79,
@@ -22102,13 +22083,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.3104,
+      "fwci": 6.3442,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 73,
+      "cited_by_count": 74,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9592803,
+        "value": 0.95973783,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -22318,8 +22299,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 40,
@@ -23836,7 +23817,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2025-05-14T00:00:00"
     },
     {
@@ -24204,8 +24185,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -24492,13 +24473,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 12.4148,
+      "fwci": 12.4856,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 51,
+      "cited_by_count": 52,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98320071,
+        "value": 0.98336252,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -24757,8 +24738,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -25481,7 +25462,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 5
+          "cited_by_count": 6
         },
         {
           "year": 2017,
@@ -25504,7 +25485,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2021-06-22T00:00:00"
     },
     {
@@ -25937,8 +25918,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 46,
@@ -26738,13 +26719,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.3831,
+      "fwci": 5.4553,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 60,
+      "cited_by_count": 61,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96323529,
+        "value": 0.96402878,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -27028,8 +27009,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -28477,7 +28458,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2016,
@@ -28500,7 +28481,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -28986,8 +28967,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 12,
@@ -29691,13 +29672,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1675,
+      "fwci": 1.1558,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 36,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75669567,
+        "value": 0.75557316,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30086,8 +30067,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 32,
@@ -31468,7 +31449,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "BE"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mia Van Steenwinkel",
@@ -31485,7 +31468,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 1,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
@@ -31499,13 +31482,13 @@
         "currency": "USD",
         "value_usd": 2750
       },
-      "fwci": 1.2856,
+      "fwci": 1.1391,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 24,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74995557,
+        "value": 0.72334113,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31931,8 +31914,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 61,
@@ -32578,7 +32561,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 7
+          "cited_by_count": 8
         },
         {
           "year": 2025,
@@ -32590,10 +32573,10 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 5
+          "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2021-08-30T00:00:00"
     },
     {
@@ -32855,13 +32838,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.087,
+      "fwci": 6.1652,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94706724,
+        "value": 0.94774011,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -33050,8 +33033,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -33716,13 +33699,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3225,
+      "fwci": 0.3189,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 17,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61278342,
+        "value": 0.60818771,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -33915,8 +33898,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -34440,17 +34423,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
-          "score": 1,
-          "id": "https://metadata.un.org/sdg/14"
+          "score": 1
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -34746,7 +34729,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "H. Droste",
@@ -34791,19 +34776,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 1,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1231,
+      "fwci": 1.1108,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75308238,
+        "value": 0.75013735,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -35106,8 +35091,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -35488,7 +35473,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-14T11:04:58.165337",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2017-01-06T00:00:00"
     },
     {
@@ -36001,8 +35986,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -37253,8 +37238,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -37785,8 +37770,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -38217,8 +38202,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 1,
@@ -38704,8 +38689,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -39021,8 +39006,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -39396,8 +39381,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -40723,8 +40708,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -41871,8 +41856,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -42349,8 +42334,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -43482,8 +43467,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -43969,8 +43954,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -44477,7 +44462,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "H. Droste",
@@ -44494,7 +44481,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 3,
+      "countries_distinct_count": 4,
       "institutions_distinct_count": 3,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
@@ -44859,8 +44846,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2314467085.pdf",
@@ -45590,7 +45577,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2314467085",
       "counts_by_year": [],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -45963,8 +45950,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -46662,8 +46649,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -47552,8 +47539,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -48187,17 +48174,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "score": 0.4399999976158142,
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.4399999976158142
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -49246,8 +49233,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -50456,8 +50443,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

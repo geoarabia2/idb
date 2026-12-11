@@ -19,98 +19,98 @@ export const topicStats: TopicStats[] = [
   {
     "id": "https://openalex.org/T10109",
     "name": "Paleontology and Stratigraphy of Fossils",
-    "publications": 1553,
-    "citations": 37766
+    "publications": 1554,
+    "citations": 37947
   },
   {
     "id": "https://openalex.org/T10965",
     "name": "Geological formations and processes",
-    "publications": 1216,
-    "citations": 28593
+    "publications": 1217,
+    "citations": 28777
   },
   {
     "id": "https://openalex.org/T10399",
     "name": "Hydrocarbon exploration and reservoir analysis",
     "publications": 1188,
-    "citations": 25569
+    "citations": 25659
   },
   {
     "id": "https://openalex.org/T13193",
     "name": "Geological Studies and Exploration",
     "publications": 883,
-    "citations": 24598
+    "citations": 24758
   },
   {
     "id": "https://openalex.org/T11740",
     "name": "Geochemistry and Elemental Analysis",
     "publications": 847,
-    "citations": 21258
+    "citations": 21291
   },
   {
     "id": "https://openalex.org/T10001",
     "name": "Geological and Geochemical Analysis",
     "publications": 707,
-    "citations": 31688
+    "citations": 31756
   },
   {
     "id": "https://openalex.org/T13177",
     "name": "Geological and Geophysical Studies",
     "publications": 599,
-    "citations": 29720
+    "citations": 29830
   },
   {
     "id": "https://openalex.org/T10955",
     "name": "Paleontology and Evolutionary Biology",
-    "publications": 319,
-    "citations": 6943
+    "publications": 320,
+    "citations": 6998
   },
   {
     "id": "https://openalex.org/T10017",
     "name": "Geology and Paleoclimatology Research",
     "publications": 311,
-    "citations": 6967
+    "citations": 7003
   },
   {
     "id": "https://openalex.org/T11354",
     "name": "Evolution and Paleontology Studies",
     "publications": 253,
-    "citations": 5361
+    "citations": 5402
   },
   {
     "id": "https://openalex.org/T10271",
     "name": "Seismic Imaging and Inversion Techniques",
     "publications": 211,
-    "citations": 1949
+    "citations": 1954
   },
   {
     "id": "https://openalex.org/T14047",
     "name": "Marine and environmental studies",
     "publications": 204,
-    "citations": 4651
+    "citations": 4659
   },
   {
     "id": "https://openalex.org/T11302",
     "name": "CO2 Sequestration and Geologic Interactions",
     "publications": 184,
-    "citations": 3376
+    "citations": 3389
   },
   {
     "id": "https://openalex.org/T13067",
     "name": "Geological Modeling and Analysis",
     "publications": 175,
-    "citations": 1926
+    "citations": 1939
   },
   {
     "id": "https://openalex.org/T12157",
     "name": "Geochemistry and Geologic Mapping",
     "publications": 143,
-    "citations": 2251
+    "citations": 2257
   },
   {
     "id": "https://openalex.org/T11757",
     "name": "Seismic Waves and Analysis",
     "publications": 119,
-    "citations": 867
+    "citations": 869
   },
   {
     "id": "https://openalex.org/T10765",
@@ -122,61 +122,61 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10491",
     "name": "Enhanced Oil Recovery Techniques",
     "publications": 112,
-    "citations": 1439
+    "citations": 1449
   },
   {
     "id": "https://openalex.org/T10635",
     "name": "Hydraulic Fracturing and Reservoir Analysis",
     "publications": 105,
-    "citations": 1216
+    "citations": 1225
   },
   {
     "id": "https://openalex.org/T13205",
     "name": "Geological and Geophysical Studies Worldwide",
     "publications": 101,
-    "citations": 4881
+    "citations": 4904
   },
   {
     "id": "https://openalex.org/T12218",
     "name": "Coal and Its By-products",
     "publications": 91,
-    "citations": 1821
+    "citations": 1822
   },
   {
     "id": "https://openalex.org/T10161",
     "name": "Rock Mechanics and Modeling",
     "publications": 87,
-    "citations": 901
+    "citations": 904
   },
   {
     "id": "https://openalex.org/T13442",
     "name": "Geochemistry and Geochronology of Asian Mineral Deposits",
     "publications": 85,
-    "citations": 3321
+    "citations": 3323
   },
   {
     "id": "https://openalex.org/T10398",
     "name": "Groundwater and Isotope Geochemistry",
     "publications": 70,
-    "citations": 809
+    "citations": 814
   },
   {
     "id": "https://openalex.org/T11879",
     "name": "Protist diversity and phylogeny",
     "publications": 63,
-    "citations": 908
+    "citations": 911
   },
   {
     "id": "https://openalex.org/T10325",
     "name": "Astro and Planetary Science",
     "publications": 58,
-    "citations": 1788
+    "citations": 1792
   },
   {
     "id": "https://openalex.org/T10110",
     "name": "earthquake and tectonic studies",
     "publications": 55,
-    "citations": 868
+    "citations": 877
   },
   {
     "id": "https://openalex.org/T11630",
@@ -188,7 +188,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T12773",
     "name": "Water Quality and Resources Studies",
     "publications": 54,
-    "citations": 538
+    "citations": 543
   },
   {
     "id": "https://openalex.org/T11609",
@@ -200,61 +200,61 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10385",
     "name": "Plant Diversity and Evolution",
     "publications": 52,
-    "citations": 1181
+    "citations": 1189
   },
   {
     "id": "https://openalex.org/T10572",
     "name": "Geophysical and Geoelectrical Methods",
     "publications": 52,
-    "citations": 307
+    "citations": 308
   },
   {
     "id": "https://openalex.org/T10967",
     "name": "Carbon Dioxide Capture Technologies",
     "publications": 43,
-    "citations": 907
+    "citations": 910
   },
   {
     "id": "https://openalex.org/T11801",
     "name": "Reservoir Engineering and Simulation Methods",
     "publications": 42,
-    "citations": 715
+    "citations": 721
   },
   {
     "id": "https://openalex.org/T10894",
     "name": "Groundwater flow and contamination studies",
     "publications": 41,
-    "citations": 418
+    "citations": 417
   },
   {
     "id": "https://openalex.org/T12383",
     "name": "Aeolian processes and effects",
     "publications": 40,
-    "citations": 696
+    "citations": 699
   },
   {
     "id": "https://openalex.org/T11634",
     "name": "Water Quality and Pollution Assessment",
     "publications": 36,
-    "citations": 724
+    "citations": 727
   },
   {
     "id": "https://openalex.org/T10892",
     "name": "Drilling and Well Engineering",
     "publications": 34,
-    "citations": 468
+    "citations": 472
   },
   {
     "id": "https://openalex.org/T10036",
     "name": "Advanced Neural Network Applications",
     "publications": 34,
-    "citations": 384
+    "citations": 386
   },
   {
     "id": "https://openalex.org/T12083",
     "name": "Karst Systems and Hydrogeology",
     "publications": 33,
-    "citations": 376
+    "citations": 377
   },
   {
     "id": "https://openalex.org/T10341",
@@ -266,19 +266,19 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T11225",
     "name": "Geothermal Energy Systems and Applications",
     "publications": 27,
-    "citations": 327
+    "citations": 330
   },
   {
     "id": "https://openalex.org/T10689",
     "name": "Remote-Sensing Image Classification",
     "publications": 26,
-    "citations": 648
+    "citations": 651
   },
   {
     "id": "https://openalex.org/T11948",
     "name": "Machine Learning in Materials Science",
     "publications": 25,
-    "citations": 781
+    "citations": 783
   },
   {
     "id": "https://openalex.org/T11786",
@@ -290,19 +290,19 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10969",
     "name": "Water resources management and optimization",
     "publications": 23,
-    "citations": 264
+    "citations": 265
   },
   {
     "id": "https://openalex.org/T11490",
     "name": "Hydrological Forecasting Using AI",
     "publications": 22,
-    "citations": 614
+    "citations": 613
   },
   {
     "id": "https://openalex.org/T13018",
     "name": "Seismology and Earthquake Studies",
     "publications": 22,
-    "citations": 360
+    "citations": 361
   },
   {
     "id": "https://openalex.org/T11588",
@@ -326,7 +326,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T12821",
     "name": "Geological Formations and Processes Exploration",
     "publications": 21,
-    "citations": 265
+    "citations": 267
   },
   {
     "id": "https://openalex.org/T12577",
@@ -338,37 +338,37 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10413",
     "name": "High-pressure geophysics and materials",
     "publications": 20,
-    "citations": 704
+    "citations": 705
   },
   {
     "id": "https://openalex.org/T13443",
     "name": "Mineralogy and Gemology Studies",
     "publications": 20,
-    "citations": 623
+    "citations": 626
   },
   {
     "id": "https://openalex.org/T10647",
     "name": "Coastal and Marine Dynamics",
     "publications": 20,
-    "citations": 361
+    "citations": 364
   },
   {
     "id": "https://openalex.org/T11278",
     "name": "Calcium Carbonate Crystallization and Inhibition",
     "publications": 20,
-    "citations": 183
+    "citations": 184
   },
   {
     "id": "https://openalex.org/T13102",
     "name": "Soil and Environmental Studies",
     "publications": 19,
-    "citations": 492
+    "citations": 495
   },
   {
     "id": "https://openalex.org/T12639",
     "name": "Global Energy and Sustainability Research",
     "publications": 19,
-    "citations": 262
+    "citations": 264
   },
   {
     "id": "https://openalex.org/T13404",
@@ -380,7 +380,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T11007",
     "name": "Hybrid Renewable Energy Systems",
     "publications": 17,
-    "citations": 457
+    "citations": 460
   },
   {
     "id": "https://openalex.org/T12456",
@@ -404,7 +404,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T12543",
     "name": "Groundwater and Watershed Analysis",
     "publications": 15,
-    "citations": 178
+    "citations": 177
   },
   {
     "id": "https://openalex.org/T11852",
@@ -434,7 +434,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10577",
     "name": "Hydrology and Sediment Transport Processes",
     "publications": 14,
-    "citations": 500
+    "citations": 501
   },
   {
     "id": "https://openalex.org/T10139",
@@ -446,7 +446,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10032",
     "name": "Marine Plankton and Biogeochemistry",
     "publications": 14,
-    "citations": 151
+    "citations": 152
   },
   {
     "id": "https://openalex.org/T10033",
@@ -458,7 +458,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10811",
     "name": "Hydrogen Storage and Materials",
     "publications": 12,
-    "citations": 295
+    "citations": 297
   },
   {
     "id": "https://openalex.org/T11937",
@@ -482,31 +482,31 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10419",
     "name": "Pharmaceutical and Antibiotic Environmental Impacts",
     "publications": 11,
-    "citations": 31
+    "citations": 30
   },
   {
     "id": "https://openalex.org/T12316",
     "name": "Oil Spill Detection and Mitigation",
     "publications": 10,
-    "citations": 305
+    "citations": 304
   },
   {
     "id": "https://openalex.org/T11781",
     "name": "Wastewater Treatment and Reuse",
     "publications": 10,
-    "citations": 157
+    "citations": 158
   },
   {
     "id": "https://openalex.org/T10075",
     "name": "Atmospheric chemistry and aerosols",
     "publications": 10,
-    "citations": 102
+    "citations": 103
   },
   {
     "id": "https://openalex.org/T12129",
     "name": "Global Energy Security and Policy",
     "publications": 10,
-    "citations": 94
+    "citations": 93
   },
   {
     "id": "https://openalex.org/T11405",
@@ -518,7 +518,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T14178",
     "name": "Environmental Science and Water Management",
     "publications": 9,
-    "citations": 216
+    "citations": 217
   },
   {
     "id": "https://openalex.org/T13811",
@@ -542,13 +542,13 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10421",
     "name": "Pleistocene-Era Hominins and Archaeology",
     "publications": 8,
-    "citations": 482
+    "citations": 485
   },
   {
     "id": "https://openalex.org/T10471",
     "name": "Climate Change Policy and Economics",
     "publications": 8,
-    "citations": 253
+    "citations": 252
   },
   {
     "id": "https://openalex.org/T10197",
@@ -560,7 +560,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10535",
     "name": "Landslides and related hazards",
     "publications": 8,
-    "citations": 114
+    "citations": 115
   },
   {
     "id": "https://openalex.org/T13372",
@@ -572,7 +572,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T11211",
     "name": "3D Surveying and Cultural Heritage",
     "publications": 8,
-    "citations": 46
+    "citations": 47
   },
   {
     "id": "https://openalex.org/T12859",
@@ -590,7 +590,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10087",
     "name": "Archaeology and ancient environmental studies",
     "publications": 7,
-    "citations": 263
+    "citations": 265
   },
   {
     "id": "https://openalex.org/T14427",
@@ -626,7 +626,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T11791",
     "name": "Microbial Community Ecology and Physiology",
     "publications": 7,
-    "citations": 107
+    "citations": 108
   },
   {
     "id": "https://openalex.org/T12670",
@@ -650,7 +650,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T11784",
     "name": "CO2 Reduction Techniques and Catalysts",
     "publications": 7,
-    "citations": 51
+    "citations": 52
   },
   {
     "id": "https://openalex.org/T12120",
@@ -680,7 +680,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T12359",
     "name": "Fern and Epiphyte Biology",
     "publications": 6,
-    "citations": 370
+    "citations": 375
   },
   {
     "id": "https://openalex.org/T11986",
@@ -692,13 +692,13 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10775",
     "name": "Generative Adversarial Networks and Image Synthesis",
     "publications": 6,
-    "citations": 139
+    "citations": 140
   },
   {
     "id": "https://openalex.org/T10330",
     "name": "Hydrology and Watershed Management Studies",
     "publications": 6,
-    "citations": 92
+    "citations": 91
   },
   {
     "id": "https://openalex.org/T12271",
@@ -740,7 +740,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10753",
     "name": "Microplastics and Plastic Pollution",
     "publications": 6,
-    "citations": 18
+    "citations": 16
   },
   {
     "id": "https://openalex.org/T12100",
@@ -758,7 +758,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T13375",
     "name": "Integrated Water Resources Management",
     "publications": 5,
-    "citations": 171
+    "citations": 172
   },
   {
     "id": "https://openalex.org/T12603",
@@ -812,7 +812,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T11105",
     "name": "Advanced Image Processing Techniques",
     "publications": 5,
-    "citations": 45
+    "citations": 44
   },
   {
     "id": "https://openalex.org/T14224",
@@ -842,7 +842,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T12615",
     "name": "Climate Change and Geoengineering",
     "publications": 5,
-    "citations": 18
+    "citations": 19
   },
   {
     "id": "https://openalex.org/T11119",
@@ -890,7 +890,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T11445",
     "name": "Origins and Evolution of Life",
     "publications": 4,
-    "citations": 279
+    "citations": 280
   },
   {
     "id": "https://openalex.org/T10180",
@@ -926,7 +926,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10347",
     "name": "Atmospheric aerosols and clouds",
     "publications": 4,
-    "citations": 62
+    "citations": 63
   },
   {
     "id": "https://openalex.org/T11755",
@@ -950,7 +950,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T12613",
     "name": "X-ray Diffraction in Crystallography",
     "publications": 4,
-    "citations": 39
+    "citations": 40
   },
   {
     "id": "https://openalex.org/T10004",
@@ -1010,7 +1010,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T11206",
     "name": "Model Reduction and Neural Networks",
     "publications": 3,
-    "citations": 65
+    "citations": 64
   },
   {
     "id": "https://openalex.org/T10324",
@@ -1046,7 +1046,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10078",
     "name": "Advanced Photocatalysis Techniques",
     "publications": 3,
-    "citations": 24
+    "citations": 25
   },
   {
     "id": "https://openalex.org/T13595",
@@ -1127,8 +1127,8 @@ export const topicStats: TopicStats[] = [
     "citations": 8
   },
   {
-    "id": "https://openalex.org/T12213",
-    "name": "Marine Ecology and Invasive Species",
+    "id": "https://openalex.org/T10102",
+    "name": "scientometrics and bibliometrics research",
     "publications": 3,
     "citations": 5
   },
@@ -1139,8 +1139,8 @@ export const topicStats: TopicStats[] = [
     "citations": 5
   },
   {
-    "id": "https://openalex.org/T10102",
-    "name": "scientometrics and bibliometrics research",
+    "id": "https://openalex.org/T12213",
+    "name": "Marine Ecology and Invasive Species",
     "publications": 3,
     "citations": 4
   },
@@ -1154,7 +1154,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T14185",
     "name": "Research, Science, and Academia",
     "publications": 3,
-    "citations": 2
+    "citations": 3
   },
   {
     "id": "https://openalex.org/T10233",
@@ -1193,16 +1193,16 @@ export const topicStats: TopicStats[] = [
     "citations": 76
   },
   {
-    "id": "https://openalex.org/T11847",
-    "name": "Recycled Aggregate Concrete Performance",
+    "id": "https://openalex.org/T11404",
+    "name": "Irrigation Practices and Water Management",
     "publications": 2,
     "citations": 51
   },
   {
-    "id": "https://openalex.org/T11404",
-    "name": "Irrigation Practices and Water Management",
+    "id": "https://openalex.org/T11847",
+    "name": "Recycled Aggregate Concrete Performance",
     "publications": 2,
-    "citations": 50
+    "citations": 51
   },
   {
     "id": "https://openalex.org/T12152",
@@ -1256,7 +1256,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T13215",
     "name": "Global Maritime and Colonial Histories",
     "publications": 2,
-    "citations": 33
+    "citations": 34
   },
   {
     "id": "https://openalex.org/T13634",
@@ -1286,19 +1286,19 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T11512",
     "name": "Anomaly Detection Techniques and Applications",
     "publications": 2,
-    "citations": 24
+    "citations": 25
   },
   {
     "id": "https://openalex.org/T12659",
     "name": "Innovation Diffusion and Forecasting",
     "publications": 2,
-    "citations": 24
+    "citations": 25
   },
   {
     "id": "https://openalex.org/T11643",
     "name": "Building materials and conservation",
     "publications": 2,
-    "citations": 23
+    "citations": 24
   },
   {
     "id": "https://openalex.org/T11690",
@@ -1376,7 +1376,13 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T12676",
     "name": "Machine Learning and ELM",
     "publications": 2,
-    "citations": 7
+    "citations": 8
+  },
+  {
+    "id": "https://openalex.org/T10644",
+    "name": "Cryospheric studies and observations",
+    "publications": 2,
+    "citations": 8
   },
   {
     "id": "https://openalex.org/T12008",
@@ -1391,12 +1397,6 @@ export const topicStats: TopicStats[] = [
     "citations": 6
   },
   {
-    "id": "https://openalex.org/T10644",
-    "name": "Cryospheric studies and observations",
-    "publications": 2,
-    "citations": 6
-  },
-  {
     "id": "https://openalex.org/T12640",
     "name": "Environmental DNA in Biodiversity Studies",
     "publications": 2,
@@ -1406,7 +1406,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T12071",
     "name": "Marine Biology and Environmental Chemistry",
     "publications": 2,
-    "citations": 4
+    "citations": 3
   },
   {
     "id": "https://openalex.org/T12026",
@@ -1520,7 +1520,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T11126",
     "name": "Metallurgical Processes and Thermodynamics",
     "publications": 1,
-    "citations": 252
+    "citations": 254
   },
   {
     "id": "https://openalex.org/T10584",
@@ -1544,7 +1544,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T12001",
     "name": "Fossil Insects in Amber",
     "publications": 1,
-    "citations": 91
+    "citations": 94
   },
   {
     "id": "https://openalex.org/T11061",
@@ -1571,28 +1571,28 @@ export const topicStats: TopicStats[] = [
     "citations": 63
   },
   {
-    "id": "https://openalex.org/T13772",
-    "name": "Geomechanics and Mining Engineering",
-    "publications": 1,
-    "citations": 56
-  },
-  {
     "id": "https://openalex.org/T10484",
     "name": "Wood Treatment and Properties",
     "publications": 1,
-    "citations": 55
+    "citations": 57
   },
   {
     "id": "https://openalex.org/T11208",
     "name": "Lignin and Wood Chemistry",
     "publications": 1,
-    "citations": 55
+    "citations": 57
   },
   {
     "id": "https://openalex.org/T12713",
     "name": "Forest Ecology and Biodiversity Studies",
     "publications": 1,
-    "citations": 55
+    "citations": 57
+  },
+  {
+    "id": "https://openalex.org/T13772",
+    "name": "Geomechanics and Mining Engineering",
+    "publications": 1,
+    "citations": 56
   },
   {
     "id": "https://openalex.org/T14164",
@@ -1628,7 +1628,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10500",
     "name": "Sparse and Compressive Sensing Techniques",
     "publications": 1,
-    "citations": 34
+    "citations": 35
   },
   {
     "id": "https://openalex.org/T10820",
@@ -1646,7 +1646,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T12652",
     "name": "International Maritime Law Issues",
     "publications": 1,
-    "citations": 23
+    "citations": 24
   },
   {
     "id": "https://openalex.org/T12778",
@@ -1685,6 +1685,12 @@ export const topicStats: TopicStats[] = [
     "citations": 17
   },
   {
+    "id": "https://openalex.org/T10275",
+    "name": "2D Materials and Applications",
+    "publications": 1,
+    "citations": 15
+  },
+  {
     "id": "https://openalex.org/T12624",
     "name": "Maritime and Coastal Archaeology",
     "publications": 1,
@@ -1705,12 +1711,6 @@ export const topicStats: TopicStats[] = [
   {
     "id": "https://openalex.org/T12916",
     "name": "COVID-19 impact on air quality",
-    "publications": 1,
-    "citations": 14
-  },
-  {
-    "id": "https://openalex.org/T10275",
-    "name": "2D Materials and Applications",
     "publications": 1,
     "citations": 14
   },
@@ -1799,14 +1799,14 @@ export const topicStats: TopicStats[] = [
     "citations": 8
   },
   {
-    "id": "https://openalex.org/T13870",
-    "name": "Environmental and Ecological Studies",
-    "publications": 1,
-    "citations": 8
-  },
-  {
     "id": "https://openalex.org/T14280",
     "name": "Big Data Technologies and Applications",
+    "publications": 1,
+    "citations": 7
+  },
+  {
+    "id": "https://openalex.org/T13870",
+    "name": "Environmental and Ecological Studies",
     "publications": 1,
     "citations": 7
   },
@@ -1877,6 +1877,12 @@ export const topicStats: TopicStats[] = [
     "citations": 5
   },
   {
+    "id": "https://openalex.org/T11059",
+    "name": "Market Dynamics and Volatility",
+    "publications": 1,
+    "citations": 5
+  },
+  {
     "id": "https://openalex.org/T14232",
     "name": "Water Resource Management and Quality",
     "publications": 1,
@@ -1891,12 +1897,6 @@ export const topicStats: TopicStats[] = [
   {
     "id": "https://openalex.org/T12774",
     "name": "Bauxite Residue and Utilization",
-    "publications": 1,
-    "citations": 4
-  },
-  {
-    "id": "https://openalex.org/T11059",
-    "name": "Market Dynamics and Volatility",
     "publications": 1,
     "citations": 4
   },
@@ -2459,13 +2459,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I134085113",
     "name": "King Fahd University of Petroleum and Minerals",
     "publications": 1055,
-    "citations": 13418
+    "citations": 13455
   },
   {
     "id": "https://openalex.org/I4210143841",
     "name": "Saudi Aramco (Saudi Arabia)",
     "publications": 304,
-    "citations": 6723
+    "citations": 6782
   },
   {
     "id": "https://openalex.org/I5681781",
@@ -2483,55 +2483,55 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I1294671590",
     "name": "Centre National de la Recherche Scientifique",
     "publications": 138,
-    "citations": 7273
+    "citations": 7327
   },
   {
     "id": "https://openalex.org/I60342839",
     "name": "Qatar University",
     "publications": 131,
-    "citations": 1656
+    "citations": 1655
   },
   {
     "id": "https://openalex.org/I47818738",
     "name": "Sultan Qaboos University",
     "publications": 121,
-    "citations": 2063
+    "citations": 2066
   },
   {
     "id": "https://openalex.org/I33849332",
     "name": "University of Malaya",
     "publications": 113,
-    "citations": 3427
+    "citations": 3426
   },
   {
     "id": "https://openalex.org/I201726411",
     "name": "United Arab Emirates University",
     "publications": 109,
-    "citations": 5577
+    "citations": 5597
   },
   {
     "id": "https://openalex.org/I28022161",
     "name": "King Saud University",
     "publications": 101,
-    "citations": 1146
+    "citations": 1150
   },
   {
     "id": "https://openalex.org/I49324905",
     "name": "Equinor (Norway)",
     "publications": 96,
-    "citations": 2845
+    "citations": 2861
   },
   {
     "id": "https://openalex.org/I139290333",
     "name": "British Geological Survey",
     "publications": 95,
-    "citations": 4352
+    "citations": 4375
   },
   {
     "id": "https://openalex.org/I71920554",
     "name": "King Abdullah University of Science and Technology",
     "publications": 91,
-    "citations": 1638
+    "citations": 1641
   },
   {
     "id": "https://openalex.org/I205640436",
@@ -2549,7 +2549,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I100532134",
     "name": "Lyon 1 Université",
     "publications": 63,
-    "citations": 2070
+    "citations": 2087
   },
   {
     "id": "https://openalex.org/I21203515",
@@ -2561,79 +2561,79 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I176601375",
     "name": "Khalifa University of Science and Technology",
     "publications": 55,
-    "citations": 581
+    "citations": 582
   },
   {
     "id": "https://openalex.org/I114972647",
     "name": "University of Jordan",
     "publications": 53,
-    "citations": 1608
+    "citations": 1616
   },
   {
     "id": "https://openalex.org/I19820366",
     "name": "Chinese Academy of Sciences",
     "publications": 49,
-    "citations": 2322
+    "citations": 2328
   },
   {
     "id": "https://openalex.org/I4210158893",
     "name": "Bureau de Recherches Géologiques et Minières",
     "publications": 49,
-    "citations": 2208
+    "citations": 2236
   },
   {
     "id": "https://openalex.org/I155781252",
     "name": "University of South Carolina",
     "publications": 49,
-    "citations": 1823
+    "citations": 1835
   },
   {
     "id": "https://openalex.org/I203899302",
     "name": "Universiti Teknologi Petronas",
     "publications": 47,
-    "citations": 807
+    "citations": 809
   },
   {
     "id": "https://openalex.org/I4387154560",
     "name": "Université Lille 1",
     "publications": 40,
-    "citations": 1827
+    "citations": 1836
   },
   {
     "id": "https://openalex.org/I4576418",
     "name": "University of Technology Malaysia",
     "publications": 39,
-    "citations": 301
+    "citations": 302
   },
   {
     "id": "https://openalex.org/I98635879",
     "name": "American University of Beirut",
     "publications": 37,
-    "citations": 1770
+    "citations": 1788
   },
   {
     "id": "https://openalex.org/I153648349",
     "name": "University of Leicester",
     "publications": 34,
-    "citations": 1773
+    "citations": 1777
   },
   {
     "id": "https://openalex.org/I97018004",
     "name": "Stanford University",
     "publications": 33,
-    "citations": 644
+    "citations": 647
   },
   {
     "id": "https://openalex.org/I162577319",
     "name": "The University of Texas at Dallas",
     "publications": 31,
-    "citations": 6098
+    "citations": 6104
   },
   {
     "id": "https://openalex.org/I146416000",
     "name": "University of Kansas",
     "publications": 30,
-    "citations": 533
+    "citations": 538
   },
   {
     "id": "https://openalex.org/I4388891817",
@@ -2645,13 +2645,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I35440088",
     "name": "ETH Zurich",
     "publications": 28,
-    "citations": 1599
+    "citations": 1601
   },
   {
     "id": "https://openalex.org/I3125743391",
     "name": "China University of Geosciences (Beijing)",
     "publications": 28,
-    "citations": 1042
+    "citations": 1043
   },
   {
     "id": "https://openalex.org/I126596746",
@@ -2663,7 +2663,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I123387679",
     "name": "Uppsala University",
     "publications": 27,
-    "citations": 2318
+    "citations": 2325
   },
   {
     "id": "https://openalex.org/I185163786",
@@ -2675,13 +2675,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4405272748",
     "name": "Petroleum Development Oman (Oman)",
     "publications": 26,
-    "citations": 1085
+    "citations": 1095
   },
   {
     "id": "https://openalex.org/I86519309",
     "name": "The University of Texas at Austin",
     "publications": 26,
-    "citations": 796
+    "citations": 798
   },
   {
     "id": "https://openalex.org/I190397597",
@@ -2693,7 +2693,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I189158943",
     "name": "University of Milan",
     "publications": 25,
-    "citations": 705
+    "citations": 707
   },
   {
     "id": "https://openalex.org/I170239107",
@@ -2717,19 +2717,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I98677209",
     "name": "University of Edinburgh",
     "publications": 23,
-    "citations": 2120
+    "citations": 2122
   },
   {
     "id": "https://openalex.org/I40120149",
     "name": "University of Oxford",
     "publications": 23,
-    "citations": 775
+    "citations": 779
   },
   {
     "id": "https://openalex.org/I157674565",
     "name": "University of Liège",
     "publications": 23,
-    "citations": 591
+    "citations": 597
   },
   {
     "id": "https://openalex.org/I177877127",
@@ -2765,13 +2765,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I85507684",
     "name": "Yarmouk University",
     "publications": 20,
-    "citations": 369
+    "citations": 370
   },
   {
     "id": "https://openalex.org/I36001604",
     "name": "University of Peshawar",
     "publications": 20,
-    "citations": 263
+    "citations": 265
   },
   {
     "id": "https://openalex.org/I59225215",
@@ -2795,37 +2795,37 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I91136226",
     "name": "University of Sheffield",
     "publications": 19,
-    "citations": 387
+    "citations": 389
   },
   {
     "id": "https://openalex.org/I197347611",
     "name": "Korea University",
     "publications": 18,
-    "citations": 1795
+    "citations": 1797
   },
   {
     "id": "https://openalex.org/I1286329397",
     "name": "United States Geological Survey",
     "publications": 18,
-    "citations": 1428
+    "citations": 1437
   },
   {
     "id": "https://openalex.org/I189462010",
     "name": "Universiti Brunei Darussalam",
     "publications": 18,
-    "citations": 853
+    "citations": 854
   },
   {
     "id": "https://openalex.org/I4405264447",
     "name": "Université Pierre-et-Marie-Curie",
     "publications": 18,
-    "citations": 789
+    "citations": 795
   },
   {
     "id": "https://openalex.org/I145608581",
     "name": "University of Miami",
     "publications": 18,
-    "citations": 786
+    "citations": 788
   },
   {
     "id": "https://openalex.org/I47508984",
@@ -2843,7 +2843,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I170535673",
     "name": "Sana'a University",
     "publications": 18,
-    "citations": 438
+    "citations": 441
   },
   {
     "id": "https://openalex.org/I44461941",
@@ -2867,19 +2867,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I129604602",
     "name": "The University of Sydney",
     "publications": 17,
-    "citations": 2083
+    "citations": 2085
   },
   {
     "id": "https://openalex.org/I32597200",
     "name": "Ghent University",
     "publications": 17,
-    "citations": 1002
+    "citations": 1013
   },
   {
     "id": "https://openalex.org/I4210096833",
     "name": "Géosciences Rennes",
     "publications": 17,
-    "citations": 892
+    "citations": 907
   },
   {
     "id": "https://openalex.org/I4210126061",
@@ -2903,31 +2903,31 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I60060512",
     "name": "Trinity University",
     "publications": 17,
-    "citations": 198
+    "citations": 200
   },
   {
     "id": "https://openalex.org/I223822909",
     "name": "Heidelberg University",
     "publications": 16,
-    "citations": 891
+    "citations": 897
   },
   {
     "id": "https://openalex.org/I1336856363",
     "name": "Natural History Museum",
     "publications": 16,
-    "citations": 801
+    "citations": 805
   },
   {
     "id": "https://openalex.org/I118347636",
     "name": "Australian National University",
     "publications": 16,
-    "citations": 677
+    "citations": 679
   },
   {
     "id": "https://openalex.org/I201324441",
     "name": "University of Ferrara",
     "publications": 16,
-    "citations": 243
+    "citations": 245
   },
   {
     "id": "https://openalex.org/I876237426",
@@ -2939,7 +2939,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I139660479",
     "name": "Central South University",
     "publications": 16,
-    "citations": 209
+    "citations": 211
   },
   {
     "id": "https://openalex.org/I686019",
@@ -2951,25 +2951,25 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I1313323035",
     "name": "Russian Academy of Sciences",
     "publications": 15,
-    "citations": 3875
+    "citations": 3877
   },
   {
     "id": "https://openalex.org/I3124059619",
     "name": "China University of Geosciences",
     "publications": 15,
-    "citations": 2247
+    "citations": 2249
   },
   {
     "id": "https://openalex.org/I4405258264",
     "name": "Université Rennes 1",
     "publications": 15,
-    "citations": 991
+    "citations": 1009
   },
   {
     "id": "https://openalex.org/I4210155927",
     "name": "Laboratoire de Géologie de Lyon : Terre, Planètes et Environnement",
     "publications": 15,
-    "citations": 809
+    "citations": 812
   },
   {
     "id": "https://openalex.org/I130438778",
@@ -2981,7 +2981,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4210103115",
     "name": "Xinjiang Institute of Ecology and Geography",
     "publications": 15,
-    "citations": 545
+    "citations": 546
   },
   {
     "id": "https://openalex.org/I48076826",
@@ -3017,7 +3017,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I257179599",
     "name": "Baker Hughes (United States)",
     "publications": 15,
-    "citations": 70
+    "citations": 69
   },
   {
     "id": "https://openalex.org/I77063589",
@@ -3029,37 +3029,37 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I7923278",
     "name": "Shell (Netherlands)",
     "publications": 14,
-    "citations": 1389
+    "citations": 1397
   },
   {
     "id": "https://openalex.org/I1292875679",
     "name": "Commonwealth Scientific and Industrial Research Organisation",
     "publications": 14,
-    "citations": 867
+    "citations": 866
   },
   {
     "id": "https://openalex.org/I181369854",
     "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
     "publications": 14,
-    "citations": 833
+    "citations": 836
   },
   {
     "id": "https://openalex.org/I1331816111",
     "name": "Geoscience Australia",
     "publications": 14,
-    "citations": 552
+    "citations": 553
   },
   {
     "id": "https://openalex.org/I142263535",
     "name": "University of Nottingham",
     "publications": 14,
-    "citations": 463
+    "citations": 468
   },
   {
     "id": "https://openalex.org/I62856769",
     "name": "Saudi Aramco (United States)",
     "publications": 14,
-    "citations": 233
+    "citations": 234
   },
   {
     "id": "https://openalex.org/I1850255",
@@ -3080,34 +3080,34 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 1217
   },
   {
-    "id": "https://openalex.org/I195460627",
-    "name": "University of Aberdeen",
-    "publications": 13,
-    "citations": 851
-  },
-  {
     "id": "https://openalex.org/I4387153566",
     "name": "Geo-Ocean",
     "publications": 13,
-    "citations": 851
+    "citations": 859
+  },
+  {
+    "id": "https://openalex.org/I195460627",
+    "name": "University of Aberdeen",
+    "publications": 13,
+    "citations": 852
   },
   {
     "id": "https://openalex.org/I161929037",
     "name": "Université de Bretagne Occidentale",
     "publications": 13,
-    "citations": 825
+    "citations": 833
   },
   {
     "id": "https://openalex.org/I4405260085",
     "name": "Université de Bretagne Occidentale",
     "publications": 13,
-    "citations": 825
+    "citations": 833
   },
   {
     "id": "https://openalex.org/I4210103797",
     "name": "Nanjing Institute of Geology and Paleontology",
     "publications": 13,
-    "citations": 719
+    "citations": 721
   },
   {
     "id": "https://openalex.org/I98259816",
@@ -3119,7 +3119,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I2613432",
     "name": "University of South Florida",
     "publications": 13,
-    "citations": 663
+    "citations": 665
   },
   {
     "id": "https://openalex.org/I130828816",
@@ -3131,7 +3131,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I91045830",
     "name": "Texas A&M University",
     "publications": 13,
-    "citations": 414
+    "citations": 415
   },
   {
     "id": "https://openalex.org/I66958751",
@@ -3161,7 +3161,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I184558857",
     "name": "Royal Holloway University of London",
     "publications": 12,
-    "citations": 858
+    "citations": 862
   },
   {
     "id": "https://openalex.org/I121748325",
@@ -3173,7 +3173,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I190082696",
     "name": "Durham University",
     "publications": 12,
-    "citations": 575
+    "citations": 577
   },
   {
     "id": "https://openalex.org/I17974374",
@@ -3185,19 +3185,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I3125347698",
     "name": "Babeș-Bolyai University",
     "publications": 12,
-    "citations": 342
+    "citations": 341
   },
   {
     "id": "https://openalex.org/I2279609970",
     "name": "Université de Lille",
     "publications": 12,
-    "citations": 335
+    "citations": 337
   },
   {
     "id": "https://openalex.org/I46208956",
     "name": "Salahaddin University-Erbil",
     "publications": 12,
-    "citations": 143
+    "citations": 144
   },
   {
     "id": "https://openalex.org/I3124704065",
@@ -3209,13 +3209,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I126307644",
     "name": "University of Iowa",
     "publications": 11,
-    "citations": 1170
+    "citations": 1173
   },
   {
     "id": "https://openalex.org/I56067802",
     "name": "Université de Rennes",
     "publications": 11,
-    "citations": 720
+    "citations": 735
   },
   {
     "id": "https://openalex.org/I37802460",
@@ -3230,28 +3230,28 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 583
   },
   {
-    "id": "https://openalex.org/I2801711128",
-    "name": "Swedish Museum of Natural History",
-    "publications": 11,
-    "citations": 524
-  },
-  {
     "id": "https://openalex.org/I4210123595",
     "name": "Muséum national d'Histoire naturelle",
     "publications": 11,
-    "citations": 523
+    "citations": 532
+  },
+  {
+    "id": "https://openalex.org/I2801711128",
+    "name": "Swedish Museum of Natural History",
+    "publications": 11,
+    "citations": 527
   },
   {
     "id": "https://openalex.org/I4210164289",
     "name": "Géosciences Environnement Toulouse",
     "publications": 11,
-    "citations": 513
+    "citations": 515
   },
   {
     "id": "https://openalex.org/I69050122",
     "name": "Near East University",
     "publications": 11,
-    "citations": 427
+    "citations": 426
   },
   {
     "id": "https://openalex.org/I169864488",
@@ -3263,13 +3263,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I126231945",
     "name": "Queen's University Belfast",
     "publications": 11,
-    "citations": 260
+    "citations": 261
   },
   {
     "id": "https://openalex.org/I4210138528",
     "name": "Australian Resources Research Centre",
     "publications": 11,
-    "citations": 219
+    "citations": 218
   },
   {
     "id": "https://openalex.org/I170606269",
@@ -3299,13 +3299,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I15766117",
     "name": "University of Graz",
     "publications": 10,
-    "citations": 2285
+    "citations": 2288
   },
   {
     "id": "https://openalex.org/I1315852903",
     "name": "Japan Agency for Marine-Earth Science and Technology",
     "publications": 10,
-    "citations": 1357
+    "citations": 1359
   },
   {
     "id": "https://openalex.org/I197191942",
@@ -3317,19 +3317,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I2802497816",
     "name": "Chinese Academy of Geological Sciences",
     "publications": 10,
-    "citations": 817
+    "citations": 821
   },
   {
     "id": "https://openalex.org/I3018690959",
     "name": "Guangzhou Institute of Geochemistry",
     "publications": 10,
-    "citations": 801
+    "citations": 803
   },
   {
     "id": "https://openalex.org/I52353378",
     "name": "Laurentian University",
     "publications": 10,
-    "citations": 708
+    "citations": 709
   },
   {
     "id": "https://openalex.org/I129902397",
@@ -3341,7 +3341,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I23906160",
     "name": "University of Tripoli",
     "publications": 10,
-    "citations": 617
+    "citations": 620
   },
   {
     "id": "https://openalex.org/I4391767638",
@@ -3359,13 +3359,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I134560555",
     "name": "Université Toulouse III - Paul Sabatier",
     "publications": 10,
-    "citations": 371
+    "citations": 373
   },
   {
     "id": "https://openalex.org/I63966007",
     "name": "Massachusetts Institute of Technology",
     "publications": 10,
-    "citations": 313
+    "citations": 314
   },
   {
     "id": "https://openalex.org/I188973947",
@@ -3383,43 +3383,43 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I97699614",
     "name": "Abu Dhabi National Oil (United Arab Emirates)",
     "publications": 10,
-    "citations": 172
+    "citations": 171
   },
   {
     "id": "https://openalex.org/I4403928371",
     "name": "Bureau of Economic Geology",
     "publications": 10,
-    "citations": 162
+    "citations": 163
   },
   {
     "id": "https://openalex.org/I63596082",
     "name": "Tunis El Manar University",
     "publications": 10,
-    "citations": 148
+    "citations": 149
   },
   {
     "id": "https://openalex.org/I4210158426",
     "name": "Biogéosciences",
     "publications": 10,
-    "citations": 128
+    "citations": 134
   },
   {
     "id": "https://openalex.org/I4210097099",
     "name": "Institut des Sciences de la Terre de Paris",
     "publications": 10,
-    "citations": 122
+    "citations": 124
   },
   {
     "id": "https://openalex.org/I71999127",
     "name": "Universitat de Barcelona",
     "publications": 10,
-    "citations": 96
+    "citations": 97
   },
   {
     "id": "https://openalex.org/I161593684",
     "name": "Stockholm University",
     "publications": 9,
-    "citations": 4362
+    "citations": 4363
   },
   {
     "id": "https://openalex.org/I67031392",
@@ -3431,19 +3431,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I265217849",
     "name": "IFP Énergies nouvelles",
     "publications": 9,
-    "citations": 885
+    "citations": 890
   },
   {
     "id": "https://openalex.org/I197323543",
     "name": "Johannes Gutenberg University Mainz",
     "publications": 9,
-    "citations": 882
+    "citations": 883
   },
   {
     "id": "https://openalex.org/I180923762",
     "name": "University of Cologne",
     "publications": 9,
-    "citations": 648
+    "citations": 650
   },
   {
     "id": "https://openalex.org/I2800026062",
@@ -3461,25 +3461,25 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I165368041",
     "name": "University of Iceland",
     "publications": 9,
-    "citations": 261
+    "citations": 263
   },
   {
     "id": "https://openalex.org/I887968799",
     "name": "RWTH Aachen University",
     "publications": 9,
-    "citations": 252
+    "citations": 251
   },
   {
     "id": "https://openalex.org/I904495901",
     "name": "Ruhr University Bochum",
     "publications": 9,
-    "citations": 231
+    "citations": 232
   },
   {
     "id": "https://openalex.org/I4210162190",
     "name": "China University of Petroleum, East China",
     "publications": 9,
-    "citations": 217
+    "citations": 216
   },
   {
     "id": "https://openalex.org/I29891158",
@@ -3491,25 +3491,25 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I108714496",
     "name": "Tunis University",
     "publications": 9,
-    "citations": 160
+    "citations": 162
   },
   {
     "id": "https://openalex.org/I130701444",
     "name": "Georgia Institute of Technology",
     "publications": 9,
-    "citations": 148
+    "citations": 149
   },
   {
     "id": "https://openalex.org/I4405278283",
     "name": "University of Toronto Scarborough",
     "publications": 9,
-    "citations": 148
+    "citations": 149
   },
   {
     "id": "https://openalex.org/I177064439",
     "name": "Université de Bourgogne",
     "publications": 9,
-    "citations": 129
+    "citations": 135
   },
   {
     "id": "https://openalex.org/I4387156178",
@@ -3539,19 +3539,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4432739",
     "name": "University of Bergen",
     "publications": 8,
-    "citations": 4329
+    "citations": 4331
   },
   {
     "id": "https://openalex.org/I4391767817",
     "name": "State Key Laboratory of Geological Processes and Mineral Resources",
     "publications": 8,
-    "citations": 1483
+    "citations": 1485
   },
   {
     "id": "https://openalex.org/I184942183",
     "name": "University of Oslo",
     "publications": 8,
-    "citations": 1217
+    "citations": 1216
   },
   {
     "id": "https://openalex.org/I176453806",
@@ -3563,19 +3563,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I79510175",
     "name": "Cardiff University",
     "publications": 8,
-    "citations": 721
+    "citations": 723
   },
   {
     "id": "https://openalex.org/I131249849",
     "name": "Oregon State University",
     "publications": 8,
-    "citations": 661
+    "citations": 663
   },
   {
     "id": "https://openalex.org/I19894307",
     "name": "Université de Montpellier",
     "publications": 8,
-    "citations": 540
+    "citations": 542
   },
   {
     "id": "https://openalex.org/I4405269827",
@@ -3599,37 +3599,37 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4210108044",
     "name": "Nawi Graz",
     "publications": 8,
-    "citations": 437
+    "citations": 440
   },
   {
     "id": "https://openalex.org/I130769515",
     "name": "Pennsylvania State University",
     "publications": 8,
-    "citations": 410
+    "citations": 411
   },
   {
     "id": "https://openalex.org/I103531236",
     "name": "Boston College",
     "publications": 8,
-    "citations": 405
+    "citations": 407
   },
   {
     "id": "https://openalex.org/I32881790",
     "name": "Université de Poitiers",
     "publications": 8,
-    "citations": 374
+    "citations": 377
   },
   {
     "id": "https://openalex.org/I68956291",
     "name": "Martin Luther University Halle-Wittenberg",
     "publications": 8,
-    "citations": 316
+    "citations": 318
   },
   {
     "id": "https://openalex.org/I173304897",
     "name": "Universidad de Granada",
     "publications": 8,
-    "citations": 278
+    "citations": 280
   },
   {
     "id": "https://openalex.org/I129801699",
@@ -3641,7 +3641,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4387155970",
     "name": "GeoRessources",
     "publications": 8,
-    "citations": 229
+    "citations": 237
   },
   {
     "id": "https://openalex.org/I4391767645",
@@ -3659,7 +3659,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I130309236",
     "name": "Kafrelsheikh University",
     "publications": 8,
-    "citations": 172
+    "citations": 173
   },
   {
     "id": "https://openalex.org/I21370196",
@@ -3683,25 +3683,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I70703428",
     "name": "Palacký University Olomouc",
     "publications": 8,
-    "citations": 72
-  },
-  {
-    "id": "https://openalex.org/I138564716",
-    "name": "Prince Mohammad bin Fahd University",
-    "publications": 8,
-    "citations": 64
+    "citations": 73
   },
   {
     "id": "https://openalex.org/I4391767902",
     "name": "State Key Laboratory of Isotope Geochemistry",
     "publications": 7,
-    "citations": 709
+    "citations": 711
   },
   {
     "id": "https://openalex.org/I114112103",
     "name": "Leibniz University Hannover",
     "publications": 7,
-    "citations": 676
+    "citations": 679
   },
   {
     "id": "https://openalex.org/I4391767698",
@@ -3713,13 +3707,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I121980950",
     "name": "Utah State University",
     "publications": 7,
-    "citations": 654
+    "citations": 656
   },
   {
     "id": "https://openalex.org/I4322298",
     "name": "Towson University",
     "publications": 7,
-    "citations": 654
+    "citations": 656
   },
   {
     "id": "https://openalex.org/I193615760",
@@ -3737,7 +3731,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I113428412",
     "name": "École Normale Supérieure de Lyon",
     "publications": 7,
-    "citations": 599
+    "citations": 602
   },
   {
     "id": "https://openalex.org/I165799507",
@@ -3773,43 +3767,43 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I102322142",
     "name": "Rutgers, The State University of New Jersey",
     "publications": 7,
-    "citations": 264
+    "citations": 271
   },
   {
     "id": "https://openalex.org/I146655781",
     "name": "University of Liverpool",
     "publications": 7,
-    "citations": 261
+    "citations": 262
   },
   {
     "id": "https://openalex.org/I18014758",
     "name": "Simon Fraser University",
     "publications": 7,
-    "citations": 258
+    "citations": 259
   },
   {
     "id": "https://openalex.org/I139264467",
     "name": "Seoul National University",
     "publications": 7,
-    "citations": 252
+    "citations": 253
   },
   {
     "id": "https://openalex.org/I1319328641",
     "name": "British Antarctic Survey",
     "publications": 7,
-    "citations": 242
-  },
-  {
-    "id": "https://openalex.org/I165143802",
-    "name": "The University of Queensland",
-    "publications": 7,
-    "citations": 239
+    "citations": 244
   },
   {
     "id": "https://openalex.org/I889458895",
     "name": "University of Hong Kong",
     "publications": 7,
-    "citations": 236
+    "citations": 243
+  },
+  {
+    "id": "https://openalex.org/I165143802",
+    "name": "The University of Queensland",
+    "publications": 7,
+    "citations": 241
   },
   {
     "id": "https://openalex.org/I881427289",
@@ -3821,7 +3815,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4210148734",
     "name": "Unité Évolution, Écologie et Paléontologie",
     "publications": 7,
-    "citations": 215
+    "citations": 217
   },
   {
     "id": "https://openalex.org/I116953780",
@@ -3839,7 +3833,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I20303223",
     "name": "BP (United Kingdom)",
     "publications": 7,
-    "citations": 154
+    "citations": 155
   },
   {
     "id": "https://openalex.org/I99542240",
@@ -3869,7 +3863,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I192398990",
     "name": "Zagazig University",
     "publications": 7,
-    "citations": 84
+    "citations": 85
   },
   {
     "id": "https://openalex.org/I194450716",
@@ -3899,7 +3893,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I98358874",
     "name": "Delft University of Technology",
     "publications": 7,
-    "citations": 31
+    "citations": 32
   },
   {
     "id": "https://openalex.org/I4210132231",
@@ -3917,13 +3911,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I27837315",
     "name": "University of Michigan",
     "publications": 6,
-    "citations": 961
+    "citations": 963
   },
   {
     "id": "https://openalex.org/I4210123794",
     "name": "Géosciences Montpellier",
     "publications": 6,
-    "citations": 594
+    "citations": 596
   },
   {
     "id": "https://openalex.org/I60134161",
@@ -3947,25 +3941,25 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I2801979204",
     "name": "Geological Survey of Denmark and Greenland",
     "publications": 6,
-    "citations": 421
+    "citations": 422
   },
   {
     "id": "https://openalex.org/I21376657",
     "name": "Tanta University",
     "publications": 6,
-    "citations": 312
+    "citations": 313
+  },
+  {
+    "id": "https://openalex.org/I154130895",
+    "name": "University of Auckland",
+    "publications": 6,
+    "citations": 291
   },
   {
     "id": "https://openalex.org/I172901346",
     "name": "St Petersburg University",
     "publications": 6,
     "citations": 290
-  },
-  {
-    "id": "https://openalex.org/I154130895",
-    "name": "University of Auckland",
-    "publications": 6,
-    "citations": 284
   },
   {
     "id": "https://openalex.org/I158708052",
@@ -3983,31 +3977,31 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4405254163",
     "name": "Institute of Earth Sciences",
     "publications": 6,
-    "citations": 233
+    "citations": 234
   },
   {
     "id": "https://openalex.org/I4210166444",
     "name": "Institut de Recherche pour le Développement",
     "publications": 6,
-    "citations": 231
+    "citations": 232
   },
   {
     "id": "https://openalex.org/I39804081",
     "name": "Sorbonne Université",
     "publications": 6,
-    "citations": 212
+    "citations": 213
   },
   {
     "id": "https://openalex.org/I66752286",
     "name": "University of Milano-Bicocca",
     "publications": 6,
-    "citations": 204
+    "citations": 205
   },
   {
     "id": "https://openalex.org/I151201029",
     "name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
     "publications": 6,
-    "citations": 202
+    "citations": 204
   },
   {
     "id": "https://openalex.org/I4210153089",
@@ -4019,19 +4013,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I10091056",
     "name": "Kanazawa University",
     "publications": 6,
-    "citations": 193
+    "citations": 194
   },
   {
     "id": "https://openalex.org/I2738703131",
     "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
     "publications": 6,
-    "citations": 184
+    "citations": 185
   },
   {
     "id": "https://openalex.org/I4210095677",
     "name": "Instituto Andaluz de Ciencias de la Tierra",
     "publications": 6,
-    "citations": 165
+    "citations": 167
   },
   {
     "id": "https://openalex.org/I4210166035",
@@ -4061,7 +4055,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I103084370",
     "name": "Total (France)",
     "publications": 6,
-    "citations": 105
+    "citations": 107
   },
   {
     "id": "https://openalex.org/I98210582",
@@ -4073,7 +4067,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I86767153",
     "name": "Université Jean Monnet",
     "publications": 6,
-    "citations": 91
+    "citations": 94
   },
   {
     "id": "https://openalex.org/I165779595",
@@ -4091,7 +4085,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I178232147",
     "name": "Guizhou University",
     "publications": 6,
-    "citations": 59
+    "citations": 60
   },
   {
     "id": "https://openalex.org/I4210139925",
@@ -4104,6 +4098,12 @@ export const institutionStats: InstitutionStats[] = [
     "name": "The University of Tokyo",
     "publications": 6,
     "citations": 57
+  },
+  {
+    "id": "https://openalex.org/I138564716",
+    "name": "Prince Mohammad bin Fahd University",
+    "publications": 6,
+    "citations": 54
   },
   {
     "id": "https://openalex.org/I4405259444",
@@ -4127,7 +4127,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I193662353",
     "name": "Utrecht University",
     "publications": 5,
-    "citations": 643
+    "citations": 645
   },
   {
     "id": "https://openalex.org/I4210152878",
@@ -4145,7 +4145,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4210104942",
     "name": "Centre de Recherche et d’Enseignement de Géosciences de l’Environnement",
     "publications": 5,
-    "citations": 566
+    "citations": 567
   },
   {
     "id": "https://openalex.org/I204824540",
@@ -4157,25 +4157,25 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I923382979",
     "name": "ExxonMobil (United States)",
     "publications": 5,
-    "citations": 454
+    "citations": 457
   },
   {
     "id": "https://openalex.org/I4210157108",
     "name": "Institut Universitaire Européen de la Mer",
     "publications": 5,
-    "citations": 390
+    "citations": 395
   },
   {
     "id": "https://openalex.org/I135140700",
     "name": "University of Bonn",
     "publications": 5,
-    "citations": 373
+    "citations": 374
   },
   {
     "id": "https://openalex.org/I183935753",
     "name": "King's College London",
     "publications": 5,
-    "citations": 321
+    "citations": 323
   },
   {
     "id": "https://openalex.org/I924318406",
@@ -4187,7 +4187,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I124357947",
     "name": "University of London",
     "publications": 5,
-    "citations": 312
+    "citations": 313
   },
   {
     "id": "https://openalex.org/I6498739",
@@ -4199,7 +4199,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I11701301",
     "name": "Griffith University",
     "publications": 5,
-    "citations": 289
+    "citations": 291
   },
   {
     "id": "https://openalex.org/I4210144025",
@@ -4217,7 +4217,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I8204097",
     "name": "Ludwig-Maximilians-Universität München",
     "publications": 5,
-    "citations": 248
+    "citations": 250
   },
   {
     "id": "https://openalex.org/I148261361",
@@ -4229,19 +4229,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4210141534",
     "name": "Senckenberg am Meer",
     "publications": 5,
-    "citations": 237
+    "citations": 238
   },
   {
     "id": "https://openalex.org/I31746571",
     "name": "UNSW Sydney",
     "publications": 5,
-    "citations": 217
+    "citations": 219
   },
   {
     "id": "https://openalex.org/I4210124538",
     "name": "Geological Institute",
     "publications": 5,
-    "citations": 194
+    "citations": 196
   },
   {
     "id": "https://openalex.org/I47164929",
@@ -4253,19 +4253,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I184834183",
     "name": "Al-Azhar University",
     "publications": 5,
-    "citations": 174
+    "citations": 175
+  },
+  {
+    "id": "https://openalex.org/I90183372",
+    "name": "Université de Lorraine",
+    "publications": 5,
+    "citations": 160
   },
   {
     "id": "https://openalex.org/I4405257411",
     "name": "Institute of Geochemistry and Petrology",
     "publications": 5,
     "citations": 158
-  },
-  {
-    "id": "https://openalex.org/I90183372",
-    "name": "Université de Lorraine",
-    "publications": 5,
-    "citations": 155
   },
   {
     "id": "https://openalex.org/I120156002",
@@ -4283,7 +4283,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I111112146",
     "name": "Tallinn University of Technology",
     "publications": 5,
-    "citations": 140
+    "citations": 141
   },
   {
     "id": "https://openalex.org/I188538660",
@@ -4295,31 +4295,31 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I100930933",
     "name": "University College Dublin",
     "publications": 5,
-    "citations": 137
+    "citations": 138
   },
   {
     "id": "https://openalex.org/I4387155509",
     "name": "Ministry of Commerce, Industry and Investment Promotion",
     "publications": 5,
-    "citations": 136
+    "citations": 137
   },
   {
     "id": "https://openalex.org/I160968435",
     "name": "University of Sargodha",
     "publications": 5,
-    "citations": 134
+    "citations": 133
   },
   {
     "id": "https://openalex.org/I255234318",
     "name": "Universidad de Zaragoza",
     "publications": 5,
-    "citations": 126
+    "citations": 127
   },
   {
     "id": "https://openalex.org/I4387152300",
     "name": "State Key Laboratory of Palaeobiology and Stratigraphy",
     "publications": 5,
-    "citations": 119
+    "citations": 120
   },
   {
     "id": "https://openalex.org/I4405272893",
@@ -4346,22 +4346,22 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 93
   },
   {
+    "id": "https://openalex.org/I4405259976",
+    "name": "Université Jean Monnet",
+    "publications": 5,
+    "citations": 89
+  },
+  {
     "id": "https://openalex.org/I4210127387",
     "name": "Siberian Branch of the Russian Academy of Sciences",
     "publications": 5,
     "citations": 87
   },
   {
-    "id": "https://openalex.org/I4405259976",
-    "name": "Université Jean Monnet",
-    "publications": 5,
-    "citations": 86
-  },
-  {
     "id": "https://openalex.org/I146840658",
     "name": "University of Azad Jammu and Kashmir",
     "publications": 5,
-    "citations": 80
+    "citations": 79
   },
   {
     "id": "https://openalex.org/I135120706",
@@ -4376,14 +4376,14 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 73
   },
   {
-    "id": "https://openalex.org/I1337471766",
-    "name": "Wadia Institute of Himalayan Geology",
-    "publications": 5,
-    "citations": 55
-  },
-  {
     "id": "https://openalex.org/I114432678",
     "name": "Tafila Technical University",
+    "publications": 5,
+    "citations": 57
+  },
+  {
+    "id": "https://openalex.org/I1337471766",
+    "name": "Wadia Institute of Himalayan Geology",
     "publications": 5,
     "citations": 55
   },
@@ -4409,7 +4409,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I181631907",
     "name": "University of Ibadan",
     "publications": 5,
-    "citations": 6
+    "citations": 7
   },
   {
     "id": "https://openalex.org/I4210160113",
@@ -4445,13 +4445,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I897542642",
     "name": "University of Plymouth",
     "publications": 4,
-    "citations": 463
+    "citations": 464
   },
   {
     "id": "https://openalex.org/I114794399",
     "name": "Suez Canal University",
     "publications": 4,
-    "citations": 376
+    "citations": 375
   },
   {
     "id": "https://openalex.org/I22465464",
@@ -4463,13 +4463,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I8692664",
     "name": "University of Oklahoma",
     "publications": 4,
-    "citations": 343
+    "citations": 342
   },
   {
     "id": "https://openalex.org/I4210129588",
     "name": "Bayerische Staatssammlung für Paläontologie und Geologie",
     "publications": 4,
-    "citations": 330
+    "citations": 335
   },
   {
     "id": "https://openalex.org/I1296875392",
@@ -4478,28 +4478,28 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 312
   },
   {
+    "id": "https://openalex.org/I12449238",
+    "name": "Université d'Orléans",
+    "publications": 4,
+    "citations": 261
+  },
+  {
     "id": "https://openalex.org/I4210160559",
     "name": "Scottish Universities Environmental Research Centre",
     "publications": 4,
     "citations": 259
   },
   {
-    "id": "https://openalex.org/I12449238",
-    "name": "Université d'Orléans",
-    "publications": 4,
-    "citations": 258
-  },
-  {
     "id": "https://openalex.org/I99464096",
     "name": "KU Leuven",
     "publications": 4,
-    "citations": 256
+    "citations": 257
   },
   {
     "id": "https://openalex.org/I1341618623",
     "name": "National Museum of Natural History",
     "publications": 4,
-    "citations": 238
+    "citations": 240
   },
   {
     "id": "https://openalex.org/I145487455",
@@ -4511,7 +4511,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I100236772",
     "name": "St. Lawrence University",
     "publications": 4,
-    "citations": 198
+    "citations": 199
   },
   {
     "id": "https://openalex.org/I87216513",
@@ -4523,13 +4523,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I27483092",
     "name": "University of Perugia",
     "publications": 4,
-    "citations": 178
+    "citations": 179
   },
   {
     "id": "https://openalex.org/I4210118014",
     "name": "Chevron (United States)",
     "publications": 4,
-    "citations": 174
+    "citations": 175
   },
   {
     "id": "https://openalex.org/I122140584",
@@ -4550,16 +4550,16 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 138
   },
   {
-    "id": "https://openalex.org/I63072094",
-    "name": "University of Portsmouth",
+    "id": "https://openalex.org/I20561161",
+    "name": "University of Balochistan",
     "publications": 4,
     "citations": 135
   },
   {
-    "id": "https://openalex.org/I20561161",
-    "name": "University of Balochistan",
+    "id": "https://openalex.org/I63072094",
+    "name": "University of Portsmouth",
     "publications": 4,
-    "citations": 134
+    "citations": 135
   },
   {
     "id": "https://openalex.org/I84884186",
@@ -4577,7 +4577,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4387152243",
     "name": "Laboratoire des Fluides Complexes et leurs Réservoirs",
     "publications": 4,
-    "citations": 112
+    "citations": 115
   },
   {
     "id": "https://openalex.org/I4387154756",
@@ -4592,16 +4592,16 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 92
   },
   {
-    "id": "https://openalex.org/I288216842",
-    "name": "Thamar University",
-    "publications": 4,
-    "citations": 86
-  },
-  {
     "id": "https://openalex.org/I4405252705",
     "name": "Faculty of Sciences of Sfax",
     "publications": 4,
-    "citations": 86
+    "citations": 88
+  },
+  {
+    "id": "https://openalex.org/I288216842",
+    "name": "Thamar University",
+    "publications": 4,
+    "citations": 87
   },
   {
     "id": "https://openalex.org/I191420491",
@@ -4637,7 +4637,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I2800838116",
     "name": "University of Al Maarif",
     "publications": 4,
-    "citations": 58
+    "citations": 59
   },
   {
     "id": "https://openalex.org/I205274468",
@@ -4652,16 +4652,16 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 51
   },
   {
-    "id": "https://openalex.org/I139322472",
-    "name": "Universiti Sains Malaysia",
-    "publications": 4,
-    "citations": 48
-  },
-  {
     "id": "https://openalex.org/I83259278",
     "name": "Manouba University",
     "publications": 4,
     "citations": 48
+  },
+  {
+    "id": "https://openalex.org/I139322472",
+    "name": "Universiti Sains Malaysia",
+    "publications": 4,
+    "citations": 47
   },
   {
     "id": "https://openalex.org/I4092182",
@@ -4691,13 +4691,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4210150951",
     "name": "Shell (United States)",
     "publications": 4,
-    "citations": 30
+    "citations": 31
   },
   {
     "id": "https://openalex.org/I4391012572",
     "name": "Akademickie Centrum Komputerowe Cyfronet AGH",
     "publications": 4,
     "citations": 30
+  },
+  {
+    "id": "https://openalex.org/I20231570",
+    "name": "Peking University",
+    "publications": 4,
+    "citations": 28
   },
   {
     "id": "https://openalex.org/I114395901",
@@ -4710,12 +4716,6 @@ export const institutionStats: InstitutionStats[] = [
     "name": "Ankara University",
     "publications": 4,
     "citations": 28
-  },
-  {
-    "id": "https://openalex.org/I20231570",
-    "name": "Peking University",
-    "publications": 4,
-    "citations": 27
   },
   {
     "id": "https://openalex.org/I4394709073",
@@ -4739,7 +4739,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I76130692",
     "name": "Zhejiang University",
     "publications": 4,
-    "citations": 18
+    "citations": 19
   },
   {
     "id": "https://openalex.org/I4210137549",
@@ -4781,19 +4781,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4210135230",
     "name": "Geological Survey of Japan",
     "publications": 3,
-    "citations": 1028
+    "citations": 1029
   },
   {
     "id": "https://openalex.org/I45643870",
     "name": "Pontifícia Universidade Católica do Rio Grande do Sul",
     "publications": 3,
-    "citations": 997
+    "citations": 1000
   },
   {
     "id": "https://openalex.org/I130442723",
     "name": "Universidade Federal do Rio Grande do Sul",
     "publications": 3,
-    "citations": 992
+    "citations": 995
   },
   {
     "id": "https://openalex.org/I204778367",
@@ -4829,7 +4829,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I205051169",
     "name": "Kingston University London",
     "publications": 3,
-    "citations": 566
+    "citations": 573
   },
   {
     "id": "https://openalex.org/I138689650",
@@ -4847,31 +4847,31 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I98285908",
     "name": "The University of Osaka",
     "publications": 3,
-    "citations": 524
+    "citations": 526
   },
   {
     "id": "https://openalex.org/I3130945570",
     "name": "Université Bordeaux Montaigne",
     "publications": 3,
-    "citations": 362
+    "citations": 364
   },
   {
     "id": "https://openalex.org/I4210145605",
     "name": "Institut de minéralogie, de physique des matériaux et de cosmochimie",
     "publications": 3,
-    "citations": 313
+    "citations": 314
+  },
+  {
+    "id": "https://openalex.org/I263208278",
+    "name": "Hazara University",
+    "publications": 3,
+    "citations": 312
   },
   {
     "id": "https://openalex.org/I9360294",
     "name": "University of Bologna",
     "publications": 3,
     "citations": 311
-  },
-  {
-    "id": "https://openalex.org/I263208278",
-    "name": "Hazara University",
-    "publications": 3,
-    "citations": 310
   },
   {
     "id": "https://openalex.org/I4101805",
@@ -4883,13 +4883,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4210161060",
     "name": "Max Planck Institute of Geoanthropology",
     "publications": 3,
-    "citations": 261
+    "citations": 263
   },
   {
     "id": "https://openalex.org/I241749",
     "name": "University of Cambridge",
     "publications": 3,
-    "citations": 256
+    "citations": 258
   },
   {
     "id": "https://openalex.org/I103163165",
@@ -4901,13 +4901,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4405293196",
     "name": "Australian Research Centre for Human Evolution",
     "publications": 3,
-    "citations": 219
+    "citations": 221
   },
   {
     "id": "https://openalex.org/I103187081",
     "name": "Smithsonian Institution",
     "publications": 3,
-    "citations": 219
+    "citations": 221
   },
   {
     "id": "https://openalex.org/I4394709165",
@@ -4949,25 +4949,31 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I182000528",
     "name": "Ajman University",
     "publications": 3,
-    "citations": 173
+    "citations": 176
   },
   {
     "id": "https://openalex.org/I32625721",
     "name": "University of Saskatchewan",
     "publications": 3,
-    "citations": 170
+    "citations": 169
   },
   {
     "id": "https://openalex.org/I94509681",
     "name": "Technische Universität Braunschweig",
     "publications": 3,
-    "citations": 164
+    "citations": 166
   },
   {
     "id": "https://openalex.org/I103635307",
     "name": "University of California, Riverside",
     "publications": 3,
-    "citations": 159
+    "citations": 160
+  },
+  {
+    "id": "https://openalex.org/I4210095331",
+    "name": "ExxonMobil (Qatar)",
+    "publications": 3,
+    "citations": 158
   },
   {
     "id": "https://openalex.org/I196817621",
@@ -4976,16 +4982,10 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 157
   },
   {
-    "id": "https://openalex.org/I4210095331",
-    "name": "ExxonMobil (Qatar)",
-    "publications": 3,
-    "citations": 157
-  },
-  {
     "id": "https://openalex.org/I2800772125",
     "name": "Denver Federal Center",
     "publications": 3,
-    "citations": 142
+    "citations": 144
   },
   {
     "id": "https://openalex.org/I69072986",
@@ -5003,7 +5003,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4405265080",
     "name": "Université de Provence Aix-Marseille I",
     "publications": 3,
-    "citations": 123
+    "citations": 125
   },
   {
     "id": "https://openalex.org/I4210149353",
@@ -5048,16 +5048,10 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 109
   },
   {
-    "id": "https://openalex.org/I4210091225",
-    "name": "Histoire Naturelle des Humanités Préhistoriques",
-    "publications": 3,
-    "citations": 109
-  },
-  {
     "id": "https://openalex.org/I153718931",
     "name": "University of Ottawa",
     "publications": 3,
-    "citations": 106
+    "citations": 107
   },
   {
     "id": "https://openalex.org/I4405253451",
@@ -5075,7 +5069,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4210091655",
     "name": "Research Institute for Geo-Hydrological Protection",
     "publications": 3,
-    "citations": 102
+    "citations": 103
   },
   {
     "id": "https://openalex.org/I139894009",
@@ -5099,55 +5093,55 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4400573212",
     "name": "Institut National Polytechnique de Lorraine",
     "publications": 3,
-    "citations": 94
+    "citations": 95
   },
   {
     "id": "https://openalex.org/I4210127723",
     "name": "Direction des Energies",
     "publications": 3,
-    "citations": 94
+    "citations": 95
   },
   {
     "id": "https://openalex.org/I3019244752",
     "name": "Laboratoire d’Innovation pour les Technologies des Énergies Nouvelles et les nanomatériaux",
     "publications": 3,
-    "citations": 94
+    "citations": 95
   },
   {
     "id": "https://openalex.org/I3020098449",
     "name": "CEA Grenoble",
     "publications": 3,
-    "citations": 94
+    "citations": 95
   },
   {
     "id": "https://openalex.org/I4210091621",
     "name": "ARMINES",
     "publications": 3,
-    "citations": 94
+    "citations": 95
   },
   {
     "id": "https://openalex.org/I4210148040",
     "name": "Centre de Géosciences",
     "publications": 3,
-    "citations": 94
+    "citations": 95
   },
   {
     "id": "https://openalex.org/I70768539",
     "name": "École Nationale Supérieure des Mines de Paris",
     "publications": 3,
-    "citations": 94
+    "citations": 95
   },
   {
     "id": "https://openalex.org/I4210112771",
     "name": "Geostock (France)",
     "publications": 3,
-    "citations": 94
+    "citations": 95
   },
   {
     "id": "https://openalex.org/I4210112832",
     "name": "Institut des Sciences de la Terre",
     "publications": 3,
-    "citations": 94
+    "citations": 95
   },
   {
     "id": "https://openalex.org/I4210124937",
@@ -5162,14 +5156,14 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 91
   },
   {
-    "id": "https://openalex.org/I4210117234",
-    "name": "GeoEcoMar",
-    "publications": 3,
-    "citations": 90
-  },
-  {
     "id": "https://openalex.org/I122346577",
     "name": "University of Modena and Reggio Emilia",
+    "publications": 3,
+    "citations": 91
+  },
+  {
+    "id": "https://openalex.org/I4210117234",
+    "name": "GeoEcoMar",
     "publications": 3,
     "citations": 90
   },
@@ -5189,7 +5183,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I32062511",
     "name": "Heriot-Watt University",
     "publications": 3,
-    "citations": 85
+    "citations": 86
   },
   {
     "id": "https://openalex.org/I4210153514",
@@ -5201,7 +5195,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I173146385",
     "name": "Franklin & Marshall College",
     "publications": 3,
-    "citations": 83
+    "citations": 84
   },
   {
     "id": "https://openalex.org/I2800182745",
@@ -5231,7 +5225,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I59028903",
     "name": "Ocean University of China",
     "publications": 3,
-    "citations": 65
+    "citations": 64
   },
   {
     "id": "https://openalex.org/I82497590",
@@ -5246,14 +5240,14 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 59
   },
   {
-    "id": "https://openalex.org/I33213144",
-    "name": "University of Florida",
-    "publications": 3,
-    "citations": 58
-  },
-  {
     "id": "https://openalex.org/I24027795",
     "name": "University of Johannesburg",
+    "publications": 3,
+    "citations": 59
+  },
+  {
+    "id": "https://openalex.org/I33213144",
+    "name": "University of Florida",
     "publications": 3,
     "citations": 58
   },
@@ -5264,14 +5258,14 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 54
   },
   {
-    "id": "https://openalex.org/I168635309",
-    "name": "University of Calgary",
-    "publications": 3,
-    "citations": 53
-  },
-  {
     "id": "https://openalex.org/I142899784",
     "name": "University of Sfax",
+    "publications": 3,
+    "citations": 54
+  },
+  {
+    "id": "https://openalex.org/I168635309",
+    "name": "University of Calgary",
     "publications": 3,
     "citations": 53
   },
@@ -5312,14 +5306,14 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 42
   },
   {
-    "id": "https://openalex.org/I12789410",
-    "name": "Ahmadu Bello University",
-    "publications": 3,
-    "citations": 40
-  },
-  {
     "id": "https://openalex.org/I4405264217",
     "name": "Université Henri Poincaré",
+    "publications": 3,
+    "citations": 42
+  },
+  {
+    "id": "https://openalex.org/I12789410",
+    "name": "Ahmadu Bello University",
     "publications": 3,
     "citations": 40
   },
@@ -5378,12 +5372,6 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 23
   },
   {
-    "id": "https://openalex.org/I82700718",
-    "name": "Lear (United States)",
-    "publications": 3,
-    "citations": 21
-  },
-  {
     "id": "https://openalex.org/I2800051377",
     "name": "Hessisches Landesmuseum Darmstadt",
     "publications": 3,
@@ -5426,22 +5414,22 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 13
   },
   {
+    "id": "https://openalex.org/I24768866",
+    "name": "Bulgarian Academy of Sciences",
+    "publications": 3,
+    "citations": 13
+  },
+  {
     "id": "https://openalex.org/I107720978",
     "name": "Ain Shams University",
     "publications": 3,
     "citations": 13
   },
   {
-    "id": "https://openalex.org/I24768866",
-    "name": "Bulgarian Academy of Sciences",
-    "publications": 3,
-    "citations": 12
-  },
-  {
     "id": "https://openalex.org/I20230540",
     "name": "University of Miskolc",
     "publications": 3,
-    "citations": 10
+    "citations": 11
   },
   {
     "id": "https://openalex.org/I40034438",
@@ -5513,7 +5501,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I86539363",
     "name": "University of Asmara",
     "publications": 2,
-    "citations": 1361
+    "citations": 1364
   },
   {
     "id": "https://openalex.org/I15680801",
@@ -5555,31 +5543,31 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I73613424",
     "name": "National Institute of Advanced Industrial Science and Technology",
     "publications": 2,
-    "citations": 497
+    "citations": 498
   },
   {
     "id": "https://openalex.org/I169016828",
     "name": "Shimane University",
     "publications": 2,
-    "citations": 396
+    "citations": 397
   },
   {
     "id": "https://openalex.org/I43522216",
     "name": "California State University, Sacramento",
     "publications": 2,
-    "citations": 328
+    "citations": 330
   },
   {
     "id": "https://openalex.org/I95574288",
     "name": "Centenary College of Louisiana",
     "publications": 2,
-    "citations": 328
+    "citations": 330
   },
   {
     "id": "https://openalex.org/I4210167107",
     "name": "European Genomic Institute for Diabetes",
     "publications": 2,
-    "citations": 303
+    "citations": 305
   },
   {
     "id": "https://openalex.org/I184886455",
@@ -5591,7 +5579,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I1288652306",
     "name": "Royal Museum for Central Africa",
     "publications": 2,
-    "citations": 293
+    "citations": 294
   },
   {
     "id": "https://openalex.org/I3019848993",
@@ -5603,13 +5591,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4405291350",
     "name": "Environmental Futures Research Institute",
     "publications": 2,
-    "citations": 263
+    "citations": 265
   },
   {
     "id": "https://openalex.org/I4210107073",
     "name": "Centro Nacional de Investigación sobre la Evolución Humana",
     "publications": 2,
-    "citations": 263
+    "citations": 265
   },
   {
     "id": "https://openalex.org/I16391192",
@@ -5624,14 +5612,14 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 257
   },
   {
-    "id": "https://openalex.org/I4210109366",
-    "name": "Ecofys (Netherlands)",
-    "publications": 2,
-    "citations": 238
-  },
-  {
     "id": "https://openalex.org/I4210141924",
     "name": "Polish Geological Institute",
+    "publications": 2,
+    "citations": 239
+  },
+  {
+    "id": "https://openalex.org/I4210109366",
+    "name": "Ecofys (Netherlands)",
     "publications": 2,
     "citations": 238
   },
@@ -5639,19 +5627,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I47838141",
     "name": "Saint Louis University",
     "publications": 2,
-    "citations": 233
+    "citations": 235
   },
   {
     "id": "https://openalex.org/I36721946",
     "name": "Kuwait University",
     "publications": 2,
-    "citations": 225
+    "citations": 228
   },
   {
     "id": "https://openalex.org/I4210142912",
     "name": "Shell (France)",
     "publications": 2,
-    "citations": 214
+    "citations": 216
   },
   {
     "id": "https://openalex.org/I148297040",
@@ -5675,37 +5663,37 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I141816643",
     "name": "Natural Environment Research Council",
     "publications": 2,
-    "citations": 187
+    "citations": 186
   },
   {
     "id": "https://openalex.org/I202524275",
     "name": "Smith College",
     "publications": 2,
-    "citations": 183
+    "citations": 185
   },
   {
     "id": "https://openalex.org/I1325733142",
     "name": "Berkeley Geochronology Center",
     "publications": 2,
-    "citations": 181
+    "citations": 185
   },
   {
     "id": "https://openalex.org/I90745801",
     "name": "University of New England",
     "publications": 2,
-    "citations": 177
+    "citations": 179
   },
   {
     "id": "https://openalex.org/I202697423",
     "name": "University of Zurich",
     "publications": 2,
-    "citations": 168
+    "citations": 169
   },
   {
     "id": "https://openalex.org/I183859904",
     "name": "Islamic Azad University, Mashhad",
     "publications": 2,
-    "citations": 165
+    "citations": 166
   },
   {
     "id": "https://openalex.org/I196355604",
@@ -5717,7 +5705,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4387155497",
     "name": "Institut des Sciences de la Terre d'Orléans",
     "publications": 2,
-    "citations": 157
+    "citations": 158
   },
   {
     "id": "https://openalex.org/I4210160793",
@@ -5753,19 +5741,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I10180231",
     "name": "National Authority for Remote Sensing and Space Sciences",
     "publications": 2,
-    "citations": 147
+    "citations": 148
   },
   {
     "id": "https://openalex.org/I149851306",
     "name": "National Academy of Sciences of Ukraine",
     "publications": 2,
-    "citations": 144
+    "citations": 146
   },
   {
     "id": "https://openalex.org/I4210148445",
     "name": "Institute of Geological Sciences",
     "publications": 2,
-    "citations": 144
+    "citations": 146
   },
   {
     "id": "https://openalex.org/I4210109310",
@@ -5774,16 +5762,16 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 141
   },
   {
-    "id": "https://openalex.org/I110525433",
-    "name": "Islamic Azad University",
-    "publications": 2,
-    "citations": 136
-  },
-  {
     "id": "https://openalex.org/I4405273177",
     "name": "Turkish Petroleum Corporation (Turkey)",
     "publications": 2,
-    "citations": 136
+    "citations": 138
+  },
+  {
+    "id": "https://openalex.org/I110525433",
+    "name": "Islamic Azad University",
+    "publications": 2,
+    "citations": 137
   },
   {
     "id": "https://openalex.org/I66760702",
@@ -5795,7 +5783,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I154202486",
     "name": "Ifremer",
     "publications": 2,
-    "citations": 129
+    "citations": 130
   },
   {
     "id": "https://openalex.org/I136199984",
@@ -5807,13 +5795,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I31784960",
     "name": "Fukuoka University",
     "publications": 2,
-    "citations": 122
+    "citations": 123
   },
   {
     "id": "https://openalex.org/I4210113397",
     "name": "Geological Survey of Iran",
     "publications": 2,
-    "citations": 120
+    "citations": 121
   },
   {
     "id": "https://openalex.org/I205746353",
@@ -5825,19 +5813,25 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4387154617",
     "name": "École & Observatoire des Sciences de la Terre",
     "publications": 2,
-    "citations": 117
+    "citations": 118
   },
   {
     "id": "https://openalex.org/I172446870",
     "name": "University of Cagliari",
     "publications": 2,
-    "citations": 109
+    "citations": 110
   },
   {
     "id": "https://openalex.org/I4210102569",
     "name": "Centre de Recherches Pétrographiques et Géochimiques",
     "publications": 2,
-    "citations": 109
+    "citations": 110
+  },
+  {
+    "id": "https://openalex.org/I4210091225",
+    "name": "Histoire Naturelle des Humanités Préhistoriques",
+    "publications": 2,
+    "citations": 110
   },
   {
     "id": "https://openalex.org/I154570441",
@@ -5864,6 +5858,12 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 103
   },
   {
+    "id": "https://openalex.org/I29607241",
+    "name": "École Normale Supérieure - PSL",
+    "publications": 2,
+    "citations": 101
+  },
+  {
     "id": "https://openalex.org/I114090438",
     "name": "Goethe University Frankfurt",
     "publications": 2,
@@ -5874,6 +5874,12 @@ export const institutionStats: InstitutionStats[] = [
     "name": "National Research Centre",
     "publications": 2,
     "citations": 98
+  },
+  {
+    "id": "https://openalex.org/I4387153782",
+    "name": "Ministry of Oil",
+    "publications": 2,
+    "citations": 96
   },
   {
     "id": "https://openalex.org/I55547365",
@@ -5888,18 +5894,6 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 96
   },
   {
-    "id": "https://openalex.org/I29607241",
-    "name": "École Normale Supérieure - PSL",
-    "publications": 2,
-    "citations": 95
-  },
-  {
-    "id": "https://openalex.org/I4387153782",
-    "name": "Ministry of Oil",
-    "publications": 2,
-    "citations": 94
-  },
-  {
     "id": "https://openalex.org/I36522303",
     "name": "Universität Greifswald",
     "publications": 2,
@@ -5909,7 +5903,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I187986737",
     "name": "Collège de France",
     "publications": 2,
-    "citations": 92
+    "citations": 93
   },
   {
     "id": "https://openalex.org/I274899335",
@@ -5942,6 +5936,24 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 85
   },
   {
+    "id": "https://openalex.org/I4405260337",
+    "name": "Université de Nantes",
+    "publications": 2,
+    "citations": 85
+  },
+  {
+    "id": "https://openalex.org/I97188460",
+    "name": "Nantes Université",
+    "publications": 2,
+    "citations": 85
+  },
+  {
+    "id": "https://openalex.org/I84524832",
+    "name": "Alexandria University",
+    "publications": 2,
+    "citations": 84
+  },
+  {
     "id": "https://openalex.org/I126467225",
     "name": "National Iranian Oil Company (Iran)",
     "publications": 2,
@@ -5954,26 +5966,8 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 84
   },
   {
-    "id": "https://openalex.org/I84524832",
-    "name": "Alexandria University",
-    "publications": 2,
-    "citations": 83
-  },
-  {
     "id": "https://openalex.org/I23946033",
     "name": "University of Tehran",
-    "publications": 2,
-    "citations": 81
-  },
-  {
-    "id": "https://openalex.org/I4405260337",
-    "name": "Université de Nantes",
-    "publications": 2,
-    "citations": 81
-  },
-  {
-    "id": "https://openalex.org/I97188460",
-    "name": "Nantes Université",
     "publications": 2,
     "citations": 81
   },
@@ -5990,14 +5984,14 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 77
   },
   {
-    "id": "https://openalex.org/I71395657",
-    "name": "Niigata University",
-    "publications": 2,
-    "citations": 75
-  },
-  {
     "id": "https://openalex.org/I1334627681",
     "name": "Jet Propulsion Laboratory",
+    "publications": 2,
+    "citations": 76
+  },
+  {
+    "id": "https://openalex.org/I71395657",
+    "name": "Niigata University",
     "publications": 2,
     "citations": 75
   },
@@ -6017,7 +6011,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4210152303",
     "name": "Centro Científico Tecnológico - Mendoza",
     "publications": 2,
-    "citations": 72
+    "citations": 74
+  },
+  {
+    "id": "https://openalex.org/I90843659",
+    "name": "Université de Franche-Comté",
+    "publications": 2,
+    "citations": 74
+  },
+  {
+    "id": "https://openalex.org/I16733864",
+    "name": "National Taiwan University",
+    "publications": 2,
+    "citations": 73
   },
   {
     "id": "https://openalex.org/I32971472",
@@ -6026,22 +6032,10 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 71
   },
   {
-    "id": "https://openalex.org/I90843659",
-    "name": "Université de Franche-Comté",
-    "publications": 2,
-    "citations": 71
-  },
-  {
-    "id": "https://openalex.org/I16733864",
-    "name": "National Taiwan University",
-    "publications": 2,
-    "citations": 70
-  },
-  {
     "id": "https://openalex.org/I4210108110",
     "name": "Mohamed I University",
     "publications": 2,
-    "citations": 70
+    "citations": 71
   },
   {
     "id": "https://openalex.org/I76571253",
@@ -6053,13 +6047,13 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4210110641",
     "name": "CEA Cadarache",
     "publications": 2,
-    "citations": 67
+    "citations": 68
   },
   {
     "id": "https://openalex.org/I161028277",
     "name": "Institute for Advanced Studies in Basic Sciences",
     "publications": 2,
-    "citations": 65
+    "citations": 66
   },
   {
     "id": "https://openalex.org/I86310350",
@@ -6095,7 +6089,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I163144531",
     "name": "Petro-Canada",
     "publications": 2,
-    "citations": 58
+    "citations": 59
   },
   {
     "id": "https://openalex.org/I4210155236",
@@ -6110,6 +6104,12 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 56
   },
   {
+    "id": "https://openalex.org/I12870472",
+    "name": "Birmingham City University",
+    "publications": 2,
+    "citations": 55
+  },
+  {
     "id": "https://openalex.org/I4405260935",
     "name": "Geological Institute of Ethiopia",
     "publications": 2,
@@ -6118,12 +6118,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I12469534",
     "name": "Quaid-i-Azam University",
-    "publications": 2,
-    "citations": 54
-  },
-  {
-    "id": "https://openalex.org/I12870472",
-    "name": "Birmingham City University",
     "publications": 2,
     "citations": 54
   },
@@ -6146,16 +6140,16 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 51
   },
   {
-    "id": "https://openalex.org/I16835326",
-    "name": "University of St Andrews",
+    "id": "https://openalex.org/I4210117735",
+    "name": "Shell (Norway)",
     "publications": 2,
     "citations": 50
   },
   {
-    "id": "https://openalex.org/I4210117735",
-    "name": "Shell (Norway)",
+    "id": "https://openalex.org/I16835326",
+    "name": "University of St Andrews",
     "publications": 2,
-    "citations": 49
+    "citations": 50
   },
   {
     "id": "https://openalex.org/I114580094",
@@ -6182,8 +6176,8 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 48
   },
   {
-    "id": "https://openalex.org/I4210095435",
-    "name": "King Abdullah Petroleum Studies and Research Center",
+    "id": "https://openalex.org/I81556334",
+    "name": "Amrita Vishwa Vidyapeetham",
     "publications": 2,
     "citations": 48
   },
@@ -6206,8 +6200,8 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 47
   },
   {
-    "id": "https://openalex.org/I81556334",
-    "name": "Amrita Vishwa Vidyapeetham",
+    "id": "https://openalex.org/I4210095435",
+    "name": "King Abdullah Petroleum Studies and Research Center",
     "publications": 2,
     "citations": 47
   },
@@ -6224,6 +6218,12 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 44
   },
   {
+    "id": "https://openalex.org/I180634299",
+    "name": "University of Sistan and Baluchestan",
+    "publications": 2,
+    "citations": 43
+  },
+  {
     "id": "https://openalex.org/I60138030",
     "name": "Desert Research Institute",
     "publications": 2,
@@ -6234,12 +6234,6 @@ export const institutionStats: InstitutionStats[] = [
     "name": "Deutsche Gesellschaft für Internationale Zusammenarbeit",
     "publications": 2,
     "citations": 43
-  },
-  {
-    "id": "https://openalex.org/I180634299",
-    "name": "University of Sistan and Baluchestan",
-    "publications": 2,
-    "citations": 42
   },
   {
     "id": "https://openalex.org/I172780181",
@@ -6260,28 +6254,34 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 41
   },
   {
+    "id": "https://openalex.org/I92403157",
+    "name": "University of Science and Technology Beijing",
+    "publications": 2,
+    "citations": 40
+  },
+  {
     "id": "https://openalex.org/I32389192",
     "name": "University of Alabama at Birmingham",
     "publications": 2,
     "citations": 40
   },
   {
-    "id": "https://openalex.org/I4210155802",
-    "name": "Microstructure and Pores",
-    "publications": 2,
-    "citations": 39
-  },
-  {
-    "id": "https://openalex.org/I92403157",
-    "name": "University of Science and Technology Beijing",
-    "publications": 2,
-    "citations": 38
-  },
-  {
     "id": "https://openalex.org/I8961855",
     "name": "Universidad Nacional Autónoma de México",
     "publications": 2,
     "citations": 38
+  },
+  {
+    "id": "https://openalex.org/I4210155802",
+    "name": "Microstructure and Pores",
+    "publications": 2,
+    "citations": 38
+  },
+  {
+    "id": "https://openalex.org/I319841309",
+    "name": "Hadhramout University",
+    "publications": 2,
+    "citations": 35
   },
   {
     "id": "https://openalex.org/I1331070479",
@@ -6292,12 +6292,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I154338468",
     "name": "University of Fribourg",
-    "publications": 2,
-    "citations": 34
-  },
-  {
-    "id": "https://openalex.org/I319841309",
-    "name": "Hadhramout University",
     "publications": 2,
     "citations": 34
   },
@@ -6422,14 +6416,20 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 27
   },
   {
+    "id": "https://openalex.org/I181063083",
+    "name": "Abdul Wali Khan University Mardan",
+    "publications": 2,
+    "citations": 26
+  },
+  {
     "id": "https://openalex.org/I54009628",
     "name": "University of Bayreuth",
     "publications": 2,
     "citations": 25
   },
   {
-    "id": "https://openalex.org/I181063083",
-    "name": "Abdul Wali Khan University Mardan",
+    "id": "https://openalex.org/I87208437",
+    "name": "University of Tulsa",
     "publications": 2,
     "citations": 25
   },
@@ -6446,10 +6446,10 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 24
   },
   {
-    "id": "https://openalex.org/I87208437",
-    "name": "University of Tulsa",
+    "id": "https://openalex.org/I4387155127",
+    "name": "Centre de recherche en paléontologie - Paris",
     "publications": 2,
-    "citations": 24
+    "citations": 23
   },
   {
     "id": "https://openalex.org/I4210159737",
@@ -6482,20 +6482,8 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 22
   },
   {
-    "id": "https://openalex.org/I4387155127",
-    "name": "Centre de recherche en paléontologie - Paris",
-    "publications": 2,
-    "citations": 21
-  },
-  {
     "id": "https://openalex.org/I86958956",
     "name": "Ferdowsi University of Mashhad",
-    "publications": 2,
-    "citations": 20
-  },
-  {
-    "id": "https://openalex.org/I24101674",
-    "name": "ConocoPhillips (United States)",
     "publications": 2,
     "citations": 20
   },
@@ -6662,14 +6650,14 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 8
   },
   {
-    "id": "https://openalex.org/I4405262258",
-    "name": "Sinopec Tech Middle East LLC (Saudi Arabia)",
-    "publications": 2,
-    "citations": 8
-  },
-  {
     "id": "https://openalex.org/I4387154453",
     "name": "Al-Ayen Iraqi University",
+    "publications": 2,
+    "citations": 7
+  },
+  {
+    "id": "https://openalex.org/I4405262258",
+    "name": "Sinopec Tech Middle East LLC (Saudi Arabia)",
     "publications": 2,
     "citations": 7
   },
@@ -6728,6 +6716,12 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 3
   },
   {
+    "id": "https://openalex.org/I4210148850",
+    "name": "National Science Library",
+    "publications": 2,
+    "citations": 3
+  },
+  {
     "id": "https://openalex.org/I204337017",
     "name": "Aarhus University",
     "publications": 2,
@@ -6766,12 +6760,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I4210123185",
     "name": "Zhejiang Lab",
-    "publications": 2,
-    "citations": 2
-  },
-  {
-    "id": "https://openalex.org/I4210148850",
-    "name": "National Science Library",
     "publications": 2,
     "citations": 2
   },
@@ -6899,25 +6887,25 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I20581793",
     "name": "University of Kent",
     "publications": 1,
-    "citations": 212
+    "citations": 214
   },
   {
     "id": "https://openalex.org/I4210118560",
     "name": "Max Planck Institute for Evolutionary Anthropology",
     "publications": 1,
-    "citations": 212
+    "citations": 214
   },
   {
     "id": "https://openalex.org/I63098007",
     "name": "Liverpool John Moores University",
     "publications": 1,
-    "citations": 212
+    "citations": 214
   },
   {
     "id": "https://openalex.org/I125749732",
     "name": "Western University",
     "publications": 1,
-    "citations": 212
+    "citations": 214
   },
   {
     "id": "https://openalex.org/I4210136445",
@@ -6953,7 +6941,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4405272269",
     "name": "Capricorn Energy PLC (United Kingdom)",
     "publications": 1,
-    "citations": 166
+    "citations": 167
   },
   {
     "id": "https://openalex.org/I150264550",
@@ -7007,7 +6995,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I155419210",
     "name": "Islamic Azad University, Science and Research Branch",
     "publications": 1,
-    "citations": 120
+    "citations": 121
   },
   {
     "id": "https://openalex.org/I57328836",
@@ -7031,37 +7019,37 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4210087837",
     "name": "Institut de Chimie des Milieux et des Matériaux de Poitiers",
     "publications": 1,
-    "citations": 109
+    "citations": 110
   },
   {
     "id": "https://openalex.org/I177969490",
     "name": "University of Southern Denmark",
     "publications": 1,
-    "citations": 109
+    "citations": 110
   },
   {
     "id": "https://openalex.org/I4210135999",
     "name": "Institut de Paléontologie Humaine",
     "publications": 1,
-    "citations": 109
+    "citations": 110
   },
   {
     "id": "https://openalex.org/I4210143832",
     "name": "Laboratoire d’HYdrologie et de GEochimie",
     "publications": 1,
-    "citations": 109
+    "citations": 110
   },
   {
     "id": "https://openalex.org/I4210110575",
     "name": "Études-Recherches-Matériaux (France)",
     "publications": 1,
-    "citations": 109
+    "citations": 110
   },
   {
     "id": "https://openalex.org/I4210138521",
     "name": "National Agency for National Parks",
     "publications": 1,
-    "citations": 109
+    "citations": 110
   },
   {
     "id": "https://openalex.org/I22675022",
@@ -7079,13 +7067,19 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4387154780",
     "name": "Regione Lombardia",
     "publications": 1,
-    "citations": 101
+    "citations": 102
   },
   {
     "id": "https://openalex.org/I4405281671",
     "name": "Robertson (UK)",
     "publications": 1,
-    "citations": 100
+    "citations": 102
+  },
+  {
+    "id": "https://openalex.org/I4210125507",
+    "name": "Chouaib Doukkali University",
+    "publications": 1,
+    "citations": 96
   },
   {
     "id": "https://openalex.org/I4405269439",
@@ -7102,12 +7096,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I132053463",
     "name": "Université Libre de Bruxelles",
-    "publications": 1,
-    "citations": 94
-  },
-  {
-    "id": "https://openalex.org/I4210125507",
-    "name": "Chouaib Doukkali University",
     "publications": 1,
     "citations": 94
   },
@@ -7169,7 +7157,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I4210156602",
     "name": "National Museum Wales",
     "publications": 1,
-    "citations": 86
+    "citations": 87
   },
   {
     "id": "https://openalex.org/I87074743",
@@ -7202,6 +7190,18 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 73
   },
   {
+    "id": "https://openalex.org/I4210163586",
+    "name": "Musée de l'Homme",
+    "publications": 1,
+    "citations": 71
+  },
+  {
+    "id": "https://openalex.org/I4387154544",
+    "name": "Institut National de la Recherche Agronomique",
+    "publications": 1,
+    "citations": 71
+  },
+  {
     "id": "https://openalex.org/I4210148025",
     "name": "Institut National des Sciences de l'Univers",
     "publications": 1,
@@ -7222,18 +7222,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I4387155664",
     "name": "Natural History Museum Maastricht",
-    "publications": 1,
-    "citations": 70
-  },
-  {
-    "id": "https://openalex.org/I4210163586",
-    "name": "Musée de l'Homme",
-    "publications": 1,
-    "citations": 70
-  },
-  {
-    "id": "https://openalex.org/I4387154544",
-    "name": "Institut National de la Recherche Agronomique",
     "publications": 1,
     "citations": 70
   },
@@ -7355,11 +7343,17 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I45438204",
     "name": "The University of Texas at San Antonio",
     "publications": 1,
-    "citations": 54
+    "citations": 53
   },
   {
     "id": "https://openalex.org/I99861883",
     "name": "University of Zanjan",
+    "publications": 1,
+    "citations": 51
+  },
+  {
+    "id": "https://openalex.org/I4210112016",
+    "name": "Institut des Matériaux, de Microélectronique et des Nanosciences de Provence",
     "publications": 1,
     "citations": 51
   },
@@ -7384,12 +7378,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I84913233",
     "name": "National Centre for Earth Science Studies",
-    "publications": 1,
-    "citations": 50
-  },
-  {
-    "id": "https://openalex.org/I4210112016",
-    "name": "Institut des Matériaux, de Microélectronique et des Nanosciences de Provence",
     "publications": 1,
     "citations": 50
   },
@@ -7529,7 +7517,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I181391015",
     "name": "Universidade Estadual de Campinas (UNICAMP)",
     "publications": 1,
-    "citations": 41
+    "citations": 42
   },
   {
     "id": "https://openalex.org/I203238179",
@@ -7634,6 +7622,12 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 40
   },
   {
+    "id": "https://openalex.org/I4210090212",
+    "name": "Shell (Malaysia)",
+    "publications": 1,
+    "citations": 40
+  },
+  {
     "id": "https://openalex.org/I4210164678",
     "name": "Shell (United Kingdom)",
     "publications": 1,
@@ -7654,12 +7648,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I4626487",
     "name": "King Faisal University",
-    "publications": 1,
-    "citations": 38
-  },
-  {
-    "id": "https://openalex.org/I4210090212",
-    "name": "Shell (Malaysia)",
     "publications": 1,
     "citations": 38
   },
@@ -7694,6 +7682,18 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 35
   },
   {
+    "id": "https://openalex.org/I166401450",
+    "name": "Universidad Nacional de Córdoba",
+    "publications": 1,
+    "citations": 34
+  },
+  {
+    "id": "https://openalex.org/I4210094919",
+    "name": "Research Center on Earth Sciences",
+    "publications": 1,
+    "citations": 34
+  },
+  {
     "id": "https://openalex.org/I2802865357",
     "name": "Hungarian National Museum",
     "publications": 1,
@@ -7718,22 +7718,16 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 33
   },
   {
+    "id": "https://openalex.org/I27674431",
+    "name": "Indian Institute of Technology Gandhinagar",
+    "publications": 1,
+    "citations": 33
+  },
+  {
     "id": "https://openalex.org/I142879360",
     "name": "Universidad del Norte",
     "publications": 1,
-    "citations": 33
-  },
-  {
-    "id": "https://openalex.org/I166401450",
-    "name": "Universidad Nacional de Córdoba",
-    "publications": 1,
-    "citations": 33
-  },
-  {
-    "id": "https://openalex.org/I4210094919",
-    "name": "Research Center on Earth Sciences",
-    "publications": 1,
-    "citations": 33
+    "citations": 32
   },
   {
     "id": "https://openalex.org/I4210146808",
@@ -7744,12 +7738,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I2802204017",
     "name": "Université de Bretagne Sud",
-    "publications": 1,
-    "citations": 32
-  },
-  {
-    "id": "https://openalex.org/I27674431",
-    "name": "Indian Institute of Technology Gandhinagar",
     "publications": 1,
     "citations": 32
   },
@@ -7820,6 +7808,12 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 28
   },
   {
+    "id": "https://openalex.org/I4405260303",
+    "name": "Emirates International University",
+    "publications": 1,
+    "citations": 28
+  },
+  {
     "id": "https://openalex.org/I4210156266",
     "name": "Max Planck Institute for Nuclear Physics",
     "publications": 1,
@@ -7828,12 +7822,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I151746803",
     "name": "NED University of Engineering and Technology",
-    "publications": 1,
-    "citations": 27
-  },
-  {
-    "id": "https://openalex.org/I4405260303",
-    "name": "Emirates International University",
     "publications": 1,
     "citations": 27
   },
@@ -7898,12 +7886,6 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 25
   },
   {
-    "id": "https://openalex.org/I4210088687",
-    "name": "Université Ibn Zohr",
-    "publications": 1,
-    "citations": 23
-  },
-  {
     "id": "https://openalex.org/I2802436875",
     "name": "Station Biologique de Roscoff",
     "publications": 1,
@@ -7928,8 +7910,8 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 22
   },
   {
-    "id": "https://openalex.org/I236232284",
-    "name": "Karakoram International University",
+    "id": "https://openalex.org/I4210088687",
+    "name": "Université Ibn Zohr",
     "publications": 1,
     "citations": 22
   },
@@ -7937,11 +7919,23 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I51826884",
     "name": "Kocaeli Üniversitesi",
     "publications": 1,
-    "citations": 21
+    "citations": 22
+  },
+  {
+    "id": "https://openalex.org/I236232284",
+    "name": "Karakoram International University",
+    "publications": 1,
+    "citations": 22
   },
   {
     "id": "https://openalex.org/I131077856",
     "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+    "publications": 1,
+    "citations": 21
+  },
+  {
+    "id": "https://openalex.org/I82700718",
+    "name": "Lear (United States)",
     "publications": 1,
     "citations": 21
   },
@@ -7966,6 +7960,12 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I4577782",
     "name": "Technische Universität Berlin",
+    "publications": 1,
+    "citations": 20
+  },
+  {
+    "id": "https://openalex.org/I4210142103",
+    "name": "Agence Nationale pour la Gestion des Déchets Radioactifs",
     "publications": 1,
     "citations": 20
   },
@@ -8036,12 +8036,6 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 18
   },
   {
-    "id": "https://openalex.org/I4210142103",
-    "name": "Agence Nationale pour la Gestion des Déchets Radioactifs",
-    "publications": 1,
-    "citations": 18
-  },
-  {
     "id": "https://openalex.org/I4210118524",
     "name": "Université Bourgogne Franche-Comté",
     "publications": 1,
@@ -8080,12 +8074,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I136830121",
     "name": "Islamic Azad University South Tehran Branch",
-    "publications": 1,
-    "citations": 16
-  },
-  {
-    "id": "https://openalex.org/I3018306103",
-    "name": "Institute of Geology of Ore Deposits Petrography Mineralogy and Geochemistry",
     "publications": 1,
     "citations": 16
   },
@@ -8186,10 +8174,34 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 13
   },
   {
+    "id": "https://openalex.org/I17301866",
+    "name": "University of Alabama",
+    "publications": 1,
+    "citations": 13
+  },
+  {
     "id": "https://openalex.org/I92688161",
     "name": "Acadia University",
     "publications": 1,
     "citations": 13
+  },
+  {
+    "id": "https://openalex.org/I335365548",
+    "name": "University of Swat",
+    "publications": 1,
+    "citations": 12
+  },
+  {
+    "id": "https://openalex.org/I4210120100",
+    "name": "FATA University",
+    "publications": 1,
+    "citations": 12
+  },
+  {
+    "id": "https://openalex.org/I163340411",
+    "name": "Hohai University",
+    "publications": 1,
+    "citations": 12
   },
   {
     "id": "https://openalex.org/I4210133827",
@@ -8222,28 +8234,10 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 12
   },
   {
-    "id": "https://openalex.org/I17301866",
-    "name": "University of Alabama",
+    "id": "https://openalex.org/I24101674",
+    "name": "ConocoPhillips (United States)",
     "publications": 1,
     "citations": 12
-  },
-  {
-    "id": "https://openalex.org/I335365548",
-    "name": "University of Swat",
-    "publications": 1,
-    "citations": 11
-  },
-  {
-    "id": "https://openalex.org/I4210120100",
-    "name": "FATA University",
-    "publications": 1,
-    "citations": 11
-  },
-  {
-    "id": "https://openalex.org/I163340411",
-    "name": "Hohai University",
-    "publications": 1,
-    "citations": 11
   },
   {
     "id": "https://openalex.org/I3131952115",
@@ -8294,12 +8288,6 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 11
   },
   {
-    "id": "https://openalex.org/I4210158690",
-    "name": "Berger (Canada)",
-    "publications": 1,
-    "citations": 11
-  },
-  {
     "id": "https://openalex.org/I177909021",
     "name": "Universidade Federal de São Carlos",
     "publications": 1,
@@ -8314,12 +8302,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I214977574",
     "name": "University Canada West",
-    "publications": 1,
-    "citations": 10
-  },
-  {
-    "id": "https://openalex.org/I4387153312",
-    "name": "INGV Sezione di Roma 1",
     "publications": 1,
     "citations": 10
   },
@@ -8350,12 +8332,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I181996519",
     "name": "Indian Institute of Science Education and Research Pune",
-    "publications": 1,
-    "citations": 8
-  },
-  {
-    "id": "https://openalex.org/I4210166728",
-    "name": "Structure et Instabilité des Génomes",
     "publications": 1,
     "citations": 8
   },
@@ -8636,6 +8612,18 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 5
   },
   {
+    "id": "https://openalex.org/I71052956",
+    "name": "University of Reading",
+    "publications": 1,
+    "citations": 5
+  },
+  {
+    "id": "https://openalex.org/I157349981",
+    "name": "SUNY College of Environmental Science and Forestry",
+    "publications": 1,
+    "citations": 5
+  },
+  {
     "id": "https://openalex.org/I153151563",
     "name": "Harrisburg University of Science and Technology",
     "publications": 1,
@@ -8762,24 +8750,6 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 4
   },
   {
-    "id": "https://openalex.org/I147554453",
-    "name": "University of Bedfordshire",
-    "publications": 1,
-    "citations": 4
-  },
-  {
-    "id": "https://openalex.org/I71052956",
-    "name": "University of Reading",
-    "publications": 1,
-    "citations": 4
-  },
-  {
-    "id": "https://openalex.org/I157349981",
-    "name": "SUNY College of Environmental Science and Forestry",
-    "publications": 1,
-    "citations": 4
-  },
-  {
     "id": "https://openalex.org/I91041137",
     "name": "Assiut University",
     "publications": 1,
@@ -8798,6 +8768,12 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 3
   },
   {
+    "id": "https://openalex.org/I98702875",
+    "name": "Université de Caen Normandie",
+    "publications": 1,
+    "citations": 3
+  },
+  {
     "id": "https://openalex.org/I16365422",
     "name": "Hefei University of Technology",
     "publications": 1,
@@ -8806,6 +8782,12 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I4058158",
     "name": "Merrimack College",
+    "publications": 1,
+    "citations": 3
+  },
+  {
+    "id": "https://openalex.org/I4405265533",
+    "name": "DMW Corporation (Japan)",
     "publications": 1,
     "citations": 3
   },
@@ -8936,12 +8918,6 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 2
   },
   {
-    "id": "https://openalex.org/I4405265533",
-    "name": "DMW Corporation (Japan)",
-    "publications": 1,
-    "citations": 2
-  },
-  {
     "id": "https://openalex.org/I4210141476",
     "name": "Institute of Tibetan Plateau Research",
     "publications": 1,
@@ -9014,6 +8990,12 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 1
   },
   {
+    "id": "https://openalex.org/I102335020",
+    "name": "Karlsruhe Institute of Technology",
+    "publications": 1,
+    "citations": 1
+  },
+  {
     "id": "https://openalex.org/I157773358",
     "name": "Sun Yat-sen University",
     "publications": 1,
@@ -9022,12 +9004,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I98381234",
     "name": "University of Oulu",
-    "publications": 1,
-    "citations": 1
-  },
-  {
-    "id": "https://openalex.org/I102335020",
-    "name": "Karlsruhe Institute of Technology",
     "publications": 1,
     "citations": 1
   },
@@ -9124,12 +9100,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I4405269387",
     "name": "Ghana National Petroleum Corporation",
-    "publications": 1,
-    "citations": 1
-  },
-  {
-    "id": "https://openalex.org/I98702875",
-    "name": "Université de Caen Normandie",
     "publications": 1,
     "citations": 1
   },

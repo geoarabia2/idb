@@ -27,9 +27,9 @@
     ],
     "full_name": "Abdulkader M. Alafifi",
     "works_count": 85,
-    "cited_by_count": 2401,
+    "cited_by_count": 2414,
     "summary_stats": {
-      "2yr_mean_citedness": 9.428571428571429,
+      "2yr_mean_citedness": 9.476190476190476,
       "h_index": 20,
       "i10_index": 32
     },
@@ -246,7 +246,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0002435,
+        "value": 0.0002431,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -263,7 +263,7 @@
       {
         "id": "https://openalex.org/T10967",
         "display_name": "Carbon Dioxide Capture Technologies",
-        "value": 0.0001132,
+        "value": 0.000113,
         "subfield": {
           "id": "https://openalex.org/subfields/1506",
           "display_name": "Filtration and Separation"
@@ -280,7 +280,7 @@
       {
         "id": "https://openalex.org/T13205",
         "display_name": "Geological and Geophysical Studies Worldwide",
-        "value": 0.0000889,
+        "value": 0.0000887,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -314,7 +314,7 @@
       {
         "id": "https://openalex.org/T13067",
         "display_name": "Geological Modeling and Analysis",
-        "value": 0.0000502,
+        "value": 0.0000501,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -331,33 +331,38 @@
     ],
     "x_concepts": [
       {
-        "id": "127313418",
+        "id": "https://openalex.org/C127313418",
         "wikidata": "https://www.wikidata.org/wiki/Q1069",
         "display_name": "Geology",
+        "level": 0,
         "score": 0.9302999973297119
       },
       {
-        "id": "17409809",
+        "id": "https://openalex.org/C17409809",
         "wikidata": "https://www.wikidata.org/wiki/Q161764",
         "display_name": "Geochemistry",
+        "level": 1,
         "score": 0.8027999997138977
       },
       {
-        "id": "151730666",
+        "id": "https://openalex.org/C151730666",
         "wikidata": "https://www.wikidata.org/wiki/Q7205",
         "display_name": "Paleontology",
+        "level": 1,
         "score": 0.7612638473510742
       },
       {
-        "id": "109007969",
+        "id": "https://openalex.org/C109007969",
         "wikidata": "https://www.wikidata.org/wiki/Q749565",
         "display_name": "Structural basin",
+        "level": 2,
         "score": 0.7512650489807129
       },
       {
-        "id": "77928131",
+        "id": "https://openalex.org/C77928131",
         "wikidata": "https://www.wikidata.org/wiki/Q193343",
         "display_name": "Tectonics",
+        "level": 2,
         "score": 0.655450165271759
       }
     ],
@@ -498,25 +503,25 @@
         "year": 2023,
         "works_count": 10,
         "oa_works_count": 9,
-        "cited_by_count": 187
+        "cited_by_count": 188
       },
       {
         "year": 2024,
         "works_count": 11,
         "oa_works_count": 7,
-        "cited_by_count": 313
+        "cited_by_count": 315
       },
       {
         "year": 2025,
         "works_count": 13,
         "oa_works_count": 9,
-        "cited_by_count": 446
+        "cited_by_count": 447
       },
       {
         "year": 2026,
         "works_count": 9,
         "oa_works_count": 9,
-        "cited_by_count": 470
+        "cited_by_count": 472
       }
     ],
     "display_name_alternatives": [
@@ -540,7 +545,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5074794653",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5074794653",
-    "updated_date": "2026-12-09T09:54:34",
+    "updated_date": "2026-12-10T09:15:10",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -789,13 +794,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.9611,
+      "fwci": 7.8462,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 612,
+      "cited_by_count": 616,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97087824,
+        "value": 0.96954315,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1178,7 +1183,6 @@
       },
       "referenced_works_count": 36,
       "referenced_works": [
-        "https://openalex.org/W1597901632",
         "https://openalex.org/W1963906122",
         "https://openalex.org/W1967191496",
         "https://openalex.org/W1994180156",
@@ -1199,6 +1203,7 @@
         "https://openalex.org/W2166039370",
         "https://openalex.org/W2298570460",
         "https://openalex.org/W2303823290",
+        "https://openalex.org/W2331874689",
         "https://openalex.org/W2462802418",
         "https://openalex.org/W2938243655",
         "https://openalex.org/W2944320642",
@@ -2048,7 +2053,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 42
+          "cited_by_count": 41
         },
         {
           "year": 2025,
@@ -2060,7 +2065,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 34
+          "cited_by_count": 35
         },
         {
           "year": 2022,
@@ -2107,7 +2112,7 @@
           "cited_by_count": 22
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2019-04-25T00:00:00"
     },
     {
@@ -2437,13 +2442,13 @@
         "value_usd": 3250
       },
       "apc_paid": null,
-      "fwci": 8.5351,
+      "fwci": 8.5887,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 123,
+      "cited_by_count": 124,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99214445,
+        "value": 0.99235003,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -2792,14 +2797,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.9853000044822693,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -2906,14 +2911,14 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 27
+          "cited_by_count": 28
         },
         {
           "year": 2023,
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-06-20T00:00:00"
     },
     {
@@ -3562,13 +3567,13 @@
         "currency": "USD",
         "value_usd": 4540
       },
-      "fwci": 7.98,
+      "fwci": 8.1038,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 115,
+      "cited_by_count": 117,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99058115,
+        "value": 0.99102299,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -3922,14 +3927,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.8485000133514404,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -4937,22 +4942,22 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 33
+          "cited_by_count": 32
         },
         {
           "year": 2025,
-          "cited_by_count": 55
+          "cited_by_count": 56
         },
         {
           "year": 2024,
-          "cited_by_count": 26
+          "cited_by_count": 28
         },
         {
           "year": 2023,
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-08-11T00:00:00"
     },
     {
@@ -5523,7 +5528,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "IS"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Grimur Bjornsson",
@@ -5732,13 +5739,13 @@
         "currency": "USD",
         "value_usd": 12850
       },
-      "fwci": 60.497,
+      "fwci": 60.1253,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 50,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99988006,
+        "value": 0.99988163,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -6241,7 +6248,7 @@
           "version": "submittedVersion",
           "is_accepted": false,
           "is_published": false,
-          "raw_source_name": null,
+          "raw_source_name": "NATURE",
           "raw_type": "info:eu-repo/semantics/article"
         },
         {
@@ -6332,24 +6339,24 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "id": "https://metadata.un.org/sdg/12",
           "score": 0.5925999879837036,
-          "display_name": "Responsible consumption and production"
+          "display_name": "Responsible consumption and production",
+          "id": "https://metadata.un.org/sdg/12"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -6379,6 +6386,7 @@
         "https://openalex.org/W74109248",
         "https://openalex.org/W121832871",
         "https://openalex.org/W612208486",
+        "https://openalex.org/W957605406",
         "https://openalex.org/W1969083896",
         "https://openalex.org/W2002730540",
         "https://openalex.org/W2017913935",
@@ -6415,8 +6423,7 @@
         "https://openalex.org/W4387745951",
         "https://openalex.org/W4408846760",
         "https://openalex.org/W4413946631",
-        "https://openalex.org/W4414378878",
-        "https://openalex.org/W7065934137"
+        "https://openalex.org/W4414378878"
       ],
       "related_works": [
         "https://openalex.org/W7140284458",
@@ -6971,7 +6978,7 @@
           "cited_by_count": 50
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2026-03-26T00:00:00"
     },
     {
@@ -7370,13 +7377,13 @@
         "currency": "USD",
         "value_usd": 2000
       },
-      "fwci": 6.3955,
+      "fwci": 6.216,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 44,
+      "cited_by_count": 43,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98780488,
+        "value": 0.98682006,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7713,9 +7720,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Carbon Capture Science & Technology, Vol 14, Iss , Pp 100375- (2025)",
           "raw_type": "article"
         }
@@ -7765,24 +7772,24 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/9",
           "score": 0.7207000255584717,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "id": "https://metadata.un.org/sdg/9"
         },
         {
-          "id": "https://metadata.un.org/sdg/12",
           "score": 0.5925999879837036,
-          "display_name": "Responsible consumption and production"
+          "display_name": "Responsible consumption and production",
+          "id": "https://metadata.un.org/sdg/12"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -8615,14 +8622,14 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 25
+          "cited_by_count": 24
         },
         {
           "year": 2025,
           "cited_by_count": 19
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2025-01-28T00:00:00"
     },
     {
@@ -8789,13 +8796,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.2976,
+      "fwci": 2.2791,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 252,
+      "cited_by_count": 254,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8590054,
+        "value": 0.85797047,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9556,7 +9563,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2016,
@@ -9579,7 +9586,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11096,13 +11103,13 @@
         "currency": "USD",
         "value_usd": 1800
       },
-      "fwci": 5.6064,
+      "fwci": 5.5831,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 128,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98531038,
+        "value": 0.98538987,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -11442,9 +11449,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Energy Conversion and Management: X, Vol 16, Iss , Pp 100299- (2022)",
           "raw_type": "article"
         },
@@ -11527,19 +11534,19 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/12",
           "score": 0.833299994468689,
-          "display_name": "Responsible consumption and production"
+          "display_name": "Responsible consumption and production",
+          "id": "https://metadata.un.org/sdg/12"
         },
         {
-          "id": "https://metadata.un.org/sdg/9",
           "score": 0.6773999929428101,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -12327,7 +12334,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2022-09-15T00:00:00"
     },
     {
@@ -14511,13 +14518,13 @@
         "currency": "USD",
         "value_usd": 3170
       },
-      "fwci": 3.1281,
+      "fwci": 3.0894,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89416636,
+        "value": 0.89374774,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15031,9 +15038,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Energy Conversion and Management: X, Vol 29, Iss , Pp 101536- (2026)",
           "raw_type": "article"
         }
@@ -15084,24 +15091,24 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/9",
           "score": 1,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "id": "https://metadata.un.org/sdg/9"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.878000020980835,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
-          "id": "https://metadata.un.org/sdg/12",
           "score": 0.6000000238418579,
-          "display_name": "Responsible consumption and production"
+          "display_name": "Responsible consumption and production",
+          "id": "https://metadata.un.org/sdg/12"
         }
       ],
       "study_designs": [],
@@ -15763,7 +15770,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2026-01-09T00:00:00"
     },
     {
@@ -17580,7 +17587,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "GB"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Maximillian Richards",
@@ -17912,7 +17921,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 3,
+      "countries_distinct_count": 4,
       "institutions_distinct_count": 6,
       "corresponding_author_ids": [
         "https://openalex.org/A5026636409"
@@ -17927,13 +17936,13 @@
         "value_usd": 3860
       },
       "apc_paid": null,
-      "fwci": 3.8813,
+      "fwci": 3.9803,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 72,
+      "cited_by_count": 73,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95383326,
+        "value": 0.95586527,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -18298,9 +18307,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -18420,14 +18429,14 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 17
+          "cited_by_count": 18
         },
         {
           "year": 2022,
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -19034,13 +19043,13 @@
         "currency": "USD",
         "value_usd": 2190
       },
-      "fwci": 2.6333,
+      "fwci": 2.6471,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 58,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90296631,
+        "value": 0.90329038,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -19496,9 +19505,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Scientific Reports, Vol 12, Iss 1, Pp 1-15 (2022)",
           "raw_type": "article"
         },
@@ -19589,14 +19598,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -19674,6 +19683,7 @@
         "https://openalex.org/W2499665687",
         "https://openalex.org/W2735930422",
         "https://openalex.org/W2749431513",
+        "https://openalex.org/W2765276382",
         "https://openalex.org/W2898228558",
         "https://openalex.org/W2948440321",
         "https://openalex.org/W2998909275",
@@ -19688,8 +19698,7 @@
         "https://openalex.org/W4256584988",
         "https://openalex.org/W4295806883",
         "https://openalex.org/W4297504193",
-        "https://openalex.org/W4307160848",
-        "https://openalex.org/W7096902250"
+        "https://openalex.org/W4307160848"
       ],
       "related_works": [
         "https://openalex.org/W2076891688",
@@ -20284,7 +20293,7 @@
           "cited_by_count": 7
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2022-11-30T00:00:00"
     },
     {
@@ -21058,13 +21067,13 @@
         "currency": "USD",
         "value_usd": 3295
       },
-      "fwci": 3.2725,
+      "fwci": 3.2554,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 47,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93281413,
+        "value": 0.9325163,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -21406,9 +21415,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Frontiers in Earth Science, Vol 10 (2023)",
           "raw_type": "article"
         },
@@ -21494,9 +21503,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.4399999976158142,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -22304,7 +22313,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-01-11T00:00:00"
     },
     {
@@ -23399,9 +23408,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.821399986743927,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -24423,13 +24432,13 @@
         "value_usd": 3350
       },
       "apc_paid": null,
-      "fwci": 5.4719,
+      "fwci": 5.4564,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94168108,
+        "value": 0.9410316,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -24823,7 +24832,7 @@
           "version": "submittedVersion",
           "is_accepted": false,
           "is_published": false,
-          "raw_source_name": null,
+          "raw_source_name": "LITHOS",
           "raw_type": "info:eu-repo/semantics/article"
         }
       ],
@@ -25014,7 +25023,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2026-01-25T00:00:00"
     },
     {
@@ -25212,13 +25221,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.8754,
+      "fwci": 2.8699,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 79,
+      "cited_by_count": 80,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89554879,
+        "value": 0.89544473,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -26653,7 +26662,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -27747,15 +27756,15 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.6766,
+      "fwci": 2.8478,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 14,
+      "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89590813,
+        "value": 0.90587181,
         "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
+        "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
         "min": 96,
@@ -28154,14 +28163,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -29028,14 +29037,14 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 12
+          "cited_by_count": 13
         },
         {
           "year": 2025,
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2025-03-26T00:00:00"
     },
     {
@@ -29485,13 +29494,13 @@
         "currency": "USD",
         "value_usd": 2690
       },
-      "fwci": 4.6437,
+      "fwci": 4.6227,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95415033,
+        "value": 0.95267163,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -29833,9 +29842,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Scientific Reports, Vol 15, Iss 1, Pp 1-15 (2025)",
           "raw_type": "article"
         },
@@ -29926,9 +29935,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.4399999976158142,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -30510,7 +30519,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2025-03-27T00:00:00"
     },
     {
@@ -31451,9 +31460,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -32587,13 +32596,13 @@
         "currency": "USD",
         "value_usd": 4940
       },
-      "fwci": 5.1366,
+      "fwci": 5.1986,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96322489,
+        "value": 0.96366481,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -33894,13 +33903,13 @@
         "currency": "USD",
         "value_usd": 4940
       },
-      "fwci": 5.1366,
+      "fwci": 5.1986,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96322489,
+        "value": 0.96366481,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -35659,13 +35668,13 @@
         "currency": "EUR",
         "value_usd": 539
       },
-      "fwci": 3.9564,
+      "fwci": 3.9574,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94098884,
+        "value": 0.94133637,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -35983,9 +35992,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "BSGF - Earth Sciences Bulletin, Vol 195, p 12 (2024)",
           "raw_type": "article"
         },
@@ -36187,7 +36196,7 @@
         "https://openalex.org/W4390943094",
         "https://openalex.org/W1990442300",
         "https://openalex.org/W3134215691",
-        "https://openalex.org/W7131120157",
+        "https://openalex.org/W7128310986",
         "https://openalex.org/W2053034751",
         "https://openalex.org/W4386138047",
         "https://openalex.org/W2902521860",
@@ -36570,7 +36579,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2024-04-13T00:00:00"
     },
     {
@@ -37130,9 +37139,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.821399986743927,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -39341,7 +39350,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Volker Vahrenkamp",
@@ -39502,8 +39513,8 @@
       "reviewed_by_count": 0,
       "citation_normalized_percentile": null,
       "cited_by_percentile_year": {
-        "min": 90,
-        "max": 91
+        "min": 91,
+        "max": 92
       },
       "biblio": {
         "volume": null,
@@ -39803,14 +39814,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.75,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -39904,7 +39915,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2021-04-26T00:00:00"
     },
     {
@@ -40199,13 +40210,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.2369,
+      "fwci": 7.1495,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98139462,
+        "value": 0.98115282,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -40566,14 +40577,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.9853000044822693,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.685699999332428,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -40627,7 +40638,7 @@
         "https://openalex.org/W4379348578",
         "https://openalex.org/W7062265675",
         "https://openalex.org/W4388793760",
-        "https://openalex.org/W6940861420",
+        "https://openalex.org/W4408439262",
         "https://openalex.org/W4388439755",
         "https://openalex.org/W4392660814",
         "https://openalex.org/W4376271741",
@@ -41586,7 +41597,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-01-24T00:00:00"
     },
     {
@@ -42086,13 +42097,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.9889,
+      "fwci": 1.9867,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85206681,
+        "value": 0.85144394,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -42580,6 +42591,7 @@
         "https://openalex.org/W2149576899",
         "https://openalex.org/W2165011474",
         "https://openalex.org/W2170084857",
+        "https://openalex.org/W2258510804",
         "https://openalex.org/W2319894548",
         "https://openalex.org/W2337956047",
         "https://openalex.org/W2469104075",
@@ -42613,7 +42625,6 @@
         "https://openalex.org/W3202593168",
         "https://openalex.org/W4200367910",
         "https://openalex.org/W4220751377",
-        "https://openalex.org/W4232269900",
         "https://openalex.org/W4236424401",
         "https://openalex.org/W4253695558",
         "https://openalex.org/W4283021334",
@@ -43162,7 +43173,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-11-24T00:00:00"
     },
     {
@@ -44297,13 +44308,13 @@
         "currency": "EUR",
         "value_usd": 4653
       },
-      "fwci": 1.2629,
+      "fwci": 1.2502,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72698847,
+        "value": 0.72408333,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -44899,7 +44910,7 @@
           "version": "submittedVersion",
           "is_accepted": false,
           "is_published": false,
-          "raw_source_name": null,
+          "raw_source_name": "COMMUNICATIONS EARTH & ENVIRONMENT",
           "raw_type": "info:eu-repo/semantics/article"
         },
         {
@@ -44926,9 +44937,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Communications Earth & Environment, Vol 6, Iss 1, Pp 1-15 (2025)",
           "raw_type": "article"
         },
@@ -45141,9 +45152,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -45808,7 +45819,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2025-04-05T00:00:00"
     },
     {
@@ -46122,13 +46133,13 @@
         "currency": "USD",
         "value_usd": 2000
       },
-      "fwci": 0.9588,
+      "fwci": 0.9493,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66056041,
+        "value": 0.65761243,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -46463,9 +46474,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Carbon Capture Science & Technology, Vol 15, Iss , Pp 100429- (2025)",
           "raw_type": "article"
         },
@@ -46547,9 +46558,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -47206,7 +47217,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2025-04-27T00:00:00"
     },
     {
@@ -49401,19 +49412,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 1,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
-          "id": "https://metadata.un.org/sdg/9",
           "score": 1,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "id": "https://metadata.un.org/sdg/9"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -50627,13 +50638,13 @@
         "currency": "USD",
         "value_usd": 3490
       },
-      "fwci": 1.2325,
+      "fwci": 1.2055,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71374778,
+        "value": 0.70748801,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -50995,9 +51006,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Communications Earth & Environment, Vol 6, Iss 1, Pp 1-13 (2025)",
           "raw_type": "article"
         }
@@ -51054,9 +51065,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -51540,7 +51551,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -53769,13 +53780,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 12.6346,
+      "fwci": 12.3529,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98458024,
+        "value": 0.98399085,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -56390,9 +56401,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -56813,13 +56824,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.0676,
+      "fwci": 3.0263,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86708376,
+        "value": 0.86537487,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -57045,14 +57056,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -58678,17 +58689,6 @@
               "lineage": [
                 "https://openalex.org/I29078338"
               ]
-            },
-            {
-              "id": "https://openalex.org/I4387153312",
-              "display_name": "INGV Sezione di Roma 1",
-              "ror": "https://ror.org/049412q44",
-              "country_code": "IT",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I29078338",
-                "https://openalex.org/I4387153312"
-              ]
             }
           ],
           "countries": [
@@ -58705,8 +58705,7 @@
             {
               "raw_affiliation_string": "Istituto Nazionale Di Geofisica E Vulcanologia (INGV), Roma, Italy",
               "institution_ids": [
-                "https://openalex.org/I29078338",
-                "https://openalex.org/I4387153312"
+                "https://openalex.org/I29078338"
               ]
             }
           ]
@@ -58757,7 +58756,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 3,
+      "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5053826418"
       ],
@@ -58774,13 +58773,13 @@
         "currency": "USD",
         "value_usd": 2190
       },
-      "fwci": 0.963,
+      "fwci": 0.967,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65687458,
+        "value": 0.65811966,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -59124,9 +59123,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Scientific Reports, Vol 12, Iss 1, Pp 1-11 (2022)",
           "raw_type": "article"
         },
@@ -59915,7 +59914,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2022-11-29T00:00:00"
     },
     {
@@ -60356,14 +60355,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.875,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -61325,9 +61324,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -62099,19 +62098,19 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/12",
           "score": 0.5925999879837036,
-          "display_name": "Responsible consumption and production"
+          "display_name": "Responsible consumption and production",
+          "id": "https://metadata.un.org/sdg/12"
         },
         {
-          "id": "https://metadata.un.org/sdg/9",
           "score": 0.5378999710083008,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -63155,1141 +63154,6 @@
       "created_date": "2022-02-24T00:00:00"
     },
     {
-      "id": "https://openalex.org/W4416993495",
-      "doi": "https://doi.org/10.48550/arxiv.2512.00912",
-      "title": "ForamDeepSlice: A High-Accuracy Deep Learning Framework for Foraminifera Species Classification from 2D Micro-CT Slices",
-      "display_name": "ForamDeepSlice: A High-Accuracy Deep Learning Framework for Foraminifera Species Classification from 2D Micro-CT Slices",
-      "alternate_titles": [],
-      "publication_year": 2025,
-      "publication_date": "2025-11-30",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4416993495",
-        "doi": "https://doi.org/10.48550/arxiv.2512.00912",
-        "arxiv": "https://arxiv.org/abs/2512.00912"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "pmh:oai:arXiv.org:2512.00912",
-        "doi": "https://doi.org/10.48550/arxiv.2512.00912",
-        "is_oa": true,
-        "landing_page_url": "http://arxiv.org/abs/2512.00912",
-        "pdf_url": "https://arxiv.org/pdf/2512.00912",
-        "source": {
-          "id": "https://openalex.org/S4306400194",
-          "display_name": "arXiv",
-          "issn_l": "2331-8422",
-          "issn": [
-            "2331-8422"
-          ],
-          "is_oa": true,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/I4402554005",
-          "host_organization_name": "arXiv",
-          "host_organization_lineage": [
-            "https://openalex.org/I4402554005"
-          ],
-          "host_organization_lineage_names": [],
-          "type": "repository"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": null,
-        "raw_type": "text"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4416993495"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "preprint",
-      "is_traditional": true,
-      "indexed_in": [
-        "arxiv",
-        "datacite"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "green",
-        "oa_url": "https://arxiv.org/pdf/2512.00912",
-        "any_repository_has_fulltext": true
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5052647847",
-            "display_name": "Abdelghafour Halimi",
-            "type": null,
-            "orcid": "https://orcid.org/0009-0008-9938-4783",
-            "observed_orcids": [
-              "https://orcid.org/0009-0008-9938-4783"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Halimi, Abdelghafour",
-          "raw_affiliation_strings": [
-            "Visualization Core Lab Thuwal , 23955 , Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Visualization Core Lab Thuwal , 23955 , Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5068180169",
-            "display_name": "Ali Alibrahim",
-            "type": null,
-            "orcid": "https://orcid.org/0009-0000-5047-0527",
-            "observed_orcids": [
-              "https://orcid.org/0009-0000-5047-0527"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Alibrahim, Ali",
-          "raw_affiliation_strings": [
-            "Physical Sciences and Engineering Division Thuwal , 23955 , Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Physical Sciences and Engineering Division Thuwal , 23955 , Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5023132821",
-            "display_name": "Didier Barradas‐Bautista",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-6464-6607",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-6464-6607"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Barradas-Bautista, Didier",
-          "raw_affiliation_strings": [
-            "Visualization Core Lab Thuwal , 23955 , Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Visualization Core Lab Thuwal , 23955 , Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5007690930",
-            "display_name": "Ronell Sicat",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-7037-1614",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-7037-1614"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Sicat, Ronell",
-          "raw_affiliation_strings": [
-            "Visualization Core Lab Thuwal , 23955 , Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Visualization Core Lab Thuwal , 23955 , Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5074794653",
-            "display_name": "Abdulkader M. Afifi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-3193-4792",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-3193-4792"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Afifi, Abdulkader M.",
-          "raw_affiliation_strings": [
-            "Physical Sciences and Engineering Division Thuwal , 23955 , Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Physical Sciences and Engineering Division Thuwal , 23955 , Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": null,
-      "is_authors_truncated": false,
-      "has_fulltext": true,
-      "cited_by_count": 1,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": null,
-      "cited_by_percentile_year": {
-        "min": 69,
-        "max": 79
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10036",
-        "display_name": "Advanced Neural Network Applications",
-        "score": 0.9189000129699707,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1707",
-          "display_name": "Computer Vision and Pattern Recognition"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/17",
-          "display_name": "Computer Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10036",
-          "display_name": "Advanced Neural Network Applications",
-          "score": 0.9189000129699707,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1707",
-            "display_name": "Computer Vision and Pattern Recognition"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/17",
-            "display_name": "Computer Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T12859",
-          "display_name": "Cell Image Analysis Techniques",
-          "score": 0.035999998450279236,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1304",
-            "display_name": "Biophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/13",
-            "display_name": "Biochemistry, Genetics and Molecular Biology"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/1",
-            "display_name": "Life Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11307",
-          "display_name": "Domain Adaptation and Few-Shot Learning",
-          "score": 0.010300000198185444,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1702",
-            "display_name": "Artificial Intelligence"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/17",
-            "display_name": "Computer Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/foraminifera",
-          "display_name": "foraminifera",
-          "score": 0.9789999723434448
-        },
-        {
-          "id": "https://openalex.org/keywords/species-classification",
-          "display_name": "species classification",
-          "score": 0.9919999837875366
-        },
-        {
-          "id": "https://openalex.org/keywords/micropaleontology",
-          "display_name": "micropaleontology",
-          "score": 0.7609999775886536
-        },
-        {
-          "id": "https://openalex.org/keywords/convolutional-neural-networks",
-          "display_name": "convolutional neural networks",
-          "score": 0.8220000267028809
-        },
-        {
-          "id": "https://openalex.org/keywords/transfer-learning",
-          "display_name": "transfer learning",
-          "score": 0.7730000019073486
-        },
-        {
-          "id": "https://openalex.org/keywords/ensemble-learning",
-          "display_name": "ensemble learning",
-          "score": 0.8579999804496765
-        },
-        {
-          "id": "https://openalex.org/keywords/convnext",
-          "display_name": "ConvNeXt",
-          "score": 0.9100000262260437
-        },
-        {
-          "id": "https://openalex.org/keywords/efficientnetv2",
-          "display_name": "EfficientNetV2",
-          "score": 0.9229999780654907
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C154945302",
-          "wikidata": "https://www.wikidata.org/wiki/Q11660",
-          "display_name": "Artificial intelligence",
-          "level": 1,
-          "score": 0.7426000237464905
-        },
-        {
-          "id": "https://openalex.org/C108583219",
-          "wikidata": "https://www.wikidata.org/wiki/Q197536",
-          "display_name": "Deep learning",
-          "level": 2,
-          "score": 0.6565999984741211
-        },
-        {
-          "id": "https://openalex.org/C81363708",
-          "wikidata": "https://www.wikidata.org/wiki/Q17084460",
-          "display_name": "Convolutional neural network",
-          "level": 2,
-          "score": 0.6394000053405762
-        },
-        {
-          "id": "https://openalex.org/C41008148",
-          "wikidata": "https://www.wikidata.org/wiki/Q21198",
-          "display_name": "Computer science",
-          "level": 0,
-          "score": 0.6292999982833862
-        },
-        {
-          "id": "https://openalex.org/C43521106",
-          "wikidata": "https://www.wikidata.org/wiki/Q2165493",
-          "display_name": "Pipeline (software)",
-          "level": 2,
-          "score": 0.552299976348877
-        },
-        {
-          "id": "https://openalex.org/C153180895",
-          "wikidata": "https://www.wikidata.org/wiki/Q7148389",
-          "display_name": "Pattern recognition (psychology)",
-          "level": 2,
-          "score": 0.5196999907493591
-        },
-        {
-          "id": "https://openalex.org/C150899416",
-          "wikidata": "https://www.wikidata.org/wiki/Q1820378",
-          "display_name": "Transfer of learning",
-          "level": 2,
-          "score": 0.41749998927116394
-        },
-        {
-          "id": "https://openalex.org/C50644808",
-          "wikidata": "https://www.wikidata.org/wiki/Q192776",
-          "display_name": "Artificial neural network",
-          "level": 2,
-          "score": 0.4129999876022339
-        },
-        {
-          "id": "https://openalex.org/C116834253",
-          "wikidata": "https://www.wikidata.org/wiki/Q2039217",
-          "display_name": "Identification (biology)",
-          "level": 2,
-          "score": 0.3937999904155731
-        },
-        {
-          "id": "https://openalex.org/C2780368712",
-          "wikidata": "https://www.wikidata.org/wiki/Q107027",
-          "display_name": "Foraminifera",
-          "level": 3,
-          "score": 0.39239999651908875
-        },
-        {
-          "id": "https://openalex.org/C174348530",
-          "wikidata": "https://www.wikidata.org/wiki/Q188635",
-          "display_name": "Bridging (networking)",
-          "level": 2,
-          "score": 0.36419999599456787
-        },
-        {
-          "id": "https://openalex.org/C2984842247",
-          "wikidata": "https://www.wikidata.org/wiki/Q197536",
-          "display_name": "Deep neural networks",
-          "level": 3,
-          "score": 0.3634999990463257
-        },
-        {
-          "id": "https://openalex.org/C22029948",
-          "wikidata": "https://www.wikidata.org/wiki/Q45089",
-          "display_name": "Dice",
-          "level": 2,
-          "score": 0.34310001134872437
-        },
-        {
-          "id": "https://openalex.org/C119857082",
-          "wikidata": "https://www.wikidata.org/wiki/Q2539",
-          "display_name": "Machine learning",
-          "level": 1,
-          "score": 0.33379998803138733
-        },
-        {
-          "id": "https://openalex.org/C2776359362",
-          "wikidata": "https://www.wikidata.org/wiki/Q2145286",
-          "display_name": "Representation (politics)",
-          "level": 3,
-          "score": 0.3249000012874603
-        },
-        {
-          "id": "https://openalex.org/C165064840",
-          "wikidata": "https://www.wikidata.org/wiki/Q1321061",
-          "display_name": "Matching (statistics)",
-          "level": 2,
-          "score": 0.322299987077713
-        },
-        {
-          "id": "https://openalex.org/C103278499",
-          "wikidata": "https://www.wikidata.org/wiki/Q254465",
-          "display_name": "Similarity (geometry)",
-          "level": 3,
-          "score": 0.30979999899864197
-        },
-        {
-          "id": "https://openalex.org/C75294576",
-          "wikidata": "https://www.wikidata.org/wiki/Q5165192",
-          "display_name": "Contextual image classification",
-          "level": 3,
-          "score": 0.29580000042915344
-        },
-        {
-          "id": "https://openalex.org/C146849305",
-          "wikidata": "https://www.wikidata.org/wiki/Q370766",
-          "display_name": "Ground truth",
-          "level": 2,
-          "score": 0.27799999713897705
-        },
-        {
-          "id": "https://openalex.org/C16910744",
-          "wikidata": "https://www.wikidata.org/wiki/Q7705759",
-          "display_name": "Test data",
-          "level": 2,
-          "score": 0.26989999413490295
-        },
-        {
-          "id": "https://openalex.org/C58642233",
-          "wikidata": "https://www.wikidata.org/wiki/Q8269924",
-          "display_name": "Taxonomy (biology)",
-          "level": 2,
-          "score": 0.2655999958515167
-        },
-        {
-          "id": "https://openalex.org/C124101348",
-          "wikidata": "https://www.wikidata.org/wiki/Q172491",
-          "display_name": "Data mining",
-          "level": 1,
-          "score": 0.2587999999523163
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "pmh:oai:arXiv.org:2512.00912",
-          "doi": "https://doi.org/10.48550/arxiv.2512.00912",
-          "is_oa": true,
-          "landing_page_url": "http://arxiv.org/abs/2512.00912",
-          "pdf_url": "https://arxiv.org/pdf/2512.00912",
-          "source": {
-            "id": "https://openalex.org/S4306400194",
-            "display_name": "arXiv",
-            "issn_l": "2331-8422",
-            "issn": [
-              "2331-8422"
-            ],
-            "is_oa": true,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I4402554005",
-            "host_organization_name": "arXiv",
-            "host_organization_lineage": [
-              "https://openalex.org/I4402554005"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": "cc-by",
-          "license_id": "https://openalex.org/licenses/cc-by",
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": "text"
-        }
-      ],
-      "best_oa_location": {
-        "id": "pmh:oai:arXiv.org:2512.00912",
-        "doi": "https://doi.org/10.48550/arxiv.2512.00912",
-        "is_oa": true,
-        "landing_page_url": "http://arxiv.org/abs/2512.00912",
-        "pdf_url": "https://arxiv.org/pdf/2512.00912",
-        "source": {
-          "id": "https://openalex.org/S4306400194",
-          "display_name": "arXiv",
-          "issn_l": "2331-8422",
-          "issn": [
-            "2331-8422"
-          ],
-          "is_oa": true,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/I4402554005",
-          "host_organization_name": "arXiv",
-          "host_organization_lineage": [
-            "https://openalex.org/I4402554005"
-          ],
-          "host_organization_lineage_names": [],
-          "type": "repository"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": null,
-        "raw_type": "text"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320322320",
-          "display_name": "King Abdullah University of Science and Technology",
-          "ror": "https://ror.org/01q3tbs38"
-        }
-      ],
-      "has_content": {
-        "grobid_xml": true,
-        "pdf": true
-      },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W4416993495.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W4416993495.grobid-xml"
-      },
-      "referenced_works_count": 38,
-      "referenced_works": [
-        "https://openalex.org/W1987869189",
-        "https://openalex.org/W2100745807",
-        "https://openalex.org/W2107554012",
-        "https://openalex.org/W2108598243",
-        "https://openalex.org/W2115575384",
-        "https://openalex.org/W2117228865",
-        "https://openalex.org/W2133059825",
-        "https://openalex.org/W2133665775",
-        "https://openalex.org/W2136544599",
-        "https://openalex.org/W2183341477",
-        "https://openalex.org/W2194775991",
-        "https://openalex.org/W2491839619",
-        "https://openalex.org/W2736941579",
-        "https://openalex.org/W2765407302",
-        "https://openalex.org/W2944779197",
-        "https://openalex.org/W2952481429",
-        "https://openalex.org/W2992308087",
-        "https://openalex.org/W3024621376",
-        "https://openalex.org/W3031890555",
-        "https://openalex.org/W3032183184",
-        "https://openalex.org/W3048571636",
-        "https://openalex.org/W3109250629",
-        "https://openalex.org/W3145444543",
-        "https://openalex.org/W3203694833",
-        "https://openalex.org/W3209296733",
-        "https://openalex.org/W3214734349",
-        "https://openalex.org/W4229011482",
-        "https://openalex.org/W4231031176",
-        "https://openalex.org/W4297347739",
-        "https://openalex.org/W4312443924",
-        "https://openalex.org/W4323567395",
-        "https://openalex.org/W4382998613",
-        "https://openalex.org/W4387667683",
-        "https://openalex.org/W4389387865",
-        "https://openalex.org/W4399578023",
-        "https://openalex.org/W4402377627",
-        "https://openalex.org/W4406261316",
-        "https://openalex.org/W4408201266"
-      ],
-      "related_works": [
-        "https://openalex.org/W4362498018",
-        "https://openalex.org/W3093320302",
-        "https://openalex.org/W7116866479",
-        "https://openalex.org/W4399067077",
-        "https://openalex.org/W4384827874",
-        "https://openalex.org/W3000151827",
-        "https://openalex.org/W3164643498",
-        "https://openalex.org/W4401126386",
-        "https://openalex.org/W4405907460",
-        "https://openalex.org/W4285540443"
-      ],
-      "abstract_inverted_index": {
-        "12": [
-          41
-        ],
-        "27": [
-          35
-        ],
-        "97": [
-          30
-        ],
-        "This": [
-          0,
-          164
-        ],
-        "study": [
-          1
-        ],
-        "presents": [
-          2
-        ],
-        "a": [
-          3,
-          25,
-          110,
-          116,
-          175
-        ],
-        "comprehensive": [
-          4
-        ],
-        "deep": [
-          5,
-          187
-        ],
-        "learning": [
-          6,
-          188
-        ],
-        "pipeline": [
-          7
-        ],
-        "for": [
-          8,
-          54,
-          77,
-          80,
-          84,
-          169,
-          179
-        ],
-        "the": [
-          9,
-          125,
-          161,
-          184
-        ],
-        "automated": [
-          10
-        ],
-        "classification": [
-          11,
-          148,
-          181
-        ],
-        "of": [
-          12,
-          29,
-          113,
-          119,
-          129
-        ],
-        "foraminifera": [
-          13,
-          180
-        ],
-        "species": [
-          14,
-          43
-        ],
-        "using": [
-          15,
-          96,
-          153
-        ],
-        "2D": [
-          16,
-          74,
-          90
-        ],
-        "micro-CT": [
-          17,
-          31
-        ],
-        "slices": [
-          18,
-          75
-        ],
-        "derived": [
-          19
-        ],
-        "from": [
-          20,
-          37
-        ],
-        "3D": [
-          21,
-          51,
-          150
-        ],
-        "scans.": [
-          22
-        ],
-        "We": [
-          23,
-          86
-        ],
-        "curated": [
-          24
-        ],
-        "scientifically": [
-          26
-        ],
-        "rigorous": [
-          27
-        ],
-        "dataset": [
-          28
-        ],
-        "scanned": [
-          32
-        ],
-        "specimens": [
-          33
-        ],
-        "spanning": [
-          34
-        ],
-        "species,": [
-          36
-        ],
-        "which": [
-          38
-        ],
-        "we": [
-          39,
-          65,
-          138
-        ],
-        "selected": [
-          40
-        ],
-        "representative": [
-          42
-        ],
-        "with": [
-          44,
-          115
-        ],
-        "sufficient": [
-          45
-        ],
-        "specimen": [
-          46
-        ],
-        "counts": [
-          47
-        ],
-        "(at": [
-          48
-        ],
-        "least": [
-          49
-        ],
-        "four": [
-          50
-        ],
-        "models": [
-          52
-        ],
-        "each)": [
-          53
-        ],
-        "robust": [
-          55
-        ],
-        "classification.": [
-          56
-        ],
-        "To": [
-          57,
-          134
-        ],
-        "ensure": [
-          58
-        ],
-        "methodological": [
-          59
-        ],
-        "integrity": [
-          60
-        ],
-        "and": [
-          61,
-          82,
-          107,
-          121,
-          149,
-          160,
-          173,
-          189
-        ],
-        "prevent": [
-          62
-        ],
-        "data": [
-          63,
-          68
-        ],
-        "leakage,": [
-          64
-        ],
-        "employed": [
-          66
-        ],
-        "specimen-level": [
-          67
-        ],
-        "splitting,": [
-          69
-        ],
-        "resulting": [
-          70
-        ],
-        "in": [
-          71
-        ],
-        "109,617": [
-          72
-        ],
-        "high-quality": [
-          73
-        ],
-        "(44,103": [
-          76
-        ],
-        "training,": [
-          78
-        ],
-        "14,046": [
-          79
-        ],
-        "validation,": [
-          81
-        ],
-        "51,468": [
-          83
-        ],
-        "testing).": [
-          85
-        ],
-        "evaluated": [
-          87
-        ],
-        "seven": [
-          88
-        ],
-        "state-of-the-art": [
-          89
-        ],
-        "convolutional": [
-          91
-        ],
-        "neural": [
-          92
-        ],
-        "network": [
-          93
-        ],
-        "(CNN)": [
-          94
-        ],
-        "architectures": [
-          95
-        ],
-        "transfer": [
-          97
-        ],
-        "learning.": [
-          98
-        ],
-        "Our": [
-          99
-        ],
-        "final": [
-          100
-        ],
-        "ensemble": [
-          101
-        ],
-        "model,": [
-          102
-        ],
-        "ForamDeepSlice": [
-          103
-        ],
-        "(FDS),": [
-          104
-        ],
-        "combining": [
-          105
-        ],
-        "ConvNeXt-Large": [
-          106
-        ],
-        "EfficientNetV2-Small,": [
-          108
-        ],
-        "achieved": [
-          109
-        ],
-        "test": [
-          111
-        ],
-        "accuracy": [
-          112,
-          118
-        ],
-        "95.64%,": [
-          114
-        ],
-        "top-3": [
-          117
-        ],
-        "99.6%": [
-          120
-        ],
-        "an": [
-          122,
-          140
-        ],
-        "area": [
-          123
-        ],
-        "under": [
-          124
-        ],
-        "ROC": [
-          126
-        ],
-        "curve": [
-          127
-        ],
-        "(AUC)": [
-          128
-        ],
-        "0.998": [
-          130
-        ],
-        "across": [
-          131
-        ],
-        "all": [
-          132
-        ],
-        "species.": [
-          133
-        ],
-        "facilitate": [
-          135
-        ],
-        "practical": [
-          136
-        ],
-        "deployment,": [
-          137
-        ],
-        "developed": [
-          139
-        ],
-        "interactive": [
-          141
-        ],
-        "advanced": [
-          142,
-          154
-        ],
-        "dashboard": [
-          143
-        ],
-        "that": [
-          144
-        ],
-        "supports": [
-          145
-        ],
-        "real-time": [
-          146
-        ],
-        "slice": [
-          147,
-          151
-        ],
-        "matching": [
-          152
-        ],
-        "similarity": [
-          155
-        ],
-        "metrics,": [
-          156
-        ],
-        "including": [
-          157
-        ],
-        "SSIM,": [
-          158
-        ],
-        "NCC,": [
-          159
-        ],
-        "Dice": [
-          162
-        ],
-        "coefficient.": [
-          163
-        ],
-        "work": [
-          165
-        ],
-        "establishes": [
-          166
-        ],
-        "new": [
-          167
-        ],
-        "benchmarks": [
-          168
-        ],
-        "AI-assisted": [
-          170
-        ],
-        "micropaleontological": [
-          171
-        ],
-        "identification": [
-          172
-        ],
-        "provides": [
-          174
-        ],
-        "fully": [
-          176
-        ],
-        "reproducible": [
-          177
-        ],
-        "framework": [
-          178
-        ],
-        "research,": [
-          182
-        ],
-        "bridging": [
-          183
-        ],
-        "gap": [
-          185
-        ],
-        "between": [
-          186
-        ],
-        "applied": [
-          190
-        ],
-        "geosciences.": [
-          191
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4416993495",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-30T10:53:49.223530",
-      "created_date": "2025-12-03T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W4408525344",
       "doi": "https://doi.org/10.46427/gold2024.22680",
       "title": "The successful carbon storage through subsurface mineral carbonation in the volcanic rocks near Jazan, Southwest Saudi Arabia",
@@ -65277,9 +64141,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.821399986743927,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -65534,13 +64398,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.6622,
+      "fwci": 1.6346,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72596295,
+        "value": 0.72373047,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -65919,14 +64783,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.9853000044822693,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.685699999332428,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -66872,6 +65736,1151 @@
       ],
       "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4416993495",
+      "doi": "https://doi.org/10.48550/arxiv.2512.00912",
+      "title": "ForamDeepSlice: A High-Accuracy Deep Learning Framework for Foraminifera Species Classification from 2D Micro-CT Slices",
+      "display_name": "ForamDeepSlice: A High-Accuracy Deep Learning Framework for Foraminifera Species Classification from 2D Micro-CT Slices",
+      "alternate_titles": [],
+      "publication_year": 2025,
+      "publication_date": "2025-11-30",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4416993495",
+        "doi": "https://doi.org/10.48550/arxiv.2512.00912",
+        "arxiv": "https://arxiv.org/abs/2512.00912"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "pmh:oai:arXiv.org:2512.00912",
+        "doi": "https://doi.org/10.48550/arxiv.2512.00912",
+        "is_oa": true,
+        "landing_page_url": "http://arxiv.org/abs/2512.00912",
+        "pdf_url": "https://arxiv.org/pdf/2512.00912",
+        "source": {
+          "id": "https://openalex.org/S4306400194",
+          "display_name": "arXiv",
+          "issn_l": "2331-8422",
+          "issn": [
+            "2331-8422"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4402554005",
+          "host_organization_name": "arXiv",
+          "host_organization_lineage": [
+            "https://openalex.org/I4402554005"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4416993495"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "preprint",
+      "is_traditional": true,
+      "indexed_in": [
+        "arxiv",
+        "datacite"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/2512.00912",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5052647847",
+            "display_name": "Abdelghafour Halimi",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0008-9938-4783",
+            "observed_orcids": [
+              "https://orcid.org/0009-0008-9938-4783"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Halimi, Abdelghafour",
+          "raw_affiliation_strings": [
+            "Visualization Core Lab Thuwal , 23955 , Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Visualization Core Lab Thuwal , 23955 , Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5068180169",
+            "display_name": "Ali Alibrahim",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0000-5047-0527",
+            "observed_orcids": [
+              "https://orcid.org/0009-0000-5047-0527"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Alibrahim, Ali",
+          "raw_affiliation_strings": [
+            "Physical Sciences and Engineering Division Thuwal , 23955 , Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Physical Sciences and Engineering Division Thuwal , 23955 , Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5023132821",
+            "display_name": "Didier Barradas‐Bautista",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6464-6607",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6464-6607"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Barradas-Bautista, Didier",
+          "raw_affiliation_strings": [
+            "Visualization Core Lab Thuwal , 23955 , Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Visualization Core Lab Thuwal , 23955 , Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5007690930",
+            "display_name": "Ronell Sicat",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7037-1614",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7037-1614"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sicat, Ronell",
+          "raw_affiliation_strings": [
+            "Visualization Core Lab Thuwal , 23955 , Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Visualization Core Lab Thuwal , 23955 , Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5074794653",
+            "display_name": "Abdulkader M. Afifi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3193-4792",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3193-4792"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Afifi, Abdulkader M.",
+          "raw_affiliation_strings": [
+            "Physical Sciences and Engineering Division Thuwal , 23955 , Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Physical Sciences and Engineering Division Thuwal , 23955 , Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": null,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": null,
+      "cited_by_percentile_year": {
+        "min": 69,
+        "max": 78
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10036",
+        "display_name": "Advanced Neural Network Applications",
+        "score": 0.9189000129699707,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1707",
+          "display_name": "Computer Vision and Pattern Recognition"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/17",
+          "display_name": "Computer Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10036",
+          "display_name": "Advanced Neural Network Applications",
+          "score": 0.9189000129699707,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1707",
+            "display_name": "Computer Vision and Pattern Recognition"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12859",
+          "display_name": "Cell Image Analysis Techniques",
+          "score": 0.035999998450279236,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1304",
+            "display_name": "Biophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/13",
+            "display_name": "Biochemistry, Genetics and Molecular Biology"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/1",
+            "display_name": "Life Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11307",
+          "display_name": "Domain Adaptation and Few-Shot Learning",
+          "score": 0.010300000198185444,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1702",
+            "display_name": "Artificial Intelligence"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/foraminifera",
+          "display_name": "foraminifera",
+          "score": 0.9789999723434448
+        },
+        {
+          "id": "https://openalex.org/keywords/species-classification",
+          "display_name": "species classification",
+          "score": 0.9919999837875366
+        },
+        {
+          "id": "https://openalex.org/keywords/micropaleontology",
+          "display_name": "micropaleontology",
+          "score": 0.7609999775886536
+        },
+        {
+          "id": "https://openalex.org/keywords/convolutional-neural-networks",
+          "display_name": "convolutional neural networks",
+          "score": 0.8220000267028809
+        },
+        {
+          "id": "https://openalex.org/keywords/transfer-learning",
+          "display_name": "transfer learning",
+          "score": 0.7730000019073486
+        },
+        {
+          "id": "https://openalex.org/keywords/ensemble-learning",
+          "display_name": "ensemble learning",
+          "score": 0.8579999804496765
+        },
+        {
+          "id": "https://openalex.org/keywords/convnext",
+          "display_name": "ConvNeXt",
+          "score": 0.9100000262260437
+        },
+        {
+          "id": "https://openalex.org/keywords/efficientnetv2",
+          "display_name": "EfficientNetV2",
+          "score": 0.9229999780654907
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C154945302",
+          "wikidata": "https://www.wikidata.org/wiki/Q11660",
+          "display_name": "Artificial intelligence",
+          "level": 1,
+          "score": 0.7426000237464905
+        },
+        {
+          "id": "https://openalex.org/C108583219",
+          "wikidata": "https://www.wikidata.org/wiki/Q197536",
+          "display_name": "Deep learning",
+          "level": 2,
+          "score": 0.6565999984741211
+        },
+        {
+          "id": "https://openalex.org/C81363708",
+          "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+          "display_name": "Convolutional neural network",
+          "level": 2,
+          "score": 0.6394000053405762
+        },
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.6292999982833862
+        },
+        {
+          "id": "https://openalex.org/C43521106",
+          "wikidata": "https://www.wikidata.org/wiki/Q2165493",
+          "display_name": "Pipeline (software)",
+          "level": 2,
+          "score": 0.552299976348877
+        },
+        {
+          "id": "https://openalex.org/C153180895",
+          "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+          "display_name": "Pattern recognition (psychology)",
+          "level": 2,
+          "score": 0.5196999907493591
+        },
+        {
+          "id": "https://openalex.org/C150899416",
+          "wikidata": "https://www.wikidata.org/wiki/Q1820378",
+          "display_name": "Transfer of learning",
+          "level": 2,
+          "score": 0.41749998927116394
+        },
+        {
+          "id": "https://openalex.org/C50644808",
+          "wikidata": "https://www.wikidata.org/wiki/Q192776",
+          "display_name": "Artificial neural network",
+          "level": 2,
+          "score": 0.4129999876022339
+        },
+        {
+          "id": "https://openalex.org/C116834253",
+          "wikidata": "https://www.wikidata.org/wiki/Q2039217",
+          "display_name": "Identification (biology)",
+          "level": 2,
+          "score": 0.3937999904155731
+        },
+        {
+          "id": "https://openalex.org/C2780368712",
+          "wikidata": "https://www.wikidata.org/wiki/Q107027",
+          "display_name": "Foraminifera",
+          "level": 3,
+          "score": 0.39239999651908875
+        },
+        {
+          "id": "https://openalex.org/C174348530",
+          "wikidata": "https://www.wikidata.org/wiki/Q188635",
+          "display_name": "Bridging (networking)",
+          "level": 2,
+          "score": 0.36419999599456787
+        },
+        {
+          "id": "https://openalex.org/C2984842247",
+          "wikidata": "https://www.wikidata.org/wiki/Q197536",
+          "display_name": "Deep neural networks",
+          "level": 3,
+          "score": 0.3634999990463257
+        },
+        {
+          "id": "https://openalex.org/C22029948",
+          "wikidata": "https://www.wikidata.org/wiki/Q45089",
+          "display_name": "Dice",
+          "level": 2,
+          "score": 0.34310001134872437
+        },
+        {
+          "id": "https://openalex.org/C119857082",
+          "wikidata": "https://www.wikidata.org/wiki/Q2539",
+          "display_name": "Machine learning",
+          "level": 1,
+          "score": 0.33379998803138733
+        },
+        {
+          "id": "https://openalex.org/C2776359362",
+          "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+          "display_name": "Representation (politics)",
+          "level": 3,
+          "score": 0.3249000012874603
+        },
+        {
+          "id": "https://openalex.org/C165064840",
+          "wikidata": "https://www.wikidata.org/wiki/Q1321061",
+          "display_name": "Matching (statistics)",
+          "level": 2,
+          "score": 0.322299987077713
+        },
+        {
+          "id": "https://openalex.org/C103278499",
+          "wikidata": "https://www.wikidata.org/wiki/Q254465",
+          "display_name": "Similarity (geometry)",
+          "level": 3,
+          "score": 0.30979999899864197
+        },
+        {
+          "id": "https://openalex.org/C75294576",
+          "wikidata": "https://www.wikidata.org/wiki/Q5165192",
+          "display_name": "Contextual image classification",
+          "level": 3,
+          "score": 0.29580000042915344
+        },
+        {
+          "id": "https://openalex.org/C146849305",
+          "wikidata": "https://www.wikidata.org/wiki/Q370766",
+          "display_name": "Ground truth",
+          "level": 2,
+          "score": 0.27799999713897705
+        },
+        {
+          "id": "https://openalex.org/C16910744",
+          "wikidata": "https://www.wikidata.org/wiki/Q7705759",
+          "display_name": "Test data",
+          "level": 2,
+          "score": 0.26989999413490295
+        },
+        {
+          "id": "https://openalex.org/C58642233",
+          "wikidata": "https://www.wikidata.org/wiki/Q8269924",
+          "display_name": "Taxonomy (biology)",
+          "level": 2,
+          "score": 0.2655999958515167
+        },
+        {
+          "id": "https://openalex.org/C124101348",
+          "wikidata": "https://www.wikidata.org/wiki/Q172491",
+          "display_name": "Data mining",
+          "level": 1,
+          "score": 0.2587999999523163
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "pmh:oai:arXiv.org:2512.00912",
+          "doi": "https://doi.org/10.48550/arxiv.2512.00912",
+          "is_oa": true,
+          "landing_page_url": "http://arxiv.org/abs/2512.00912",
+          "pdf_url": "https://arxiv.org/pdf/2512.00912",
+          "source": {
+            "id": "https://openalex.org/S4306400194",
+            "display_name": "arXiv",
+            "issn_l": "2331-8422",
+            "issn": [
+              "2331-8422"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I4402554005",
+            "host_organization_name": "arXiv",
+            "host_organization_lineage": [
+              "https://openalex.org/I4402554005"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "text"
+        }
+      ],
+      "best_oa_location": {
+        "id": "pmh:oai:arXiv.org:2512.00912",
+        "doi": "https://doi.org/10.48550/arxiv.2512.00912",
+        "is_oa": true,
+        "landing_page_url": "http://arxiv.org/abs/2512.00912",
+        "pdf_url": "https://arxiv.org/pdf/2512.00912",
+        "source": {
+          "id": "https://openalex.org/S4306400194",
+          "display_name": "arXiv",
+          "issn_l": "2331-8422",
+          "issn": [
+            "2331-8422"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4402554005",
+          "host_organization_name": "arXiv",
+          "host_organization_lineage": [
+            "https://openalex.org/I4402554005"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320322320",
+          "display_name": "King Abdullah University of Science and Technology",
+          "ror": "https://ror.org/01q3tbs38"
+        }
+      ],
+      "has_content": {
+        "grobid_xml": true,
+        "pdf": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4416993495.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W4416993495.grobid-xml"
+      },
+      "referenced_works_count": 38,
+      "referenced_works": [
+        "https://openalex.org/W1987869189",
+        "https://openalex.org/W2100745807",
+        "https://openalex.org/W2107554012",
+        "https://openalex.org/W2108598243",
+        "https://openalex.org/W2115575384",
+        "https://openalex.org/W2117228865",
+        "https://openalex.org/W2133059825",
+        "https://openalex.org/W2133665775",
+        "https://openalex.org/W2136544599",
+        "https://openalex.org/W2183341477",
+        "https://openalex.org/W2194775991",
+        "https://openalex.org/W2491839619",
+        "https://openalex.org/W2736941579",
+        "https://openalex.org/W2765407302",
+        "https://openalex.org/W2944779197",
+        "https://openalex.org/W2952481429",
+        "https://openalex.org/W2992308087",
+        "https://openalex.org/W3024621376",
+        "https://openalex.org/W3031890555",
+        "https://openalex.org/W3032183184",
+        "https://openalex.org/W3048571636",
+        "https://openalex.org/W3109250629",
+        "https://openalex.org/W3145444543",
+        "https://openalex.org/W3203694833",
+        "https://openalex.org/W3209296733",
+        "https://openalex.org/W3214734349",
+        "https://openalex.org/W4229011482",
+        "https://openalex.org/W4231031176",
+        "https://openalex.org/W4297347739",
+        "https://openalex.org/W4312443924",
+        "https://openalex.org/W4323567395",
+        "https://openalex.org/W4382998613",
+        "https://openalex.org/W4387667683",
+        "https://openalex.org/W4389387865",
+        "https://openalex.org/W4399578023",
+        "https://openalex.org/W4402377627",
+        "https://openalex.org/W4406261316",
+        "https://openalex.org/W4408201266"
+      ],
+      "related_works": [
+        "https://openalex.org/W4362498018",
+        "https://openalex.org/W3093320302",
+        "https://openalex.org/W7116866479",
+        "https://openalex.org/W4399067077",
+        "https://openalex.org/W4384827874",
+        "https://openalex.org/W3000151827",
+        "https://openalex.org/W3164643498",
+        "https://openalex.org/W4401126386",
+        "https://openalex.org/W4405907460",
+        "https://openalex.org/W4285540443"
+      ],
+      "abstract_inverted_index": {
+        "12": [
+          41
+        ],
+        "27": [
+          35
+        ],
+        "97": [
+          30
+        ],
+        "This": [
+          0,
+          164
+        ],
+        "study": [
+          1
+        ],
+        "presents": [
+          2
+        ],
+        "a": [
+          3,
+          25,
+          110,
+          116,
+          175
+        ],
+        "comprehensive": [
+          4
+        ],
+        "deep": [
+          5,
+          187
+        ],
+        "learning": [
+          6,
+          188
+        ],
+        "pipeline": [
+          7
+        ],
+        "for": [
+          8,
+          54,
+          77,
+          80,
+          84,
+          169,
+          179
+        ],
+        "the": [
+          9,
+          125,
+          161,
+          184
+        ],
+        "automated": [
+          10
+        ],
+        "classification": [
+          11,
+          148,
+          181
+        ],
+        "of": [
+          12,
+          29,
+          113,
+          119,
+          129
+        ],
+        "foraminifera": [
+          13,
+          180
+        ],
+        "species": [
+          14,
+          43
+        ],
+        "using": [
+          15,
+          96,
+          153
+        ],
+        "2D": [
+          16,
+          74,
+          90
+        ],
+        "micro-CT": [
+          17,
+          31
+        ],
+        "slices": [
+          18,
+          75
+        ],
+        "derived": [
+          19
+        ],
+        "from": [
+          20,
+          37
+        ],
+        "3D": [
+          21,
+          51,
+          150
+        ],
+        "scans.": [
+          22
+        ],
+        "We": [
+          23,
+          86
+        ],
+        "curated": [
+          24
+        ],
+        "scientifically": [
+          26
+        ],
+        "rigorous": [
+          27
+        ],
+        "dataset": [
+          28
+        ],
+        "scanned": [
+          32
+        ],
+        "specimens": [
+          33
+        ],
+        "spanning": [
+          34
+        ],
+        "species,": [
+          36
+        ],
+        "which": [
+          38
+        ],
+        "we": [
+          39,
+          65,
+          138
+        ],
+        "selected": [
+          40
+        ],
+        "representative": [
+          42
+        ],
+        "with": [
+          44,
+          115
+        ],
+        "sufficient": [
+          45
+        ],
+        "specimen": [
+          46
+        ],
+        "counts": [
+          47
+        ],
+        "(at": [
+          48
+        ],
+        "least": [
+          49
+        ],
+        "four": [
+          50
+        ],
+        "models": [
+          52
+        ],
+        "each)": [
+          53
+        ],
+        "robust": [
+          55
+        ],
+        "classification.": [
+          56
+        ],
+        "To": [
+          57,
+          134
+        ],
+        "ensure": [
+          58
+        ],
+        "methodological": [
+          59
+        ],
+        "integrity": [
+          60
+        ],
+        "and": [
+          61,
+          82,
+          107,
+          121,
+          149,
+          160,
+          173,
+          189
+        ],
+        "prevent": [
+          62
+        ],
+        "data": [
+          63,
+          68
+        ],
+        "leakage,": [
+          64
+        ],
+        "employed": [
+          66
+        ],
+        "specimen-level": [
+          67
+        ],
+        "splitting,": [
+          69
+        ],
+        "resulting": [
+          70
+        ],
+        "in": [
+          71
+        ],
+        "109,617": [
+          72
+        ],
+        "high-quality": [
+          73
+        ],
+        "(44,103": [
+          76
+        ],
+        "training,": [
+          78
+        ],
+        "14,046": [
+          79
+        ],
+        "validation,": [
+          81
+        ],
+        "51,468": [
+          83
+        ],
+        "testing).": [
+          85
+        ],
+        "evaluated": [
+          87
+        ],
+        "seven": [
+          88
+        ],
+        "state-of-the-art": [
+          89
+        ],
+        "convolutional": [
+          91
+        ],
+        "neural": [
+          92
+        ],
+        "network": [
+          93
+        ],
+        "(CNN)": [
+          94
+        ],
+        "architectures": [
+          95
+        ],
+        "transfer": [
+          97
+        ],
+        "learning.": [
+          98
+        ],
+        "Our": [
+          99
+        ],
+        "final": [
+          100
+        ],
+        "ensemble": [
+          101
+        ],
+        "model,": [
+          102
+        ],
+        "ForamDeepSlice": [
+          103
+        ],
+        "(FDS),": [
+          104
+        ],
+        "combining": [
+          105
+        ],
+        "ConvNeXt-Large": [
+          106
+        ],
+        "EfficientNetV2-Small,": [
+          108
+        ],
+        "achieved": [
+          109
+        ],
+        "test": [
+          111
+        ],
+        "accuracy": [
+          112,
+          118
+        ],
+        "95.64%,": [
+          114
+        ],
+        "top-3": [
+          117
+        ],
+        "99.6%": [
+          120
+        ],
+        "an": [
+          122,
+          140
+        ],
+        "area": [
+          123
+        ],
+        "under": [
+          124
+        ],
+        "ROC": [
+          126
+        ],
+        "curve": [
+          127
+        ],
+        "(AUC)": [
+          128
+        ],
+        "0.998": [
+          130
+        ],
+        "across": [
+          131
+        ],
+        "all": [
+          132
+        ],
+        "species.": [
+          133
+        ],
+        "facilitate": [
+          135
+        ],
+        "practical": [
+          136
+        ],
+        "deployment,": [
+          137
+        ],
+        "developed": [
+          139
+        ],
+        "interactive": [
+          141
+        ],
+        "advanced": [
+          142,
+          154
+        ],
+        "dashboard": [
+          143
+        ],
+        "that": [
+          144
+        ],
+        "supports": [
+          145
+        ],
+        "real-time": [
+          146
+        ],
+        "slice": [
+          147,
+          151
+        ],
+        "matching": [
+          152
+        ],
+        "similarity": [
+          155
+        ],
+        "metrics,": [
+          156
+        ],
+        "including": [
+          157
+        ],
+        "SSIM,": [
+          158
+        ],
+        "NCC,": [
+          159
+        ],
+        "Dice": [
+          162
+        ],
+        "coefficient.": [
+          163
+        ],
+        "work": [
+          165
+        ],
+        "establishes": [
+          166
+        ],
+        "new": [
+          167
+        ],
+        "benchmarks": [
+          168
+        ],
+        "AI-assisted": [
+          170
+        ],
+        "micropaleontological": [
+          171
+        ],
+        "identification": [
+          172
+        ],
+        "provides": [
+          174
+        ],
+        "fully": [
+          176
+        ],
+        "reproducible": [
+          177
+        ],
+        "framework": [
+          178
+        ],
+        "research,": [
+          182
+        ],
+        "bridging": [
+          183
+        ],
+        "gap": [
+          185
+        ],
+        "between": [
+          186
+        ],
+        "applied": [
+          190
+        ],
+        "geosciences.": [
+          191
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4416993495",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-10T08:27:13.731797",
+      "created_date": "2025-12-03T00:00:00"
     },
     {
       "id": "https://openalex.org/W3021505772",
@@ -72623,14 +72632,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.5690000057220459,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -76767,14 +76776,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -79013,14 +79022,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.75,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -80859,14 +80868,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.4000000059604645,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -82123,9 +82132,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -83343,14 +83352,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.75,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -84357,7 +84366,7 @@
           "author_position": "first",
           "author": {
             "id": "https://openalex.org/A5044703441",
-            "display_name": "jintao ye",
+            "display_name": "Jintao Ye",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -84462,13 +84471,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4645,
+      "fwci": 0.4643,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.49569061,
+        "value": 0.49483176,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -84780,14 +84789,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.75,
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -85279,7 +85288,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2021-12-06T00:00:00"
     },
     {
@@ -85960,9 +85969,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.4399999976158142,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -92121,7 +92130,7 @@
         "https://openalex.org/W4294749437",
         "https://openalex.org/W4226136381",
         "https://openalex.org/W2947100090",
-        "https://openalex.org/W7098462147",
+        "https://openalex.org/W2098754950",
         "https://openalex.org/W6908175999",
         "https://openalex.org/W2606201757"
       ],
@@ -92868,7 +92877,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2946545009",
       "counts_by_year": [],
-      "updated_date": "2026-10-28T10:33:24.094632",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2019-05-29T00:00:00"
     },
     {
@@ -100932,9 +100941,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.9786999821662903,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -102704,9 +102713,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Scientific Reports, Vol 16, Iss 1 (2026)",
           "raw_type": "article"
         },
@@ -102797,14 +102806,14 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -103350,7 +103359,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7164180042",
       "counts_by_year": [],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2026-06-11T00:00:00"
     },
     {
@@ -105717,9 +105726,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.6618000268936157,
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],

@@ -124,7 +124,7 @@
       {
         "id": "https://openalex.org/T14506",
         "display_name": "Historical and Architectural Studies",
-        "value": 0.0000111,
+        "value": 0.000011,
         "subfield": {
           "id": "https://openalex.org/subfields/1204",
           "display_name": "Archeology (arts and humanities)"
@@ -141,7 +141,7 @@
       {
         "id": "https://openalex.org/T12456",
         "display_name": "Geotourism and Geoheritage Conservation",
-        "value": 0.0000103,
+        "value": 0.00001,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -158,7 +158,7 @@
       {
         "id": "https://openalex.org/T13067",
         "display_name": "Geological Modeling and Analysis",
-        "value": 0.0000102,
+        "value": 0.00001,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -175,7 +175,7 @@
       {
         "id": "https://openalex.org/T13742",
         "display_name": "Metallurgy and Cultural Artifacts",
-        "value": 0.0000095,
+        "value": 0.0000093,
         "subfield": {
           "id": "https://openalex.org/subfields/3302",
           "display_name": "Archeology"
@@ -192,7 +192,7 @@
       {
         "id": "https://openalex.org/T12218",
         "display_name": "Coal and Its By-products",
-        "value": 0.0000093,
+        "value": 0.0000092,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -209,33 +209,38 @@
     ],
     "x_concepts": [
       {
-        "id": "127313418",
+        "id": "https://openalex.org/C127313418",
         "wikidata": "https://www.wikidata.org/wiki/Q1069",
         "display_name": "Geology",
+        "level": 0,
         "score": 0.9032025337219238
       },
       {
-        "id": "6494504",
+        "id": "https://openalex.org/C6494504",
         "wikidata": "https://www.wikidata.org/wiki/Q82480",
         "display_name": "Sedimentary rock",
+        "level": 2,
         "score": 0.7527401447296143
       },
       {
-        "id": "151730666",
+        "id": "https://openalex.org/C151730666",
         "wikidata": "https://www.wikidata.org/wiki/Q7205",
         "display_name": "Paleontology",
+        "level": 1,
         "score": 0.6812999844551086
       },
       {
-        "id": "114793014",
+        "id": "https://openalex.org/C114793014",
         "wikidata": "https://www.wikidata.org/wiki/Q52109",
         "display_name": "Geomorphology",
+        "level": 1,
         "score": 0.4941999912261963
       },
       {
-        "id": "1965285",
+        "id": "https://openalex.org/C1965285",
         "wikidata": "https://www.wikidata.org/wiki/Q8008",
         "display_name": "Earth science",
+        "level": 1,
         "score": 0.4414086937904358
       }
     ],
@@ -466,7 +471,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Al Mahrooqi, Ali",
@@ -646,7 +653,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 3,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
@@ -1011,8 +1018,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.53329998254776,
-          "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -1356,7 +1363,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2026-08-03T00:00:00"
     },
     {
@@ -1447,7 +1454,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": true,
           "contributor_roles": [
             {
@@ -1469,7 +1478,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 1,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [
         "https://openalex.org/A5007597150"
@@ -1477,13 +1486,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.218,
+      "fwci": 1.2187,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72717134,
+        "value": 0.72721953,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1857,13 +1866,13 @@
       "sustainable_development_goals": [
         {
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
         },
         {
           "score": 0.5690000057220459,
-          "id": "https://metadata.un.org/sdg/7",
-          "display_name": "Affordable and clean energy"
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
         }
       ],
       "study_designs": [],
@@ -2416,7 +2425,7 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2024-05-09T00:00:00"
     },
     {
@@ -4082,7 +4091,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "GB"
+          ],
           "is_corresponding": true,
           "contributor_roles": [
             {
@@ -4126,7 +4137,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "GB"
+          ],
           "is_corresponding": false,
           "contributor_roles": [
             {
@@ -4168,7 +4181,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [
             {
@@ -4199,7 +4214,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [
         "https://openalex.org/A5012623177"
@@ -4207,13 +4222,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1925,
+      "fwci": 1.1872,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73939233,
+        "value": 0.73895125,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4557,7 +4572,6 @@
         "https://openalex.org/W1507916402",
         "https://openalex.org/W1531587811",
         "https://openalex.org/W1542046198",
-        "https://openalex.org/W1572495630",
         "https://openalex.org/W1963803326",
         "https://openalex.org/W1975754535",
         "https://openalex.org/W1980096862",
@@ -4581,6 +4595,7 @@
         "https://openalex.org/W2092406316",
         "https://openalex.org/W2094017768",
         "https://openalex.org/W2114016266",
+        "https://openalex.org/W2122882900",
         "https://openalex.org/W2145995786",
         "https://openalex.org/W2146480283",
         "https://openalex.org/W2146586425",
@@ -4625,7 +4640,7 @@
         "https://openalex.org/W2501674867",
         "https://openalex.org/W2325301901",
         "https://openalex.org/W2004621326",
-        "https://openalex.org/W1572495630",
+        "https://openalex.org/W2122882900",
         "https://openalex.org/W2037764316",
         "https://openalex.org/W1982245349",
         "https://openalex.org/W2333757726",
@@ -5107,7 +5122,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2024-05-03T00:00:00"
     },
     {
@@ -5201,7 +5216,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Mohammed H. N. Al-Kindi",
@@ -5218,7 +5235,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 1,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [
         "https://openalex.org/A5007597150"
@@ -5234,13 +5251,13 @@
         "currency": "CHF",
         "value_usd": 1267
       },
-      "fwci": 1.3694,
+      "fwci": 1.3577,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.76855415,
+        "value": 0.76681822,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -5559,9 +5576,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Geosciences, Vol 10, Iss 12, p 490 (2020)",
           "raw_type": "article"
         }
@@ -6474,7 +6491,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2020-12-07T00:00:00"
     },
     {
@@ -6763,13 +6780,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.446,
+      "fwci": 0.4426,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.43116588,
+        "value": 0.4265233,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -7033,9 +7050,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Estudios Geologicos, Vol 79, Iss 2 (2023)",
           "raw_type": "article"
         }
@@ -7288,7 +7305,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-08-26T00:00:00"
     },
     {
@@ -7382,7 +7399,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Mohammed H. N. Al-Kindi",
@@ -7399,7 +7418,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 1,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [
         "https://openalex.org/A5007597150"
@@ -7415,13 +7434,13 @@
         "currency": "CHF",
         "value_usd": 1267
       },
-      "fwci": 0.1522,
+      "fwci": 0.1509,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.39325637,
+        "value": 0.38600724,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -7799,9 +7818,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Geosciences, Vol 10, Iss 3, p 95 (2020)",
           "raw_type": "article"
         }
@@ -8660,7 +8679,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2020-03-13T00:00:00"
     },
     {
@@ -8756,7 +8775,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "R Hird",
@@ -8784,7 +8805,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "MH Al Kindi",
@@ -8801,7 +8824,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 1,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [
         "https://openalex.org/A5063720304"
@@ -8813,13 +8836,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 0.8366,
+      "fwci": 0.8316,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72872928,
+        "value": 0.72852234,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9201,7 +9224,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2023-04-20T00:00:00"
     },
     {
@@ -9347,7 +9370,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mohammed Al Kindi",
@@ -9364,7 +9389,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5054416815"
@@ -9379,13 +9404,13 @@
         "value_usd": 2990
       },
       "apc_paid": null,
-      "fwci": 0.4169,
+      "fwci": 0.4158,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66162177,
+        "value": 0.66391753,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9627,8 +9652,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.6000000238418579,
-          "id": "https://metadata.un.org/sdg/12",
-          "display_name": "Responsible consumption and production"
+          "display_name": "Responsible consumption and production",
+          "id": "https://metadata.un.org/sdg/12"
         }
       ],
       "study_designs": [],
@@ -9688,7 +9713,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2023-07-07T00:00:00"
     },
     {
@@ -9779,7 +9804,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Robert Hird",
@@ -9852,7 +9879,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mohammed H. Al Kindi",
@@ -9869,7 +9898,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5063720304"
@@ -10254,7 +10283,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4293212965",
       "counts_by_year": [],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2022-08-27T00:00:00"
     },
     {
@@ -10847,7 +10876,7 @@
       "referenced_works": [],
       "related_works": [
         "https://openalex.org/W2789576189",
-        "https://openalex.org/W6962679672",
+        "https://openalex.org/W2795177979",
         "https://openalex.org/W3005932770",
         "https://openalex.org/W2158865798",
         "https://openalex.org/W2900795343",
@@ -11225,7 +11254,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7155508834",
       "counts_by_year": [],
-      "updated_date": "2026-10-28T10:33:24.094632",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2026-04-25T00:00:00"
     },
     {
@@ -11301,6 +11330,7 @@
       "is_traditional": true,
       "indexed_in": [
         "crossref",
+        "datacite",
         "doaj"
       ],
       "open_access": {
@@ -11463,7 +11493,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [
             {
@@ -11782,7 +11814,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
+      "countries_distinct_count": 3,
       "institutions_distinct_count": 5,
       "corresponding_author_ids": [
         "https://openalex.org/A5091426946"
@@ -12026,7 +12058,7 @@
         }
       ],
       "mesh": [],
-      "locations_count": 3,
+      "locations_count": 6,
       "locations": [
         {
           "id": "doi:10.1080/17445647.2026.2649056",
@@ -12133,11 +12165,107 @@
           },
           "license": null,
           "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of Maps, Vol 22, Iss 1 (2026)",
+          "raw_type": "article"
+        },
+        {
+          "id": "pmh:oai:figshare.com:article/34543440",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://figshare.com/articles/journal_contribution/Geomorphology_of_the_Jebel_Akhdar_dome_Northern_Sultanate_of_Oman_tectonics_surface_processes_and_landscape_evolution/34543440",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306402485",
+            "display_name": "Newcastle University research repository",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I84884186",
+            "host_organization_name": "Newcastle University",
+            "host_organization_lineage": [
+              "https://openalex.org/I84884186"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
           "version": "submittedVersion",
           "is_accepted": false,
           "is_published": false,
-          "raw_source_name": "Journal of Maps, Vol 22, Iss 1 (2026)",
-          "raw_type": "article"
+          "raw_source_name": null,
+          "raw_type": "Text"
+        },
+        {
+          "id": "doi:10.25405/ncl.34543440",
+          "doi": "https://doi.org/10.25405/ncl.34543440",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.25405/ncl.34543440",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306402485",
+            "display_name": "Newcastle University research repository",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I84884186",
+            "host_organization_name": "Newcastle University",
+            "host_organization_lineage": [
+              "https://openalex.org/I84884186"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "JournalArticle"
+        },
+        {
+          "id": "doi:10.25405/ncl.34543440.v1",
+          "doi": "https://doi.org/10.25405/ncl.34543440.v1",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.25405/ncl.34543440.v1",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306402485",
+            "display_name": "Newcastle University research repository",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I84884186",
+            "host_organization_name": "Newcastle University",
+            "host_organization_lineage": [
+              "https://openalex.org/I84884186"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "JournalArticle"
         }
       ],
       "best_oa_location": {
@@ -12292,7 +12420,7 @@
       "related_works": [
         "https://openalex.org/W3005932770",
         "https://openalex.org/W2789576189",
-        "https://openalex.org/W6962679672",
+        "https://openalex.org/W2795177979",
         "https://openalex.org/W2158865798",
         "https://openalex.org/W2992040756",
         "https://openalex.org/W2900795343",
@@ -12669,7 +12797,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7155534781",
       "counts_by_year": [],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2026-04-25T00:00:00"
     },
     {
@@ -12761,7 +12889,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "OM"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mohammed H. Al Kindi",
@@ -12815,7 +12945,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "CH"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Lorraine B. Eglinton",
@@ -12884,7 +13016,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [
         "https://openalex.org/A5012623177"
@@ -13762,7 +13894,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7162646169",
       "counts_by_year": [],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2026-05-29T00:00:00"
     }
   ]

@@ -24,7 +24,7 @@
     ],
     "full_name": "Hamad A. Al Saad Al-Kuwari",
     "works_count": 54,
-    "cited_by_count": 785,
+    "cited_by_count": 786,
     "summary_stats": {
       "2yr_mean_citedness": 4.7,
       "h_index": 14,
@@ -183,7 +183,7 @@
       {
         "id": "https://openalex.org/T12247",
         "display_name": "Microbial Applications in Construction Materials",
-        "value": 0.0001669,
+        "value": 0.0001661,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -200,7 +200,7 @@
       {
         "id": "https://openalex.org/T12316",
         "display_name": "Oil Spill Detection and Mitigation",
-        "value": 0.0000836,
+        "value": 0.0000835,
         "subfield": {
           "id": "https://openalex.org/subfields/2310",
           "display_name": "Pollution"
@@ -234,7 +234,7 @@
       {
         "id": "https://openalex.org/T10779",
         "display_name": "Coastal wetland ecosystem dynamics",
-        "value": 0.0000372,
+        "value": 0.0000371,
         "subfield": {
           "id": "https://openalex.org/subfields/2303",
           "display_name": "Ecology"
@@ -268,33 +268,38 @@
     ],
     "x_concepts": [
       {
-        "id": "127313418",
+        "id": "https://openalex.org/C127313418",
         "wikidata": "https://www.wikidata.org/wiki/Q1069",
         "display_name": "Geology",
+        "level": 0,
         "score": 0.9158999919891357
       },
       {
-        "id": "151730666",
+        "id": "https://openalex.org/C151730666",
         "wikidata": "https://www.wikidata.org/wiki/Q7205",
         "display_name": "Paleontology",
+        "level": 1,
         "score": 0.7957000136375427
       },
       {
-        "id": "185592680",
+        "id": "https://openalex.org/C185592680",
         "wikidata": "https://www.wikidata.org/wiki/Q2329",
         "display_name": "Chemistry",
+        "level": 0,
         "score": 0.7538672685623169
       },
       {
-        "id": "6494504",
+        "id": "https://openalex.org/C6494504",
         "wikidata": "https://www.wikidata.org/wiki/Q82480",
         "display_name": "Sedimentary rock",
+        "level": 2,
         "score": 0.6141999959945679
       },
       {
-        "id": "17409809",
+        "id": "https://openalex.org/C17409809",
         "wikidata": "https://www.wikidata.org/wiki/Q161764",
         "display_name": "Geochemistry",
+        "level": 1,
         "score": 0.6104708909988403
       }
     ],
@@ -363,7 +368,7 @@
         "year": 2025,
         "works_count": 16,
         "oa_works_count": 5,
-        "cited_by_count": 163
+        "cited_by_count": 164
       },
       {
         "year": 2026,
@@ -390,7 +395,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5079669280",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5079669280",
-    "updated_date": "2026-12-09T09:54:34",
+    "updated_date": "2026-12-10T09:15:10",
     "created_date": "2016-10-28T00:00:00"
   },
   "works": [
@@ -1360,9 +1365,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -2810,9 +2815,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -3179,7 +3184,7 @@
           "author_position": "middle",
           "author": {
             "id": "https://openalex.org/A5010036065",
-            "display_name": "Mark  Edward Chatting",
+            "display_name": "Mark Edward Chatting",
             "type": null,
             "orcid": "https://orcid.org/0000-0002-7916-7107",
             "observed_orcids": [
@@ -3342,13 +3347,13 @@
         "currency": "USD",
         "value_usd": 3790
       },
-      "fwci": 6.5087,
+      "fwci": 6.6325,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 47,
+      "cited_by_count": 48,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9846001,
+        "value": 0.98518079,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -3788,19 +3793,19 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         },
         {
-          "display_name": "Clean water and sanitation",
           "score": 0.965499997138977,
-          "id": "https://metadata.un.org/sdg/6"
+          "id": "https://metadata.un.org/sdg/6",
+          "display_name": "Clean water and sanitation"
         },
         {
-          "display_name": "Climate action",
           "score": 0.4399999976158142,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -4592,7 +4597,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 22
+          "cited_by_count": 23
         },
         {
           "year": 2025,
@@ -4603,7 +4608,7 @@
           "cited_by_count": 9
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-09-07T00:00:00"
     },
     {
@@ -6932,13 +6937,13 @@
         "value_usd": 3140
       },
       "apc_paid": null,
-      "fwci": 3.1124,
+      "fwci": 3.1095,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 72,
+      "cited_by_count": 73,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91343907,
+        "value": 0.91329624,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7594,7 +7599,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 16
+          "cited_by_count": 17
         },
         {
           "year": 2024,
@@ -7621,7 +7626,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2019-01-25T00:00:00"
     },
     {
@@ -8471,14 +8476,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         },
         {
-          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -9231,13 +9236,13 @@
         "currency": "USD",
         "value_usd": 3390
       },
-      "fwci": 4.6147,
+      "fwci": 4.5539,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95753771,
+        "value": 0.95659278,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -9707,14 +9712,14 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
-          "display_name": "Life below water",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -10752,13 +10757,13 @@
         "value_usd": 2710
       },
       "apc_paid": null,
-      "fwci": 2.2739,
+      "fwci": 2.2631,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 53,
+      "cited_by_count": 52,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86797484,
+        "value": 0.86767784,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11053,7 +11058,6 @@
         "https://openalex.org/W2187636587",
         "https://openalex.org/W2284175292",
         "https://openalex.org/W2527055394",
-        "https://openalex.org/W2564638404",
         "https://openalex.org/W2598064619",
         "https://openalex.org/W2782283477",
         "https://openalex.org/W2791317018",
@@ -11064,10 +11068,11 @@
         "https://openalex.org/W2904642877",
         "https://openalex.org/W2904807203",
         "https://openalex.org/W2916945624",
-        "https://openalex.org/W2941092999",
         "https://openalex.org/W3012690165",
         "https://openalex.org/W3089140590",
         "https://openalex.org/W3198350258",
+        "https://openalex.org/W4243600161",
+        "https://openalex.org/W4247755631",
         "https://openalex.org/W4291208453",
         "https://openalex.org/W6958677869"
       ],
@@ -11092,7 +11097,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 14
+          "cited_by_count": 13
         },
         {
           "year": 2024,
@@ -11111,7 +11116,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2020-12-07T00:00:00"
     },
     {
@@ -12009,9 +12014,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -12644,7 +12649,7 @@
         "doi": "https://doi.org/10.1016/j.stress.2025.100999",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1016/j.stress.2025.100999",
-        "pdf_url": null,
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2667064X25002672/pdf",
         "source": {
           "id": "https://openalex.org/S4210194692",
           "display_name": "Plant Stress",
@@ -12697,7 +12702,7 @@
       "open_access": {
         "is_oa": true,
         "oa_status": "gold",
-        "oa_url": "https://doi.org/10.1016/j.stress.2025.100999",
+        "oa_url": "https://www.sciencedirect.com/science/article/pii/S2667064X25002672/pdf",
         "any_repository_has_fulltext": false
       },
       "authorships": [
@@ -12727,7 +12732,40 @@
             "QA"
           ],
           "is_corresponding": false,
-          "contributor_roles": [],
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/data-curation",
+              "display_name": "Data curation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/formal-analysis",
+              "display_name": "Formal analysis"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/investigation",
+              "display_name": "Investigation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/methodology",
+              "display_name": "Methodology"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/visualization",
+              "display_name": "Visualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-original-draft",
+              "display_name": "Writing – original draft"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing – review & editing"
+            }
+          ],
           "raw_author_name": "Rana Al-Absi",
           "raw_affiliation_strings": [
             "UNESCO Chair in Marine Sciences, Environmental Science Center, Qatar University, P.O. Box 2713, Doha, Qatar"
@@ -12771,7 +12809,36 @@
             "QA"
           ],
           "is_corresponding": true,
-          "contributor_roles": [],
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/formal-analysis",
+              "display_name": "Formal analysis"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/project-administration",
+              "display_name": "Project administration"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/resources",
+              "display_name": "Resources"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/supervision",
+              "display_name": "Supervision"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/validation",
+              "display_name": "Validation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing – review & editing"
+            }
+          ],
           "raw_author_name": "P. Vethamony",
           "raw_affiliation_strings": [
             "UNESCO Chair in Marine Sciences, Environmental Science Center, Qatar University, P.O. Box 2713, Doha, Qatar"
@@ -12814,7 +12881,20 @@
             "QA"
           ],
           "is_corresponding": false,
-          "contributor_roles": [],
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/formal-analysis",
+              "display_name": "Formal analysis"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/validation",
+              "display_name": "Validation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing – review & editing"
+            }
+          ],
           "raw_author_name": "V.M. Aboobacker",
           "raw_affiliation_strings": [
             "UNESCO Chair in Marine Sciences, Environmental Science Center, Qatar University, P.O. Box 2713, Doha, Qatar"
@@ -12857,7 +12937,24 @@
             "QA"
           ],
           "is_corresponding": false,
-          "contributor_roles": [],
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/formal-analysis",
+              "display_name": "Formal analysis"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/software",
+              "display_name": "Software"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/validation",
+              "display_name": "Validation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing – review & editing"
+            }
+          ],
           "raw_author_name": "S. Rajendran",
           "raw_affiliation_strings": [
             "UNESCO Chair in Marine Sciences, Environmental Science Center, Qatar University, P.O. Box 2713, Doha, Qatar"
@@ -12900,7 +12997,16 @@
             "QA"
           ],
           "is_corresponding": false,
-          "contributor_roles": [],
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/funding-acquisition",
+              "display_name": "Funding acquisition"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/supervision",
+              "display_name": "Supervision"
+            }
+          ],
           "raw_author_name": "Hamad Al-Saad Al-Kuwari",
           "raw_affiliation_strings": [
             "UNESCO Chair in Marine Sciences, Environmental Science Center, Qatar University, P.O. Box 2713, Doha, Qatar"
@@ -12943,7 +13049,28 @@
             "QA"
           ],
           "is_corresponding": true,
-          "contributor_roles": [],
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/project-administration",
+              "display_name": "Project administration"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/resources",
+              "display_name": "Resources"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/supervision",
+              "display_name": "Supervision"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/validation",
+              "display_name": "Validation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing – review & editing"
+            }
+          ],
           "raw_author_name": "Jassim A. Al-Khayat",
           "raw_affiliation_strings": [
             "UNESCO Chair in Marine Sciences, Environmental Science Center, Qatar University, P.O. Box 2713, Doha, Qatar"
@@ -12979,13 +13106,13 @@
         "currency": "USD",
         "value_usd": 2310
       },
-      "fwci": 0.5756,
+      "fwci": 0.5643,
       "is_authors_truncated": false,
-      "has_fulltext": false,
+      "has_fulltext": true,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.50132626,
+        "value": 0.49800797,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13263,7 +13390,7 @@
           "doi": "https://doi.org/10.1016/j.stress.2025.100999",
           "is_oa": true,
           "landing_page_url": "https://doi.org/10.1016/j.stress.2025.100999",
-          "pdf_url": null,
+          "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2667064X25002672/pdf",
           "source": {
             "id": "https://openalex.org/S4210194692",
             "display_name": "Plant Stress",
@@ -13325,9 +13452,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Plant Stress, Vol 18, Iss , Pp 100999- (2025)",
           "raw_type": "article"
         },
@@ -13369,7 +13496,7 @@
         "doi": "https://doi.org/10.1016/j.stress.2025.100999",
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.1016/j.stress.2025.100999",
-        "pdf_url": null,
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2667064X25002672/pdf",
         "source": {
           "id": "https://openalex.org/S4210194692",
           "display_name": "Plant Stress",
@@ -13409,14 +13536,14 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
-          "display_name": "Life on land",
           "score": 0.9599999785423279,
-          "id": "https://metadata.un.org/sdg/15"
+          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],
@@ -13444,10 +13571,13 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "grobid_xml": true,
+        "pdf": true
       },
-      "content_urls": null,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4413289789.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W4413289789.grobid-xml"
+      },
       "referenced_works_count": 71,
       "referenced_works": [
         "https://openalex.org/W1586593985",
@@ -14140,7 +14270,7 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2025-08-19T00:00:00"
     },
     {
@@ -14670,13 +14800,13 @@
         "currency": "USD",
         "value_usd": 2390
       },
-      "fwci": 2.404,
+      "fwci": 2.3774,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8805102,
+        "value": 0.87884073,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15091,9 +15221,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Scientific Reports, Vol 13, Iss 1, Pp 1-12 (2023)",
           "raw_type": "article"
         },
@@ -15216,14 +15346,14 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         },
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -15788,7 +15918,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-08-05T00:00:00"
     },
     {
@@ -16307,13 +16437,13 @@
         "currency": "USD",
         "value_usd": 2700
       },
-      "fwci": 1.1505,
+      "fwci": 1.1391,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70810485,
+        "value": 0.7055431,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16672,9 +16802,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Biochemistry and Biophysics Reports, Vol 43, Iss , Pp 102064- (2025)",
           "raw_type": "article"
         },
@@ -17405,7 +17535,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2025-05-28T00:00:00"
     },
     {
@@ -17781,13 +17911,13 @@
         "value_usd": 3350
       },
       "apc_paid": null,
-      "fwci": 0.3374,
+      "fwci": 0.3344,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.27488987,
+        "value": 0.27248677,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18265,13 +18395,12 @@
       "related_works": [
         "https://openalex.org/W2962565106",
         "https://openalex.org/W2923990636",
-        "https://openalex.org/W4242496720",
+        "https://openalex.org/W2596170131",
         "https://openalex.org/W4410309232",
         "https://openalex.org/W2119456628",
         "https://openalex.org/W2171670210",
         "https://openalex.org/W3082867207",
-        "https://openalex.org/W1997198935",
-        "https://openalex.org/W2596170131"
+        "https://openalex.org/W1997198935"
       ],
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7117237644",
@@ -18281,7 +18410,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2025-12-25T00:00:00"
     },
     {
@@ -18698,13 +18827,13 @@
         "currency": "USD",
         "value_usd": 1790
       },
-      "fwci": 1.0148,
+      "fwci": 1.0056,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 29,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69603102,
+        "value": 0.69284363,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19168,9 +19297,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Scientific Reports, Vol 9, Iss 1, Pp 1-12 (2019)",
           "raw_type": "article"
         },
@@ -19994,7 +20123,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2019-12-26T00:00:00"
     },
     {
@@ -20995,14 +21124,14 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         },
         {
-          "display_name": "Climate action",
           "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -27254,13 +27383,13 @@
         "value_usd": 0
       },
       "apc_paid": null,
-      "fwci": 1.5479,
+      "fwci": 1.5409,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78217147,
+        "value": 0.78325947,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -27553,9 +27682,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Journal of Natural Gas Geoscience, Vol 10, Iss 2, Pp 111-124 (2025)",
           "raw_type": "article"
         }
@@ -28201,7 +28330,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2025-03-21T00:00:00"
     },
     {
@@ -30759,715 +30888,6 @@
       "created_date": "2023-08-10T00:00:00"
     },
     {
-      "id": "https://openalex.org/W4414527071",
-      "doi": "https://doi.org/10.1007/978-3-031-94394-2_2",
-      "title": "Surface Geology",
-      "display_name": "Surface Geology",
-      "alternate_titles": [],
-      "publication_year": 2025,
-      "publication_date": "2025-10-01",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4414527071",
-        "doi": "https://doi.org/10.1007/978-3-031-94394-2_2"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1007/978-3-031-94394-2_2",
-        "doi": "https://doi.org/10.1007/978-3-031-94394-2_2",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1007/978-3-031-94394-2_2",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4210176705",
-          "display_name": "Regional geology reviews",
-          "issn_l": "2364-6446",
-          "issn": [
-            "2364-6446",
-            "2364-6438"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "norway-1"
-          ],
-          "host_organization": "https://openalex.org/P4310319972",
-          "host_organization_name": "Springer International Publishing",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319972",
-            "https://openalex.org/P4310319965"
-          ],
-          "host_organization_lineage_names": [
-            "Springer International Publishing",
-            "Springer Nature"
-          ],
-          "type": "book series"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Regional Geology Reviews",
-        "raw_type": "book-chapter"
-      },
-      "parent_works": [
-        {
-          "id": "https://openalex.org/W4414525693",
-          "display_name": "Geological Evolution of Qatar and the Arabian Peninsula",
-          "link_type": "subwork"
-        }
-      ],
-      "lineage": [
-        "https://openalex.org/W4414527071",
-        "https://openalex.org/W4414525693"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "book-chapter",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5070411489",
-            "display_name": "Fadhil Sadooni",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-5027-0648",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-5027-0648"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Fadhil N. Sadooni",
-          "raw_affiliation_strings": [
-            "Environmental Science Center, Qatar University, Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Environmental Science Center, Qatar University, Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5079669280",
-            "display_name": "Hamad Al-Saad Al-Kuwari",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6787-3533",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6787-3533"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I60342839",
-              "display_name": "Qatar University",
-              "ror": "https://ror.org/00yhnba62",
-              "country_code": "QA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ],
-          "countries": [
-            "QA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Hamad Al-Saad Al-Kuwari",
-          "raw_affiliation_strings": [
-            "Environmental Science Center, Qatar University, Doha, Qatar"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Environmental Science Center, Qatar University, Doha, Qatar",
-              "institution_ids": [
-                "https://openalex.org/I60342839"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5070411489"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I60342839"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 4.6721,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 2,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.92218351,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 78,
-        "max": 84
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": "25",
-        "last_page": "55"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T12383",
-        "display_name": "Aeolian processes and effects",
-        "score": 0.7768999934196472,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T12383",
-          "display_name": "Aeolian processes and effects",
-          "score": 0.7768999934196472,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T12577",
-          "display_name": "Geography and Environmental Studies",
-          "score": 0.07859999686479568,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2312",
-            "display_name": "Water Science and Technology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.0471000000834465,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/limestone-plateau",
-          "display_name": "limestone plateau",
-          "score": 0.6930000185966492
-        },
-        {
-          "id": "https://openalex.org/keywords/dammam-formation",
-          "display_name": "Dammam Formation",
-          "score": 0.8730000257492065
-        },
-        {
-          "id": "https://openalex.org/keywords/karst",
-          "display_name": "karst",
-          "score": 0.6700000166893005
-        },
-        {
-          "id": "https://openalex.org/keywords/sabkha",
-          "display_name": "sabkha",
-          "score": 0.718999981880188
-        },
-        {
-          "id": "https://openalex.org/keywords/salt-pans",
-          "display_name": "salt pans",
-          "score": 0.5370000004768372
-        },
-        {
-          "id": "https://openalex.org/keywords/sand-dunes",
-          "display_name": "sand dunes",
-          "score": 0.7120000123977661
-        },
-        {
-          "id": "https://openalex.org/keywords/barchan-dunes",
-          "display_name": "barchan dunes",
-          "score": 0.906000018119812
-        },
-        {
-          "id": "https://openalex.org/keywords/windblown-sand",
-          "display_name": "wind-blown sand",
-          "score": 0.7289999723434448
-        },
-        {
-          "id": "https://openalex.org/keywords/evaporites",
-          "display_name": "evaporites",
-          "score": 0.628000020980835
-        },
-        {
-          "id": "https://openalex.org/keywords/groundwater-evaporation",
-          "display_name": "groundwater evaporation",
-          "score": 0.5220000147819519
-        },
-        {
-          "id": "https://openalex.org/keywords/tertiary-carbonates",
-          "display_name": "Tertiary carbonates",
-          "score": 0.7279999852180481
-        },
-        {
-          "id": "https://openalex.org/keywords/coastal-zone",
-          "display_name": "coastal areas",
-          "score": 0.32899999618530273
-        },
-        {
-          "id": "https://openalex.org/keywords/topography",
-          "display_name": "topography",
-          "score": 0.4819999933242798
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.9158999919891357
-        },
-        {
-          "id": "https://openalex.org/C34221334",
-          "wikidata": "https://www.wikidata.org/wiki/Q491689",
-          "display_name": "Evaporite",
-          "level": 3,
-          "score": 0.7936000227928162
-        },
-        {
-          "id": "https://openalex.org/C169212394",
-          "wikidata": "https://www.wikidata.org/wiki/Q531953",
-          "display_name": "Outcrop",
-          "level": 2,
-          "score": 0.7756999731063843
-        },
-        {
-          "id": "https://openalex.org/C2780030769",
-          "wikidata": "https://www.wikidata.org/wiki/Q4968575",
-          "display_name": "Plateau (mathematics)",
-          "level": 2,
-          "score": 0.6883999705314636
-        },
-        {
-          "id": "https://openalex.org/C180093795",
-          "wikidata": "https://www.wikidata.org/wiki/Q215839",
-          "display_name": "Aeolian processes",
-          "level": 2,
-          "score": 0.6553000211715698
-        },
-        {
-          "id": "https://openalex.org/C182348080",
-          "wikidata": "https://www.wikidata.org/wiki/Q16817",
-          "display_name": "Karst",
-          "level": 2,
-          "score": 0.6015999913215637
-        },
-        {
-          "id": "https://openalex.org/C114793014",
-          "wikidata": "https://www.wikidata.org/wiki/Q52109",
-          "display_name": "Geomorphology",
-          "level": 1,
-          "score": 0.5245000123977661
-        },
-        {
-          "id": "https://openalex.org/C138170599",
-          "wikidata": "https://www.wikidata.org/wiki/Q612133",
-          "display_name": "Clastic rock",
-          "level": 3,
-          "score": 0.5164999961853027
-        },
-        {
-          "id": "https://openalex.org/C74501621",
-          "wikidata": "https://www.wikidata.org/wiki/Q125465",
-          "display_name": "Sea level",
-          "level": 2,
-          "score": 0.5148000121116638
-        },
-        {
-          "id": "https://openalex.org/C19320362",
-          "wikidata": "https://www.wikidata.org/wiki/Q777913",
-          "display_name": "Carbonate rock",
-          "level": 3,
-          "score": 0.49869999289512634
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.49630001187324524
-        },
-        {
-          "id": "https://openalex.org/C2780659211",
-          "wikidata": "https://www.wikidata.org/wiki/Q181699",
-          "display_name": "Carbonate",
-          "level": 2,
-          "score": 0.4740999937057495
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.4715999960899353
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.4205000102519989
-        },
-        {
-          "id": "https://openalex.org/C160464908",
-          "wikidata": "https://www.wikidata.org/wiki/Q26185",
-          "display_name": "Quaternary",
-          "level": 2,
-          "score": 0.3959999978542328
-        },
-        {
-          "id": "https://openalex.org/C49223487",
-          "wikidata": "https://www.wikidata.org/wiki/Q188734",
-          "display_name": "Sinkhole",
-          "level": 3,
-          "score": 0.385699987411499
-        },
-        {
-          "id": "https://openalex.org/C76177295",
-          "wikidata": "https://www.wikidata.org/wiki/Q161598",
-          "display_name": "Groundwater",
-          "level": 2,
-          "score": 0.35010001063346863
-        },
-        {
-          "id": "https://openalex.org/C2779870107",
-          "wikidata": "https://www.wikidata.org/wiki/Q43010",
-          "display_name": "Quartz",
-          "level": 2,
-          "score": 0.33399999141693115
-        },
-        {
-          "id": "https://openalex.org/C166528214",
-          "wikidata": "https://www.wikidata.org/wiki/Q586117",
-          "display_name": "Ripple marks",
-          "level": 4,
-          "score": 0.3248000144958496
-        },
-        {
-          "id": "https://openalex.org/C84983702",
-          "wikidata": "https://www.wikidata.org/wiki/Q2361456",
-          "display_name": "Subaerial",
-          "level": 2,
-          "score": 0.3151000142097473
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.31040000915527344
-        },
-        {
-          "id": "https://openalex.org/C2780181037",
-          "wikidata": "https://www.wikidata.org/wiki/Q371542",
-          "display_name": "Dolomite",
-          "level": 2,
-          "score": 0.3043999969959259
-        },
-        {
-          "id": "https://openalex.org/C40724407",
-          "wikidata": "https://www.wikidata.org/wiki/Q179177",
-          "display_name": "Weathering",
-          "level": 2,
-          "score": 0.30000001192092896
-        },
-        {
-          "id": "https://openalex.org/C137527640",
-          "wikidata": "https://www.wikidata.org/wiki/Q570309",
-          "display_name": "Bedrock",
-          "level": 2,
-          "score": 0.29490000009536743
-        },
-        {
-          "id": "https://openalex.org/C39769621",
-          "wikidata": "https://www.wikidata.org/wiki/Q3342272",
-          "display_name": "Water table",
-          "level": 3,
-          "score": 0.2892000079154968
-        },
-        {
-          "id": "https://openalex.org/C12294951",
-          "wikidata": "https://www.wikidata.org/wiki/Q44626",
-          "display_name": "Cretaceous",
-          "level": 2,
-          "score": 0.2865000069141388
-        },
-        {
-          "id": "https://openalex.org/C171701179",
-          "wikidata": "https://www.wikidata.org/wiki/Q166409",
-          "display_name": "Gneiss",
-          "level": 3,
-          "score": 0.2831999957561493
-        },
-        {
-          "id": "https://openalex.org/C77271252",
-          "wikidata": "https://www.wikidata.org/wiki/Q301920",
-          "display_name": "Marine transgression",
-          "level": 3,
-          "score": 0.27889999747276306
-        },
-        {
-          "id": "https://openalex.org/C2781119444",
-          "wikidata": "https://www.wikidata.org/wiki/Q176739",
-          "display_name": "Stromatolite",
-          "level": 3,
-          "score": 0.2775000035762787
-        },
-        {
-          "id": "https://openalex.org/C185734153",
-          "wikidata": "https://www.wikidata.org/wiki/Q31566",
-          "display_name": "Coastal plain",
-          "level": 2,
-          "score": 0.275299996137619
-        },
-        {
-          "id": "https://openalex.org/C134872888",
-          "wikidata": "https://www.wikidata.org/wiki/Q1982302",
-          "display_name": "Sedimentary structures",
-          "level": 4,
-          "score": 0.271699994802475
-        },
-        {
-          "id": "https://openalex.org/C171878925",
-          "wikidata": "https://www.wikidata.org/wiki/Q35509",
-          "display_name": "Cave",
-          "level": 2,
-          "score": 0.27149999141693115
-        },
-        {
-          "id": "https://openalex.org/C111368507",
-          "wikidata": "https://www.wikidata.org/wiki/Q43518",
-          "display_name": "Oceanography",
-          "level": 1,
-          "score": 0.2556000053882599
-        },
-        {
-          "id": "https://openalex.org/C8625798",
-          "wikidata": "https://www.wikidata.org/wiki/Q752112",
-          "display_name": "Surface water",
-          "level": 2,
-          "score": 0.25540000200271606
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1007/978-3-031-94394-2_2",
-          "doi": "https://doi.org/10.1007/978-3-031-94394-2_2",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1007/978-3-031-94394-2_2",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4210176705",
-            "display_name": "Regional geology reviews",
-            "issn_l": "2364-6446",
-            "issn": [
-              "2364-6446",
-              "2364-6438"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "norway-1"
-            ],
-            "host_organization": "https://openalex.org/P4310319972",
-            "host_organization_name": "Springer International Publishing",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310319972",
-              "https://openalex.org/P4310319965"
-            ],
-            "host_organization_lineage_names": [
-              "Springer International Publishing",
-              "Springer Nature"
-            ],
-            "type": "book series"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Regional Geology Reviews",
-          "raw_type": "book-chapter"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 48,
-      "referenced_works": [
-        "https://openalex.org/W14419934",
-        "https://openalex.org/W20747227",
-        "https://openalex.org/W121006280",
-        "https://openalex.org/W128690774",
-        "https://openalex.org/W135504623",
-        "https://openalex.org/W151475856",
-        "https://openalex.org/W1040261480",
-        "https://openalex.org/W1508800270",
-        "https://openalex.org/W1970779370",
-        "https://openalex.org/W1986227254",
-        "https://openalex.org/W1988795755",
-        "https://openalex.org/W2003442867",
-        "https://openalex.org/W2006418021",
-        "https://openalex.org/W2008254655",
-        "https://openalex.org/W2010023148",
-        "https://openalex.org/W2012502690",
-        "https://openalex.org/W2027439067",
-        "https://openalex.org/W2030914564",
-        "https://openalex.org/W2041838744",
-        "https://openalex.org/W2055899902",
-        "https://openalex.org/W2060571299",
-        "https://openalex.org/W2086567354",
-        "https://openalex.org/W2093851844",
-        "https://openalex.org/W2149076435",
-        "https://openalex.org/W2164013862",
-        "https://openalex.org/W2238036082",
-        "https://openalex.org/W2246559164",
-        "https://openalex.org/W2288260082",
-        "https://openalex.org/W2315544345",
-        "https://openalex.org/W2327801836",
-        "https://openalex.org/W2330222807",
-        "https://openalex.org/W2403315651",
-        "https://openalex.org/W2474132938",
-        "https://openalex.org/W2592957382",
-        "https://openalex.org/W2731230376",
-        "https://openalex.org/W2733942769",
-        "https://openalex.org/W2735690591",
-        "https://openalex.org/W2783370631",
-        "https://openalex.org/W2890385236",
-        "https://openalex.org/W2965850520",
-        "https://openalex.org/W3132367032",
-        "https://openalex.org/W3150907985",
-        "https://openalex.org/W3193713661",
-        "https://openalex.org/W4234693414",
-        "https://openalex.org/W4243425879",
-        "https://openalex.org/W4248949528",
-        "https://openalex.org/W4250013968",
-        "https://openalex.org/W7011308305"
-      ],
-      "related_works": [
-        "https://openalex.org/W2164013862",
-        "https://openalex.org/W7011308305",
-        "https://openalex.org/W2273837354",
-        "https://openalex.org/W2087179158",
-        "https://openalex.org/W128690774",
-        "https://openalex.org/W2735690591",
-        "https://openalex.org/W4255318880",
-        "https://openalex.org/W1989898205",
-        "https://openalex.org/W7220161145"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414527071",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 2
-        }
-      ],
-      "updated_date": "2026-12-07T08:38:52.554165",
-      "created_date": "2025-09-26T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W4291014806",
       "doi": "https://doi.org/10.1016/j.petrol.2022.110908",
       "title": "Capillary pressure correction of cuttings",
@@ -32640,13 +32060,13 @@
         "value_usd": 3450
       },
       "apc_paid": null,
-      "fwci": 1.1854,
+      "fwci": 1.1997,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73780057,
+        "value": 0.7413943,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -33050,6 +32470,715 @@
       ],
       "updated_date": "2026-11-22T12:46:00.618207",
       "created_date": "2024-03-26T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4414527071",
+      "doi": "https://doi.org/10.1007/978-3-031-94394-2_2",
+      "title": "Surface Geology",
+      "display_name": "Surface Geology",
+      "alternate_titles": [],
+      "publication_year": 2025,
+      "publication_date": "2025-10-01",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4414527071",
+        "doi": "https://doi.org/10.1007/978-3-031-94394-2_2"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1007/978-3-031-94394-2_2",
+        "doi": "https://doi.org/10.1007/978-3-031-94394-2_2",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/978-3-031-94394-2_2",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210176705",
+          "display_name": "Regional geology reviews",
+          "issn_l": "2364-6446",
+          "issn": [
+            "2364-6446",
+            "2364-6438"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319972",
+          "host_organization_name": "Springer International Publishing",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319972",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer International Publishing",
+            "Springer Nature"
+          ],
+          "type": "book series"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Regional Geology Reviews",
+        "raw_type": "book-chapter"
+      },
+      "parent_works": [
+        {
+          "id": "https://openalex.org/W4414525693",
+          "display_name": "Geological Evolution of Qatar and the Arabian Peninsula",
+          "link_type": "subwork"
+        }
+      ],
+      "lineage": [
+        "https://openalex.org/W4414527071",
+        "https://openalex.org/W4414525693"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "book-chapter",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5070411489",
+            "display_name": "Fadhil Sadooni",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5027-0648",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5027-0648"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Fadhil N. Sadooni",
+          "raw_affiliation_strings": [
+            "Environmental Science Center, Qatar University, Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Environmental Science Center, Qatar University, Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5079669280",
+            "display_name": "Hamad Al-Saad Al-Kuwari",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6787-3533",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6787-3533"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hamad Al-Saad Al-Kuwari",
+          "raw_affiliation_strings": [
+            "Environmental Science Center, Qatar University, Doha, Qatar"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Environmental Science Center, Qatar University, Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5070411489"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I60342839"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 4.5213,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 2,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.91755006,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 78,
+        "max": 83
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "25",
+        "last_page": "55"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T12383",
+        "display_name": "Aeolian processes and effects",
+        "score": 0.7768999934196472,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1904",
+          "display_name": "Earth-Surface Processes"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T12383",
+          "display_name": "Aeolian processes and effects",
+          "score": 0.7768999934196472,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12577",
+          "display_name": "Geography and Environmental Studies",
+          "score": 0.07859999686479568,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2312",
+            "display_name": "Water Science and Technology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.0471000000834465,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/limestone-plateau",
+          "display_name": "limestone plateau",
+          "score": 0.6930000185966492
+        },
+        {
+          "id": "https://openalex.org/keywords/dammam-formation",
+          "display_name": "Dammam Formation",
+          "score": 0.8730000257492065
+        },
+        {
+          "id": "https://openalex.org/keywords/karst",
+          "display_name": "karst",
+          "score": 0.6700000166893005
+        },
+        {
+          "id": "https://openalex.org/keywords/sabkha",
+          "display_name": "sabkha",
+          "score": 0.718999981880188
+        },
+        {
+          "id": "https://openalex.org/keywords/salt-pans",
+          "display_name": "salt pans",
+          "score": 0.5370000004768372
+        },
+        {
+          "id": "https://openalex.org/keywords/sand-dunes",
+          "display_name": "sand dunes",
+          "score": 0.7120000123977661
+        },
+        {
+          "id": "https://openalex.org/keywords/barchan-dunes",
+          "display_name": "barchan dunes",
+          "score": 0.906000018119812
+        },
+        {
+          "id": "https://openalex.org/keywords/windblown-sand",
+          "display_name": "wind-blown sand",
+          "score": 0.7289999723434448
+        },
+        {
+          "id": "https://openalex.org/keywords/evaporites",
+          "display_name": "evaporites",
+          "score": 0.628000020980835
+        },
+        {
+          "id": "https://openalex.org/keywords/groundwater-evaporation",
+          "display_name": "groundwater evaporation",
+          "score": 0.5220000147819519
+        },
+        {
+          "id": "https://openalex.org/keywords/tertiary-carbonates",
+          "display_name": "Tertiary carbonates",
+          "score": 0.7279999852180481
+        },
+        {
+          "id": "https://openalex.org/keywords/coastal-zone",
+          "display_name": "coastal areas",
+          "score": 0.32899999618530273
+        },
+        {
+          "id": "https://openalex.org/keywords/topography",
+          "display_name": "topography",
+          "score": 0.4819999933242798
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.9158999919891357
+        },
+        {
+          "id": "https://openalex.org/C34221334",
+          "wikidata": "https://www.wikidata.org/wiki/Q491689",
+          "display_name": "Evaporite",
+          "level": 3,
+          "score": 0.7936000227928162
+        },
+        {
+          "id": "https://openalex.org/C169212394",
+          "wikidata": "https://www.wikidata.org/wiki/Q531953",
+          "display_name": "Outcrop",
+          "level": 2,
+          "score": 0.7756999731063843
+        },
+        {
+          "id": "https://openalex.org/C2780030769",
+          "wikidata": "https://www.wikidata.org/wiki/Q4968575",
+          "display_name": "Plateau (mathematics)",
+          "level": 2,
+          "score": 0.6883999705314636
+        },
+        {
+          "id": "https://openalex.org/C180093795",
+          "wikidata": "https://www.wikidata.org/wiki/Q215839",
+          "display_name": "Aeolian processes",
+          "level": 2,
+          "score": 0.6553000211715698
+        },
+        {
+          "id": "https://openalex.org/C182348080",
+          "wikidata": "https://www.wikidata.org/wiki/Q16817",
+          "display_name": "Karst",
+          "level": 2,
+          "score": 0.6015999913215637
+        },
+        {
+          "id": "https://openalex.org/C114793014",
+          "wikidata": "https://www.wikidata.org/wiki/Q52109",
+          "display_name": "Geomorphology",
+          "level": 1,
+          "score": 0.5245000123977661
+        },
+        {
+          "id": "https://openalex.org/C138170599",
+          "wikidata": "https://www.wikidata.org/wiki/Q612133",
+          "display_name": "Clastic rock",
+          "level": 3,
+          "score": 0.5164999961853027
+        },
+        {
+          "id": "https://openalex.org/C74501621",
+          "wikidata": "https://www.wikidata.org/wiki/Q125465",
+          "display_name": "Sea level",
+          "level": 2,
+          "score": 0.5148000121116638
+        },
+        {
+          "id": "https://openalex.org/C19320362",
+          "wikidata": "https://www.wikidata.org/wiki/Q777913",
+          "display_name": "Carbonate rock",
+          "level": 3,
+          "score": 0.49869999289512634
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.49630001187324524
+        },
+        {
+          "id": "https://openalex.org/C2780659211",
+          "wikidata": "https://www.wikidata.org/wiki/Q181699",
+          "display_name": "Carbonate",
+          "level": 2,
+          "score": 0.4740999937057495
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.4715999960899353
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.4205000102519989
+        },
+        {
+          "id": "https://openalex.org/C160464908",
+          "wikidata": "https://www.wikidata.org/wiki/Q26185",
+          "display_name": "Quaternary",
+          "level": 2,
+          "score": 0.3959999978542328
+        },
+        {
+          "id": "https://openalex.org/C49223487",
+          "wikidata": "https://www.wikidata.org/wiki/Q188734",
+          "display_name": "Sinkhole",
+          "level": 3,
+          "score": 0.385699987411499
+        },
+        {
+          "id": "https://openalex.org/C76177295",
+          "wikidata": "https://www.wikidata.org/wiki/Q161598",
+          "display_name": "Groundwater",
+          "level": 2,
+          "score": 0.35010001063346863
+        },
+        {
+          "id": "https://openalex.org/C2779870107",
+          "wikidata": "https://www.wikidata.org/wiki/Q43010",
+          "display_name": "Quartz",
+          "level": 2,
+          "score": 0.33399999141693115
+        },
+        {
+          "id": "https://openalex.org/C166528214",
+          "wikidata": "https://www.wikidata.org/wiki/Q586117",
+          "display_name": "Ripple marks",
+          "level": 4,
+          "score": 0.3248000144958496
+        },
+        {
+          "id": "https://openalex.org/C84983702",
+          "wikidata": "https://www.wikidata.org/wiki/Q2361456",
+          "display_name": "Subaerial",
+          "level": 2,
+          "score": 0.3151000142097473
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.31040000915527344
+        },
+        {
+          "id": "https://openalex.org/C2780181037",
+          "wikidata": "https://www.wikidata.org/wiki/Q371542",
+          "display_name": "Dolomite",
+          "level": 2,
+          "score": 0.3043999969959259
+        },
+        {
+          "id": "https://openalex.org/C40724407",
+          "wikidata": "https://www.wikidata.org/wiki/Q179177",
+          "display_name": "Weathering",
+          "level": 2,
+          "score": 0.30000001192092896
+        },
+        {
+          "id": "https://openalex.org/C137527640",
+          "wikidata": "https://www.wikidata.org/wiki/Q570309",
+          "display_name": "Bedrock",
+          "level": 2,
+          "score": 0.29490000009536743
+        },
+        {
+          "id": "https://openalex.org/C39769621",
+          "wikidata": "https://www.wikidata.org/wiki/Q3342272",
+          "display_name": "Water table",
+          "level": 3,
+          "score": 0.2892000079154968
+        },
+        {
+          "id": "https://openalex.org/C12294951",
+          "wikidata": "https://www.wikidata.org/wiki/Q44626",
+          "display_name": "Cretaceous",
+          "level": 2,
+          "score": 0.2865000069141388
+        },
+        {
+          "id": "https://openalex.org/C171701179",
+          "wikidata": "https://www.wikidata.org/wiki/Q166409",
+          "display_name": "Gneiss",
+          "level": 3,
+          "score": 0.2831999957561493
+        },
+        {
+          "id": "https://openalex.org/C77271252",
+          "wikidata": "https://www.wikidata.org/wiki/Q301920",
+          "display_name": "Marine transgression",
+          "level": 3,
+          "score": 0.27889999747276306
+        },
+        {
+          "id": "https://openalex.org/C2781119444",
+          "wikidata": "https://www.wikidata.org/wiki/Q176739",
+          "display_name": "Stromatolite",
+          "level": 3,
+          "score": 0.2775000035762787
+        },
+        {
+          "id": "https://openalex.org/C185734153",
+          "wikidata": "https://www.wikidata.org/wiki/Q31566",
+          "display_name": "Coastal plain",
+          "level": 2,
+          "score": 0.275299996137619
+        },
+        {
+          "id": "https://openalex.org/C134872888",
+          "wikidata": "https://www.wikidata.org/wiki/Q1982302",
+          "display_name": "Sedimentary structures",
+          "level": 4,
+          "score": 0.271699994802475
+        },
+        {
+          "id": "https://openalex.org/C171878925",
+          "wikidata": "https://www.wikidata.org/wiki/Q35509",
+          "display_name": "Cave",
+          "level": 2,
+          "score": 0.27149999141693115
+        },
+        {
+          "id": "https://openalex.org/C111368507",
+          "wikidata": "https://www.wikidata.org/wiki/Q43518",
+          "display_name": "Oceanography",
+          "level": 1,
+          "score": 0.2556000053882599
+        },
+        {
+          "id": "https://openalex.org/C8625798",
+          "wikidata": "https://www.wikidata.org/wiki/Q752112",
+          "display_name": "Surface water",
+          "level": 2,
+          "score": 0.25540000200271606
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1007/978-3-031-94394-2_2",
+          "doi": "https://doi.org/10.1007/978-3-031-94394-2_2",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/978-3-031-94394-2_2",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4210176705",
+            "display_name": "Regional geology reviews",
+            "issn_l": "2364-6446",
+            "issn": [
+              "2364-6446",
+              "2364-6438"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "norway-1"
+            ],
+            "host_organization": "https://openalex.org/P4310319972",
+            "host_organization_name": "Springer International Publishing",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319972",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Springer International Publishing",
+              "Springer Nature"
+            ],
+            "type": "book series"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Regional Geology Reviews",
+          "raw_type": "book-chapter"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 48,
+      "referenced_works": [
+        "https://openalex.org/W14419934",
+        "https://openalex.org/W20747227",
+        "https://openalex.org/W121006280",
+        "https://openalex.org/W128690774",
+        "https://openalex.org/W135504623",
+        "https://openalex.org/W151475856",
+        "https://openalex.org/W1040261480",
+        "https://openalex.org/W1508800270",
+        "https://openalex.org/W1970779370",
+        "https://openalex.org/W1986227254",
+        "https://openalex.org/W1988795755",
+        "https://openalex.org/W2003442867",
+        "https://openalex.org/W2006418021",
+        "https://openalex.org/W2008254655",
+        "https://openalex.org/W2010023148",
+        "https://openalex.org/W2012502690",
+        "https://openalex.org/W2027439067",
+        "https://openalex.org/W2030914564",
+        "https://openalex.org/W2039367400",
+        "https://openalex.org/W2041838744",
+        "https://openalex.org/W2055899902",
+        "https://openalex.org/W2060571299",
+        "https://openalex.org/W2063626569",
+        "https://openalex.org/W2086567354",
+        "https://openalex.org/W2093851844",
+        "https://openalex.org/W2149076435",
+        "https://openalex.org/W2164013862",
+        "https://openalex.org/W2238036082",
+        "https://openalex.org/W2246559164",
+        "https://openalex.org/W2288260082",
+        "https://openalex.org/W2315544345",
+        "https://openalex.org/W2327801836",
+        "https://openalex.org/W2330222807",
+        "https://openalex.org/W2403315651",
+        "https://openalex.org/W2474132938",
+        "https://openalex.org/W2592957382",
+        "https://openalex.org/W2731230376",
+        "https://openalex.org/W2733942769",
+        "https://openalex.org/W2735690591",
+        "https://openalex.org/W2783370631",
+        "https://openalex.org/W2890385236",
+        "https://openalex.org/W2965850520",
+        "https://openalex.org/W3132367032",
+        "https://openalex.org/W3150907985",
+        "https://openalex.org/W3193713661",
+        "https://openalex.org/W4234693414",
+        "https://openalex.org/W4248949528",
+        "https://openalex.org/W7011308305"
+      ],
+      "related_works": [
+        "https://openalex.org/W2164013862",
+        "https://openalex.org/W7011308305",
+        "https://openalex.org/W2273837354",
+        "https://openalex.org/W2087179158",
+        "https://openalex.org/W128690774",
+        "https://openalex.org/W2735690591",
+        "https://openalex.org/W4255318880",
+        "https://openalex.org/W1989898205",
+        "https://openalex.org/W7220161145"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414527071",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 2
+        }
+      ],
+      "updated_date": "2026-12-11T08:11:17.765722",
+      "created_date": "2025-09-26T00:00:00"
     },
     {
       "id": "https://openalex.org/W3122332124",
@@ -33459,13 +33588,13 @@
         "value_usd": 3350
       },
       "apc_paid": null,
-      "fwci": 1.2049,
+      "fwci": 1.1996,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71489593,
+        "value": 0.71369068,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -33878,7 +34007,6 @@
       ],
       "related_works": [
         "https://openalex.org/W2261566617",
-        "https://openalex.org/W7134656808",
         "https://openalex.org/W4362635110",
         "https://openalex.org/W2749794683",
         "https://openalex.org/W2065958520",
@@ -33912,7 +34040,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2021-02-01T00:00:00"
     },
     {
@@ -34219,13 +34347,13 @@
         "currency": "USD",
         "value_usd": 3990
       },
-      "fwci": 0.8538,
+      "fwci": 0.8551,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61614629,
+        "value": 0.61756049,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -34704,6 +34832,13 @@
       "study_designs": [],
       "awards": [
         {
+          "id": "https://openalex.org/G4575350107",
+          "display_name": null,
+          "funder_award_id": "NPRP13S‐0207‐200291",
+          "funder_id": "https://openalex.org/F4320332753",
+          "funder_display_name": "Qatar National Research Fund"
+        },
+        {
           "id": "https://openalex.org/G8154206437",
           "display_name": null,
           "funder_award_id": "NPRP13S-0207-200291",
@@ -34716,6 +34851,11 @@
           "id": "https://openalex.org/F4320309815",
           "display_name": "Qatar Foundation",
           "ror": "https://ror.org/01cawbq05"
+        },
+        {
+          "id": "https://openalex.org/F4320322472",
+          "display_name": "Qatar University",
+          "ror": "https://ror.org/00yhnba62"
         },
         {
           "id": "https://openalex.org/F4320332753",
@@ -35337,7 +35477,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2024-07-11T00:00:00"
     },
     {
@@ -35923,9 +36063,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -36782,13 +36922,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3081,
+      "fwci": 1.3371,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74107143,
+        "value": 0.75105485,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -37229,13 +37369,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.336,
+      "fwci": 2.2918,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80603949,
+        "value": 0.80301275,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -37891,7 +38031,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "QA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Abdulaziz Al-Jabri",
@@ -37969,13 +38111,13 @@
         "currency": "GBP",
         "value_usd": 1790
       },
-      "fwci": 0.4315,
+      "fwci": 0.4373,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.46270281,
+        "value": 0.46781959,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -38306,9 +38448,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Geomatics, Natural Hazards & Risk, Vol 13, Iss 1, Pp 2535-2559 (2022)",
           "raw_type": "article"
         },
@@ -39110,7 +39252,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2022-09-15T00:00:00"
     },
     {
@@ -47784,9 +47926,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Climate action",
           "score": 0.9786999821662903,
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -51547,14 +51689,14 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Life on land",
           "score": 0.8518999814987183,
-          "id": "https://metadata.un.org/sdg/15"
+          "id": "https://metadata.un.org/sdg/15",
+          "display_name": "Life on land"
         },
         {
-          "display_name": "Life below water",
           "score": 0.7778000235557556,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -52530,7 +52672,7 @@
           "author_position": "middle",
           "author": {
             "id": "https://openalex.org/A5010036065",
-            "display_name": "Mark  Edward Chatting",
+            "display_name": "Mark Edward Chatting",
             "type": null,
             "orcid": "https://orcid.org/0000-0002-7916-7107",
             "observed_orcids": [
@@ -53228,9 +53370,9 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Life below water",
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14"
+          "id": "https://metadata.un.org/sdg/14",
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -53248,9 +53390,8 @@
       "referenced_works": [],
       "related_works": [
         "https://openalex.org/W2530134602",
-        "https://openalex.org/W7100498036",
-        "https://openalex.org/W802517968",
         "https://openalex.org/W2134401898",
+        "https://openalex.org/W802517968",
         "https://openalex.org/W2269688994",
         "https://openalex.org/W7163188022",
         "https://openalex.org/W2187285051",
@@ -53752,7 +53893,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3205848438",
       "counts_by_year": [],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2021-10-25T00:00:00"
     },
     {
@@ -55095,7 +55236,7 @@
         "https://openalex.org/W2146376665"
       ],
       "related_works": [
-        "https://openalex.org/W6892601501",
+        "https://openalex.org/W4401982161",
         "https://openalex.org/W3211792944",
         "https://openalex.org/W7161061484",
         "https://openalex.org/W7162558421",
@@ -55103,13 +55244,13 @@
         "https://openalex.org/W2800254861",
         "https://openalex.org/W3137631839",
         "https://openalex.org/W2063640278",
-        "https://openalex.org/W6962392957",
+        "https://openalex.org/W2014393629",
         "https://openalex.org/W3009012642"
       ],
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4312435439",
       "counts_by_year": [],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-01-04T00:00:00"
     },
     {

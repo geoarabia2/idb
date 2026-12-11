@@ -4,7 +4,7 @@
     <title>Integrative Dashboard</title>
     <link>https://digitalgeosciences.github.io/dashboard3.2/</link>
     <description>Recent publications with OpenAlex abstracts and topics.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 09:25:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:53:42 GMT</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>One Ramp, Four Sea-Level Histories: How Eustatic Magnitude and Timing Shape the Permo-Triassic Khuff Carbonate Architecture</title>
@@ -266,6 +266,20 @@
       <category>Satellite</category>
       <category>Groundwater</category>
       <description>Topics: Persistence (discontinuity), Hydrogeology, Geology, Satellite, Groundwater&#10;Venue: Journal of African Earth Sciences&#10;Year: 2026&#10;Citations: 0</description>
+    </item>
+    <item>
+      <title>FluviCLIP: Multimodal Contrastive Learning for Long-Tailed Suspended Sediment Concentration Retrieval From Remote Sensing Imagery</title>
+      <link>https://doi.org/10.1109/jstars.2026.3751809</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://openalex.org/W7225655835</guid>
+      <dc:creator>Keran Li, F. Chu, Jiarui Cai, Anzhou Li, Dongyu Zheng, Xu Si, Ardiansyah Ibnu Koeshidayatullah, Linshu Hu, 修棉 胡</dc:creator>
+      <dc:publisher>IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing</dc:publisher>
+      <category>Remote sensing</category>
+      <category>Sediment</category>
+      <category>Environmental science</category>
+      <category>Computer science</category>
+      <category>Backscatter (email)</category>
+      <description>Abstract: Suspended sediment concentration (SSC) is a key variable for characterizing fluvial dynamics, sediment fluxes, and landscape evolution. Conventional monitoring relies on sparse gauging stations, limiting observations in ungauged catchments and during short-lived sediment pulses. Existing data-driven methods can perform well over the densely sampled concentration range but often degrade at high SSC, where training observations are scarce. We propose FluviCLIP, a multimodal contrastive framework that uses SSC conditioned text to organize visual representations during training. FluviCLIP couples FluviFormer, a river-oriented visual backbone, with a frozen RemoteCLIP text encoder. The text branch provides auxiliary supervision during training, whereas inference requires imagery alone. A gated dual-branch regressor encourages specialization for the lower 75% (head) and upper 25% (tail) of the training SSC distribution. Experiments across Tibetan Plateau catchments use 4432 paired observations spanning 0.1–4944.9 mg/L. On the random-split test folds, FluviCLIP achieves$R^{2}$values of 93.7% and 85.7% for the head and tail subsets, respectively. Under the same text supervision, the tail result is 43.9 percentage points higher than that of Swin-T. Under leave-one-station-out validation, the tail$R^{2}$remains 78.5%, equivalent to 91.6% of the random-split result. An ablation of the source of supervision shows that both continuous-label encoding and matched linguistic context contribu…&#10;Topics: Remote sensing, Sediment, Environmental science, Computer science, Backscatter (email)&#10;Venue: IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing&#10;Year: 2026&#10;Citations: 0</description>
     </item>
     <item>
       <title>Geochronology and geochemistry of Upper Paleozoic sandstones at Tiekelike, NW China: Implications for the tectonic evolution of the southwestern margin of the Tarim Block</title>
@@ -1386,20 +1400,6 @@
       <category>Geology</category>
       <category>Muscovite</category>
       <description>Abstract: Clay mineral authigenesis and transformation are key diagenetic processes that influence the evolution of sandstone reservoir quality. Although smectite formation and its transformation to illite have been widely studied in clay-rich and feldspathic systems, their development in highly quartz-rich sands remains less well constrained. This study investigates the experimental formation of authigenic smectite and its subsequent illitization in a quartz-dominated sand under controlled hydrothermal experiments. Quartz-rich glass sand from the Middle Jurassic Mariedal Formation (Skåne, Sweden) was reacted with natural Red Sea water in sealed reactors at 80, 150, 200, and 250 °C for 14 days to simulate progressive burial diagenesis. Mineralogical, textural, and geochemical changes were evaluated using thin-section petrography, SEM-EDS, WD-XRF, XRD, and ICP-OES. The starting material is composed predominantly of quartz (91.3%), with minor K-feldspar (6.2%) and muscovite (1.4%), providing limited but sufficient reactive components for clay mineral formation. Dissolution of K-feldspar and muscovite began at 80 °C and continued throughout the experiments. Authigenic smectite was first detected at 150 °C as discontinuous grain-coating phases, indicating nucleation through dissolution–precipitation reactions linked to feldspar alteration and uptake of Mg from the reacting fluid. At 200 °C, the smectite coating became thicker and more extensive, with the onset of transformation to illite t…&#10;Topics: Illite, Authigenic, Clay minerals, Geology, Muscovite&#10;Venue: Minerals&#10;Year: 2026&#10;Citations: 0</description>
-    </item>
-    <item>
-      <title>First report of modern planktonic foraminifera in the southeastern Arabian Gulf, with observations on the morphology and ecology of Neogallitellia vivans (Cushman)</title>
-      <link>https://doi.org/10.5194/jm-45-415-2026</link>
-      <pubDate>Wed, 03 Jun 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">https://openalex.org/W7163362796</guid>
-      <dc:creator>Sinatrya Diko Prayudi, Thomas Steuber, Michael A. Kaminski</dc:creator>
-      <dc:publisher>Journal of Micropalaeontology</dc:publisher>
-      <category>Plankton</category>
-      <category>Foraminifera</category>
-      <category>Globigerinoides</category>
-      <category>Benthic zone</category>
-      <category>Oceanography</category>
-      <description>Abstract: This study reports the first documented occurrence of planktonic foraminiferal assemblages from core and grab samples collected from the United Arab Emirates (UAE) sector of the Arabian Gulf, specifically from offshore Abu Dhabi. Although planktonic foraminifera were found at only 4 out of 20 surveyed sites, representing less than 5 % of the total foraminiferal assemblage, their presence is notable. This finding demonstrates that planktonic foraminifera can be found far from their typical habitat near the oceanic inlet to the semi-enclosed Arabian Gulf – the Strait of Hormuz. The recovered material includes at least five species (three true planktonic foraminifera, one with a planktonic adult stage, and one incertae sedis): Neogallitellia vivans, Globigerinoides tenellus, and Turborotalita clarkei, as well as the benthic–planktonic species Tretomphalus bulloides and a planktonic taxon of uncertain origin described under the name Bachmayerella sp. The species N. vivans dominates in the studied samples, comprising over 90 % of the planktonic assemblage; however, their small size means that most specimens are not retained on a 125 µm sieve. This work is part of a broader project to re-examine localities in the southeastern Arabian Gulf that were previously studied for benthic foraminifera, as well as to explore areas further offshore, which were previously uncharted for their foraminiferal content (particularly for the presence of planktonic foraminifera).&#10;Topics: Plankton, Foraminifera, Globigerinoides, Benthic zone, Oceanography&#10;Venue: Journal of Micropalaeontology&#10;Year: 2026&#10;Citations: 1</description>
     </item>
   </channel>
 </rss>

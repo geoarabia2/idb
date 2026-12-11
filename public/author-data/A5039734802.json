@@ -20,7 +20,7 @@
     ],
     "full_name": "Dave L. Cantrell",
     "works_count": 40,
-    "cited_by_count": 1564,
+    "cited_by_count": 1574,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 21,
@@ -209,7 +209,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000685,
+        "value": 0.0000684,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -243,7 +243,7 @@
       {
         "id": "https://openalex.org/T12344",
         "display_name": "Silicon Effects in Agriculture",
-        "value": 0.000029,
+        "value": 0.0000289,
         "subfield": {
           "id": "https://openalex.org/subfields/1110",
           "display_name": "Plant Science"
@@ -260,7 +260,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000279,
+        "value": 0.0000278,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -294,33 +294,38 @@
     ],
     "x_concepts": [
       {
-        "id": "127313418",
+        "id": "https://openalex.org/C127313418",
         "wikidata": "https://www.wikidata.org/wiki/Q1069",
         "display_name": "Geology",
+        "level": 0,
         "score": 0.9329822659492493
       },
       {
-        "id": "151730666",
+        "id": "https://openalex.org/C151730666",
         "wikidata": "https://www.wikidata.org/wiki/Q7205",
         "display_name": "Paleontology",
+        "level": 1,
         "score": 0.8111000061035156
       },
       {
-        "id": "2780659211",
+        "id": "https://openalex.org/C2780659211",
         "wikidata": "https://www.wikidata.org/wiki/Q181699",
         "display_name": "Carbonate",
+        "level": 2,
         "score": 0.7895629405975342
       },
       {
-        "id": "17409809",
+        "id": "https://openalex.org/C17409809",
         "wikidata": "https://www.wikidata.org/wiki/Q161764",
         "display_name": "Geochemistry",
+        "level": 1,
         "score": 0.6958715319633484
       },
       {
-        "id": "109007969",
+        "id": "https://openalex.org/C109007969",
         "wikidata": "https://www.wikidata.org/wiki/Q749565",
         "display_name": "Structural basin",
+        "level": 2,
         "score": 0.44371670484542847
       }
     ],
@@ -401,7 +406,7 @@
         "year": 2012,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 40
+        "cited_by_count": 44
       },
       {
         "year": 2013,
@@ -437,7 +442,7 @@
         "year": 2018,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 91
+        "cited_by_count": 92
       },
       {
         "year": 2019,
@@ -502,7 +507,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5039734802",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5039734802",
-    "updated_date": "2026-12-09T09:54:34",
+    "updated_date": "2026-12-10T09:15:10",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -667,13 +672,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1638,
+      "fwci": 1.1521,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 287,
+      "cited_by_count": 288,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74527187,
+        "value": 0.74294205,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1057,8 +1062,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 43,
@@ -1607,7 +1612,7 @@
           "cited_by_count": 11
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2020-04-10T00:00:00"
     },
     {
@@ -1770,17 +1775,10 @@
           "contributor_roles": [],
           "raw_author_name": "David L. Cantrell",
           "raw_affiliation_strings": [
-            "2Saudi Arabian Oil Company, Dhahran, Saudi Arabia",
             "Saudi Arabian Oil Company, Dhahran, Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "2Saudi Arabian Oil Company, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Arabian Oil Company, Dhahran, Saudi Arabia",
               "institution_ids": [
@@ -1831,18 +1829,10 @@
           "contributor_roles": [],
           "raw_author_name": "Hildegard Westphal",
           "raw_affiliation_strings": [
-            "3MGG/RSMAS, 4600 Rickenbacker Causeway, University of Miami, Miami, Florida 33149, U.S.A.; Paläontologisches Institut, Universität Erlangen-Nürnberg, 91054 Erlangen Germany",
             "MGG/RSMAS, 4600 Rickenbacker Causeway, University of Miami, Miami, Florida 33149, U.S.A.; Paläontologisches Institut, Universität Erlangen-Nürnberg, 91054 Erlangen Germany"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "3MGG/RSMAS, 4600 Rickenbacker Causeway, University of Miami, Miami, Florida 33149, U.S.A.; Paläontologisches Institut, Universität Erlangen-Nürnberg, 91054 Erlangen Germany",
-              "institution_ids": [
-                "https://openalex.org/I145608581",
-                "https://openalex.org/I181369854"
-              ]
-            },
             {
               "raw_affiliation_string": "MGG/RSMAS, 4600 Rickenbacker Causeway, University of Miami, Miami, Florida 33149, U.S.A.; Paläontologisches Institut, Universität Erlangen-Nürnberg, 91054 Erlangen Germany",
               "institution_ids": [
@@ -1865,20 +1855,17 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "C. Robertson Handford",
           "raw_affiliation_strings": [
-            "4Strata-Search, Austin, Texas 78726, U.S.A",
             "Strata-Search, Austin, Texas 78726, U.S.A"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "4Strata-Search, Austin, Texas 78726, U.S.A",
-              "institution_ids": []
-            },
             {
               "raw_affiliation_string": "Strata-Search, Austin, Texas 78726, U.S.A",
               "institution_ids": []
@@ -1916,17 +1903,10 @@
           "contributor_roles": [],
           "raw_author_name": "Christopher G. Kendall",
           "raw_affiliation_strings": [
-            "5University of South Carolina, Columbia, South Carolina 29208, U.S.A",
             "University of South Carolina, Columbia, south Carolina 29208, U.S.A"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "5University of South Carolina, Columbia, South Carolina 29208, U.S.A",
-              "institution_ids": [
-                "https://openalex.org/I155781252"
-              ]
-            },
             {
               "raw_affiliation_string": "University of South Carolina, Columbia, south Carolina 29208, U.S.A",
               "institution_ids": [
@@ -1943,19 +1923,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 9.0484,
+      "fwci": 8.9621,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 142,
+      "cited_by_count": 143,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97415612,
+        "value": 0.97324415,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 96,
-        "max": 97
+        "min": 97,
+        "max": 98
       },
       "biblio": {
         "volume": "75",
@@ -2228,8 +2208,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 44,
@@ -3050,10 +3030,10 @@
         },
         {
           "year": 2012,
-          "cited_by_count": 5
+          "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -3230,13 +3210,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 8.4476,
+      "fwci": 8.3622,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 136,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96942746,
+        "value": 0.96887736,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -3534,8 +3514,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2941825081.pdf",
@@ -4603,13 +4583,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.4002,
+      "fwci": 7.3343,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 83,
+      "cited_by_count": 84,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97054506,
+        "value": 0.97035146,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -4952,8 +4932,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -5592,7 +5572,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5798,13 +5778,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.9912,
+      "fwci": 3.9522,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 97,
+      "cited_by_count": 98,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90381426,
+        "value": 0.90247934,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6058,8 +6038,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 49,
@@ -7802,10 +7782,10 @@
         },
         {
           "year": 2012,
-          "cited_by_count": 2
+          "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -8029,13 +8009,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5308,
+      "fwci": 0.5318,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 74,
+      "cited_by_count": 75,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61904762,
+        "value": 0.61971831,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8306,8 +8286,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -9124,10 +9104,10 @@
         },
         {
           "year": 2012,
-          "cited_by_count": 2
+          "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -9450,7 +9430,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Dave L. Cantrell",
@@ -9610,13 +9592,13 @@
         "value_usd": 7030
       },
       "apc_paid": null,
-      "fwci": 4.1892,
+      "fwci": 4.1308,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95399188,
+        "value": 0.95314854,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -10040,7 +10022,7 @@
           "version": "submittedVersion",
           "is_accepted": false,
           "is_published": false,
-          "raw_source_name": null,
+          "raw_source_name": "CURRENT BIOLOGY",
           "raw_type": "info:eu-repo/semantics/article"
         }
       ],
@@ -10095,9 +10077,9 @@
       },
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -10143,8 +10125,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 82,
@@ -10236,7 +10218,6 @@
         "https://openalex.org/W4412930263",
         "https://openalex.org/W4412607292",
         "https://openalex.org/W2055422424",
-        "https://openalex.org/W7096373779",
         "https://openalex.org/W2055826021",
         "https://openalex.org/W2039651811",
         "https://openalex.org/W6927320981",
@@ -10256,7 +10237,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -10534,13 +10515,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.945,
+      "fwci": 7.895,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 83,
+      "cited_by_count": 84,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97146119,
+        "value": 0.96973171,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -10847,8 +10828,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -11728,7 +11709,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2017-04-28T00:00:00"
     },
     {
@@ -11822,7 +11803,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "D.L. Cantrell",
@@ -11853,7 +11836,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "R.A. Shah",
@@ -11884,7 +11869,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "AE"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "J. Ou",
@@ -11912,7 +11899,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "C. Xu",
@@ -11943,7 +11932,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "C. Phillips",
@@ -11974,7 +11965,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "X.L. Li",
@@ -12005,7 +11998,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "CN"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "T.M. Hu",
@@ -12022,7 +12017,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 3,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [
         "https://openalex.org/A5039734802"
@@ -12034,13 +12029,13 @@
         "value_usd": 3100
       },
       "apc_paid": null,
-      "fwci": 3.7626,
+      "fwci": 3.7707,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 50,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94232598,
+        "value": 0.94322503,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -12319,8 +12314,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 49,
@@ -12419,7 +12414,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2020-05-13T00:00:00"
     },
     {
@@ -12903,8 +12898,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 96,
@@ -13778,7 +13773,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Dave L. Cantrell",
@@ -13819,19 +13816,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 1,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.6871,
+      "fwci": 2.6428,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 70,
+      "cited_by_count": 72,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87895822,
+        "value": 0.87676122,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14293,8 +14290,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2944023070.pdf",
@@ -15372,10 +15369,10 @@
         },
         {
           "year": 2012,
-          "cited_by_count": 3
+          "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2019-05-16T00:00:00"
     },
     {
@@ -16002,8 +15999,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 47,
@@ -17227,8 +17224,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 56,
@@ -18654,8 +18651,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -20009,9 +20006,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "score": 0.685699999332428,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -20024,8 +20021,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 55,
@@ -20451,15 +20448,10 @@
           "contributor_roles": [],
           "raw_author_name": "John D. Humphrey",
           "raw_affiliation_strings": [
-            "5SedimentarySolutions.com, 4625 15th Street #C, Boulder, Colorado 80304; jhumphre@gmail.com",
             "SedimentarySolutions.com, 4625 15th Street #C, Boulder, Colorado 80304; jhumphre@gmail.com"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "5SedimentarySolutions.com, 4625 15th Street #C, Boulder, Colorado 80304; jhumphre@gmail.com",
-              "institution_ids": []
-            },
             {
               "raw_affiliation_string": "SedimentarySolutions.com, 4625 15th Street #C, Boulder, Colorado 80304; jhumphre@gmail.com",
               "institution_ids": []
@@ -20474,13 +20466,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.7751,
+      "fwci": 2.7766,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 35,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88189122,
+        "value": 0.88204987,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20816,8 +20808,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 45,
@@ -21554,7 +21546,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-11-30T00:00:00"
     },
     {
@@ -21933,8 +21925,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 11,
@@ -22163,13 +22155,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 0.3892,
+      "fwci": 0.3853,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 40,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59859871,
+        "value": 0.59703519,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -22477,8 +22469,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -22695,17 +22687,10 @@
           "contributor_roles": [],
           "raw_author_name": "Hassan A. Eltom",
           "raw_affiliation_strings": [
-            "1 Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A",
             "Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A",
-              "institution_ids": [
-                "https://openalex.org/I146416000"
-              ]
-            },
             {
               "raw_affiliation_string": "Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A",
               "institution_ids": [
@@ -22745,17 +22730,10 @@
           "contributor_roles": [],
           "raw_author_name": "Eugene C. Rankey",
           "raw_affiliation_strings": [
-            "1 Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A",
             "Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A",
-              "institution_ids": [
-                "https://openalex.org/I146416000"
-              ]
-            },
             {
               "raw_affiliation_string": "Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A",
               "institution_ids": [
@@ -22795,17 +22773,10 @@
           "contributor_roles": [],
           "raw_author_name": "Stephen T. Hasiotis",
           "raw_affiliation_strings": [
-            "1 Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A",
             "Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A",
-              "institution_ids": [
-                "https://openalex.org/I146416000"
-              ]
-            },
             {
               "raw_affiliation_string": "Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A",
               "institution_ids": [
@@ -22856,25 +22827,11 @@
           "contributor_roles": [],
           "raw_author_name": "Luis A. Gonzalez",
           "raw_affiliation_strings": [
-            "1 Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A",
-            "2 King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
             "Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A",
             "King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A",
-              "institution_ids": [
-                "https://openalex.org/I146416000"
-              ]
-            },
-            {
-              "raw_affiliation_string": "2 King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "Kansas Interdisciplinary Carbonates Consortium, Department of Geology, University of Kansas, Lawrence, Kansas, U.S.A",
               "institution_ids": [
@@ -22920,17 +22877,10 @@
           "contributor_roles": [],
           "raw_author_name": "Dave A. Cantrell",
           "raw_affiliation_strings": [
-            "2 King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
             "King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "2 King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
               "institution_ids": [
@@ -22953,7 +22903,7 @@
       "cited_by_count": 27,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68345009,
+        "value": 0.68077601,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23216,8 +23166,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 56,
@@ -23974,7 +23924,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2017-12-22T00:00:00"
     },
     {
@@ -24113,13 +24063,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6323,
+      "fwci": 0.6205,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 30,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71000434,
+        "value": 0.70708684,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -24481,8 +24431,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2978412508.pdf",
@@ -25115,9 +25065,7 @@
           "raw_author_name": "D. L. Cantrell",
           "raw_affiliation_strings": [
             "Department of Earth Sciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
-            "Saudi Arabian Oil Company, PO Box 10831, Dhahran 31311, Saudi Arabia",
-            "1Saudi Arabian Oil Company, PO Box 10831, Dhahran 31311, Saudi Arabia",
-            "2Department of Earth Sciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
+            "Saudi Arabian Oil Company, PO Box 10831, Dhahran 31311, Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
@@ -25131,18 +25079,6 @@
               "raw_affiliation_string": "Saudi Arabian Oil Company, PO Box 10831, Dhahran 31311, Saudi Arabia",
               "institution_ids": [
                 "https://openalex.org/I4210143841"
-              ]
-            },
-            {
-              "raw_affiliation_string": "1Saudi Arabian Oil Company, PO Box 10831, Dhahran 31311, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
-            {
-              "raw_affiliation_string": "2Department of Earth Sciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
               ]
             }
           ]
@@ -25191,20 +25127,12 @@
           "contributor_roles": [],
           "raw_author_name": "C. M. Griffiths",
           "raw_affiliation_strings": [
-            "CSIRO Earth Science and Resource Engineering, Australian Resources Research Centre, Technology Park 26 Dick Perry Avenue, Kensington, Perth, WA 6151 Australia",
-            "3CSIRO Earth Science and Resource Engineering, Australian Resources Research Centre, Technology Park 26 Dick Perry Avenue, Kensington, Perth, WA 6151 Australia"
+            "CSIRO Earth Science and Resource Engineering, Australian Resources Research Centre, Technology Park 26 Dick Perry Avenue, Kensington, Perth, WA 6151 Australia"
           ],
           "raw_orcid": null,
           "affiliations": [
             {
               "raw_affiliation_string": "CSIRO Earth Science and Resource Engineering, Australian Resources Research Centre, Technology Park 26 Dick Perry Avenue, Kensington, Perth, WA 6151 Australia",
-              "institution_ids": [
-                "https://openalex.org/I1292875679",
-                "https://openalex.org/I4210138528"
-              ]
-            },
-            {
-              "raw_affiliation_string": "3CSIRO Earth Science and Resource Engineering, Australian Resources Research Centre, Technology Park 26 Dick Perry Avenue, Kensington, Perth, WA 6151 Australia",
               "institution_ids": [
                 "https://openalex.org/I1292875679",
                 "https://openalex.org/I4210138528"
@@ -25256,8 +25184,7 @@
           "raw_affiliation_strings": [
             "Applied Microfacies Limited, Tan Y Gaer, Llanbedr DC, Denbighshire LL151UT, UK",
             "Department of Earth Sciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
-            "Department of Earth Sciences, The Natural History Museum, Cromwell Road, London SW7 5BD, UK",
-            "2Department of Earth Sciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
+            "Department of Earth Sciences, The Natural History Museum, Cromwell Road, London SW7 5BD, UK"
           ],
           "raw_orcid": null,
           "affiliations": [
@@ -25276,12 +25203,6 @@
               "institution_ids": [
                 "https://openalex.org/I1336856363"
               ]
-            },
-            {
-              "raw_affiliation_string": "2Department of Earth Sciences, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
             }
           ]
         }
@@ -25293,13 +25214,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6449,
+      "fwci": 0.6354,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 23,
+      "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71589132,
+        "value": 0.71166189,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -25532,8 +25453,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 63,
@@ -26084,11 +26005,11 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 5
+          "cited_by_count": 3
         },
         {
           "year": 2018,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2017,
@@ -26099,7 +26020,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -26299,13 +26220,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.9056,
+      "fwci": 6.8027,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9631068,
+        "value": 0.96358268,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -26461,8 +26382,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -26473,7 +26394,7 @@
         "https://openalex.org/W3162357285",
         "https://openalex.org/W2298840126",
         "https://openalex.org/W4248486317",
-        "https://openalex.org/W4299440713",
+        "https://openalex.org/W2288977205",
         "https://openalex.org/W2296398323",
         "https://openalex.org/W6941450261",
         "https://openalex.org/W2505430568"
@@ -26522,7 +26443,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2022-05-12T00:00:00"
     },
     {
@@ -26713,7 +26634,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "US"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Dave Cantrell",
@@ -26730,7 +26653,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
+      "countries_distinct_count": 3,
       "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5085007251"
@@ -26744,13 +26667,13 @@
         "value_usd": 2710
       },
       "apc_paid": null,
-      "fwci": 1.7187,
+      "fwci": 1.7211,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80923407,
+        "value": 0.80927743,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -27116,8 +27039,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 52,
@@ -27207,7 +27130,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2021-10-25T00:00:00"
     },
     {
@@ -27928,8 +27851,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 52,
@@ -28547,8 +28470,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -30183,8 +30106,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 70,
@@ -31714,8 +31637,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 31,
@@ -32687,8 +32610,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -33148,8 +33071,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -34617,8 +34540,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 78,
@@ -34849,14 +34772,17 @@
       "fwci": 0,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
-      "cited_by_percentile_year": null,
+      "cited_by_percentile_year": {
+        "min": 55,
+        "max": 64
+      },
       "biblio": {
         "volume": null,
         "issue": null,
@@ -35111,8 +35037,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -35713,7 +35639,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2184740681",
       "counts_by_year": [],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -36312,17 +36238,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Climate action",
           "score": 0.5351999998092651,
-          "id": "https://metadata.un.org/sdg/13",
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -37626,8 +37552,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -38861,8 +38787,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -39853,8 +39779,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -40483,17 +40409,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "score": 1,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -41724,8 +41650,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -42418,8 +42344,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -43016,8 +42942,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4408525198.pdf",
@@ -43570,17 +43496,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "display_name": "Life below water",
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

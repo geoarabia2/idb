@@ -15,7 +15,7 @@
     ],
     "full_name": "Vaslet, Denis",
     "works_count": 42,
-    "cited_by_count": 1810,
+    "cited_by_count": 1850,
     "summary_stats": {
       "2yr_mean_citedness": 0.5,
       "h_index": 22,
@@ -242,7 +242,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000303,
+        "value": 0.0000302,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -276,33 +276,38 @@
     ],
     "x_concepts": [
       {
-        "id": "83365034",
+        "id": "https://openalex.org/C83365034",
         "wikidata": "https://www.wikidata.org/wiki/Q76402",
         "display_name": "Permian",
+        "level": 3,
         "score": 0.9559375047683716
       },
       {
-        "id": "127313418",
+        "id": "https://openalex.org/C127313418",
         "wikidata": "https://www.wikidata.org/wiki/Q1069",
         "display_name": "Geology",
+        "level": 0,
         "score": 0.930274248123169
       },
       {
-        "id": "151730666",
+        "id": "https://openalex.org/C151730666",
         "wikidata": "https://www.wikidata.org/wiki/Q7205",
         "display_name": "Paleontology",
+        "level": 1,
         "score": 0.8634665012359619
       },
       {
-        "id": "109007969",
+        "id": "https://openalex.org/C109007969",
         "wikidata": "https://www.wikidata.org/wiki/Q749565",
         "display_name": "Structural basin",
+        "level": 2,
         "score": 0.6426567435264587
       },
       {
-        "id": "86803240",
+        "id": "https://openalex.org/C86803240",
         "wikidata": "https://www.wikidata.org/wiki/Q420",
         "display_name": "Biology",
+        "level": 0,
         "score": 0.2317160964012146
       }
     ],
@@ -449,13 +454,13 @@
         "year": 2018,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 84
+        "cited_by_count": 85
       },
       {
         "year": 2019,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 57
+        "cited_by_count": 58
       },
       {
         "year": 2020,
@@ -473,7 +478,7 @@
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 81
+        "cited_by_count": 82
       },
       {
         "year": 2023,
@@ -491,13 +496,13 @@
         "year": 2025,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 78
+        "cited_by_count": 81
       },
       {
         "year": 2026,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 56
+        "cited_by_count": 57
       }
     ],
     "display_name_alternatives": [
@@ -511,7 +516,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5038965329",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5038965329",
-    "updated_date": "2026-12-09T09:54:34",
+    "updated_date": "2026-12-10T09:15:10",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -646,13 +651,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8532,
+      "fwci": 0.8525,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 220,
+      "cited_by_count": 223,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66372657,
+        "value": 0.66409692,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1444,7 +1449,7 @@
           "cited_by_count": 9
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2019-09-26T00:00:00"
     },
     {
@@ -1612,13 +1617,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.1118,
+      "fwci": 6.0938,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 199,
+      "cited_by_count": 202,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9529703,
+        "value": 0.95281848,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2411,7 +2416,7 @@
           "cited_by_count": 9
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -2596,7 +2601,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Charles Mangold",
@@ -2705,13 +2712,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 1.3103,
+      "fwci": 1.307,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 125,
+      "cited_by_count": 126,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77027027,
+        "value": 0.76993257,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3033,7 +3040,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-02T15:51:56.393564",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -3228,13 +3235,13 @@
         "value_usd": 539
       },
       "apc_paid": null,
-      "fwci": 0.4962,
+      "fwci": 0.4955,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 95,
+      "cited_by_count": 97,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65010352,
+        "value": 0.65019405,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4187,7 +4194,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4479,7 +4486,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Martine Berthelin",
@@ -4546,7 +4555,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "MA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mohammed Halawani",
@@ -4584,19 +4595,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 3,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1657,
+      "fwci": 2.1581,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 103,
+      "cited_by_count": 107,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86385896,
+        "value": 0.86252206,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6154,7 +6165,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -6405,13 +6416,13 @@
         "value_usd": 5250
       },
       "apc_paid": null,
-      "fwci": 3.0322,
+      "fwci": 3.0213,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 93,
+      "cited_by_count": 94,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91076682,
+        "value": 0.9105707,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7145,7 +7156,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -7401,7 +7412,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mohammed Halawani",
@@ -7418,7 +7431,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5054427253"
@@ -7432,13 +7445,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 3.4712,
+      "fwci": 3.4337,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 89,
+      "cited_by_count": 91,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89635135,
+        "value": 0.89489449,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -7848,7 +7861,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -9672,7 +9685,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "UA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Serguei Stovba",
@@ -9704,13 +9719,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 2.6645,
+      "fwci": 2.6578,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 78,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89044086,
+        "value": 0.89000436,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10292,7 +10307,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -10555,7 +10570,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Abdallah Memesh",
@@ -10969,7 +10986,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mohammed Halawani",
@@ -10986,19 +11005,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 8,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3264,
+      "fwci": 0.324,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 70,
+      "cited_by_count": 71,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.47914985,
+        "value": 0.47479105,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11412,7 +11431,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 5
+          "cited_by_count": 6
         },
         {
           "year": 2017,
@@ -11439,1738 +11458,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2127288366",
-      "doi": "https://doi.org/10.1016/s0012-821x(97)00047-2",
-      "title": "Paleomagnetic results from Saudi Arabia and the Permo-Triassic Pangea configuration",
-      "display_name": "Paleomagnetic results from Saudi Arabia and the Permo-Triassic Pangea configuration",
-      "alternate_titles": [],
-      "publication_year": 1997,
-      "publication_date": "1997-05-01",
-      "publication_date_precision": "month",
-      "ids": {
-        "openalex": "https://openalex.org/W2127288366",
-        "doi": "https://doi.org/10.1016/s0012-821x(97)00047-2",
-        "mag": "2127288366"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/s0012-821x(97)00047-2",
-        "doi": "https://doi.org/10.1016/s0012-821x(97)00047-2",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/s0012-821x(97)00047-2",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S119230507",
-          "display_name": "Earth and Planetary Science Letters",
-          "issn_l": "0012-821X",
-          "issn": [
-            "0012-821X",
-            "1385-013X"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "anvur-scientific",
-            "cwts-core",
-            "dongbi-a",
-            "jufo-3",
-            "norway-2",
-            "poland-140",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Earth and Planetary Science Letters",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2127288366"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5007649810",
-            "display_name": "F. Torcq",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I148261361",
-              "display_name": "Institut de physique du globe de Paris",
-              "ror": "https://ror.org/004gzqz66",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I148261361",
-                "https://openalex.org/I204730241",
-                "https://openalex.org/I4210148025"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "F TORCQ",
-          "raw_affiliation_strings": [
-            "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France",
-              "institution_ids": [
-                "https://openalex.org/I148261361"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5018042007",
-            "display_name": "Jean Besse",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-7319-9450",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-7319-9450"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I148261361",
-              "display_name": "Institut de physique du globe de Paris",
-              "ror": "https://ror.org/004gzqz66",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I148261361",
-                "https://openalex.org/I204730241",
-                "https://openalex.org/I4210148025"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "J BESSE",
-          "raw_affiliation_strings": [
-            "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France",
-              "institution_ids": [
-                "https://openalex.org/I148261361"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5038965329",
-            "display_name": "Denis Vaslet",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210158893",
-              "display_name": "Bureau de Recherches Géologiques et Minières",
-              "ror": "https://ror.org/05hnb7x64",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I4210158893"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "D VASLET",
-          "raw_affiliation_strings": [
-            "Service Géologique National, Bureau de Recherches Géologiques et Minières, Orléans ,France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Service Géologique National, Bureau de Recherches Géologiques et Minières, Orléans ,France",
-              "institution_ids": [
-                "https://openalex.org/I4210158893"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5108539762",
-            "display_name": "Jean Marcoux",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I148261361",
-              "display_name": "Institut de physique du globe de Paris",
-              "ror": "https://ror.org/004gzqz66",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I148261361",
-                "https://openalex.org/I204730241",
-                "https://openalex.org/I4210148025"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "J MARCOUX",
-          "raw_affiliation_strings": [
-            "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France",
-              "institution_ids": [
-                "https://openalex.org/I148261361"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5110354764",
-            "display_name": "Luc-Emmanuel Ricou",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I148261361",
-              "display_name": "Institut de physique du globe de Paris",
-              "ror": "https://ror.org/004gzqz66",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I148261361",
-                "https://openalex.org/I204730241",
-                "https://openalex.org/I4210148025"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "L RICOU",
-          "raw_affiliation_strings": [
-            "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France",
-              "institution_ids": [
-                "https://openalex.org/I148261361"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5055304725",
-            "display_name": "Mohammed Halawani",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "M HALAWANI",
-          "raw_affiliation_strings": [
-            "Directorate General of Mineral Resources, Jeddah ,Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Directorate General of Mineral Resources, Jeddah ,Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5074229448",
-            "display_name": "M BASAHEL",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "M BASAHEL",
-          "raw_affiliation_strings": [
-            "Directorate General of Mineral Resources, Jeddah ,Saudi Arabia"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Directorate General of Mineral Resources, Jeddah ,Saudi Arabia",
-              "institution_ids": []
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 2,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5007649810"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I148261361"
-      ],
-      "apc_list": {
-        "value": 4670,
-        "currency": "USD",
-        "value_usd": 4670
-      },
-      "apc_paid": null,
-      "fwci": 1.9044,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 68,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.82629969,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 93,
-        "max": 94
-      },
-      "biblio": {
-        "volume": "148",
-        "issue": "3-4",
-        "first_page": "553",
-        "last_page": "567"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T11786",
-        "display_name": "Geomagnetism and Paleomagnetism Studies",
-        "score": 0.9940999746322632,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1908",
-          "display_name": "Geophysics"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T11786",
-          "display_name": "Geomagnetism and Paleomagnetism Studies",
-          "score": 0.9940999746322632,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.0032999999821186066,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13177",
-          "display_name": "Geological and Geophysical Studies",
-          "score": 0.0010999999940395355,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/permian-triassic",
-          "display_name": "Permo-Triassic",
-          "score": 0.8790000081062317
-        },
-        {
-          "id": "https://openalex.org/keywords/paleomagnetic-poles",
-          "display_name": "paleomagnetic poles",
-          "score": 0.7620000243186951
-        },
-        {
-          "id": "https://openalex.org/keywords/gondwana",
-          "display_name": "Gondwana",
-          "score": 0.7599999904632568
-        },
-        {
-          "id": "https://openalex.org/keywords/laurussia",
-          "display_name": "Laurussia",
-          "score": 0.9419999718666077
-        },
-        {
-          "id": "https://openalex.org/keywords/remagnetization",
-          "display_name": "remagnetization",
-          "score": 0.578000009059906
-        },
-        {
-          "id": "https://openalex.org/keywords/high-temperature-magnetization",
-          "display_name": "high-temperature magnetization",
-          "score": 0.7459999918937683
-        },
-        {
-          "id": "https://openalex.org/keywords/magnetite",
-          "display_name": "magnetite",
-          "score": 0.7509999871253967
-        },
-        {
-          "id": "https://openalex.org/keywords/hematite",
-          "display_name": "hematite",
-          "score": 0.9800000190734863
-        },
-        {
-          "id": "https://openalex.org/keywords/permian-triassic-boundary",
-          "display_name": "Permian-Triassic boundary",
-          "score": 0.7910000085830688
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.9151322841644287
-        },
-        {
-          "id": "https://openalex.org/C189479680",
-          "wikidata": "https://www.wikidata.org/wiki/Q853422",
-          "display_name": "Paleomagnetism",
-          "level": 2,
-          "score": 0.9093488454818726
-        },
-        {
-          "id": "https://openalex.org/C2781148125",
-          "wikidata": "https://www.wikidata.org/wiki/Q80583",
-          "display_name": "Gondwana",
-          "level": 3,
-          "score": 0.8278409242630005
-        },
-        {
-          "id": "https://openalex.org/C83365034",
-          "wikidata": "https://www.wikidata.org/wiki/Q76402",
-          "display_name": "Permian",
-          "level": 3,
-          "score": 0.8228559494018555
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.8047991991043091
-        },
-        {
-          "id": "https://openalex.org/C2781121502",
-          "wikidata": "https://www.wikidata.org/wiki/Q4780930",
-          "display_name": "Apparent polar wander",
-          "level": 3,
-          "score": 0.7361319065093994
-        },
-        {
-          "id": "https://openalex.org/C2781229967",
-          "wikidata": "https://www.wikidata.org/wiki/Q1075885",
-          "display_name": "Early Triassic",
-          "level": 4,
-          "score": 0.6174089908599854
-        },
-        {
-          "id": "https://openalex.org/C109428209",
-          "wikidata": "https://www.wikidata.org/wiki/Q348567",
-          "display_name": "Geomagnetic pole",
-          "level": 4,
-          "score": 0.5741711854934692
-        },
-        {
-          "id": "https://openalex.org/C85124164",
-          "wikidata": "https://www.wikidata.org/wiki/Q2065586",
-          "display_name": "Red beds",
-          "level": 3,
-          "score": 0.5243502259254456
-        },
-        {
-          "id": "https://openalex.org/C202783661",
-          "wikidata": "https://www.wikidata.org/wiki/Q83222",
-          "display_name": "Mesozoic",
-          "level": 3,
-          "score": 0.5066157579421997
-        },
-        {
-          "id": "https://openalex.org/C13106087",
-          "wikidata": "https://www.wikidata.org/wiki/Q75507",
-          "display_name": "Paleozoic",
-          "level": 2,
-          "score": 0.4623135030269623
-        },
-        {
-          "id": "https://openalex.org/C114749048",
-          "wikidata": "https://www.wikidata.org/wiki/Q7209105",
-          "display_name": "Polar wander",
-          "level": 3,
-          "score": 0.4597926139831543
-        },
-        {
-          "id": "https://openalex.org/C2777598122",
-          "wikidata": "https://www.wikidata.org/wiki/Q208136",
-          "display_name": "Tethys Ocean",
-          "level": 4,
-          "score": 0.411998450756073
-        },
-        {
-          "id": "https://openalex.org/C77928131",
-          "wikidata": "https://www.wikidata.org/wiki/Q193343",
-          "display_name": "Tectonics",
-          "level": 2,
-          "score": 0.3216764032840729
-        },
-        {
-          "id": "https://openalex.org/C199635899",
-          "wikidata": "https://www.wikidata.org/wiki/Q6500960",
-          "display_name": "Earth's magnetic field",
-          "level": 3,
-          "score": 0.2599261403083801
-        },
-        {
-          "id": "https://openalex.org/C58097730",
-          "wikidata": "https://www.wikidata.org/wiki/Q176318",
-          "display_name": "Subduction",
-          "level": 3,
-          "score": 0.19806069135665894
-        },
-        {
-          "id": "https://openalex.org/C12294951",
-          "wikidata": "https://www.wikidata.org/wiki/Q44626",
-          "display_name": "Cretaceous",
-          "level": 2,
-          "score": 0.17448553442955017
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C115260700",
-          "wikidata": "https://www.wikidata.org/wiki/Q11408",
-          "display_name": "Magnetic field",
-          "level": 2,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C121332964",
-          "wikidata": "https://www.wikidata.org/wiki/Q413",
-          "display_name": "Physics",
-          "level": 0,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C62520636",
-          "wikidata": "https://www.wikidata.org/wiki/Q944",
-          "display_name": "Quantum mechanics",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 2,
-      "locations": [
-        {
-          "id": "doi:10.1016/s0012-821x(97)00047-2",
-          "doi": "https://doi.org/10.1016/s0012-821x(97)00047-2",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/s0012-821x(97)00047-2",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S119230507",
-            "display_name": "Earth and Planetary Science Letters",
-            "issn_l": "0012-821X",
-            "issn": [
-              "0012-821X",
-              "1385-013X"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "anvur-scientific",
-              "cwts-core",
-              "dongbi-a",
-              "jufo-3",
-              "norway-2",
-              "poland-140",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Earth and Planetary Science Letters",
-          "raw_type": "journal-article"
-        },
-        {
-          "id": "pmh:oai:HAL:hal-05716833v1",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://brgm.hal.science/hal-05716833",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306402512",
-            "display_name": "HAL",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I4405252976",
-            "host_organization_name": "Centre pour la Communication Scientifique Directe",
-            "host_organization_lineage": [
-              "https://openalex.org/I4405252976"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "Earth and Planetary Science Letters, 1997, 148 (3-4), pp.553-567. &#x27E8;10.1016/S0012-821X(97)00047-2&#x27E9;",
-          "raw_type": "info:eu-repo/semantics/article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 51,
-      "referenced_works": [
-        "https://openalex.org/W119777211",
-        "https://openalex.org/W136580051",
-        "https://openalex.org/W1964408423",
-        "https://openalex.org/W1967038717",
-        "https://openalex.org/W1968474948",
-        "https://openalex.org/W1968771872",
-        "https://openalex.org/W1973714817",
-        "https://openalex.org/W1974077582",
-        "https://openalex.org/W1976987915",
-        "https://openalex.org/W1979237933",
-        "https://openalex.org/W1982640193",
-        "https://openalex.org/W1983530480",
-        "https://openalex.org/W1984254405",
-        "https://openalex.org/W1985344209",
-        "https://openalex.org/W1988625295",
-        "https://openalex.org/W1990336123",
-        "https://openalex.org/W1991232046",
-        "https://openalex.org/W2002407783",
-        "https://openalex.org/W2002950750",
-        "https://openalex.org/W2009051149",
-        "https://openalex.org/W2012567531",
-        "https://openalex.org/W2014113444",
-        "https://openalex.org/W2015180204",
-        "https://openalex.org/W2015595628",
-        "https://openalex.org/W2020691814",
-        "https://openalex.org/W2021234937",
-        "https://openalex.org/W2046762163",
-        "https://openalex.org/W2049034282",
-        "https://openalex.org/W2055721204",
-        "https://openalex.org/W2064976503",
-        "https://openalex.org/W2065576324",
-        "https://openalex.org/W2069479831",
-        "https://openalex.org/W2072193831",
-        "https://openalex.org/W2081296107",
-        "https://openalex.org/W2087743309",
-        "https://openalex.org/W2090406412",
-        "https://openalex.org/W2094133047",
-        "https://openalex.org/W2095293118",
-        "https://openalex.org/W2095800081",
-        "https://openalex.org/W2104584561",
-        "https://openalex.org/W2128121900",
-        "https://openalex.org/W2130412303",
-        "https://openalex.org/W2135985426",
-        "https://openalex.org/W2145539962",
-        "https://openalex.org/W2154463579",
-        "https://openalex.org/W2296273151",
-        "https://openalex.org/W2335760118",
-        "https://openalex.org/W2922197177",
-        "https://openalex.org/W2996985536",
-        "https://openalex.org/W4237369520",
-        "https://openalex.org/W7060730362"
-      ],
-      "related_works": [
-        "https://openalex.org/W1979237933",
-        "https://openalex.org/W2155656263",
-        "https://openalex.org/W109393841",
-        "https://openalex.org/W2009456192",
-        "https://openalex.org/W1996290160",
-        "https://openalex.org/W186374628",
-        "https://openalex.org/W2086027298",
-        "https://openalex.org/W1515777515",
-        "https://openalex.org/W4408309341",
-        "https://openalex.org/W2071736235"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2127288366",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2012,
-          "cited_by_count": 3
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W2140709095",
-      "doi": "https://doi.org/10.1016/s0040-1951(96)00224-7",
-      "title": "Stratigraphy and sequence stratigraphy of the Moscovian in the Donets basin",
-      "display_name": "Stratigraphy and sequence stratigraphy of the Moscovian in the Donets basin",
-      "alternate_titles": [],
-      "publication_year": 1996,
-      "publication_date": "1996-12-01",
-      "publication_date_precision": "month",
-      "ids": {
-        "openalex": "https://openalex.org/W2140709095",
-        "doi": "https://doi.org/10.1016/s0040-1951(96)00224-7",
-        "mag": "2140709095"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/s0040-1951(96)00224-7",
-        "doi": "https://doi.org/10.1016/s0040-1951(96)00224-7",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/s0040-1951(96)00224-7",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S195250905",
-          "display_name": "Tectonophysics",
-          "issn_l": "0040-1951",
-          "issn": [
-            "0040-1951",
-            "1879-3266"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "anvur-scientific",
-            "cwts-core",
-            "dongbi-b",
-            "jufo-1",
-            "norway-1",
-            "poland-140",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Tectonophysics",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2140709095"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5052512742",
-            "display_name": "Alain Izart",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6922-0683",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6922-0683"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "A. Izart",
-          "raw_affiliation_strings": [
-            "Laboratoire de géologie des ensembles sédimentaires, Universitéde Nancy I, UMR CNRS 5561, B.P. 239, 54506 Vandoeuvre les Nancy, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Laboratoire de géologie des ensembles sédimentaires, Universitéde Nancy I, UMR CNRS 5561, B.P. 239, 54506 Vandoeuvre les Nancy, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5008464620",
-            "display_name": "Céline Briand",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210158893",
-              "display_name": "Bureau de Recherches Géologiques et Minières",
-              "ror": "https://ror.org/05hnb7x64",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I4210158893"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "C. Briand",
-          "raw_affiliation_strings": [
-            "BRGM-SGN/GEO, B.P. 6009, 45060 Orléans Cedex 2, France",
-            "Laboratoire de géologie des ensembles sédimentaires, Universitéde Nancy I, UMR CNRS 5561, B.P. 239, 54506 Vandoeuvre les Nancy, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "BRGM-SGN/GEO, B.P. 6009, 45060 Orléans Cedex 2, France",
-              "institution_ids": [
-                "https://openalex.org/I4210158893"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Laboratoire de géologie des ensembles sédimentaires, Universitéde Nancy I, UMR CNRS 5561, B.P. 239, 54506 Vandoeuvre les Nancy, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5038965329",
-            "display_name": "Denis Vaslet",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210158893",
-              "display_name": "Bureau de Recherches Géologiques et Minières",
-              "ror": "https://ror.org/05hnb7x64",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I4210158893"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "D. Vaslet",
-          "raw_affiliation_strings": [
-            "BRGM-SGN/GEO, B.P. 6009, 45060 Orléans Cedex 2, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "BRGM-SGN/GEO, B.P. 6009, 45060 Orléans Cedex 2, France",
-              "institution_ids": [
-                "https://openalex.org/I4210158893"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5022478113",
-            "display_name": "Daniel Vachard",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-1680-3767",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-1680-3767"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "D. Vachard",
-          "raw_affiliation_strings": [
-            "Laboratoire de Paléontologie, Universitéde Sciences et Technologies de Lille, URA CNRS 1365, 59655 Villeneuve d'Ascq Cedex, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Laboratoire de Paléontologie, Universitéde Sciences et Technologies de Lille, URA CNRS 1365, 59655 Villeneuve d'Ascq Cedex, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5036030854",
-            "display_name": "Robert Coquel",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I1294671590",
-              "display_name": "Centre National de la Recherche Scientifique",
-              "ror": "https://ror.org/02feahw73",
-              "country_code": "FR",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1294671590"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "R. Coquel",
-          "raw_affiliation_strings": [
-            "Laboratoire de Paléontologie, Universitéde Sciences et Technologies de Lille, URA CNRS 1365, 59655 Villeneuve d'Ascq Cedex, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Laboratoire de Paléontologie, Universitéde Sciences et Technologies de Lille, URA CNRS 1365, 59655 Villeneuve d'Ascq Cedex, France",
-              "institution_ids": [
-                "https://openalex.org/I1294671590"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5112438342",
-            "display_name": "Alexander Maslo",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I149851306",
-              "display_name": "National Academy of Sciences of Ukraine",
-              "ror": "https://ror.org/00je4t102",
-              "country_code": "UA",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I149851306"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I4210148445",
-              "display_name": "Institute of Geological Sciences",
-              "ror": "https://ror.org/054bsq212",
-              "country_code": "UA",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I149851306",
-                "https://openalex.org/I4210148445"
-              ]
-            }
-          ],
-          "countries": [
-            "UA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "A. Maslo",
-          "raw_affiliation_strings": [
-            "National Academy of Sciences of Ukraine, Institute of Geological Sciences, 55b Chaklov street, 252601 Kiev, Ukraine"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "National Academy of Sciences of Ukraine, Institute of Geological Sciences, 55b Chaklov street, 252601 Kiev, Ukraine",
-              "institution_ids": [
-                "https://openalex.org/I149851306",
-                "https://openalex.org/I4210148445"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 4,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5052512742"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I1294671590"
-      ],
-      "apc_list": {
-        "value": 3190,
-        "currency": "USD",
-        "value_usd": 3190
-      },
-      "apc_paid": null,
-      "fwci": 4.2432,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 66,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.9255406,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 93,
-        "max": 94
-      },
-      "biblio": {
-        "volume": "268",
-        "issue": "1-4",
-        "first_page": "189",
-        "last_page": "209"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10965",
-        "display_name": "Geological formations and processes",
-        "score": 0.7753999829292297,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.7753999829292297,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.14010000228881836,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0.07079999893903732,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/moscovian",
-          "display_name": "Moscovian",
-          "score": 0.9950000047683716
-        },
-        {
-          "id": "https://openalex.org/keywords/donbas",
-          "display_name": "Donbas",
-          "score": 0.8709999918937683
-        },
-        {
-          "id": "https://openalex.org/keywords/sequence-stratigraphy",
-          "display_name": "sequence stratigraphy",
-          "score": 0.9810000061988831
-        },
-        {
-          "id": "https://openalex.org/keywords/fusulinids",
-          "display_name": "fusulinids",
-          "score": 0.7049999833106995
-        },
-        {
-          "id": "https://openalex.org/keywords/palynomorphs",
-          "display_name": "palynomorphs",
-          "score": 0.9929999709129333
-        },
-        {
-          "id": "https://openalex.org/keywords/permian-stratigraphy",
-          "display_name": "Permian stratigraphy",
-          "score": 0.6259999871253967
-        },
-        {
-          "id": "https://openalex.org/keywords/second-order-sequences",
-          "display_name": "second-order sequences",
-          "score": 0.7080000042915344
-        },
-        {
-          "id": "https://openalex.org/keywords/fourth-order-sequences",
-          "display_name": "fourth-order sequences",
-          "score": 0.8820000290870667
-        },
-        {
-          "id": "https://openalex.org/keywords/systems-tracts",
-          "display_name": "systems tracts",
-          "score": 0.6809999942779541
-        },
-        {
-          "id": "https://openalex.org/keywords/fluvial-sandstones",
-          "display_name": "fluvial sandstones",
-          "score": 0.9390000104904175
-        },
-        {
-          "id": "https://openalex.org/keywords/deltaic-facies",
-          "display_name": "deltaic facies",
-          "score": 0.902999997138977
-        },
-        {
-          "id": "https://openalex.org/keywords/coal-seams",
-          "display_name": "coal seams",
-          "score": 0.6259999871253967
-        },
-        {
-          "id": "https://openalex.org/keywords/bashkirian",
-          "display_name": "Bashkirian",
-          "score": 0.6690000295639038
-        },
-        {
-          "id": "https://openalex.org/keywords/tectonic-subsidence",
-          "display_name": "tectonic subsidence",
-          "score": 0.8270000219345093
-        },
-        {
-          "id": "https://openalex.org/keywords/eustasy",
-          "display_name": "eustasy",
-          "score": 0.8270000219345093
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8840301036834717
-        },
-        {
-          "id": "https://openalex.org/C42907665",
-          "wikidata": "https://www.wikidata.org/wiki/Q1732190",
-          "display_name": "Sequence stratigraphy",
-          "level": 4,
-          "score": 0.8002135753631592
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.7798929214477539
-        },
-        {
-          "id": "https://openalex.org/C146588470",
-          "wikidata": "https://www.wikidata.org/wiki/Q742139",
-          "display_name": "Facies",
-          "level": 3,
-          "score": 0.697050154209137
-        },
-        {
-          "id": "https://openalex.org/C165730261",
-          "wikidata": "https://www.wikidata.org/wiki/Q442402",
-          "display_name": "Westphalian sovereignty",
-          "level": 4,
-          "score": 0.6769959926605225
-        },
-        {
-          "id": "https://openalex.org/C2777620812",
-          "wikidata": "https://www.wikidata.org/wiki/Q904896",
-          "display_name": "Transgressive",
-          "level": 4,
-          "score": 0.6550203561782837
-        },
-        {
-          "id": "https://openalex.org/C112959462",
-          "wikidata": "https://www.wikidata.org/wiki/Q1434465",
-          "display_name": "Fluvial",
-          "level": 3,
-          "score": 0.652906060218811
-        },
-        {
-          "id": "https://openalex.org/C2778112365",
-          "wikidata": "https://www.wikidata.org/wiki/Q3511065",
-          "display_name": "Sequence (biology)",
-          "level": 2,
-          "score": 0.5683769583702087
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.5256218314170837
-        },
-        {
-          "id": "https://openalex.org/C2781291010",
-          "wikidata": "https://www.wikidata.org/wiki/Q178580",
-          "display_name": "Period (music)",
-          "level": 2,
-          "score": 0.45337599515914917
-        },
-        {
-          "id": "https://openalex.org/C193298577",
-          "wikidata": "https://www.wikidata.org/wiki/Q1934351",
-          "display_name": "Isopach map",
-          "level": 4,
-          "score": 0.45317038893699646
-        },
-        {
-          "id": "https://openalex.org/C109281948",
-          "wikidata": "https://www.wikidata.org/wiki/Q134783",
-          "display_name": "Stratigraphy",
-          "level": 3,
-          "score": 0.4340786933898926
-        },
-        {
-          "id": "https://openalex.org/C149918038",
-          "wikidata": "https://www.wikidata.org/wiki/Q133738",
-          "display_name": "Carboniferous",
-          "level": 3,
-          "score": 0.21129551529884338
-        },
-        {
-          "id": "https://openalex.org/C77928131",
-          "wikidata": "https://www.wikidata.org/wiki/Q193343",
-          "display_name": "Tectonics",
-          "level": 2,
-          "score": 0.05536067485809326
-        },
-        {
-          "id": "https://openalex.org/C54355233",
-          "wikidata": "https://www.wikidata.org/wiki/Q7162",
-          "display_name": "Genetics",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C121332964",
-          "wikidata": "https://www.wikidata.org/wiki/Q413",
-          "display_name": "Physics",
-          "level": 0,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C24890656",
-          "wikidata": "https://www.wikidata.org/wiki/Q82811",
-          "display_name": "Acoustics",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C86803240",
-          "wikidata": "https://www.wikidata.org/wiki/Q420",
-          "display_name": "Biology",
-          "level": 0,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 2,
-      "locations": [
-        {
-          "id": "doi:10.1016/s0040-1951(96)00224-7",
-          "doi": "https://doi.org/10.1016/s0040-1951(96)00224-7",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/s0040-1951(96)00224-7",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S195250905",
-            "display_name": "Tectonophysics",
-            "issn_l": "0040-1951",
-            "issn": [
-              "0040-1951",
-              "1879-3266"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "anvur-scientific",
-              "cwts-core",
-              "dongbi-b",
-              "jufo-1",
-              "norway-1",
-              "poland-140",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Tectonophysics",
-          "raw_type": "journal-article"
-        },
-        {
-          "id": "pmh:oai:HAL:hal-05716511v1",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://brgm.hal.science/hal-05716511",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306402512",
-            "display_name": "HAL",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I4405252976",
-            "host_organization_name": "Centre pour la Communication Scientifique Directe",
-            "host_organization_lineage": [
-              "https://openalex.org/I4405252976"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "Tectonophysics, 1996, 268 (1-4), pp.189-209. &#x27E8;10.1016/S0040-1951(96)00224-7&#x27E9;",
-          "raw_type": "info:eu-repo/semantics/article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320323731",
-          "display_name": "Bureau de Recherches Géologiques et Minières",
-          "ror": "https://ror.org/05hnb7x64"
-        }
-      ],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 13,
-      "referenced_works": [
-        "https://openalex.org/W1519704578",
-        "https://openalex.org/W1531564031",
-        "https://openalex.org/W1575027199",
-        "https://openalex.org/W1587379962",
-        "https://openalex.org/W1997760421",
-        "https://openalex.org/W2033809032",
-        "https://openalex.org/W2053131121",
-        "https://openalex.org/W2069792062",
-        "https://openalex.org/W2135852905",
-        "https://openalex.org/W2141103195",
-        "https://openalex.org/W2217714277",
-        "https://openalex.org/W2566470046",
-        "https://openalex.org/W4232879909"
-      ],
-      "related_works": [
-        "https://openalex.org/W2217680046",
-        "https://openalex.org/W2060772399",
-        "https://openalex.org/W38084330",
-        "https://openalex.org/W2903474186",
-        "https://openalex.org/W3111702824",
-        "https://openalex.org/W2278187305",
-        "https://openalex.org/W2114862798",
-        "https://openalex.org/W2098336434",
-        "https://openalex.org/W291989403",
-        "https://openalex.org/W2075099684"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2140709095",
-      "counts_by_year": [
-        {
-          "year": 2025,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 5
-        },
-        {
-          "year": 2012,
-          "cited_by_count": 4
-        }
-      ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -13416,13 +11704,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5991,
+      "fwci": 2.5897,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 66,
+      "cited_by_count": 69,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89370465,
+        "value": 0.8931163,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14224,8 +12512,1743 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2019-07-12T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2127288366",
+      "doi": "https://doi.org/10.1016/s0012-821x(97)00047-2",
+      "title": "Paleomagnetic results from Saudi Arabia and the Permo-Triassic Pangea configuration",
+      "display_name": "Paleomagnetic results from Saudi Arabia and the Permo-Triassic Pangea configuration",
+      "alternate_titles": [],
+      "publication_year": 1997,
+      "publication_date": "1997-05-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W2127288366",
+        "doi": "https://doi.org/10.1016/s0012-821x(97)00047-2",
+        "mag": "2127288366"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/s0012-821x(97)00047-2",
+        "doi": "https://doi.org/10.1016/s0012-821x(97)00047-2",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/s0012-821x(97)00047-2",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S119230507",
+          "display_name": "Earth and Planetary Science Letters",
+          "issn_l": "0012-821X",
+          "issn": [
+            "0012-821X",
+            "1385-013X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Earth and Planetary Science Letters",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2127288366"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5007649810",
+            "display_name": "F. Torcq",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I148261361",
+              "display_name": "Institut de physique du globe de Paris",
+              "ror": "https://ror.org/004gzqz66",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I148261361",
+                "https://openalex.org/I204730241",
+                "https://openalex.org/I4210148025"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "F TORCQ",
+          "raw_affiliation_strings": [
+            "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France",
+              "institution_ids": [
+                "https://openalex.org/I148261361"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5018042007",
+            "display_name": "Jean Besse",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7319-9450",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7319-9450"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I148261361",
+              "display_name": "Institut de physique du globe de Paris",
+              "ror": "https://ror.org/004gzqz66",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I148261361",
+                "https://openalex.org/I204730241",
+                "https://openalex.org/I4210148025"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "J BESSE",
+          "raw_affiliation_strings": [
+            "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France",
+              "institution_ids": [
+                "https://openalex.org/I148261361"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5038965329",
+            "display_name": "Denis Vaslet",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210158893",
+              "display_name": "Bureau de Recherches Géologiques et Minières",
+              "ror": "https://ror.org/05hnb7x64",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I4210158893"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "D VASLET",
+          "raw_affiliation_strings": [
+            "Service Géologique National, Bureau de Recherches Géologiques et Minières, Orléans ,France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Service Géologique National, Bureau de Recherches Géologiques et Minières, Orléans ,France",
+              "institution_ids": [
+                "https://openalex.org/I4210158893"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5108539762",
+            "display_name": "Jean Marcoux",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I148261361",
+              "display_name": "Institut de physique du globe de Paris",
+              "ror": "https://ror.org/004gzqz66",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I148261361",
+                "https://openalex.org/I204730241",
+                "https://openalex.org/I4210148025"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "J MARCOUX",
+          "raw_affiliation_strings": [
+            "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France",
+              "institution_ids": [
+                "https://openalex.org/I148261361"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5110354764",
+            "display_name": "Luc-Emmanuel Ricou",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I148261361",
+              "display_name": "Institut de physique du globe de Paris",
+              "ror": "https://ror.org/004gzqz66",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I148261361",
+                "https://openalex.org/I204730241",
+                "https://openalex.org/I4210148025"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "L RICOU",
+          "raw_affiliation_strings": [
+            "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laboratoire de Paléomagnétisme, Institut de Physique du Globe de Paris, 4 place Jussieu, 75252 Paris ,France",
+              "institution_ids": [
+                "https://openalex.org/I148261361"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5055304725",
+            "display_name": "Mohammed Halawani",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "M HALAWANI",
+          "raw_affiliation_strings": [
+            "Directorate General of Mineral Resources, Jeddah ,Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Directorate General of Mineral Resources, Jeddah ,Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5074229448",
+            "display_name": "M BASAHEL",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "M BASAHEL",
+          "raw_affiliation_strings": [
+            "Directorate General of Mineral Resources, Jeddah ,Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Directorate General of Mineral Resources, Jeddah ,Saudi Arabia",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5007649810"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I148261361"
+      ],
+      "apc_list": {
+        "value": 4670,
+        "currency": "USD",
+        "value_usd": 4670
+      },
+      "apc_paid": null,
+      "fwci": 1.9001,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 68,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.82547459,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 93,
+        "max": 94
+      },
+      "biblio": {
+        "volume": "148",
+        "issue": "3-4",
+        "first_page": "553",
+        "last_page": "567"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T11786",
+        "display_name": "Geomagnetism and Paleomagnetism Studies",
+        "score": 0.9940999746322632,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1908",
+          "display_name": "Geophysics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T11786",
+          "display_name": "Geomagnetism and Paleomagnetism Studies",
+          "score": 0.9940999746322632,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.0032999999821186066,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13177",
+          "display_name": "Geological and Geophysical Studies",
+          "score": 0.0010999999940395355,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/permian-triassic",
+          "display_name": "Permo-Triassic",
+          "score": 0.8790000081062317
+        },
+        {
+          "id": "https://openalex.org/keywords/paleomagnetic-poles",
+          "display_name": "paleomagnetic poles",
+          "score": 0.7620000243186951
+        },
+        {
+          "id": "https://openalex.org/keywords/gondwana",
+          "display_name": "Gondwana",
+          "score": 0.7599999904632568
+        },
+        {
+          "id": "https://openalex.org/keywords/laurussia",
+          "display_name": "Laurussia",
+          "score": 0.9419999718666077
+        },
+        {
+          "id": "https://openalex.org/keywords/remagnetization",
+          "display_name": "remagnetization",
+          "score": 0.578000009059906
+        },
+        {
+          "id": "https://openalex.org/keywords/high-temperature-magnetization",
+          "display_name": "high-temperature magnetization",
+          "score": 0.7459999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/magnetite",
+          "display_name": "magnetite",
+          "score": 0.7509999871253967
+        },
+        {
+          "id": "https://openalex.org/keywords/hematite",
+          "display_name": "hematite",
+          "score": 0.9800000190734863
+        },
+        {
+          "id": "https://openalex.org/keywords/permian-triassic-boundary",
+          "display_name": "Permian-Triassic boundary",
+          "score": 0.7910000085830688
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.9151322841644287
+        },
+        {
+          "id": "https://openalex.org/C189479680",
+          "wikidata": "https://www.wikidata.org/wiki/Q853422",
+          "display_name": "Paleomagnetism",
+          "level": 2,
+          "score": 0.9093488454818726
+        },
+        {
+          "id": "https://openalex.org/C2781148125",
+          "wikidata": "https://www.wikidata.org/wiki/Q80583",
+          "display_name": "Gondwana",
+          "level": 3,
+          "score": 0.8278409242630005
+        },
+        {
+          "id": "https://openalex.org/C83365034",
+          "wikidata": "https://www.wikidata.org/wiki/Q76402",
+          "display_name": "Permian",
+          "level": 3,
+          "score": 0.8228559494018555
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.8047991991043091
+        },
+        {
+          "id": "https://openalex.org/C2781121502",
+          "wikidata": "https://www.wikidata.org/wiki/Q4780930",
+          "display_name": "Apparent polar wander",
+          "level": 3,
+          "score": 0.7361319065093994
+        },
+        {
+          "id": "https://openalex.org/C2781229967",
+          "wikidata": "https://www.wikidata.org/wiki/Q1075885",
+          "display_name": "Early Triassic",
+          "level": 4,
+          "score": 0.6174089908599854
+        },
+        {
+          "id": "https://openalex.org/C109428209",
+          "wikidata": "https://www.wikidata.org/wiki/Q348567",
+          "display_name": "Geomagnetic pole",
+          "level": 4,
+          "score": 0.5741711854934692
+        },
+        {
+          "id": "https://openalex.org/C85124164",
+          "wikidata": "https://www.wikidata.org/wiki/Q2065586",
+          "display_name": "Red beds",
+          "level": 3,
+          "score": 0.5243502259254456
+        },
+        {
+          "id": "https://openalex.org/C202783661",
+          "wikidata": "https://www.wikidata.org/wiki/Q83222",
+          "display_name": "Mesozoic",
+          "level": 3,
+          "score": 0.5066157579421997
+        },
+        {
+          "id": "https://openalex.org/C13106087",
+          "wikidata": "https://www.wikidata.org/wiki/Q75507",
+          "display_name": "Paleozoic",
+          "level": 2,
+          "score": 0.4623135030269623
+        },
+        {
+          "id": "https://openalex.org/C114749048",
+          "wikidata": "https://www.wikidata.org/wiki/Q7209105",
+          "display_name": "Polar wander",
+          "level": 3,
+          "score": 0.4597926139831543
+        },
+        {
+          "id": "https://openalex.org/C2777598122",
+          "wikidata": "https://www.wikidata.org/wiki/Q208136",
+          "display_name": "Tethys Ocean",
+          "level": 4,
+          "score": 0.411998450756073
+        },
+        {
+          "id": "https://openalex.org/C77928131",
+          "wikidata": "https://www.wikidata.org/wiki/Q193343",
+          "display_name": "Tectonics",
+          "level": 2,
+          "score": 0.3216764032840729
+        },
+        {
+          "id": "https://openalex.org/C199635899",
+          "wikidata": "https://www.wikidata.org/wiki/Q6500960",
+          "display_name": "Earth's magnetic field",
+          "level": 3,
+          "score": 0.2599261403083801
+        },
+        {
+          "id": "https://openalex.org/C58097730",
+          "wikidata": "https://www.wikidata.org/wiki/Q176318",
+          "display_name": "Subduction",
+          "level": 3,
+          "score": 0.19806069135665894
+        },
+        {
+          "id": "https://openalex.org/C12294951",
+          "wikidata": "https://www.wikidata.org/wiki/Q44626",
+          "display_name": "Cretaceous",
+          "level": 2,
+          "score": 0.17448553442955017
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C115260700",
+          "wikidata": "https://www.wikidata.org/wiki/Q11408",
+          "display_name": "Magnetic field",
+          "level": 2,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C121332964",
+          "wikidata": "https://www.wikidata.org/wiki/Q413",
+          "display_name": "Physics",
+          "level": 0,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C62520636",
+          "wikidata": "https://www.wikidata.org/wiki/Q944",
+          "display_name": "Quantum mechanics",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.1016/s0012-821x(97)00047-2",
+          "doi": "https://doi.org/10.1016/s0012-821x(97)00047-2",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/s0012-821x(97)00047-2",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S119230507",
+            "display_name": "Earth and Planetary Science Letters",
+            "issn_l": "0012-821X",
+            "issn": [
+              "0012-821X",
+              "1385-013X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-a",
+              "jufo-3",
+              "norway-2",
+              "poland-140",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Earth and Planetary Science Letters",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:HAL:hal-05716833v1",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://brgm.hal.science/hal-05716833",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306402512",
+            "display_name": "HAL",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I4405252976",
+            "host_organization_name": "Centre pour la Communication Scientifique Directe",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405252976"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "Earth and Planetary Science Letters, 1997, 148 (3-4), pp.553-567. &#x27E8;10.1016/S0012-821X(97)00047-2&#x27E9;",
+          "raw_type": "info:eu-repo/semantics/article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 51,
+      "referenced_works": [
+        "https://openalex.org/W119777211",
+        "https://openalex.org/W136580051",
+        "https://openalex.org/W1964408423",
+        "https://openalex.org/W1967038717",
+        "https://openalex.org/W1968474948",
+        "https://openalex.org/W1968771872",
+        "https://openalex.org/W1973714817",
+        "https://openalex.org/W1974077582",
+        "https://openalex.org/W1976987915",
+        "https://openalex.org/W1979237933",
+        "https://openalex.org/W1982640193",
+        "https://openalex.org/W1983530480",
+        "https://openalex.org/W1984254405",
+        "https://openalex.org/W1985344209",
+        "https://openalex.org/W1988625295",
+        "https://openalex.org/W1990336123",
+        "https://openalex.org/W1991232046",
+        "https://openalex.org/W2002407783",
+        "https://openalex.org/W2002950750",
+        "https://openalex.org/W2009051149",
+        "https://openalex.org/W2012567531",
+        "https://openalex.org/W2014113444",
+        "https://openalex.org/W2015180204",
+        "https://openalex.org/W2015595628",
+        "https://openalex.org/W2020691814",
+        "https://openalex.org/W2021234937",
+        "https://openalex.org/W2046762163",
+        "https://openalex.org/W2049034282",
+        "https://openalex.org/W2055721204",
+        "https://openalex.org/W2064976503",
+        "https://openalex.org/W2065576324",
+        "https://openalex.org/W2069479831",
+        "https://openalex.org/W2072193831",
+        "https://openalex.org/W2081296107",
+        "https://openalex.org/W2087743309",
+        "https://openalex.org/W2090406412",
+        "https://openalex.org/W2094133047",
+        "https://openalex.org/W2095293118",
+        "https://openalex.org/W2095800081",
+        "https://openalex.org/W2104584561",
+        "https://openalex.org/W2128121900",
+        "https://openalex.org/W2130412303",
+        "https://openalex.org/W2135985426",
+        "https://openalex.org/W2145539962",
+        "https://openalex.org/W2154463579",
+        "https://openalex.org/W2296273151",
+        "https://openalex.org/W2335760118",
+        "https://openalex.org/W2922197177",
+        "https://openalex.org/W2996985536",
+        "https://openalex.org/W4237369520",
+        "https://openalex.org/W7060730362"
+      ],
+      "related_works": [
+        "https://openalex.org/W1979237933",
+        "https://openalex.org/W2155656263",
+        "https://openalex.org/W109393841",
+        "https://openalex.org/W2009456192",
+        "https://openalex.org/W1996290160",
+        "https://openalex.org/W186374628",
+        "https://openalex.org/W2086027298",
+        "https://openalex.org/W1515777515",
+        "https://openalex.org/W4408309341",
+        "https://openalex.org/W2071736235"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2127288366",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 3
+        }
+      ],
+      "updated_date": "2026-12-10T08:27:13.731797",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2140709095",
+      "doi": "https://doi.org/10.1016/s0040-1951(96)00224-7",
+      "title": "Stratigraphy and sequence stratigraphy of the Moscovian in the Donets basin",
+      "display_name": "Stratigraphy and sequence stratigraphy of the Moscovian in the Donets basin",
+      "alternate_titles": [],
+      "publication_year": 1996,
+      "publication_date": "1996-12-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W2140709095",
+        "doi": "https://doi.org/10.1016/s0040-1951(96)00224-7",
+        "mag": "2140709095"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/s0040-1951(96)00224-7",
+        "doi": "https://doi.org/10.1016/s0040-1951(96)00224-7",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/s0040-1951(96)00224-7",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S195250905",
+          "display_name": "Tectonophysics",
+          "issn_l": "0040-1951",
+          "issn": [
+            "0040-1951",
+            "1879-3266"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Tectonophysics",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2140709095"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5052512742",
+            "display_name": "Alain Izart",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6922-0683",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6922-0683"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "A. Izart",
+          "raw_affiliation_strings": [
+            "Laboratoire de géologie des ensembles sédimentaires, Universitéde Nancy I, UMR CNRS 5561, B.P. 239, 54506 Vandoeuvre les Nancy, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laboratoire de géologie des ensembles sédimentaires, Universitéde Nancy I, UMR CNRS 5561, B.P. 239, 54506 Vandoeuvre les Nancy, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5008464620",
+            "display_name": "Céline Briand",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210158893",
+              "display_name": "Bureau de Recherches Géologiques et Minières",
+              "ror": "https://ror.org/05hnb7x64",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I4210158893"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "C. Briand",
+          "raw_affiliation_strings": [
+            "BRGM-SGN/GEO, B.P. 6009, 45060 Orléans Cedex 2, France",
+            "Laboratoire de géologie des ensembles sédimentaires, Universitéde Nancy I, UMR CNRS 5561, B.P. 239, 54506 Vandoeuvre les Nancy, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "BRGM-SGN/GEO, B.P. 6009, 45060 Orléans Cedex 2, France",
+              "institution_ids": [
+                "https://openalex.org/I4210158893"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Laboratoire de géologie des ensembles sédimentaires, Universitéde Nancy I, UMR CNRS 5561, B.P. 239, 54506 Vandoeuvre les Nancy, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5038965329",
+            "display_name": "Denis Vaslet",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210158893",
+              "display_name": "Bureau de Recherches Géologiques et Minières",
+              "ror": "https://ror.org/05hnb7x64",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I4210158893"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "D. Vaslet",
+          "raw_affiliation_strings": [
+            "BRGM-SGN/GEO, B.P. 6009, 45060 Orléans Cedex 2, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "BRGM-SGN/GEO, B.P. 6009, 45060 Orléans Cedex 2, France",
+              "institution_ids": [
+                "https://openalex.org/I4210158893"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5022478113",
+            "display_name": "Daniel Vachard",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1680-3767",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1680-3767"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "D. Vachard",
+          "raw_affiliation_strings": [
+            "Laboratoire de Paléontologie, Universitéde Sciences et Technologies de Lille, URA CNRS 1365, 59655 Villeneuve d'Ascq Cedex, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laboratoire de Paléontologie, Universitéde Sciences et Technologies de Lille, URA CNRS 1365, 59655 Villeneuve d'Ascq Cedex, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5036030854",
+            "display_name": "Robert Coquel",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "R. Coquel",
+          "raw_affiliation_strings": [
+            "Laboratoire de Paléontologie, Universitéde Sciences et Technologies de Lille, URA CNRS 1365, 59655 Villeneuve d'Ascq Cedex, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laboratoire de Paléontologie, Universitéde Sciences et Technologies de Lille, URA CNRS 1365, 59655 Villeneuve d'Ascq Cedex, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5112438342",
+            "display_name": "Alexander Maslo",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I149851306",
+              "display_name": "National Academy of Sciences of Ukraine",
+              "ror": "https://ror.org/00je4t102",
+              "country_code": "UA",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I149851306"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210148445",
+              "display_name": "Institute of Geological Sciences",
+              "ror": "https://ror.org/054bsq212",
+              "country_code": "UA",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I149851306",
+                "https://openalex.org/I4210148445"
+              ]
+            }
+          ],
+          "countries": [
+            "UA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "A. Maslo",
+          "raw_affiliation_strings": [
+            "National Academy of Sciences of Ukraine, Institute of Geological Sciences, 55b Chaklov street, 252601 Kiev, Ukraine"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "National Academy of Sciences of Ukraine, Institute of Geological Sciences, 55b Chaklov street, 252601 Kiev, Ukraine",
+              "institution_ids": [
+                "https://openalex.org/I149851306",
+                "https://openalex.org/I4210148445"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 4,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5052512742"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I1294671590"
+      ],
+      "apc_list": {
+        "value": 3190,
+        "currency": "USD",
+        "value_usd": 3190
+      },
+      "apc_paid": null,
+      "fwci": 4.2565,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 68,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.92593344,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 93,
+        "max": 94
+      },
+      "biblio": {
+        "volume": "268",
+        "issue": "1-4",
+        "first_page": "189",
+        "last_page": "209"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10965",
+        "display_name": "Geological formations and processes",
+        "score": 0.7753999829292297,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1904",
+          "display_name": "Earth-Surface Processes"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.7753999829292297,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.14010000228881836,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0.07079999893903732,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/moscovian",
+          "display_name": "Moscovian",
+          "score": 0.9950000047683716
+        },
+        {
+          "id": "https://openalex.org/keywords/donbas",
+          "display_name": "Donbas",
+          "score": 0.8709999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/sequence-stratigraphy",
+          "display_name": "sequence stratigraphy",
+          "score": 0.9810000061988831
+        },
+        {
+          "id": "https://openalex.org/keywords/fusulinids",
+          "display_name": "fusulinids",
+          "score": 0.7049999833106995
+        },
+        {
+          "id": "https://openalex.org/keywords/palynomorphs",
+          "display_name": "palynomorphs",
+          "score": 0.9929999709129333
+        },
+        {
+          "id": "https://openalex.org/keywords/permian-stratigraphy",
+          "display_name": "Permian stratigraphy",
+          "score": 0.6259999871253967
+        },
+        {
+          "id": "https://openalex.org/keywords/second-order-sequences",
+          "display_name": "second-order sequences",
+          "score": 0.7080000042915344
+        },
+        {
+          "id": "https://openalex.org/keywords/fourth-order-sequences",
+          "display_name": "fourth-order sequences",
+          "score": 0.8820000290870667
+        },
+        {
+          "id": "https://openalex.org/keywords/systems-tracts",
+          "display_name": "systems tracts",
+          "score": 0.6809999942779541
+        },
+        {
+          "id": "https://openalex.org/keywords/fluvial-sandstones",
+          "display_name": "fluvial sandstones",
+          "score": 0.9390000104904175
+        },
+        {
+          "id": "https://openalex.org/keywords/deltaic-facies",
+          "display_name": "deltaic facies",
+          "score": 0.902999997138977
+        },
+        {
+          "id": "https://openalex.org/keywords/coal-seams",
+          "display_name": "coal seams",
+          "score": 0.6259999871253967
+        },
+        {
+          "id": "https://openalex.org/keywords/bashkirian",
+          "display_name": "Bashkirian",
+          "score": 0.6690000295639038
+        },
+        {
+          "id": "https://openalex.org/keywords/tectonic-subsidence",
+          "display_name": "tectonic subsidence",
+          "score": 0.8270000219345093
+        },
+        {
+          "id": "https://openalex.org/keywords/eustasy",
+          "display_name": "eustasy",
+          "score": 0.8270000219345093
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8840301036834717
+        },
+        {
+          "id": "https://openalex.org/C42907665",
+          "wikidata": "https://www.wikidata.org/wiki/Q1732190",
+          "display_name": "Sequence stratigraphy",
+          "level": 4,
+          "score": 0.8002135753631592
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.7798929214477539
+        },
+        {
+          "id": "https://openalex.org/C146588470",
+          "wikidata": "https://www.wikidata.org/wiki/Q742139",
+          "display_name": "Facies",
+          "level": 3,
+          "score": 0.697050154209137
+        },
+        {
+          "id": "https://openalex.org/C165730261",
+          "wikidata": "https://www.wikidata.org/wiki/Q442402",
+          "display_name": "Westphalian sovereignty",
+          "level": 4,
+          "score": 0.6769959926605225
+        },
+        {
+          "id": "https://openalex.org/C2777620812",
+          "wikidata": "https://www.wikidata.org/wiki/Q904896",
+          "display_name": "Transgressive",
+          "level": 4,
+          "score": 0.6550203561782837
+        },
+        {
+          "id": "https://openalex.org/C112959462",
+          "wikidata": "https://www.wikidata.org/wiki/Q1434465",
+          "display_name": "Fluvial",
+          "level": 3,
+          "score": 0.652906060218811
+        },
+        {
+          "id": "https://openalex.org/C2778112365",
+          "wikidata": "https://www.wikidata.org/wiki/Q3511065",
+          "display_name": "Sequence (biology)",
+          "level": 2,
+          "score": 0.5683769583702087
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.5256218314170837
+        },
+        {
+          "id": "https://openalex.org/C2781291010",
+          "wikidata": "https://www.wikidata.org/wiki/Q178580",
+          "display_name": "Period (music)",
+          "level": 2,
+          "score": 0.45337599515914917
+        },
+        {
+          "id": "https://openalex.org/C193298577",
+          "wikidata": "https://www.wikidata.org/wiki/Q1934351",
+          "display_name": "Isopach map",
+          "level": 4,
+          "score": 0.45317038893699646
+        },
+        {
+          "id": "https://openalex.org/C109281948",
+          "wikidata": "https://www.wikidata.org/wiki/Q134783",
+          "display_name": "Stratigraphy",
+          "level": 3,
+          "score": 0.4340786933898926
+        },
+        {
+          "id": "https://openalex.org/C149918038",
+          "wikidata": "https://www.wikidata.org/wiki/Q133738",
+          "display_name": "Carboniferous",
+          "level": 3,
+          "score": 0.21129551529884338
+        },
+        {
+          "id": "https://openalex.org/C77928131",
+          "wikidata": "https://www.wikidata.org/wiki/Q193343",
+          "display_name": "Tectonics",
+          "level": 2,
+          "score": 0.05536067485809326
+        },
+        {
+          "id": "https://openalex.org/C54355233",
+          "wikidata": "https://www.wikidata.org/wiki/Q7162",
+          "display_name": "Genetics",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C121332964",
+          "wikidata": "https://www.wikidata.org/wiki/Q413",
+          "display_name": "Physics",
+          "level": 0,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C24890656",
+          "wikidata": "https://www.wikidata.org/wiki/Q82811",
+          "display_name": "Acoustics",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C86803240",
+          "wikidata": "https://www.wikidata.org/wiki/Q420",
+          "display_name": "Biology",
+          "level": 0,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.1016/s0040-1951(96)00224-7",
+          "doi": "https://doi.org/10.1016/s0040-1951(96)00224-7",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/s0040-1951(96)00224-7",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S195250905",
+            "display_name": "Tectonophysics",
+            "issn_l": "0040-1951",
+            "issn": [
+              "0040-1951",
+              "1879-3266"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-b",
+              "jufo-1",
+              "norway-1",
+              "poland-140",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Tectonophysics",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:HAL:hal-05716511v1",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://brgm.hal.science/hal-05716511",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306402512",
+            "display_name": "HAL",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I4405252976",
+            "host_organization_name": "Centre pour la Communication Scientifique Directe",
+            "host_organization_lineage": [
+              "https://openalex.org/I4405252976"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "Tectonophysics, 1996, 268 (1-4), pp.189-209. &#x27E8;10.1016/S0040-1951(96)00224-7&#x27E9;",
+          "raw_type": "info:eu-repo/semantics/article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320323731",
+          "display_name": "Bureau de Recherches Géologiques et Minières",
+          "ror": "https://ror.org/05hnb7x64"
+        }
+      ],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 13,
+      "referenced_works": [
+        "https://openalex.org/W1519704578",
+        "https://openalex.org/W1531564031",
+        "https://openalex.org/W1575027199",
+        "https://openalex.org/W1587379962",
+        "https://openalex.org/W1997760421",
+        "https://openalex.org/W2033809032",
+        "https://openalex.org/W2053131121",
+        "https://openalex.org/W2069792062",
+        "https://openalex.org/W2135852905",
+        "https://openalex.org/W2141103195",
+        "https://openalex.org/W2217714277",
+        "https://openalex.org/W2566470046",
+        "https://openalex.org/W4232879909"
+      ],
+      "related_works": [
+        "https://openalex.org/W2217680046",
+        "https://openalex.org/W2060772399",
+        "https://openalex.org/W38084330",
+        "https://openalex.org/W2903474186",
+        "https://openalex.org/W3111702824",
+        "https://openalex.org/W2278187305",
+        "https://openalex.org/W2114862798",
+        "https://openalex.org/W2098336434",
+        "https://openalex.org/W291989403",
+        "https://openalex.org/W2075099684"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2140709095",
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 4
+        }
+      ],
+      "updated_date": "2026-12-10T08:27:13.731797",
+      "created_date": "2016-06-24T00:00:00"
     },
     {
       "id": "https://openalex.org/W1989814715",
@@ -14801,19 +14824,19 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 1.547,
+      "fwci": 2.3099,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 53,
+      "cited_by_count": 57,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79857579,
+        "value": 0.8453263,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 92,
-        "max": 93
+        "min": 93,
+        "max": 94
       },
       "biblio": {
         "volume": "213",
@@ -15078,9 +15101,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.7778000235557556,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 0.7778000235557556
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -15178,11 +15201,11 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2025,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2024,
@@ -15237,7 +15260,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -15453,13 +15476,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.7118,
+      "fwci": 2.6949,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 40,
+      "cited_by_count": 41,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86795703,
+        "value": 0.86775601,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16985,7 +17008,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2017-02-03T00:00:00"
     },
     {
@@ -17895,13 +17918,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3563,
+      "fwci": 1.345,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 41,
+      "cited_by_count": 42,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77219064,
+        "value": 0.77148295,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18793,7 +18816,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2019-09-12T00:00:00"
     },
     {
@@ -20272,19 +20295,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.994,
+      "fwci": 0.9914,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 30,
+      "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70781972,
+        "value": 0.70656371,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 88,
-        "max": 89
+        "min": 89,
+        "max": 90
       },
       "biblio": {
         "volume": "11",
@@ -20577,9 +20600,9 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water",
-          "score": 0.5769000053405762
+          "display_name": "Life below water"
         }
       ],
       "study_designs": [],
@@ -21042,6 +21065,10 @@
           "cited_by_count": 3
         },
         {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
           "year": 2018,
           "cited_by_count": 1
         },
@@ -21070,7 +21097,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -21842,13 +21869,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3242,
+      "fwci": 0.324,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 34,
+      "cited_by_count": 35,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.47559989,
+        "value": 0.47479105,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -22470,7 +22497,7 @@
       "counts_by_year": [
         {
           "year": 2025,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2024,
@@ -22517,7 +22544,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-09-16T00:00:00"
     },
     {
@@ -22626,7 +22653,7 @@
           "countries": [
             "FR"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Yves-Michel Le Nindre",
           "raw_affiliation_strings": [
@@ -22836,7 +22863,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Abdullah Memesh",
@@ -22862,7 +22891,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "GB"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Roger Brett Davies",
@@ -22879,19 +22910,23 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
+      "countries_distinct_count": 4,
       "institutions_distinct_count": 4,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
+      "corresponding_author_ids": [
+        "https://openalex.org/A5054427253"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I4210158893"
+      ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.9139,
+      "fwci": 1.8874,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83870443,
+        "value": 0.83637847,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23295,9 +23330,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Comptes Rendus. Géoscience, Vol 355, Iss S2, Pp 67-97 (2023)",
           "raw_type": "article"
         },
@@ -24299,7 +24334,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-06-23T00:00:00"
     },
     {
@@ -24548,7 +24583,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mohammed Halawani",
@@ -24565,19 +24602,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 2,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1945,
+      "fwci": 1.1896,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 25,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74946962,
+        "value": 0.74903475,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -25440,7 +25477,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2021-02-15T00:00:00"
     },
     {
@@ -25720,7 +25757,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "UA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Sergei Stovba",
@@ -25737,7 +25776,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 2,
+      "countries_distinct_count": 3,
       "institutions_distinct_count": 4,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
@@ -25747,13 +25786,13 @@
         "value_usd": 539
       },
       "apc_paid": null,
-      "fwci": 0.6684,
+      "fwci": 0.6607,
       "is_authors_truncated": false,
-      "has_fulltext": false,
+      "has_fulltext": true,
       "cited_by_count": 24,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71654135,
+        "value": 0.71651324,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -26199,26 +26238,37 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "pdf": true,
+        "grobid_xml": true
       },
-      "content_urls": null,
-      "referenced_works_count": 14,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W1991037148.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W1991037148.grobid-xml"
+      },
+      "referenced_works_count": 22,
       "referenced_works": [
         "https://openalex.org/W1518311132",
+        "https://openalex.org/W1975459494",
+        "https://openalex.org/W1988412720",
         "https://openalex.org/W2004298336",
         "https://openalex.org/W2020286870",
+        "https://openalex.org/W2023754806",
         "https://openalex.org/W2034753142",
+        "https://openalex.org/W2053131121",
         "https://openalex.org/W2073308923",
+        "https://openalex.org/W2085984307",
+        "https://openalex.org/W2099953757",
         "https://openalex.org/W2105630691",
         "https://openalex.org/W2115497827",
+        "https://openalex.org/W2124722011",
         "https://openalex.org/W2133562679",
         "https://openalex.org/W2140210515",
         "https://openalex.org/W2140709095",
         "https://openalex.org/W2147103389",
-        "https://openalex.org/W2187045719",
+        "https://openalex.org/W2217680046",
         "https://openalex.org/W2466367581",
-        "https://openalex.org/W4247067385"
+        "https://openalex.org/W2519281468",
+        "https://openalex.org/W6991893846"
       ],
       "related_works": [
         "https://openalex.org/W4386613852",
@@ -26752,7 +26802,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -27869,7 +27919,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mohammed Halawani",
@@ -27895,7 +27947,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Abdallah Memesh",
@@ -28005,7 +28059,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Eric Buffetaut",
@@ -28180,7 +28236,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "FR"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Haiyan Tonge",
@@ -28238,19 +28296,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 5,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8738,
+      "fwci": 0.8691,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68772513,
+        "value": 0.68548387,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -28539,7 +28597,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -28983,19 +29041,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1505,
+      "fwci": 1.146,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 20,
+      "cited_by_count": 21,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71335697,
+        "value": 0.7130195,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 82,
-        "max": 83
+        "min": 83,
+        "max": 84
       },
       "biblio": {
         "volume": "169",
@@ -30124,7 +30182,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -31038,19 +31096,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1988,
+      "fwci": 0.1983,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 11,
+      "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.38097072,
+        "value": 0.37857143,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 80,
-        "max": 81
+        "min": 81,
+        "max": 82
       },
       "biblio": {
         "volume": "11",
@@ -31779,7 +31837,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2019-08-22T00:00:00"
     },
     {
@@ -35546,13 +35604,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6359,
+      "fwci": 0.6291,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.53026634,
+        "value": 0.52495922,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -35969,9 +36027,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Comptes Rendus. Géoscience, Vol 355, Iss S2, Pp 99-135 (2023)",
           "raw_type": "article"
         },
@@ -36745,7 +36803,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-07-29T00:00:00"
     },
     {
@@ -38184,13 +38242,13 @@
       "apc_paid": null,
       "fwci": null,
       "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 1,
+      "has_fulltext": true,
+      "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": null,
       "cited_by_percentile_year": {
-        "min": 53,
-        "max": 62
+        "min": 66,
+        "max": 70
       },
       "biblio": {
         "volume": null,
@@ -38415,10 +38473,13 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "pdf": true,
+        "grobid_xml": true
       },
-      "content_urls": null,
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W2689493271.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W2689493271.grobid-xml"
+      },
       "referenced_works_count": 0,
       "referenced_works": [],
       "related_works": [
@@ -38703,8 +38764,13 @@
         ]
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2689493271",
-      "counts_by_year": [],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "counts_by_year": [
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2017-06-30T00:00:00"
     },
     {

@@ -189,7 +189,7 @@
       {
         "id": "https://openalex.org/T13885",
         "display_name": "Geophysics and Sensor Technology",
-        "value": 0.0001478,
+        "value": 0.0001476,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -206,7 +206,7 @@
       {
         "id": "https://openalex.org/T10271",
         "display_name": "Seismic Imaging and Inversion Techniques",
-        "value": 0.0001041,
+        "value": 0.0001038,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -223,7 +223,7 @@
       {
         "id": "https://openalex.org/T11757",
         "display_name": "Seismic Waves and Analysis",
-        "value": 0.0000938,
+        "value": 0.0000935,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -257,7 +257,7 @@
       {
         "id": "https://openalex.org/T11609",
         "display_name": "Geophysical Methods and Applications",
-        "value": 0.0000343,
+        "value": 0.0000342,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -274,33 +274,38 @@
     ],
     "x_concepts": [
       {
-        "id": "127313418",
+        "id": "https://openalex.org/C127313418",
         "wikidata": "https://www.wikidata.org/wiki/Q1069",
         "display_name": "Geology",
+        "level": 0,
         "score": 0.8992999792098999
       },
       {
-        "id": "62649853",
+        "id": "https://openalex.org/C62649853",
         "wikidata": "https://www.wikidata.org/wiki/Q199687",
         "display_name": "Remote sensing",
+        "level": 1,
         "score": 0.7986000180244446
       },
       {
-        "id": "41008148",
+        "id": "https://openalex.org/C41008148",
         "wikidata": "https://www.wikidata.org/wiki/Q21198",
         "display_name": "Computer science",
+        "level": 0,
         "score": 0.6625339984893799
       },
       {
-        "id": "165205528",
+        "id": "https://openalex.org/C165205528",
         "wikidata": "https://www.wikidata.org/wiki/Q83371",
         "display_name": "Seismology",
+        "level": 1,
         "score": 0.5250999927520752
       },
       {
-        "id": "127413603",
+        "id": "https://openalex.org/C127413603",
         "wikidata": "https://www.wikidata.org/wiki/Q11023",
         "display_name": "Engineering",
+        "level": 0,
         "score": 0.3538053035736084
       }
     ],
@@ -590,7 +595,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "RU"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Artem Timoshenko",
@@ -618,7 +625,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "RU"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Grigoriy Yashin",
@@ -646,7 +655,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "RU"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Ilya Mashkov",
@@ -747,7 +758,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5133575070"
@@ -765,13 +776,13 @@
         "currency": "CHF",
         "value_usd": 3137
       },
-      "fwci": 3.5609,
+      "fwci": 3.5461,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88184856,
+        "value": 0.88170445,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1800,7 +1811,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2026-04-15T00:00:00"
     },
     {
@@ -3018,7 +3029,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [
             {
@@ -3055,7 +3068,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [
             {
@@ -3092,7 +3107,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [
             {
@@ -3195,7 +3212,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 2,
       "corresponding_author_ids": [
         "https://openalex.org/A5006480587",
@@ -3215,13 +3232,13 @@
         "currency": "CHF",
         "value_usd": 2513
       },
-      "fwci": 2.4002,
+      "fwci": 2.4176,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88846463,
+        "value": 0.88955662,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3631,9 +3648,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Sensors, Vol 22, Iss 3, p 1027 (2022)",
           "raw_type": "article"
         }
@@ -4237,7 +4254,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2022-02-08T00:00:00"
     },
     {
@@ -5590,17 +5607,10 @@
           "contributor_roles": [],
           "raw_author_name": "Ezzedeen Alfataierge",
           "raw_affiliation_strings": [
-            "1 Saudi Aramco EXPEC Advanced Research Center",
             "Saudi Aramco EXPEC Advanced Research Center"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Saudi Aramco EXPEC Advanced Research Center",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco EXPEC Advanced Research Center",
               "institution_ids": [
@@ -5638,17 +5648,10 @@
           "contributor_roles": [],
           "raw_author_name": "Ali Aldawood",
           "raw_affiliation_strings": [
-            "1 Saudi Aramco EXPEC Advanced Research Center",
             "Saudi Aramco EXPEC Advanced Research Center"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Saudi Aramco EXPEC Advanced Research Center",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco EXPEC Advanced Research Center",
               "institution_ids": [
@@ -5688,17 +5691,10 @@
           "contributor_roles": [],
           "raw_author_name": "Andrey Bakulin",
           "raw_affiliation_strings": [
-            "1 Saudi Aramco EXPEC Advanced Research Center",
             "Saudi Aramco EXPEC Advanced Research Center"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Saudi Aramco EXPEC Advanced Research Center",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco EXPEC Advanced Research Center",
               "institution_ids": [
@@ -5738,17 +5734,10 @@
           "contributor_roles": [],
           "raw_author_name": "Robert R. Stewart",
           "raw_affiliation_strings": [
-            "2 University of Houston",
             "University of Houston"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "2 University of Houston",
-              "institution_ids": [
-                "https://openalex.org/I44461941"
-              ]
-            },
             {
               "raw_affiliation_string": "University of Houston",
               "institution_ids": [
@@ -5800,20 +5789,14 @@
           "contributor_roles": [],
           "raw_author_name": "Harold Merry",
           "raw_affiliation_strings": [
-            "3 Aramco Americas",
             "Aramco Americas"
           ],
           "raw_orcid": null,
           "affiliations": [
             {
-              "raw_affiliation_string": "3 Aramco Americas",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
-            {
               "raw_affiliation_string": "Aramco Americas",
               "institution_ids": [
+                "https://openalex.org/I4210143841",
                 "https://openalex.org/I62856769"
               ]
             }
@@ -5827,13 +5810,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.1258,
+      "fwci": 6.1306,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96919751,
+        "value": 0.96925566,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6595,7 +6578,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2020-10-08T00:00:00"
     },
     {
@@ -6696,15 +6679,10 @@
           "contributor_roles": [],
           "raw_author_name": "Anton Egorov",
           "raw_affiliation_strings": [
-            "1 Aramco Innovations LLC",
             "Aramco Innovations LLC"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Aramco Innovations LLC",
-              "institution_ids": []
-            },
             {
               "raw_affiliation_string": "Aramco Innovations LLC",
               "institution_ids": [
@@ -6744,15 +6722,10 @@
           "contributor_roles": [],
           "raw_author_name": "Marwan Charara",
           "raw_affiliation_strings": [
-            "1 Aramco Innovations LLC",
             "Aramco Innovations LLC"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Aramco Innovations LLC",
-              "institution_ids": []
-            },
             {
               "raw_affiliation_string": "Aramco Innovations LLC",
               "institution_ids": [
@@ -6792,17 +6765,10 @@
           "contributor_roles": [],
           "raw_author_name": "Ezzedeen Alfataierge",
           "raw_affiliation_strings": [
-            "2 Saudi Aramco",
             "Saudi Aramco"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "2 Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco",
               "institution_ids": [
@@ -6842,17 +6808,10 @@
           "contributor_roles": [],
           "raw_author_name": "Andrey Bakulin",
           "raw_affiliation_strings": [
-            "2 Saudi Aramco",
             "Saudi Aramco"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "2 Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco",
               "institution_ids": [
@@ -6871,13 +6830,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.5619,
+      "fwci": 5.5966,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96352087,
+        "value": 0.96362982,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7633,7 +7592,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2021-09-13T00:00:00"
     },
     {
@@ -7871,7 +7830,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "RU"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Valerii Serpiva",
@@ -7943,19 +7904,19 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 1,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9944,
+      "fwci": 1.0005,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66002451,
+        "value": 0.66287494,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8827,7 +8788,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2024-08-02T00:00:00"
     },
     {
@@ -9786,17 +9747,10 @@
           "contributor_roles": [],
           "raw_author_name": "Andrey Bakulin",
           "raw_affiliation_strings": [
-            "1 Saudi Aramco",
             "Saudi Aramco"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco",
               "institution_ids": [
@@ -9836,17 +9790,10 @@
           "contributor_roles": [],
           "raw_author_name": "Ezzedeen Alfataierge",
           "raw_affiliation_strings": [
-            "1 Saudi Aramco",
             "Saudi Aramco"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco",
               "institution_ids": [
@@ -9886,17 +9833,10 @@
           "contributor_roles": [],
           "raw_author_name": "Roman Pevzner",
           "raw_affiliation_strings": [
-            "2 Curtin University",
             "Curtin University"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "2 Curtin University",
-              "institution_ids": [
-                "https://openalex.org/I205640436"
-              ]
-            },
             {
               "raw_affiliation_string": "Curtin University",
               "institution_ids": [
@@ -9913,7 +9853,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.3454,
+      "fwci": 2.3369,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
@@ -10575,7 +10515,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2022-08-16T00:00:00"
     },
     {
@@ -11207,8 +11147,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.8970999717712402,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.8970999717712402
         }
       ],
       "study_designs": [],
@@ -11818,13 +11758,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.4794,
+      "fwci": 3.4321,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82599492,
+        "value": 0.82455026,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13666,17 +13606,10 @@
           "contributor_roles": [],
           "raw_author_name": "Vladimir Kazei",
           "raw_affiliation_strings": [
-            "1 Aramco Services Company",
             "Aramco Services Company"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Aramco Services Company",
-              "institution_ids": [
-                "https://openalex.org/I62856769"
-              ]
-            },
             {
               "raw_affiliation_string": "Aramco Services Company",
               "institution_ids": [
@@ -13717,17 +13650,10 @@
           "contributor_roles": [],
           "raw_author_name": "Konstantin Osypov",
           "raw_affiliation_strings": [
-            "1 Aramco Services Company",
             "Aramco Services Company"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Aramco Services Company",
-              "institution_ids": [
-                "https://openalex.org/I62856769"
-              ]
-            },
             {
               "raw_affiliation_string": "Aramco Services Company",
               "institution_ids": [
@@ -13767,17 +13693,10 @@
           "contributor_roles": [],
           "raw_author_name": "Ezzedeen Alfataierge",
           "raw_affiliation_strings": [
-            "2 Saudi Aramco",
             "Saudi Aramco"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "2 Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco",
               "institution_ids": [
@@ -13817,17 +13736,10 @@
           "contributor_roles": [],
           "raw_author_name": "Andrey Bakulin",
           "raw_affiliation_strings": [
-            "2 Saudi Aramco",
             "Saudi Aramco"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "2 Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco",
               "institution_ids": [
@@ -13846,13 +13758,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.8067,
+      "fwci": 4.7971,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95174649,
+        "value": 0.95156644,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -14485,7 +14397,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2021-09-13T00:00:00"
     },
     {
@@ -16316,8 +16228,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.7207000255584717,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.7207000255584717
         }
       ],
       "study_designs": [],
@@ -17788,13 +17700,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1484,
+      "fwci": 0.1464,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.5187195,
+        "value": 0.5166958,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18134,8 +18046,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/15",
-          "score": 0.4390000104904175,
-          "display_name": "Life on land"
+          "display_name": "Life on land",
+          "score": 0.4390000104904175
         }
       ],
       "study_designs": [],
@@ -18674,17 +18586,10 @@
           "contributor_roles": [],
           "raw_author_name": "Ezzedeen Alfataierge",
           "raw_affiliation_strings": [
-            "1 Saudi Aramco",
             "Saudi Aramco"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco",
               "institution_ids": [
@@ -18722,17 +18627,10 @@
           "contributor_roles": [],
           "raw_author_name": "Moneera Alsharif",
           "raw_affiliation_strings": [
-            "1 Saudi Aramco",
             "Saudi Aramco"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco",
               "institution_ids": [
@@ -18772,17 +18670,10 @@
           "contributor_roles": [],
           "raw_author_name": "Andrey Bakulin",
           "raw_affiliation_strings": [
-            "1 Saudi Aramco",
             "Saudi Aramco"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco",
               "institution_ids": [
@@ -18822,15 +18713,10 @@
           "contributor_roles": [],
           "raw_author_name": "Anton Egorov",
           "raw_affiliation_strings": [
-            "2 Aramco Innovations LLC",
             "Aramco Innovations LLC"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "2 Aramco Innovations LLC",
-              "institution_ids": []
-            },
             {
               "raw_affiliation_string": "Aramco Innovations LLC",
               "institution_ids": [
@@ -18849,13 +18735,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5872,
+      "fwci": 1.599,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74550082,
+        "value": 0.74648902,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19464,7 +19350,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-17T12:49:18.490984",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2021-09-13T00:00:00"
     },
     {
@@ -21206,17 +21092,10 @@
           "contributor_roles": [],
           "raw_author_name": "Andrey Bakulin",
           "raw_affiliation_strings": [
-            "1 Saudi Aramco",
             "Saudi Aramco"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco",
               "institution_ids": [
@@ -21256,17 +21135,10 @@
           "contributor_roles": [],
           "raw_author_name": "Ezzedeen Alfataierge",
           "raw_affiliation_strings": [
-            "1 Saudi Aramco",
             "Saudi Aramco"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "1 Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            },
             {
               "raw_affiliation_string": "Saudi Aramco",
               "institution_ids": [
@@ -21291,15 +21163,10 @@
           "contributor_roles": [],
           "raw_author_name": "Richard Berquist",
           "raw_affiliation_strings": [
-            "2 Geoservices",
             "Geoservices"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "2 Geoservices",
-              "institution_ids": []
-            },
             {
               "raw_affiliation_string": "Geoservices",
               "institution_ids": []
@@ -21322,15 +21189,10 @@
           "contributor_roles": [],
           "raw_author_name": "Francois Hermal",
           "raw_affiliation_strings": [
-            "3 ARGAS",
             "ARGAS"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "3 ARGAS",
-              "institution_ids": []
-            },
             {
               "raw_affiliation_string": "ARGAS",
               "institution_ids": []
@@ -21345,13 +21207,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5636,
+      "fwci": 1.5579,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75253181,
+        "value": 0.75123345,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21622,8 +21484,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.7207000255584717,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.7207000255584717
         }
       ],
       "study_designs": [],
@@ -22070,7 +21932,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2022-08-16T00:00:00"
     },
     {
@@ -22555,8 +22417,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.4943999946117401,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.4943999946117401
         }
       ],
       "study_designs": [],
@@ -33785,8 +33647,8 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/15",
-          "score": 0.75,
-          "display_name": "Life on land"
+          "display_name": "Life on land",
+          "score": 0.75
         }
       ],
       "study_designs": [],
@@ -35856,13 +35718,13 @@
       "sustainable_development_goals": [
         {
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.5378999710083008,
-          "display_name": "Industry, innovation and infrastructure"
+          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.5378999710083008
         },
         {
           "id": "https://metadata.un.org/sdg/15",
-          "score": 0.4390000104904175,
-          "display_name": "Life on land"
+          "display_name": "Life on land",
+          "score": 0.4390000104904175
         }
       ],
       "study_designs": [],

@@ -14,11 +14,11 @@
     ],
     "full_name": "Rabah Alouani",
     "works_count": 25,
-    "cited_by_count": 266,
+    "cited_by_count": 270,
     "summary_stats": {
       "2yr_mean_citedness": 1,
       "h_index": 7,
-      "i10_index": 6
+      "i10_index": 7
     },
     "ids": {
       "openalex": "https://openalex.org/A5051221143",
@@ -182,7 +182,7 @@
       {
         "id": "https://openalex.org/T13205",
         "display_name": "Geological and Geophysical Studies Worldwide",
-        "value": 0.0000979,
+        "value": 0.0000976,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -216,7 +216,7 @@
       {
         "id": "https://openalex.org/T11852",
         "display_name": "Clay minerals and soil interactions",
-        "value": 0.0000157,
+        "value": 0.0000156,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -267,33 +267,38 @@
     ],
     "x_concepts": [
       {
-        "id": "127313418",
+        "id": "https://openalex.org/C127313418",
         "wikidata": "https://www.wikidata.org/wiki/Q1069",
         "display_name": "Geology",
+        "level": 0,
         "score": 0.9447214603424072
       },
       {
-        "id": "192562407",
+        "id": "https://openalex.org/C192562407",
         "wikidata": "https://www.wikidata.org/wiki/Q228736",
         "display_name": "Materials science",
+        "level": 0,
         "score": 0.8123999834060669
       },
       {
-        "id": "151730666",
+        "id": "https://openalex.org/C151730666",
         "wikidata": "https://www.wikidata.org/wiki/Q7205",
         "display_name": "Paleontology",
+        "level": 1,
         "score": 0.771090567111969
       },
       {
-        "id": "17409809",
+        "id": "https://openalex.org/C17409809",
         "wikidata": "https://www.wikidata.org/wiki/Q161764",
         "display_name": "Geochemistry",
+        "level": 1,
         "score": 0.760778546333313
       },
       {
-        "id": "199289684",
+        "id": "https://openalex.org/C199289684",
         "wikidata": "https://www.wikidata.org/wiki/Q83353",
         "display_name": "Mineralogy",
+        "level": 1,
         "score": 0.5907999873161316
       }
     ],
@@ -380,7 +385,7 @@
         "year": 2018,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 8
+        "cited_by_count": 11
       },
       {
         "year": 2019,
@@ -416,7 +421,7 @@
         "year": 2024,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 16
+        "cited_by_count": 17
       },
       {
         "year": 2025,
@@ -441,7 +446,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5051221143",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5051221143",
-    "updated_date": "2026-12-08T16:29:08",
+    "updated_date": "2026-12-10T09:15:10",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -685,7 +690,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "TN"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "R. Alouani",
@@ -761,13 +768,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.6436,
+      "fwci": 1.6219,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 65,
+      "cited_by_count": 66,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80057863,
+        "value": 0.79841842,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1516,7 +1523,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2023,
@@ -1567,7 +1574,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-04T08:57:22.847569",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -1818,7 +1825,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "TN"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "M. Mzoughi",
@@ -1849,13 +1858,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 4.6236,
+      "fwci": 4.5724,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 53,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93432183,
+        "value": 0.93353127,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2318,7 +2327,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -2416,7 +2425,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "TN"
+          ],
           "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Mohamed Benmohamed",
@@ -2447,7 +2458,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "TN"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Rabah Alouani",
@@ -2473,7 +2486,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "TN"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Amel Jmayai",
@@ -2502,7 +2517,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "TN"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Abdesslem Ben Haj Amara",
@@ -2530,7 +2547,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "TN"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Hafsia Ben Rhaiem",
@@ -2547,7 +2566,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 0,
+      "countries_distinct_count": 1,
       "institutions_distinct_count": 0,
       "corresponding_author_ids": [
         "https://openalex.org/A5101690321"
@@ -2563,13 +2582,13 @@
         "currency": "USD",
         "value_usd": 2060
       },
-      "fwci": 1.261,
+      "fwci": 1.2621,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 43,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78329105,
+        "value": 0.78350298,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3408,7 +3427,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -3672,7 +3691,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "TN"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Rabah Alouani",
@@ -3698,7 +3719,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "MA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Mustapha Boujamaoui",
@@ -3715,7 +3738,7 @@
         }
       ],
       "institutions": [],
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 2,
       "institutions_distinct_count": 1,
       "corresponding_author_ids": [
         "https://openalex.org/A5112896975"
@@ -3732,7 +3755,7 @@
       "fwci": 0,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 33,
+      "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0,
@@ -3740,8 +3763,8 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 88,
-        "max": 89
+        "min": 89,
+        "max": 90
       },
       "biblio": {
         "volume": "47",
@@ -4085,7 +4108,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2017,
@@ -4112,7 +4135,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4307,7 +4330,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "TN"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Rabah Alouani",
@@ -5098,7 +5123,1145 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W1966461395",
+      "doi": "https://doi.org/10.1007/s00015-008-1255-3",
+      "title": "Apports de la gravimétrie dans la caractérisation des structures éffondrées dans la région de Nebeur (Nord Ouest de la Tunisie)",
+      "display_name": "Apports de la gravimétrie dans la caractérisation des structures éffondrées dans la région de Nebeur (Nord Ouest de la Tunisie)",
+      "alternate_titles": [],
+      "publication_year": 2008,
+      "publication_date": "2008-05-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W1966461395",
+        "doi": "https://doi.org/10.1007/s00015-008-1255-3",
+        "mag": "1966461395"
+      },
+      "language": "fr",
+      "primary_location": {
+        "id": "doi:10.1007/s00015-008-1255-3",
+        "doi": "https://doi.org/10.1007/s00015-008-1255-3",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1007/s00015-008-1255-3",
+        "pdf_url": "https://sjg.springeropen.com/counter/pdf/10.1007/s00015-008-1255-3",
+        "source": {
+          "id": "https://openalex.org/S76206574",
+          "display_name": "Swiss Journal of Geosciences",
+          "issn_l": "1661-8726",
+          "issn": [
+            "1661-8726",
+            "1661-8734"
+          ],
+          "is_oa": false,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "oarl",
+            "poland-70",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310321056",
+          "host_organization_name": "Pensoft Publishers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310321056"
+          ],
+          "host_organization_lineage_names": [
+            "Pensoft Publishers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Swiss Journal of Geosciences",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W1966461395"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://sjg.springeropen.com/counter/pdf/10.1007/s00015-008-1255-3",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5003096085",
+            "display_name": "Imen Hamdi Nasr",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1995-9938",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1995-9938"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I108714496",
+              "display_name": "Tunis University",
+              "ror": "https://ror.org/02q1spa57",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I108714496"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I63596082",
+              "display_name": "Tunis El Manar University",
+              "ror": "https://ror.org/029cgt552",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63596082"
+              ]
+            }
+          ],
+          "countries": [
+            "TN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Imen Hamdi Nasr",
+          "raw_affiliation_strings": [
+            "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
+            "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
+              "institution_ids": [
+                "https://openalex.org/I108714496",
+                "https://openalex.org/I63596082"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5110558857",
+            "display_name": "Abdelhamid Ben Salem",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I108714496",
+              "display_name": "Tunis University",
+              "ror": "https://ror.org/02q1spa57",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I108714496"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I63596082",
+              "display_name": "Tunis El Manar University",
+              "ror": "https://ror.org/029cgt552",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63596082"
+              ]
+            }
+          ],
+          "countries": [
+            "TN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdelhamid Ben Salem",
+          "raw_affiliation_strings": [
+            "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
+            "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
+              "institution_ids": [
+                "https://openalex.org/I108714496",
+                "https://openalex.org/I63596082"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5037420641",
+            "display_name": "Mohamed Hédi Inoubli",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9329-2780",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9329-2780"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I108714496",
+              "display_name": "Tunis University",
+              "ror": "https://ror.org/02q1spa57",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I108714496"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I63596082",
+              "display_name": "Tunis El Manar University",
+              "ror": "https://ror.org/029cgt552",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63596082"
+              ]
+            }
+          ],
+          "countries": [
+            "TN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mohamed Hedi Inoubli",
+          "raw_affiliation_strings": [
+            "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
+            "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
+              "institution_ids": [
+                "https://openalex.org/I108714496",
+                "https://openalex.org/I63596082"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5015157002",
+            "display_name": "Jamel Dhifi",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I108714496",
+              "display_name": "Tunis University",
+              "ror": "https://ror.org/02q1spa57",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I108714496"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I63596082",
+              "display_name": "Tunis El Manar University",
+              "ror": "https://ror.org/029cgt552",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63596082"
+              ]
+            }
+          ],
+          "countries": [
+            "TN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jamel Dhifi",
+          "raw_affiliation_strings": [
+            "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
+            "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
+              "institution_ids": [
+                "https://openalex.org/I108714496",
+                "https://openalex.org/I63596082"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5051221143",
+            "display_name": "Rabah Alouani",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I108714496",
+              "display_name": "Tunis University",
+              "ror": "https://ror.org/02q1spa57",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I108714496"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I63596082",
+              "display_name": "Tunis El Manar University",
+              "ror": "https://ror.org/029cgt552",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63596082"
+              ]
+            }
+          ],
+          "countries": [
+            "TN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "R. Alouani",
+          "raw_affiliation_strings": [
+            "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
+            "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
+              "institution_ids": [
+                "https://openalex.org/I108714496",
+                "https://openalex.org/I63596082"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5032718778",
+            "display_name": "A. Chaqui",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I108714496",
+              "display_name": "Tunis University",
+              "ror": "https://ror.org/02q1spa57",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I108714496"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I63596082",
+              "display_name": "Tunis El Manar University",
+              "ror": "https://ror.org/029cgt552",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63596082"
+              ]
+            }
+          ],
+          "countries": [
+            "TN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "abdelhak Chaqui",
+          "raw_affiliation_strings": [
+            "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
+            "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
+              "institution_ids": [
+                "https://openalex.org/I108714496",
+                "https://openalex.org/I63596082"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5052382945",
+            "display_name": "Vincent Perthuisot",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I12449238",
+              "display_name": "Université d'Orléans",
+              "ror": "https://ror.org/014zrew76",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I12449238"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Vincent Perthuisot",
+          "raw_affiliation_strings": [
+            "Ecole Polytechnique d’Orléans, Orléans, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Ecole Polytechnique d’Orléans, Orléans, France",
+              "institution_ids": [
+                "https://openalex.org/I12449238"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 3,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": {
+        "value": 1490,
+        "currency": "USD",
+        "value_usd": 1490
+      },
+      "apc_paid": null,
+      "fwci": 0.5406,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 12,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.64400666,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 82,
+        "max": 83
+      },
+      "biblio": {
+        "volume": "101",
+        "issue": "1",
+        "first_page": "17",
+        "last_page": "27"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T11405",
+        "display_name": "Geophysics and Gravity Measurements",
+        "score": 0.5083000063896179,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1908",
+          "display_name": "Geophysics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T11405",
+          "display_name": "Geophysics and Gravity Measurements",
+          "score": 0.5083000063896179,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13177",
+          "display_name": "Geological and Geophysical Studies",
+          "score": 0.1817999929189682,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10572",
+          "display_name": "Geophysical and Geoelectrical Methods",
+          "score": 0.1679999977350235,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/gravity-anomalies",
+          "display_name": "gravity anomalies",
+          "score": 0.7879999876022339
+        },
+        {
+          "id": "https://openalex.org/keywords/collapsed-structures",
+          "display_name": "collapse structures",
+          "score": 0.7120000123977661
+        },
+        {
+          "id": "https://openalex.org/keywords/graben",
+          "display_name": "graben",
+          "score": 0.5350000262260437
+        },
+        {
+          "id": "https://openalex.org/keywords/fault-systems",
+          "display_name": "fault systems",
+          "score": 0.7950000166893005
+        },
+        {
+          "id": "https://openalex.org/keywords/structural-trends",
+          "display_name": "structural trends",
+          "score": 0.6539999842643738
+        },
+        {
+          "id": "https://openalex.org/keywords/upward-continuation",
+          "display_name": "upward continuation",
+          "score": 0.5220000147819519
+        },
+        {
+          "id": "https://openalex.org/keywords/bouguer-anomaly",
+          "display_name": "Bouguer anomaly",
+          "score": 0.7350000143051147
+        },
+        {
+          "id": "https://openalex.org/keywords/structural-geology",
+          "display_name": "structural geology",
+          "score": 0.5649999976158142
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.7120513319969177
+        },
+        {
+          "id": "https://openalex.org/C56859440",
+          "wikidata": "https://www.wikidata.org/wiki/Q749598",
+          "display_name": "Bouguer anomaly",
+          "level": 4,
+          "score": 0.6865619421005249
+        },
+        {
+          "id": "https://openalex.org/C166839181",
+          "wikidata": "https://www.wikidata.org/wiki/Q192810",
+          "display_name": "Graben",
+          "level": 3,
+          "score": 0.5418854355812073
+        },
+        {
+          "id": "https://openalex.org/C15708023",
+          "wikidata": "https://www.wikidata.org/wiki/Q80083",
+          "display_name": "Humanities",
+          "level": 1,
+          "score": 0.4206579327583313
+        },
+        {
+          "id": "https://openalex.org/C114793014",
+          "wikidata": "https://www.wikidata.org/wiki/Q52109",
+          "display_name": "Geomorphology",
+          "level": 1,
+          "score": 0.3802509009838104
+        },
+        {
+          "id": "https://openalex.org/C96342900",
+          "wikidata": "https://www.wikidata.org/wiki/Q1413914",
+          "display_name": "Gravity anomaly",
+          "level": 3,
+          "score": 0.28042006492614746
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.06540361046791077
+        },
+        {
+          "id": "https://openalex.org/C138885662",
+          "wikidata": "https://www.wikidata.org/wiki/Q5891",
+          "display_name": "Philosophy",
+          "level": 0,
+          "score": 0.06166926026344299
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.05394333600997925
+        },
+        {
+          "id": "https://openalex.org/C2776364302",
+          "wikidata": "https://www.wikidata.org/wiki/Q1845437",
+          "display_name": "Oil field",
+          "level": 2,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1007/s00015-008-1255-3",
+          "doi": "https://doi.org/10.1007/s00015-008-1255-3",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1007/s00015-008-1255-3",
+          "pdf_url": "https://sjg.springeropen.com/counter/pdf/10.1007/s00015-008-1255-3",
+          "source": {
+            "id": "https://openalex.org/S76206574",
+            "display_name": "Swiss Journal of Geosciences",
+            "issn_l": "1661-8726",
+            "issn": [
+              "1661-8726",
+              "1661-8734"
+            ],
+            "is_oa": false,
+            "is_in_doaj": true,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "doaj",
+              "dongbi-c",
+              "jufo-1",
+              "norway-1",
+              "oarl",
+              "poland-70",
+              "russia-white-list-1"
+            ],
+            "host_organization": "https://openalex.org/P4310321056",
+            "host_organization_name": "Pensoft Publishers",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310321056"
+            ],
+            "host_organization_lineage_names": [
+              "Pensoft Publishers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Swiss Journal of Geosciences",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.1007/s00015-008-1255-3",
+        "doi": "https://doi.org/10.1007/s00015-008-1255-3",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1007/s00015-008-1255-3",
+        "pdf_url": "https://sjg.springeropen.com/counter/pdf/10.1007/s00015-008-1255-3",
+        "source": {
+          "id": "https://openalex.org/S76206574",
+          "display_name": "Swiss Journal of Geosciences",
+          "issn_l": "1661-8726",
+          "issn": [
+            "1661-8726",
+            "1661-8734"
+          ],
+          "is_oa": false,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "oarl",
+            "poland-70",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310321056",
+          "host_organization_name": "Pensoft Publishers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310321056"
+          ],
+          "host_organization_lineage_names": [
+            "Pensoft Publishers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Swiss Journal of Geosciences",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": true,
+        "pdf": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W1966461395.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W1966461395.grobid-xml"
+      },
+      "referenced_works_count": 13,
+      "referenced_works": [
+        "https://openalex.org/W34101481",
+        "https://openalex.org/W594198844",
+        "https://openalex.org/W1624012152",
+        "https://openalex.org/W1964155087",
+        "https://openalex.org/W1971946518",
+        "https://openalex.org/W2118623924",
+        "https://openalex.org/W2121860778",
+        "https://openalex.org/W2129886321",
+        "https://openalex.org/W2146420796",
+        "https://openalex.org/W6929941257",
+        "https://openalex.org/W6958117705",
+        "https://openalex.org/W6977244960",
+        "https://openalex.org/W7048132931"
+      ],
+      "related_works": [
+        "https://openalex.org/W2083880551",
+        "https://openalex.org/W2060701360",
+        "https://openalex.org/W3180331879",
+        "https://openalex.org/W1988856034",
+        "https://openalex.org/W4226106509",
+        "https://openalex.org/W2328639983",
+        "https://openalex.org/W2004560786",
+        "https://openalex.org/W3093749440",
+        "https://openalex.org/W2324322086",
+        "https://openalex.org/W2323306357"
+      ],
+      "abstract_inverted_index": {
+        "Gravity": [
+          0
+        ],
+        "data": [
+          1,
+          21
+        ],
+        "were": [
+          2
+        ],
+        "analysed": [
+          3
+        ],
+        "in": [
+          4
+        ],
+        "the": [
+          5,
+          11,
+          19,
+          23,
+          48,
+          57,
+          74,
+          106
+        ],
+        "Nebeur": [
+          6
+        ],
+        "area": [
+          7,
+          81
+        ],
+        "to": [
+          8,
+          91,
+          104
+        ],
+        "better": [
+          9
+        ],
+        "understand": [
+          10
+        ],
+        "organization": [
+          12
+        ],
+        "of": [
+          13,
+          18,
+          25,
+          40,
+          50,
+          56
+        ],
+        "its": [
+          14
+        ],
+        "underlying": [
+          15
+        ],
+        "structures.": [
+          16
+        ],
+        "Analysis": [
+          17
+        ],
+        "gravity": [
+          20,
+          41,
+          88
+        ],
+        "included": [
+          22
+        ],
+        "computation": [
+          24
+        ],
+        "a": [
+          26,
+          86,
+          92
+        ],
+        "complete": [
+          27
+        ],
+        "Bouguer": [
+          28
+        ],
+        "anomaly,": [
+          29,
+          89
+        ],
+        "upward": [
+          30
+        ],
+        "continuations,": [
+          31
+        ],
+        "as": [
+          32,
+          34
+        ],
+        "well": [
+          33
+        ],
+        "residual": [
+          35
+        ],
+        "and": [
+          36,
+          44,
+          54,
+          68
+        ],
+        "derivative": [
+          37
+        ],
+        "maps.": [
+          38
+        ],
+        "Comparison": [
+          39
+        ],
+        "maps,": [
+          42
+        ],
+        "geological": [
+          43
+        ],
+        "structural": [
+          45,
+          52,
+          63
+        ],
+        "maps": [
+          46
+        ],
+        "allows": [
+          47
+        ],
+        "identification": [
+          49
+        ],
+        "major": [
+          51
+        ],
+        "directions": [
+          53
+        ],
+        "trends": [
+          55
+        ],
+        "study": [
+          58
+        ],
+        "area.": [
+          59
+        ],
+        "It": [
+          60
+        ],
+        "confirms": [
+          61
+        ],
+        "some": [
+          62
+        ],
+        "elements": [
+          64
+        ],
+        "gathered": [
+          65
+        ],
+        "from": [
+          66,
+          112
+        ],
+        "outcrops": [
+          67
+        ],
+        "defines": [
+          69
+        ],
+        "new": [
+          70
+        ],
+        "ones.": [
+          71
+        ],
+        "In": [
+          72
+        ],
+        "particular,": [
+          73
+        ],
+        "Oued": [
+          75
+        ],
+        "Tessa": [
+          76
+        ],
+        "–": [
+          77
+        ],
+        "Bled": [
+          78
+        ],
+        "el": [
+          79
+        ],
+        "Ghorfa": [
+          80
+        ],
+        "that": [
+          82,
+          109
+        ],
+        "is": [
+          83,
+          110
+        ],
+        "characterized": [
+          84
+        ],
+        "by": [
+          85,
+          96
+        ],
+        "negative": [
+          87
+        ],
+        "corresponds": [
+          90
+        ],
+        "collapsed": [
+          93
+        ],
+        "structure": [
+          94
+        ],
+        "limited": [
+          95
+        ],
+        "two": [
+          97
+        ],
+        "NW–SE": [
+          98
+        ],
+        "fault": [
+          99
+        ],
+        "systems.": [
+          100
+        ],
+        "This": [
+          101
+        ],
+        "result": [
+          102
+        ],
+        "extends": [
+          103
+        ],
+        "north": [
+          105
+        ],
+        "graben": [
+          107
+        ],
+        "zone": [
+          108
+        ],
+        "described": [
+          111
+        ],
+        "outcrops.": [
+          113
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1966461395",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 2
+        }
+      ],
+      "updated_date": "2026-11-25T09:40:18.809321",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5690,19 +6853,19 @@
       },
       "sustainable_development_goals": [
         {
+          "score": 1,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 1
+          "id": "https://metadata.un.org/sdg/12"
         },
         {
+          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6",
-          "score": 0.6618000268936157
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
+          "score": 0.4943999946117401,
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9",
-          "score": 0.4943999946117401
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -6370,1144 +7533,6 @@
       "created_date": "2024-10-19T00:00:00"
     },
     {
-      "id": "https://openalex.org/W1966461395",
-      "doi": "https://doi.org/10.1007/s00015-008-1255-3",
-      "title": "Apports de la gravimétrie dans la caractérisation des structures éffondrées dans la région de Nebeur (Nord Ouest de la Tunisie)",
-      "display_name": "Apports de la gravimétrie dans la caractérisation des structures éffondrées dans la région de Nebeur (Nord Ouest de la Tunisie)",
-      "alternate_titles": [],
-      "publication_year": 2008,
-      "publication_date": "2008-05-01",
-      "publication_date_precision": "month",
-      "ids": {
-        "openalex": "https://openalex.org/W1966461395",
-        "doi": "https://doi.org/10.1007/s00015-008-1255-3",
-        "mag": "1966461395"
-      },
-      "language": "fr",
-      "primary_location": {
-        "id": "doi:10.1007/s00015-008-1255-3",
-        "doi": "https://doi.org/10.1007/s00015-008-1255-3",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1007/s00015-008-1255-3",
-        "pdf_url": "https://sjg.springeropen.com/counter/pdf/10.1007/s00015-008-1255-3",
-        "source": {
-          "id": "https://openalex.org/S76206574",
-          "display_name": "Swiss Journal of Geosciences",
-          "issn_l": "1661-8726",
-          "issn": [
-            "1661-8726",
-            "1661-8734"
-          ],
-          "is_oa": false,
-          "is_in_doaj": true,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "doaj",
-            "dongbi-c",
-            "jufo-1",
-            "norway-1",
-            "oarl",
-            "poland-70",
-            "russia-white-list-1"
-          ],
-          "host_organization": "https://openalex.org/P4310321056",
-          "host_organization_name": "Pensoft Publishers",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310321056"
-          ],
-          "host_organization_lineage_names": [
-            "Pensoft Publishers"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Swiss Journal of Geosciences",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W1966461395"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "bronze",
-        "oa_url": "https://sjg.springeropen.com/counter/pdf/10.1007/s00015-008-1255-3",
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5003096085",
-            "display_name": "Imen Hamdi Nasr",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-1995-9938",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-1995-9938"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I63596082",
-              "display_name": "Tunis El Manar University",
-              "ror": "https://ror.org/029cgt552",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I63596082"
-              ]
-            }
-          ],
-          "countries": [
-            "TN"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Imen Hamdi Nasr",
-          "raw_affiliation_strings": [
-            "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
-            "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
-              "institution_ids": [
-                "https://openalex.org/I108714496",
-                "https://openalex.org/I63596082"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5110558857",
-            "display_name": "Abdelhamid Ben Salem",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I63596082",
-              "display_name": "Tunis El Manar University",
-              "ror": "https://ror.org/029cgt552",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I63596082"
-              ]
-            }
-          ],
-          "countries": [
-            "TN"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdelhamid Ben Salem",
-          "raw_affiliation_strings": [
-            "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
-            "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
-              "institution_ids": [
-                "https://openalex.org/I108714496",
-                "https://openalex.org/I63596082"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5037420641",
-            "display_name": "Mohamed Hédi Inoubli",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-9329-2780",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-9329-2780"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I63596082",
-              "display_name": "Tunis El Manar University",
-              "ror": "https://ror.org/029cgt552",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I63596082"
-              ]
-            }
-          ],
-          "countries": [
-            "TN"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mohamed Hedi Inoubli",
-          "raw_affiliation_strings": [
-            "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
-            "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
-              "institution_ids": [
-                "https://openalex.org/I108714496",
-                "https://openalex.org/I63596082"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5015157002",
-            "display_name": "Jamel Dhifi",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I63596082",
-              "display_name": "Tunis El Manar University",
-              "ror": "https://ror.org/029cgt552",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I63596082"
-              ]
-            }
-          ],
-          "countries": [
-            "TN"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Jamel Dhifi",
-          "raw_affiliation_strings": [
-            "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
-            "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
-              "institution_ids": [
-                "https://openalex.org/I108714496",
-                "https://openalex.org/I63596082"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5051221143",
-            "display_name": "Rabah Alouani",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I63596082",
-              "display_name": "Tunis El Manar University",
-              "ror": "https://ror.org/029cgt552",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I63596082"
-              ]
-            }
-          ],
-          "countries": [
-            "TN"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "R. Alouani",
-          "raw_affiliation_strings": [
-            "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
-            "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
-              "institution_ids": [
-                "https://openalex.org/I108714496",
-                "https://openalex.org/I63596082"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5032718778",
-            "display_name": "A. Chaqui",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I108714496",
-              "display_name": "Tunis University",
-              "ror": "https://ror.org/02q1spa57",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I108714496"
-              ]
-            },
-            {
-              "id": "https://openalex.org/I63596082",
-              "display_name": "Tunis El Manar University",
-              "ror": "https://ror.org/029cgt552",
-              "country_code": "TN",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I63596082"
-              ]
-            }
-          ],
-          "countries": [
-            "TN"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "abdelhak Chaqui",
-          "raw_affiliation_strings": [
-            "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
-            "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Faculté des Sciences de Tunis, Département de Géologie, Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux, Tunis, 1060, Tunisie",
-              "institution_ids": [
-                "https://openalex.org/I108714496",
-                "https://openalex.org/I63596082"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Unité de Recherche de Géophysique Appliquée aux Minerais et aux Matériaux",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5052382945",
-            "display_name": "Vincent Perthuisot",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I12449238",
-              "display_name": "Université d'Orléans",
-              "ror": "https://ror.org/014zrew76",
-              "country_code": "FR",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I12449238"
-              ]
-            }
-          ],
-          "countries": [
-            "FR"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Vincent Perthuisot",
-          "raw_affiliation_strings": [
-            "Ecole Polytechnique d’Orléans, Orléans, France"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Ecole Polytechnique d’Orléans, Orléans, France",
-              "institution_ids": [
-                "https://openalex.org/I12449238"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 3,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": {
-        "value": 1490,
-        "currency": "USD",
-        "value_usd": 1490
-      },
-      "apc_paid": null,
-      "fwci": 0.5488,
-      "is_authors_truncated": false,
-      "has_fulltext": true,
-      "cited_by_count": 12,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.64702238,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 81,
-        "max": 82
-      },
-      "biblio": {
-        "volume": "101",
-        "issue": "1",
-        "first_page": "17",
-        "last_page": "27"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T11405",
-        "display_name": "Geophysics and Gravity Measurements",
-        "score": 0.5083000063896179,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1908",
-          "display_name": "Geophysics"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T11405",
-          "display_name": "Geophysics and Gravity Measurements",
-          "score": 0.5083000063896179,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13177",
-          "display_name": "Geological and Geophysical Studies",
-          "score": 0.1817999929189682,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10572",
-          "display_name": "Geophysical and Geoelectrical Methods",
-          "score": 0.1679999977350235,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/gravity-anomalies",
-          "display_name": "gravity anomalies",
-          "score": 0.7879999876022339
-        },
-        {
-          "id": "https://openalex.org/keywords/collapsed-structures",
-          "display_name": "collapse structures",
-          "score": 0.7120000123977661
-        },
-        {
-          "id": "https://openalex.org/keywords/graben",
-          "display_name": "graben",
-          "score": 0.5350000262260437
-        },
-        {
-          "id": "https://openalex.org/keywords/fault-systems",
-          "display_name": "fault systems",
-          "score": 0.7950000166893005
-        },
-        {
-          "id": "https://openalex.org/keywords/structural-trends",
-          "display_name": "structural trends",
-          "score": 0.6539999842643738
-        },
-        {
-          "id": "https://openalex.org/keywords/upward-continuation",
-          "display_name": "upward continuation",
-          "score": 0.5220000147819519
-        },
-        {
-          "id": "https://openalex.org/keywords/bouguer-anomaly",
-          "display_name": "Bouguer anomaly",
-          "score": 0.7350000143051147
-        },
-        {
-          "id": "https://openalex.org/keywords/structural-geology",
-          "display_name": "structural geology",
-          "score": 0.5649999976158142
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.7120513319969177
-        },
-        {
-          "id": "https://openalex.org/C56859440",
-          "wikidata": "https://www.wikidata.org/wiki/Q749598",
-          "display_name": "Bouguer anomaly",
-          "level": 4,
-          "score": 0.6865619421005249
-        },
-        {
-          "id": "https://openalex.org/C166839181",
-          "wikidata": "https://www.wikidata.org/wiki/Q192810",
-          "display_name": "Graben",
-          "level": 3,
-          "score": 0.5418854355812073
-        },
-        {
-          "id": "https://openalex.org/C15708023",
-          "wikidata": "https://www.wikidata.org/wiki/Q80083",
-          "display_name": "Humanities",
-          "level": 1,
-          "score": 0.4206579327583313
-        },
-        {
-          "id": "https://openalex.org/C114793014",
-          "wikidata": "https://www.wikidata.org/wiki/Q52109",
-          "display_name": "Geomorphology",
-          "level": 1,
-          "score": 0.3802509009838104
-        },
-        {
-          "id": "https://openalex.org/C96342900",
-          "wikidata": "https://www.wikidata.org/wiki/Q1413914",
-          "display_name": "Gravity anomaly",
-          "level": 3,
-          "score": 0.28042006492614746
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.06540361046791077
-        },
-        {
-          "id": "https://openalex.org/C138885662",
-          "wikidata": "https://www.wikidata.org/wiki/Q5891",
-          "display_name": "Philosophy",
-          "level": 0,
-          "score": 0.06166926026344299
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.05394333600997925
-        },
-        {
-          "id": "https://openalex.org/C2776364302",
-          "wikidata": "https://www.wikidata.org/wiki/Q1845437",
-          "display_name": "Oil field",
-          "level": 2,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1007/s00015-008-1255-3",
-          "doi": "https://doi.org/10.1007/s00015-008-1255-3",
-          "is_oa": true,
-          "landing_page_url": "https://doi.org/10.1007/s00015-008-1255-3",
-          "pdf_url": "https://sjg.springeropen.com/counter/pdf/10.1007/s00015-008-1255-3",
-          "source": {
-            "id": "https://openalex.org/S76206574",
-            "display_name": "Swiss Journal of Geosciences",
-            "issn_l": "1661-8726",
-            "issn": [
-              "1661-8726",
-              "1661-8734"
-            ],
-            "is_oa": false,
-            "is_in_doaj": true,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "doaj",
-              "dongbi-c",
-              "jufo-1",
-              "norway-1",
-              "oarl",
-              "poland-70",
-              "russia-white-list-1"
-            ],
-            "host_organization": "https://openalex.org/P4310321056",
-            "host_organization_name": "Pensoft Publishers",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310321056"
-            ],
-            "host_organization_lineage_names": [
-              "Pensoft Publishers"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Swiss Journal of Geosciences",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": {
-        "id": "doi:10.1007/s00015-008-1255-3",
-        "doi": "https://doi.org/10.1007/s00015-008-1255-3",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.1007/s00015-008-1255-3",
-        "pdf_url": "https://sjg.springeropen.com/counter/pdf/10.1007/s00015-008-1255-3",
-        "source": {
-          "id": "https://openalex.org/S76206574",
-          "display_name": "Swiss Journal of Geosciences",
-          "issn_l": "1661-8726",
-          "issn": [
-            "1661-8726",
-            "1661-8734"
-          ],
-          "is_oa": false,
-          "is_in_doaj": true,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "doaj",
-            "dongbi-c",
-            "jufo-1",
-            "norway-1",
-            "oarl",
-            "poland-70",
-            "russia-white-list-1"
-          ],
-          "host_organization": "https://openalex.org/P4310321056",
-          "host_organization_name": "Pensoft Publishers",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310321056"
-          ],
-          "host_organization_lineage_names": [
-            "Pensoft Publishers"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Swiss Journal of Geosciences",
-        "raw_type": "journal-article"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": true,
-        "pdf": true
-      },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W1966461395.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W1966461395.grobid-xml"
-      },
-      "referenced_works_count": 13,
-      "referenced_works": [
-        "https://openalex.org/W34101481",
-        "https://openalex.org/W594198844",
-        "https://openalex.org/W1624012152",
-        "https://openalex.org/W1964155087",
-        "https://openalex.org/W1971946518",
-        "https://openalex.org/W2118623924",
-        "https://openalex.org/W2121860778",
-        "https://openalex.org/W2129886321",
-        "https://openalex.org/W2146420796",
-        "https://openalex.org/W6929941257",
-        "https://openalex.org/W6958117705",
-        "https://openalex.org/W6977244960",
-        "https://openalex.org/W7048132931"
-      ],
-      "related_works": [
-        "https://openalex.org/W2083880551",
-        "https://openalex.org/W2060701360",
-        "https://openalex.org/W3180331879",
-        "https://openalex.org/W1988856034",
-        "https://openalex.org/W4226106509",
-        "https://openalex.org/W2328639983",
-        "https://openalex.org/W2004560786",
-        "https://openalex.org/W3093749440",
-        "https://openalex.org/W2324322086",
-        "https://openalex.org/W2323306357"
-      ],
-      "abstract_inverted_index": {
-        "Gravity": [
-          0
-        ],
-        "data": [
-          1,
-          21
-        ],
-        "were": [
-          2
-        ],
-        "analysed": [
-          3
-        ],
-        "in": [
-          4
-        ],
-        "the": [
-          5,
-          11,
-          19,
-          23,
-          48,
-          57,
-          74,
-          106
-        ],
-        "Nebeur": [
-          6
-        ],
-        "area": [
-          7,
-          81
-        ],
-        "to": [
-          8,
-          91,
-          104
-        ],
-        "better": [
-          9
-        ],
-        "understand": [
-          10
-        ],
-        "organization": [
-          12
-        ],
-        "of": [
-          13,
-          18,
-          25,
-          40,
-          50,
-          56
-        ],
-        "its": [
-          14
-        ],
-        "underlying": [
-          15
-        ],
-        "structures.": [
-          16
-        ],
-        "Analysis": [
-          17
-        ],
-        "gravity": [
-          20,
-          41,
-          88
-        ],
-        "included": [
-          22
-        ],
-        "computation": [
-          24
-        ],
-        "a": [
-          26,
-          86,
-          92
-        ],
-        "complete": [
-          27
-        ],
-        "Bouguer": [
-          28
-        ],
-        "anomaly,": [
-          29,
-          89
-        ],
-        "upward": [
-          30
-        ],
-        "continuations,": [
-          31
-        ],
-        "as": [
-          32,
-          34
-        ],
-        "well": [
-          33
-        ],
-        "residual": [
-          35
-        ],
-        "and": [
-          36,
-          44,
-          54,
-          68
-        ],
-        "derivative": [
-          37
-        ],
-        "maps.": [
-          38
-        ],
-        "Comparison": [
-          39
-        ],
-        "maps,": [
-          42
-        ],
-        "geological": [
-          43
-        ],
-        "structural": [
-          45,
-          52,
-          63
-        ],
-        "maps": [
-          46
-        ],
-        "allows": [
-          47
-        ],
-        "identification": [
-          49
-        ],
-        "major": [
-          51
-        ],
-        "directions": [
-          53
-        ],
-        "trends": [
-          55
-        ],
-        "study": [
-          58
-        ],
-        "area.": [
-          59
-        ],
-        "It": [
-          60
-        ],
-        "confirms": [
-          61
-        ],
-        "some": [
-          62
-        ],
-        "elements": [
-          64
-        ],
-        "gathered": [
-          65
-        ],
-        "from": [
-          66,
-          112
-        ],
-        "outcrops": [
-          67
-        ],
-        "defines": [
-          69
-        ],
-        "new": [
-          70
-        ],
-        "ones.": [
-          71
-        ],
-        "In": [
-          72
-        ],
-        "particular,": [
-          73
-        ],
-        "Oued": [
-          75
-        ],
-        "Tessa": [
-          76
-        ],
-        "–": [
-          77
-        ],
-        "Bled": [
-          78
-        ],
-        "el": [
-          79
-        ],
-        "Ghorfa": [
-          80
-        ],
-        "that": [
-          82,
-          109
-        ],
-        "is": [
-          83,
-          110
-        ],
-        "characterized": [
-          84
-        ],
-        "by": [
-          85,
-          96
-        ],
-        "negative": [
-          87
-        ],
-        "corresponds": [
-          90
-        ],
-        "collapsed": [
-          93
-        ],
-        "structure": [
-          94
-        ],
-        "limited": [
-          95
-        ],
-        "two": [
-          97
-        ],
-        "NW–SE": [
-          98
-        ],
-        "fault": [
-          99
-        ],
-        "systems.": [
-          100
-        ],
-        "This": [
-          101
-        ],
-        "result": [
-          102
-        ],
-        "extends": [
-          103
-        ],
-        "north": [
-          105
-        ],
-        "graben": [
-          107
-        ],
-        "zone": [
-          108
-        ],
-        "described": [
-          111
-        ],
-        "outcrops.": [
-          113
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1966461395",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2012,
-          "cited_by_count": 2
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W2991818845",
       "doi": "https://doi.org/10.3997/2214-4609-pdb.8.p015",
       "title": "The Sahel Platform Reconstruction Using Geological and Seismic Data, Tunisia",
@@ -7658,19 +7683,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.4563,
+      "fwci": 1.4577,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 9,
+      "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77746479,
+        "value": 0.7797235,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 77,
-        "max": 78
+        "min": 78,
+        "max": 79
       },
       "biblio": {
         "volume": null,
@@ -8165,7 +8190,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2017,
@@ -8176,7 +8201,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-16T12:05:36.265796",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2019-12-13T00:00:00"
     },
     {
@@ -8893,6 +8918,705 @@
       ],
       "updated_date": "2026-12-09T08:50:49.936800",
       "created_date": "2017-04-07T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W3023831708",
+      "doi": "https://doi.org/10.3997/2214-4609-pdb.11.p16",
+      "title": "Geodynamic Reconstruction of the Sahel Platform (Tunisia) – An Integrated Approach",
+      "display_name": "Geodynamic Reconstruction of the Sahel Platform (Tunisia) – An Integrated Approach",
+      "alternate_titles": [],
+      "publication_year": 2005,
+      "publication_date": "2005-01-01",
+      "publication_date_precision": "year",
+      "ids": {
+        "openalex": "https://openalex.org/W3023831708",
+        "doi": "https://doi.org/10.3997/2214-4609-pdb.11.p16",
+        "mag": "3023831708"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.3997/2214-4609-pdb.11.p16",
+        "doi": "https://doi.org/10.3997/2214-4609-pdb.11.p16",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.3997/2214-4609-pdb.11.p16",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306497541",
+          "display_name": "EAGE North African/Mediterranean Petroleum & Geosciences Conference & Exhibition",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "2nd EAGE North African/Mediterranean Petroleum &amp; Geosciences Conference &amp; Exhibition",
+        "raw_type": "proceedings-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W3023831708"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-paper",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5022714102",
+            "display_name": "Haïfa Boussiga",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0003-9023-7676",
+            "observed_orcids": [
+              "https://orcid.org/0009-0003-9023-7676"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "H. Boussiga",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5037420641",
+            "display_name": "Mohamed Hédi Inoubli",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9329-2780",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9329-2780"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "M.H. Inoubli",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5051221143",
+            "display_name": "Rabah Alouani",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "R. Alouani",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5112896975",
+            "display_name": "Kawthar Sebei",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5666-6958",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5666-6958"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "K. Sebei",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5036526473",
+            "display_name": "Mohamed Ghazi Ben Jemia",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "M.G. Ben Jemia",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 1.6591,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 7,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.72774417,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 76,
+        "max": 77
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T13205",
+        "display_name": "Geological and Geophysical Studies Worldwide",
+        "score": 0.8539999723434448,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1908",
+          "display_name": "Geophysics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T13205",
+          "display_name": "Geological and Geophysical Studies Worldwide",
+          "score": 0.8539999723434448,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1908",
+            "display_name": "Geophysics"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13177",
+          "display_name": "Geological and Geophysical Studies",
+          "score": 0.10209999978542328,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0.02290000021457672,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/geodynamic-reconstruction",
+          "display_name": "geodynamic reconstruction",
+          "score": 0.8730000257492065
+        },
+        {
+          "id": "https://openalex.org/keywords/tectonic-evolution",
+          "display_name": "tectonic evolution",
+          "score": 0.6919999718666077
+        },
+        {
+          "id": "https://openalex.org/keywords/paleogene",
+          "display_name": "Paleogene",
+          "score": 0.5220000147819519
+        },
+        {
+          "id": "https://openalex.org/keywords/neogene",
+          "display_name": "Neogene",
+          "score": 0.9959999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/facies-changes",
+          "display_name": "facies changes",
+          "score": 0.574999988079071
+        },
+        {
+          "id": "https://openalex.org/keywords/stratigraphic-thickness",
+          "display_name": "stratigraphic thickness",
+          "score": 0.7139999866485596
+        },
+        {
+          "id": "https://openalex.org/keywords/campanian-maastrichtian",
+          "display_name": "Campanian-Maastrichtian",
+          "score": 0.8859999775886536
+        },
+        {
+          "id": "https://openalex.org/keywords/upper-eocene",
+          "display_name": "Upper Eocene",
+          "score": 0.8529999852180481
+        },
+        {
+          "id": "https://openalex.org/keywords/upper-miocene",
+          "display_name": "Upper Miocene",
+          "score": 0.9909999966621399
+        },
+        {
+          "id": "https://openalex.org/keywords/tunisia",
+          "display_name": "Tunisia",
+          "score": 0.5460000038146973
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.6524209380149841
+        },
+        {
+          "id": "https://openalex.org/C62649853",
+          "wikidata": "https://www.wikidata.org/wiki/Q199687",
+          "display_name": "Remote sensing",
+          "level": 1,
+          "score": 0.39526253938674927
+        },
+        {
+          "id": "https://openalex.org/C13280743",
+          "wikidata": "https://www.wikidata.org/wiki/Q131089",
+          "display_name": "Geodesy",
+          "level": 1,
+          "score": 0.3243505656719208
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.3997/2214-4609-pdb.11.p16",
+          "doi": "https://doi.org/10.3997/2214-4609-pdb.11.p16",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.3997/2214-4609-pdb.11.p16",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306497541",
+            "display_name": "EAGE North African/Mediterranean Petroleum & Geosciences Conference & Exhibition",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "2nd EAGE North African/Mediterranean Petroleum &amp; Geosciences Conference &amp; Exhibition",
+          "raw_type": "proceedings-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W2991818845",
+        "https://openalex.org/W3021011820",
+        "https://openalex.org/W7147310910",
+        "https://openalex.org/W2024824018",
+        "https://openalex.org/W4292765868",
+        "https://openalex.org/W2968411791",
+        "https://openalex.org/W6976676756",
+        "https://openalex.org/W2255725024"
+      ],
+      "abstract_inverted_index": {
+        "1": [
+          12
+        ],
+        "2092": [
+          37
+        ],
+        "P16": [
+          0
+        ],
+        "GEODYNAMIC": [
+          1
+        ],
+        "RECONSTRUCTION": [
+          2
+        ],
+        "OF": [
+          3
+        ],
+        "THE": [
+          4
+        ],
+        "SAHEL": [
+          5
+        ],
+        "PLATFORM": [
+          6
+        ],
+        "(TUNISIA)": [
+          7
+        ],
+        "–": [
+          8,
+          36
+        ],
+        "AN": [
+          9
+        ],
+        "INTEGRATED": [
+          10
+        ],
+        "APPROACH": [
+          11
+        ],
+        "H.": [
+          13
+        ],
+        "BOUSSIGA¹": [
+          14
+        ],
+        "M.H.": [
+          15
+        ],
+        "INOUBLI¹": [
+          16
+        ],
+        "R.": [
+          17
+        ],
+        "ALOUANI¹": [
+          18
+        ],
+        "K.": [
+          19
+        ],
+        "SEBEI¹": [
+          20
+        ],
+        "and": [
+          21,
+          53,
+          62,
+          73,
+          88
+        ],
+        "M.G": [
+          22
+        ],
+        "BEN": [
+          23
+        ],
+        "JEMIA²": [
+          24
+        ],
+        "¹Unité": [
+          25
+        ],
+        "de": [
+          26,
+          28,
+          34
+        ],
+        "Recherche": [
+          27
+        ],
+        "Géophysique": [
+          29
+        ],
+        "Appliquée": [
+          30
+        ],
+        "Faculté": [
+          31
+        ],
+        "des": [
+          32
+        ],
+        "Sciences": [
+          33
+        ],
+        "Tunis": [
+          35
+        ],
+        "Tunisia": [
+          38
+        ],
+        "²KUFPEC": [
+          39
+        ],
+        "Oil": [
+          40
+        ],
+        "Co": [
+          41
+        ],
+        "e-mail": [
+          42
+        ],
+        "boussiga@yahoo.fr": [
+          43
+        ],
+        "Introduction": [
+          44
+        ],
+        "Several": [
+          45
+        ],
+        "works": [
+          46
+        ],
+        "have": [
+          47,
+          66
+        ],
+        "discussed": [
+          48
+        ],
+        "the": [
+          49,
+          83,
+          85,
+          89
+        ],
+        "geology": [
+          50
+        ],
+        "of": [
+          51,
+          78
+        ],
+        "Paleogene": [
+          52
+        ],
+        "Neogene": [
+          54
+        ],
+        "series": [
+          55
+        ],
+        "within": [
+          56
+        ],
+        "N-S": [
+          57
+        ],
+        "axis": [
+          58
+        ],
+        "zone": [
+          59
+        ],
+        "Tunisian": [
+          60
+        ],
+        "“dorsale”": [
+          61
+        ],
+        "Enfidha": [
+          63
+        ],
+        "region.": [
+          64
+        ],
+        "They": [
+          65
+        ],
+        "demonstrated": [
+          67
+        ],
+        "important": [
+          68
+        ],
+        "lateral": [
+          69
+        ],
+        "changes": [
+          70
+        ],
+        "in": [
+          71
+        ],
+        "facies": [
+          72
+        ],
+        "thicknesses": [
+          74
+        ],
+        "as": [
+          75
+        ],
+        "a": [
+          76
+        ],
+        "response": [
+          77
+        ],
+        "tectonic": [
+          79
+        ],
+        "phases": [
+          80
+        ],
+        "occurred": [
+          81
+        ],
+        "during": [
+          82
+        ],
+        "Campanian-Maastrichtian": [
+          84
+        ],
+        "Upper": [
+          86,
+          90
+        ],
+        "Eocene": [
+          87
+        ],
+        "Miocene": [
+          91
+        ],
+        "times": [
+          92
+        ],
+        "(Burollet": [
+          93
+        ],
+        "1956;": [
+          94
+        ],
+        "Castany": [
+          95
+        ],
+        "1952;": [
+          96
+        ],
+        "Turki": [
+          97
+        ],
+        "1985;": [
+          98
+        ],
+        "Bédir": [
+          99
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3023831708",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-10T08:27:13.731797",
+      "created_date": "2020-05-13T00:00:00"
     },
     {
       "id": "https://openalex.org/W3131337938",
@@ -9883,705 +10607,6 @@
       ],
       "updated_date": "2026-11-16T12:05:36.265796",
       "created_date": "2021-03-01T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W3023831708",
-      "doi": "https://doi.org/10.3997/2214-4609-pdb.11.p16",
-      "title": "Geodynamic Reconstruction of the Sahel Platform (Tunisia) – An Integrated Approach",
-      "display_name": "Geodynamic Reconstruction of the Sahel Platform (Tunisia) – An Integrated Approach",
-      "alternate_titles": [],
-      "publication_year": 2005,
-      "publication_date": "2005-01-01",
-      "publication_date_precision": "year",
-      "ids": {
-        "openalex": "https://openalex.org/W3023831708",
-        "doi": "https://doi.org/10.3997/2214-4609-pdb.11.p16",
-        "mag": "3023831708"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.3997/2214-4609-pdb.11.p16",
-        "doi": "https://doi.org/10.3997/2214-4609-pdb.11.p16",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.3997/2214-4609-pdb.11.p16",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306497541",
-          "display_name": "EAGE North African/Mediterranean Petroleum & Geosciences Conference & Exhibition",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
-          "type": "conference"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "2nd EAGE North African/Mediterranean Petroleum &amp; Geosciences Conference &amp; Exhibition",
-        "raw_type": "proceedings-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W3023831708"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "conference-paper",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5022714102",
-            "display_name": "Haïfa Boussiga",
-            "type": null,
-            "orcid": "https://orcid.org/0009-0003-9023-7676",
-            "observed_orcids": [
-              "https://orcid.org/0009-0003-9023-7676"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "H. Boussiga",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5037420641",
-            "display_name": "Mohamed Hédi Inoubli",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-9329-2780",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-9329-2780"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "M.H. Inoubli",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5051221143",
-            "display_name": "Rabah Alouani",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "R. Alouani",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5112896975",
-            "display_name": "Kawthar Sebei",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-5666-6958",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-5666-6958"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "K. Sebei",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5036526473",
-            "display_name": "Mohamed Ghazi Ben Jemia",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "M.G. Ben Jemia",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 1.6691,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 6,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.7286671,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 74,
-        "max": 76
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T13205",
-        "display_name": "Geological and Geophysical Studies Worldwide",
-        "score": 0.8539999723434448,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1908",
-          "display_name": "Geophysics"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T13205",
-          "display_name": "Geological and Geophysical Studies Worldwide",
-          "score": 0.8539999723434448,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1908",
-            "display_name": "Geophysics"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13177",
-          "display_name": "Geological and Geophysical Studies",
-          "score": 0.10209999978542328,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0.02290000021457672,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/geodynamic-reconstruction",
-          "display_name": "geodynamic reconstruction",
-          "score": 0.8730000257492065
-        },
-        {
-          "id": "https://openalex.org/keywords/tectonic-evolution",
-          "display_name": "tectonic evolution",
-          "score": 0.6919999718666077
-        },
-        {
-          "id": "https://openalex.org/keywords/paleogene",
-          "display_name": "Paleogene",
-          "score": 0.5220000147819519
-        },
-        {
-          "id": "https://openalex.org/keywords/neogene",
-          "display_name": "Neogene",
-          "score": 0.9959999918937683
-        },
-        {
-          "id": "https://openalex.org/keywords/facies-changes",
-          "display_name": "facies changes",
-          "score": 0.574999988079071
-        },
-        {
-          "id": "https://openalex.org/keywords/stratigraphic-thickness",
-          "display_name": "stratigraphic thickness",
-          "score": 0.7139999866485596
-        },
-        {
-          "id": "https://openalex.org/keywords/campanian-maastrichtian",
-          "display_name": "Campanian-Maastrichtian",
-          "score": 0.8859999775886536
-        },
-        {
-          "id": "https://openalex.org/keywords/upper-eocene",
-          "display_name": "Upper Eocene",
-          "score": 0.8529999852180481
-        },
-        {
-          "id": "https://openalex.org/keywords/upper-miocene",
-          "display_name": "Upper Miocene",
-          "score": 0.9909999966621399
-        },
-        {
-          "id": "https://openalex.org/keywords/tunisia",
-          "display_name": "Tunisia",
-          "score": 0.5460000038146973
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.6524209380149841
-        },
-        {
-          "id": "https://openalex.org/C62649853",
-          "wikidata": "https://www.wikidata.org/wiki/Q199687",
-          "display_name": "Remote sensing",
-          "level": 1,
-          "score": 0.39526253938674927
-        },
-        {
-          "id": "https://openalex.org/C13280743",
-          "wikidata": "https://www.wikidata.org/wiki/Q131089",
-          "display_name": "Geodesy",
-          "level": 1,
-          "score": 0.3243505656719208
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.3997/2214-4609-pdb.11.p16",
-          "doi": "https://doi.org/10.3997/2214-4609-pdb.11.p16",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.3997/2214-4609-pdb.11.p16",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306497541",
-            "display_name": "EAGE North African/Mediterranean Petroleum & Geosciences Conference & Exhibition",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
-            "type": "conference"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "2nd EAGE North African/Mediterranean Petroleum &amp; Geosciences Conference &amp; Exhibition",
-          "raw_type": "proceedings-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W2991818845",
-        "https://openalex.org/W3021011820",
-        "https://openalex.org/W7147310910",
-        "https://openalex.org/W2024824018",
-        "https://openalex.org/W4292765868",
-        "https://openalex.org/W2968411791",
-        "https://openalex.org/W6976676756",
-        "https://openalex.org/W2255725024"
-      ],
-      "abstract_inverted_index": {
-        "1": [
-          12
-        ],
-        "2092": [
-          37
-        ],
-        "P16": [
-          0
-        ],
-        "GEODYNAMIC": [
-          1
-        ],
-        "RECONSTRUCTION": [
-          2
-        ],
-        "OF": [
-          3
-        ],
-        "THE": [
-          4
-        ],
-        "SAHEL": [
-          5
-        ],
-        "PLATFORM": [
-          6
-        ],
-        "(TUNISIA)": [
-          7
-        ],
-        "–": [
-          8,
-          36
-        ],
-        "AN": [
-          9
-        ],
-        "INTEGRATED": [
-          10
-        ],
-        "APPROACH": [
-          11
-        ],
-        "H.": [
-          13
-        ],
-        "BOUSSIGA¹": [
-          14
-        ],
-        "M.H.": [
-          15
-        ],
-        "INOUBLI¹": [
-          16
-        ],
-        "R.": [
-          17
-        ],
-        "ALOUANI¹": [
-          18
-        ],
-        "K.": [
-          19
-        ],
-        "SEBEI¹": [
-          20
-        ],
-        "and": [
-          21,
-          53,
-          62,
-          73,
-          88
-        ],
-        "M.G": [
-          22
-        ],
-        "BEN": [
-          23
-        ],
-        "JEMIA²": [
-          24
-        ],
-        "¹Unité": [
-          25
-        ],
-        "de": [
-          26,
-          28,
-          34
-        ],
-        "Recherche": [
-          27
-        ],
-        "Géophysique": [
-          29
-        ],
-        "Appliquée": [
-          30
-        ],
-        "Faculté": [
-          31
-        ],
-        "des": [
-          32
-        ],
-        "Sciences": [
-          33
-        ],
-        "Tunis": [
-          35
-        ],
-        "Tunisia": [
-          38
-        ],
-        "²KUFPEC": [
-          39
-        ],
-        "Oil": [
-          40
-        ],
-        "Co": [
-          41
-        ],
-        "e-mail": [
-          42
-        ],
-        "boussiga@yahoo.fr": [
-          43
-        ],
-        "Introduction": [
-          44
-        ],
-        "Several": [
-          45
-        ],
-        "works": [
-          46
-        ],
-        "have": [
-          47,
-          66
-        ],
-        "discussed": [
-          48
-        ],
-        "the": [
-          49,
-          83,
-          85,
-          89
-        ],
-        "geology": [
-          50
-        ],
-        "of": [
-          51,
-          78
-        ],
-        "Paleogene": [
-          52
-        ],
-        "Neogene": [
-          54
-        ],
-        "series": [
-          55
-        ],
-        "within": [
-          56
-        ],
-        "N-S": [
-          57
-        ],
-        "axis": [
-          58
-        ],
-        "zone": [
-          59
-        ],
-        "Tunisian": [
-          60
-        ],
-        "“dorsale”": [
-          61
-        ],
-        "Enfidha": [
-          63
-        ],
-        "region.": [
-          64
-        ],
-        "They": [
-          65
-        ],
-        "demonstrated": [
-          67
-        ],
-        "important": [
-          68
-        ],
-        "lateral": [
-          69
-        ],
-        "changes": [
-          70
-        ],
-        "in": [
-          71
-        ],
-        "facies": [
-          72
-        ],
-        "thicknesses": [
-          74
-        ],
-        "as": [
-          75
-        ],
-        "a": [
-          76
-        ],
-        "response": [
-          77
-        ],
-        "tectonic": [
-          79
-        ],
-        "phases": [
-          80
-        ],
-        "occurred": [
-          81
-        ],
-        "during": [
-          82
-        ],
-        "Campanian-Maastrichtian": [
-          84
-        ],
-        "Upper": [
-          86,
-          90
-        ],
-        "Eocene": [
-          87
-        ],
-        "Miocene": [
-          91
-        ],
-        "times": [
-          92
-        ],
-        "(Burollet": [
-          93
-        ],
-        "1956;": [
-          94
-        ],
-        "Castany": [
-          95
-        ],
-        "1952;": [
-          96
-        ],
-        "Turki": [
-          97
-        ],
-        "1985;": [
-          98
-        ],
-        "Bédir": [
-          99
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3023831708",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-11-30T10:53:49.223530",
-      "created_date": "2020-05-13T00:00:00"
     },
     {
       "id": "https://openalex.org/W2772907880",
@@ -15394,7 +15419,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "TN"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Belgacem Sahar",
@@ -15816,7 +15843,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4282965061",
       "counts_by_year": [],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2022-06-17T00:00:00"
     },
     {
@@ -17908,9 +17935,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Engineering Heritage Journal, Vol 9, Iss 2, Pp 01-06 (2025)",
           "raw_type": "article"
         }
@@ -18469,7 +18496,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7124470295",
       "counts_by_year": [],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2026-01-17T00:00:00"
     },
     {
@@ -19189,9 +19216,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "score": 0.7811999917030334,
           "display_name": "Responsible consumption and production",
-          "id": "https://metadata.un.org/sdg/12",
-          "score": 0.7811999917030334
+          "id": "https://metadata.un.org/sdg/12"
         }
       ],
       "study_designs": [],
@@ -19321,20 +19348,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I4210091225",
-              "display_name": "Histoire Naturelle des Humanités Préhistoriques",
-              "ror": "https://ror.org/00c3ta789",
-              "country_code": "FR",
-              "type": "facility",
-              "lineage": [
-                "https://openalex.org/I1294671590",
-                "https://openalex.org/I151295451",
-                "https://openalex.org/I4210091225",
-                "https://openalex.org/I4210107625",
-                "https://openalex.org/I4210123595"
-              ]
-            },
-            {
               "id": "https://openalex.org/I4405279777",
               "display_name": "Muséum de Toulouse",
               "ror": "https://ror.org/01zq1k742",
@@ -19359,7 +19372,6 @@
             {
               "raw_affiliation_string": "Centre d’ACP, 47 rue Théron Périé, BP 30205, F- 81104 Castres cedex (France) et Muséum d’Histoire Naturelle de Toulouse, F- 31000, Toulouse (France)",
               "institution_ids": [
-                "https://openalex.org/I4210091225",
                 "https://openalex.org/I4405279777"
               ]
             }
@@ -19495,7 +19507,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 5,
+      "institutions_distinct_count": 4,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
@@ -19857,7 +19869,6 @@
       "referenced_works_count": 0,
       "referenced_works": [],
       "related_works": [
-        "https://openalex.org/W6920785769",
         "https://openalex.org/W95989096",
         "https://openalex.org/W2056060833",
         "https://openalex.org/W2523625228",
@@ -19871,7 +19882,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7128998757",
       "counts_by_year": [],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2026-02-17T00:00:00"
     },
     {

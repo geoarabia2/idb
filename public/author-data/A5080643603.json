@@ -16,7 +16,7 @@
     ],
     "full_name": "Septriandi Asmaidi Chan",
     "works_count": 30,
-    "cited_by_count": 268,
+    "cited_by_count": 269,
     "summary_stats": {
       "2yr_mean_citedness": 1.1666666666666667,
       "h_index": 10,
@@ -173,7 +173,7 @@
       {
         "id": "https://openalex.org/T12482",
         "display_name": "Tunneling and Rock Mechanics",
-        "value": 0.0000237,
+        "value": 0.0000236,
         "subfield": {
           "id": "https://openalex.org/subfields/2205",
           "display_name": "Civil and Structural Engineering"
@@ -222,12 +222,12 @@
         }
       },
       {
-        "id": "https://openalex.org/T10965",
-        "display_name": "Geological formations and processes",
-        "value": 0.0000177,
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "value": 0.0000176,
         "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
         },
         "field": {
           "id": "https://openalex.org/fields/19",
@@ -241,33 +241,38 @@
     ],
     "x_concepts": [
       {
-        "id": "127313418",
+        "id": "https://openalex.org/C127313418",
         "wikidata": "https://www.wikidata.org/wiki/Q1069",
         "display_name": "Geology",
+        "level": 0,
         "score": 0.9175000190734863
       },
       {
-        "id": "2780659211",
+        "id": "https://openalex.org/C2780659211",
         "wikidata": "https://www.wikidata.org/wiki/Q181699",
         "display_name": "Carbonate",
+        "level": 2,
         "score": 0.8039000034332275
       },
       {
-        "id": "151730666",
+        "id": "https://openalex.org/C151730666",
         "wikidata": "https://www.wikidata.org/wiki/Q7205",
         "display_name": "Paleontology",
+        "level": 1,
         "score": 0.7325122356414795
       },
       {
-        "id": "17409809",
+        "id": "https://openalex.org/C17409809",
         "wikidata": "https://www.wikidata.org/wiki/Q161764",
         "display_name": "Geochemistry",
+        "level": 1,
         "score": 0.6089386343955994
       },
       {
-        "id": "109007969",
+        "id": "https://openalex.org/C109007969",
         "wikidata": "https://www.wikidata.org/wiki/Q749565",
         "display_name": "Structural basin",
+        "level": 2,
         "score": 0.5483589172363281
       }
     ],
@@ -355,7 +360,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5080643603",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5080643603",
-    "updated_date": "2026-12-08T16:29:08",
+    "updated_date": "2026-12-10T09:15:10",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -632,7 +637,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Septriandi Chan",
@@ -710,13 +717,13 @@
         "currency": "USD",
         "value_usd": 2460
       },
-      "fwci": 11.8728,
+      "fwci": 11.6435,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98522486,
+        "value": 0.98446251,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1167,9 +1174,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Journal of Asian Earth Sciences: X, Vol 15, Iss , Pp 100220- (2026)",
           "raw_type": "article"
         }
@@ -1228,8 +1235,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 59,
@@ -1941,7 +1948,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2026-03-03T00:00:00"
     },
     {
@@ -2180,7 +2187,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Septriandi Chan",
@@ -2215,15 +2224,15 @@
         "currency": "USD",
         "value_usd": 1260
       },
-      "fwci": 3.9576,
+      "fwci": 3.8812,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90072952,
+        "value": 0.89963866,
         "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
+        "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 95,
@@ -2603,8 +2612,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W7139925539.pdf",
@@ -3341,7 +3350,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2026-03-21T00:00:00"
     },
     {
@@ -4267,8 +4276,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3187000892.pdf",
@@ -5502,8 +5511,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 63,
@@ -6311,8 +6320,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 36,
@@ -7034,8 +7043,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 49,
@@ -7609,8 +7618,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 12,
@@ -8593,8 +8602,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 28,
@@ -9284,8 +9293,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -9758,13 +9767,13 @@
         "currency": "USD",
         "value_usd": 3590
       },
-      "fwci": 1.3829,
+      "fwci": 1.3996,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77404526,
+        "value": 0.777121,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10147,8 +10156,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 53,
@@ -11430,8 +11439,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -11836,7 +11845,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Septriandi Chan",
@@ -11862,7 +11873,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Abdullah Badawod",
@@ -11888,7 +11901,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Fouad Al Zahrani",
@@ -12024,13 +12039,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.8851,
+      "fwci": 4.8124,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91456583,
+        "value": 0.91277607,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -12286,8 +12301,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -12938,8 +12953,1191 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2025-05-12T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4285125990",
+      "doi": "https://doi.org/10.15530/urtec-2022-3721116",
+      "title": "Sedimentology, Geochemistry, and Mechanical Stratigraphy of an Early Kimmeridgian Carbonate Mudstone in an Arabian Intrashelf Basin",
+      "display_name": "Sedimentology, Geochemistry, and Mechanical Stratigraphy of an Early Kimmeridgian Carbonate Mudstone in an Arabian Intrashelf Basin",
+      "alternate_titles": [],
+      "publication_year": 2022,
+      "publication_date": "2022-01-01",
+      "publication_date_precision": "year",
+      "ids": {
+        "openalex": "https://openalex.org/W4285125990",
+        "doi": "https://doi.org/10.15530/urtec-2022-3721116"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.15530/urtec-2022-3721116",
+        "doi": "https://doi.org/10.15530/urtec-2022-3721116",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.15530/urtec-2022-3721116",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306523920",
+          "display_name": "Unconventional Resources Technology Conference (URTeC)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310316082",
+          "host_organization_name": "American Association of Petroleum Geologists",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310316082"
+          ],
+          "host_organization_lineage_names": [
+            "American Association of Petroleum Geologists"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the 10th Unconventional Resources Technology Conference",
+        "raw_type": "proceedings-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4285125990"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-paper",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5080643603",
+            "display_name": "Septriandi A. Chan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3681-7464",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3681-7464"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Septriandi A. Chan",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5082826691",
+            "display_name": "John D. Humphrey",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8927-2322",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8927-2322"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "John Humphrey",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5004157772",
+            "display_name": "Baqer Albensaad",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Baqer Albensaad",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5030870212",
+            "display_name": "Muhammad Usman",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0477-9854",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0477-9854"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Muhammad Usman",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5085007251",
+            "display_name": "Khalid A. Al-Ramadan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4872-6201",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4872-6201"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Khalid Alramadan",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5008057862",
+            "display_name": "Yaser Alzayer",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2391-5743",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2391-5743"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yaser Alzayer",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 7.371,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 11,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.9795695,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 82,
+        "max": 83
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10399",
+        "display_name": "Hydrocarbon exploration and reservoir analysis",
+        "score": 0.5698000192642212,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1907",
+          "display_name": "Geology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.5698000192642212,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.375,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11740",
+          "display_name": "Geochemistry and Elemental Analysis",
+          "score": 0.020500000566244125,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/carbonate-mudstone",
+          "display_name": "carbonate mudstone",
+          "score": 0.9959999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/intrashelf-basin",
+          "display_name": "intrashelf basin",
+          "score": 0.9259999990463257
+        },
+        {
+          "id": "https://openalex.org/keywords/arabian-basin",
+          "display_name": "Arabian Basin",
+          "score": 0.6499999761581421
+        },
+        {
+          "id": "https://openalex.org/keywords/lithofacies",
+          "display_name": "lithofacies",
+          "score": 0.9190000295639038
+        },
+        {
+          "id": "https://openalex.org/keywords/bioturbation-index",
+          "display_name": "bioturbation index",
+          "score": 0.8889999985694885
+        },
+        {
+          "id": "https://openalex.org/keywords/organic-geochemistry",
+          "display_name": "organic geochemistry",
+          "score": 0.7170000076293945
+        },
+        {
+          "id": "https://openalex.org/keywords/kerogen-type",
+          "display_name": "kerogen type",
+          "score": 0.8190000057220459
+        },
+        {
+          "id": "https://openalex.org/keywords/thermal-maturity",
+          "display_name": "thermal maturity",
+          "score": 0.9480000138282776
+        },
+        {
+          "id": "https://openalex.org/keywords/mechanical-stratigraphy",
+          "display_name": "mechanical stratigraphy",
+          "score": 0.7889999747276306
+        },
+        {
+          "id": "https://openalex.org/keywords/young-s-modulus",
+          "display_name": "Young's modulus",
+          "score": 0.8029999732971191
+        },
+        {
+          "id": "https://openalex.org/keywords/poisson-s-ratio",
+          "display_name": "Poisson's ratio",
+          "score": 0.9259999990463257
+        },
+        {
+          "id": "https://openalex.org/keywords/unconfined-compressive-strength",
+          "display_name": "unconfined compressive strength",
+          "score": 0.9639999866485596
+        },
+        {
+          "id": "https://openalex.org/keywords/ultrasonic-velocity",
+          "display_name": "ultrasonic velocity",
+          "score": 0.8389999866485596
+        },
+        {
+          "id": "https://openalex.org/keywords/scratch-test",
+          "display_name": "scratch test",
+          "score": 0.5860000252723694
+        },
+        {
+          "id": "https://openalex.org/keywords/brittleness",
+          "display_name": "brittleness",
+          "score": 0.5730000138282776
+        },
+        {
+          "id": "https://openalex.org/keywords/calcium-carbonate",
+          "display_name": "calcium carbonate",
+          "score": 0.43299999833106995
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C104873425",
+          "wikidata": "https://www.wikidata.org/wiki/Q205768",
+          "display_name": "Sedimentology",
+          "level": 2,
+          "score": 0.970406174659729
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8671233654022217
+        },
+        {
+          "id": "https://openalex.org/C109281948",
+          "wikidata": "https://www.wikidata.org/wiki/Q134783",
+          "display_name": "Stratigraphy",
+          "level": 3,
+          "score": 0.7542270421981812
+        },
+        {
+          "id": "https://openalex.org/C2780659211",
+          "wikidata": "https://www.wikidata.org/wiki/Q181699",
+          "display_name": "Carbonate",
+          "level": 2,
+          "score": 0.6758772134780884
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0.5483589172363281
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.5380375385284424
+        },
+        {
+          "id": "https://openalex.org/C5900021",
+          "wikidata": "https://www.wikidata.org/wiki/Q163082",
+          "display_name": "Petrology",
+          "level": 1,
+          "score": 0.4321298599243164
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.3485957682132721
+        },
+        {
+          "id": "https://openalex.org/C77928131",
+          "wikidata": "https://www.wikidata.org/wiki/Q193343",
+          "display_name": "Tectonics",
+          "level": 2,
+          "score": 0.0860874354839325
+        },
+        {
+          "id": "https://openalex.org/C191897082",
+          "wikidata": "https://www.wikidata.org/wiki/Q11467",
+          "display_name": "Metallurgy",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C192562407",
+          "wikidata": "https://www.wikidata.org/wiki/Q228736",
+          "display_name": "Materials science",
+          "level": 0,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.15530/urtec-2022-3721116",
+          "doi": "https://doi.org/10.15530/urtec-2022-3721116",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.15530/urtec-2022-3721116",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306523920",
+            "display_name": "Unconventional Resources Technology Conference (URTeC)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4310316082",
+            "host_organization_name": "American Association of Petroleum Geologists",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310316082"
+            ],
+            "host_organization_lineage_names": [
+              "American Association of Petroleum Geologists"
+            ],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Proceedings of the 10th Unconventional Resources Technology Conference",
+          "raw_type": "proceedings-article"
+        },
+        {
+          "id": "pmh:oai:repository.kaust.edu.sa:10754/681728",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "http://hdl.handle.net/10754/681728",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306401596",
+            "display_name": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I71920554",
+            "host_organization_name": "King Abdullah University of Science and Technology",
+            "host_organization_lineage": [
+              "https://openalex.org/I71920554"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Conference Paper"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W4210335361",
+        "https://openalex.org/W4415354281",
+        "https://openalex.org/W3110505241",
+        "https://openalex.org/W4399389809",
+        "https://openalex.org/W4389081463",
+        "https://openalex.org/W4390685983",
+        "https://openalex.org/W6964482684",
+        "https://openalex.org/W7168188589",
+        "https://openalex.org/W2078615779",
+        "https://openalex.org/W4402732864"
+      ],
+      "abstract_inverted_index": {
+        "700": [
+          99
+        ],
+        "This": [
+          0
+        ],
+        "study": [
+          1
+        ],
+        "integrates": [
+          2
+        ],
+        "sedimentology,": [
+          3
+        ],
+        "geochemistry,": [
+          4,
+          149
+        ],
+        "and": [
+          5,
+          14,
+          33,
+          41,
+          48,
+          83,
+          115,
+          117,
+          121,
+          125,
+          140,
+          150,
+          178,
+          182,
+          212,
+          221,
+          232,
+          245,
+          254,
+          258
+        ],
+        "geomechanics": [
+          6
+        ],
+        "to": [
+          7,
+          37,
+          62,
+          75,
+          187,
+          192
+        ],
+        "define": [
+          8,
+          38
+        ],
+        "relationships": [
+          9
+        ],
+        "among": [
+          10
+        ],
+        "lithofacies,": [
+          11
+        ],
+        "elemental": [
+          12,
+          64,
+          142
+        ],
+        "compositions,": [
+          13
+        ],
+        "mechanical": [
+          15
+        ],
+        "properties": [
+          16,
+          152
+        ],
+        "of": [
+          17,
+          93,
+          101,
+          146
+        ],
+        "five": [
+          18
+        ],
+        "cores": [
+          19
+        ],
+        "from": [
+          20
+        ],
+        "an": [
+          21,
+          27
+        ],
+        "Early": [
+          22
+        ],
+        "Kimmeridgian": [
+          23
+        ],
+        "carbonate": [
+          24
+        ],
+        "mudstone": [
+          25
+        ],
+        "in": [
+          26,
+          154,
+          237
+        ],
+        "Arabian": [
+          28
+        ],
+        "intrashelf": [
+          29
+        ],
+        "basin.": [
+          30
+        ],
+        "Core": [
+          31
+        ],
+        "logging": [
+          32
+        ],
+        "description": [
+          34
+        ],
+        "were": [
+          35,
+          159
+        ],
+        "used": [
+          36
+        ],
+        "lithofacies": [
+          39,
+          129
+        ],
+        "heterogeneity": [
+          40
+        ],
+        "well-to-well": [
+          42
+        ],
+        "variability,": [
+          43
+        ],
+        "including": [
+          44
+        ],
+        "texture,": [
+          45
+        ],
+        "sedimentary": [
+          46
+        ],
+        "features/structures,": [
+          47
+        ],
+        "bioturbation": [
+          49,
+          220,
+          244
+        ],
+        "index": [
+          50
+        ],
+        "(BI).": [
+          51
+        ],
+        "A": [
+          52,
+          144
+        ],
+        "non-destructive": [
+          53
+        ],
+        "hand-held": [
+          54
+        ],
+        "energy-dispersive": [
+          55
+        ],
+        "X-ray": [
+          56
+        ],
+        "fluorescence": [
+          57
+        ],
+        "spectrometer": [
+          58
+        ],
+        "(ED-XRF)": [
+          59
+        ],
+        "was": [
+          60,
+          73,
+          88
+        ],
+        "employed": [
+          61,
+          74
+        ],
+        "acquire": [
+          63
+        ],
+        "compositions": [
+          65
+        ],
+        "with": [
+          66,
+          198,
+          241
+        ],
+        "high": [
+          67,
+          166,
+          172,
+          179,
+          186,
+          216,
+          255
+        ],
+        "stratigraphic": [
+          68
+        ],
+        "resolution.": [
+          69
+        ],
+        "Further,": [
+          70
+        ],
+        "open-system": [
+          71
+        ],
+        "pyrolysis": [
+          72
+        ],
+        "evaluate": [
+          76
+        ],
+        "organic": [
+          77
+        ],
+        "richness,": [
+          78
+        ],
+        "kerogen": [
+          79
+        ],
+        "type,": [
+          80
+        ],
+        "generation": [
+          81
+        ],
+        "potential,": [
+          82
+        ],
+        "thermal": [
+          84
+        ],
+        "maturity.": [
+          85
+        ],
+        "Mechanical": [
+          86
+        ],
+        "characterization": [
+          87
+        ],
+        "established": [
+          89
+        ],
+        "through": [
+          90,
+          133
+        ],
+        "the": [
+          91,
+          102,
+          188,
+          238
+        ],
+        "employment": [
+          92
+        ],
+        "core": [
+          94,
+          103,
+          135
+        ],
+        "(Micro-Rebound": [
+          95
+        ],
+        "Testing": [
+          96
+        ],
+        "(MRT)": [
+          97
+        ],
+        "on": [
+          98
+        ],
+        "ft": [
+          100,
+          106
+        ],
+        "at": [
+          104
+        ],
+        "0.5": [
+          105
+        ],
+        "resolution),": [
+          107
+        ],
+        "log-based": [
+          108
+        ],
+        "methods": [
+          109
+        ],
+        "(Young's": [
+          110
+        ],
+        "modulus": [
+          111
+        ],
+        "(E*),": [
+          112
+        ],
+        "Poisson's": [
+          113
+        ],
+        "ratio,": [
+          114
+        ],
+        "UCS),": [
+          116
+        ],
+        "automated": [
+          118
+        ],
+        "scanning": [
+          119
+        ],
+        "(impulse-hammer": [
+          120
+        ],
+        "ultrasonic": [
+          122
+        ],
+        "wave": [
+          123
+        ],
+        "velocities),": [
+          124
+        ],
+        "scratch": [
+          126
+        ],
+        "testing.": [
+          127
+        ],
+        "Twelve": [
+          128
+        ],
+        "have": [
+          130
+        ],
+        "been": [
+          131
+        ],
+        "identified": [
+          132
+        ],
+        "detailed": [
+          134
+        ],
+        "descriptions,": [
+          136
+        ],
+        "thin": [
+          137
+        ],
+        "section": [
+          138
+        ],
+        "petrography,": [
+          139
+        ],
+        "XRF": [
+          141
+        ],
+        "analyses.": [
+          143
+        ],
+        "combination": [
+          145
+        ],
+        "lithologic": [
+          147
+        ],
+        "characteristics,": [
+          148
+        ],
+        "geomechanical": [
+          151
+        ],
+        "aided": [
+          153
+        ],
+        "defining": [
+          155
+        ],
+        "six": [
+          156
+        ],
+        "clusters": [
+          157
+        ],
+        "that": [
+          158
+        ],
+        "grouped": [
+          160
+        ],
+        "into": [
+          161
+        ],
+        "four": [
+          162
+        ],
+        "zones.": [
+          163
+        ],
+        "Zone": [
+          164,
+          184,
+          214,
+          234
+        ],
+        "1:": [
+          165
+        ],
+        "TOC,": [
+          167,
+          190,
+          231,
+          243
+        ],
+        "low": [
+          168,
+          174,
+          208,
+          225,
+          230,
+          242,
+          250
+        ],
+        "BI,": [
+          169,
+          217
+        ],
+        "suspension-dominated": [
+          170
+        ],
+        "beds,": [
+          171
+        ],
+        "Ca-calcite,": [
+          173,
+          202,
+          226
+        ],
+        "terrigenous": [
+          175,
+          204
+        ],
+        "elements,": [
+          176,
+          229
+        ],
+        "brittle": [
+          177,
+          253
+        ],
+        "Vp,": [
+          180,
+          209,
+          256
+        ],
+        "E,": [
+          181,
+          210,
+          257
+        ],
+        "HLD.": [
+          183,
+          259
+        ],
+        "2:": [
+          185
+        ],
+        "medium": [
+          189
+        ],
+        "sparse": [
+          191
+        ],
+        "no": [
+          193
+        ],
+        "bioturbation,": [
+          194
+        ],
+        "fine": [
+          195
+        ],
+        "laminations,": [
+          196
+        ],
+        "suspension": [
+          197,
+          246
+        ],
+        "traction": [
+          199,
+          222
+        ],
+        "deposition,": [
+          200
+        ],
+        "lower": [
+          201
+        ],
+        "increased": [
+          203,
+          227
+        ],
+        "elements": [
+          205
+        ],
+        "(Al,": [
+          206
+        ],
+        "Fe),": [
+          207
+        ],
+        "HLD,": [
+          211
+        ],
+        "ductile.": [
+          213
+        ],
+        "3:": [
+          215
+        ],
+        "dominated": [
+          218
+        ],
+        "by": [
+          219
+        ],
+        "depositional": [
+          223
+        ],
+        "processes,": [
+          224
+        ],
+        "terrigenous-associated": [
+          228
+        ],
+        "Mo.": [
+          233
+        ],
+        "4:": [
+          235
+        ],
+        "mostly": [
+          236
+        ],
+        "distal": [
+          239
+        ],
+        "well": [
+          240
+        ],
+        "dominated,": [
+          247
+        ],
+        "increase": [
+          248
+        ],
+        "Ca,": [
+          249
+        ],
+        "terrigeneous": [
+          251
+        ],
+        "element,": [
+          252
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4285125990",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 2
+        }
+      ],
+      "updated_date": "2026-11-27T09:11:17.138145",
+      "created_date": "2022-07-14T00:00:00"
     },
     {
       "id": "https://openalex.org/W4221113986",
@@ -13346,19 +14544,19 @@
         "currency": "USD",
         "value_usd": 2400
       },
-      "fwci": 1.5568,
+      "fwci": 1.4115,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 11,
+      "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7833201,
+        "value": 0.75759514,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 82,
-        "max": 83
+        "min": 81,
+        "max": 82
       },
       "biblio": {
         "volume": "173",
@@ -13681,8 +14879,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 94,
@@ -14449,1194 +15647,11 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 4
+          "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2022-04-03T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W4285125990",
-      "doi": "https://doi.org/10.15530/urtec-2022-3721116",
-      "title": "Sedimentology, Geochemistry, and Mechanical Stratigraphy of an Early Kimmeridgian Carbonate Mudstone in an Arabian Intrashelf Basin",
-      "display_name": "Sedimentology, Geochemistry, and Mechanical Stratigraphy of an Early Kimmeridgian Carbonate Mudstone in an Arabian Intrashelf Basin",
-      "alternate_titles": [],
-      "publication_year": 2022,
-      "publication_date": "2022-01-01",
-      "publication_date_precision": "year",
-      "ids": {
-        "openalex": "https://openalex.org/W4285125990",
-        "doi": "https://doi.org/10.15530/urtec-2022-3721116"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.15530/urtec-2022-3721116",
-        "doi": "https://doi.org/10.15530/urtec-2022-3721116",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.15530/urtec-2022-3721116",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306523920",
-          "display_name": "Unconventional Resources Technology Conference (URTeC)",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/P4310316082",
-          "host_organization_name": "American Association of Petroleum Geologists",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310316082"
-          ],
-          "host_organization_lineage_names": [
-            "American Association of Petroleum Geologists"
-          ],
-          "type": "conference"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Proceedings of the 10th Unconventional Resources Technology Conference",
-        "raw_type": "proceedings-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4285125990"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "conference-paper",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5080643603",
-            "display_name": "Septriandi A. Chan",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-3681-7464",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-3681-7464"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Septriandi A. Chan",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5082826691",
-            "display_name": "John D. Humphrey",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-8927-2322",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-8927-2322"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "John Humphrey",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5004157772",
-            "display_name": "Baqer Albensaad",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Baqer Albensaad",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5030870212",
-            "display_name": "Muhammad Usman",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-0477-9854",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-0477-9854"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Muhammad Usman",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5085007251",
-            "display_name": "Khalid A. Al-Ramadan",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4872-6201",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4872-6201"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Khalid Alramadan",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5008057862",
-            "display_name": "Yaser Alzayer",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-2391-5743",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-2391-5743"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Yaser Alzayer",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 7.371,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 11,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.9795695,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 82,
-        "max": 83
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10399",
-        "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "score": 0.5698000192642212,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1907",
-          "display_name": "Geology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.5698000192642212,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.375,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T11740",
-          "display_name": "Geochemistry and Elemental Analysis",
-          "score": 0.020500000566244125,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/carbonate-mudstone",
-          "display_name": "carbonate mudstone",
-          "score": 0.9959999918937683
-        },
-        {
-          "id": "https://openalex.org/keywords/intrashelf-basin",
-          "display_name": "intrashelf basin",
-          "score": 0.9259999990463257
-        },
-        {
-          "id": "https://openalex.org/keywords/arabian-basin",
-          "display_name": "Arabian Basin",
-          "score": 0.6499999761581421
-        },
-        {
-          "id": "https://openalex.org/keywords/lithofacies",
-          "display_name": "lithofacies",
-          "score": 0.9190000295639038
-        },
-        {
-          "id": "https://openalex.org/keywords/bioturbation-index",
-          "display_name": "bioturbation index",
-          "score": 0.8889999985694885
-        },
-        {
-          "id": "https://openalex.org/keywords/organic-geochemistry",
-          "display_name": "organic geochemistry",
-          "score": 0.7170000076293945
-        },
-        {
-          "id": "https://openalex.org/keywords/kerogen-type",
-          "display_name": "kerogen type",
-          "score": 0.8190000057220459
-        },
-        {
-          "id": "https://openalex.org/keywords/thermal-maturity",
-          "display_name": "thermal maturity",
-          "score": 0.9480000138282776
-        },
-        {
-          "id": "https://openalex.org/keywords/mechanical-stratigraphy",
-          "display_name": "mechanical stratigraphy",
-          "score": 0.7889999747276306
-        },
-        {
-          "id": "https://openalex.org/keywords/young-s-modulus",
-          "display_name": "Young's modulus",
-          "score": 0.8029999732971191
-        },
-        {
-          "id": "https://openalex.org/keywords/poisson-s-ratio",
-          "display_name": "Poisson's ratio",
-          "score": 0.9259999990463257
-        },
-        {
-          "id": "https://openalex.org/keywords/unconfined-compressive-strength",
-          "display_name": "unconfined compressive strength",
-          "score": 0.9639999866485596
-        },
-        {
-          "id": "https://openalex.org/keywords/ultrasonic-velocity",
-          "display_name": "ultrasonic velocity",
-          "score": 0.8389999866485596
-        },
-        {
-          "id": "https://openalex.org/keywords/scratch-test",
-          "display_name": "scratch test",
-          "score": 0.5860000252723694
-        },
-        {
-          "id": "https://openalex.org/keywords/brittleness",
-          "display_name": "brittleness",
-          "score": 0.5730000138282776
-        },
-        {
-          "id": "https://openalex.org/keywords/calcium-carbonate",
-          "display_name": "calcium carbonate",
-          "score": 0.43299999833106995
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C104873425",
-          "wikidata": "https://www.wikidata.org/wiki/Q205768",
-          "display_name": "Sedimentology",
-          "level": 2,
-          "score": 0.970406174659729
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8671233654022217
-        },
-        {
-          "id": "https://openalex.org/C109281948",
-          "wikidata": "https://www.wikidata.org/wiki/Q134783",
-          "display_name": "Stratigraphy",
-          "level": 3,
-          "score": 0.7542270421981812
-        },
-        {
-          "id": "https://openalex.org/C2780659211",
-          "wikidata": "https://www.wikidata.org/wiki/Q181699",
-          "display_name": "Carbonate",
-          "level": 2,
-          "score": 0.6758772134780884
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.5483589172363281
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.5380375385284424
-        },
-        {
-          "id": "https://openalex.org/C5900021",
-          "wikidata": "https://www.wikidata.org/wiki/Q163082",
-          "display_name": "Petrology",
-          "level": 1,
-          "score": 0.4321298599243164
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.3485957682132721
-        },
-        {
-          "id": "https://openalex.org/C77928131",
-          "wikidata": "https://www.wikidata.org/wiki/Q193343",
-          "display_name": "Tectonics",
-          "level": 2,
-          "score": 0.0860874354839325
-        },
-        {
-          "id": "https://openalex.org/C191897082",
-          "wikidata": "https://www.wikidata.org/wiki/Q11467",
-          "display_name": "Metallurgy",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C192562407",
-          "wikidata": "https://www.wikidata.org/wiki/Q228736",
-          "display_name": "Materials science",
-          "level": 0,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 2,
-      "locations": [
-        {
-          "id": "doi:10.15530/urtec-2022-3721116",
-          "doi": "https://doi.org/10.15530/urtec-2022-3721116",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.15530/urtec-2022-3721116",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306523920",
-            "display_name": "Unconventional Resources Technology Conference (URTeC)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/P4310316082",
-            "host_organization_name": "American Association of Petroleum Geologists",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310316082"
-            ],
-            "host_organization_lineage_names": [
-              "American Association of Petroleum Geologists"
-            ],
-            "type": "conference"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Proceedings of the 10th Unconventional Resources Technology Conference",
-          "raw_type": "proceedings-article"
-        },
-        {
-          "id": "pmh:oai:repository.kaust.edu.sa:10754/681728",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "http://hdl.handle.net/10754/681728",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306401596",
-            "display_name": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I71920554",
-            "host_organization_name": "King Abdullah University of Science and Technology",
-            "host_organization_lineage": [
-              "https://openalex.org/I71920554"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": "Conference Paper"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W4210335361",
-        "https://openalex.org/W4415354281",
-        "https://openalex.org/W3110505241",
-        "https://openalex.org/W4399389809",
-        "https://openalex.org/W4389081463",
-        "https://openalex.org/W4390685983",
-        "https://openalex.org/W6964482684",
-        "https://openalex.org/W7168188589",
-        "https://openalex.org/W2078615779",
-        "https://openalex.org/W4402732864"
-      ],
-      "abstract_inverted_index": {
-        "700": [
-          99
-        ],
-        "This": [
-          0
-        ],
-        "study": [
-          1
-        ],
-        "integrates": [
-          2
-        ],
-        "sedimentology,": [
-          3
-        ],
-        "geochemistry,": [
-          4,
-          149
-        ],
-        "and": [
-          5,
-          14,
-          33,
-          41,
-          48,
-          83,
-          115,
-          117,
-          121,
-          125,
-          140,
-          150,
-          178,
-          182,
-          212,
-          221,
-          232,
-          245,
-          254,
-          258
-        ],
-        "geomechanics": [
-          6
-        ],
-        "to": [
-          7,
-          37,
-          62,
-          75,
-          187,
-          192
-        ],
-        "define": [
-          8,
-          38
-        ],
-        "relationships": [
-          9
-        ],
-        "among": [
-          10
-        ],
-        "lithofacies,": [
-          11
-        ],
-        "elemental": [
-          12,
-          64,
-          142
-        ],
-        "compositions,": [
-          13
-        ],
-        "mechanical": [
-          15
-        ],
-        "properties": [
-          16,
-          152
-        ],
-        "of": [
-          17,
-          93,
-          101,
-          146
-        ],
-        "five": [
-          18
-        ],
-        "cores": [
-          19
-        ],
-        "from": [
-          20
-        ],
-        "an": [
-          21,
-          27
-        ],
-        "Early": [
-          22
-        ],
-        "Kimmeridgian": [
-          23
-        ],
-        "carbonate": [
-          24
-        ],
-        "mudstone": [
-          25
-        ],
-        "in": [
-          26,
-          154,
-          237
-        ],
-        "Arabian": [
-          28
-        ],
-        "intrashelf": [
-          29
-        ],
-        "basin.": [
-          30
-        ],
-        "Core": [
-          31
-        ],
-        "logging": [
-          32
-        ],
-        "description": [
-          34
-        ],
-        "were": [
-          35,
-          159
-        ],
-        "used": [
-          36
-        ],
-        "lithofacies": [
-          39,
-          129
-        ],
-        "heterogeneity": [
-          40
-        ],
-        "well-to-well": [
-          42
-        ],
-        "variability,": [
-          43
-        ],
-        "including": [
-          44
-        ],
-        "texture,": [
-          45
-        ],
-        "sedimentary": [
-          46
-        ],
-        "features/structures,": [
-          47
-        ],
-        "bioturbation": [
-          49,
-          220,
-          244
-        ],
-        "index": [
-          50
-        ],
-        "(BI).": [
-          51
-        ],
-        "A": [
-          52,
-          144
-        ],
-        "non-destructive": [
-          53
-        ],
-        "hand-held": [
-          54
-        ],
-        "energy-dispersive": [
-          55
-        ],
-        "X-ray": [
-          56
-        ],
-        "fluorescence": [
-          57
-        ],
-        "spectrometer": [
-          58
-        ],
-        "(ED-XRF)": [
-          59
-        ],
-        "was": [
-          60,
-          73,
-          88
-        ],
-        "employed": [
-          61,
-          74
-        ],
-        "acquire": [
-          63
-        ],
-        "compositions": [
-          65
-        ],
-        "with": [
-          66,
-          198,
-          241
-        ],
-        "high": [
-          67,
-          166,
-          172,
-          179,
-          186,
-          216,
-          255
-        ],
-        "stratigraphic": [
-          68
-        ],
-        "resolution.": [
-          69
-        ],
-        "Further,": [
-          70
-        ],
-        "open-system": [
-          71
-        ],
-        "pyrolysis": [
-          72
-        ],
-        "evaluate": [
-          76
-        ],
-        "organic": [
-          77
-        ],
-        "richness,": [
-          78
-        ],
-        "kerogen": [
-          79
-        ],
-        "type,": [
-          80
-        ],
-        "generation": [
-          81
-        ],
-        "potential,": [
-          82
-        ],
-        "thermal": [
-          84
-        ],
-        "maturity.": [
-          85
-        ],
-        "Mechanical": [
-          86
-        ],
-        "characterization": [
-          87
-        ],
-        "established": [
-          89
-        ],
-        "through": [
-          90,
-          133
-        ],
-        "the": [
-          91,
-          102,
-          188,
-          238
-        ],
-        "employment": [
-          92
-        ],
-        "core": [
-          94,
-          103,
-          135
-        ],
-        "(Micro-Rebound": [
-          95
-        ],
-        "Testing": [
-          96
-        ],
-        "(MRT)": [
-          97
-        ],
-        "on": [
-          98
-        ],
-        "ft": [
-          100,
-          106
-        ],
-        "at": [
-          104
-        ],
-        "0.5": [
-          105
-        ],
-        "resolution),": [
-          107
-        ],
-        "log-based": [
-          108
-        ],
-        "methods": [
-          109
-        ],
-        "(Young's": [
-          110
-        ],
-        "modulus": [
-          111
-        ],
-        "(E*),": [
-          112
-        ],
-        "Poisson's": [
-          113
-        ],
-        "ratio,": [
-          114
-        ],
-        "UCS),": [
-          116
-        ],
-        "automated": [
-          118
-        ],
-        "scanning": [
-          119
-        ],
-        "(impulse-hammer": [
-          120
-        ],
-        "ultrasonic": [
-          122
-        ],
-        "wave": [
-          123
-        ],
-        "velocities),": [
-          124
-        ],
-        "scratch": [
-          126
-        ],
-        "testing.": [
-          127
-        ],
-        "Twelve": [
-          128
-        ],
-        "have": [
-          130
-        ],
-        "been": [
-          131
-        ],
-        "identified": [
-          132
-        ],
-        "detailed": [
-          134
-        ],
-        "descriptions,": [
-          136
-        ],
-        "thin": [
-          137
-        ],
-        "section": [
-          138
-        ],
-        "petrography,": [
-          139
-        ],
-        "XRF": [
-          141
-        ],
-        "analyses.": [
-          143
-        ],
-        "combination": [
-          145
-        ],
-        "lithologic": [
-          147
-        ],
-        "characteristics,": [
-          148
-        ],
-        "geomechanical": [
-          151
-        ],
-        "aided": [
-          153
-        ],
-        "defining": [
-          155
-        ],
-        "six": [
-          156
-        ],
-        "clusters": [
-          157
-        ],
-        "that": [
-          158
-        ],
-        "grouped": [
-          160
-        ],
-        "into": [
-          161
-        ],
-        "four": [
-          162
-        ],
-        "zones.": [
-          163
-        ],
-        "Zone": [
-          164,
-          184,
-          214,
-          234
-        ],
-        "1:": [
-          165
-        ],
-        "TOC,": [
-          167,
-          190,
-          231,
-          243
-        ],
-        "low": [
-          168,
-          174,
-          208,
-          225,
-          230,
-          242,
-          250
-        ],
-        "BI,": [
-          169,
-          217
-        ],
-        "suspension-dominated": [
-          170
-        ],
-        "beds,": [
-          171
-        ],
-        "Ca-calcite,": [
-          173,
-          202,
-          226
-        ],
-        "terrigenous": [
-          175,
-          204
-        ],
-        "elements,": [
-          176,
-          229
-        ],
-        "brittle": [
-          177,
-          253
-        ],
-        "Vp,": [
-          180,
-          209,
-          256
-        ],
-        "E,": [
-          181,
-          210,
-          257
-        ],
-        "HLD.": [
-          183,
-          259
-        ],
-        "2:": [
-          185
-        ],
-        "medium": [
-          189
-        ],
-        "sparse": [
-          191
-        ],
-        "no": [
-          193
-        ],
-        "bioturbation,": [
-          194
-        ],
-        "fine": [
-          195
-        ],
-        "laminations,": [
-          196
-        ],
-        "suspension": [
-          197,
-          246
-        ],
-        "traction": [
-          199,
-          222
-        ],
-        "deposition,": [
-          200
-        ],
-        "lower": [
-          201
-        ],
-        "increased": [
-          203,
-          227
-        ],
-        "elements": [
-          205
-        ],
-        "(Al,": [
-          206
-        ],
-        "Fe),": [
-          207
-        ],
-        "HLD,": [
-          211
-        ],
-        "ductile.": [
-          213
-        ],
-        "3:": [
-          215
-        ],
-        "dominated": [
-          218
-        ],
-        "by": [
-          219
-        ],
-        "depositional": [
-          223
-        ],
-        "processes,": [
-          224
-        ],
-        "terrigenous-associated": [
-          228
-        ],
-        "Mo.": [
-          233
-        ],
-        "4:": [
-          235
-        ],
-        "mostly": [
-          236
-        ],
-        "distal": [
-          239
-        ],
-        "well": [
-          240
-        ],
-        "dominated,": [
-          247
-        ],
-        "increase": [
-          248
-        ],
-        "Ca,": [
-          249
-        ],
-        "terrigeneous": [
-          251
-        ],
-        "element,": [
-          252
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4285125990",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 6
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2023,
-          "cited_by_count": 2
-        }
-      ],
-      "updated_date": "2026-11-27T09:11:17.138145",
-      "created_date": "2022-07-14T00:00:00"
     },
     {
       "id": "https://openalex.org/W4293379780",
@@ -15989,19 +16004,19 @@
         "currency": "USD",
         "value_usd": 500
       },
-      "fwci": 0.8497,
+      "fwci": 0.8469,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 8,
+      "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61347068,
+        "value": 0.61144867,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 78,
-        "max": 80
+        "min": 80,
+        "max": 81
       },
       "biblio": {
         "volume": "9",
@@ -16363,9 +16378,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "MethodsX, Vol 9, Iss , Pp 101828- (2022)",
           "raw_type": "article"
         }
@@ -16442,8 +16457,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4293379780.pdf",
@@ -17066,7 +17081,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2022-08-28T00:00:00"
     },
     {
@@ -17626,8 +17641,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -18643,8 +18658,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -20099,13 +20114,13 @@
         "currency": "CHF",
         "value_usd": 2160
       },
-      "fwci": 0.6173,
+      "fwci": 0.6179,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.54201865,
+        "value": 0.53880071,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20387,9 +20402,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Applied Sciences, Vol 11, Iss 4, p 1401 (2021)",
           "raw_type": "article"
         }
@@ -20471,8 +20486,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3127304390.pdf",
@@ -20497,6 +20512,7 @@
         "https://openalex.org/W2567288527",
         "https://openalex.org/W2599735088",
         "https://openalex.org/W2620834904",
+        "https://openalex.org/W2740681717",
         "https://openalex.org/W2792036335",
         "https://openalex.org/W2792161392",
         "https://openalex.org/W2885050867",
@@ -20512,7 +20528,6 @@
         "https://openalex.org/W3104689376",
         "https://openalex.org/W3122398970",
         "https://openalex.org/W3167659537",
-        "https://openalex.org/W4248782774",
         "https://openalex.org/W7015159553",
         "https://openalex.org/W7167724021"
       ],
@@ -21012,7 +21027,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-05T11:01:43.913822",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2021-02-15T00:00:00"
     },
     {
@@ -21394,8 +21409,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -21902,8 +21917,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -22630,8 +22645,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -23094,8 +23109,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5769000053405762,
           "id": "https://metadata.un.org/sdg/14",
+          "score": 0.5769000053405762,
           "display_name": "Life below water"
         }
       ],
@@ -23103,8 +23118,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -23362,459 +23377,6 @@
       ],
       "updated_date": "2026-11-15T12:55:33.944570",
       "created_date": "2022-08-27T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W3012304934",
-      "doi": null,
-      "title": "Optimization of the Acetic Acid method for microfossil extraction from lithified carbonate rocks: Examples from the Jurassic and Miocene of Saudi Arabia",
-      "display_name": "Optimization of the Acetic Acid method for microfossil extraction from lithified carbonate rocks: Examples from the Jurassic and Miocene of Saudi Arabia",
-      "alternate_titles": [],
-      "publication_year": 2016,
-      "publication_date": "2016-04-01",
-      "publication_date_precision": null,
-      "ids": {
-        "openalex": "https://openalex.org/W3012304934",
-        "mag": "3012304934"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "mag:3012304934",
-        "doi": null,
-        "is_oa": false,
-        "landing_page_url": "https://ui.adsabs.harvard.edu/abs/2016EGUGA..1813586C/abstract",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306508950",
-          "display_name": "EGUGA",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core"
-          ],
-          "host_organization": "https://openalex.org/P4320800804",
-          "host_organization_name": "European Geosciences Union",
-          "host_organization_lineage": [
-            "https://openalex.org/P4320800804"
-          ],
-          "host_organization_lineage_names": [
-            "European Geosciences Union"
-          ],
-          "type": "conference"
-        },
-        "license": null,
-        "license_id": null,
-        "version": null,
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": "EGUGA",
-        "raw_type": null
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W3012304934"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "conference-abstract",
-      "is_traditional": false,
-      "indexed_in": [],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5080643603",
-            "display_name": "Septriandi A. Chan",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-3681-7464",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-3681-7464"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Septriandi A. Chan",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5052191566",
-            "display_name": "Muhammad Malik",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Muhammad Malik",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5035815399",
-            "display_name": "Michael A. Kaminski",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-7344-5874",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-7344-5874"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Michael A. Kaminski",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5044235421",
-            "display_name": "Lamidi Babalola",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-0052-5603",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-0052-5603"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Lamidi Babalola",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": null,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 1,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": null,
-      "cited_by_percentile_year": {
-        "min": 56,
-        "max": 65
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10109",
-        "display_name": "Paleontology and Stratigraphy of Fossils",
-        "score": 0.9609000086784363,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1911",
-          "display_name": "Paleontology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.9609000086784363,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.009200000204145908,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10017",
-          "display_name": "Geology and Paleoclimatology Research",
-          "score": 0.005499999970197678,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1902",
-            "display_name": "Atmospheric Science"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/acetic-acid-extraction",
-          "display_name": "acetic acid extraction",
-          "score": 0.7480000257492065
-        },
-        {
-          "id": "https://openalex.org/keywords/extraction-optimization",
-          "display_name": "extraction optimization",
-          "score": 0.6579999923706055
-        },
-        {
-          "id": "https://openalex.org/keywords/jurassic",
-          "display_name": "Jurassic",
-          "score": 0.7459999918937683
-        },
-        {
-          "id": "https://openalex.org/keywords/miocene",
-          "display_name": "Miocene",
-          "score": 0.9990000128746033
-        },
-        {
-          "id": "https://openalex.org/keywords/microfossils",
-          "display_name": "microfossils",
-          "score": 0.6570000052452087
-        },
-        {
-          "id": "https://openalex.org/keywords/saudi-arabia",
-          "display_name": "Saudi Arabia",
-          "score": 0.4230000078678131
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C164430837",
-          "wikidata": "https://www.wikidata.org/wiki/Q1191052",
-          "display_name": "Lithification",
-          "level": 3,
-          "score": 0.9674549102783203
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.7206488251686096
-        },
-        {
-          "id": "https://openalex.org/C4725764",
-          "wikidata": "https://www.wikidata.org/wiki/Q844704",
-          "display_name": "Extraction (chemistry)",
-          "level": 2,
-          "score": 0.5529966354370117
-        },
-        {
-          "id": "https://openalex.org/C2780659211",
-          "wikidata": "https://www.wikidata.org/wiki/Q181699",
-          "display_name": "Carbonate",
-          "level": 2,
-          "score": 0.5438746213912964
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.54051673412323
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.46881794929504395
-        },
-        {
-          "id": "https://openalex.org/C19320362",
-          "wikidata": "https://www.wikidata.org/wiki/Q777913",
-          "display_name": "Carbonate rock",
-          "level": 3,
-          "score": 0.44018253684043884
-        },
-        {
-          "id": "https://openalex.org/C2776673659",
-          "wikidata": "https://www.wikidata.org/wiki/Q47512",
-          "display_name": "Acetic acid",
-          "level": 2,
-          "score": 0.4287397265434265
-        },
-        {
-          "id": "https://openalex.org/C199289684",
-          "wikidata": "https://www.wikidata.org/wiki/Q83353",
-          "display_name": "Mineralogy",
-          "level": 1,
-          "score": 0.3487412929534912
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.3419691324234009
-        },
-        {
-          "id": "https://openalex.org/C185592680",
-          "wikidata": "https://www.wikidata.org/wiki/Q2329",
-          "display_name": "Chemistry",
-          "level": 0,
-          "score": 0.15572398900985718
-        },
-        {
-          "id": "https://openalex.org/C55493867",
-          "wikidata": "https://www.wikidata.org/wiki/Q7094",
-          "display_name": "Biochemistry",
-          "level": 1,
-          "score": 0.07856616377830505
-        },
-        {
-          "id": "https://openalex.org/C43617362",
-          "wikidata": "https://www.wikidata.org/wiki/Q170050",
-          "display_name": "Chromatography",
-          "level": 1,
-          "score": 0.05156302452087402
-        },
-        {
-          "id": "https://openalex.org/C178790620",
-          "wikidata": "https://www.wikidata.org/wiki/Q11351",
-          "display_name": "Organic chemistry",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "mag:3012304934",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://ui.adsabs.harvard.edu/abs/2016EGUGA..1813586C/abstract",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306508950",
-            "display_name": "EGUGA",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core"
-            ],
-            "host_organization": "https://openalex.org/P4320800804",
-            "host_organization_name": "European Geosciences Union",
-            "host_organization_lineage": [
-              "https://openalex.org/P4320800804"
-            ],
-            "host_organization_lineage_names": [
-              "European Geosciences Union"
-            ],
-            "type": "conference"
-          },
-          "license": null,
-          "license_id": null,
-          "version": null,
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "EGUGA",
-          "raw_type": null
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 0,
-      "referenced_works": [],
-      "related_works": [
-        "https://openalex.org/W4293379780",
-        "https://openalex.org/W2334132006",
-        "https://openalex.org/W2328556468",
-        "https://openalex.org/W6960385191",
-        "https://openalex.org/W2005022027",
-        "https://openalex.org/W7030184327",
-        "https://openalex.org/W3208884209",
-        "https://openalex.org/W2990165008",
-        "https://openalex.org/W4250618455",
-        "https://openalex.org/W1974645467"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3012304934",
-      "counts_by_year": [
-        {
-          "year": 2016,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-12-08T11:01:30.141942",
-      "created_date": "2020-03-23T00:00:00"
     },
     {
       "id": "https://openalex.org/W3014321116",
@@ -24160,8 +23722,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -24778,8 +24340,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 60,
@@ -24867,6 +24429,459 @@
       ],
       "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2024-10-11T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W3012304934",
+      "doi": null,
+      "title": "Optimization of the Acetic Acid method for microfossil extraction from lithified carbonate rocks: Examples from the Jurassic and Miocene of Saudi Arabia",
+      "display_name": "Optimization of the Acetic Acid method for microfossil extraction from lithified carbonate rocks: Examples from the Jurassic and Miocene of Saudi Arabia",
+      "alternate_titles": [],
+      "publication_year": 2016,
+      "publication_date": "2016-04-01",
+      "publication_date_precision": null,
+      "ids": {
+        "openalex": "https://openalex.org/W3012304934",
+        "mag": "3012304934"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "mag:3012304934",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "https://ui.adsabs.harvard.edu/abs/2016EGUGA..1813586C/abstract",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306508950",
+          "display_name": "EGUGA",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core"
+          ],
+          "host_organization": "https://openalex.org/P4320800804",
+          "host_organization_name": "European Geosciences Union",
+          "host_organization_lineage": [
+            "https://openalex.org/P4320800804"
+          ],
+          "host_organization_lineage_names": [
+            "European Geosciences Union"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "EGUGA",
+        "raw_type": null
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W3012304934"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-abstract",
+      "is_traditional": false,
+      "indexed_in": [],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5080643603",
+            "display_name": "Septriandi A. Chan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3681-7464",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3681-7464"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Septriandi A. Chan",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5052191566",
+            "display_name": "Muhammad Malik",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Muhammad Malik",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035815399",
+            "display_name": "Michael A. Kaminski",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7344-5874",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7344-5874"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michael A. Kaminski",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5044235421",
+            "display_name": "Lamidi Babalola",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0052-5603",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0052-5603"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Lamidi Babalola",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": null,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": null,
+      "cited_by_percentile_year": {
+        "min": 55,
+        "max": 64
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10109",
+        "display_name": "Paleontology and Stratigraphy of Fossils",
+        "score": 0.9609000086784363,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1911",
+          "display_name": "Paleontology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.9609000086784363,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.009200000204145908,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10017",
+          "display_name": "Geology and Paleoclimatology Research",
+          "score": 0.005499999970197678,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1902",
+            "display_name": "Atmospheric Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/acetic-acid-extraction",
+          "display_name": "acetic acid extraction",
+          "score": 0.7480000257492065
+        },
+        {
+          "id": "https://openalex.org/keywords/extraction-optimization",
+          "display_name": "extraction optimization",
+          "score": 0.6579999923706055
+        },
+        {
+          "id": "https://openalex.org/keywords/jurassic",
+          "display_name": "Jurassic",
+          "score": 0.7459999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/miocene",
+          "display_name": "Miocene",
+          "score": 0.9990000128746033
+        },
+        {
+          "id": "https://openalex.org/keywords/microfossils",
+          "display_name": "microfossils",
+          "score": 0.6570000052452087
+        },
+        {
+          "id": "https://openalex.org/keywords/saudi-arabia",
+          "display_name": "Saudi Arabia",
+          "score": 0.4230000078678131
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C164430837",
+          "wikidata": "https://www.wikidata.org/wiki/Q1191052",
+          "display_name": "Lithification",
+          "level": 3,
+          "score": 0.9674549102783203
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.7206488251686096
+        },
+        {
+          "id": "https://openalex.org/C4725764",
+          "wikidata": "https://www.wikidata.org/wiki/Q844704",
+          "display_name": "Extraction (chemistry)",
+          "level": 2,
+          "score": 0.5529966354370117
+        },
+        {
+          "id": "https://openalex.org/C2780659211",
+          "wikidata": "https://www.wikidata.org/wiki/Q181699",
+          "display_name": "Carbonate",
+          "level": 2,
+          "score": 0.5438746213912964
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.54051673412323
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.46881794929504395
+        },
+        {
+          "id": "https://openalex.org/C19320362",
+          "wikidata": "https://www.wikidata.org/wiki/Q777913",
+          "display_name": "Carbonate rock",
+          "level": 3,
+          "score": 0.44018253684043884
+        },
+        {
+          "id": "https://openalex.org/C2776673659",
+          "wikidata": "https://www.wikidata.org/wiki/Q47512",
+          "display_name": "Acetic acid",
+          "level": 2,
+          "score": 0.4287397265434265
+        },
+        {
+          "id": "https://openalex.org/C199289684",
+          "wikidata": "https://www.wikidata.org/wiki/Q83353",
+          "display_name": "Mineralogy",
+          "level": 1,
+          "score": 0.3487412929534912
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.3419691324234009
+        },
+        {
+          "id": "https://openalex.org/C185592680",
+          "wikidata": "https://www.wikidata.org/wiki/Q2329",
+          "display_name": "Chemistry",
+          "level": 0,
+          "score": 0.15572398900985718
+        },
+        {
+          "id": "https://openalex.org/C55493867",
+          "wikidata": "https://www.wikidata.org/wiki/Q7094",
+          "display_name": "Biochemistry",
+          "level": 1,
+          "score": 0.07856616377830505
+        },
+        {
+          "id": "https://openalex.org/C43617362",
+          "wikidata": "https://www.wikidata.org/wiki/Q170050",
+          "display_name": "Chromatography",
+          "level": 1,
+          "score": 0.05156302452087402
+        },
+        {
+          "id": "https://openalex.org/C178790620",
+          "wikidata": "https://www.wikidata.org/wiki/Q11351",
+          "display_name": "Organic chemistry",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "mag:3012304934",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://ui.adsabs.harvard.edu/abs/2016EGUGA..1813586C/abstract",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306508950",
+            "display_name": "EGUGA",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core"
+            ],
+            "host_organization": "https://openalex.org/P4320800804",
+            "host_organization_name": "European Geosciences Union",
+            "host_organization_lineage": [
+              "https://openalex.org/P4320800804"
+            ],
+            "host_organization_lineage_names": [
+              "European Geosciences Union"
+            ],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "EGUGA",
+          "raw_type": null
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W4293379780",
+        "https://openalex.org/W2334132006",
+        "https://openalex.org/W2328556468",
+        "https://openalex.org/W3082543167",
+        "https://openalex.org/W2005022027",
+        "https://openalex.org/W7030184327",
+        "https://openalex.org/W3208884209",
+        "https://openalex.org/W2990165008",
+        "https://openalex.org/W4250618455",
+        "https://openalex.org/W1974645467"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3012304934",
+      "counts_by_year": [
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-11T08:11:17.765722",
+      "created_date": "2020-03-23T00:00:00"
     },
     {
       "id": "https://openalex.org/W2902775908",
@@ -25494,8 +25509,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2902775908.pdf",
@@ -26471,8 +26486,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -27030,8 +27045,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -27607,7 +27622,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Septriandi Chan",
@@ -27633,7 +27650,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Rawan Alodily",
@@ -27659,7 +27678,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "SA"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Fouad Alzahrani",
@@ -28106,8 +28127,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 22,
@@ -28976,7 +28997,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414237558",
       "counts_by_year": [],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -29527,8 +29548,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
