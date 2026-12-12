@@ -125,7 +125,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000249,
+        "value": 0.0000252,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -142,7 +142,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000202,
+        "value": 0.0000204,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -159,7 +159,7 @@
       {
         "id": "https://openalex.org/T11354",
         "display_name": "Evolution and Paleontology Studies",
-        "value": 0.0000186,
+        "value": 0.0000189,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -176,7 +176,7 @@
       {
         "id": "https://openalex.org/T10421",
         "display_name": "Pleistocene-Era Hominins and Archaeology",
-        "value": 0.0000179,
+        "value": 0.0000181,
         "subfield": {
           "id": "https://openalex.org/subfields/3314",
           "display_name": "Anthropology"
@@ -193,7 +193,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000176,
+        "value": 0.0000178,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -292,7 +292,7 @@
         "year": 2018,
         "works_count": 3,
         "oa_works_count": 1,
-        "cited_by_count": 37
+        "cited_by_count": 36
       },
       {
         "year": 2019,
@@ -316,7 +316,7 @@
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 48
+        "cited_by_count": 49
       },
       {
         "year": 2023,
@@ -356,7 +356,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5044930714",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5044930714",
-    "updated_date": "2026-12-10T09:15:10",
+    "updated_date": "2026-12-11T09:06:14",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -2982,8 +2982,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2797614480.pdf",
@@ -4729,8 +4729,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2399942965.pdf",
@@ -5602,13 +5602,13 @@
         "value_usd": 2750
       },
       "apc_paid": null,
-      "fwci": 10.0658,
+      "fwci": 9.9876,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 47,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97674524,
+        "value": 0.97641271,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -6260,8 +6260,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2591900046.pdf",
@@ -6323,7 +6323,7 @@
         "https://openalex.org/W3087098089",
         "https://openalex.org/W2089871720",
         "https://openalex.org/W3014003399",
-        "https://openalex.org/W6958880680",
+        "https://openalex.org/W2063889048",
         "https://openalex.org/W4417114575",
         "https://openalex.org/W2897318453"
       ],
@@ -6371,7 +6371,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2017-03-16T00:00:00"
     },
     {
@@ -6641,13 +6641,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.9694,
+      "fwci": 1.9424,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73432602,
+        "value": 0.73133626,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6989,17 +6989,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
+          "score": 0.617900013923645,
           "display_name": "Life below water",
-          "score": 0.617900013923645
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -8000,13 +8000,13 @@
         "value_usd": 2470
       },
       "apc_paid": null,
-      "fwci": 2.0812,
+      "fwci": 2.0563,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83759916,
+        "value": 0.83617182,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8270,8 +8270,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 60,
@@ -9059,8 +9059,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 20,
@@ -9839,13 +9839,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5514,
+      "fwci": 2.5195,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 25,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86354295,
+        "value": 0.86138201,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10225,8 +10225,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 27,
@@ -11816,8 +11816,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 35,
@@ -13140,18 +13140,18 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2487,
+      "fwci": 1.2338,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69495584,
+        "value": 0.69042954,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 84,
+        "min": 83,
         "max": 87
       },
       "biblio": {
@@ -13497,17 +13497,17 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.5351999998092651,
           "display_name": "Climate action",
-          "score": 0.5351999998092651
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4415698517.pdf",
@@ -14353,13 +14353,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1401,
+      "fwci": 2.1117,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84258417,
+        "value": 0.8411819,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14637,8 +14637,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 49,
@@ -15451,13 +15451,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.8224,
+      "fwci": 1.7996,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82293465,
+        "value": 0.82062182,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15838,8 +15838,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 33,
@@ -17519,8 +17519,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4254410303.pdf",
@@ -18578,8 +18578,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 22,
@@ -19257,13 +19257,13 @@
         "currency": "CHF",
         "value_usd": 1944
       },
-      "fwci": 1.0858,
+      "fwci": 1.0797,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68512369,
+        "value": 0.68316832,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19618,8 +19618,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3146973300.pdf",
@@ -19694,6 +19694,7 @@
         "https://openalex.org/W2283724060",
         "https://openalex.org/W2336717940",
         "https://openalex.org/W2342151210",
+        "https://openalex.org/W2344338649",
         "https://openalex.org/W2405276644",
         "https://openalex.org/W2479124881",
         "https://openalex.org/W2503651869",
@@ -19717,7 +19718,6 @@
         "https://openalex.org/W3039188911",
         "https://openalex.org/W3092402047",
         "https://openalex.org/W4210348079",
-        "https://openalex.org/W6948669648",
         "https://openalex.org/W7024133469"
       ],
       "related_works": [
@@ -20187,7 +20187,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2021-04-13T00:00:00"
     },
     {
@@ -20911,8 +20911,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3203435426.pdf",
@@ -21717,13 +21717,13 @@
         "value_usd": 3330
       },
       "apc_paid": null,
-      "fwci": 0.5592,
+      "fwci": 0.5535,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59365892,
+        "value": 0.58886013,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21991,8 +21991,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 26,
@@ -22370,13 +22370,13 @@
         "currency": "USD",
         "value_usd": 4940
       },
-      "fwci": 1.1767,
+      "fwci": 1.1614,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69831184,
+        "value": 0.69333206,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -22740,8 +22740,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4405807404.pdf",
@@ -24780,13 +24780,13 @@
         "currency": "USD",
         "value_usd": 2382
       },
-      "fwci": 2.6193,
+      "fwci": 2.6001,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87335653,
+        "value": 0.87234332,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -25360,9 +25360,9 @@
         {
           "id": "pmh:oai:livrepository.liverpool.ac.uk:3200037",
           "doi": null,
-          "is_oa": false,
+          "is_oa": true,
           "landing_page_url": "https://livrepository.liverpool.ac.uk/3200037/",
-          "pdf_url": null,
+          "pdf_url": "https://livrepository.liverpool.ac.uk/3200037/1/Novel%20archaeological%20and%20palaeontological%20findings%20in%20cave%20and%20palaeoriver%20landscapes%20of%20inland%20northeast%20Arabia.pdf",
           "source": {
             "id": "https://openalex.org/S7407050768",
             "display_name": "University of Liverpool",
@@ -25381,10 +25381,10 @@
             "host_organization_lineage_names": [],
             "type": "repository"
           },
-          "license": null,
-          "license_id": null,
-          "version": "acceptedVersion",
-          "is_accepted": true,
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
           "is_published": false,
           "raw_source_name": null,
           "raw_type": "Article"
@@ -25601,8 +25601,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4416430946.pdf",
@@ -26110,7 +26110,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-11T08:11:17.765722",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2025-11-20T00:00:00"
     },
     {
@@ -26334,13 +26334,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3881,
+      "fwci": 1.3605,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77453839,
+        "value": 0.76968504,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -26634,8 +26634,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -27500,8 +27500,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4415609376.pdf",
@@ -29031,8 +29031,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4385358246.pdf",
@@ -29864,13 +29864,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7002,
+      "fwci": 0.7105,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6994302,
+        "value": 0.70308123,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30068,8 +30068,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -31003,8 +31003,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -31847,13 +31847,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.6203,
+      "fwci": 5.5883,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92485306,
+        "value": 0.92420436,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -32200,17 +32200,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "score": 0.4399999976158142,
           "display_name": "Climate action",
-          "score": 0.4399999976158142
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -33075,8 +33075,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -34233,8 +34233,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -35302,8 +35302,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -37019,8 +37019,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 69,
@@ -37641,8 +37641,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

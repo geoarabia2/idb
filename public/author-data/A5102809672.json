@@ -22,7 +22,7 @@
     ],
     "full_name": "Abdulkader M. Abed",
     "works_count": 66,
-    "cited_by_count": 1893,
+    "cited_by_count": 1892,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 26,
@@ -254,7 +254,7 @@
       {
         "id": "https://openalex.org/T11740",
         "display_name": "Geochemistry and Elemental Analysis",
-        "value": 0.0000593,
+        "value": 0.0000596,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -271,7 +271,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000469,
+        "value": 0.0000474,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -288,7 +288,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000403,
+        "value": 0.0000405,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -305,7 +305,7 @@
       {
         "id": "https://openalex.org/T12218",
         "display_name": "Coal and Its By-products",
-        "value": 0.0000275,
+        "value": 0.0000276,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -322,7 +322,7 @@
       {
         "id": "https://openalex.org/T13205",
         "display_name": "Geological and Geophysical Studies Worldwide",
-        "value": 0.0000266,
+        "value": 0.0000268,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -571,7 +571,7 @@
         "year": 2017,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 103
+        "cited_by_count": 104
       },
       {
         "year": 2018,
@@ -595,7 +595,7 @@
         "year": 2021,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 100
+        "cited_by_count": 99
       },
       {
         "year": 2022,
@@ -625,7 +625,7 @@
         "year": 2026,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 80
+        "cited_by_count": 81
       }
     ],
     "display_name_alternatives": [
@@ -644,7 +644,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5102809672",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5102809672",
-    "updated_date": "2026-12-10T09:15:10",
+    "updated_date": "2026-12-12T08:26:13",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -2346,13 +2346,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 0.9674,
+      "fwci": 0.9454,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 122,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70707733,
+        "value": 0.69941678,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2760,6 +2760,7 @@
         "https://openalex.org/W2281308179",
         "https://openalex.org/W2287498770",
         "https://openalex.org/W2313144179",
+        "https://openalex.org/W2344338649",
         "https://openalex.org/W2405810537",
         "https://openalex.org/W2463071561",
         "https://openalex.org/W2500036273",
@@ -2767,8 +2768,7 @@
         "https://openalex.org/W2807840999",
         "https://openalex.org/W3195750709",
         "https://openalex.org/W4250980847",
-        "https://openalex.org/W6911087033",
-        "https://openalex.org/W6948669648"
+        "https://openalex.org/W6911087033"
       ],
       "related_works": [
         "https://openalex.org/W2290383329",
@@ -2846,7 +2846,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4012,13 +4012,13 @@
         "value_usd": 3120
       },
       "apc_paid": null,
-      "fwci": 2.3623,
+      "fwci": 2.3404,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 76,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86143996,
+        "value": 0.85969512,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4354,8 +4354,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.46149998903274536,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -4396,7 +4396,7 @@
       "related_works": [
         "https://openalex.org/W2040046731",
         "https://openalex.org/W3039724339",
-        "https://openalex.org/W6958880680",
+        "https://openalex.org/W2063889048",
         "https://openalex.org/W2686831347",
         "https://openalex.org/W7214742616",
         "https://openalex.org/W2005871134",
@@ -4430,7 +4430,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 5
+          "cited_by_count": 4
         },
         {
           "year": 2020,
@@ -4446,7 +4446,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 8
+          "cited_by_count": 9
         },
         {
           "year": 2016,
@@ -4469,7 +4469,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4676,13 +4676,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.4507,
+      "fwci": 3.4126,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 70,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90572903,
+        "value": 0.90485934,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7070,7 +7070,7 @@
       "fwci": 0,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 75,
+      "cited_by_count": 76,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
         "value": 0,
@@ -7462,7 +7462,7 @@
         "https://openalex.org/W81898466",
         "https://openalex.org/W2110801167",
         "https://openalex.org/W1989415756",
-        "https://openalex.org/W85156479",
+        "https://openalex.org/W2988206300",
         "https://openalex.org/W2017867064",
         "https://openalex.org/W1542845244",
         "https://openalex.org/W2164866950"
@@ -7531,7 +7531,7 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -8554,13 +8554,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3858,
+      "fwci": 1.3725,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 70,
+      "cited_by_count": 69,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75408004,
+        "value": 0.75191011,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9148,7 +9148,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2019-09-26T00:00:00"
     },
     {
@@ -10019,13 +10019,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.9947,
+      "fwci": 2.9497,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 41,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89979435,
+        "value": 0.89767134,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12355,13 +12355,13 @@
         "value_usd": 3330
       },
       "apc_paid": null,
-      "fwci": 1.0293,
+      "fwci": 1.028,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 67,
+      "cited_by_count": 68,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74246231,
+        "value": 0.74262861,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12715,7 +12715,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-11T08:11:17.765722",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -12897,13 +12897,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 1.1457,
+      "fwci": 1.1343,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 64,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72414154,
+        "value": 0.72127682,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13250,8 +13250,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -13272,6 +13272,7 @@
       "referenced_works_count": 33,
       "referenced_works": [
         "https://openalex.org/W181607887",
+        "https://openalex.org/W614825625",
         "https://openalex.org/W625735752",
         "https://openalex.org/W632203909",
         "https://openalex.org/W1590696463",
@@ -13302,8 +13303,7 @@
         "https://openalex.org/W2974328968",
         "https://openalex.org/W2974623861",
         "https://openalex.org/W6884915241",
-        "https://openalex.org/W6986747191",
-        "https://openalex.org/W7014808874"
+        "https://openalex.org/W6986747191"
       ],
       "related_works": [
         "https://openalex.org/W2481754841",
@@ -13373,7 +13373,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -13513,13 +13513,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 0.6969,
+      "fwci": 0.6874,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 47,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61563877,
+        "value": 0.61160714,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14176,18 +14176,18 @@
         "https://openalex.org/I114972647"
       ],
       "apc_list": {
-        "value": 2790,
-        "currency": "USD",
-        "value_usd": 2790
+        "value": 3190,
+        "currency": "EUR",
+        "value_usd": 4190
       },
       "apc_paid": null,
-      "fwci": 1.053,
+      "fwci": 1.0399,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 36,
+      "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75230061,
+        "value": 0.74938453,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -14616,8 +14616,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.8999999761581421,
+          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation"
         }
       ],
@@ -14714,7 +14714,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2025,
@@ -14753,7 +14753,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -14962,13 +14962,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 1.481,
+      "fwci": 1.4654,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 46,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79002307,
+        "value": 0.78798626,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15627,13 +15627,13 @@
         "value_usd": 3370
       },
       "apc_paid": null,
-      "fwci": 1.4408,
+      "fwci": 1.4197,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77638995,
+        "value": 0.77272377,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16283,13 +16283,13 @@
         "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 1.207,
+      "fwci": 1.1908,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 31,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72587911,
+        "value": 0.72161646,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -17205,8 +17205,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 1,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         }
       ],
@@ -18317,13 +18317,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.965499997138977,
+          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation"
         },
         {
-          "id": "https://metadata.un.org/sdg/12",
           "score": 0.7811999917030334,
+          "id": "https://metadata.un.org/sdg/12",
           "display_name": "Responsible consumption and production"
         }
       ],
@@ -18627,13 +18627,13 @@
         "value_usd": 3550
       },
       "apc_paid": null,
-      "fwci": 0.3772,
+      "fwci": 0.3716,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 41,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.50154943,
+        "value": 0.49671156,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19262,13 +19262,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 0.7047,
+      "fwci": 0.6993,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 38,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61142061,
+        "value": 0.6083197,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19615,7 +19615,7 @@
         "https://openalex.org/W2110801167",
         "https://openalex.org/W2969414652",
         "https://openalex.org/W2605319065",
-        "https://openalex.org/W6954825993",
+        "https://openalex.org/W3201805068",
         "https://openalex.org/W1991148604",
         "https://openalex.org/W2039860195"
       ],
@@ -19679,7 +19679,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -19851,13 +19851,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9346,
+      "fwci": 0.9209,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 32,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.67194449,
+        "value": 0.6675063,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20636,13 +20636,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.2825,
+      "fwci": 4.209,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 32,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92631451,
+        "value": 0.92490459,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -21974,1050 +21974,6 @@
       "created_date": "2017-10-06T00:00:00"
     },
     {
-      "id": "https://openalex.org/W1965772856",
-      "doi": "https://doi.org/10.1016/j.yqres.2008.02.006",
-      "title": "The paleoclimate of the eastern desert of Jordan during marine isotope stage 9",
-      "display_name": "The paleoclimate of the eastern desert of Jordan during marine isotope stage 9",
-      "alternate_titles": [],
-      "publication_year": 2008,
-      "publication_date": "2008-05-01",
-      "publication_date_precision": "month",
-      "ids": {
-        "openalex": "https://openalex.org/W1965772856",
-        "doi": "https://doi.org/10.1016/j.yqres.2008.02.006",
-        "mag": "1965772856"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/j.yqres.2008.02.006",
-        "doi": "https://doi.org/10.1016/j.yqres.2008.02.006",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/j.yqres.2008.02.006",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S202995604",
-          "display_name": "Quaternary Research",
-          "issn_l": "0033-5894",
-          "issn": [
-            "0033-5894",
-            "1096-0287"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "anvur-scientific",
-            "cwts-core",
-            "dongbi-b",
-            "erih-plus",
-            "jufo-1",
-            "norway-1",
-            "poland-100",
-            "russia-white-list-1"
-          ],
-          "host_organization": "https://openalex.org/P4310311721",
-          "host_organization_name": "Cambridge University Press",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310311721",
-            "https://openalex.org/P4310311702"
-          ],
-          "host_organization_lineage_names": [
-            "Cambridge University Press",
-            "University of Cambridge"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Quaternary Research",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W1965772856"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5102809672",
-            "display_name": "Abdulkader M. Abed",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-7843-4218",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-7843-4218"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I114972647",
-              "display_name": "University of Jordan",
-              "ror": "https://ror.org/05k89ew48",
-              "country_code": "JO",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I114972647"
-              ]
-            }
-          ],
-          "countries": [
-            "JO"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Abdulkader M. Abed",
-          "raw_affiliation_strings": [
-            "University of Jordan",
-            "Department of Applied and Environmental Geology, University of Jordan, Amman 11942, Jordan"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "University of Jordan",
-              "institution_ids": [
-                "https://openalex.org/I114972647"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Department of Applied and Environmental Geology, University of Jordan, Amman 11942, Jordan",
-              "institution_ids": [
-                "https://openalex.org/I114972647"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5111725569",
-            "display_name": "Suha Yasin",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [
-            "JO"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Suha Yasin",
-          "raw_affiliation_strings": [
-            "Natural Resources Authority, P. O. Box 7, Amman, Jordan"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Natural Resources Authority, P. O. Box 7, Amman, Jordan",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5012352321",
-            "display_name": "Rushdi Sadaqa",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I114972647",
-              "display_name": "University of Jordan",
-              "ror": "https://ror.org/05k89ew48",
-              "country_code": "JO",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I114972647"
-              ]
-            }
-          ],
-          "countries": [
-            "JO"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Rushdi Sadaqa",
-          "raw_affiliation_strings": [
-            "University of Jordan",
-            "Department of Applied and Environmental Geology, University of Jordan, Amman 11942, Jordan"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "University of Jordan",
-              "institution_ids": [
-                "https://openalex.org/I114972647"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Department of Applied and Environmental Geology, University of Jordan, Amman 11942, Jordan",
-              "institution_ids": [
-                "https://openalex.org/I114972647"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5000000797",
-            "display_name": "Zayed Al-Hawari",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I114972647",
-              "display_name": "University of Jordan",
-              "ror": "https://ror.org/05k89ew48",
-              "country_code": "JO",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I114972647"
-              ]
-            }
-          ],
-          "countries": [
-            "JO"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Zayed Al-Hawari",
-          "raw_affiliation_strings": [
-            "University of Jordan",
-            "Department of Applied and Environmental Geology, University of Jordan, Amman 11942, Jordan"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "University of Jordan",
-              "institution_ids": [
-                "https://openalex.org/I114972647"
-              ]
-            },
-            {
-              "raw_affiliation_string": "Department of Applied and Environmental Geology, University of Jordan, Amman 11942, Jordan",
-              "institution_ids": [
-                "https://openalex.org/I114972647"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5102809672"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I114972647"
-      ],
-      "apc_list": {
-        "value": 3550,
-        "currency": "USD",
-        "value_usd": 3550
-      },
-      "apc_paid": null,
-      "fwci": 0.9316,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 30,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.69789809,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 89,
-        "max": 90
-      },
-      "biblio": {
-        "volume": "69",
-        "issue": "3",
-        "first_page": "458",
-        "last_page": "468"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10017",
-        "display_name": "Geology and Paleoclimatology Research",
-        "score": 0.9580000042915344,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1902",
-          "display_name": "Atmospheric Science"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10017",
-          "display_name": "Geology and Paleoclimatology Research",
-          "score": 0.9580000042915344,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1902",
-            "display_name": "Atmospheric Science"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T14047",
-          "display_name": "Marine and environmental studies",
-          "score": 0.034299999475479126,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1910",
-            "display_name": "Oceanography"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.002300000051036477,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/paleoclimate",
-          "display_name": "paleoclimate",
-          "score": 0.9330000281333923
-        },
-        {
-          "id": "https://openalex.org/keywords/marine-isotope-stage-9",
-          "display_name": "Marine Isotope Stage 9",
-          "score": 0.9359999895095825
-        },
-        {
-          "id": "https://openalex.org/keywords/u-th-dating",
-          "display_name": "U-Th dating",
-          "score": 0.8529999852180481
-        },
-        {
-          "id": "https://openalex.org/keywords/azraq-basin",
-          "display_name": "Azraq Basin",
-          "score": 0.7149999737739563
-        },
-        {
-          "id": "https://openalex.org/keywords/paleolakes",
-          "display_name": "paleolakes",
-          "score": 0.6520000100135803
-        },
-        {
-          "id": "https://openalex.org/keywords/charophytes",
-          "display_name": "charophytes",
-          "score": 0.7630000114440918
-        },
-        {
-          "id": "https://openalex.org/keywords/fossil-gastropods",
-          "display_name": "fossil gastropods",
-          "score": 0.8569999933242798
-        },
-        {
-          "id": "https://openalex.org/keywords/mediterranean-cyclones",
-          "display_name": "Mediterranean cyclones",
-          "score": 0.6439999938011169
-        },
-        {
-          "id": "https://openalex.org/keywords/summer-monsoon",
-          "display_name": "summer monsoon",
-          "score": 0.7450000047683716
-        },
-        {
-          "id": "https://openalex.org/keywords/paleohumidity",
-          "display_name": "paleohumidity",
-          "score": 0.5580000281333923
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C34221334",
-          "wikidata": "https://www.wikidata.org/wiki/Q491689",
-          "display_name": "Evaporite",
-          "level": 3,
-          "score": 0.834133505821228
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.7788916826248169
-        },
-        {
-          "id": "https://openalex.org/C33683781",
-          "wikidata": "https://www.wikidata.org/wiki/Q191069",
-          "display_name": "Paleoclimatology",
-          "level": 3,
-          "score": 0.6880117058753967
-        },
-        {
-          "id": "https://openalex.org/C150772632",
-          "wikidata": "https://www.wikidata.org/wiki/Q1330709",
-          "display_name": "Arid",
-          "level": 2,
-          "score": 0.6263235211372375
-        },
-        {
-          "id": "https://openalex.org/C136996986",
-          "wikidata": "https://www.wikidata.org/wiki/Q42967",
-          "display_name": "Monsoon",
-          "level": 2,
-          "score": 0.5838914513587952
-        },
-        {
-          "id": "https://openalex.org/C4646841",
-          "wikidata": "https://www.wikidata.org/wiki/Q13996",
-          "display_name": "Mediterranean climate",
-          "level": 2,
-          "score": 0.5801857113838196
-        },
-        {
-          "id": "https://openalex.org/C2780518792",
-          "wikidata": "https://www.wikidata.org/wiki/Q2166215",
-          "display_name": "Marine isotope stage",
-          "level": 4,
-          "score": 0.4960959851741791
-        },
-        {
-          "id": "https://openalex.org/C2780181037",
-          "wikidata": "https://www.wikidata.org/wiki/Q371542",
-          "display_name": "Dolomite",
-          "level": 2,
-          "score": 0.4710787832736969
-        },
-        {
-          "id": "https://openalex.org/C14400755",
-          "wikidata": "https://www.wikidata.org/wiki/Q190946",
-          "display_name": "Desert climate",
-          "level": 3,
-          "score": 0.4668130874633789
-        },
-        {
-          "id": "https://openalex.org/C111368507",
-          "wikidata": "https://www.wikidata.org/wiki/Q43518",
-          "display_name": "Oceanography",
-          "level": 1,
-          "score": 0.46263378858566284
-        },
-        {
-          "id": "https://openalex.org/C109007969",
-          "wikidata": "https://www.wikidata.org/wiki/Q749565",
-          "display_name": "Structural basin",
-          "level": 2,
-          "score": 0.4289700388908386
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.39611631631851196
-        },
-        {
-          "id": "https://openalex.org/C100970517",
-          "wikidata": "https://www.wikidata.org/wiki/Q52107",
-          "display_name": "Physical geography",
-          "level": 1,
-          "score": 0.3746948540210724
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.3094944953918457
-        },
-        {
-          "id": "https://openalex.org/C132651083",
-          "wikidata": "https://www.wikidata.org/wiki/Q7942",
-          "display_name": "Climate change",
-          "level": 2,
-          "score": 0.29546651244163513
-        },
-        {
-          "id": "https://openalex.org/C160464908",
-          "wikidata": "https://www.wikidata.org/wiki/Q26185",
-          "display_name": "Quaternary",
-          "level": 2,
-          "score": 0.19239866733551025
-        },
-        {
-          "id": "https://openalex.org/C166957645",
-          "wikidata": "https://www.wikidata.org/wiki/Q23498",
-          "display_name": "Archaeology",
-          "level": 1,
-          "score": 0.17578166723251343
-        },
-        {
-          "id": "https://openalex.org/C186240526",
-          "wikidata": "https://www.wikidata.org/wiki/Q487294",
-          "display_name": "Interglacial",
-          "level": 3,
-          "score": 0.11988842487335205
-        },
-        {
-          "id": "https://openalex.org/C205649164",
-          "wikidata": "https://www.wikidata.org/wiki/Q1071",
-          "display_name": "Geography",
-          "level": 0,
-          "score": 0.09675410389900208
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1016/j.yqres.2008.02.006",
-          "doi": "https://doi.org/10.1016/j.yqres.2008.02.006",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/j.yqres.2008.02.006",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S202995604",
-            "display_name": "Quaternary Research",
-            "issn_l": "0033-5894",
-            "issn": [
-              "0033-5894",
-              "1096-0287"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "anvur-scientific",
-              "cwts-core",
-              "dongbi-b",
-              "erih-plus",
-              "jufo-1",
-              "norway-1",
-              "poland-100",
-              "russia-white-list-1"
-            ],
-            "host_organization": "https://openalex.org/P4310311721",
-            "host_organization_name": "Cambridge University Press",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310311721",
-              "https://openalex.org/P4310311702"
-            ],
-            "host_organization_lineage_names": [
-              "Cambridge University Press",
-              "University of Cambridge"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Quaternary Research",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [
-        {
-          "id": "https://openalex.org/F4320323382",
-          "display_name": "University of Jordan",
-          "ror": "https://ror.org/05k89ew48"
-        },
-        {
-          "id": "https://openalex.org/F4320323855",
-          "display_name": "Yarmouk University",
-          "ror": "https://ror.org/004mbaj56"
-        }
-      ],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 19,
-      "referenced_works": [
-        "https://openalex.org/W181607887",
-        "https://openalex.org/W1547519091",
-        "https://openalex.org/W1654234791",
-        "https://openalex.org/W1970797589",
-        "https://openalex.org/W1979481103",
-        "https://openalex.org/W1990925117",
-        "https://openalex.org/W2020150676",
-        "https://openalex.org/W2020715324",
-        "https://openalex.org/W2029535802",
-        "https://openalex.org/W2039093876",
-        "https://openalex.org/W2049755676",
-        "https://openalex.org/W2066739634",
-        "https://openalex.org/W2067118661",
-        "https://openalex.org/W2072736184",
-        "https://openalex.org/W2073224371",
-        "https://openalex.org/W2080536329",
-        "https://openalex.org/W2082197446",
-        "https://openalex.org/W2161480748",
-        "https://openalex.org/W4248851121"
-      ],
-      "related_works": [
-        "https://openalex.org/W1993400503",
-        "https://openalex.org/W3135362120",
-        "https://openalex.org/W6958880680",
-        "https://openalex.org/W2897318453",
-        "https://openalex.org/W1993718309",
-        "https://openalex.org/W4417114575",
-        "https://openalex.org/W7065515362",
-        "https://openalex.org/W2790411380",
-        "https://openalex.org/W7001715093",
-        "https://openalex.org/W3209056349"
-      ],
-      "abstract_inverted_index": {
-        "9": [
-          99
-        ],
-        "50": [
-          73
-        ],
-        "330": [
-          21
-        ],
-        "Two": [
-          0
-        ],
-        "Cardium": [
-          1
-        ],
-        "horizons": [
-          2
-        ],
-        "from": [
-          3,
-          132
-        ],
-        "the": [
-          4,
-          9,
-          35,
-          43,
-          77,
-          86,
-          91,
-          126,
-          133
-        ],
-        "topmost": [
-          5
-        ],
-        "Azraq": [
-          6,
-          78
-        ],
-        "Formation": [
-          7
-        ],
-        "in": [
-          8,
-          90,
-          100
-        ],
-        "eastern": [
-          10,
-          92
-        ],
-        "desert": [
-          11,
-          93
-        ],
-        "of": [
-          12,
-          37,
-          45,
-          71,
-          88,
-          94,
-          109,
-          128
-        ],
-        "Jordan": [
-          13,
-          101
-        ],
-        "were": [
-          14
-        ],
-        "investigated": [
-          15
-        ],
-        "and": [
-          16,
-          27,
-          32,
-          40,
-          65,
-          96
-        ],
-        "dated": [
-          17
-        ],
-        "by": [
-          18
-        ],
-        "U/Th": [
-          19
-        ],
-        "at": [
-          20,
-          55
-        ],
-        "ka;": [
-          22
-        ],
-        "MIS": [
-          23,
-          98,
-          123
-        ],
-        "9.": [
-          24,
-          124
-        ],
-        "Fossil": [
-          25
-        ],
-        "diversity": [
-          26
-        ],
-        "abundance,": [
-          28
-        ],
-        "especially": [
-          29
-        ],
-        "for": [
-          30
-        ],
-        "Charophytes": [
-          31
-        ],
-        "gastropods": [
-          33
-        ],
-        "with": [
-          34,
-          119
-        ],
-        "absence": [
-          36
-        ],
-        "palygorskite,": [
-          38
-        ],
-        "dolomite": [
-          39
-        ],
-        "evaporites,": [
-          41
-        ],
-        "suggest": [
-          42
-        ],
-        "presence": [
-          44,
-          87
-        ],
-        "a": [
-          46,
-          52
-        ],
-        "fresh": [
-          47
-        ],
-        "water": [
-          48
-        ],
-        "lake": [
-          49,
-          60
-        ],
-        "changing": [
-          50
-        ],
-        "to": [
-          51
-        ],
-        "brackish": [
-          53
-        ],
-        "environment": [
-          54
-        ],
-        "certain": [
-          56
-        ],
-        "time": [
-          57
-        ],
-        "intervals.": [
-          58
-        ],
-        "A": [
-          59
-        ],
-        "or": [
-          61
-        ],
-        "possibly": [
-          62
-        ],
-        "several": [
-          63
-        ],
-        "smaller": [
-          64
-        ],
-        "shallower": [
-          66
-        ],
-        "lakes": [
-          67,
-          89
-        ],
-        "occupied": [
-          68
-        ],
-        "an": [
-          69
-        ],
-        "area": [
-          70
-        ],
-        "about": [
-          72
-        ],
-        "km": [
-          74
-        ],
-        "wide": [
-          75
-        ],
-        "within": [
-          76
-        ],
-        "Basin.": [
-          79
-        ],
-        "The": [
-          80,
-          107
-        ],
-        "present-day": [
-          81
-        ],
-        "arid": [
-          82
-        ],
-        "climate": [
-          83
-        ],
-        "cannot": [
-          84,
-          135
-        ],
-        "support": [
-          85
-        ],
-        "Jordan,": [
-          95
-        ],
-        "thus": [
-          97
-        ],
-        "must": [
-          102
-        ],
-        "have": [
-          103
-        ],
-        "been": [
-          104
-        ],
-        "much": [
-          105
-        ],
-        "wetter.": [
-          106
-        ],
-        "source": [
-          108
-        ],
-        "humidity": [
-          110
-        ],
-        "was": [
-          111
-        ],
-        "most": [
-          112
-        ],
-        "probably": [
-          113
-        ],
-        "more": [
-          114
-        ],
-        "intense": [
-          115
-        ],
-        "Mediterranean": [
-          116
-        ],
-        "cyclones": [
-          117
-        ],
-        "associated": [
-          118
-        ],
-        "warmer": [
-          120
-        ],
-        "than": [
-          121
-        ],
-        "present": [
-          122
-        ],
-        "However,": [
-          125
-        ],
-        "possibility": [
-          127
-        ],
-        "summer": [
-          129
-        ],
-        "monsoon": [
-          130
-        ],
-        "rain": [
-          131
-        ],
-        "south": [
-          134
-        ],
-        "be": [
-          136
-        ],
-        "fully": [
-          137
-        ],
-        "excluded.": [
-          138
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1965772856",
-      "counts_by_year": [
-        {
-          "year": 2022,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2020,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2016,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2015,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 3
-        },
-        {
-          "year": 2012,
-          "cited_by_count": 3
-        }
-      ],
-      "updated_date": "2026-12-10T08:27:13.731797",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W2072896739",
       "doi": "https://doi.org/10.1006/cres.1999.0147",
       "title": "Sedimentology, geochemistry, economic potential and palaeogeography of an Upper Cretaceous phosphorite belt in the southeastern desert of Jordan",
@@ -23192,13 +22148,13 @@
         "value_usd": 3560
       },
       "apc_paid": null,
-      "fwci": 0.636,
+      "fwci": 0.6238,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 39,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.60808906,
+        "value": 0.60048599,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23588,57 +22544,57 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
-      "id": "https://openalex.org/W2028038371",
-      "doi": "https://doi.org/10.1007/bf02536839",
-      "title": "Evidence for shallow-marine origin of a ‘Monterey-formation type’ chert-phosphorite-dolomite seqence: Amman formation (Late cretaceous), Central Jordan",
-      "display_name": "Evidence for shallow-marine origin of a ‘Monterey-formation type’ chert-phosphorite-dolomite seqence: Amman formation (Late cretaceous), Central Jordan",
-      "alternate_titles": [
-        "Eine Chert-Phosphorit-Dolomit-Abfolge flachmariner Entstehung vom ‘Monterey-Typ’: Amman Formation (Oberkreide), Zentraljordanien"
-      ],
-      "publication_year": 1991,
-      "publication_date": "1991-12-01",
+      "id": "https://openalex.org/W1965772856",
+      "doi": "https://doi.org/10.1016/j.yqres.2008.02.006",
+      "title": "The paleoclimate of the eastern desert of Jordan during marine isotope stage 9",
+      "display_name": "The paleoclimate of the eastern desert of Jordan during marine isotope stage 9",
+      "alternate_titles": [],
+      "publication_year": 2008,
+      "publication_date": "2008-05-01",
       "publication_date_precision": "month",
       "ids": {
-        "openalex": "https://openalex.org/W2028038371",
-        "doi": "https://doi.org/10.1007/bf02536839",
-        "mag": "2028038371"
+        "openalex": "https://openalex.org/W1965772856",
+        "doi": "https://doi.org/10.1016/j.yqres.2008.02.006",
+        "mag": "1965772856"
       },
       "language": "en",
       "primary_location": {
-        "id": "doi:10.1007/bf02536839",
-        "doi": "https://doi.org/10.1007/bf02536839",
+        "id": "doi:10.1016/j.yqres.2008.02.006",
+        "doi": "https://doi.org/10.1016/j.yqres.2008.02.006",
         "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1007/bf02536839",
+        "landing_page_url": "https://doi.org/10.1016/j.yqres.2008.02.006",
         "pdf_url": null,
         "source": {
-          "id": "https://openalex.org/S197058623",
-          "display_name": "Facies",
-          "issn_l": "0172-9179",
+          "id": "https://openalex.org/S202995604",
+          "display_name": "Quaternary Research",
+          "issn_l": "0033-5894",
           "issn": [
-            "0172-9179",
-            "1612-4820"
+            "0033-5894",
+            "1096-0287"
           ],
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
           "is_suspected_hijacked": false,
           "listed_in": [
+            "anvur-scientific",
             "cwts-core",
-            "dongbi-c",
+            "dongbi-b",
+            "erih-plus",
             "jufo-1",
             "norway-1",
-            "poland-70",
+            "poland-100",
             "russia-white-list-1"
           ],
-          "host_organization": "https://openalex.org/P4310319900",
-          "host_organization_name": "Springer Science+Business Media",
+          "host_organization": "https://openalex.org/P4310311721",
+          "host_organization_name": "Cambridge University Press",
           "host_organization_lineage": [
-            "https://openalex.org/P4310319900",
-            "https://openalex.org/P4310319965"
+            "https://openalex.org/P4310311721",
+            "https://openalex.org/P4310311702"
           ],
           "host_organization_lineage_names": [
-            "Springer Science+Business Media",
-            "Springer Nature"
+            "Cambridge University Press",
+            "University of Cambridge"
           ],
           "type": "journal"
         },
@@ -23647,12 +22603,12 @@
         "version": "publishedVersion",
         "is_accepted": true,
         "is_published": true,
-        "raw_source_name": "Facies",
+        "raw_source_name": "Quaternary Research",
         "raw_type": "journal-article"
       },
       "parent_works": [],
       "lineage": [
-        "https://openalex.org/W2028038371"
+        "https://openalex.org/W1965772856"
       ],
       "child_works_count": 0,
       "pull_notice_works": [],
@@ -23695,16 +22651,23 @@
           "countries": [
             "JO"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Abdulkader M. Abed",
           "raw_affiliation_strings": [
-            "Department of Geology and Mineralogy, University of Jordan, Amman, Jordan"
+            "University of Jordan",
+            "Department of Applied and Environmental Geology, University of Jordan, Amman 11942, Jordan"
           ],
           "raw_orcid": null,
           "affiliations": [
             {
-              "raw_affiliation_string": "Department of Geology and Mineralogy, University of Jordan, Amman, Jordan",
+              "raw_affiliation_string": "University of Jordan",
+              "institution_ids": [
+                "https://openalex.org/I114972647"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Applied and Environmental Geology, University of Jordan, Amman 11942, Jordan",
               "institution_ids": [
                 "https://openalex.org/I114972647"
               ]
@@ -23712,10 +22675,38 @@
           ]
         },
         {
-          "author_position": "last",
+          "author_position": "middle",
           "author": {
-            "id": "https://openalex.org/A5050107619",
-            "display_name": "Ghazi Kraishan",
+            "id": "https://openalex.org/A5111725569",
+            "display_name": "Suha Yasin",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "JO"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Suha Yasin",
+          "raw_affiliation_strings": [
+            "Natural Resources Authority, P. O. Box 7, Amman, Jordan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Natural Resources Authority, P. O. Box 7, Amman, Jordan",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5012352321",
+            "display_name": "Rushdi Sadaqa",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -23738,14 +22729,69 @@
           ],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Ghazi M. Kraishan",
+          "raw_author_name": "Rushdi Sadaqa",
           "raw_affiliation_strings": [
-            "Department of Geology and Mineralogy, University of Jordan, Amman, Jordan"
+            "University of Jordan",
+            "Department of Applied and Environmental Geology, University of Jordan, Amman 11942, Jordan"
           ],
           "raw_orcid": null,
           "affiliations": [
             {
-              "raw_affiliation_string": "Department of Geology and Mineralogy, University of Jordan, Amman, Jordan",
+              "raw_affiliation_string": "University of Jordan",
+              "institution_ids": [
+                "https://openalex.org/I114972647"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Applied and Environmental Geology, University of Jordan, Amman 11942, Jordan",
+              "institution_ids": [
+                "https://openalex.org/I114972647"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5000000797",
+            "display_name": "Zayed Al-Hawari",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I114972647",
+              "display_name": "University of Jordan",
+              "ror": "https://ror.org/05k89ew48",
+              "country_code": "JO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I114972647"
+              ]
+            }
+          ],
+          "countries": [
+            "JO"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zayed Al-Hawari",
+          "raw_affiliation_strings": [
+            "University of Jordan",
+            "Department of Applied and Environmental Geology, University of Jordan, Amman 11942, Jordan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Jordan",
+              "institution_ids": [
+                "https://openalex.org/I114972647"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Applied and Environmental Geology, University of Jordan, Amman 11942, Jordan",
               "institution_ids": [
                 "https://openalex.org/I114972647"
               ]
@@ -23756,23 +22802,25 @@
       "institutions": [],
       "countries_distinct_count": 1,
       "institutions_distinct_count": 1,
-      "corresponding_author_ids": [],
+      "corresponding_author_ids": [
+        "https://openalex.org/A5102809672"
+      ],
       "corresponding_institution_ids": [
         "https://openalex.org/I114972647"
       ],
       "apc_list": {
-        "value": 2490,
+        "value": 3550,
         "currency": "USD",
-        "value_usd": 2490
+        "value_usd": 3550
       },
       "apc_paid": null,
-      "fwci": 0,
+      "fwci": 0.9227,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 31,
+      "cited_by_count": 30,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0,
+        "value": 0.69452858,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -23781,22 +22829,22 @@
         "max": 89
       },
       "biblio": {
-        "volume": "24",
-        "issue": "1",
-        "first_page": "25",
-        "last_page": "37"
+        "volume": "69",
+        "issue": "3",
+        "first_page": "458",
+        "last_page": "468"
       },
       "is_retracted": false,
       "is_pulled": false,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
-        "id": "https://openalex.org/T10965",
-        "display_name": "Geological formations and processes",
-        "score": 0.8496000170707703,
+        "id": "https://openalex.org/T10017",
+        "display_name": "Geology and Paleoclimatology Research",
+        "score": 0.9580000042915344,
         "subfield": {
-          "id": "https://openalex.org/subfields/1904",
-          "display_name": "Earth-Surface Processes"
+          "id": "https://openalex.org/subfields/1902",
+          "display_name": "Atmospheric Science"
         },
         "field": {
           "id": "https://openalex.org/fields/19",
@@ -23809,12 +22857,12 @@
       },
       "topics": [
         {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.8496000170707703,
+          "id": "https://openalex.org/T10017",
+          "display_name": "Geology and Paleoclimatology Research",
+          "score": 0.9580000042915344,
           "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
+            "id": "https://openalex.org/subfields/1902",
+            "display_name": "Atmospheric Science"
           },
           "field": {
             "id": "https://openalex.org/fields/19",
@@ -23826,12 +22874,12 @@
           }
         },
         {
-          "id": "https://openalex.org/T11740",
-          "display_name": "Geochemistry and Elemental Analysis",
-          "score": 0.0828000009059906,
+          "id": "https://openalex.org/T14047",
+          "display_name": "Marine and environmental studies",
+          "score": 0.034299999475479126,
           "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
+            "id": "https://openalex.org/subfields/1910",
+            "display_name": "Oceanography"
           },
           "field": {
             "id": "https://openalex.org/fields/19",
@@ -23845,7 +22893,7 @@
         {
           "id": "https://openalex.org/T10109",
           "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.05290000140666962,
+          "score": 0.002300000051036477,
           "subfield": {
             "id": "https://openalex.org/subfields/1911",
             "display_name": "Paleontology"
@@ -23862,222 +22910,231 @@
       ],
       "keywords": [
         {
-          "id": "https://openalex.org/keywords/monterey-formation",
-          "display_name": "Monterey Formation",
-          "score": 0.8080000281333923
+          "id": "https://openalex.org/keywords/paleoclimate",
+          "display_name": "paleoclimate",
+          "score": 0.9330000281333923
         },
         {
-          "id": "https://openalex.org/keywords/phosphate-rock",
-          "display_name": "phosphate rock",
-          "score": 0.7120000123977661
+          "id": "https://openalex.org/keywords/marine-isotope-stage-9",
+          "display_name": "Marine Isotope Stage 9",
+          "score": 0.9359999895095825
         },
         {
-          "id": "https://openalex.org/keywords/chert",
-          "display_name": "chert",
-          "score": 0.6990000009536743
+          "id": "https://openalex.org/keywords/u-th-dating",
+          "display_name": "U-Th dating",
+          "score": 0.8529999852180481
         },
         {
-          "id": "https://openalex.org/keywords/porcelanite",
-          "display_name": "porcelanite",
-          "score": 0.968999981880188
+          "id": "https://openalex.org/keywords/azraq-basin",
+          "display_name": "Azraq Basin",
+          "score": 0.7149999737739563
         },
         {
-          "id": "https://openalex.org/keywords/dolomite",
-          "display_name": "dolomite",
-          "score": 0.9789999723434448
+          "id": "https://openalex.org/keywords/paleolakes",
+          "display_name": "paleolakes",
+          "score": 0.6520000100135803
         },
         {
-          "id": "https://openalex.org/keywords/late-cretaceous",
-          "display_name": "Late Cretaceous",
-          "score": 0.8399999737739563
+          "id": "https://openalex.org/keywords/charophytes",
+          "display_name": "charophytes",
+          "score": 0.7630000114440918
         },
         {
-          "id": "https://openalex.org/keywords/microfacies",
-          "display_name": "microfacies",
-          "score": 0.8259999752044678
-        },
-        {
-          "id": "https://openalex.org/keywords/early-diagenesis",
-          "display_name": "early diagenesis",
+          "id": "https://openalex.org/keywords/fossil-gastropods",
+          "display_name": "fossil gastropods",
           "score": 0.8569999933242798
         },
         {
-          "id": "https://openalex.org/keywords/depositional-model",
-          "display_name": "depositional model",
-          "score": 0.8349999785423279
+          "id": "https://openalex.org/keywords/mediterranean-cyclones",
+          "display_name": "Mediterranean cyclones",
+          "score": 0.6439999938011169
         },
         {
-          "id": "https://openalex.org/keywords/central-jordan",
-          "display_name": "central Jordan",
-          "score": 0.5210000276565552
+          "id": "https://openalex.org/keywords/summer-monsoon",
+          "display_name": "summer monsoon",
+          "score": 0.7450000047683716
+        },
+        {
+          "id": "https://openalex.org/keywords/paleohumidity",
+          "display_name": "paleohumidity",
+          "score": 0.5580000281333923
         }
       ],
       "concepts": [
+        {
+          "id": "https://openalex.org/C34221334",
+          "wikidata": "https://www.wikidata.org/wiki/Q491689",
+          "display_name": "Evaporite",
+          "level": 3,
+          "score": 0.834133505821228
+        },
         {
           "id": "https://openalex.org/C127313418",
           "wikidata": "https://www.wikidata.org/wiki/Q1069",
           "display_name": "Geology",
           "level": 0,
-          "score": 0.8715264797210693
+          "score": 0.7788916826248169
         },
         {
-          "id": "https://openalex.org/C12294951",
-          "wikidata": "https://www.wikidata.org/wiki/Q44626",
-          "display_name": "Cretaceous",
+          "id": "https://openalex.org/C33683781",
+          "wikidata": "https://www.wikidata.org/wiki/Q191069",
+          "display_name": "Paleoclimatology",
+          "level": 3,
+          "score": 0.6880117058753967
+        },
+        {
+          "id": "https://openalex.org/C150772632",
+          "wikidata": "https://www.wikidata.org/wiki/Q1330709",
+          "display_name": "Arid",
           "level": 2,
-          "score": 0.8347458839416504
+          "score": 0.6263235211372375
+        },
+        {
+          "id": "https://openalex.org/C136996986",
+          "wikidata": "https://www.wikidata.org/wiki/Q42967",
+          "display_name": "Monsoon",
+          "level": 2,
+          "score": 0.5838914513587952
+        },
+        {
+          "id": "https://openalex.org/C4646841",
+          "wikidata": "https://www.wikidata.org/wiki/Q13996",
+          "display_name": "Mediterranean climate",
+          "level": 2,
+          "score": 0.5801857113838196
+        },
+        {
+          "id": "https://openalex.org/C2780518792",
+          "wikidata": "https://www.wikidata.org/wiki/Q2166215",
+          "display_name": "Marine isotope stage",
+          "level": 4,
+          "score": 0.4960959851741791
         },
         {
           "id": "https://openalex.org/C2780181037",
           "wikidata": "https://www.wikidata.org/wiki/Q371542",
           "display_name": "Dolomite",
           "level": 2,
-          "score": 0.7970156669616699
+          "score": 0.4710787832736969
         },
         {
-          "id": "https://openalex.org/C130452526",
-          "wikidata": "https://www.wikidata.org/wiki/Q180621",
-          "display_name": "Diagenesis",
-          "level": 2,
-          "score": 0.7668040990829468
-        },
-        {
-          "id": "https://openalex.org/C30163351",
-          "wikidata": "https://www.wikidata.org/wiki/Q1424327",
-          "display_name": "Phosphorite",
+          "id": "https://openalex.org/C14400755",
+          "wikidata": "https://www.wikidata.org/wiki/Q190946",
+          "display_name": "Desert climate",
           "level": 3,
-          "score": 0.6830312609672546
+          "score": 0.4668130874633789
         },
         {
-          "id": "https://openalex.org/C126753816",
-          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
-          "display_name": "Sedimentary depositional environment",
-          "level": 3,
-          "score": 0.6514893174171448
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
+          "id": "https://openalex.org/C111368507",
+          "wikidata": "https://www.wikidata.org/wiki/Q43518",
+          "display_name": "Oceanography",
           "level": 1,
-          "score": 0.6329027414321899
-        },
-        {
-          "id": "https://openalex.org/C63662990",
-          "wikidata": "https://www.wikidata.org/wiki/Q3736526",
-          "display_name": "Dolomitization",
-          "level": 4,
-          "score": 0.6004091501235962
-        },
-        {
-          "id": "https://openalex.org/C104873425",
-          "wikidata": "https://www.wikidata.org/wiki/Q205768",
-          "display_name": "Sedimentology",
-          "level": 2,
-          "score": 0.5683109760284424
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.4939954876899719
-        },
-        {
-          "id": "https://openalex.org/C2778218555",
-          "wikidata": "https://www.wikidata.org/wiki/Q250423",
-          "display_name": "Lime",
-          "level": 2,
-          "score": 0.43845927715301514
-        },
-        {
-          "id": "https://openalex.org/C48258643",
-          "wikidata": "https://www.wikidata.org/wiki/Q3694119",
-          "display_name": "Stratigraphic unit",
-          "level": 3,
-          "score": 0.41750410199165344
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.3112005293369293
-        },
-        {
-          "id": "https://openalex.org/C146588470",
-          "wikidata": "https://www.wikidata.org/wiki/Q742139",
-          "display_name": "Facies",
-          "level": 3,
-          "score": 0.23265710473060608
-        },
-        {
-          "id": "https://openalex.org/C2777132085",
-          "wikidata": "https://www.wikidata.org/wiki/Q46220103",
-          "display_name": "Phosphate",
-          "level": 2,
-          "score": 0.0787457525730133
-        },
-        {
-          "id": "https://openalex.org/C185592680",
-          "wikidata": "https://www.wikidata.org/wiki/Q2329",
-          "display_name": "Chemistry",
-          "level": 0,
-          "score": 0
+          "score": 0.46263378858566284
         },
         {
           "id": "https://openalex.org/C109007969",
           "wikidata": "https://www.wikidata.org/wiki/Q749565",
           "display_name": "Structural basin",
           "level": 2,
-          "score": 0
+          "score": 0.4289700388908386
         },
         {
-          "id": "https://openalex.org/C178790620",
-          "wikidata": "https://www.wikidata.org/wiki/Q11351",
-          "display_name": "Organic chemistry",
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
           "level": 1,
-          "score": 0
+          "score": 0.39611631631851196
+        },
+        {
+          "id": "https://openalex.org/C100970517",
+          "wikidata": "https://www.wikidata.org/wiki/Q52107",
+          "display_name": "Physical geography",
+          "level": 1,
+          "score": 0.3746948540210724
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.3094944953918457
+        },
+        {
+          "id": "https://openalex.org/C132651083",
+          "wikidata": "https://www.wikidata.org/wiki/Q7942",
+          "display_name": "Climate change",
+          "level": 2,
+          "score": 0.29546651244163513
+        },
+        {
+          "id": "https://openalex.org/C160464908",
+          "wikidata": "https://www.wikidata.org/wiki/Q26185",
+          "display_name": "Quaternary",
+          "level": 2,
+          "score": 0.19239866733551025
+        },
+        {
+          "id": "https://openalex.org/C166957645",
+          "wikidata": "https://www.wikidata.org/wiki/Q23498",
+          "display_name": "Archaeology",
+          "level": 1,
+          "score": 0.17578166723251343
+        },
+        {
+          "id": "https://openalex.org/C186240526",
+          "wikidata": "https://www.wikidata.org/wiki/Q487294",
+          "display_name": "Interglacial",
+          "level": 3,
+          "score": 0.11988842487335205
+        },
+        {
+          "id": "https://openalex.org/C205649164",
+          "wikidata": "https://www.wikidata.org/wiki/Q1071",
+          "display_name": "Geography",
+          "level": 0,
+          "score": 0.09675410389900208
         }
       ],
       "mesh": [],
       "locations_count": 1,
       "locations": [
         {
-          "id": "doi:10.1007/bf02536839",
-          "doi": "https://doi.org/10.1007/bf02536839",
+          "id": "doi:10.1016/j.yqres.2008.02.006",
+          "doi": "https://doi.org/10.1016/j.yqres.2008.02.006",
           "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1007/bf02536839",
+          "landing_page_url": "https://doi.org/10.1016/j.yqres.2008.02.006",
           "pdf_url": null,
           "source": {
-            "id": "https://openalex.org/S197058623",
-            "display_name": "Facies",
-            "issn_l": "0172-9179",
+            "id": "https://openalex.org/S202995604",
+            "display_name": "Quaternary Research",
+            "issn_l": "0033-5894",
             "issn": [
-              "0172-9179",
-              "1612-4820"
+              "0033-5894",
+              "1096-0287"
             ],
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
             "is_suspected_hijacked": false,
             "listed_in": [
+              "anvur-scientific",
               "cwts-core",
-              "dongbi-c",
+              "dongbi-b",
+              "erih-plus",
               "jufo-1",
               "norway-1",
-              "poland-70",
+              "poland-100",
               "russia-white-list-1"
             ],
-            "host_organization": "https://openalex.org/P4310319900",
-            "host_organization_name": "Springer Science+Business Media",
+            "host_organization": "https://openalex.org/P4310311721",
+            "host_organization_name": "Cambridge University Press",
             "host_organization_lineage": [
-              "https://openalex.org/P4310319900",
-              "https://openalex.org/P4310319965"
+              "https://openalex.org/P4310311721",
+              "https://openalex.org/P4310311702"
             ],
             "host_organization_lineage_names": [
-              "Springer Science+Business Media",
-              "Springer Nature"
+              "Cambridge University Press",
+              "University of Cambridge"
             ],
             "type": "journal"
           },
@@ -24086,7 +23143,7 @@
           "version": "publishedVersion",
           "is_accepted": true,
           "is_published": true,
-          "raw_source_name": "Facies",
+          "raw_source_name": "Quaternary Research",
           "raw_type": "journal-article"
         }
       ],
@@ -24094,87 +23151,417 @@
       "sustainable_development_goals": [],
       "study_designs": [],
       "awards": [],
-      "funders": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320323382",
+          "display_name": "University of Jordan",
+          "ror": "https://ror.org/05k89ew48"
+        },
+        {
+          "id": "https://openalex.org/F4320323855",
+          "display_name": "Yarmouk University",
+          "ror": "https://ror.org/004mbaj56"
+        }
+      ],
       "has_content": {
         "pdf": false,
         "grobid_xml": false
       },
       "content_urls": null,
-      "referenced_works_count": 26,
+      "referenced_works_count": 19,
       "referenced_works": [
-        "https://openalex.org/W423852504",
-        "https://openalex.org/W625735752",
-        "https://openalex.org/W1498877843",
-        "https://openalex.org/W1951735479",
-        "https://openalex.org/W1978080275",
-        "https://openalex.org/W1980736078",
-        "https://openalex.org/W1985103249",
-        "https://openalex.org/W1988361839",
-        "https://openalex.org/W1996910113",
-        "https://openalex.org/W2032141020",
-        "https://openalex.org/W2036328571",
-        "https://openalex.org/W2046692613",
-        "https://openalex.org/W2055932192",
-        "https://openalex.org/W2075013971",
-        "https://openalex.org/W2120264796",
-        "https://openalex.org/W2145665695",
-        "https://openalex.org/W2156976458",
-        "https://openalex.org/W2244937923",
-        "https://openalex.org/W2257860834",
-        "https://openalex.org/W2273338240",
-        "https://openalex.org/W2316252163",
-        "https://openalex.org/W2808094458",
-        "https://openalex.org/W3092592676",
-        "https://openalex.org/W3106777510",
-        "https://openalex.org/W6911087033",
-        "https://openalex.org/W6929681864"
+        "https://openalex.org/W181607887",
+        "https://openalex.org/W1547519091",
+        "https://openalex.org/W1654234791",
+        "https://openalex.org/W1970797589",
+        "https://openalex.org/W1979481103",
+        "https://openalex.org/W1990925117",
+        "https://openalex.org/W2020150676",
+        "https://openalex.org/W2020715324",
+        "https://openalex.org/W2029535802",
+        "https://openalex.org/W2039093876",
+        "https://openalex.org/W2049755676",
+        "https://openalex.org/W2066739634",
+        "https://openalex.org/W2067118661",
+        "https://openalex.org/W2072736184",
+        "https://openalex.org/W2073224371",
+        "https://openalex.org/W2080536329",
+        "https://openalex.org/W2082197446",
+        "https://openalex.org/W2161480748",
+        "https://openalex.org/W4248851121"
       ],
       "related_works": [
-        "https://openalex.org/W2808094458",
-        "https://openalex.org/W4286675707",
-        "https://openalex.org/W2277890293",
-        "https://openalex.org/W2072896739",
-        "https://openalex.org/W2268836057",
-        "https://openalex.org/W2152253891",
-        "https://openalex.org/W2129007464",
-        "https://openalex.org/W2088577086",
-        "https://openalex.org/W2155294880",
-        "https://openalex.org/W2006392362"
+        "https://openalex.org/W1993400503",
+        "https://openalex.org/W3135362120",
+        "https://openalex.org/W2063889048",
+        "https://openalex.org/W2897318453",
+        "https://openalex.org/W1993718309",
+        "https://openalex.org/W4417114575",
+        "https://openalex.org/W144750851",
+        "https://openalex.org/W2790411380",
+        "https://openalex.org/W770643955",
+        "https://openalex.org/W3209056349"
       ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2028038371",
+      "abstract_inverted_index": {
+        "9": [
+          99
+        ],
+        "50": [
+          73
+        ],
+        "330": [
+          21
+        ],
+        "Two": [
+          0
+        ],
+        "Cardium": [
+          1
+        ],
+        "horizons": [
+          2
+        ],
+        "from": [
+          3,
+          132
+        ],
+        "the": [
+          4,
+          9,
+          35,
+          43,
+          77,
+          86,
+          91,
+          126,
+          133
+        ],
+        "topmost": [
+          5
+        ],
+        "Azraq": [
+          6,
+          78
+        ],
+        "Formation": [
+          7
+        ],
+        "in": [
+          8,
+          90,
+          100
+        ],
+        "eastern": [
+          10,
+          92
+        ],
+        "desert": [
+          11,
+          93
+        ],
+        "of": [
+          12,
+          37,
+          45,
+          71,
+          88,
+          94,
+          109,
+          128
+        ],
+        "Jordan": [
+          13,
+          101
+        ],
+        "were": [
+          14
+        ],
+        "investigated": [
+          15
+        ],
+        "and": [
+          16,
+          27,
+          32,
+          40,
+          65,
+          96
+        ],
+        "dated": [
+          17
+        ],
+        "by": [
+          18
+        ],
+        "U/Th": [
+          19
+        ],
+        "at": [
+          20,
+          55
+        ],
+        "ka;": [
+          22
+        ],
+        "MIS": [
+          23,
+          98,
+          123
+        ],
+        "9.": [
+          24,
+          124
+        ],
+        "Fossil": [
+          25
+        ],
+        "diversity": [
+          26
+        ],
+        "abundance,": [
+          28
+        ],
+        "especially": [
+          29
+        ],
+        "for": [
+          30
+        ],
+        "Charophytes": [
+          31
+        ],
+        "gastropods": [
+          33
+        ],
+        "with": [
+          34,
+          119
+        ],
+        "absence": [
+          36
+        ],
+        "palygorskite,": [
+          38
+        ],
+        "dolomite": [
+          39
+        ],
+        "evaporites,": [
+          41
+        ],
+        "suggest": [
+          42
+        ],
+        "presence": [
+          44,
+          87
+        ],
+        "a": [
+          46,
+          52
+        ],
+        "fresh": [
+          47
+        ],
+        "water": [
+          48
+        ],
+        "lake": [
+          49,
+          60
+        ],
+        "changing": [
+          50
+        ],
+        "to": [
+          51
+        ],
+        "brackish": [
+          53
+        ],
+        "environment": [
+          54
+        ],
+        "certain": [
+          56
+        ],
+        "time": [
+          57
+        ],
+        "intervals.": [
+          58
+        ],
+        "A": [
+          59
+        ],
+        "or": [
+          61
+        ],
+        "possibly": [
+          62
+        ],
+        "several": [
+          63
+        ],
+        "smaller": [
+          64
+        ],
+        "shallower": [
+          66
+        ],
+        "lakes": [
+          67,
+          89
+        ],
+        "occupied": [
+          68
+        ],
+        "an": [
+          69
+        ],
+        "area": [
+          70
+        ],
+        "about": [
+          72
+        ],
+        "km": [
+          74
+        ],
+        "wide": [
+          75
+        ],
+        "within": [
+          76
+        ],
+        "Basin.": [
+          79
+        ],
+        "The": [
+          80,
+          107
+        ],
+        "present-day": [
+          81
+        ],
+        "arid": [
+          82
+        ],
+        "climate": [
+          83
+        ],
+        "cannot": [
+          84,
+          135
+        ],
+        "support": [
+          85
+        ],
+        "Jordan,": [
+          95
+        ],
+        "thus": [
+          97
+        ],
+        "must": [
+          102
+        ],
+        "have": [
+          103
+        ],
+        "been": [
+          104
+        ],
+        "much": [
+          105
+        ],
+        "wetter.": [
+          106
+        ],
+        "source": [
+          108
+        ],
+        "humidity": [
+          110
+        ],
+        "was": [
+          111
+        ],
+        "most": [
+          112
+        ],
+        "probably": [
+          113
+        ],
+        "more": [
+          114
+        ],
+        "intense": [
+          115
+        ],
+        "Mediterranean": [
+          116
+        ],
+        "cyclones": [
+          117
+        ],
+        "associated": [
+          118
+        ],
+        "warmer": [
+          120
+        ],
+        "than": [
+          121
+        ],
+        "present": [
+          122
+        ],
+        "However,": [
+          125
+        ],
+        "possibility": [
+          127
+        ],
+        "summer": [
+          129
+        ],
+        "monsoon": [
+          130
+        ],
+        "rain": [
+          131
+        ],
+        "south": [
+          134
+        ],
+        "be": [
+          136
+        ],
+        "fully": [
+          137
+        ],
+        "excluded.": [
+          138
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1965772856",
       "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2024,
-          "cited_by_count": 2
-        },
         {
           "year": 2022,
           "cited_by_count": 2
         },
         {
           "year": 2021,
-          "cited_by_count": 1
+          "cited_by_count": 3
         },
         {
-          "year": 2019,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 2
+          "year": 2020,
+          "cited_by_count": 3
         },
         {
           "year": 2017,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2016,
@@ -24186,18 +23573,18 @@
         },
         {
           "year": 2014,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2013,
-          "cited_by_count": 1
+          "cited_by_count": 3
         },
         {
           "year": 2012,
-          "cited_by_count": 4
+          "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -24729,6 +24116,619 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
+      "id": "https://openalex.org/W2028038371",
+      "doi": "https://doi.org/10.1007/bf02536839",
+      "title": "Evidence for shallow-marine origin of a ‘Monterey-formation type’ chert-phosphorite-dolomite seqence: Amman formation (Late cretaceous), Central Jordan",
+      "display_name": "Evidence for shallow-marine origin of a ‘Monterey-formation type’ chert-phosphorite-dolomite seqence: Amman formation (Late cretaceous), Central Jordan",
+      "alternate_titles": [
+        "Eine Chert-Phosphorit-Dolomit-Abfolge flachmariner Entstehung vom ‘Monterey-Typ’: Amman Formation (Oberkreide), Zentraljordanien"
+      ],
+      "publication_year": 1991,
+      "publication_date": "1991-12-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W2028038371",
+        "doi": "https://doi.org/10.1007/bf02536839",
+        "mag": "2028038371"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1007/bf02536839",
+        "doi": "https://doi.org/10.1007/bf02536839",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/bf02536839",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S197058623",
+          "display_name": "Facies",
+          "issn_l": "0172-9179",
+          "issn": [
+            "0172-9179",
+            "1612-4820"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Facies",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2028038371"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5102809672",
+            "display_name": "Abdulkader M. Abed",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7843-4218",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7843-4218"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I114972647",
+              "display_name": "University of Jordan",
+              "ror": "https://ror.org/05k89ew48",
+              "country_code": "JO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I114972647"
+              ]
+            }
+          ],
+          "countries": [
+            "JO"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdulkader M. Abed",
+          "raw_affiliation_strings": [
+            "Department of Geology and Mineralogy, University of Jordan, Amman, Jordan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geology and Mineralogy, University of Jordan, Amman, Jordan",
+              "institution_ids": [
+                "https://openalex.org/I114972647"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5050107619",
+            "display_name": "Ghazi Kraishan",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I114972647",
+              "display_name": "University of Jordan",
+              "ror": "https://ror.org/05k89ew48",
+              "country_code": "JO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I114972647"
+              ]
+            }
+          ],
+          "countries": [
+            "JO"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ghazi M. Kraishan",
+          "raw_affiliation_strings": [
+            "Department of Geology and Mineralogy, University of Jordan, Amman, Jordan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geology and Mineralogy, University of Jordan, Amman, Jordan",
+              "institution_ids": [
+                "https://openalex.org/I114972647"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I114972647"
+      ],
+      "apc_list": {
+        "value": 2890,
+        "currency": "EUR",
+        "value_usd": 3790
+      },
+      "apc_paid": null,
+      "fwci": 0,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 30,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 87,
+        "max": 88
+      },
+      "biblio": {
+        "volume": "24",
+        "issue": "1",
+        "first_page": "25",
+        "last_page": "37"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10965",
+        "display_name": "Geological formations and processes",
+        "score": 0.8496000170707703,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1904",
+          "display_name": "Earth-Surface Processes"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10965",
+          "display_name": "Geological formations and processes",
+          "score": 0.8496000170707703,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1904",
+            "display_name": "Earth-Surface Processes"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11740",
+          "display_name": "Geochemistry and Elemental Analysis",
+          "score": 0.0828000009059906,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.05290000140666962,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/monterey-formation",
+          "display_name": "Monterey Formation",
+          "score": 0.8080000281333923
+        },
+        {
+          "id": "https://openalex.org/keywords/phosphate-rock",
+          "display_name": "phosphate rock",
+          "score": 0.7120000123977661
+        },
+        {
+          "id": "https://openalex.org/keywords/chert",
+          "display_name": "chert",
+          "score": 0.6990000009536743
+        },
+        {
+          "id": "https://openalex.org/keywords/porcelanite",
+          "display_name": "porcelanite",
+          "score": 0.968999981880188
+        },
+        {
+          "id": "https://openalex.org/keywords/dolomite",
+          "display_name": "dolomite",
+          "score": 0.9789999723434448
+        },
+        {
+          "id": "https://openalex.org/keywords/late-cretaceous",
+          "display_name": "Late Cretaceous",
+          "score": 0.8399999737739563
+        },
+        {
+          "id": "https://openalex.org/keywords/microfacies",
+          "display_name": "microfacies",
+          "score": 0.8259999752044678
+        },
+        {
+          "id": "https://openalex.org/keywords/early-diagenesis",
+          "display_name": "early diagenesis",
+          "score": 0.8569999933242798
+        },
+        {
+          "id": "https://openalex.org/keywords/depositional-model",
+          "display_name": "depositional model",
+          "score": 0.8349999785423279
+        },
+        {
+          "id": "https://openalex.org/keywords/central-jordan",
+          "display_name": "central Jordan",
+          "score": 0.5210000276565552
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8715264797210693
+        },
+        {
+          "id": "https://openalex.org/C12294951",
+          "wikidata": "https://www.wikidata.org/wiki/Q44626",
+          "display_name": "Cretaceous",
+          "level": 2,
+          "score": 0.8347458839416504
+        },
+        {
+          "id": "https://openalex.org/C2780181037",
+          "wikidata": "https://www.wikidata.org/wiki/Q371542",
+          "display_name": "Dolomite",
+          "level": 2,
+          "score": 0.7970156669616699
+        },
+        {
+          "id": "https://openalex.org/C130452526",
+          "wikidata": "https://www.wikidata.org/wiki/Q180621",
+          "display_name": "Diagenesis",
+          "level": 2,
+          "score": 0.7668040990829468
+        },
+        {
+          "id": "https://openalex.org/C30163351",
+          "wikidata": "https://www.wikidata.org/wiki/Q1424327",
+          "display_name": "Phosphorite",
+          "level": 3,
+          "score": 0.6830312609672546
+        },
+        {
+          "id": "https://openalex.org/C126753816",
+          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
+          "display_name": "Sedimentary depositional environment",
+          "level": 3,
+          "score": 0.6514893174171448
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.6329027414321899
+        },
+        {
+          "id": "https://openalex.org/C63662990",
+          "wikidata": "https://www.wikidata.org/wiki/Q3736526",
+          "display_name": "Dolomitization",
+          "level": 4,
+          "score": 0.6004091501235962
+        },
+        {
+          "id": "https://openalex.org/C104873425",
+          "wikidata": "https://www.wikidata.org/wiki/Q205768",
+          "display_name": "Sedimentology",
+          "level": 2,
+          "score": 0.5683109760284424
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.4939954876899719
+        },
+        {
+          "id": "https://openalex.org/C2778218555",
+          "wikidata": "https://www.wikidata.org/wiki/Q250423",
+          "display_name": "Lime",
+          "level": 2,
+          "score": 0.43845927715301514
+        },
+        {
+          "id": "https://openalex.org/C48258643",
+          "wikidata": "https://www.wikidata.org/wiki/Q3694119",
+          "display_name": "Stratigraphic unit",
+          "level": 3,
+          "score": 0.41750410199165344
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.3112005293369293
+        },
+        {
+          "id": "https://openalex.org/C146588470",
+          "wikidata": "https://www.wikidata.org/wiki/Q742139",
+          "display_name": "Facies",
+          "level": 3,
+          "score": 0.23265710473060608
+        },
+        {
+          "id": "https://openalex.org/C2777132085",
+          "wikidata": "https://www.wikidata.org/wiki/Q46220103",
+          "display_name": "Phosphate",
+          "level": 2,
+          "score": 0.0787457525730133
+        },
+        {
+          "id": "https://openalex.org/C185592680",
+          "wikidata": "https://www.wikidata.org/wiki/Q2329",
+          "display_name": "Chemistry",
+          "level": 0,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C109007969",
+          "wikidata": "https://www.wikidata.org/wiki/Q749565",
+          "display_name": "Structural basin",
+          "level": 2,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C178790620",
+          "wikidata": "https://www.wikidata.org/wiki/Q11351",
+          "display_name": "Organic chemistry",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1007/bf02536839",
+          "doi": "https://doi.org/10.1007/bf02536839",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/bf02536839",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S197058623",
+            "display_name": "Facies",
+            "issn_l": "0172-9179",
+            "issn": [
+              "0172-9179",
+              "1612-4820"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-c",
+              "jufo-1",
+              "norway-1",
+              "poland-70",
+              "russia-white-list-1"
+            ],
+            "host_organization": "https://openalex.org/P4310319900",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319900",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Science+Business Media",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Facies",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 26,
+      "referenced_works": [
+        "https://openalex.org/W423852504",
+        "https://openalex.org/W625735752",
+        "https://openalex.org/W1498877843",
+        "https://openalex.org/W1951735479",
+        "https://openalex.org/W1978080275",
+        "https://openalex.org/W1980736078",
+        "https://openalex.org/W1985103249",
+        "https://openalex.org/W1988361839",
+        "https://openalex.org/W1996910113",
+        "https://openalex.org/W2032141020",
+        "https://openalex.org/W2036328571",
+        "https://openalex.org/W2046692613",
+        "https://openalex.org/W2055932192",
+        "https://openalex.org/W2075013971",
+        "https://openalex.org/W2120264796",
+        "https://openalex.org/W2145665695",
+        "https://openalex.org/W2156976458",
+        "https://openalex.org/W2244937923",
+        "https://openalex.org/W2257860834",
+        "https://openalex.org/W2273338240",
+        "https://openalex.org/W2316252163",
+        "https://openalex.org/W2808094458",
+        "https://openalex.org/W3092592676",
+        "https://openalex.org/W3106777510",
+        "https://openalex.org/W6911087033",
+        "https://openalex.org/W6929681864"
+      ],
+      "related_works": [
+        "https://openalex.org/W2808094458",
+        "https://openalex.org/W4286675707",
+        "https://openalex.org/W2277890293",
+        "https://openalex.org/W2072896739",
+        "https://openalex.org/W2268836057",
+        "https://openalex.org/W2152253891",
+        "https://openalex.org/W2129007464",
+        "https://openalex.org/W2088577086",
+        "https://openalex.org/W2155294880",
+        "https://openalex.org/W2006392362"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2028038371",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 4
+        }
+      ],
+      "updated_date": "2026-12-12T07:42:16.572039",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W2185561926",
       "doi": null,
       "title": "Characterization and Genesis of Some Jordanian Oil Shales",
@@ -24878,13 +24878,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5684,
+      "fwci": 0.562,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 23,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70313054,
+        "value": 0.70184195,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -26092,13 +26092,13 @@
         "value_usd": 3330
       },
       "apc_paid": null,
-      "fwci": 0.7405,
+      "fwci": 0.7327,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 23,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69409955,
+        "value": 0.69101186,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -27225,8 +27225,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.965499997138977,
+          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation"
         }
       ],
@@ -28090,13 +28090,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2834,
+      "fwci": 1.2688,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 23,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7572637,
+        "value": 0.7537092,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -29495,548 +29495,6 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
-      "id": "https://openalex.org/W2056900959",
-      "doi": "https://doi.org/10.1016/0037-0738(79)90034-4",
-      "title": "Lower Jurassic lateritic redbeds from central Arabia",
-      "display_name": "Lower Jurassic lateritic redbeds from central Arabia",
-      "alternate_titles": [],
-      "publication_year": 1979,
-      "publication_date": "1979-09-01",
-      "publication_date_precision": "month",
-      "ids": {
-        "openalex": "https://openalex.org/W2056900959",
-        "doi": "https://doi.org/10.1016/0037-0738(79)90034-4",
-        "mag": "2056900959"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1016/0037-0738(79)90034-4",
-        "doi": "https://doi.org/10.1016/0037-0738(79)90034-4",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1016/0037-0738(79)90034-4",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S85417211",
-          "display_name": "Sedimentary Geology",
-          "issn_l": "0037-0738",
-          "issn": [
-            "0037-0738",
-            "1879-0968"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": true,
-          "is_suspected_hijacked": false,
-          "listed_in": [
-            "cwts-core",
-            "dongbi-c",
-            "jufo-1",
-            "norway-1",
-            "poland-100",
-            "russia-white-list-1",
-            "vabb-shw"
-          ],
-          "host_organization": "https://openalex.org/P4310320990",
-          "host_organization_name": "Elsevier BV",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310320990"
-          ],
-          "host_organization_lineage_names": [
-            "Elsevier BV"
-          ],
-          "type": "journal"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Sedimentary Geology",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W2056900959"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "article",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5102809672",
-            "display_name": "Abdulkader M. Abed",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-7843-4218",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-7843-4218"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I114972647",
-              "display_name": "University of Jordan",
-              "ror": "https://ror.org/05k89ew48",
-              "country_code": "JO",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I114972647"
-              ]
-            }
-          ],
-          "countries": [
-            "JO"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Abdulkader M. Abed",
-          "raw_affiliation_strings": [
-            "Department of Geology and Mineralogy, University of Jordan, Amman Jordan"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geology and Mineralogy, University of Jordan, Amman Jordan",
-              "institution_ids": [
-                "https://openalex.org/I114972647"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5102809672"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I114972647"
-      ],
-      "apc_list": {
-        "value": 3160,
-        "currency": "USD",
-        "value_usd": 3160
-      },
-      "apc_paid": null,
-      "fwci": 0,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 17,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 85,
-        "max": 86
-      },
-      "biblio": {
-        "volume": "24",
-        "issue": "1-2",
-        "first_page": "149",
-        "last_page": "156"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T11740",
-        "display_name": "Geochemistry and Elemental Analysis",
-        "score": 0.8202999830245972,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1906",
-          "display_name": "Geochemistry and Petrology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T11740",
-          "display_name": "Geochemistry and Elemental Analysis",
-          "score": 0.8202999830245972,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13102",
-          "display_name": "Soil and Environmental Studies",
-          "score": 0.14100000262260437,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1111",
-            "display_name": "Soil Science"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/11",
-            "display_name": "Agricultural and Biological Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/1",
-            "display_name": "Life Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.01510000042617321,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/toarcian",
-          "display_name": "Toarcian",
-          "score": 0.9929999709129333
-        },
-        {
-          "id": "https://openalex.org/keywords/early-jurassic",
-          "display_name": "Lower Jurassic",
-          "score": 0.9350000023841858
-        },
-        {
-          "id": "https://openalex.org/keywords/kaolinite",
-          "display_name": "kaolinite",
-          "score": 0.9679999947547913
-        },
-        {
-          "id": "https://openalex.org/keywords/illite",
-          "display_name": "illite",
-          "score": 0.9020000100135803
-        },
-        {
-          "id": "https://openalex.org/keywords/hematite",
-          "display_name": "hematite",
-          "score": 0.9710000157356262
-        },
-        {
-          "id": "https://openalex.org/keywords/goethite",
-          "display_name": "goethite",
-          "score": 0.996999979019165
-        },
-        {
-          "id": "https://openalex.org/keywords/trace-elements",
-          "display_name": "trace elements",
-          "score": 0.6650000214576721
-        },
-        {
-          "id": "https://openalex.org/keywords/lateritic-soil",
-          "display_name": "lateritic soil",
-          "score": 0.6710000038146973
-        },
-        {
-          "id": "https://openalex.org/keywords/arabian-shield",
-          "display_name": "Arabian Shield",
-          "score": 0.9700000286102295
-        },
-        {
-          "id": "https://openalex.org/keywords/mineralogy",
-          "display_name": "mineralogy",
-          "score": 0.7139999866485596
-        },
-        {
-          "id": "https://openalex.org/keywords/geochemistry",
-          "display_name": "geochemistry",
-          "score": 0.9670000076293945
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C85124164",
-          "wikidata": "https://www.wikidata.org/wiki/Q2065586",
-          "display_name": "Red beds",
-          "level": 3,
-          "score": 0.9771566390991211
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8710939288139343
-        },
-        {
-          "id": "https://openalex.org/C2779899878",
-          "wikidata": "https://www.wikidata.org/wiki/Q223197",
-          "display_name": "Kaolinite",
-          "level": 2,
-          "score": 0.7225615978240967
-        },
-        {
-          "id": "https://openalex.org/C2779131772",
-          "wikidata": "https://www.wikidata.org/wiki/Q103223",
-          "display_name": "Hematite",
-          "level": 2,
-          "score": 0.6949354410171509
-        },
-        {
-          "id": "https://openalex.org/C2779429093",
-          "wikidata": "https://www.wikidata.org/wiki/Q1145804",
-          "display_name": "Illite",
-          "level": 3,
-          "score": 0.6500766277313232
-        },
-        {
-          "id": "https://openalex.org/C2779514672",
-          "wikidata": "https://www.wikidata.org/wiki/Q21813710",
-          "display_name": "Orthoclase",
-          "level": 4,
-          "score": 0.5966631174087524
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.5599993467330933
-        },
-        {
-          "id": "https://openalex.org/C199289684",
-          "wikidata": "https://www.wikidata.org/wiki/Q83353",
-          "display_name": "Mineralogy",
-          "level": 1,
-          "score": 0.557469367980957
-        },
-        {
-          "id": "https://openalex.org/C10912530",
-          "wikidata": "https://www.wikidata.org/wiki/Q1456639",
-          "display_name": "Pseudomorph",
-          "level": 3,
-          "score": 0.4607253074645996
-        },
-        {
-          "id": "https://openalex.org/C2778520076",
-          "wikidata": "https://www.wikidata.org/wiki/Q170258",
-          "display_name": "Feldspar",
-          "level": 3,
-          "score": 0.4429951012134552
-        },
-        {
-          "id": "https://openalex.org/C2777787761",
-          "wikidata": "https://www.wikidata.org/wiki/Q189703",
-          "display_name": "Goethite",
-          "level": 3,
-          "score": 0.4267590045928955
-        },
-        {
-          "id": "https://openalex.org/C2779870107",
-          "wikidata": "https://www.wikidata.org/wiki/Q43010",
-          "display_name": "Quartz",
-          "level": 2,
-          "score": 0.21150732040405273
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.15850797295570374
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.15386688709259033
-        },
-        {
-          "id": "https://openalex.org/C185592680",
-          "wikidata": "https://www.wikidata.org/wiki/Q2329",
-          "display_name": "Chemistry",
-          "level": 0,
-          "score": 0.1536380648612976
-        },
-        {
-          "id": "https://openalex.org/C40212044",
-          "wikidata": "https://www.wikidata.org/wiki/Q1799034",
-          "display_name": "Clay minerals",
-          "level": 2,
-          "score": 0.1491362750530243
-        },
-        {
-          "id": "https://openalex.org/C150394285",
-          "wikidata": "https://www.wikidata.org/wiki/Q180254",
-          "display_name": "Adsorption",
-          "level": 2,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C178790620",
-          "wikidata": "https://www.wikidata.org/wiki/Q11351",
-          "display_name": "Organic chemistry",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1016/0037-0738(79)90034-4",
-          "doi": "https://doi.org/10.1016/0037-0738(79)90034-4",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1016/0037-0738(79)90034-4",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S85417211",
-            "display_name": "Sedimentary Geology",
-            "issn_l": "0037-0738",
-            "issn": [
-              "0037-0738",
-              "1879-0968"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": true,
-            "is_suspected_hijacked": false,
-            "listed_in": [
-              "cwts-core",
-              "dongbi-c",
-              "jufo-1",
-              "norway-1",
-              "poland-100",
-              "russia-white-list-1",
-              "vabb-shw"
-            ],
-            "host_organization": "https://openalex.org/P4310320990",
-            "host_organization_name": "Elsevier BV",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310320990"
-            ],
-            "host_organization_lineage_names": [
-              "Elsevier BV"
-            ],
-            "type": "journal"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Sedimentary Geology",
-          "raw_type": "journal-article"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 13,
-      "referenced_works": [
-        "https://openalex.org/W108888110",
-        "https://openalex.org/W195523536",
-        "https://openalex.org/W599354073",
-        "https://openalex.org/W600476369",
-        "https://openalex.org/W1513793753",
-        "https://openalex.org/W1972296357",
-        "https://openalex.org/W2025572982",
-        "https://openalex.org/W2116969619",
-        "https://openalex.org/W2137363705",
-        "https://openalex.org/W2154745632",
-        "https://openalex.org/W2807910795",
-        "https://openalex.org/W4233296383",
-        "https://openalex.org/W7065756975"
-      ],
-      "related_works": [
-        "https://openalex.org/W2290026186",
-        "https://openalex.org/W3122970365",
-        "https://openalex.org/W7134573577",
-        "https://openalex.org/W4415197096",
-        "https://openalex.org/W2367499315",
-        "https://openalex.org/W3185605516",
-        "https://openalex.org/W2999320838",
-        "https://openalex.org/W2035824826",
-        "https://openalex.org/W2018585988",
-        "https://openalex.org/W4408921038"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2056900959",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2021,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2019,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2018,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2017,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2014,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2013,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-12-10T08:27:13.731797",
-      "created_date": "2016-06-24T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W2040046731",
       "doi": "https://doi.org/10.1016/s1251-8050(00)00111-7",
       "title": "Un paléolac du dernier interglaciaire pléistocène dans l'Extrême-Sud hyperaride de la Jordanie",
@@ -30424,13 +29882,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.5728,
+      "fwci": 0.5665,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 23,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59463987,
+        "value": 0.59053454,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30803,6 +30261,547 @@
       "created_date": "2016-06-24T00:00:00"
     },
     {
+      "id": "https://openalex.org/W2056900959",
+      "doi": "https://doi.org/10.1016/0037-0738(79)90034-4",
+      "title": "Lower Jurassic lateritic redbeds from central Arabia",
+      "display_name": "Lower Jurassic lateritic redbeds from central Arabia",
+      "alternate_titles": [],
+      "publication_year": 1979,
+      "publication_date": "1979-09-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W2056900959",
+        "doi": "https://doi.org/10.1016/0037-0738(79)90034-4",
+        "mag": "2056900959"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/0037-0738(79)90034-4",
+        "doi": "https://doi.org/10.1016/0037-0738(79)90034-4",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/0037-0738(79)90034-4",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S85417211",
+          "display_name": "Sedimentary Geology",
+          "issn_l": "0037-0738",
+          "issn": [
+            "0037-0738",
+            "1879-0968"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Sedimentary Geology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2056900959"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5102809672",
+            "display_name": "Abdulkader M. Abed",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7843-4218",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7843-4218"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I114972647",
+              "display_name": "University of Jordan",
+              "ror": "https://ror.org/05k89ew48",
+              "country_code": "JO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I114972647"
+              ]
+            }
+          ],
+          "countries": [
+            "JO"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Abdulkader M. Abed",
+          "raw_affiliation_strings": [
+            "Department of Geology and Mineralogy, University of Jordan, Amman Jordan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geology and Mineralogy, University of Jordan, Amman Jordan",
+              "institution_ids": [
+                "https://openalex.org/I114972647"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5102809672"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I114972647"
+      ],
+      "apc_list": {
+        "value": 3160,
+        "currency": "USD",
+        "value_usd": 3160
+      },
+      "apc_paid": null,
+      "fwci": 0,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 16,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 84,
+        "max": 85
+      },
+      "biblio": {
+        "volume": "24",
+        "issue": "1-2",
+        "first_page": "149",
+        "last_page": "156"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T11740",
+        "display_name": "Geochemistry and Elemental Analysis",
+        "score": 0.8202999830245972,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1906",
+          "display_name": "Geochemistry and Petrology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T11740",
+          "display_name": "Geochemistry and Elemental Analysis",
+          "score": 0.8202999830245972,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13102",
+          "display_name": "Soil and Environmental Studies",
+          "score": 0.14100000262260437,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1111",
+            "display_name": "Soil Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/11",
+            "display_name": "Agricultural and Biological Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/1",
+            "display_name": "Life Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10109",
+          "display_name": "Paleontology and Stratigraphy of Fossils",
+          "score": 0.01510000042617321,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1911",
+            "display_name": "Paleontology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/toarcian",
+          "display_name": "Toarcian",
+          "score": 0.9929999709129333
+        },
+        {
+          "id": "https://openalex.org/keywords/early-jurassic",
+          "display_name": "Lower Jurassic",
+          "score": 0.9350000023841858
+        },
+        {
+          "id": "https://openalex.org/keywords/kaolinite",
+          "display_name": "kaolinite",
+          "score": 0.9679999947547913
+        },
+        {
+          "id": "https://openalex.org/keywords/illite",
+          "display_name": "illite",
+          "score": 0.9020000100135803
+        },
+        {
+          "id": "https://openalex.org/keywords/hematite",
+          "display_name": "hematite",
+          "score": 0.9710000157356262
+        },
+        {
+          "id": "https://openalex.org/keywords/goethite",
+          "display_name": "goethite",
+          "score": 0.996999979019165
+        },
+        {
+          "id": "https://openalex.org/keywords/trace-elements",
+          "display_name": "trace elements",
+          "score": 0.6650000214576721
+        },
+        {
+          "id": "https://openalex.org/keywords/lateritic-soil",
+          "display_name": "lateritic soil",
+          "score": 0.6710000038146973
+        },
+        {
+          "id": "https://openalex.org/keywords/arabian-shield",
+          "display_name": "Arabian Shield",
+          "score": 0.9700000286102295
+        },
+        {
+          "id": "https://openalex.org/keywords/mineralogy",
+          "display_name": "mineralogy",
+          "score": 0.7139999866485596
+        },
+        {
+          "id": "https://openalex.org/keywords/geochemistry",
+          "display_name": "geochemistry",
+          "score": 0.9670000076293945
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C85124164",
+          "wikidata": "https://www.wikidata.org/wiki/Q2065586",
+          "display_name": "Red beds",
+          "level": 3,
+          "score": 0.9771566390991211
+        },
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8710939288139343
+        },
+        {
+          "id": "https://openalex.org/C2779899878",
+          "wikidata": "https://www.wikidata.org/wiki/Q223197",
+          "display_name": "Kaolinite",
+          "level": 2,
+          "score": 0.7225615978240967
+        },
+        {
+          "id": "https://openalex.org/C2779131772",
+          "wikidata": "https://www.wikidata.org/wiki/Q103223",
+          "display_name": "Hematite",
+          "level": 2,
+          "score": 0.6949354410171509
+        },
+        {
+          "id": "https://openalex.org/C2779429093",
+          "wikidata": "https://www.wikidata.org/wiki/Q1145804",
+          "display_name": "Illite",
+          "level": 3,
+          "score": 0.6500766277313232
+        },
+        {
+          "id": "https://openalex.org/C2779514672",
+          "wikidata": "https://www.wikidata.org/wiki/Q21813710",
+          "display_name": "Orthoclase",
+          "level": 4,
+          "score": 0.5966631174087524
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.5599993467330933
+        },
+        {
+          "id": "https://openalex.org/C199289684",
+          "wikidata": "https://www.wikidata.org/wiki/Q83353",
+          "display_name": "Mineralogy",
+          "level": 1,
+          "score": 0.557469367980957
+        },
+        {
+          "id": "https://openalex.org/C10912530",
+          "wikidata": "https://www.wikidata.org/wiki/Q1456639",
+          "display_name": "Pseudomorph",
+          "level": 3,
+          "score": 0.4607253074645996
+        },
+        {
+          "id": "https://openalex.org/C2778520076",
+          "wikidata": "https://www.wikidata.org/wiki/Q170258",
+          "display_name": "Feldspar",
+          "level": 3,
+          "score": 0.4429951012134552
+        },
+        {
+          "id": "https://openalex.org/C2777787761",
+          "wikidata": "https://www.wikidata.org/wiki/Q189703",
+          "display_name": "Goethite",
+          "level": 3,
+          "score": 0.4267590045928955
+        },
+        {
+          "id": "https://openalex.org/C2779870107",
+          "wikidata": "https://www.wikidata.org/wiki/Q43010",
+          "display_name": "Quartz",
+          "level": 2,
+          "score": 0.21150732040405273
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.15850797295570374
+        },
+        {
+          "id": "https://openalex.org/C6494504",
+          "wikidata": "https://www.wikidata.org/wiki/Q82480",
+          "display_name": "Sedimentary rock",
+          "level": 2,
+          "score": 0.15386688709259033
+        },
+        {
+          "id": "https://openalex.org/C185592680",
+          "wikidata": "https://www.wikidata.org/wiki/Q2329",
+          "display_name": "Chemistry",
+          "level": 0,
+          "score": 0.1536380648612976
+        },
+        {
+          "id": "https://openalex.org/C40212044",
+          "wikidata": "https://www.wikidata.org/wiki/Q1799034",
+          "display_name": "Clay minerals",
+          "level": 2,
+          "score": 0.1491362750530243
+        },
+        {
+          "id": "https://openalex.org/C150394285",
+          "wikidata": "https://www.wikidata.org/wiki/Q180254",
+          "display_name": "Adsorption",
+          "level": 2,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C178790620",
+          "wikidata": "https://www.wikidata.org/wiki/Q11351",
+          "display_name": "Organic chemistry",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/0037-0738(79)90034-4",
+          "doi": "https://doi.org/10.1016/0037-0738(79)90034-4",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/0037-0738(79)90034-4",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S85417211",
+            "display_name": "Sedimentary Geology",
+            "issn_l": "0037-0738",
+            "issn": [
+              "0037-0738",
+              "1879-0968"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-c",
+              "jufo-1",
+              "norway-1",
+              "poland-100",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Sedimentary Geology",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 13,
+      "referenced_works": [
+        "https://openalex.org/W108888110",
+        "https://openalex.org/W195523536",
+        "https://openalex.org/W599354073",
+        "https://openalex.org/W600476369",
+        "https://openalex.org/W1513793753",
+        "https://openalex.org/W1972296357",
+        "https://openalex.org/W2025572982",
+        "https://openalex.org/W2116969619",
+        "https://openalex.org/W2137363705",
+        "https://openalex.org/W2154745632",
+        "https://openalex.org/W2807910795",
+        "https://openalex.org/W4233296383",
+        "https://openalex.org/W7065756975"
+      ],
+      "related_works": [
+        "https://openalex.org/W2290026186",
+        "https://openalex.org/W3122970365",
+        "https://openalex.org/W4415197096",
+        "https://openalex.org/W2367499315",
+        "https://openalex.org/W3185605516",
+        "https://openalex.org/W2999320838",
+        "https://openalex.org/W2035824826",
+        "https://openalex.org/W2018585988",
+        "https://openalex.org/W4408921038"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2056900959",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-11T08:11:17.765722",
+      "created_date": "2016-06-24T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W2894577791",
       "doi": "https://doi.org/10.1016/j.jafrearsci.2018.09.023",
       "title": "Petrogenesis, provenance, and rare earth element geochemistry, southeast desert phosphorite, Jordan",
@@ -31066,13 +31065,13 @@
         "value_usd": 3370
       },
       "apc_paid": null,
-      "fwci": 0.2721,
+      "fwci": 0.269,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.4261282,
+        "value": 0.41820965,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31631,13 +31630,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7707,
+      "fwci": 0.763,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 18,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62450495,
+        "value": 0.6209898,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32942,13 +32941,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.3525,
+      "fwci": 4.2933,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91841997,
+        "value": 0.91755555,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -33223,8 +33222,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.6618000268936157,
+          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation"
         }
       ],
@@ -33482,9 +33481,9 @@
         "https://openalex.org/I114972647"
       ],
       "apc_list": {
-        "value": 2490,
-        "currency": "USD",
-        "value_usd": 2490
+        "value": 2890,
+        "currency": "EUR",
+        "value_usd": 3790
       },
       "apc_paid": null,
       "fwci": 0,
@@ -33808,7 +33807,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -34652,13 +34651,13 @@
         "value_usd": 3330
       },
       "apc_paid": null,
-      "fwci": 0.3976,
+      "fwci": 0.3916,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.50597072,
+        "value": 0.49764521,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -35283,13 +35282,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.4383,
+      "fwci": 1.4187,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74668312,
+        "value": 0.74433757,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -35998,13 +35997,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0899,
+      "fwci": 1.0774,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 12,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.77167727,
+        "value": 0.77005707,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -36777,13 +36776,13 @@
         "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.6573,
+      "fwci": 0.6503,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.58030778,
+        "value": 0.57435897,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -37265,13 +37264,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.485,
+      "fwci": 0.4775,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62432665,
+        "value": 0.61916423,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -42700,18 +42699,18 @@
         "https://openalex.org/I114972647"
       ],
       "apc_list": {
-        "value": 2490,
-        "currency": "USD",
-        "value_usd": 2490
+        "value": 2890,
+        "currency": "EUR",
+        "value_usd": 3790
       },
       "apc_paid": null,
-      "fwci": 0.729,
+      "fwci": 0.7193,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70694616,
+        "value": 0.7023988,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -43076,7 +43075,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -43194,13 +43193,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.353,
+      "fwci": 0.3484,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.59363619,
+        "value": 0.59013062,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -46488,8 +46487,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 1,
+          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation"
         }
       ],
@@ -49163,7 +49162,7 @@
         "https://openalex.org/W3142323528",
         "https://openalex.org/W4223970692",
         "https://openalex.org/W2381727792",
-        "https://openalex.org/W7005968795",
+        "https://openalex.org/W561277912",
         "https://openalex.org/W1135200388",
         "https://openalex.org/W1031028048",
         "https://openalex.org/W1976351067",
@@ -49770,7 +49769,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {

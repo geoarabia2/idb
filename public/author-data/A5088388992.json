@@ -6323,14 +6323,14 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 1,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 1
         },
         {
-          "score": 0.5690000057220459,
+          "id": "https://metadata.un.org/sdg/7",
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -7440,19 +7440,19 @@
         "value_usd": 3300
       },
       "apc_paid": null,
-      "fwci": 1.8675,
+      "fwci": 1.8465,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 38,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81900158,
+        "value": 0.81688578,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 92,
-        "max": 93
+        "min": 93,
+        "max": 94
       },
       "biblio": {
         "volume": "189",
@@ -8341,13 +8341,13 @@
         "value_usd": 3590
       },
       "apc_paid": null,
-      "fwci": 1.7995,
+      "fwci": 1.7808,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82727747,
+        "value": 0.82523676,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12252,9 +12252,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.9786999821662903,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -16656,13 +16656,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5131,
+      "fwci": 1.4952,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70820669,
+        "value": 0.70523241,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16973,14 +16973,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 1
         },
         {
-          "score": 0.5690000057220459,
+          "id": "https://metadata.un.org/sdg/7",
           "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
+          "score": 0.5690000057220459
         }
       ],
       "study_designs": [],
@@ -17955,19 +17955,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2249,
+      "fwci": 1.2044,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70866142,
+        "value": 0.70409792,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 65,
-        "max": 69
+        "min": 64,
+        "max": 68
       },
       "biblio": {
         "volume": null,
@@ -20297,9 +20297,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.9786999821662903,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.9786999821662903
         }
       ],
       "study_designs": [],
@@ -21497,14 +21497,14 @@
         "https://openalex.org/I134085113"
       ],
       "apc_list": {
-        "value": 2290,
-        "currency": "USD",
-        "value_usd": 2290
+        "value": 2590,
+        "currency": "EUR",
+        "value_usd": 3190
       },
       "apc_paid": {
-        "value": 2290,
-        "currency": "USD",
-        "value_usd": 2290
+        "value": 2590,
+        "currency": "EUR",
+        "value_usd": 3190
       },
       "fwci": 0,
       "is_authors_truncated": false,
@@ -22652,7 +22652,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7171831159",
       "counts_by_year": [],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2026-07-31T00:00:00"
     }
   ]

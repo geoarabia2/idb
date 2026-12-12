@@ -54,7 +54,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 194,
-    "totalCitations": 3497,
+    "totalCitations": 3502,
     "hIndex": 29
   },
   {
@@ -71,8 +71,8 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 453,
-    "totalCitations": 21907,
+    "totalPublications": 450,
+    "totalCitations": 21917,
     "hIndex": 74
   },
   {
@@ -89,8 +89,8 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 78,
-    "totalCitations": 3193,
+    "totalPublications": 77,
+    "totalCitations": 3189,
     "hIndex": 28
   },
   {
@@ -107,8 +107,8 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 142,
-    "totalCitations": 3538,
+    "totalPublications": 141,
+    "totalCitations": 3552,
     "hIndex": 36
   },
   {
@@ -125,8 +125,8 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 96,
-    "totalCitations": 1639,
+    "totalPublications": 95,
+    "totalCitations": 1635,
     "hIndex": 23
   },
   {
@@ -144,7 +144,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 75,
-    "totalCitations": 715,
+    "totalCitations": 713,
     "hIndex": 16
   },
   {
@@ -162,7 +162,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 54,
-    "totalCitations": 1211,
+    "totalCitations": 1208,
     "hIndex": 19
   },
   {
@@ -180,7 +180,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 150,
-    "totalCitations": 1202,
+    "totalCitations": 1200,
     "hIndex": 20
   },
   {
@@ -197,8 +197,8 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 60,
-    "totalCitations": 94,
+    "totalPublications": 59,
+    "totalCitations": 93,
     "hIndex": 5
   },
   {
@@ -216,7 +216,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 67,
-    "totalCitations": 925,
+    "totalCitations": 927,
     "hIndex": 18
   },
   {
@@ -234,7 +234,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 32,
-    "totalCitations": 294,
+    "totalCitations": 296,
     "hIndex": 12
   },
   {
@@ -270,7 +270,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 7,
-    "totalCitations": 184,
+    "totalCitations": 182,
     "hIndex": 5
   },
   {
@@ -288,7 +288,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 85,
-    "totalCitations": 2414,
+    "totalCitations": 2416,
     "hIndex": 20
   },
   {
@@ -306,7 +306,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 25,
-    "totalCitations": 270,
+    "totalCitations": 269,
     "hIndex": 7
   },
   {
@@ -323,8 +323,8 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 151,
-    "totalCitations": 3310,
+    "totalPublications": 150,
+    "totalCitations": 3306,
     "hIndex": 33
   },
   {
@@ -342,7 +342,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 93,
-    "totalCitations": 1368,
+    "totalCitations": 1371,
     "hIndex": 22
   },
   {
@@ -360,7 +360,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 65,
-    "totalCitations": 1148,
+    "totalCitations": 1146,
     "hIndex": 18
   },
   {
@@ -378,7 +378,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 239,
-    "totalCitations": 5401,
+    "totalCitations": 5404,
     "hIndex": 44
   },
   {
@@ -396,7 +396,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 14,
-    "totalCitations": 353,
+    "totalCitations": 348,
     "hIndex": 9
   },
   {
@@ -414,7 +414,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 163,
-    "totalCitations": 1925,
+    "totalCitations": 1929,
     "hIndex": 25
   },
   {
@@ -431,9 +431,9 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 174,
-    "totalCitations": 1693,
-    "hIndex": 23
+    "totalPublications": 173,
+    "totalCitations": 1662,
+    "hIndex": 22
   },
   {
     "authorId": "idb0023-al-lehyani-ayman",
@@ -450,7 +450,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 9,
-    "totalCitations": 98,
+    "totalCitations": 97,
     "hIndex": 4
   },
   {
@@ -485,8 +485,8 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 35,
-    "totalCitations": 180,
+    "totalPublications": 34,
+    "totalCitations": 179,
     "hIndex": 8
   },
   {
@@ -504,7 +504,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 30,
-    "totalCitations": 269,
+    "totalCitations": 268,
     "hIndex": 10
   },
   {
@@ -521,8 +521,8 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 93,
-    "totalCitations": 961,
+    "totalPublications": 92,
+    "totalCitations": 959,
     "hIndex": 17
   },
   {
@@ -540,7 +540,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 26,
-    "totalCitations": 162,
+    "totalCitations": 161,
     "hIndex": 7
   },
   {
@@ -575,9 +575,9 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 502,
-    "totalCitations": 7422,
-    "hIndex": 41
+    "totalPublications": 495,
+    "totalCitations": 7423,
+    "hIndex": 42
   },
   {
     "authorId": "idb0031-whattam-scott",
@@ -593,8 +593,8 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 197,
-    "totalCitations": 3929,
+    "totalPublications": 196,
+    "totalCitations": 3922,
     "hIndex": 28
   },
   {
@@ -612,7 +612,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 14,
-    "totalCitations": 171,
+    "totalCitations": 169,
     "hIndex": 7
   },
   {
@@ -629,8 +629,8 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 54,
-    "totalCitations": 1164,
+    "totalPublications": 53,
+    "totalCitations": 1161,
     "hIndex": 17
   },
   {
@@ -648,7 +648,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 42,
-    "totalCitations": 1385,
+    "totalCitations": 1386,
     "hIndex": 19
   },
   {
@@ -702,7 +702,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 9,
-    "totalCitations": 88,
+    "totalCitations": 87,
     "hIndex": 3
   },
   {
@@ -720,7 +720,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 30,
-    "totalCitations": 371,
+    "totalCitations": 372,
     "hIndex": 10
   },
   {
@@ -738,7 +738,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 127,
-    "totalCitations": 2091,
+    "totalCitations": 2088,
     "hIndex": 24
   },
   {
@@ -756,7 +756,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 54,
-    "totalCitations": 786,
+    "totalCitations": 784,
     "hIndex": 14
   },
   {
@@ -810,7 +810,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 40,
-    "totalCitations": 1574,
+    "totalCitations": 1567,
     "hIndex": 21
   },
   {
@@ -828,7 +828,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 173,
-    "totalCitations": 4568,
+    "totalCitations": 4587,
     "hIndex": 37
   },
   {
@@ -846,7 +846,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 66,
-    "totalCitations": 1893,
+    "totalCitations": 1892,
     "hIndex": 26
   },
   {
@@ -864,7 +864,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 36,
-    "totalCitations": 856,
+    "totalCitations": 854,
     "hIndex": 15
   },
   {
@@ -900,7 +900,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 15,
-    "totalCitations": 158,
+    "totalCitations": 157,
     "hIndex": 8
   },
   {
@@ -917,8 +917,8 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 166,
-    "totalCitations": 1828,
+    "totalPublications": 165,
+    "totalCitations": 1831,
     "hIndex": 26
   },
   {
@@ -936,8 +936,8 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 36,
-    "totalCitations": 112,
-    "hIndex": 6
+    "totalCitations": 114,
+    "hIndex": 7
   },
   {
     "authorId": "idb0051-vaslet-denis",
@@ -953,8 +953,8 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 42,
-    "totalCitations": 1850,
+    "totalPublications": 41,
+    "totalCitations": 1847,
     "hIndex": 22
   },
   {
@@ -971,8 +971,8 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 118,
-    "totalCitations": 1961,
+    "totalPublications": 115,
+    "totalCitations": 1962,
     "hIndex": 25
   },
   {
@@ -990,7 +990,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 8,
-    "totalCitations": 376,
+    "totalCitations": 375,
     "hIndex": 6
   },
   {
@@ -1007,8 +1007,8 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 64,
-    "totalCitations": 6193,
+    "totalPublications": 63,
+    "totalCitations": 6191,
     "hIndex": 31
   },
   {
@@ -1026,7 +1026,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 33,
-    "totalCitations": 1380,
+    "totalCitations": 1377,
     "hIndex": 16
   },
   {
@@ -1044,7 +1044,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 50,
-    "totalCitations": 2809,
+    "totalCitations": 2805,
     "hIndex": 22
   },
   {
@@ -1061,9 +1061,9 @@ export const authors: AuthorRecord[] = [
     "affiliate3": "",
     "email": "",
     "orcid": "",
-    "totalPublications": 114,
-    "totalCitations": 3442,
-    "hIndex": 33
+    "totalPublications": 113,
+    "totalCitations": 3477,
+    "hIndex": 32
   },
   {
     "authorId": "idb0058-al-masrahy-mohammed",
@@ -1080,7 +1080,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 18,
-    "totalCitations": 309,
+    "totalCitations": 310,
     "hIndex": 6
   },
   {
@@ -1098,7 +1098,7 @@ export const authors: AuthorRecord[] = [
     "email": "heltom@ku.edu",
     "orcid": "",
     "totalPublications": 86,
-    "totalCitations": 852,
+    "totalCitations": 854,
     "hIndex": 18
   },
   {
@@ -1116,7 +1116,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 63,
-    "totalCitations": 2279,
+    "totalCitations": 2282,
     "hIndex": 24
   },
   {
@@ -1134,7 +1134,7 @@ export const authors: AuthorRecord[] = [
     "email": "",
     "orcid": "",
     "totalPublications": 26,
-    "totalCitations": 689,
+    "totalCitations": 690,
     "hIndex": 13
   }
 ];

@@ -27,7 +27,7 @@
     ],
     "full_name": "Abdulkader M. Alafifi",
     "works_count": 85,
-    "cited_by_count": 2414,
+    "cited_by_count": 2416,
     "summary_stats": {
       "2yr_mean_citedness": 9.476190476190476,
       "h_index": 20,
@@ -246,7 +246,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0002431,
+        "value": 0.0002449,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -263,7 +263,7 @@
       {
         "id": "https://openalex.org/T10967",
         "display_name": "Carbon Dioxide Capture Technologies",
-        "value": 0.000113,
+        "value": 0.0001137,
         "subfield": {
           "id": "https://openalex.org/subfields/1506",
           "display_name": "Filtration and Separation"
@@ -280,7 +280,7 @@
       {
         "id": "https://openalex.org/T13205",
         "display_name": "Geological and Geophysical Studies Worldwide",
-        "value": 0.0000887,
+        "value": 0.0000894,
         "subfield": {
           "id": "https://openalex.org/subfields/1908",
           "display_name": "Geophysics"
@@ -297,7 +297,7 @@
       {
         "id": "https://openalex.org/T13177",
         "display_name": "Geological and Geophysical Studies",
-        "value": 0.0000506,
+        "value": 0.0000509,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -314,7 +314,7 @@
       {
         "id": "https://openalex.org/T13067",
         "display_name": "Geological Modeling and Analysis",
-        "value": 0.0000501,
+        "value": 0.0000503,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -467,7 +467,7 @@
         "year": 2017,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 53
+        "cited_by_count": 55
       },
       {
         "year": 2018,
@@ -503,13 +503,13 @@
         "year": 2023,
         "works_count": 10,
         "oa_works_count": 9,
-        "cited_by_count": 188
+        "cited_by_count": 190
       },
       {
         "year": 2024,
         "works_count": 11,
         "oa_works_count": 7,
-        "cited_by_count": 315
+        "cited_by_count": 316
       },
       {
         "year": 2025,
@@ -521,7 +521,7 @@
         "year": 2026,
         "works_count": 9,
         "oa_works_count": 9,
-        "cited_by_count": 472
+        "cited_by_count": 469
       }
     ],
     "display_name_alternatives": [
@@ -545,7 +545,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5074794653",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5074794653",
-    "updated_date": "2026-12-10T09:15:10",
+    "updated_date": "2026-12-12T08:26:13",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -8796,13 +8796,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.2791,
+      "fwci": 2.2736,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 254,
+      "cited_by_count": 255,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85797047,
+        "value": 0.85751634,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9586,7 +9586,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-11T08:11:17.765722",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -9753,13 +9753,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5905,
+      "fwci": 2.564,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 172,
+      "cited_by_count": 173,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87945765,
+        "value": 0.87796674,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10635,7 +10635,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2016,
@@ -10658,7 +10658,7 @@
           "cited_by_count": 6
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11103,13 +11103,13 @@
         "currency": "USD",
         "value_usd": 1800
       },
-      "fwci": 5.5831,
+      "fwci": 5.639,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 128,
+      "cited_by_count": 129,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98538987,
+        "value": 0.98602065,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -12327,14 +12327,14 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 26
+          "cited_by_count": 27
         },
         {
           "year": 2022,
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-11T08:11:17.765722",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2022-09-15T00:00:00"
     },
     {
@@ -12816,13 +12816,13 @@
         "currency": "USD",
         "value_usd": 3260
       },
-      "fwci": 8.6102,
+      "fwci": 8.5194,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 63,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98963398,
+        "value": 0.98914144,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -15909,13 +15909,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 7.9368,
+      "fwci": 7.8167,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 156,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96692702,
+        "value": 0.96626862,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -23012,13 +23012,13 @@
         "currency": "USD",
         "value_usd": 4100
       },
-      "fwci": 3.2598,
+      "fwci": 3.2275,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 17,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92603194,
+        "value": 0.92478709,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -31130,13 +31130,13 @@
         "currency": "USD",
         "value_usd": 4210
       },
-      "fwci": 2.4199,
+      "fwci": 2.3944,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84063446,
+        "value": 0.83902353,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32596,13 +32596,13 @@
         "currency": "USD",
         "value_usd": 4940
       },
-      "fwci": 5.1986,
+      "fwci": 5.1446,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96366481,
+        "value": 0.96334619,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -33903,13 +33903,13 @@
         "currency": "USD",
         "value_usd": 4940
       },
-      "fwci": 5.1986,
+      "fwci": 5.1446,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96366481,
+        "value": 0.96334619,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -36803,13 +36803,13 @@
         "currency": "USD",
         "value_usd": 2000
       },
-      "fwci": 1.2099,
+      "fwci": 1.1972,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70291745,
+        "value": 0.70198715,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -47792,13 +47792,13 @@
         "currency": "USD",
         "value_usd": 1870
       },
-      "fwci": 1.0826,
+      "fwci": 1.0893,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68700588,
+        "value": 0.68844272,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -48182,9 +48182,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Scientific Reports, Vol 10, Iss 1, Pp 1-17 (2020)",
           "raw_type": "article"
         },
@@ -48304,7 +48304,7 @@
         "pdf": "https://content.openalex.org/works/W3003690900.pdf",
         "grobid_xml": "https://content.openalex.org/works/W3003690900.grobid-xml"
       },
-      "referenced_works_count": 85,
+      "referenced_works_count": 84,
       "referenced_works": [
         "https://openalex.org/W263901215",
         "https://openalex.org/W352350815",
@@ -48389,8 +48389,7 @@
         "https://openalex.org/W2904543717",
         "https://openalex.org/W2932696668",
         "https://openalex.org/W3047358232",
-        "https://openalex.org/W3174993126",
-        "https://openalex.org/W6977637609"
+        "https://openalex.org/W3174993126"
       ],
       "related_works": [
         "https://openalex.org/W6889650976",
@@ -48877,7 +48876,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-06T13:09:03.798945",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2020-02-07T00:00:00"
     },
     {
@@ -53780,18 +53779,18 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 12.3529,
+      "fwci": 12.1765,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98399085,
+        "value": 0.9837587,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 84,
+        "min": 83,
         "max": 87
       },
       "biblio": {
@@ -56824,19 +56823,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.0263,
+      "fwci": 2.9903,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86537487,
+        "value": 0.86410973,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 78,
-        "max": 84
+        "max": 83
       },
       "biblio": {
         "volume": null,
@@ -57430,13 +57429,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.155,
+      "fwci": 1.1293,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75380711,
+        "value": 0.74489796,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -60044,13 +60043,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.6239,
+      "fwci": 2.5979,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88093184,
+        "value": 0.87850065,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -63251,7 +63250,7 @@
           "countries": [
             "SA"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Eric Oelkers",
           "raw_affiliation_strings": [
@@ -63853,17 +63852,21 @@
       "institutions": [],
       "countries_distinct_count": 2,
       "institutions_distinct_count": 3,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
+      "corresponding_author_ids": [
+        "https://openalex.org/A5026636409"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I71920554"
+      ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.4661,
+      "fwci": 2.4611,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86278247,
+        "value": 0.86193427,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -64183,7 +64186,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2025-03-18T00:00:00"
     },
     {
@@ -76506,18 +76509,18 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9046,
+      "fwci": 0.8937,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65259537,
+        "value": 0.64944244,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 63,
+        "min": 62,
         "max": 68
       },
       "biblio": {
@@ -79880,1516 +79883,6 @@
       ],
       "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2020-06-05T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W4399187534",
-      "doi": "https://doi.org/10.3997/2214-4609.2024101507",
-      "title": "Seaward Dipping Reflectors (SDRs): a Promising Play for Carbon Sequestration",
-      "display_name": "Seaward Dipping Reflectors (SDRs): a Promising Play for Carbon Sequestration",
-      "alternate_titles": [],
-      "publication_year": 2024,
-      "publication_date": "2024-01-01",
-      "publication_date_precision": "year",
-      "ids": {
-        "openalex": "https://openalex.org/W4399187534",
-        "doi": "https://doi.org/10.3997/2214-4609.2024101507"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.3997/2214-4609.2024101507",
-        "doi": "https://doi.org/10.3997/2214-4609.2024101507",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.3997/2214-4609.2024101507",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4363607722",
-          "display_name": "EAGE Annual Conference & Exhibition",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": null,
-          "host_organization_name": null,
-          "host_organization_lineage": [],
-          "host_organization_lineage_names": [],
-          "type": "conference"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "85th EAGE Annual Conference &amp; Exhibition",
-        "raw_type": "proceedings-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4399187534"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "conference-paper",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5053826418",
-            "display_name": "Jakub Fedorik",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6345-1552",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6345-1552"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "J. Fedorik",
-          "raw_affiliation_strings": [
-            "Saudi Aramco"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5050985839",
-            "display_name": "Niccolò Menegoni",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-2857-4930",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-2857-4930"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I71920554",
-              "display_name": "King Abdullah University of Science and Technology",
-              "ror": "https://ror.org/01q3tbs38",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "N. Menegoni",
-          "raw_affiliation_strings": [
-            "KAUST"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "KAUST",
-              "institution_ids": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5077246145",
-            "display_name": "Mouadh Addassi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-5768-0981",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-5768-0981"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I71920554",
-              "display_name": "King Abdullah University of Science and Technology",
-              "ror": "https://ror.org/01q3tbs38",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "M. Addassi",
-          "raw_affiliation_strings": [
-            "KAUST"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "KAUST",
-              "institution_ids": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5026190523",
-            "display_name": "Davide Berno",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-1970-5812",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-1970-5812"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I71920554",
-              "display_name": "King Abdullah University of Science and Technology",
-              "ror": "https://ror.org/01q3tbs38",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "D. Berno",
-          "raw_affiliation_strings": [
-            "KAUST"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "KAUST",
-              "institution_ids": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5058263186",
-            "display_name": "Abdirizak Omar",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-1887-4411",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-1887-4411"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I71920554",
-              "display_name": "King Abdullah University of Science and Technology",
-              "ror": "https://ror.org/01q3tbs38",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "A. Omar",
-          "raw_affiliation_strings": [
-            "KAUST"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "KAUST",
-              "institution_ids": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5059462821",
-            "display_name": "Serguey Arkadakskiy",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "S. Arkadakskiy",
-          "raw_affiliation_strings": [
-            "Saudi Aramco"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5074794653",
-            "display_name": "Abdulkader M. Afifi",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-3193-4792",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-3193-4792"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I71920554",
-              "display_name": "King Abdullah University of Science and Technology",
-              "ror": "https://ror.org/01q3tbs38",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "A. Afifi",
-          "raw_affiliation_strings": [
-            "KAUST"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "KAUST",
-              "institution_ids": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5061306034",
-            "display_name": "Thomas Finkbeiner",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-6137-6162",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-6137-6162"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I71920554",
-              "display_name": "King Abdullah University of Science and Technology",
-              "ror": "https://ror.org/01q3tbs38",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "T. Finkbeiner",
-          "raw_affiliation_strings": [
-            "KAUST"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "KAUST",
-              "institution_ids": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5152098347",
-            "display_name": "G. Bjornsson",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "G. Bjornson",
-          "raw_affiliation_strings": [
-            "Warm Arctic ehf"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Warm Arctic ehf",
-              "institution_ids": []
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5026636409",
-            "display_name": "Éric H. Oelkers",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-5759-524X",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-5759-524X"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I71920554",
-              "display_name": "King Abdullah University of Science and Technology",
-              "ror": "https://ror.org/01q3tbs38",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "E. Oelkers",
-          "raw_affiliation_strings": [
-            "GET",
-            "KAUST"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "GET",
-              "institution_ids": []
-            },
-            {
-              "raw_affiliation_string": "KAUST",
-              "institution_ids": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5105778725",
-            "display_name": "Sigurdur Reynir Gislason",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-8136-9157",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-8136-9157"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I165368041",
-              "display_name": "University of Iceland",
-              "ror": "https://ror.org/01db6h964",
-              "country_code": "IS",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I165368041"
-              ]
-            }
-          ],
-          "countries": [
-            "IS"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "S. Gislason",
-          "raw_affiliation_strings": [
-            "University of Iceland"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "University of Iceland",
-              "institution_ids": [
-                "https://openalex.org/I165368041"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5067974945",
-            "display_name": "Hussein Hoteit",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-3900-7272",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-3900-7272"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I71920554",
-              "display_name": "King Abdullah University of Science and Technology",
-              "ror": "https://ror.org/01q3tbs38",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "H. Hoteit",
-          "raw_affiliation_strings": [
-            "KAUST"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "KAUST",
-              "institution_ids": [
-                "https://openalex.org/I71920554"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5024637239",
-            "display_name": "Zeyad Tareq Ahmed",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-9877-4682",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-9877-4682",
-              "https://orcid.org/0009-0006-6966-1247"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Z. Ahmed",
-          "raw_affiliation_strings": [
-            "Saudi Aramco"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5013962194",
-            "display_name": "Noushad Kunnummal",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-5600-3356",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-5600-3356"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I4210143841",
-              "display_name": "Saudi Aramco (Saudi Arabia)",
-              "ror": "https://ror.org/03ypap427",
-              "country_code": "SA",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "N. Kunnummal",
-          "raw_affiliation_strings": [
-            "Saudi Aramco"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Saudi Aramco",
-              "institution_ids": [
-                "https://openalex.org/I4210143841"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 2,
-      "institutions_distinct_count": 3,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 0.6226,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 1,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.54022834,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 54,
-        "max": 65
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": "1",
-        "last_page": "5"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T11302",
-        "display_name": "CO2 Sequestration and Geologic Interactions",
-        "score": 1,
-        "subfield": {
-          "id": "https://openalex.org/subfields/2305",
-          "display_name": "Environmental Engineering"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T11302",
-          "display_name": "CO2 Sequestration and Geologic Interactions",
-          "score": 1,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2305",
-            "display_name": "Environmental Engineering"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13177",
-          "display_name": "Geological and Geophysical Studies",
-          "score": 0,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/seaward-dipping-reflectors",
-          "display_name": "seaward dipping reflectors",
-          "score": 0.9739999771118164
-        },
-        {
-          "id": "https://openalex.org/keywords/carbon-sequestration",
-          "display_name": "carbon sequestration",
-          "score": 0.8519999980926514
-        },
-        {
-          "id": "https://openalex.org/keywords/co2-sequestration",
-          "display_name": "CO2 sequestration",
-          "score": 0.75
-        },
-        {
-          "id": "https://openalex.org/keywords/fault-controlled-permeability",
-          "display_name": "fault-controlled permeability",
-          "score": 0.5239999890327454
-        },
-        {
-          "id": "https://openalex.org/keywords/fracture-permeability",
-          "display_name": "fracture permeability",
-          "score": 0.824999988079071
-        },
-        {
-          "id": "https://openalex.org/keywords/in-situ-mineralization",
-          "display_name": "in situ mineralization",
-          "score": 0.777999997138977
-        },
-        {
-          "id": "https://openalex.org/keywords/magnetic-anomalies",
-          "display_name": "magnetic anomalies",
-          "score": 0.7390000224113464
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.7349890470504761
-        },
-        {
-          "id": "https://openalex.org/C161509811",
-          "wikidata": "https://www.wikidata.org/wiki/Q43338",
-          "display_name": "Basalt",
-          "level": 2,
-          "score": 0.6909615993499756
-        },
-        {
-          "id": "https://openalex.org/C50682988",
-          "wikidata": "https://www.wikidata.org/wiki/Q473935",
-          "display_name": "Rift",
-          "level": 3,
-          "score": 0.620829701423645
-        },
-        {
-          "id": "https://openalex.org/C77928131",
-          "wikidata": "https://www.wikidata.org/wiki/Q193343",
-          "display_name": "Tectonics",
-          "level": 2,
-          "score": 0.5832684636116028
-        },
-        {
-          "id": "https://openalex.org/C113754120",
-          "wikidata": "https://www.wikidata.org/wiki/Q40157",
-          "display_name": "Lava",
-          "level": 3,
-          "score": 0.546345591545105
-        },
-        {
-          "id": "https://openalex.org/C25197100",
-          "wikidata": "https://www.wikidata.org/wiki/Q890886",
-          "display_name": "Drilling",
-          "level": 2,
-          "score": 0.5258116126060486
-        },
-        {
-          "id": "https://openalex.org/C120882062",
-          "wikidata": "https://www.wikidata.org/wiki/Q28352",
-          "display_name": "Permeability (electromagnetism)",
-          "level": 3,
-          "score": 0.4626743197441101
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.4576723575592041
-        },
-        {
-          "id": "https://openalex.org/C6787264",
-          "wikidata": "https://www.wikidata.org/wiki/Q13410264",
-          "display_name": "Flood basalt",
-          "level": 4,
-          "score": 0.44782814383506775
-        },
-        {
-          "id": "https://openalex.org/C165205528",
-          "wikidata": "https://www.wikidata.org/wiki/Q83371",
-          "display_name": "Seismology",
-          "level": 1,
-          "score": 0.35986536741256714
-        },
-        {
-          "id": "https://openalex.org/C5900021",
-          "wikidata": "https://www.wikidata.org/wiki/Q163082",
-          "display_name": "Petrology",
-          "level": 1,
-          "score": 0.35943418741226196
-        },
-        {
-          "id": "https://openalex.org/C6363049",
-          "wikidata": "https://www.wikidata.org/wiki/Q505748",
-          "display_name": "Volcanism",
-          "level": 3,
-          "score": 0.315669447183609
-        },
-        {
-          "id": "https://openalex.org/C120806208",
-          "wikidata": "https://www.wikidata.org/wiki/Q8072",
-          "display_name": "Volcano",
-          "level": 2,
-          "score": 0.15691861510276794
-        },
-        {
-          "id": "https://openalex.org/C185592680",
-          "wikidata": "https://www.wikidata.org/wiki/Q2329",
-          "display_name": "Chemistry",
-          "level": 0,
-          "score": 0.11215013265609741
-        },
-        {
-          "id": "https://openalex.org/C192562407",
-          "wikidata": "https://www.wikidata.org/wiki/Q228736",
-          "display_name": "Materials science",
-          "level": 0,
-          "score": 0.08880138397216797
-        },
-        {
-          "id": "https://openalex.org/C191897082",
-          "wikidata": "https://www.wikidata.org/wiki/Q11467",
-          "display_name": "Metallurgy",
-          "level": 1,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C41625074",
-          "wikidata": "https://www.wikidata.org/wiki/Q176088",
-          "display_name": "Membrane",
-          "level": 2,
-          "score": 0
-        },
-        {
-          "id": "https://openalex.org/C55493867",
-          "wikidata": "https://www.wikidata.org/wiki/Q7094",
-          "display_name": "Biochemistry",
-          "level": 1,
-          "score": 0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 2,
-      "locations": [
-        {
-          "id": "doi:10.3997/2214-4609.2024101507",
-          "doi": "https://doi.org/10.3997/2214-4609.2024101507",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.3997/2214-4609.2024101507",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4363607722",
-            "display_name": "EAGE Annual Conference & Exhibition",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
-            "type": "conference"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "85th EAGE Annual Conference &amp; Exhibition",
-          "raw_type": "proceedings-article"
-        },
-        {
-          "id": "pmh:oai:repository.kaust.edu.sa:10754/699494",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.3997/2214-4609.2024101507",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306401596",
-            "display_name": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I71920554",
-            "host_organization_name": "King Abdullah University of Science and Technology",
-            "host_organization_lineage": [
-              "https://openalex.org/I71920554"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "acceptedVersion",
-          "is_accepted": true,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": "Conference Paper"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "score": 1,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
-        },
-        {
-          "score": 0.4000000059604645,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 5,
-      "referenced_works": [
-        "https://openalex.org/W121832871",
-        "https://openalex.org/W2883154763",
-        "https://openalex.org/W2883323528",
-        "https://openalex.org/W4200630664",
-        "https://openalex.org/W4315472881"
-      ],
-      "related_works": [
-        "https://openalex.org/W4200630664",
-        "https://openalex.org/W1224279863",
-        "https://openalex.org/W7161563540",
-        "https://openalex.org/W2060558086",
-        "https://openalex.org/W4408431237",
-        "https://openalex.org/W4415118495",
-        "https://openalex.org/W2472490488",
-        "https://openalex.org/W4408846760",
-        "https://openalex.org/W2289262477",
-        "https://openalex.org/W2138217710"
-      ],
-      "abstract_inverted_index": {
-        "Summary": [
-          0
-        ],
-        "Carbon": [
-          1
-        ],
-        "storage": [
-          2,
-          26
-        ],
-        "in": [
-          3,
-          8,
-          46,
-          61,
-          115
-        ],
-        "basalts": [
-          4,
-          60,
-          171
-        ],
-        "was": [
-          5
-        ],
-        "successfully": [
-          6
-        ],
-        "demonstrated": [
-          7
-        ],
-        "Iceland": [
-          9
-        ],
-        "where": [
-          10
-        ],
-        "a": [
-          11,
-          21,
-          54,
-          93,
-          166,
-          173
-        ],
-        "combination": [
-          12
-        ],
-        "of": [
-          13,
-          27,
-          43,
-          57,
-          69,
-          79,
-          85,
-          96,
-          101,
-          108,
-          124,
-          169,
-          182
-        ],
-        "abundant": [
-          14
-        ],
-        "reactive": [
-          15,
-          170
-        ],
-        "rocks": [
-          16
-        ],
-        "and": [
-          17,
-          87,
-          103,
-          122,
-          172,
-          192
-        ],
-        "active": [
-          18
-        ],
-        "tectonics": [
-          19
-        ],
-        "creates": [
-          20
-        ],
-        "perfect": [
-          22
-        ],
-        "environment": [
-          23
-        ],
-        "for": [
-          24,
-          41,
-          82,
-          179,
-          197
-        ],
-        "permanent": [
-          25,
-          198
-        ],
-        "CO2.": [
-          28,
-          183
-        ],
-        "There,": [
-          29
-        ],
-        "oblique": [
-          30
-        ],
-        "normal": [
-          31,
-          131
-        ],
-        "faults": [
-          32,
-          102,
-          132
-        ],
-        "are": [
-          33,
-          143,
-          186
-        ],
-        "targeted": [
-          34
-        ],
-        "as": [
-          35,
-          135
-        ],
-        "they": [
-          36,
-          146
-        ],
-        "provide": [
-          37
-        ],
-        "enough": [
-          38
-        ],
-        "secondary": [
-          39,
-          174
-        ],
-        "permeability": [
-          40,
-          121,
-          175
-        ],
-        "injection": [
-          42
-        ],
-        "CO2": [
-          44
-        ],
-        "dissolved": [
-          45
-        ],
-        "water.": [
-          47
-        ],
-        "In": [
-          48
-        ],
-        "this": [
-          49
-        ],
-        "study,": [
-          50
-        ],
-        "we": [
-          51
-        ],
-        "focus": [
-          52
-        ],
-        "on": [
-          53
-        ],
-        "thick": [
-          55,
-          125,
-          167
-        ],
-        "sequence": [
-          56
-        ],
-        "Late": [
-          58
-        ],
-        "Oligocene": [
-          59
-        ],
-        "the": [
-          62,
-          66,
-          88,
-          116,
-          160,
-          190
-        ],
-        "Jizan": [
-          63,
-          117
-        ],
-        "Group": [
-          64,
-          118
-        ],
-        "along": [
-          65
-        ],
-        "coastal": [
-          67
-        ],
-        "region": [
-          68
-        ],
-        "southwest": [
-          70
-        ],
-        "Saudi": [
-          71
-        ],
-        "Arabia.": [
-          72
-        ],
-        "Geophysical": [
-          73
-        ],
-        "data": [
-          74
-        ],
-        "document": [
-          75
-        ],
-        "fault-bounded": [
-          76
-        ],
-        "growth": [
-          77
-        ],
-        "packages": [
-          78
-        ],
-        "lava,": [
-          80
-        ],
-        "typical": [
-          81
-        ],
-        "inner": [
-          83,
-          155
-        ],
-        "type": [
-          84,
-          156
-        ],
-        "SDRs": [
-          86,
-          126,
-          157,
-          185
-        ],
-        "regional": [
-          89,
-          106
-        ],
-        "magnetic": [
-          90
-        ],
-        "anomalies": [
-          91
-        ],
-        "confirm": [
-          92
-        ],
-        "large": [
-          94
-        ],
-        "extent": [
-          95
-        ],
-        "SDRs.": [
-          97
-        ],
-        "Detailed": [
-          98
-        ],
-        "field": [
-          99
-        ],
-        "mapping": [
-          100
-        ],
-        "fractures": [
-          104
-        ],
-        "confirms": [
-          105
-        ],
-        "presence": [
-          107,
-          123
-        ],
-        "pervasive": [
-          109
-        ],
-        "deformation-related": [
-          110
-        ],
-        "permeability.": [
-          111
-        ],
-        "Recent": [
-          112
-        ],
-        "exploration": [
-          113
-        ],
-        "drilling": [
-          114
-        ],
-        "validates": [
-          119
-        ],
-        "fracture": [
-          120
-        ],
-        "bounded": [
-          127
-        ],
-        "by": [
-          128
-        ],
-        "major": [
-          129,
-          136
-        ],
-        "antithetic": [
-          130
-        ],
-        "that": [
-          133,
-          154
-        ],
-        "act": [
-          134
-        ],
-        "flow": [
-          137
-        ],
-        "zones.": [
-          138
-        ],
-        "Although": [
-          139
-        ],
-        "these": [
-          140,
-          151
-        ],
-        "structural": [
-          141
-        ],
-        "features": [
-          142
-        ],
-        "tectonically": [
-          144
-        ],
-        "inactive": [
-          145
-        ],
-        "remain": [
-          147
-        ],
-        "hydraulically": [
-          148
-        ],
-        "conductive.": [
-          149
-        ],
-        "All": [
-          150
-        ],
-        "results": [
-          152
-        ],
-        "suggest": [
-          153
-        ],
-        "related": [
-          158
-        ],
-        "to": [
-          159
-        ],
-        "magma-rich": [
-          161
-        ],
-        "rifting": [
-          162
-        ],
-        "stage": [
-          163
-        ],
-        "contain": [
-          164
-        ],
-        "both,": [
-          165
-        ],
-        "accumulation": [
-          168
-        ],
-        "which": [
-          176
-        ],
-        "is": [
-          177
-        ],
-        "crucial": [
-          178
-        ],
-        "in-situ": [
-          180
-        ],
-        "mineralization": [
-          181
-        ],
-        "Inner": [
-          184
-        ],
-        "abundantly": [
-          187
-        ],
-        "present": [
-          188
-        ],
-        "around": [
-          189
-        ],
-        "world": [
-          191
-        ],
-        "therefore": [
-          193
-        ],
-        "represent": [
-          194
-        ],
-        "favorable": [
-          195
-        ],
-        "sites": [
-          196
-        ],
-        "carbon": [
-          199
-        ],
-        "storage.": [
-          200
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4399187534",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-12-05T11:01:43.913822",
-      "created_date": "2024-05-31T00:00:00"
     },
     {
       "id": "https://openalex.org/W3134951203",
@@ -85290,6 +83783,1516 @@
       ],
       "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2021-12-06T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4399187534",
+      "doi": "https://doi.org/10.3997/2214-4609.2024101507",
+      "title": "Seaward Dipping Reflectors (SDRs): a Promising Play for Carbon Sequestration",
+      "display_name": "Seaward Dipping Reflectors (SDRs): a Promising Play for Carbon Sequestration",
+      "alternate_titles": [],
+      "publication_year": 2024,
+      "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
+      "ids": {
+        "openalex": "https://openalex.org/W4399187534",
+        "doi": "https://doi.org/10.3997/2214-4609.2024101507"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.3997/2214-4609.2024101507",
+        "doi": "https://doi.org/10.3997/2214-4609.2024101507",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.3997/2214-4609.2024101507",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4363607722",
+          "display_name": "EAGE Annual Conference & Exhibition",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "85th EAGE Annual Conference &amp; Exhibition",
+        "raw_type": "proceedings-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4399187534"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-paper",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5053826418",
+            "display_name": "Jakub Fedorik",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6345-1552",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6345-1552"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "J. Fedorik",
+          "raw_affiliation_strings": [
+            "Saudi Aramco"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Saudi Aramco",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5050985839",
+            "display_name": "Niccolò Menegoni",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2857-4930",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2857-4930"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "N. Menegoni",
+          "raw_affiliation_strings": [
+            "KAUST"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "KAUST",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5077246145",
+            "display_name": "Mouadh Addassi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5768-0981",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5768-0981"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "M. Addassi",
+          "raw_affiliation_strings": [
+            "KAUST"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "KAUST",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5026190523",
+            "display_name": "Davide Berno",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1970-5812",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1970-5812"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "D. Berno",
+          "raw_affiliation_strings": [
+            "KAUST"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "KAUST",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5058263186",
+            "display_name": "Abdirizak Omar",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1887-4411",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1887-4411"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "A. Omar",
+          "raw_affiliation_strings": [
+            "KAUST"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "KAUST",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5059462821",
+            "display_name": "Serguey Arkadakskiy",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "S. Arkadakskiy",
+          "raw_affiliation_strings": [
+            "Saudi Aramco"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Saudi Aramco",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5074794653",
+            "display_name": "Abdulkader M. Afifi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3193-4792",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3193-4792"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "A. Afifi",
+          "raw_affiliation_strings": [
+            "KAUST"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "KAUST",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5061306034",
+            "display_name": "Thomas Finkbeiner",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6137-6162",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6137-6162"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "T. Finkbeiner",
+          "raw_affiliation_strings": [
+            "KAUST"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "KAUST",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5152098347",
+            "display_name": "G. Bjornsson",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "G. Bjornson",
+          "raw_affiliation_strings": [
+            "Warm Arctic ehf"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Warm Arctic ehf",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5026636409",
+            "display_name": "Éric H. Oelkers",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5759-524X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5759-524X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "E. Oelkers",
+          "raw_affiliation_strings": [
+            "GET",
+            "KAUST"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "GET",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "KAUST",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5105778725",
+            "display_name": "Sigurdur Reynir Gislason",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8136-9157",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8136-9157"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165368041",
+              "display_name": "University of Iceland",
+              "ror": "https://ror.org/01db6h964",
+              "country_code": "IS",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165368041"
+              ]
+            }
+          ],
+          "countries": [
+            "IS"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "S. Gislason",
+          "raw_affiliation_strings": [
+            "University of Iceland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Iceland",
+              "institution_ids": [
+                "https://openalex.org/I165368041"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5067974945",
+            "display_name": "Hussein Hoteit",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3900-7272",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3900-7272"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "H. Hoteit",
+          "raw_affiliation_strings": [
+            "KAUST"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "KAUST",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5024637239",
+            "display_name": "Zeyad Tareq Ahmed",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9877-4682",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9877-4682",
+              "https://orcid.org/0009-0006-6966-1247"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Z. Ahmed",
+          "raw_affiliation_strings": [
+            "Saudi Aramco"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Saudi Aramco",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5013962194",
+            "display_name": "Noushad Kunnummal",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5600-3356",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5600-3356"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143841",
+              "display_name": "Saudi Aramco (Saudi Arabia)",
+              "ror": "https://ror.org/03ypap427",
+              "country_code": "SA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "N. Kunnummal",
+          "raw_affiliation_strings": [
+            "Saudi Aramco"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Saudi Aramco",
+              "institution_ids": [
+                "https://openalex.org/I4210143841"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 3,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0.6163,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.53554566,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 54,
+        "max": 64
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "1",
+        "last_page": "5"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T11302",
+        "display_name": "CO2 Sequestration and Geologic Interactions",
+        "score": 1,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2305",
+          "display_name": "Environmental Engineering"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T11302",
+          "display_name": "CO2 Sequestration and Geologic Interactions",
+          "score": 1,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2305",
+            "display_name": "Environmental Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13177",
+          "display_name": "Geological and Geophysical Studies",
+          "score": 0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/seaward-dipping-reflectors",
+          "display_name": "seaward dipping reflectors",
+          "score": 0.9739999771118164
+        },
+        {
+          "id": "https://openalex.org/keywords/carbon-sequestration",
+          "display_name": "carbon sequestration",
+          "score": 0.8519999980926514
+        },
+        {
+          "id": "https://openalex.org/keywords/co2-sequestration",
+          "display_name": "CO2 sequestration",
+          "score": 0.75
+        },
+        {
+          "id": "https://openalex.org/keywords/fault-controlled-permeability",
+          "display_name": "fault-controlled permeability",
+          "score": 0.5239999890327454
+        },
+        {
+          "id": "https://openalex.org/keywords/fracture-permeability",
+          "display_name": "fracture permeability",
+          "score": 0.824999988079071
+        },
+        {
+          "id": "https://openalex.org/keywords/in-situ-mineralization",
+          "display_name": "in situ mineralization",
+          "score": 0.777999997138977
+        },
+        {
+          "id": "https://openalex.org/keywords/magnetic-anomalies",
+          "display_name": "magnetic anomalies",
+          "score": 0.7390000224113464
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.7349890470504761
+        },
+        {
+          "id": "https://openalex.org/C161509811",
+          "wikidata": "https://www.wikidata.org/wiki/Q43338",
+          "display_name": "Basalt",
+          "level": 2,
+          "score": 0.6909615993499756
+        },
+        {
+          "id": "https://openalex.org/C50682988",
+          "wikidata": "https://www.wikidata.org/wiki/Q473935",
+          "display_name": "Rift",
+          "level": 3,
+          "score": 0.620829701423645
+        },
+        {
+          "id": "https://openalex.org/C77928131",
+          "wikidata": "https://www.wikidata.org/wiki/Q193343",
+          "display_name": "Tectonics",
+          "level": 2,
+          "score": 0.5832684636116028
+        },
+        {
+          "id": "https://openalex.org/C113754120",
+          "wikidata": "https://www.wikidata.org/wiki/Q40157",
+          "display_name": "Lava",
+          "level": 3,
+          "score": 0.546345591545105
+        },
+        {
+          "id": "https://openalex.org/C25197100",
+          "wikidata": "https://www.wikidata.org/wiki/Q890886",
+          "display_name": "Drilling",
+          "level": 2,
+          "score": 0.5258116126060486
+        },
+        {
+          "id": "https://openalex.org/C120882062",
+          "wikidata": "https://www.wikidata.org/wiki/Q28352",
+          "display_name": "Permeability (electromagnetism)",
+          "level": 3,
+          "score": 0.4626743197441101
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.4576723575592041
+        },
+        {
+          "id": "https://openalex.org/C6787264",
+          "wikidata": "https://www.wikidata.org/wiki/Q13410264",
+          "display_name": "Flood basalt",
+          "level": 4,
+          "score": 0.44782814383506775
+        },
+        {
+          "id": "https://openalex.org/C165205528",
+          "wikidata": "https://www.wikidata.org/wiki/Q83371",
+          "display_name": "Seismology",
+          "level": 1,
+          "score": 0.35986536741256714
+        },
+        {
+          "id": "https://openalex.org/C5900021",
+          "wikidata": "https://www.wikidata.org/wiki/Q163082",
+          "display_name": "Petrology",
+          "level": 1,
+          "score": 0.35943418741226196
+        },
+        {
+          "id": "https://openalex.org/C6363049",
+          "wikidata": "https://www.wikidata.org/wiki/Q505748",
+          "display_name": "Volcanism",
+          "level": 3,
+          "score": 0.315669447183609
+        },
+        {
+          "id": "https://openalex.org/C120806208",
+          "wikidata": "https://www.wikidata.org/wiki/Q8072",
+          "display_name": "Volcano",
+          "level": 2,
+          "score": 0.15691861510276794
+        },
+        {
+          "id": "https://openalex.org/C185592680",
+          "wikidata": "https://www.wikidata.org/wiki/Q2329",
+          "display_name": "Chemistry",
+          "level": 0,
+          "score": 0.11215013265609741
+        },
+        {
+          "id": "https://openalex.org/C192562407",
+          "wikidata": "https://www.wikidata.org/wiki/Q228736",
+          "display_name": "Materials science",
+          "level": 0,
+          "score": 0.08880138397216797
+        },
+        {
+          "id": "https://openalex.org/C191897082",
+          "wikidata": "https://www.wikidata.org/wiki/Q11467",
+          "display_name": "Metallurgy",
+          "level": 1,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C41625074",
+          "wikidata": "https://www.wikidata.org/wiki/Q176088",
+          "display_name": "Membrane",
+          "level": 2,
+          "score": 0
+        },
+        {
+          "id": "https://openalex.org/C55493867",
+          "wikidata": "https://www.wikidata.org/wiki/Q7094",
+          "display_name": "Biochemistry",
+          "level": 1,
+          "score": 0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.3997/2214-4609.2024101507",
+          "doi": "https://doi.org/10.3997/2214-4609.2024101507",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.3997/2214-4609.2024101507",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4363607722",
+            "display_name": "EAGE Annual Conference & Exhibition",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "85th EAGE Annual Conference &amp; Exhibition",
+          "raw_type": "proceedings-article"
+        },
+        {
+          "id": "pmh:oai:repository.kaust.edu.sa:10754/699494",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.3997/2214-4609.2024101507",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306401596",
+            "display_name": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I71920554",
+            "host_organization_name": "King Abdullah University of Science and Technology",
+            "host_organization_lineage": [
+              "https://openalex.org/I71920554"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "acceptedVersion",
+          "is_accepted": true,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Conference Paper"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "score": 1,
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13"
+        },
+        {
+          "score": 0.4000000059604645,
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 5,
+      "referenced_works": [
+        "https://openalex.org/W121832871",
+        "https://openalex.org/W2883154763",
+        "https://openalex.org/W2883323528",
+        "https://openalex.org/W4200630664",
+        "https://openalex.org/W4315472881"
+      ],
+      "related_works": [
+        "https://openalex.org/W4200630664",
+        "https://openalex.org/W1224279863",
+        "https://openalex.org/W7161563540",
+        "https://openalex.org/W2060558086",
+        "https://openalex.org/W4408431237",
+        "https://openalex.org/W4415118495",
+        "https://openalex.org/W2472490488",
+        "https://openalex.org/W4408846760",
+        "https://openalex.org/W2289262477",
+        "https://openalex.org/W2138217710"
+      ],
+      "abstract_inverted_index": {
+        "Summary": [
+          0
+        ],
+        "Carbon": [
+          1
+        ],
+        "storage": [
+          2,
+          26
+        ],
+        "in": [
+          3,
+          8,
+          46,
+          61,
+          115
+        ],
+        "basalts": [
+          4,
+          60,
+          171
+        ],
+        "was": [
+          5
+        ],
+        "successfully": [
+          6
+        ],
+        "demonstrated": [
+          7
+        ],
+        "Iceland": [
+          9
+        ],
+        "where": [
+          10
+        ],
+        "a": [
+          11,
+          21,
+          54,
+          93,
+          166,
+          173
+        ],
+        "combination": [
+          12
+        ],
+        "of": [
+          13,
+          27,
+          43,
+          57,
+          69,
+          79,
+          85,
+          96,
+          101,
+          108,
+          124,
+          169,
+          182
+        ],
+        "abundant": [
+          14
+        ],
+        "reactive": [
+          15,
+          170
+        ],
+        "rocks": [
+          16
+        ],
+        "and": [
+          17,
+          87,
+          103,
+          122,
+          172,
+          192
+        ],
+        "active": [
+          18
+        ],
+        "tectonics": [
+          19
+        ],
+        "creates": [
+          20
+        ],
+        "perfect": [
+          22
+        ],
+        "environment": [
+          23
+        ],
+        "for": [
+          24,
+          41,
+          82,
+          179,
+          197
+        ],
+        "permanent": [
+          25,
+          198
+        ],
+        "CO2.": [
+          28,
+          183
+        ],
+        "There,": [
+          29
+        ],
+        "oblique": [
+          30
+        ],
+        "normal": [
+          31,
+          131
+        ],
+        "faults": [
+          32,
+          102,
+          132
+        ],
+        "are": [
+          33,
+          143,
+          186
+        ],
+        "targeted": [
+          34
+        ],
+        "as": [
+          35,
+          135
+        ],
+        "they": [
+          36,
+          146
+        ],
+        "provide": [
+          37
+        ],
+        "enough": [
+          38
+        ],
+        "secondary": [
+          39,
+          174
+        ],
+        "permeability": [
+          40,
+          121,
+          175
+        ],
+        "injection": [
+          42
+        ],
+        "CO2": [
+          44
+        ],
+        "dissolved": [
+          45
+        ],
+        "water.": [
+          47
+        ],
+        "In": [
+          48
+        ],
+        "this": [
+          49
+        ],
+        "study,": [
+          50
+        ],
+        "we": [
+          51
+        ],
+        "focus": [
+          52
+        ],
+        "on": [
+          53
+        ],
+        "thick": [
+          55,
+          125,
+          167
+        ],
+        "sequence": [
+          56
+        ],
+        "Late": [
+          58
+        ],
+        "Oligocene": [
+          59
+        ],
+        "the": [
+          62,
+          66,
+          88,
+          116,
+          160,
+          190
+        ],
+        "Jizan": [
+          63,
+          117
+        ],
+        "Group": [
+          64,
+          118
+        ],
+        "along": [
+          65
+        ],
+        "coastal": [
+          67
+        ],
+        "region": [
+          68
+        ],
+        "southwest": [
+          70
+        ],
+        "Saudi": [
+          71
+        ],
+        "Arabia.": [
+          72
+        ],
+        "Geophysical": [
+          73
+        ],
+        "data": [
+          74
+        ],
+        "document": [
+          75
+        ],
+        "fault-bounded": [
+          76
+        ],
+        "growth": [
+          77
+        ],
+        "packages": [
+          78
+        ],
+        "lava,": [
+          80
+        ],
+        "typical": [
+          81
+        ],
+        "inner": [
+          83,
+          155
+        ],
+        "type": [
+          84,
+          156
+        ],
+        "SDRs": [
+          86,
+          126,
+          157,
+          185
+        ],
+        "regional": [
+          89,
+          106
+        ],
+        "magnetic": [
+          90
+        ],
+        "anomalies": [
+          91
+        ],
+        "confirm": [
+          92
+        ],
+        "large": [
+          94
+        ],
+        "extent": [
+          95
+        ],
+        "SDRs.": [
+          97
+        ],
+        "Detailed": [
+          98
+        ],
+        "field": [
+          99
+        ],
+        "mapping": [
+          100
+        ],
+        "fractures": [
+          104
+        ],
+        "confirms": [
+          105
+        ],
+        "presence": [
+          107,
+          123
+        ],
+        "pervasive": [
+          109
+        ],
+        "deformation-related": [
+          110
+        ],
+        "permeability.": [
+          111
+        ],
+        "Recent": [
+          112
+        ],
+        "exploration": [
+          113
+        ],
+        "drilling": [
+          114
+        ],
+        "validates": [
+          119
+        ],
+        "fracture": [
+          120
+        ],
+        "bounded": [
+          127
+        ],
+        "by": [
+          128
+        ],
+        "major": [
+          129,
+          136
+        ],
+        "antithetic": [
+          130
+        ],
+        "that": [
+          133,
+          154
+        ],
+        "act": [
+          134
+        ],
+        "flow": [
+          137
+        ],
+        "zones.": [
+          138
+        ],
+        "Although": [
+          139
+        ],
+        "these": [
+          140,
+          151
+        ],
+        "structural": [
+          141
+        ],
+        "features": [
+          142
+        ],
+        "tectonically": [
+          144
+        ],
+        "inactive": [
+          145
+        ],
+        "remain": [
+          147
+        ],
+        "hydraulically": [
+          148
+        ],
+        "conductive.": [
+          149
+        ],
+        "All": [
+          150
+        ],
+        "results": [
+          152
+        ],
+        "suggest": [
+          153
+        ],
+        "related": [
+          158
+        ],
+        "to": [
+          159
+        ],
+        "magma-rich": [
+          161
+        ],
+        "rifting": [
+          162
+        ],
+        "stage": [
+          163
+        ],
+        "contain": [
+          164
+        ],
+        "both,": [
+          165
+        ],
+        "accumulation": [
+          168
+        ],
+        "which": [
+          176
+        ],
+        "is": [
+          177
+        ],
+        "crucial": [
+          178
+        ],
+        "in-situ": [
+          180
+        ],
+        "mineralization": [
+          181
+        ],
+        "Inner": [
+          184
+        ],
+        "abundantly": [
+          187
+        ],
+        "present": [
+          188
+        ],
+        "around": [
+          189
+        ],
+        "world": [
+          191
+        ],
+        "therefore": [
+          193
+        ],
+        "represent": [
+          194
+        ],
+        "favorable": [
+          195
+        ],
+        "sites": [
+          196
+        ],
+        "carbon": [
+          199
+        ],
+        "storage.": [
+          200
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4399187534",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-05T11:01:43.913822",
+      "created_date": "2024-05-31T00:00:00"
     },
     {
       "id": "https://openalex.org/W4408524887",
@@ -105640,9 +105643,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Journal of Hydrology: Regional Studies, Vol 68, Iss , Pp 104065- (2026)",
           "raw_type": "article"
         },
@@ -106408,7 +106411,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7222783965",
       "counts_by_year": [],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2026-10-18T00:00:00"
     }
   ]

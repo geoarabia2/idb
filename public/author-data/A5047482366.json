@@ -891,20 +891,20 @@
       "apc_list": {
         "value": 2700,
         "currency": "CHF",
-        "value_usd": 3258
+        "value_usd": 3257
       },
       "apc_paid": {
         "value": 683,
         "currency": "EUR",
         "value_usd": 772
       },
-      "fwci": 2.6579,
+      "fwci": 2.6482,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89508442,
+        "value": 0.89439861,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1259,9 +1259,9 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.965499997138977,
+          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6"
+          "score": 0.965499997138977
         }
       ],
       "study_designs": [],
@@ -1284,8 +1284,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4407918264.pdf",
@@ -2052,7 +2052,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-12-11T08:11:17.765722",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2025-02-26T00:00:00"
     },
     {
@@ -2265,18 +2265,18 @@
       ],
       "corresponding_institution_ids": [],
       "apc_list": {
-        "value": 2290,
-        "currency": "USD",
-        "value_usd": 2290
+        "value": 2690,
+        "currency": "EUR",
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.932,
+      "fwci": 0.9225,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 37,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68259295,
+        "value": 0.6786575,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2603,17 +2603,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "score": 0.5351999998092651
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -2683,7 +2683,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2018-03-29T00:00:00"
     },
     {
@@ -3013,18 +3013,18 @@
         "https://openalex.org/I8087733"
       ],
       "apc_list": {
-        "value": 2390,
-        "currency": "USD",
-        "value_usd": 2390
+        "value": 2790,
+        "currency": "EUR",
+        "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 1.7187,
+      "fwci": 1.7109,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 29,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8292345,
+        "value": 0.82828072,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -3365,8 +3365,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 50,
@@ -3486,7 +3486,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -4017,8 +4017,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -4505,18 +4505,18 @@
         "https://openalex.org/I31512782"
       ],
       "apc_list": {
-        "value": 2290,
-        "currency": "USD",
-        "value_usd": 2290
+        "value": 2690,
+        "currency": "EUR",
+        "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 1.3199,
+      "fwci": 1.3096,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 17,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.76954056,
+        "value": 0.76774297,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4851,8 +4851,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 8,
@@ -4910,7 +4910,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -5447,8 +5447,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 29,
@@ -5616,13 +5616,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9035,
+      "fwci": 0.9542,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78911565,
+        "value": 0.79381443,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6051,8 +6051,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1747876392.pdf",
@@ -9322,8 +9322,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -10086,17 +10086,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.8970999717712402,
+          "id": "https://metadata.un.org/sdg/9",
           "display_name": "Industry, innovation and infrastructure",
-          "id": "https://metadata.un.org/sdg/9"
+          "score": 0.8970999717712402
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -11204,8 +11204,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -11782,17 +11782,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.6618000268936157,
+          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation",
-          "id": "https://metadata.un.org/sdg/6"
+          "score": 0.6618000268936157
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -12585,8 +12585,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -13075,8 +13075,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -13602,8 +13602,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -14122,8 +14122,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W1821045717.pdf",
@@ -15115,8 +15115,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 3,
@@ -16000,8 +16000,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -16995,8 +16995,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,

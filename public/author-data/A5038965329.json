@@ -14,8 +14,8 @@
       "Vaslet, Denis"
     ],
     "full_name": "Vaslet, Denis",
-    "works_count": 42,
-    "cited_by_count": 1850,
+    "works_count": 41,
+    "cited_by_count": 1847,
     "summary_stats": {
       "2yr_mean_citedness": 0.5,
       "h_index": 22,
@@ -104,7 +104,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "count": 35,
+        "count": 34,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -191,7 +191,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000513,
+        "value": 0.0000504,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -208,7 +208,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.000046,
+        "value": 0.0000463,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -225,7 +225,7 @@
       {
         "id": "https://openalex.org/T10955",
         "display_name": "Paleontology and Evolutionary Biology",
-        "value": 0.0000324,
+        "value": 0.0000328,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -242,7 +242,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000302,
+        "value": 0.0000304,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -259,7 +259,7 @@
       {
         "id": "https://openalex.org/T11354",
         "display_name": "Evolution and Paleontology Studies",
-        "value": 0.0000209,
+        "value": 0.0000213,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -350,8 +350,8 @@
       },
       {
         "year": 1998,
-        "works_count": 5,
-        "oa_works_count": 2,
+        "works_count": 4,
+        "oa_works_count": 1,
         "cited_by_count": 0
       },
       {
@@ -442,7 +442,7 @@
         "year": 2016,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 66
+        "cited_by_count": 67
       },
       {
         "year": 2017,
@@ -454,7 +454,7 @@
         "year": 2018,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 85
+        "cited_by_count": 83
       },
       {
         "year": 2019,
@@ -516,7 +516,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5038965329",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5038965329",
-    "updated_date": "2026-12-10T09:15:10",
+    "updated_date": "2026-12-11T09:06:14",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1617,13 +1617,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.0938,
+      "fwci": 6.0682,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 202,
+      "cited_by_count": 201,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95281848,
+        "value": 0.9523572,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -2397,7 +2397,7 @@
         },
         {
           "year": 2016,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2015,
@@ -2416,7 +2416,7 @@
           "cited_by_count": 9
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -2712,13 +2712,13 @@
         "value_usd": 3030
       },
       "apc_paid": null,
-      "fwci": 1.307,
+      "fwci": 1.2905,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 126,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.76993257,
+        "value": 0.76731079,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4601,13 +4601,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1581,
+      "fwci": 2.1201,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 107,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86252206,
+        "value": 0.85980746,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -6416,13 +6416,13 @@
         "value_usd": 5250
       },
       "apc_paid": null,
-      "fwci": 3.0213,
+      "fwci": 2.9681,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 94,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9105707,
+        "value": 0.90854392,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8105,13 +8105,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.512,
+      "fwci": 0.4966,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 85,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.60033686,
+        "value": 0.58557884,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9719,13 +9719,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 2.6578,
+      "fwci": 2.5997,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 78,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89000436,
+        "value": 0.88694482,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11011,13 +11011,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.324,
+      "fwci": 0.3195,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 71,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.47479105,
+        "value": 0.46719736,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11396,7 +11396,7 @@
         "https://openalex.org/W4240578160",
         "https://openalex.org/W6908498785",
         "https://openalex.org/W2034497917",
-        "https://openalex.org/W6958880680",
+        "https://openalex.org/W2063889048",
         "https://openalex.org/W3012123857",
         "https://openalex.org/W2014867403",
         "https://openalex.org/W31781224",
@@ -11458,7 +11458,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11704,13 +11704,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5897,
+      "fwci": 2.5441,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 69,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8931163,
+        "value": 0.89109507,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13766,13 +13766,13 @@
         "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 4.2565,
+      "fwci": 4.1839,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 68,
+      "cited_by_count": 67,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92593344,
+        "value": 0.92478879,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -14220,7 +14220,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 2
+          "cited_by_count": 1
         },
         {
           "year": 2017,
@@ -14247,7 +14247,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -14824,13 +14824,13 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 2.3099,
+      "fwci": 2.2858,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 57,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8453263,
+        "value": 0.84373721,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -15102,8 +15102,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.7778000235557556,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -15476,13 +15476,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.6949,
+      "fwci": 2.6668,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 41,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86775601,
+        "value": 0.86645518,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20295,13 +20295,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9914,
+      "fwci": 0.9789,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70656371,
+        "value": 0.70310047,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -20601,8 +20601,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.5769000053405762,
-          "id": "https://metadata.un.org/sdg/14",
-          "display_name": "Life below water"
+          "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14"
         }
       ],
       "study_designs": [],
@@ -21102,24 +21102,25 @@
     },
     {
       "id": "https://openalex.org/W2515427009",
-      "doi": null,
+      "doi": "https://doi.org/10.5962/p.267003",
       "title": "Stratigraphic correlations between the continental and marine Tethyan and Peri-Tethyan basins during the Late Carboniferous and the Early Permian",
       "display_name": "Stratigraphic correlations between the continental and marine Tethyan and Peri-Tethyan basins during the Late Carboniferous and the Early Permian",
       "alternate_titles": [],
       "publication_year": 1998,
       "publication_date": "1998-01-01",
-      "publication_date_precision": null,
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2515427009",
+        "doi": "https://doi.org/10.5962/p.267003",
         "mag": "2515427009"
       },
       "language": "en",
       "primary_location": {
-        "id": "mag:2515427009",
-        "doi": null,
+        "id": "doi:10.5962/p.267003",
+        "doi": "https://doi.org/10.5962/p.267003",
         "is_oa": true,
-        "landing_page_url": "https://sciencepress.mnhn.fr/fr/periodiques/geodiversitas/20/4/correlations-stratigraphiques-dans-les-bassins-tethysiens-et-peri-tethysiens-au-carbonifere-superieur-et-au-permien-inferieur",
-        "pdf_url": "https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/g1998n4a2.pdf",
+        "landing_page_url": "https://doi.org/10.5962/p.267003",
+        "pdf_url": null,
         "source": {
           "id": "https://openalex.org/S60344327",
           "display_name": "Geodiversitas",
@@ -21151,13 +21152,13 @@
           ],
           "type": "journal"
         },
-        "license": null,
-        "license_id": null,
-        "version": null,
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": "Geodiversitas",
-        "raw_type": null
+        "license": "cc-by-nc-sa",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Géodiversitas",
+        "raw_type": "journal-article"
       },
       "parent_works": [],
       "lineage": [
@@ -21167,132 +21168,19 @@
       "pull_notice_works": [],
       "type": "article",
       "is_traditional": true,
-      "indexed_in": [],
+      "indexed_in": [
+        "crossref",
+        "datacite"
+      ],
       "open_access": {
         "is_oa": true,
-        "oa_status": "green",
-        "oa_url": "https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/g1998n4a2.pdf",
+        "oa_status": "hybrid",
+        "oa_url": "https://doi.org/10.5962/p.267003",
         "any_repository_has_fulltext": true
       },
       "authorships": [
         {
           "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5029382320",
-            "display_name": "Raissa Kozitskaya",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Raissa Kozitskaya",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5040047585",
-            "display_name": "Mahmoud Ahmed Kora",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6949-8060",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6949-8060"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mahmoud Kora",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5103715732",
-            "display_name": "Dominique Massa",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Dominique Massa",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": null,
-            "display_name": "D. Mercier",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "D. Mercier",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5035996656",
-            "display_name": "Olivier Monod",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Olivier Monod",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5031420394",
-            "display_name": "Tamara I. Nemirovskaya",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Tamara I. Nemirovskaya",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
           "author": {
             "id": "https://openalex.org/A5112438342",
             "display_name": "Alexander Maslo",
@@ -21313,20 +21201,75 @@
         {
           "author_position": "middle",
           "author": {
-            "id": "https://openalex.org/A5000986346",
-            "display_name": "Olga Leonidovna Kossovaya",
+            "id": "https://openalex.org/A5031420394",
+            "display_name": "Tamara I. Nemirovskaya",
             "type": null,
-            "orcid": "https://orcid.org/0000-0002-3893-9940",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-3893-9940"
-            ]
+            "orcid": null,
+            "observed_orcids": []
           },
           "acted_on_behalf_of": [],
           "institutions": [],
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Olga L. Kossovaya",
+          "raw_author_name": "Tamara Nemirovskaya",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5029382320",
+            "display_name": "Raissa Kozitskaya",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Raissa Kozitskaya",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5030537961",
+            "display_name": "M.K. Makhlina",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Marya Kh Makhlina",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5168437868",
+            "display_name": "Mahmoud Kora",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mahmoud Kora",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -21353,6 +21296,84 @@
         {
           "author_position": "middle",
           "author": {
+            "id": "https://openalex.org/A5074268174",
+            "display_name": "Nayyer Iqbal",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nayyer Iqbal",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5056829055",
+            "display_name": "Geroi Joltaev",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Geroi Joltaev",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5000986346",
+            "display_name": "Olga Leonidovna Kossovaya",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3893-9940",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3893-9940"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Olga L Kossovaya",
+          "raw_affiliation_strings": [],
+          "raw_orcid": "https://orcid.org/0000-0002-3893-9940",
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5103715732",
+            "display_name": "Dominique Massa",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Dominique Massa",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
             "id": "https://openalex.org/A5085354192",
             "display_name": "Jean‐Pierre Laveine",
             "type": null,
@@ -21364,7 +21385,7 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Jean‐Pierre Laveine",
+          "raw_author_name": "Jean-Pierre Laveine",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -21372,8 +21393,8 @@
         {
           "author_position": "middle",
           "author": {
-            "id": "https://openalex.org/A5030537961",
-            "display_name": "M.K. Makhlina",
+            "id": null,
+            "display_name": "Daniel Mercier",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -21383,7 +21404,7 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "M.K. Makhlina",
+          "raw_author_name": "Daniel Mercier",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -21391,12 +21412,12 @@
         {
           "author_position": "middle",
           "author": {
-            "id": "https://openalex.org/A5022374641",
-            "display_name": "Stanislav Opluštil",
+            "id": "https://openalex.org/A5030444809",
+            "display_name": "Gian Battista Vai",
             "type": null,
-            "orcid": "https://orcid.org/0000-0003-2493-6009",
+            "orcid": "https://orcid.org/0000-0003-2981-6655",
             "observed_orcids": [
-              "https://orcid.org/0000-0003-2493-6009"
+              "https://orcid.org/0000-0003-2981-6655"
             ]
           },
           "acted_on_behalf_of": [],
@@ -21404,7 +21425,7 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Stanislav Opluštil",
+          "raw_author_name": "Gian Battista Vai",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -21412,12 +21433,12 @@
         {
           "author_position": "middle",
           "author": {
-            "id": "https://openalex.org/A5002925127",
-            "display_name": "Jörg W. Schneider",
+            "id": "https://openalex.org/A5022478113",
+            "display_name": "Daniel Vachard",
             "type": null,
-            "orcid": "https://orcid.org/0000-0002-4842-2427",
+            "orcid": "https://orcid.org/0000-0003-1680-3767",
             "observed_orcids": [
-              "https://orcid.org/0000-0002-4842-2427"
+              "https://orcid.org/0000-0003-1680-3767"
             ]
           },
           "acted_on_behalf_of": [],
@@ -21425,45 +21446,7 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Jörg W. Schneider",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5068994807",
-            "display_name": "Albin Zdanowski",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "A. Zdanowski",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5047986725",
-            "display_name": "Tuvia Weissbrod",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Tuvia Weissbrod",
+          "raw_author_name": "Daniel Vachard",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -21493,29 +21476,8 @@
         {
           "author_position": "middle",
           "author": {
-            "id": "https://openalex.org/A5030444809",
-            "display_name": "Gian Battista Vai",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-2981-6655",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-2981-6655"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Gian Battista Vai",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5111661547",
-            "display_name": "H. P. Schönlaub",
+            "id": "https://openalex.org/A5047986725",
+            "display_name": "Tuvia Weissbrod",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -21525,7 +21487,7 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Hans Peter Schönlaub",
+          "raw_author_name": "Tuvia Weissbrod",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -21533,8 +21495,8 @@
         {
           "author_position": "middle",
           "author": {
-            "id": "https://openalex.org/A5016885671",
-            "display_name": "Alexander Stschegolev",
+            "id": "https://openalex.org/A5068994807",
+            "display_name": "Albin Zdanowski",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -21544,7 +21506,7 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Alexander Stschegolev",
+          "raw_author_name": "Albin Zdanowski",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -21571,29 +21533,8 @@
         {
           "author_position": "middle",
           "author": {
-            "id": "https://openalex.org/A5022478113",
-            "display_name": "Daniel Vachard",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-1680-3767",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-1680-3767"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Daniel Vachard",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5056829055",
-            "display_name": "Geroi Joltaev",
+            "id": "https://openalex.org/A5016885671",
+            "display_name": "Alexander Stschegolev",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -21603,7 +21544,87 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Geroi Joltaev",
+          "raw_author_name": "Alexander Stschegolev",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035996656",
+            "display_name": "Olivier Monod",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Olivier Monod",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5022374641",
+            "display_name": "Stanislav Opluštil",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2493-6009",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2493-6009"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Stanislav Oplustil",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5002925127",
+            "display_name": "Jörg W. Schneider",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4842-2427",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4842-2427"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jörg W Schneider",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5168539058",
+            "display_name": "Hans Schönlaub",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hans Schönlaub",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -21622,7 +21643,7 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Nací Görür",
+          "raw_author_name": "Naci Görür",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -21630,56 +21651,20 @@
         {
           "author_position": "middle",
           "author": {
-            "id": null,
-            "display_name": "Nayyer Iqbal",
+            "id": "https://openalex.org/A5012409426",
+            "display_name": "Natalia V. Goreva",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0000-0002-1739-0469",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1739-0469"
+            ]
           },
           "acted_on_behalf_of": [],
           "institutions": [],
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Nayyer Iqbal",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5028280296",
-            "display_name": "Mohammed Ei Wartiti",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mohammed Ei Wartiti",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5045709625",
-            "display_name": "Talgat Yensepbayev",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Talgat Ensepbaev",
+          "raw_author_name": "Natalia V. Goreva",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -21708,31 +21693,12 @@
         {
           "author_position": "middle",
           "author": {
-            "id": "https://openalex.org/A5082561768",
-            "display_name": "Nathalya Goreva",
+            "id": "https://openalex.org/A5049362008",
+            "display_name": "Vladimir I. Davydov",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Nathalya Goreva",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5052512742",
-            "display_name": "Alain Izart",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6922-0683",
+            "orcid": "https://orcid.org/0000-0003-0294-8017",
             "observed_orcids": [
-              "https://orcid.org/0000-0001-6922-0683"
+              "https://orcid.org/0000-0003-0294-8017"
             ]
           },
           "acted_on_behalf_of": [],
@@ -21740,7 +21706,7 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Alain Izart",
+          "raw_author_name": "Vladimir Davydov",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -21767,8 +21733,8 @@
         {
           "author_position": "middle",
           "author": {
-            "id": "https://openalex.org/A5019328510",
-            "display_name": "Jean Broutin",
+            "id": "https://openalex.org/A5028280296",
+            "display_name": "Mohammed Ei Wartiti",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -21778,7 +21744,7 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Jean Broutin",
+          "raw_author_name": "Mohammed Ei Wartiti",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -21786,29 +21752,8 @@
         {
           "author_position": "middle",
           "author": {
-            "id": "https://openalex.org/A5049362008",
-            "display_name": "Vladimir I. Davydov",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-0294-8017",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-0294-8017"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Vladimir I. Davydov",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5038965329",
-            "display_name": "Denis Vaslet",
+            "id": "https://openalex.org/A5168300933",
+            "display_name": "Talgat Ensepbaev",
             "type": null,
             "orcid": null,
             "observed_orcids": []
@@ -21818,7 +21763,7 @@
           "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
-          "raw_author_name": "Denis Vaslet",
+          "raw_author_name": "Talgat Ensepbaev",
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
@@ -21843,7 +21788,7 @@
           "affiliations": []
         },
         {
-          "author_position": "last",
+          "author_position": "middle",
           "author": {
             "id": "https://openalex.org/A5008464620",
             "display_name": "Céline Briand",
@@ -21860,6 +21805,65 @@
           "raw_affiliation_strings": [],
           "raw_orcid": null,
           "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5019328510",
+            "display_name": "Jean Broutin",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jean Broutin",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5052512742",
+            "display_name": "Alain Izart",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6922-0683",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6922-0683"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Alain Izart",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5038965329",
+            "display_name": "Denis Vaslet",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Denis Vaslet",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
         }
       ],
       "institutions": [],
@@ -21869,13 +21873,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.324,
+      "fwci": 0.3193,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 35,
+      "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.47479105,
+        "value": 0.46692287,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -22086,8 +22090,117 @@
         }
       ],
       "mesh": [],
-      "locations_count": 1,
+      "locations_count": 4,
       "locations": [
+        {
+          "id": "doi:10.5962/p.267003",
+          "doi": "https://doi.org/10.5962/p.267003",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.5962/p.267003",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S60344327",
+            "display_name": "Geodiversitas",
+            "issn_l": "1280-9659",
+            "issn": [
+              "1280-9659",
+              "1638-9395"
+            ],
+            "is_oa": false,
+            "is_in_doaj": true,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "cwts-core",
+              "ddh",
+              "doaj",
+              "dongbi-c",
+              "jufo-1",
+              "poland-70",
+              "russia-white-list-2"
+            ],
+            "host_organization": "https://openalex.org/P4310311095",
+            "host_organization_name": "Muséum national d'histoire naturelle",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310311095"
+            ],
+            "host_organization_lineage_names": [
+              "Muséum national d'histoire naturelle"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by-nc-sa",
+          "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Géodiversitas",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "doi:10.5281/zenodo.16186103",
+          "doi": "https://doi.org/10.5281/zenodo.16186103",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.5281/zenodo.16186103",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306400562",
+            "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I67311998",
+            "host_organization_name": "European Organization for Nuclear Research",
+            "host_organization_lineage": [
+              "https://openalex.org/I67311998"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by-nc-sa",
+          "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "JournalArticle"
+        },
+        {
+          "id": "doi:10.5281/zenodo.16186104",
+          "doi": "https://doi.org/10.5281/zenodo.16186104",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.5281/zenodo.16186104",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306400562",
+            "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I67311998",
+            "host_organization_name": "European Organization for Nuclear Research",
+            "host_organization_lineage": [
+              "https://openalex.org/I67311998"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by-nc-sa",
+          "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "JournalArticle"
+        },
         {
           "id": "mag:2515427009",
           "doi": null,
@@ -22135,11 +22248,11 @@
         }
       ],
       "best_oa_location": {
-        "id": "mag:2515427009",
-        "doi": null,
+        "id": "doi:10.5962/p.267003",
+        "doi": "https://doi.org/10.5962/p.267003",
         "is_oa": true,
-        "landing_page_url": "https://sciencepress.mnhn.fr/fr/periodiques/geodiversitas/20/4/correlations-stratigraphiques-dans-les-bassins-tethysiens-et-peri-tethysiens-au-carbonifere-superieur-et-au-permien-inferieur",
-        "pdf_url": "https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/g1998n4a2.pdf",
+        "landing_page_url": "https://doi.org/10.5962/p.267003",
+        "pdf_url": null,
         "source": {
           "id": "https://openalex.org/S60344327",
           "display_name": "Geodiversitas",
@@ -22171,13 +22284,13 @@
           ],
           "type": "journal"
         },
-        "license": null,
-        "license_id": null,
-        "version": null,
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": "Geodiversitas",
-        "raw_type": null
+        "license": "cc-by-nc-sa",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Géodiversitas",
+        "raw_type": "journal-article"
       },
       "sustainable_development_goals": [],
       "study_designs": [],
@@ -22517,7 +22630,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 3
+          "cited_by_count": 2
         },
         {
           "year": 2017,
@@ -22544,7 +22657,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-09-16T00:00:00"
     },
     {
@@ -24608,13 +24721,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1896,
+      "fwci": 1.1747,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 25,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74903475,
+        "value": 0.74548666,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -25602,7 +25715,7 @@
           "countries": [
             "FR"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Alain Izart",
           "raw_affiliation_strings": [
@@ -25778,21 +25891,26 @@
       "institutions": [],
       "countries_distinct_count": 3,
       "institutions_distinct_count": 4,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
+      "corresponding_author_ids": [
+        "https://openalex.org/A5052512742"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I1294671590",
+        "https://openalex.org/I4387155970"
+      ],
       "apc_list": {
         "value": 500,
         "currency": "EUR",
         "value_usd": 539
       },
       "apc_paid": null,
-      "fwci": 0.6607,
+      "fwci": 0.6576,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 24,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71651324,
+        "value": 0.71611929,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -26802,7 +26920,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -26941,13 +27059,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7931,
+      "fwci": 0.7832,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65849421,
+        "value": 0.65404239,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -28302,13 +28420,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8691,
+      "fwci": 0.8567,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.68548387,
+        "value": 0.68056738,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31096,13 +31214,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1983,
+      "fwci": 0.1958,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.37857143,
+        "value": 0.37068289,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -31974,13 +32092,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3976,
+      "fwci": 0.3916,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.50597072,
+        "value": 0.49764521,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32963,13 +33081,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5317,
+      "fwci": 1.5165,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75315315,
+        "value": 0.75136116,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -36961,13 +37079,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7002,
+      "fwci": 0.7105,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6994302,
+        "value": 0.70308123,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },

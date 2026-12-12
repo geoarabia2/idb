@@ -19,7 +19,7 @@
     ],
     "full_name": "LE NINDRE, YVES-MICHEL, and JACQUES",
     "works_count": 42,
-    "cited_by_count": 1385,
+    "cited_by_count": 1386,
     "summary_stats": {
       "2yr_mean_citedness": 0.5,
       "h_index": 19,
@@ -165,7 +165,7 @@
       {
         "id": "https://openalex.org/T11302",
         "display_name": "CO2 Sequestration and Geologic Interactions",
-        "value": 0.0001098,
+        "value": 0.0001108,
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
@@ -182,7 +182,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000337,
+        "value": 0.0000341,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -199,7 +199,7 @@
       {
         "id": "https://openalex.org/T13067",
         "display_name": "Geological Modeling and Analysis",
-        "value": 0.0000301,
+        "value": 0.0000303,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -216,7 +216,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000294,
+        "value": 0.0000296,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -233,7 +233,7 @@
       {
         "id": "https://openalex.org/T10967",
         "display_name": "Carbon Dioxide Capture Technologies",
-        "value": 0.0000266,
+        "value": 0.0000268,
         "subfield": {
           "id": "https://openalex.org/subfields/1506",
           "display_name": "Filtration and Separation"
@@ -386,7 +386,7 @@
         "year": 2017,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 86
+        "cited_by_count": 87
       },
       {
         "year": 2018,
@@ -458,7 +458,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5054427253",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5054427253",
-    "updated_date": "2026-12-10T09:15:10",
+    "updated_date": "2026-12-11T09:06:14",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1504,13 +1504,13 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.571399986743927,
+          "id": "https://metadata.un.org/sdg/7",
           "display_name": "Affordable and clean energy"
         }
       ],
@@ -2219,13 +2219,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1581,
+      "fwci": 2.1201,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 107,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86252206,
+        "value": 0.85980746,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4034,13 +4034,13 @@
         "value_usd": 5250
       },
       "apc_paid": null,
-      "fwci": 3.0213,
+      "fwci": 2.9681,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 94,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9105707,
+        "value": 0.90854392,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -5081,13 +5081,13 @@
         "value_usd": 3490
       },
       "apc_paid": null,
-      "fwci": 4.2052,
+      "fwci": 4.1576,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 83,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92719235,
+        "value": 0.92644099,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -5496,8 +5496,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.821399986743927,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -5849,13 +5849,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.4507,
+      "fwci": 3.4126,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 70,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90572903,
+        "value": 0.90485934,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8362,13 +8362,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 2.8908,
+      "fwci": 2.8613,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 59,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91812341,
+        "value": 0.91749623,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8688,8 +8688,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -9810,13 +9810,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.512,
+      "fwci": 0.4966,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 85,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.60033686,
+        "value": 0.58557884,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11085,13 +11085,13 @@
         "value_usd": 4100
       },
       "apc_paid": null,
-      "fwci": 2.5338,
+      "fwci": 2.5198,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 58,
+      "cited_by_count": 59,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86431752,
+        "value": 0.86337543,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11444,13 +11444,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.4000000059604645,
+          "id": "https://metadata.un.org/sdg/7",
           "display_name": "Affordable and clean energy"
         }
       ],
@@ -11585,7 +11585,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2016,
@@ -11600,7 +11600,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11846,13 +11846,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5897,
+      "fwci": 2.5441,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 69,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8931163,
+        "value": 0.89109507,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13363,13 +13363,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.6828,
+      "fwci": 3.6655,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 55,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91243505,
+        "value": 0.91207029,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -13741,9 +13741,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Oil & Gas Science and Technology, Vol 65, Iss 3, Pp 435-444 (2010)",
           "raw_type": "article"
         }
@@ -13796,8 +13796,8 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.9786999821662903,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -14388,7 +14388,7 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2022-05-11T00:00:00"
     },
     {
@@ -15446,8 +15446,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -15772,13 +15772,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.6949,
+      "fwci": 2.6668,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 41,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86775601,
+        "value": 0.86645518,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -18996,13 +18996,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9914,
+      "fwci": 0.9789,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 34,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70656371,
+        "value": 0.70310047,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19301,8 +19301,8 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "score": 0.5769000053405762,
+          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water"
         }
       ],
@@ -20847,8 +20847,8 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.9786999821662903,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -23167,13 +23167,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5514,
+      "fwci": 2.5195,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 25,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.86354295,
+        "value": 0.86138201,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -24393,21 +24393,21 @@
           "contributor_roles": [],
           "raw_author_name": "Benoît Issautier",
           "raw_affiliation_strings": [
-            "Bureau de recherches ge´ologiques et minie`res (BRGM) , 45000 Orle´ans , France",
-            "CEREGE -Centre europe´en de recherche et d'enseignement de ge´osciences de l'environnement , 13331 Marseille , France c rue Gustave-Flaubert , 45100 Orle´ans , France",
+            "Bureau de recherches géologiques et minières (BRGM), 45000 Orléans, France",
+            "CEREGE - Centre européen de recherche et d’enseignement de géosciences de l’environnement, 13331 Marseille, France",
             "Bureau de Recherches Géologiques et Minières (BRGM)",
             "Centre européen de recherche et d'enseignement des géosciences de l'environnement"
           ],
           "raw_orcid": null,
           "affiliations": [
             {
-              "raw_affiliation_string": "Bureau de recherches ge´ologiques et minie`res (BRGM) , 45000 Orle´ans , France",
+              "raw_affiliation_string": "Bureau de recherches géologiques et minières (BRGM), 45000 Orléans, France",
               "institution_ids": [
                 "https://openalex.org/I4210158893"
               ]
             },
             {
-              "raw_affiliation_string": "CEREGE -Centre europe´en de recherche et d'enseignement de ge´osciences de l'environnement , 13331 Marseille , France c rue Gustave-Flaubert , 45100 Orle´ans , France",
+              "raw_affiliation_string": "CEREGE - Centre européen de recherche et d’enseignement de géosciences de l’environnement, 13331 Marseille, France",
               "institution_ids": [
                 "https://openalex.org/I4210104942"
               ]
@@ -24468,13 +24468,13 @@
           "contributor_roles": [],
           "raw_author_name": "Sophie Viseur",
           "raw_affiliation_strings": [
-            "CEREGE -Centre europe´en de recherche et d'enseignement de ge´osciences de l'environnement , 13331 Marseille , France c rue Gustave-Flaubert , 45100 Orle´ans , France",
+            "CEREGE - Centre européen de recherche et d’enseignement de géosciences de l’environnement, 13331 Marseille, France",
             "Centre européen de recherche et d'enseignement des géosciences de l'environnement"
           ],
           "raw_orcid": null,
           "affiliations": [
             {
-              "raw_affiliation_string": "CEREGE -Centre europe´en de recherche et d'enseignement de ge´osciences de l'environnement , 13331 Marseille , France c rue Gustave-Flaubert , 45100 Orle´ans , France",
+              "raw_affiliation_string": "CEREGE - Centre européen de recherche et d’enseignement de géosciences de l’environnement, 13331 Marseille, France",
               "institution_ids": [
                 "https://openalex.org/I4210104942"
               ]
@@ -24518,13 +24518,13 @@
           "contributor_roles": [],
           "raw_author_name": "Pascal Audigane",
           "raw_affiliation_strings": [
-            "Bureau de recherches ge´ologiques et minie`res (BRGM) , 45000 Orle´ans , France",
+            "Bureau de recherches géologiques et minières (BRGM), 45000 Orléans, France",
             "Bureau de Recherches Géologiques et Minières (BRGM)"
           ],
           "raw_orcid": null,
           "affiliations": [
             {
-              "raw_affiliation_string": "Bureau de recherches ge´ologiques et minie`res (BRGM) , 45000 Orle´ans , France",
+              "raw_affiliation_string": "Bureau de recherches géologiques et minières (BRGM), 45000 Orléans, France",
               "institution_ids": [
                 "https://openalex.org/I4210158893"
               ]
@@ -24568,13 +24568,13 @@
           "contributor_roles": [],
           "raw_author_name": "Christophe Chiaberge",
           "raw_affiliation_strings": [
-            "Bureau de recherches ge´ologiques et minie`res (BRGM) , 45000 Orle´ans , France",
+            "Bureau de recherches géologiques et minières (BRGM), 45000 Orléans, France",
             "Bureau de Recherches Géologiques et Minières (BRGM)"
           ],
           "raw_orcid": null,
           "affiliations": [
             {
-              "raw_affiliation_string": "Bureau de recherches ge´ologiques et minie`res (BRGM) , 45000 Orle´ans , France",
+              "raw_affiliation_string": "Bureau de recherches géologiques et minières (BRGM), 45000 Orléans, France",
               "institution_ids": [
                 "https://openalex.org/I4210158893"
               ]
@@ -24616,16 +24616,14 @@
           "contributor_roles": [],
           "raw_author_name": "Yves-Michel Le Nindre",
           "raw_affiliation_strings": [
-            "BRGM, Sedimentary basin , 3, avenue Claude-Guillemin , 45060 Orle ´ans , France",
+            "rue Gustave-Flaubert, 45100 Orléans, France",
             "Bureau de Recherches Géologiques et Minières (BRGM)"
           ],
           "raw_orcid": null,
           "affiliations": [
             {
-              "raw_affiliation_string": "BRGM, Sedimentary basin , 3, avenue Claude-Guillemin , 45060 Orle ´ans , France",
-              "institution_ids": [
-                "https://openalex.org/I4210158893"
-              ]
+              "raw_affiliation_string": "rue Gustave-Flaubert, 45100 Orléans, France",
+              "institution_ids": []
             },
             {
               "raw_affiliation_string": "Bureau de Recherches Géologiques et Minières (BRGM)",
@@ -24648,13 +24646,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.6643,
+      "fwci": 0.6596,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66825763,
+        "value": 0.6658042,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -25043,8 +25041,8 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.821399986743927,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -25563,7 +25561,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -27627,13 +27625,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1896,
+      "fwci": 1.1747,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 25,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.74903475,
+        "value": 0.74548666,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -28805,13 +28803,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1401,
+      "fwci": 2.1117,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84258417,
+        "value": 0.8411819,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -29796,13 +29794,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7931,
+      "fwci": 0.7832,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 19,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65849421,
+        "value": 0.65404239,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30840,13 +30838,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.8224,
+      "fwci": 1.7996,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82293465,
+        "value": 0.82062182,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -33311,8 +33309,8 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.9786999821662903,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -34682,13 +34680,13 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.878000020980835,
+          "id": "https://metadata.un.org/sdg/7",
           "display_name": "Affordable and clean energy"
         }
       ],
@@ -36424,13 +36422,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.1983,
+      "fwci": 0.1958,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.37857143,
+        "value": 0.37068289,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -37302,13 +37300,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3976,
+      "fwci": 0.3916,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.50597072,
+        "value": 0.49764521,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -38291,13 +38289,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.5317,
+      "fwci": 1.5165,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75315315,
+        "value": 0.75136116,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -39360,13 +39358,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0185,
+      "fwci": 1.9886,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83442551,
+        "value": 0.83252427,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -39762,18 +39760,18 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         },
         {
-          "id": "https://metadata.un.org/sdg/9",
           "score": 0.5378999710083008,
+          "id": "https://metadata.un.org/sdg/9",
           "display_name": "Industry, innovation and infrastructure"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.4000000059604645,
+          "id": "https://metadata.un.org/sdg/7",
           "display_name": "Affordable and clean energy"
         }
       ],
@@ -42385,8 +42383,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -42655,13 +42653,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.6203,
+      "fwci": 5.5883,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92485306,
+        "value": 0.92420436,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -43008,8 +43006,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.4399999976158142,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],
@@ -45359,18 +45357,18 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 1,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         },
         {
-          "id": "https://metadata.un.org/sdg/7",
           "score": 0.5690000057220459,
+          "id": "https://metadata.un.org/sdg/7",
           "display_name": "Affordable and clean energy"
         },
         {
-          "id": "https://metadata.un.org/sdg/9",
           "score": 0.5378999710083008,
+          "id": "https://metadata.un.org/sdg/9",
           "display_name": "Industry, innovation and infrastructure"
         }
       ],
@@ -47384,12 +47382,11 @@
       "referenced_works_count": 0,
       "referenced_works": [],
       "related_works": [
-        "https://openalex.org/W4392482023",
         "https://openalex.org/W788048221",
         "https://openalex.org/W2563068881",
         "https://openalex.org/W2770723457",
         "https://openalex.org/W417040591",
-        "https://openalex.org/W7128867342",
+        "https://openalex.org/W7143425013",
         "https://openalex.org/W641852717",
         "https://openalex.org/W2218520907",
         "https://openalex.org/W3126977582"
@@ -48360,7 +48357,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2794473719",
       "counts_by_year": [],
-      "updated_date": "2026-11-14T11:04:58.165337",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2018-04-06T00:00:00"
     },
     {
@@ -48779,8 +48776,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "score": 0.6618000268936157,
+          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation"
         }
       ],
@@ -50710,8 +50707,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "score": 0.821399986743927,
+          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action"
         }
       ],

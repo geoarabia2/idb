@@ -13,9 +13,9 @@
     ],
     "full_name": "Kanfar, Rayan",
     "works_count": 7,
-    "cited_by_count": 184,
+    "cited_by_count": 182,
     "summary_stats": {
-      "2yr_mean_citedness": 6,
+      "2yr_mean_citedness": 5.75,
       "h_index": 5,
       "i10_index": 4
     },
@@ -163,7 +163,7 @@
       {
         "id": "https://openalex.org/T13067",
         "display_name": "Geological Modeling and Analysis",
-        "value": 0.00002,
+        "value": 0.0000202,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -180,7 +180,7 @@
       {
         "id": "https://openalex.org/T12083",
         "display_name": "Karst Systems and Hydrogeology",
-        "value": 0.0000153,
+        "value": 0.0000155,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -197,7 +197,7 @@
       {
         "id": "https://openalex.org/T11801",
         "display_name": "Reservoir Engineering and Simulation Methods",
-        "value": 0.0000119,
+        "value": 0.000012,
         "subfield": {
           "id": "https://openalex.org/subfields/2103",
           "display_name": "Fuel Technology"
@@ -231,7 +231,7 @@
       {
         "id": "https://openalex.org/T10892",
         "display_name": "Drilling and Well Engineering",
-        "value": 0.0000105,
+        "value": 0.0000106,
         "subfield": {
           "id": "https://openalex.org/subfields/2103",
           "display_name": "Fuel Technology"
@@ -306,7 +306,7 @@
         "year": 2023,
         "works_count": 2,
         "oa_works_count": 0,
-        "cited_by_count": 16
+        "cited_by_count": 15
       },
       {
         "year": 2024,
@@ -318,7 +318,7 @@
         "year": 2025,
         "works_count": 2,
         "oa_works_count": 1,
-        "cited_by_count": 42
+        "cited_by_count": 41
       },
       {
         "year": 2026,
@@ -334,7 +334,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5071165005",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5071165005",
-    "updated_date": "2026-12-10T09:15:10",
+    "updated_date": "2026-12-11T09:06:14",
     "created_date": "2020-02-07T00:00:00"
   },
   "works": [
@@ -955,8 +955,8 @@
       "sustainable_development_goals": [
         {
           "score": 0.685699999332428,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
+          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action"
         }
       ],
       "study_designs": [],
@@ -969,8 +969,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4402326942.pdf",
@@ -1315,13 +1315,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 19.5667,
+      "fwci": 19.5663,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 83,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9993785,
+        "value": 0.99937743,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -1719,8 +1719,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W3003329782.pdf",
@@ -1740,10 +1740,10 @@
         "https://openalex.org/W2395611524",
         "https://openalex.org/W2512297284",
         "https://openalex.org/W2519091744",
+        "https://openalex.org/W2566079294",
         "https://openalex.org/W2790390066",
         "https://openalex.org/W2792764867",
         "https://openalex.org/W2883318912",
-        "https://openalex.org/W2950220847",
         "https://openalex.org/W4256129314",
         "https://openalex.org/W4394663752"
       ],
@@ -2336,7 +2336,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2020-02-07T00:00:00"
     },
     {
@@ -3281,8 +3281,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4417279471.pdf",
@@ -4642,8 +4642,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 25,
@@ -5622,8 +5622,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 39,
@@ -6165,8 +6165,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 17,
@@ -7119,8 +7119,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 10,

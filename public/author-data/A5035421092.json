@@ -18,8 +18,8 @@
       "Osman, Mutasim"
     ],
     "full_name": "Mutasim Sami Osman",
-    "works_count": 60,
-    "cited_by_count": 94,
+    "works_count": 59,
+    "cited_by_count": 93,
     "summary_stats": {
       "2yr_mean_citedness": 0,
       "h_index": 5,
@@ -102,7 +102,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "count": 32,
+        "count": 31,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -119,7 +119,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "count": 27,
+        "count": 26,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -189,7 +189,7 @@
       {
         "id": "https://openalex.org/T13067",
         "display_name": "Geological Modeling and Analysis",
-        "value": 0.0000652,
+        "value": 0.0000656,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -206,7 +206,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000636,
+        "value": 0.0000617,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -223,7 +223,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000403,
+        "value": 0.0000393,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -240,7 +240,7 @@
       {
         "id": "https://openalex.org/T13177",
         "display_name": "Geological and Geophysical Studies",
-        "value": 0.0000383,
+        "value": 0.0000386,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -257,7 +257,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000368,
+        "value": 0.000037,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -384,9 +384,9 @@
       },
       {
         "year": 2026,
-        "works_count": 7,
-        "oa_works_count": 3,
-        "cited_by_count": 21
+        "works_count": 6,
+        "oa_works_count": 2,
+        "cited_by_count": 20
       }
     ],
     "display_name_alternatives": [
@@ -402,7 +402,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5035421092",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5035421092",
-    "updated_date": "2026-12-10T09:15:10",
+    "updated_date": "2026-12-11T09:06:14",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -782,13 +782,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 17.9759,
+      "fwci": 17.393,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95486034,
+        "value": 0.95368091,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -1181,17 +1181,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.428600013256073,
           "id": "https://metadata.un.org/sdg/9",
-          "score": 0.428600013256073
+          "display_name": "Industry, innovation and infrastructure"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 25,
@@ -2540,13 +2540,13 @@
         "value_usd": 3350
       },
       "apc_paid": null,
-      "fwci": 1.8342,
+      "fwci": 1.8049,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72457239,
+        "value": 0.72179397,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2935,8 +2935,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 66,
@@ -3600,19 +3600,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.3907,
+      "fwci": 2.3657,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87527293,
+        "value": 0.87310568,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 92,
-        "max": 94
+        "max": 93
       },
       "biblio": {
         "volume": "182",
@@ -3964,8 +3964,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 119,
@@ -5578,8 +5578,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 160,
@@ -6589,8 +6589,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4407035309.pdf",
@@ -7772,13 +7772,13 @@
         "value_usd": 3600
       },
       "apc_paid": null,
-      "fwci": 1.7077,
+      "fwci": 1.6898,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80260644,
+        "value": 0.79942076,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8055,8 +8055,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 80,
@@ -8568,13 +8568,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.8133,
+      "fwci": 2.7513,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87998332,
+        "value": 0.87618478,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8916,8 +8916,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 22,
@@ -10108,8 +10108,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 67,
@@ -11345,8 +11345,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 95,
@@ -12588,8 +12588,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 61,
@@ -12898,13 +12898,13 @@
         "value_usd": 3190
       },
       "apc_paid": null,
-      "fwci": 0.3949,
+      "fwci": 0.3908,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.58169055,
+        "value": 0.57789433,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13195,8 +13195,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 38,
@@ -13434,18 +13434,18 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1495,
+      "fwci": 1.134,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70289855,
+        "value": 0.70018916,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 67,
+        "min": 66,
         "max": 70
       },
       "biblio": {
@@ -13716,8 +13716,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 1,
@@ -14482,19 +14482,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.0977,
+      "fwci": 3.0873,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82452243,
+        "value": 0.82315978,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 65,
-        "max": 70
+        "max": 69
       },
       "biblio": {
         "volume": null,
@@ -14795,8 +14795,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 2,
@@ -15279,8 +15279,8 @@
       "display_name": "Digital Outcrop Modeling of Minjur, Marrat and Dhurma Formations: Integrating Sedimentology, Stratigraphy and LiDAR data",
       "alternate_titles": [],
       "publication_year": 2015,
-      "publication_date": "2015-01-26",
-      "publication_date_precision": "day",
+      "publication_date": "2015-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W2028898510",
         "doi": "https://doi.org/10.3997/2214-4609.201411950",
@@ -15293,46 +15293,18 @@
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.3997/2214-4609.201411950",
         "pdf_url": "http://www.earthdoc.org/publication/download/?publication=79207",
-        "source": {
-          "id": "https://openalex.org/S4220650854",
-          "display_name": "Proceedings",
-          "issn_l": "2214-4609",
-          "issn": [
-            "2214-4609"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/P4404685331",
-          "host_organization_name": "EAGE Publications bv",
-          "host_organization_lineage": [
-            "https://openalex.org/P4404685331"
-          ],
-          "host_organization_lineage_names": [
-            "EAGE Publications bv"
-          ],
-          "type": "conference"
-        },
+        "source": null,
         "license": null,
         "license_id": null,
         "version": "publishedVersion",
         "is_accepted": true,
         "is_published": true,
-        "raw_source_name": "Proceedings",
+        "raw_source_name": "Fifth EAGE Arabian Plate Geology Workshop 2015",
         "raw_type": "proceedings-article"
       },
-      "parent_works": [
-        {
-          "id": "https://openalex.org/W7239125362",
-          "display_name": "Fifth EAGE Arabian Plate Geology Workshop 2015",
-          "link_type": "subwork"
-        }
-      ],
+      "parent_works": [],
       "lineage": [
-        "https://openalex.org/W2028898510",
-        "https://openalex.org/W7239125362"
+        "https://openalex.org/W2028898510"
       ],
       "child_works_count": 0,
       "pull_notice_works": [],
@@ -15343,7 +15315,7 @@
       ],
       "open_access": {
         "is_oa": true,
-        "oa_status": "bronze",
+        "oa_status": "gold",
         "oa_url": "http://www.earthdoc.org/publication/download/?publication=79207",
         "any_repository_has_fulltext": false
       },
@@ -15498,7 +15470,7 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 65,
+        "min": 64,
         "max": 69
       },
       "biblio": {
@@ -15702,34 +15674,13 @@
           "is_oa": true,
           "landing_page_url": "https://doi.org/10.3997/2214-4609.201411950",
           "pdf_url": "http://www.earthdoc.org/publication/download/?publication=79207",
-          "source": {
-            "id": "https://openalex.org/S4220650854",
-            "display_name": "Proceedings",
-            "issn_l": "2214-4609",
-            "issn": [
-              "2214-4609"
-            ],
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/P4404685331",
-            "host_organization_name": "EAGE Publications bv",
-            "host_organization_lineage": [
-              "https://openalex.org/P4404685331"
-            ],
-            "host_organization_lineage_names": [
-              "EAGE Publications bv"
-            ],
-            "type": "conference"
-          },
+          "source": null,
           "license": null,
           "license_id": null,
           "version": "publishedVersion",
           "is_accepted": true,
           "is_published": true,
-          "raw_source_name": "Proceedings",
+          "raw_source_name": "Fifth EAGE Arabian Plate Geology Workshop 2015",
           "raw_type": "proceedings-article"
         }
       ],
@@ -15739,34 +15690,13 @@
         "is_oa": true,
         "landing_page_url": "https://doi.org/10.3997/2214-4609.201411950",
         "pdf_url": "http://www.earthdoc.org/publication/download/?publication=79207",
-        "source": {
-          "id": "https://openalex.org/S4220650854",
-          "display_name": "Proceedings",
-          "issn_l": "2214-4609",
-          "issn": [
-            "2214-4609"
-          ],
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/P4404685331",
-          "host_organization_name": "EAGE Publications bv",
-          "host_organization_lineage": [
-            "https://openalex.org/P4404685331"
-          ],
-          "host_organization_lineage_names": [
-            "EAGE Publications bv"
-          ],
-          "type": "conference"
-        },
+        "source": null,
         "license": null,
         "license_id": null,
         "version": "publishedVersion",
         "is_accepted": true,
         "is_published": true,
-        "raw_source_name": "Proceedings",
+        "raw_source_name": "Fifth EAGE Arabian Plate Geology Workshop 2015",
         "raw_type": "proceedings-article"
       },
       "sustainable_development_goals": [],
@@ -15774,8 +15704,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W2028898510.pdf",
@@ -16345,7 +16275,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -16795,8 +16725,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -17126,13 +17056,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0168,
+      "fwci": 1.9821,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81985731,
+        "value": 0.81807229,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -17483,8 +17413,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -19074,8 +19004,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -19399,13 +19329,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1563,
+      "fwci": 1.134,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70391236,
+        "value": 0.70018916,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -19677,8 +19607,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -20923,13 +20853,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1563,
+      "fwci": 1.134,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.70391236,
+        "value": 0.70018916,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -21242,8 +21172,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 19,
@@ -22281,8 +22211,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -22739,8 +22669,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -23667,8 +23597,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -24436,8 +24366,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -24852,8 +24782,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -25215,8 +25145,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -25606,8 +25536,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -26072,8 +26002,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -27146,8 +27076,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 7,
@@ -28033,8 +27963,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -28521,8 +28451,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -28956,8 +28886,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -29864,8 +29794,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 12,
@@ -30802,8 +30732,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4312882018.pdf",
@@ -31214,8 +31144,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -32283,8 +32213,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -32625,8 +32555,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -33153,8 +33083,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4389562408.pdf",
@@ -33743,8 +33673,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -35190,8 +35120,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -36116,8 +36046,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -37342,8 +37272,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 70,
@@ -37921,8 +37851,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -39015,8 +38945,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 126,
@@ -39164,690 +39094,6 @@
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7167579125",
       "counts_by_year": [],
       "updated_date": "2026-12-11T08:11:17.765722",
-      "created_date": "2026-07-08T00:00:00"
-    },
-    {
-      "id": "https://openalex.org/W7167628422",
-      "doi": "https://doi.org/10.2139/ssrn.7071702",
-      "title": "Paleodepositional Controls on Organic Matter Enrichment in the Silurian Qalibah Formation, NW Saudi Arabia: Implications for Transitional Shale Gas Systems",
-      "display_name": "Paleodepositional Controls on Organic Matter Enrichment in the Silurian Qalibah Formation, NW Saudi Arabia: Implications for Transitional Shale Gas Systems",
-      "alternate_titles": [],
-      "publication_year": 2026,
-      "publication_date": "2026-01-01",
-      "publication_date_precision": "year",
-      "ids": {
-        "openalex": "https://openalex.org/W7167628422",
-        "doi": "https://doi.org/10.2139/ssrn.7071702"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.2139/ssrn.7071702",
-        "doi": "https://doi.org/10.2139/ssrn.7071702",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.2139/ssrn.7071702",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4210172589",
-          "display_name": "SSRN Electronic Journal",
-          "issn_l": "1556-5068",
-          "issn": [
-            "1556-5068"
-          ],
-          "is_oa": true,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/I1318003438",
-          "host_organization_name": "RELX Group (Netherlands)",
-          "host_organization_lineage": [
-            "https://openalex.org/I1318003438"
-          ],
-          "host_organization_lineage_names": [],
-          "type": "repository"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": null,
-        "raw_type": "posted-content"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W7167628422"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "preprint",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "green",
-        "oa_url": "https://doi.org/10.2139/ssrn.7071702",
-        "any_repository_has_fulltext": true
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5035421092",
-            "display_name": "Mutasim Sami Osman",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-6344-9257",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-6344-9257"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Mutasim Osman",
-          "raw_affiliation_strings": [],
-          "raw_orcid": "https://orcid.org/0000-0002-6344-9257",
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5028675144",
-            "display_name": "Korhan Ayrancı",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-4808-9898",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-4808-9898"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Korhan Ayranci",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5061703841",
-            "display_name": "Khairul Azlan Mustapha",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-9768-9219",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-9768-9219"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Khairul Azlan Mustapha",
-          "raw_affiliation_strings": [],
-          "raw_orcid": "https://orcid.org/0000-0001-9768-9219",
-          "affiliations": []
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5006844997",
-            "display_name": "Ammar J. Abdlmutalib",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-3580-9136",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-3580-9136"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Ammar Abdlmutalib",
-          "raw_affiliation_strings": [],
-          "raw_orcid": null,
-          "affiliations": []
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 0,
-      "institutions_distinct_count": 0,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": null,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 0,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": null,
-      "cited_by_percentile_year": null,
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": null,
-        "last_page": null
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10399",
-        "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "score": 0.6865000128746033,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1907",
-          "display_name": "Geology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.6865000128746033,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10109",
-          "display_name": "Paleontology and Stratigraphy of Fossils",
-          "score": 0.25290000438690186,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1911",
-            "display_name": "Paleontology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10965",
-          "display_name": "Geological formations and processes",
-          "score": 0.039000000804662704,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1904",
-            "display_name": "Earth-Surface Processes"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/organic-matter-enrichment",
-          "display_name": "organic enrichment",
-          "score": 0.9929999709129333
-        },
-        {
-          "id": "https://openalex.org/keywords/silurian",
-          "display_name": "Silurian",
-          "score": 0.9120000004768372
-        },
-        {
-          "id": "https://openalex.org/keywords/shale-gas",
-          "display_name": "shale gas",
-          "score": 0.6700000166893005
-        },
-        {
-          "id": "https://openalex.org/keywords/organic-rich-shale",
-          "display_name": "organic-rich shale",
-          "score": 0.6840000152587891
-        },
-        {
-          "id": "https://openalex.org/keywords/paleoenvironmental-reconstruction",
-          "display_name": "paleoenvironmental reconstruction",
-          "score": 0.6949999928474426
-        },
-        {
-          "id": "https://openalex.org/keywords/water-stratification",
-          "display_name": "water column stratification",
-          "score": 0.781000018119812
-        },
-        {
-          "id": "https://openalex.org/keywords/anoxic-bottom-water",
-          "display_name": "anoxic bottom water",
-          "score": 0.7879999876022339
-        },
-        {
-          "id": "https://openalex.org/keywords/primary-productivity",
-          "display_name": "primary productivity",
-          "score": 0.5920000076293945
-        },
-        {
-          "id": "https://openalex.org/keywords/lithofacies",
-          "display_name": "lithofacies",
-          "score": 0.6729999780654907
-        },
-        {
-          "id": "https://openalex.org/keywords/deltaic-deposits",
-          "display_name": "deltaic deposits",
-          "score": 0.49900001287460327
-        },
-        {
-          "id": "https://openalex.org/keywords/sweet-spot",
-          "display_name": "sweet spot",
-          "score": 0.503000020980835
-        },
-        {
-          "id": "https://openalex.org/keywords/unconventional-reservoirs",
-          "display_name": "unconventional reservoirs",
-          "score": 0.6970000267028809
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C93257316",
-          "wikidata": "https://www.wikidata.org/wiki/Q7514925",
-          "display_name": "Siliciclastic",
-          "level": 4,
-          "score": 0.8087000250816345
-        },
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.7900999784469604
-        },
-        {
-          "id": "https://openalex.org/C126753816",
-          "wikidata": "https://www.wikidata.org/wiki/Q1994702",
-          "display_name": "Sedimentary depositional environment",
-          "level": 3,
-          "score": 0.7584999799728394
-        },
-        {
-          "id": "https://openalex.org/C48743137",
-          "wikidata": "https://www.wikidata.org/wiki/Q1783121",
-          "display_name": "Organic matter",
-          "level": 2,
-          "score": 0.70169997215271
-        },
-        {
-          "id": "https://openalex.org/C153127940",
-          "wikidata": "https://www.wikidata.org/wiki/Q221378",
-          "display_name": "Oil shale",
-          "level": 2,
-          "score": 0.6499999761581421
-        },
-        {
-          "id": "https://openalex.org/C108970007",
-          "wikidata": "https://www.wikidata.org/wiki/Q568324",
-          "display_name": "Anoxic waters",
-          "level": 2,
-          "score": 0.6359000205993652
-        },
-        {
-          "id": "https://openalex.org/C158787203",
-          "wikidata": "https://www.wikidata.org/wiki/Q900291",
-          "display_name": "Total organic carbon",
-          "level": 2,
-          "score": 0.586899995803833
-        },
-        {
-          "id": "https://openalex.org/C130452526",
-          "wikidata": "https://www.wikidata.org/wiki/Q180621",
-          "display_name": "Diagenesis",
-          "level": 2,
-          "score": 0.5388000011444092
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.5216000080108643
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.5026999711990356
-        },
-        {
-          "id": "https://openalex.org/C153018869",
-          "wikidata": "https://www.wikidata.org/wiki/Q864907",
-          "display_name": "Bioturbation",
-          "level": 3,
-          "score": 0.3763999938964844
-        },
-        {
-          "id": "https://openalex.org/C77271252",
-          "wikidata": "https://www.wikidata.org/wiki/Q301920",
-          "display_name": "Marine transgression",
-          "level": 3,
-          "score": 0.3450999855995178
-        },
-        {
-          "id": "https://openalex.org/C126559015",
-          "wikidata": "https://www.wikidata.org/wiki/Q1988844",
-          "display_name": "Source rock",
-          "level": 3,
-          "score": 0.34450000524520874
-        },
-        {
-          "id": "https://openalex.org/C96618451",
-          "wikidata": "https://www.wikidata.org/wiki/Q3028008",
-          "display_name": "Dilution",
-          "level": 2,
-          "score": 0.31040000915527344
-        },
-        {
-          "id": "https://openalex.org/C1965285",
-          "wikidata": "https://www.wikidata.org/wiki/Q8008",
-          "display_name": "Earth science",
-          "level": 1,
-          "score": 0.3093999922275543
-        },
-        {
-          "id": "https://openalex.org/C193539361",
-          "wikidata": "https://www.wikidata.org/wiki/Q1887426",
-          "display_name": "Geologic record",
-          "level": 2,
-          "score": 0.30799999833106995
-        },
-        {
-          "id": "https://openalex.org/C178100555",
-          "wikidata": "https://www.wikidata.org/wiki/Q211446",
-          "display_name": "Milankovitch cycles",
-          "level": 3,
-          "score": 0.27219998836517334
-        },
-        {
-          "id": "https://openalex.org/C199289684",
-          "wikidata": "https://www.wikidata.org/wiki/Q83353",
-          "display_name": "Mineralogy",
-          "level": 1,
-          "score": 0.260699987411499
-        },
-        {
-          "id": "https://openalex.org/C2780275952",
-          "wikidata": "https://www.wikidata.org/wiki/Q4949154",
-          "display_name": "Bottom water",
-          "level": 2,
-          "score": 0.258899986743927
-        },
-        {
-          "id": "https://openalex.org/C13106087",
-          "wikidata": "https://www.wikidata.org/wiki/Q75507",
-          "display_name": "Paleozoic",
-          "level": 2,
-          "score": 0.2574999928474426
-        },
-        {
-          "id": "https://openalex.org/C6494504",
-          "wikidata": "https://www.wikidata.org/wiki/Q82480",
-          "display_name": "Sedimentary rock",
-          "level": 2,
-          "score": 0.2549999952316284
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.2139/ssrn.7071702",
-          "doi": "https://doi.org/10.2139/ssrn.7071702",
-          "is_oa": true,
-          "landing_page_url": "https://doi.org/10.2139/ssrn.7071702",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4210172589",
-            "display_name": "SSRN Electronic Journal",
-            "issn_l": "1556-5068",
-            "issn": [
-              "1556-5068"
-            ],
-            "is_oa": true,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/I1318003438",
-            "host_organization_name": "RELX Group (Netherlands)",
-            "host_organization_lineage": [
-              "https://openalex.org/I1318003438"
-            ],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": null,
-          "raw_type": "posted-content"
-        }
-      ],
-      "best_oa_location": {
-        "id": "doi:10.2139/ssrn.7071702",
-        "doi": "https://doi.org/10.2139/ssrn.7071702",
-        "is_oa": true,
-        "landing_page_url": "https://doi.org/10.2139/ssrn.7071702",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4210172589",
-          "display_name": "SSRN Electronic Journal",
-          "issn_l": "1556-5068",
-          "issn": [
-            "1556-5068"
-          ],
-          "is_oa": true,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/I1318003438",
-          "host_organization_name": "RELX Group (Netherlands)",
-          "host_organization_lineage": [
-            "https://openalex.org/I1318003438"
-          ],
-          "host_organization_lineage_names": [],
-          "type": "repository"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
-        "raw_source_name": null,
-        "raw_type": "posted-content"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "grobid_xml": false,
-        "pdf": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 126,
-      "referenced_works": [
-        "https://openalex.org/W584519539",
-        "https://openalex.org/W1493465243",
-        "https://openalex.org/W1505343382",
-        "https://openalex.org/W1588526830",
-        "https://openalex.org/W1964578975",
-        "https://openalex.org/W1965556176",
-        "https://openalex.org/W1965701586",
-        "https://openalex.org/W1966540965",
-        "https://openalex.org/W1967318561",
-        "https://openalex.org/W1973603001",
-        "https://openalex.org/W1977469383",
-        "https://openalex.org/W1982834627",
-        "https://openalex.org/W1985089835",
-        "https://openalex.org/W1987083226",
-        "https://openalex.org/W1991816186",
-        "https://openalex.org/W2001156023",
-        "https://openalex.org/W2005604628",
-        "https://openalex.org/W2009839274",
-        "https://openalex.org/W2010096812",
-        "https://openalex.org/W2016223358",
-        "https://openalex.org/W2021651273",
-        "https://openalex.org/W2024617920",
-        "https://openalex.org/W2037146927",
-        "https://openalex.org/W2037587407",
-        "https://openalex.org/W2044662500",
-        "https://openalex.org/W2045346940",
-        "https://openalex.org/W2050670879",
-        "https://openalex.org/W2052347316",
-        "https://openalex.org/W2057391595",
-        "https://openalex.org/W2059614644",
-        "https://openalex.org/W2059797972",
-        "https://openalex.org/W2066626423",
-        "https://openalex.org/W2067440214",
-        "https://openalex.org/W2071475250",
-        "https://openalex.org/W2071758215",
-        "https://openalex.org/W2074831421",
-        "https://openalex.org/W2082178663",
-        "https://openalex.org/W2082294431",
-        "https://openalex.org/W2083645617",
-        "https://openalex.org/W2097328293",
-        "https://openalex.org/W2101507795",
-        "https://openalex.org/W2101874561",
-        "https://openalex.org/W2106491965",
-        "https://openalex.org/W2107163286",
-        "https://openalex.org/W2108511223",
-        "https://openalex.org/W2109178298",
-        "https://openalex.org/W2115517008",
-        "https://openalex.org/W2121579714",
-        "https://openalex.org/W2127888210",
-        "https://openalex.org/W2130241233",
-        "https://openalex.org/W2136710808",
-        "https://openalex.org/W2154826169",
-        "https://openalex.org/W2158824434",
-        "https://openalex.org/W2162357213",
-        "https://openalex.org/W2169144935",
-        "https://openalex.org/W2269760075",
-        "https://openalex.org/W2292572168",
-        "https://openalex.org/W2303823290",
-        "https://openalex.org/W2339985958",
-        "https://openalex.org/W2383103836",
-        "https://openalex.org/W2408413365",
-        "https://openalex.org/W2476820269",
-        "https://openalex.org/W2479472236",
-        "https://openalex.org/W2508015251",
-        "https://openalex.org/W2552698777",
-        "https://openalex.org/W2759881585",
-        "https://openalex.org/W2762251609",
-        "https://openalex.org/W2770530118",
-        "https://openalex.org/W2770811549",
-        "https://openalex.org/W2773953317",
-        "https://openalex.org/W2782100134",
-        "https://openalex.org/W2790653530",
-        "https://openalex.org/W2793854874",
-        "https://openalex.org/W2806313113",
-        "https://openalex.org/W2808490778",
-        "https://openalex.org/W2895181430",
-        "https://openalex.org/W2900100688",
-        "https://openalex.org/W2903415012",
-        "https://openalex.org/W2910528385",
-        "https://openalex.org/W2913427725",
-        "https://openalex.org/W2928103387",
-        "https://openalex.org/W2939888277",
-        "https://openalex.org/W2941110989",
-        "https://openalex.org/W2954061771",
-        "https://openalex.org/W2955035850",
-        "https://openalex.org/W2967083983",
-        "https://openalex.org/W2971360225",
-        "https://openalex.org/W2988645397",
-        "https://openalex.org/W2995903805",
-        "https://openalex.org/W3007555621",
-        "https://openalex.org/W3084419330",
-        "https://openalex.org/W3092287563",
-        "https://openalex.org/W3128561571",
-        "https://openalex.org/W3131608012",
-        "https://openalex.org/W3167492797",
-        "https://openalex.org/W3185697126",
-        "https://openalex.org/W3197658528",
-        "https://openalex.org/W3202586693",
-        "https://openalex.org/W3203888698",
-        "https://openalex.org/W3210364845",
-        "https://openalex.org/W4212794093",
-        "https://openalex.org/W4220792108",
-        "https://openalex.org/W4281667962",
-        "https://openalex.org/W4283024799",
-        "https://openalex.org/W4292255245",
-        "https://openalex.org/W4292332787",
-        "https://openalex.org/W4292608972",
-        "https://openalex.org/W4295972123",
-        "https://openalex.org/W4297453968",
-        "https://openalex.org/W4306175220",
-        "https://openalex.org/W4321099731",
-        "https://openalex.org/W4361006874",
-        "https://openalex.org/W4362723091",
-        "https://openalex.org/W4383312715",
-        "https://openalex.org/W4385728002",
-        "https://openalex.org/W4385978265",
-        "https://openalex.org/W4387821990",
-        "https://openalex.org/W4389258085",
-        "https://openalex.org/W4389407352",
-        "https://openalex.org/W4389497660",
-        "https://openalex.org/W4391715228",
-        "https://openalex.org/W4394958784",
-        "https://openalex.org/W4403400358",
-        "https://openalex.org/W4410471726",
-        "https://openalex.org/W4411163128",
-        "https://openalex.org/W6941015851"
-      ],
-      "related_works": [
-        "https://openalex.org/W4411163128",
-        "https://openalex.org/W7162305052",
-        "https://openalex.org/W4361006874",
-        "https://openalex.org/W2770315162",
-        "https://openalex.org/W7140831876",
-        "https://openalex.org/W4412481947",
-        "https://openalex.org/W4388047687",
-        "https://openalex.org/W2097328293",
-        "https://openalex.org/W4399357559",
-        "https://openalex.org/W3197070258"
-      ],
-      "abstract_inverted_index": null,
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7167628422",
-      "counts_by_year": [],
-      "updated_date": "2026-11-16T12:05:36.265796",
       "created_date": "2026-07-08T00:00:00"
     },
     {
@@ -40506,8 +39752,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 180,

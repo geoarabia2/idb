@@ -769,20 +769,20 @@
       "apc_list": {
         "value": 2600,
         "currency": "CHF",
-        "value_usd": 3137
+        "value_usd": 3136
       },
       "apc_paid": {
         "value": 2600,
         "currency": "CHF",
-        "value_usd": 3137
+        "value_usd": 3136
       },
-      "fwci": 3.5461,
+      "fwci": 3.4948,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88170445,
+        "value": 0.87964678,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -1133,9 +1133,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "Drones, Vol 10, Iss 4, p 281 (2026)",
           "raw_type": "article"
         }
@@ -1811,7 +1811,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2026-04-15T00:00:00"
     },
     {
@@ -2015,13 +2015,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 16.0979,
+      "fwci": 16.99,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9529148,
+        "value": 0.95664909,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -7910,13 +7910,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0005,
+      "fwci": 0.9904,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 6,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66287494,
+        "value": 0.65884766,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10852,13 +10852,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.34,
+      "fwci": 0.3364,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.37112222,
+        "value": 0.37152405,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11146,9 +11146,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/9",
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.8970999717712402
+          "score": 0.8970999717712402,
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -11758,13 +11758,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.4321,
+      "fwci": 3.3861,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82455026,
+        "value": 0.82293891,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -12758,13 +12758,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.3412,
+      "fwci": 0.3364,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.37102516,
+        "value": 0.37152405,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16033,13 +16033,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.58,
+      "fwci": 3.5039,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89678339,
+        "value": 0.89553152,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -16227,9 +16227,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/9",
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.7207000255584717
+          "score": 0.7207000255584717,
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -18045,9 +18045,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
-          "score": 0.4390000104904175
+          "score": 0.4390000104904175,
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],
@@ -19612,18 +19612,18 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.3856,
+      "fwci": 2.336,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81955501,
+        "value": 0.81595593,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 65,
+        "min": 64,
         "max": 71
       },
       "biblio": {
@@ -21483,9 +21483,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/9",
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.7207000255584717
+          "score": 0.7207000255584717,
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -22146,19 +22146,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1928,
+      "fwci": 1.168,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63727291,
+        "value": 0.63252397,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 54,
-        "max": 65
+        "max": 64
       },
       "biblio": {
         "volume": null,
@@ -22416,9 +22416,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/9",
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.4943999946117401
+          "score": 0.4943999946117401,
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
@@ -23180,19 +23180,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0599,
+      "fwci": 1.0464,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65847348,
+        "value": 0.6545925,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 53,
-        "max": 63
+        "max": 62
       },
       "biblio": {
         "volume": null,
@@ -33646,9 +33646,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
-          "score": 0.75
+          "score": 0.75,
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],
@@ -35717,14 +35717,14 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/9",
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.5378999710083008
+          "score": 0.5378999710083008,
+          "id": "https://metadata.un.org/sdg/9"
         },
         {
-          "id": "https://metadata.un.org/sdg/15",
           "display_name": "Life on land",
-          "score": 0.4390000104904175
+          "score": 0.4390000104904175,
+          "id": "https://metadata.un.org/sdg/15"
         }
       ],
       "study_designs": [],

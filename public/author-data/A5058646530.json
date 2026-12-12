@@ -21,7 +21,7 @@
     ],
     "full_name": "DROSTE, HENK, Shell Research B.V.,",
     "works_count": 50,
-    "cited_by_count": 2809,
+    "cited_by_count": 2805,
     "summary_stats": {
       "2yr_mean_citedness": 2.6666666666666665,
       "h_index": 22,
@@ -274,7 +274,7 @@
       {
         "id": "https://openalex.org/T13193",
         "display_name": "Geological Studies and Exploration",
-        "value": 0.0000736,
+        "value": 0.000074,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -291,7 +291,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000495,
+        "value": 0.0000498,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -308,7 +308,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000466,
+        "value": 0.0000468,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -325,7 +325,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000396,
+        "value": 0.00004,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -342,7 +342,7 @@
       {
         "id": "https://openalex.org/T13177",
         "display_name": "Geological and Geophysical Studies",
-        "value": 0.000023,
+        "value": 0.0000231,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -507,7 +507,7 @@
         "year": 2016,
         "works_count": 1,
         "oa_works_count": 0,
-        "cited_by_count": 105
+        "cited_by_count": 106
       },
       {
         "year": 2017,
@@ -519,13 +519,13 @@
         "year": 2018,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 117
+        "cited_by_count": 116
       },
       {
         "year": 2019,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 136
+        "cited_by_count": 133
       },
       {
         "year": 2020,
@@ -543,13 +543,13 @@
         "year": 2022,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 150
+        "cited_by_count": 148
       },
       {
         "year": 2023,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 153
+        "cited_by_count": 154
       },
       {
         "year": 2024,
@@ -585,7 +585,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5058646530",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5058646530",
-    "updated_date": "2026-12-10T09:15:10",
+    "updated_date": "2026-12-12T08:26:13",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -4125,7 +4125,7 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 40.6301,
+      "fwci": 40.9802,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 188,
@@ -4440,6 +4440,7 @@
         "https://openalex.org/W1742924830",
         "https://openalex.org/W1926763478",
         "https://openalex.org/W1967542722",
+        "https://openalex.org/W1968696604",
         "https://openalex.org/W1977672415",
         "https://openalex.org/W1978601024",
         "https://openalex.org/W1981043918",
@@ -4543,7 +4544,6 @@
         "https://openalex.org/W3171914775",
         "https://openalex.org/W3193718165",
         "https://openalex.org/W4238345770",
-        "https://openalex.org/W4253966762",
         "https://openalex.org/W7015159553",
         "https://openalex.org/W7167724021",
         "https://openalex.org/W7168547433",
@@ -5394,7 +5394,7 @@
           "cited_by_count": 8
         }
       ],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -7284,13 +7284,13 @@
         "value_usd": 4460
       },
       "apc_paid": null,
-      "fwci": 4.4477,
+      "fwci": 4.887,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 161,
+      "cited_by_count": 162,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92721893,
+        "value": 0.9391163,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8188,7 +8188,7 @@
           "cited_by_count": 10
         }
       ],
-      "updated_date": "2026-12-11T08:11:17.765722",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -8500,13 +8500,13 @@
         "value_usd": 4460
       },
       "apc_paid": null,
-      "fwci": 7.6859,
+      "fwci": 7.5586,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 150,
+      "cited_by_count": 149,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98172757,
+        "value": 0.9817228,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -9723,7 +9723,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 9
+          "cited_by_count": 8
         },
         {
           "year": 2021,
@@ -9766,7 +9766,7 @@
           "cited_by_count": 13
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -9906,15 +9906,15 @@
         "value_usd": 3160
       },
       "apc_paid": null,
-      "fwci": 3.6433,
+      "fwci": 3.6148,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 140,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90054161,
+        "value": 0.89990089,
         "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
+        "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 97,
@@ -10256,7 +10256,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 4
+          "cited_by_count": 3
         },
         {
           "year": 2017,
@@ -10264,7 +10264,7 @@
         },
         {
           "year": 2016,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2015,
@@ -10283,7 +10283,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -11081,8 +11081,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13",
           "score": 0.5351999998092651
         }
       ],
@@ -12197,13 +12197,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.6554,
+      "fwci": 4.5967,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 137,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93477407,
+        "value": 0.93388922,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -15431,13 +15431,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.5111,
+      "fwci": 5.4524,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 26,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98337369,
+        "value": 0.98303426,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -17324,13 +17324,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.7747,
+      "fwci": 5.7145,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 72,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95524206,
+        "value": 0.95446173,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -22083,13 +22083,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.3442,
+      "fwci": 6.244,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 74,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95973783,
+        "value": 0.95896947,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -23960,13 +23960,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 10.2121,
+      "fwci": 10.0268,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 53,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97321429,
+        "value": 0.97280967,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -24473,13 +24473,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 12.4856,
+      "fwci": 12.5217,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 52,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98336252,
+        "value": 0.98349262,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -25624,13 +25624,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.1947,
+      "fwci": 3.1358,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 50,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89003795,
+        "value": 0.88805031,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -26719,13 +26719,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.4553,
+      "fwci": 5.338,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 61,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96402878,
+        "value": 0.96323529,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -29672,13 +29672,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1558,
+      "fwci": 1.1372,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 36,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75557316,
+        "value": 0.75212302,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -32838,13 +32838,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.1652,
+      "fwci": 6.1678,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94774011,
+        "value": 0.94662921,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -34423,8 +34423,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/14",
           "display_name": "Life below water",
+          "id": "https://metadata.un.org/sdg/14",
           "score": 1
         }
       ],
@@ -34782,13 +34782,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1108,
+      "fwci": 1.099,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 14,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75013735,
+        "value": 0.74797739,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -35807,13 +35807,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.155,
+      "fwci": 1.1293,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75380711,
+        "value": 0.74489796,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -37972,13 +37972,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.742,
+      "fwci": 0.733,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.75070582,
+        "value": 0.74805614,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -38466,13 +38466,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.9714,
+      "fwci": 3.8993,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94940476,
+        "value": 0.94864048,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -40466,13 +40466,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.4508,
+      "fwci": 3.4554,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.84076717,
+        "value": 0.84143671,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -48174,8 +48174,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
           "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13",
           "score": 0.4399999976158142
         }
       ],

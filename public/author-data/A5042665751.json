@@ -19,7 +19,7 @@
     ],
     "full_name": "Mohammed A. Al-Masrahy",
     "works_count": 18,
-    "cited_by_count": 309,
+    "cited_by_count": 310,
     "summary_stats": {
       "2yr_mean_citedness": 4,
       "h_index": 6,
@@ -191,7 +191,7 @@
       {
         "id": "https://openalex.org/T12383",
         "display_name": "Aeolian processes and effects",
-        "value": 0.0000874,
+        "value": 0.0000881,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -208,7 +208,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000236,
+        "value": 0.0000237,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -225,7 +225,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000227,
+        "value": 0.0000228,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -242,7 +242,7 @@
       {
         "id": "https://openalex.org/T13067",
         "display_name": "Geological Modeling and Analysis",
-        "value": 0.000015,
+        "value": 0.0000151,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -394,7 +394,7 @@
         "year": 2025,
         "works_count": 4,
         "oa_works_count": 1,
-        "cited_by_count": 47
+        "cited_by_count": 48
       },
       {
         "year": 2026,
@@ -416,7 +416,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5042665751",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5042665751",
-    "updated_date": "2026-12-08T16:29:08",
+    "updated_date": "2026-12-12T08:26:13",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -600,14 +600,14 @@
         "value_usd": 3840
       },
       "apc_paid": null,
-      "fwci": 10.2421,
+      "fwci": 10.145,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 173,
+      "cited_by_count": 175,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99013187,
-        "is_in_top_1_percent": true,
+        "value": 0.98997361,
+        "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
@@ -1047,11 +1047,11 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 15
+          "cited_by_count": 16
         },
         {
           "year": 2025,
-          "cited_by_count": 17
+          "cited_by_count": 18
         },
         {
           "year": 2024,
@@ -1094,7 +1094,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-12-08T11:01:30.141942",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -2081,13 +2081,13 @@
         "currency": "USD",
         "value_usd": 4250
       },
-      "fwci": 3.2979,
+      "fwci": 3.2603,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 8,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91791245,
+        "value": 0.91634276,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -4421,13 +4421,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.7579,
+      "fwci": 5.6742,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.93474843,
+        "value": 0.93462758,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -5673,18 +5673,18 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.691,
+      "fwci": 4.7413,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94740533,
+        "value": 0.94607509,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 80,
+        "min": 79,
         "max": 81
       },
       "biblio": {
@@ -7104,13 +7104,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.454,
+      "fwci": 6.3005,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95509586,
+        "value": 0.95433556,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -8404,13 +8404,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.4062,
+      "fwci": 2.3748,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.78361756,
+        "value": 0.78037778,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -9595,19 +9595,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.0977,
+      "fwci": 3.0873,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82452243,
+        "value": 0.82315978,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 75,
-        "max": 77
+        "max": 76
       },
       "biblio": {
         "volume": null,
@@ -10996,7 +10996,7 @@
         }
       ],
       "mesh": [],
-      "locations_count": 1,
+      "locations_count": 2,
       "locations": [
         {
           "id": "pmh:oai:eprints.kfupm.edu.sa:138468",
@@ -11029,6 +11029,38 @@
           "is_published": false,
           "raw_source_name": null,
           "raw_type": "Thesis"
+        },
+        {
+          "id": "pmh:oai:generic.eprints.org:138468",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "http://eprints.kfupm.edu.sa/138468/1/Aspects_of_Permian_Paleowind_Directions_in_the_Unayzah_A_Reservoir_Subsurface_Eastern_Central_Saudi_Arabia_Utilizing_Integrated_Core_and_Image__Log_Data.pdf",
+          "pdf_url": "https://eprints.kfupm.edu.sa/138468/1/Aspects_of_Permian_Paleowind_Directions_in_the_Unayzah_A_Reservoir_Subsurface_Eastern_Central_Saudi_Arabia_Utilizing_Integrated_Core_and_Image__Log_Data.pdf",
+          "source": {
+            "id": "https://openalex.org/S4306400607",
+            "display_name": "Research Publication Repository of King Fahd University of Petroleum and Minerals (King Fahd University of Petroleum and Minerals)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I134085113",
+            "host_organization_name": "King Fahd University of Petroleum and Minerals",
+            "host_organization_lineage": [
+              "https://openalex.org/I134085113"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "acceptedVersion",
+          "is_accepted": true,
+          "is_published": false,
+          "raw_source_name": "",
+          "raw_type": "Thesis"
         }
       ],
       "best_oa_location": null,
@@ -11044,7 +11076,6 @@
       "referenced_works_count": 0,
       "referenced_works": [],
       "related_works": [
-        "https://openalex.org/W6980052187",
         "https://openalex.org/W4211105820",
         "https://openalex.org/W6991436308",
         "https://openalex.org/W7167156063",
@@ -11071,7 +11102,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2026-07-05T00:00:00"
     },
     {

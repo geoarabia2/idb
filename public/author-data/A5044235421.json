@@ -24,7 +24,7 @@
     ],
     "full_name": "BABALOLA, LAMEED OLABODE",
     "works_count": 75,
-    "cited_by_count": 715,
+    "cited_by_count": 713,
     "summary_stats": {
       "2yr_mean_citedness": 4,
       "h_index": 16,
@@ -230,7 +230,7 @@
       {
         "id": "https://openalex.org/T10399",
         "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "value": 0.0000849,
+        "value": 0.0000854,
         "subfield": {
           "id": "https://openalex.org/subfields/1907",
           "display_name": "Geology"
@@ -247,7 +247,7 @@
       {
         "id": "https://openalex.org/T10965",
         "display_name": "Geological formations and processes",
-        "value": 0.0000567,
+        "value": 0.000057,
         "subfield": {
           "id": "https://openalex.org/subfields/1904",
           "display_name": "Earth-Surface Processes"
@@ -264,7 +264,7 @@
       {
         "id": "https://openalex.org/T10109",
         "display_name": "Paleontology and Stratigraphy of Fossils",
-        "value": 0.0000498,
+        "value": 0.0000504,
         "subfield": {
           "id": "https://openalex.org/subfields/1911",
           "display_name": "Paleontology"
@@ -281,7 +281,7 @@
       {
         "id": "https://openalex.org/T11740",
         "display_name": "Geochemistry and Elemental Analysis",
-        "value": 0.0000459,
+        "value": 0.0000462,
         "subfield": {
           "id": "https://openalex.org/subfields/1906",
           "display_name": "Geochemistry and Petrology"
@@ -298,7 +298,7 @@
       {
         "id": "https://openalex.org/T10635",
         "display_name": "Hydraulic Fracturing and Reservoir Analysis",
-        "value": 0.0000328,
+        "value": 0.000033,
         "subfield": {
           "id": "https://openalex.org/subfields/2103",
           "display_name": "Fuel Technology"
@@ -463,7 +463,7 @@
         "year": 2024,
         "works_count": 2,
         "oa_works_count": 1,
-        "cited_by_count": 132
+        "cited_by_count": 133
       },
       {
         "year": 2025,
@@ -475,7 +475,7 @@
         "year": 2026,
         "works_count": 0,
         "oa_works_count": 0,
-        "cited_by_count": 78
+        "cited_by_count": 75
       }
     ],
     "display_name_alternatives": [
@@ -496,7 +496,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5044235421",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5044235421",
-    "updated_date": "2026-12-10T09:15:10",
+    "updated_date": "2026-12-12T08:26:13",
     "created_date": "2016-06-24T00:00:00"
   },
   "works": [
@@ -1871,13 +1871,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 1.2276,
+      "fwci": 1.2112,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 41,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.73615878,
+        "value": 0.73128221,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2260,7 +2260,6 @@
         "https://openalex.org/W2115208265",
         "https://openalex.org/W2125461804",
         "https://openalex.org/W2125549160",
-        "https://openalex.org/W2143800033",
         "https://openalex.org/W2147369712",
         "https://openalex.org/W2147741257",
         "https://openalex.org/W2151935137",
@@ -2283,7 +2282,8 @@
         "https://openalex.org/W3197653274",
         "https://openalex.org/W4292403343",
         "https://openalex.org/W6903504126",
-        "https://openalex.org/W7014110772"
+        "https://openalex.org/W7014110772",
+        "https://openalex.org/W7217599483"
       ],
       "related_works": [
         "https://openalex.org/W4321502187",
@@ -2340,7 +2340,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2017-01-06T00:00:00"
     },
     {
@@ -3435,13 +3435,13 @@
         "value_usd": 3100
       },
       "apc_paid": null,
-      "fwci": 3.0337,
+      "fwci": 3.0119,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 37,
+      "cited_by_count": 36,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.90162502,
+        "value": 0.90091759,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -3909,7 +3909,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 4
+          "cited_by_count": 3
         },
         {
           "year": 2025,
@@ -3940,7 +3940,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2019-08-22T00:00:00"
     },
     {
@@ -4247,13 +4247,13 @@
         "value_usd": 2910
       },
       "apc_paid": null,
-      "fwci": 2.5869,
+      "fwci": 2.5586,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 32,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88335925,
+        "value": 0.88220528,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -4925,13 +4925,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.2095,
+      "fwci": 1.1961,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 27,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72456775,
+        "value": 0.720385,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -8842,13 +8842,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.8133,
+      "fwci": 2.7513,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 22,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87998332,
+        "value": 0.87618478,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -10660,13 +10660,13 @@
         "value_usd": 2690
       },
       "apc_paid": null,
-      "fwci": 2.0433,
+      "fwci": 2.0346,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 19,
+      "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8348878,
+        "value": 0.8343633,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11038,7 +11038,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2023,
@@ -11061,7 +11061,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2019-05-29T00:00:00"
     },
     {
@@ -11391,13 +11391,13 @@
         "value_usd": 3560
       },
       "apc_paid": null,
-      "fwci": 0.6821,
+      "fwci": 0.6705,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 18,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.60730858,
+        "value": 0.60152919,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -11753,8 +11753,7 @@
         "https://openalex.org/W2151375251",
         "https://openalex.org/W2283144720",
         "https://openalex.org/W7027350055",
-        "https://openalex.org/W2387796684",
-        "https://openalex.org/W7220655403"
+        "https://openalex.org/W2387796684"
       ],
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1990396108",
@@ -11804,7 +11803,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -16720,13 +16719,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9977,
+      "fwci": 0.9905,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.69332699,
+        "value": 0.6909775,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -17085,7 +17084,7 @@
           "version": "submittedVersion",
           "is_accepted": false,
           "is_published": false,
-          "raw_source_name": null,
+          "raw_source_name": "GEOLOGICAL QUARTERLY",
           "raw_type": "info:eu-repo/semantics/article"
         },
         {
@@ -17924,7 +17923,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -18065,13 +18064,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7721,
+      "fwci": 0.7579,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66465353,
+        "value": 0.65937131,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -25516,13 +25515,13 @@
         "value_usd": 2480
       },
       "apc_paid": null,
-      "fwci": 0.7419,
+      "fwci": 0.7314,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.6510787,
+        "value": 0.64654909,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -26172,13 +26171,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8348,
+      "fwci": 0.8231,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 13,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.67845198,
+        "value": 0.6734518,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -29567,13 +29566,13 @@
         "value_usd": 3990
       },
       "apc_paid": null,
-      "fwci": 1.0721,
+      "fwci": 1.0607,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 10,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72919762,
+        "value": 0.72626538,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -30358,13 +30357,13 @@
         "value_usd": 3210
       },
       "apc_paid": null,
-      "fwci": 1.0145,
+      "fwci": 1.0005,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71897133,
+        "value": 0.71488344,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -38653,13 +38652,13 @@
         "value_usd": 3370
       },
       "apc_paid": null,
-      "fwci": 0.1435,
+      "fwci": 0.1426,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.3199066,
+        "value": 0.30950615,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -39363,7 +39362,7 @@
       "citation_normalized_percentile": null,
       "cited_by_percentile_year": {
         "min": 72,
-        "max": 75
+        "max": 74
       },
       "biblio": {
         "volume": "1",
@@ -39672,7 +39671,7 @@
         "https://openalex.org/W3127689467",
         "https://openalex.org/W7055191586",
         "https://openalex.org/W3084364040",
-        "https://openalex.org/W7014876668",
+        "https://openalex.org/W7167169105",
         "https://openalex.org/W3123821561"
       ],
       "abstract_inverted_index": {
@@ -40398,7 +40397,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2016-06-24T00:00:00"
     },
     {
@@ -46867,18 +46866,18 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.8411,
+      "fwci": 3.7828,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88731284,
+        "value": 0.8866878,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 63,
+        "min": 62,
         "max": 67
       },
       "biblio": {
@@ -50452,13 +50451,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.3064,
+      "fwci": 1.2874,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.72300649,
+        "value": 0.71715611,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -59638,7 +59637,7 @@
         "https://openalex.org/W6941360220",
         "https://openalex.org/W2774791508",
         "https://openalex.org/W7063688305",
-        "https://openalex.org/W6922517044",
+        "https://openalex.org/W2901109458",
         "https://openalex.org/W3198824821",
         "https://openalex.org/W2106179058"
       ],
@@ -60348,7 +60347,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2965871639",
       "counts_by_year": [],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2019-08-13T00:00:00"
     },
     {
